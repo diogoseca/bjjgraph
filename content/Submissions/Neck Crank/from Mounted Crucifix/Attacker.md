@@ -50,8 +50,8 @@ description: "The Neck Crank from Mounted Crucifix starts by checking both arm t
     },
     {
       "@type": "HowToStep",
-      "name": "Increase pressure to finish",
-      "text": "Maintain the lateral or forward drive while simultaneously sinking your hips lower to add body weight into the crank. The combination of hand pressure directing the head and hip weight pinning the torso creates a shearing force on the cervical vertebrae that produces the tap. Hold steady pressure rather than pulsing. Release immediately upon any tap signal.",
+      "name": "Stop at the first resistance",
+      "text": "Maintain the lateral or forward drive while slowly sinking your hips lower to keep their chest pinned. The combination of hand pressure directing the head and hip weight pinning the torso bends the neck, and a neck gives almost no warning: at the first resistance stop, hold there and wait for the tap. If none comes, let go. Release immediately upon any tap signal.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "The Neck Crank from Mounted Crucifix starts by checking both arm t
       "name": "What anatomical structure does the neck crank from mounted crucifix primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The cervical spine—specifically the intervertebral discs and facet joints between C1-C7 vertebrae. The crank applies lateral flexion or rotational force that compresses disc material on one side while stretching ligaments on the opposite side, creating pain through mechanical deformation of spinal structures. Secondary targets include the surrounding neck musculature (sternocleidomastoid, scalenes, trapezius) which are forced beyond their normal range of motion."
+        "text": "The cervical spine—specifically the intervertebral discs and facet joints between C1-C7 vertebrae. The crank applies lateral flexion or rotational force that compresses disc material on one side while stretching ligaments on the opposite side, creating pain through mechanical deformation of spinal structures. Secondary targets include the surrounding neck musculature (sternocleidomastoid, scalenes, trapezius) which are stretched with it."
       }
     },
     {
@@ -289,7 +289,7 @@ Attacking the neck crank from mounted crucifix gives you a finishing option that
 3. **Establish head grip**: Slide one hand behind the opponent's skull and the other under their chin or along the jaw line. Lock a gable grip (palm-to-palm) or an S-grip behind the head. The grip should cradle the skull so you control the direction of rotation. Avoid grabbing the chin alone—you need the fulcrum behind the head to generate mechanical advantage. (Timing: 2-4 seconds)
 4. **Anchor your elbows**: Pull your elbows tight to your ribs and pin them against your own torso. This connects your arm strength to your body mass, preventing the opponent from prying your grip open with shoulder shrugs or head shaking. Your elbows act as the fixed point around which the cranking leverage operates. (Timing: 1-2 seconds)
 5. **Apply lateral flexion**: Using your locked grip, slowly drive the opponent's head laterally toward one shoulder while your body weight pins their torso flat. The cervical spine bends sideways against the resistance of the fixed ribcage. Alternatively, curl the head forward into the chest for anterior compression. Apply force progressively over several seconds—never jerk or snap. (Timing: 3-5 seconds progressive)
-6. **Increase pressure to finish**: Maintain the lateral or forward drive while simultaneously sinking your hips lower to add body weight into the crank. The combination of hand pressure directing the head and hip weight pinning the torso creates a shearing force on the cervical vertebrae that produces the tap. Hold steady pressure rather than pulsing. Release immediately upon any tap signal. (Timing: 2-4 seconds to tap)
+6. **Stop at the first resistance**: Maintain the lateral or forward drive while slowly sinking your hips lower to keep their chest pinned. The combination of hand pressure directing the head and hip weight pinning the torso bends the neck, and a neck gives almost no warning: at the first resistance stop, hold there and wait for the tap. If none comes, let go. Release immediately upon any tap signal. (Timing: Slowly, then hold; let go at once at the tap)
 
 
 </section>
@@ -313,10 +313,10 @@ Attacking the neck crank from mounted crucifix gives you a finishing option that
 
 <p class="section-subtitle">How might your opponent defend against Neck Crank from Mounted Crucifix?</p>
 
-- **Chin tuck and shoulder shrug to block head grip access** (Effectiveness: High) - Your Response: Use your forearm to pry under the chin or switch to an over-the-crown grip that attacks forward flexion instead of rotation. Alternatively, threaten the armbar to force hands away from the chin. → Leads to [[Positions/Mount/Mounted Crucifix]]
+- **Chin tuck and shoulder shrug to block head grip access** (Effectiveness: High) - Your Response: Do not pry at a tucked chin; switch to an over-the-crown grip and bring the head forward slowly, only to its first resistance. Alternatively, threaten the armbar to force hands away from the chin. → Leads to [[Positions/Mount/Mounted Crucifix]]
 - **Explosive bridge timed with grip establishment to disrupt balance** (Effectiveness: Medium) - Your Response: Post one hand on the mat to stabilize, ride the bridge by dropping your hips, then re-establish the head grip once they settle. Their arms remain trapped so the bridge lacks the structural support to fully escape. → Leads to [[Positions/Mount/Mounted Crucifix]]
 - **Arm extraction attempt during head grip transition when knees loosen momentarily** (Effectiveness: Medium) - Your Response: If one arm comes free, immediately switch to gift wrap control on that arm or transition to armbar on the extracted limb. The arm extraction actually opens new submission opportunities. → Leads to [[Positions/Closed Guard]]
-- **Head rotation to align spine with direction of force, neutralizing the crank angle** (Effectiveness: Low) - Your Response: Switch the direction of your crank to the opposite side, or transition to forward compression by curling the chin toward the chest. The opponent cannot rotate their head faster than you can redirect grip pressure. → Leads to [[Positions/Mount/Mounted Crucifix]]
+- **Head rotation to align spine with direction of force, neutralizing the crank angle** (Effectiveness: Low) - Your Response: Take the pressure off the neck first. Then change slowly to the opposite side, or to forward compression by curling the chin toward the chest. Never pull against a head that is turning. → Leads to [[Positions/Mount/Mounted Crucifix]]
 
 
 </section>
@@ -335,7 +335,7 @@ Attacking the neck crank from mounted crucifix gives you a finishing option that
 ### 2. Applying explosive jerking force instead of progressive pressure
 
 - **Consequence**: Risk of catastrophic cervical spine injury to training partner, potential career-ending damage with no warning window for the tap
-- **Correction**: Apply pressure slowly over 3-5 seconds. The position's mechanical advantage means steady force produces the tap without any need for speed or violence.
+- **Correction**: Apply pressure slowly over 3-5 seconds, and stop at the first resistance of the neck. The position's mechanical advantage means steady force produces the tap without any need for speed or violence.
 
 ### 3. Gripping only the chin without controlling behind the skull
 
@@ -371,13 +371,13 @@ Attacking the neck crank from mounted crucifix gives you a finishing option that
 Drill establishing the gable grip behind the skull from mounted crucifix with a compliant partner. Focus on hand placement, elbow positioning, and maintaining forward weight. No cranking force—just positional repetitions building muscle memory for the grip entry.
 
 **Phase 2: Controlled Pressure** - Progressive force application and tap recognition
-With partner's consent, apply light progressive pressure (30-40% intensity) to feel how the crank engages the cervical spine. Partner taps early to communicate when pressure becomes real. Develop sensitivity for the engagement point where skeletal resistance begins.
+With partner's consent, move the head slowly and only until the neck first resists, stop there and let go. Partner taps as soon as the head begins to move. Nobody looks for the point where the bones resist.
 
 **Phase 3: Counter Recognition and Chains** - Responding to defensive reactions with submission chains
-Partner applies specific defenses (chin tuck, bridge, head rotation) at 60-70% resistance. Practice switching between neck crank, armbar, and back take based on defensive responses. Build the decision tree through live pattern recognition.
+Partner applies specific defenses (chin tuck, bridge, head rotation) at 60-70% resistance. Practice switching between neck crank, armbar, and back take based on defensive responses, and let go of the head whenever they bridge or turn it. Build the decision tree through live pattern recognition.
 
-**Phase 4: Live Positional Sparring** - Full application from mounted crucifix at competition intensity
-Start from established mounted crucifix. Top player works to finish the crank or any chained submission. Bottom player defends and escapes with full resistance. Emphasize safety protocols—slow application speed remains mandatory even under competitive pressure.
+**Phase 4: Live Positional Sparring** - Full application from mounted crucifix with full resistance, the crank itself still slow
+Start from established mounted crucifix. Top player works toward the crank or any chained submission, stops at the first resistance of the neck, and lets go of the head whenever they bridge. Bottom player defends and escapes with full resistance. Emphasize safety protocols—slow application speed remains mandatory even under competitive pressure.
 
 
 

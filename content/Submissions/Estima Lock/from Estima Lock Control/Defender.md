@@ -20,8 +20,8 @@ description: "Caught in the Estima Lock from Estima Lock Control, turn your ankl
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Counter-rotate ankle while establishing frames on attacker's hips to create extraction space",
-      "text": "Immediately when you feel the inverted grip consolidating and dorsiflexion pressure beginning—the earlier this defense begins the more effective it is If successful: Returns to Estima Lock control position with submission threat neutralized, allowing you to work systematic escape from the entanglement",
+      "name": "Establish frames on attacker's hips and turn your knee with the hold to create extraction space",
+      "text": "As the grip closes, before the foot is loaded: one try. Once it is loaded, tap at once If successful: Returns to Estima Lock control position with submission threat neutralized, allowing you to work systematic escape from the entanglement",
       "position": 1
     },
     {
@@ -33,7 +33,7 @@ description: "Caught in the Estima Lock from Estima Lock Control, turn your ankl
     {
       "@type": "HowToStep",
       "name": "Roll toward the trapped leg to relieve the dorsiflexion angle and recover guard position",
-      "text": "When counter-rotation and free leg push have both failed and the lock angle is deepening—this is a later-stage defense with more risk If successful: Relieves the dorsiflexion pressure on the ankle and can create enough positional change to recover closed guard",
+      "text": "As soon as the lock closes, before the angle does: one try. Once the foot is loaded, tap at once If successful: Relieves the dorsiflexion pressure on the ankle and can create enough positional change to recover closed guard",
       "position": 3
     },
     {
@@ -67,7 +67,7 @@ description: "Caught in the Estima Lock from Estima Lock Control, turn your ankl
       "name": "Estima Lock, defending: when do you tap instead of defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you can no longer effectively counter-rotate against the lock angle, when your free leg has been controlled and you have no remaining escape tools, or when you feel the ankle being loaded toward the end of its range. Do not wait for sharp pain. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury."
+        "text": "Tap immediately when the grip is closed and you feel the ankle being loaded, also when your free leg could still push. Do not wait for sharp pain. Tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no submission is worth an ankle injury."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Caught in the Estima Lock from Estima Lock Control, turn your ankl
       "name": "Estima Lock, defending: in what order do you defend once caught?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The correct sequence is: first, counter-rotate the ankle to reduce immediate strain and buy time; second, activate the free leg to push the attacker's hips and break the fulcrum connection; third, establish frames on the attacker's torso to generate extraction space; fourth, systematically address the grip while maintaining frames; fifth, extract the trapped leg through the space created. Attempting later steps before earlier ones are addressed results in wasted energy and continued vulnerability to the finish."
+        "text": "All of this belongs before the foot is loaded; once it is loaded, tap. The correct sequence is: first, turn your knee and body with the hold, never the foot against it; second, activate the free leg to push the attacker's hips and break the fulcrum connection; third, establish frames on the attacker's torso to generate extraction space; fourth, systematically address the grip while maintaining frames; fifth, extract the trapped leg through the space created. Attempting later steps before earlier ones are addressed results in wasted energy and continued vulnerability to the finish."
       }
     }
   ]
@@ -178,7 +178,7 @@ description: "Caught in the Estima Lock from Estima Lock Control, turn your ankl
 
 <section id="overview" class="content-section">
 
-Defending the Estima Lock finish from an established control position is significantly more challenging than defending during transitional catches because the attacker has already consolidated their positional control. The inverted foot orientation, figure-four grip, and hip fulcrum are all in place, meaning the defender must work against a mechanically optimized attack. Successful defense requires immediate counter-rotation of the ankle to reduce joint strain and buy time, active deployment of the free leg to disrupt the attacker's base and fulcrum connection, and systematic frame creation on the attacker's hips to generate the space needed for leg extraction. Critically, defenders must recognize the point at which the lock has reached mechanical completion and tap immediately—preserving ankle health for continued training is always more important than escaping any single submission attempt.
+Defending the Estima Lock finish from an established control position is significantly more challenging than defending during transitional catches because the attacker has already consolidated their positional control. The inverted foot orientation, figure-four grip, and hip fulcrum are all in place, meaning the defender must work against a mechanically optimized attack. Successful defense requires turning your knee and body with the hold before the foot is loaded, active deployment of the free leg to disrupt the attacker's base and fulcrum connection, and systematic frame creation on the attacker's hips to generate the space needed for leg extraction. Critically, defenders must recognize the point at which the lock has reached mechanical completion and tap immediately—preserving ankle health for continued training is always more important than escaping any single submission attempt.
 
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Top)
 
@@ -227,7 +227,7 @@ Defending the Estima Lock finish from an established control position is signifi
 
 <p class="section-subtitle">What are the key principles for defending Estima Lock from Estima Lock Control?</p>
 
-- Counter-rotate the trapped ankle immediately upon recognizing the lock is being tightened to reduce strain on joint structures and buy escape time
+- Before the foot is loaded, turn your knee and your body with the hold, never the foot against it; once it is loaded, tap
 - Keep the free leg constantly active as your primary defensive tool for pushing hips, hooking legs, and creating escape angles
 - Create frames on the attacker's hips or torso before attempting grip breaks to address the positional advantage rather than just the grip
 - Recognize the mechanical completion point where further defense risks injury and tap decisively to preserve long-term joint health
@@ -245,9 +245,9 @@ Defending the Estima Lock finish from an established control position is signifi
 
 <p class="section-subtitle">What can you do to defend against Estima Lock from Estima Lock Control?</p>
 
-### 1. Counter-rotate ankle while establishing frames on attacker's hips to create extraction space
+### 1. Establish frames on attacker's hips and turn your knee with the hold to create extraction space
 
-- **When to use**: Immediately when you feel the inverted grip consolidating and dorsiflexion pressure beginning—the earlier this defense begins the more effective it is
+- **When to use**: As the grip closes, before the foot is loaded: one try. Once it is loaded, tap at once
 - **Targets**: [[Positions/Estima Lock Control]]
 - **If successful**: Returns to Estima Lock control position with submission threat neutralized, allowing you to work systematic escape from the entanglement
 - **Risk**: If counter-rotation is too aggressive or explosive, you may create additional torque on your own ankle in an unexpected direction
@@ -261,7 +261,7 @@ Defending the Estima Lock finish from an established control position is signifi
 
 ### 3. Roll toward the trapped leg to relieve the dorsiflexion angle and recover guard position
 
-- **When to use**: When counter-rotation and free leg push have both failed and the lock angle is deepening—this is a later-stage defense with more risk
+- **When to use**: As soon as the lock closes, before the angle does: one try. Once the foot is loaded, tap at once
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Relieves the dorsiflexion pressure on the ankle and can create enough positional change to recover closed guard
 - **Risk**: The rolling motion can increase torque on the ankle if the attacker follows the roll while maintaining their grip, potentially worsening the submission
@@ -283,8 +283,8 @@ Defending the Estima Lock finish from an established control position is signifi
 
 <p class="section-subtitle">How do you escape Estima Lock from Estima Lock Control?</p>
 
-- Counter-rotate ankle and extract leg through frame-assisted hip escape after breaking the fulcrum connection with free leg push
-- Roll toward trapped leg to relieve angle pressure and recover to closed guard position
+- Before the foot is loaded, extract the leg through a frame-assisted hip escape after breaking the fulcrum connection with free leg push
+- Before the foot is loaded, roll toward trapped leg to relieve angle pressure and recover to closed guard position
 
 
 </section>
@@ -297,11 +297,11 @@ Defending the Estima Lock finish from an established control position is signifi
 
 ### → [[Positions/Closed Guard]]
 
-Roll toward the trapped leg while simultaneously pushing the attacker's hips with your free leg to break the grip configuration and recover to closed guard where the leg entanglement is fully dissolved
+Before the foot is loaded, roll toward the trapped leg while simultaneously pushing the attacker's hips with your free leg to break the grip configuration and recover to closed guard where the leg entanglement is fully dissolved
 
 ### → [[Positions/Estima Lock Control]]
 
-Neutralize the finishing mechanics through counter-rotation and free leg frames to return to the base control position where you can work a systematic escape without immediate submission threat
+Before the foot is loaded, neutralize the finishing mechanics with frames and your free leg to return to the base control position where you can work a systematic escape without immediate submission threat
 
 
 
@@ -331,7 +331,7 @@ Neutralize the finishing mechanics through counter-rotation and free leg frames 
 ### 4. Waiting too long to tap when the lock reaches mechanical completion
 
 - **Consequence**: Risk of serious ankle ligament tear, Achilles tendon damage, or foot ligament injury requiring weeks or months of recovery that removes you from training entirely
-- **Correction**: Recognize the closed lock by what you can no longer do, counter-rotate or find an escape angle, not by pain. Tap immediately and decisively. One tap from a training position preserves months of productive training.
+- **Correction**: Recognize the closed lock by the grip and by the first load on the ankle, not by pain. Tap immediately and decisively. One tap from a training position preserves months of productive training.
 
 
 
@@ -350,7 +350,7 @@ Partner establishes Estima Lock control and applies very light finishing pressur
 Partner holds Estima Lock at 40% pressure while defender practices each escape component in isolation: counter-rotating the ankle, pushing hips with the free leg, creating frames, and extracting the trapped leg. Then combine components into the full escape sequence. Partner allows escapes when proper technique is applied.
 
 **Phase 3: Live Defensive Sparring** - Executing escapes against full resistance
-Begin from established Estima Lock control position. Attacker works to finish at full intensity while defender applies trained escape sequences. Three-minute rounds with reset after each finish or escape. Track escape rate and identify which defensive component breaks down most frequently under pressure for targeted improvement.
+Begin from established Estima Lock control position. Attacker fights for the grip at full intensity but turns every lock slowly and stops at the first resistance, while defender applies trained escape sequences and taps once the foot is loaded. Three-minute rounds with reset after each finish or escape. Track escape rate and identify which defensive component breaks down most frequently under pressure for targeted improvement.
 
 **Phase 4: Transition Integration** - Defending within full leg lock exchanges
 Integrate Estima Lock defense into broader leg entanglement sparring. Start from 50-50 or open guard and work through the full positional chain including Estima Lock attempts and defenses. Develop the ability to recognize and defend the lock within the flow of dynamic grappling rather than only from static starting positions.

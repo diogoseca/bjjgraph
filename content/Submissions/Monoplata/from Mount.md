@@ -228,7 +228,7 @@ The Monoplata from Mount is an advanced shoulder lock submission that combines e
 
 - **Applying pressure too quickly or explosively on the shoulder**
   - Consequence: Causes rotator cuff tears or shoulder dislocation before opponent can tap safely
-  - Correction: Always apply pressure gradually over minimum 5-7 seconds in training. Think of slowly tightening a vice, not yanking a lever. Watch your partner's face and hand for tap signals constantly.
+  - Correction: Always apply pressure gradually over minimum 5-7 seconds. Think of slowly tightening a vice, not yanking a lever. Watch your partner's face and hand for tap signals constantly.
 
 - **Losing mount control while transitioning to the leg thread**
   - Consequence: Opponent escapes to guard or reverses position completely
@@ -278,9 +278,9 @@ The Monoplata from Mount is an advanced shoulder lock submission that combines e
 
 - Bridge and roll toward the trapped arm side when the attacker is mid-transition with their leg over your head, using their compromised base to reverse position and recover to closed guard
 
-- Hip escape away from the trapped arm while maintaining grip defense, creating enough distance to extract your arm from the figure-four and recover to half guard or open guard
+- Hip escape away from the trapped arm while maintaining grip defense, creating enough distance to extract your arm from the figure-four and recover to half guard or open guard; once their hips push, tap
 
-- If the attacker commits fully to the monoplata and rolls to their side for finishing pressure, follow the roll and scramble to turtle position, then work to recover guard from turtle
+- If the attacker rolls to their side while the lock is still open, follow the roll and scramble to turtle position, then work to recover guard from turtle
 
 
 </section>
@@ -300,7 +300,7 @@ The Monoplata from Mount is an advanced shoulder lock submission that combines e
 **Reverse Monoplata from Technical Mount**: From technical mount position, you can attack a reverse monoplata on the far arm. This involves threading your leg through from the opposite direction, creating internal rotation pressure on the shoulder. The mechanics are more complex but highly effective against specific defensive frames. (When to use: When opponent turns away to defend traditional mount attacks and extends their far arm to frame)
 
 
-**Monoplata to Crucifix Transition**: If opponent defends the monoplata by rolling toward the trapped arm, follow the roll and transition to crucifix position. Your leg configuration shifts to trap both arms while you take their back. This creates a seamless chain attack that penalizes defensive movement. (When to use: When opponent attempts to roll out of the monoplata pressure, convert their escape attempt into crucifix control)
+**Monoplata to Crucifix Transition**: If opponent defends the monoplata by rolling toward the trapped arm, follow the roll without pushing your hips and transition to crucifix position. Your leg configuration shifts to trap both arms while you take their back. This creates a seamless chain attack that penalizes defensive movement. (When to use: When opponent attempts to roll out of the monoplata pressure, convert their escape attempt into crucifix control)
 
 
 

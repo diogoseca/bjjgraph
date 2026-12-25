@@ -198,7 +198,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
-        "description": "With the elbow pinned and figure-four secure, slowly rotate the opponent's wrist away from their body in an arc toward their feet. Keep the rotation in the plane of the shoulder joint. Apply pressure progressively, giving the opponent time to tap. The finish comes from rotating the forearm past the plane of the back.",
+        "description": "With the elbow pinned and figure-four secure, slowly rotate the opponent's wrist away from their body in an arc toward their feet. Keep the rotation in the plane of the shoulder joint. The finish comes from rotating the forearm toward the plane of the back. Apply pressure slowly, and at firm resistance hold there and wait for the tap.",
         "timing": "3-5 seconds of progressive pressure — never jerk or spike"
       }
     ],
@@ -212,7 +212,7 @@
       {
         "counter": "Opponent straightens their arm to prevent the figure-four lock from closing",
         "effectiveness": "Medium",
-        "your_response": "Transition to an armbar by swinging your leg over their straightened arm, or re-bend the arm by driving their wrist toward their ear using your body weight. A straight arm is an armbar opportunity.",
+        "your_response": "Transition to an armbar by swinging your leg over their straightened arm, or re-bend the arm by driving their wrist toward their hip using your body weight. A straight arm is an armbar opportunity.",
         "targets_outcome": "Knee on Belly/Top"
       },
       {
@@ -285,7 +285,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Knee on Belly primarily attack?",
-        "answer": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation past the anatomical barrier creates torsional stress on these structures. Secondary stress affects the labrum and bicep tendon. The mechanism of injury is forced internal rotation beyond the shoulder's normal range of motion.",
+        "answer": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation loads these structures at the end of their range. Secondary stress affects the labrum and bicep tendon. The mechanism of injury is forced internal rotation beyond the shoulder's normal range of motion.",
         "safety_critical": true,
         "answer_line": "Shoulder capsule and rotator cuff",
         "distractors": {
@@ -315,7 +315,7 @@
       },
       {
         "question": "Your opponent grabs their own belt to anchor their arm against the Kimura — what are your options?",
-        "answer": "Three primary responses exist. First, peel the grip by driving your knee across their forearm, using skeletal pressure to break their fingers' grip on the belt. Second, maintain the figure-four and step off to north-south where the angle change weakens their grip anchor. Third, redirect the attack to an Americana by reversing the rotational direction, which the belt grip does not defend against. The worst response is to fight the grip directly with arm strength.",
+        "answer": "Three primary responses exist. First, peel the grip by driving your knee across their forearm, with the figure-four still, and stop the moment their fingers leave the belt. Second, maintain the figure-four and step off to north-south where the angle change weakens their grip anchor. Third, redirect the attack to an Americana by reversing the rotational direction, which the belt grip does not defend against. The worst response is to fight the grip directly with arm strength.",
         "safety_critical": false,
         "answer_line": "Drive knee across to peel grip",
         "distractors": {
@@ -330,12 +330,12 @@
       },
       {
         "question": "What is the breaking point indicator that tells you the Kimura is about to cause injury?",
-        "answer": "The critical indicator is when the opponent's forearm passes the plane of their back during rotation. Before this point, the shoulder has natural range of motion and the opponent can still resist. Once the forearm crosses the back plane, the rotator cuff is under maximum torsional load and injury becomes imminent. In training, apply pressure progressively and never rotate past this threshold without a tap. Additional indicators include visible grimacing and involuntary body tensing.",
+        "answer": "The critical indicator is when the opponent's forearm passes the plane of their back during rotation. Before this point, the shoulder has natural range of motion and the opponent can still resist. Once the forearm crosses the back plane, the rotator cuff is under maximum torsional load and injury becomes imminent. So do not wait for it: turn slowly, stop at the first firm resistance, hold and wait for the tap. Additional indicators include visible grimacing and involuntary body tensing.",
         "safety_critical": true,
         "answer_line": "Forearm passes plane of back",
         "distractors": {
           "plausible": [
-            "Opponent grimaces visibly",
+            "Your grip on the wrist tires",
             "When they stop resisting"
           ],
           "trap": [
@@ -360,7 +360,7 @@
       },
       {
         "question": "Your opponent straightens their arm as you attempt to secure the figure-four — how do you adapt?",
-        "answer": "A straightened arm is an armbar opportunity, not a failed kimura. Immediately transition by swinging your far leg over their extended arm and sitting back for an armbar finish. If the armbar angle is not available, use your body weight to re-bend their arm by driving their wrist toward their ear while threading the figure-four. The opponent's defense to one submission should open another — straightening against the kimura exposes the armbar.",
+        "answer": "A straightened arm is an armbar opportunity, not a failed kimura. Immediately transition by swinging your far leg over their extended arm and sitting back for an armbar finish. If the armbar angle is not available, use your body weight to re-bend their arm by driving their wrist toward their hip while threading the figure-four. The opponent's defense to one submission should open another — straightening against the kimura exposes the armbar.",
         "safety_critical": false,
         "answer_line": "Swing far leg over into armbar",
         "distractors": {
@@ -381,7 +381,7 @@
         "distractors": {
           "plausible": [
             "Pop the grip and let it recoil",
-            "Let go and slide out quickly"
+            "Ask if it hurts, then ease the turn"
           ],
           "trap": [
             "Finish the rotation to be sure"
@@ -406,7 +406,7 @@
       },
       {
         "question": "When should you step off to north-south instead of finishing the Kimura in place from KOB?",
-        "answer": "Step off to north-south when the opponent has strong bridging ability, when they are actively turning into you and threatening guard recovery, or when they have created enough space that your knee is no longer effectively pinning them. North-south eliminates bridging leverage because you are perpendicular to their body. Finish in place when the opponent is flat, immobilized, and their elbow is solidly pinned — the in-place finish is faster and maintains KOB points.",
+        "answer": "Step off to north-south when the opponent has strong bridging ability, when they are actively turning into you and threatening guard recovery, or when they have created enough space that your knee is no longer effectively pinning them. North-south eliminates bridging leverage because your body lies in line with theirs, past their head. Finish in place when the opponent is flat, immobilized, and their elbow is solidly pinned — the in-place finish is faster and maintains KOB points.",
         "safety_critical": false,
         "answer_line": "Step off if they bridge hard",
         "distractors": {
@@ -492,7 +492,7 @@
       },
       {
         "action": "Bridge toward attacker and turn to knees",
-        "when_to_use": "When the figure-four is partially secured but elbow is not yet pinned — bridge explosively toward the attacker",
+        "when_to_use": "When the figure-four is partially secured and your elbow is not yet pinned — one bridge toward the attacker. Once your arm turns, tap",
         "targets_outcome": "Knee on Belly/Top",
         "if_successful": "Creates enough angle to extract the arm from the figure-four or forces the attacker off balance for guard recovery",
         "risk": "If the attacker maintains grip through the bridge, you may end in a worse position with the kimura still locked"
@@ -515,7 +515,7 @@
     "escape_paths": [
       "Bridge toward the attacker and extract arm from the figure-four before the elbow pin is established, then immediately frame and shrimp to recover guard",
       "Use the attacker's weight commitment to the kimura grip as an opportunity to shrimp away and recover half guard or closed guard",
-      "Roll toward the attacker in the direction of the kimura rotation to relieve shoulder pressure and scramble to turtle position"
+      "Before your arm turns, roll once toward the attacker in the direction of the kimura rotation to relieve shoulder pressure and scramble to turtle position"
     ],
     "favorable_outcomes": [
       {
@@ -536,7 +536,7 @@
       {
         "error": "Focusing on grip fighting after the figure-four is locked instead of addressing body position",
         "consequence": "The attacker has mechanical advantage in the grip exchange and will eventually secure the elbow pin while you waste energy",
-        "correction": "Once caught, immediately bridge toward the attacker to create slack and work to extract the entire arm rather than fighting grip-versus-grip"
+        "correction": "Once caught, immediately bridge toward the attacker to create slack and work to extract the entire arm rather than fighting grip-versus-grip. That is one try; if your arm turns already, tap"
       },
       {
         "error": "Pulling the captured arm away from the attacker instead of toward them",
@@ -568,7 +568,7 @@
       },
       {
         "question": "When should you tap to the Kimura from Knee on Belly?",
-        "answer": "Tap immediately when you feel rotational pressure on your shoulder that you cannot reverse through technique. Do not wait for pain — once your forearm passes the plane of your back, injury is imminent. In training, tap early and often to protect your shoulder. Use verbal taps, hand taps on the attacker or mat, or foot taps. There is no shame in tapping early — shoulders do not recover quickly from rotator cuff injuries.",
+        "answer": "Tap immediately when you feel rotational pressure on your shoulder and one quick try has not stopped it. Do not wait for pain — once your forearm passes the plane of your back, injury is imminent. In training, tap early and often to protect your shoulder. Use verbal taps, hand taps on the attacker or mat, or foot taps. There is no shame in tapping early — shoulders do not recover quickly from rotator cuff injuries.",
         "safety_critical": true,
         "answer_line": "Immediately, don't wait for pain",
         "distractors": {
@@ -622,7 +622,7 @@
       {
         "phase": "Phase 2: Grip Escape Mechanics",
         "focus": "Extracting arm from figure-four grip",
-        "description": "Partner secures the figure-four at 30% control. Practice bridging toward the attacker, creating slack, and extracting the arm. Increase resistance progressively. Focus on the counterintuitive direction of movement — toward the attacker, not away."
+        "description": "Partner secures the figure-four at 30% control. Practice bridging toward the attacker, creating slack, and extracting the arm. Increase resistance progressively. Focus on the counterintuitive direction of movement — toward the attacker, not away. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn."
       },
       {
         "phase": "Phase 3: Integrated Defense and Escape",
@@ -632,7 +632,7 @@
       {
         "phase": "Phase 4: Live Situational Sparring",
         "focus": "Full resistance defense from KOB bottom",
-        "description": "Start from KOB bottom with partner attacking kimura at full competition pace. Develop automatic defensive reactions and escape timing under pressure. Focus on survival composure and technical execution under respiratory distress."
+        "description": "Start from KOB bottom with partner attacking kimura at full competition pace. Develop automatic defensive reactions and escape timing under pressure. Focus on composure and clean technique. Tap as soon as you cannot stop the turn, or when you cannot breathe freely under the knee."
       }
     ],
     "clips": [

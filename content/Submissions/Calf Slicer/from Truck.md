@@ -196,7 +196,7 @@ Emerging from the 10th Planet system's leg-attack arsenal, the Calf Slicer from 
 
 - **Jerking or spiking the heel pull instead of progressive application**
   - Consequence: Can cause immediate muscle rupture before opponent can tap; creates training injuries and breaks trust with partners
-  - Correction: Apply pressure gradually over minimum 5-7 seconds. Think 'pressure cooker' not 'explosion' - slow, steady increase in compression. Monitor your training partner's face and breathing for distress signals.
+  - Correction: Apply pressure gradually over minimum 5-7 seconds. Think 'pressure cooker' not 'explosion' - slow, steady increase in compression until the first firm resistance. Hold there and wait for the tap; a sound of distress is a tap.
 
 - **Losing upper body control while focusing on the leg attack**
   - Consequence: Opponent escapes the truck position by rolling toward you, eliminating the submission and often reversing position
@@ -244,9 +244,9 @@ Emerging from the 10th Planet system's leg-attack arsenal, the Calf Slicer from 
 ### Escape Paths
 
 
-- Straighten the trapped leg forcefully while simultaneously protecting your neck and far arm from the Twister transition, then work to clear the boot pressure and recover to half guard or turtle
+- Before the shin wedge is locked in, straighten the trapped leg forcefully while simultaneously protecting your neck and far arm from the Twister transition, then work to clear the boot pressure and recover to half guard or turtle
 
-- Roll toward the attacker with committed momentum to break the hip twist, accepting the scramble and using the rotation to either recover guard or reach turtle position before they can re-establish the truck
+- Before the shin wedge is locked in, roll toward the attacker with committed momentum to break the hip twist, accepting the scramble and using the rotation to either recover guard or reach turtle position before they can re-establish the truck
 
 - Clear the boot (attacker's foot on your hip) using your free hand, then use the resulting space to rotate your hips back to neutral alignment and extract your leg from the entanglement to recover half guard
 
@@ -259,7 +259,7 @@ Emerging from the 10th Planet system's leg-attack arsenal, the Calf Slicer from 
 ## Variations
 
 
-**Double Calf Slicer from Truck**: Advanced variation where you trap both of opponent's legs in a figure-four configuration and apply calf compression to both legs simultaneously. Your bottom leg's shin goes behind both calves while you pull both heels toward their hamstrings. Extremely high compression and very difficult to defend, but requires exceptional flexibility and control. (When to use: Against extremely flexible opponents who can defend single calf slicers by straightening one leg. Also effective in no-gi when opponent is slippery and standard truck control is difficult to maintain.)
+**Double Calf Slicer from Truck**: Advanced variation where you trap both of opponent's legs in a figure-four configuration and apply calf compression to both legs simultaneously. Your bottom leg's shin goes behind both calves while you pull both heels toward their hamstrings. With both legs caught they cannot kick free and the compression is extremely high, so press even more slowly, stop at the first firm resistance, and hold there for the tap. It requires exceptional flexibility and control. (When to use: Against extremely flexible opponents who can defend single calf slicers by straightening one leg. Also effective in no-gi when opponent is slippery and standard truck control is difficult to maintain.)
 
 
 **Calf Slicer to Twister Chain**: Combination attack where you threaten the calf slicer to force a defensive reaction, then capitalize on their leg straightening by immediately transitioning to Twister control. As they straighten the leg to defend the slicer, rotate your hips higher on their back, establish Twister position with their head controlled, and attack the spinal crank. (When to use: Against opponents who are familiar with calf slicer defense and reliably straighten their leg. Use the slicer as a setup rather than a finish, creating the Twister opportunity through their defensive movement.)

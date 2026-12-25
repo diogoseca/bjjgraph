@@ -51,13 +51,13 @@ description: "The North-South Choke from Kesa Gatame turns your headlock arm int
     {
       "@type": "HowToStep",
       "name": "Sprawl and Drive Shoulder Pressure to Finish",
-      "text": "Drive your hips toward the mat and forward into the opponent while squeezing your elbows together. Your shoulder drops heavy into the side of their neck while the encircling arm tightens the opposite side. The choke tightens as you sprawl and walk your hips slightly toward their far shoulder. Maintain steady progressive pressure until they tap.",
+      "text": "Drive your hips toward the mat and forward into the opponent while squeezing your elbows together. Your shoulder comes down slowly onto the side of their neck while the encircling arm tightens the opposite side. The choke tightens as you sprawl and walk your hips slightly toward their far shoulder. Once both sides of the neck are closed, hold without adding and wait; let go at once at the tap, or if they go limp.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Fine-Tune Angle if Choke Is Not Finishing",
-      "text": "If the opponent is surviving the initial pressure, micro-adjust your angle by walking your hips slightly toward their choking-arm side. This changes the compression vector on the carotid arteries. You can also try pulling your choking elbow tighter toward your own hip to increase arm compression while maintaining sprawl pressure with your hips and chest.",
+      "text": "If they are still fighting, the choke is not closed yet: micro-adjust your angle by walking your hips slightly toward their choking-arm side. This changes the compression vector on the carotid arteries. You can also try pulling your choking elbow tighter toward your own hip to increase arm compression while maintaining sprawl pressure with your hips and chest. If they go limp or quiet, let go at once.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "The North-South Choke from Kesa Gatame turns your headlock arm int
       "name": "What is the correct way to generate finishing pressure - arm squeezing or sprawling?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Finishing pressure must come primarily from sprawling your hips toward the mat and walking them forward, driving your shoulder weight into the opponent's neck. The arms maintain grip position but do not generate the primary compression force. Arm squeezing alone fatigues within 10-15 seconds and produces inconsistent pressure, while sprawl-based pressure uses your entire bodyweight and can be sustained for minutes. The shoulders squeeze together as a consequence of the sprawl, not from active arm contraction."
+        "text": "Finishing pressure must come primarily from sprawling your hips toward the mat and walking them forward, which brings your shoulder slowly against the side of the opponent's neck. The arms maintain grip position but do not generate the primary compression force. Arm squeezing alone fatigues within 10-15 seconds and produces inconsistent pressure, while sprawl-based pressure uses your bodyweight and does not tire you. Once both sides of the neck are closed, hold it there for the tap; if none comes in a few seconds, let go and set it again. The shoulders squeeze together as a consequence of the sprawl, not from active arm contraction."
       }
     },
     {
@@ -296,8 +296,8 @@ Attacking the North-South Choke from Kesa Gatame requires mastering a smooth rot
 3. **Neutralize the Near Arm**: Pin the opponent's trapped near arm against their body using your elbow pressure or by clamping it between your arm and torso. This arm is the primary tool they will use to frame against your shoulder during rotation. If it is free, they can post and prevent the transition entirely. (Timing: 2-3 seconds to confirm arm is controlled)
 4. **Initiate Rotation Toward Opponent's Head**: Begin pivoting your body toward the opponent's head by stepping your far leg over and walking your hips in an arc. Maintain chest-to-face contact throughout the rotation. Your choking arm stays locked in position as your body rotates around it. Do not lift your chest off their face at any point during the pivot. (Timing: 3-5 seconds for smooth controlled rotation)
 5. **Arrive in North-South and Secure Finishing Grip**: Complete the rotation so your chest is directly on the opponent's face and your hips are sprawled behind you. Connect your hands using a gable grip or grab your own bicep with the free hand. Your choking arm should now be wrapped fully around their neck with your shoulder driving into one carotid and your forearm compressing the other. (Timing: 2-3 seconds to settle and lock grip)
-6. **Sprawl and Drive Shoulder Pressure to Finish**: Drive your hips toward the mat and forward into the opponent while squeezing your elbows together. Your shoulder drops heavy into the side of their neck while the encircling arm tightens the opposite side. The choke tightens as you sprawl and walk your hips slightly toward their far shoulder. Maintain steady progressive pressure until they tap. (Timing: 3-8 seconds of progressive pressure application)
-7. **Fine-Tune Angle if Choke Is Not Finishing**: If the opponent is surviving the initial pressure, micro-adjust your angle by walking your hips slightly toward their choking-arm side. This changes the compression vector on the carotid arteries. You can also try pulling your choking elbow tighter toward your own hip to increase arm compression while maintaining sprawl pressure with your hips and chest. (Timing: 5-10 seconds of patient angle adjustment)
+6. **Sprawl and Drive Shoulder Pressure to Finish**: Drive your hips toward the mat and forward into the opponent while squeezing your elbows together. Your shoulder comes down slowly onto the side of their neck while the encircling arm tightens the opposite side. The choke tightens as you sprawl and walk your hips slightly toward their far shoulder. Once both sides of the neck are closed, hold without adding and wait; let go at once at the tap, or if they go limp. (Timing: 3-8 seconds of progressive pressure application)
+7. **Fine-Tune Angle if Choke Is Not Finishing**: If they are still fighting, the choke is not closed yet: micro-adjust your angle by walking your hips slightly toward their choking-arm side. This changes the compression vector on the carotid arteries. You can also try pulling your choking elbow tighter toward your own hip to increase arm compression while maintaining sprawl pressure with your hips and chest. If they go limp or quiet, let go at once. (Timing: 5-10 seconds of patient angle adjustment)
 
 
 </section>
@@ -348,7 +348,7 @@ Attacking the North-South Choke from Kesa Gatame requires mastering a smooth rot
 ### 3. Squeezing primarily with arm strength rather than using sprawl pressure to finish
 
 - **Consequence**: Arms fatigue rapidly within 10-15 seconds, the choke loosens as you tire, and the opponent survives long enough to mount an escape
-- **Correction**: Generate choking force through your hips and shoulders by sprawling hard and walking your hips forward. Your arms maintain the grip position while your body weight and sprawl do the actual compressing. This is sustainable for minutes rather than seconds.
+- **Correction**: Generate choking force through your hips and shoulders by sprawling and walking your hips forward slowly. Your arms maintain the grip position while your body weight and sprawl do the actual compressing. This does not tire your arms.
 
 ### 4. Failing to control the opponent's near arm before initiating rotation
 
@@ -363,7 +363,7 @@ Attacking the North-South Choke from Kesa Gatame requires mastering a smooth rot
 ### 6. Arriving in North-South with hips too high off the mat
 
 - **Consequence**: Insufficient downward pressure on the neck means the choke lacks compression force, and the opponent can slide out from under you or turn to escape
-- **Correction**: As you complete the rotation, immediately sprawl your hips flat toward the mat. Your belt line should be close to the ground. Walk your toes forward to drive additional downward pressure through your shoulder into their neck.
+- **Correction**: As you complete the rotation, lower your hips slowly toward the mat. Your belt line should be close to the ground. That is enough pressure: do not drive more weight onto the neck.
 
 
 

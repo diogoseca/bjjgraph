@@ -105,9 +105,9 @@ description: "With your own leg caught, the Toe Hold from Outside Ashi attacks f
 
 Few counter-attacks reframe a defensive leg-entanglement exchange as sharply as the toe hold from the top of Outside Ashi-Garami. The attacker—whose own leg is trapped in the opponent's entanglement—reaches for the bottom player's exposed foot and secures a figure-four grip, creating powerful rotational force through the ankle, foot, and knee structures. This technique serves as a critical counter-attacking weapon that punishes opponents for maintaining loose leg configurations or becoming overly focused on their own offensive attacks.
 
-The toe hold functions by isolating the opponent's foot and twisting it inward using a kimura-style figure-four grip locked around the ankle. The rotational force attacks multiple structures simultaneously: the lateral ankle ligaments, the metatarsal joints of the foot, and transmits torque through the tibial-fibular connection to the knee. This multi-joint vulnerability makes the toe hold particularly dangerous and demands careful, progressive application during training. Unlike heel hooks which primarily attack the knee through rotational force on the heel, the toe hold distributes stress across the entire foot-ankle-knee kinetic chain.
+The toe hold functions by isolating the opponent's foot and twisting it inward using a kimura-style figure-four grip locked around the ankle. The rotational force attacks multiple structures simultaneously: the lateral ankle ligaments, the metatarsal joints of the foot, and transmits torque through the tibial-fibular connection to the knee. This multi-joint vulnerability makes the toe hold particularly dangerous and demands careful, progressive application. Unlike heel hooks which primarily attack the knee through rotational force on the heel, the toe hold distributes stress across the entire foot-ankle-knee kinetic chain.
 
-Strategically, the toe hold from Outside Ashi creates a powerful dilemma for the bottom player. They must choose between maintaining their offensive leg entanglement and defending their foot from the rotational attack. When the bottom player commits both hands to a heel hook attempt on the top player's trapped leg, their own feet become unprotected. This counter-attacking dynamic makes the toe hold an essential technique for anyone regularly defending leg entanglements, transforming a defensive position into an immediate submission threat that forces the opponent to reconsider their offensive commitment.
+Strategically, the toe hold from Outside Ashi creates a powerful dilemma for the bottom player. They must choose between maintaining their offensive leg entanglement and defending their foot from the rotational attack. While the bottom player's hands are still working for position, their own feet are unprotected; once they hold the top player's heel, the trapped leg comes first. This counter-attacking dynamic makes the toe hold an essential technique for anyone regularly defending leg entanglements, transforming a defensive position into an immediate submission threat that forces the opponent to reconsider their offensive commitment.
 
 **Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] · **From**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
 
@@ -185,7 +185,7 @@ Strategically, the toe hold from Outside Ashi creates a powerful dilemma for the
 
 - Apply pressure slowly and progressively with zero explosive force, as the toe hold can cause structural damage before the opponent feels sufficient pain to recognize the need to tap
 
-- Time the toe hold attempt when the opponent commits both hands to their own offensive attack, creating a window where their feet are unprotected and their attention is directed away from defense
+- Time the toe hold attempt when the opponent is busy with grips and leg position and their feet are unprotected. If they already hold your heel, free your own leg first: never race a heel hook
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -205,9 +205,9 @@ Strategically, the toe hold from Outside Ashi creates a powerful dilemma for the
 
 - **Initiate rotational pressure**: Begin twisting the foot inward toward the opponent's centerline by rotating your figure-four grip an...
 
-- **Drive hips forward**: Extend your hips forward while maintaining the rotational twist to create compound pressure on both ...
+- **Drive hips forward**: Your hips are only for slack that is still left: bring them slightly forward while the foot stays as...
 
-- **Complete finish with progressive torque**: Continue increasing rotational pressure smoothly and steadily until the opponent taps. Monitor their...
+- **Complete finish with progressive torque**: Rotate slowly until the slack is gone, then hold there and wait for the tap. Monitor their verbal an...
 
 
 ### Common Mistakes
@@ -241,11 +241,11 @@ Strategically, the toe hold from Outside Ashi creates a powerful dilemma for the
 
 - Maintain active foot movement and positioning within the entanglement to prevent the opponent from securing a static grip on your toes and metatarsal heads
 
-- Rotate your hips in the direction of the toe hold twist to immediately relieve rotational pressure on your ankle and knee structures
+- Rotate your hips in the direction of the toe hold as the figure-four closes: one try, before the foot turns. Once it turns, tap at once
 
 - Strip the figure-four grip systematically by attacking the cupping hand first, as removing this grip breaks the rigid mechanical frame that generates rotational force
 
-- Never sacrifice your leg entanglement position unless the toe hold is fully locked with rotation initiated—maintaining offensive pressure often forces the opponent to abandon the toe hold attempt
+- Keep your leg entanglement while their grip is still open. Once the figure-four is locked, your foot comes first: do not race them with your own attack, and tap when the foot turns
 
 - Use the opponent's commitment to the toe hold as an advancement opportunity, since their hands leaving defensive position creates openings to deepen your leg entanglement
 
@@ -271,7 +271,7 @@ Strategically, the toe hold from Outside Ashi creates a powerful dilemma for the
 
 - Strip the figure-four grip through aggressive two-on-one hand fighting targeting the cupping hand first, retract your foot behind the opponent's body out of reach, and re-establish your leg entanglement hooks for continued offensive control
 
-- Roll with the rotational direction of the toe hold twist to collapse the pressure angle, extract your foot during the momentum shift when rotational tension is relieved, and re-engage from a neutral or improved leg entanglement position
+- Before the foot turns, roll with the rotational direction of the toe hold twist to collapse the pressure angle, extract your foot during the momentum shift when rotational tension is relieved, and re-engage from a neutral or improved leg entanglement position
 
 - Advance your entanglement to Inside Ashi-Garami or Saddle while the opponent's hands are committed to the toe hold, forcing them to abandon the submission attempt to address the worsening positional disadvantage
 
@@ -290,7 +290,7 @@ Strategically, the toe hold from Outside Ashi creates a powerful dilemma for the
 **Quick-Grip Toe Hold**: A faster entry variation where you grab the opponent's foot with both hands in a gable grip before transitioning to the figure-four. The gable grip secures the foot rapidly while you thread the figure-four, reducing the window for defensive reaction. (When to use: When opponent's foot is briefly exposed during a transition or scramble and you need to secure control before they retract.)
 
 
-**Hip-Roll Toe Hold**: Instead of finishing from a static position, roll your hips toward the trapped foot while maintaining the figure-four grip. The rolling motion generates additional rotational momentum and changes the angle of force application, making the toe hold harder to defend through standard hip rotation. (When to use: When opponent successfully rotates their hips to relieve pressure from the standard toe hold, the hip-roll changes the attack angle and catches them mid-rotation.)
+**Hip-Roll Toe Hold**: Instead of finishing from a static position, roll your hips toward the trapped foot while maintaining the figure-four grip. The roll changes the angle, which makes the toe hold harder to defend through standard hip rotation. Do not turn the foot while you roll; go on slowly once you have settled. (When to use: When opponent successfully rotates their hips to relieve pressure from the standard toe hold, the hip-roll changes the attack angle. Hold the foot still until both of you have stopped moving.)
 
 
 

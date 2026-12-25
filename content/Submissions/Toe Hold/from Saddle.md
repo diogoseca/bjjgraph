@@ -203,9 +203,9 @@ Technically, the saddle amplifies the toe hold's effectiveness compared to other
 
 - **Set the Rotational Angle**: Adjust your upper body angle so the direction of rotation targets the opponent's ankle ligaments at ...
 
-- **Apply Controlled Rotational Pressure**: Use your entire upper body to apply gradual twisting pressure on the foot. Drive the rotation with y...
+- **Apply Controlled Rotational Pressure**: Use your entire upper body to twist the foot gradually, only until the slack is gone from the ankle....
 
-- **Complete the Finish**: Continue controlled rotational pressure while adding slight hip extension to increase mechanical adv...
+- **Complete the Finish**: When the slack is gone, add nothing, neither rotation nor hip extension: hold there, watch the oppon...
 
 
 ### Common Mistakes
@@ -217,7 +217,7 @@ Technically, the saddle amplifies the toe hold's effectiveness compared to other
 
 - **Applying rotational pressure explosively rather than gradually**
   - Consequence: Can cause serious ankle ligament damage before the opponent has time to recognize danger and tap, creating a dangerous training environment
-  - Correction: Build pressure over 5-7 seconds minimum from initial grip to any meaningful force, allowing your training partner to assess the threat and signal if needed
+  - Correction: Build pressure over 5-7 seconds minimum, stop at the first resistance and wait there for the tap
 
 - **Releasing hip pressure on the trapped leg to focus on establishing the foot grip**
   - Consequence: Opponent straightens their leg or begins extracting from the saddle entanglement, nullifying the toe hold entirely and losing the dominant position
@@ -269,7 +269,7 @@ Technically, the saddle amplifies the toe hold's effectiveness compared to other
 
 - Frame on opponent's hips during the grip transition to create space for leg extraction, recovering to closed guard or open guard
 
-- Roll in the direction of rotational pressure to temporarily relieve ankle stress, then pummel legs to escape the saddle entanglement
+- Before the foot turns, roll in the direction of rotational pressure to relieve ankle stress, then pummel legs to escape the saddle entanglement
 
 
 </section>

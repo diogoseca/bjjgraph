@@ -224,14 +224,14 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
-        "description": "With everything secured, begin applying the submission by rotating their forearm toward their lower back and feet, driving their wrist behind their back (internal shoulder rotation). The rotation should come from your entire upper body structure, not just your arms. Keep the opponent's elbow tight to your body as you rotate. Apply pressure SLOWLY and progressively over 3-5 seconds minimum in training. Watch for the tap and be prepared to release immediately. The pressure should feel like a continuous, controlled rotation rather than a sudden jerk. Maintain chest-to-shoulder contact throughout to prevent escape.",
+        "description": "With everything secured, begin applying the submission by rotating their forearm toward their lower back and feet, driving their wrist behind their back (internal shoulder rotation). The rotation should come from your entire upper body structure, not just your arms. Keep the opponent's elbow tight to your body as you rotate. Apply pressure SLOWLY and progressively over 3-5 seconds minimum. At firm resistance, hold there and wait for the tap, ready to release immediately. The pressure should feel like a continuous, controlled rotation rather than a sudden jerk. Maintain chest-to-shoulder contact throughout to prevent escape.",
         "timing": "Slow, progressive application over 3-5 seconds minimum"
       },
       {
         "step_number": 7,
         "action": "Maintain control through finish or transition",
-        "description": "If the opponent taps, immediately stop rotational pressure while maintaining positional control, then release as per safety protocol. If they defend by rolling with the pressure, be prepared to follow them into the roll while maintaining the figure-four grip, potentially transitioning to mount or side control. If they attempt to sit back, use the Kimura grip to take their back or transition to a more dominant position. The Kimura from turtle is as much a control position as a submission, offering multiple attacking and transitional opportunities.",
-        "timing": "Maintain until tap or transition opportunity"
+        "description": "If the opponent taps, immediately stop rotational pressure while maintaining positional control, then release as per safety protocol. If they defend by rolling with the pressure, be prepared to follow them into the roll with the figure-four grip closed but without turning the arm, potentially transitioning to mount or side control. If they attempt to sit back, use the Kimura grip to take their back or transition to a more dominant position. The Kimura from turtle is as much a control position as a submission, offering multiple attacking and transitional opportunities.",
+        "timing": "Hold until the tap or a transition"
       }
     ],
     "common_counters": [
@@ -244,7 +244,7 @@
       {
         "counter": "Rolling forward or to the side with the Kimura direction",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll while maintaining the figure-four grip and keeping your chest connected to their shoulder. As they roll, use the momentum to establish mount or side control position. The Kimura grip remains intact and can be used to control them in the new position. Some practitioners intentionally use the Kimura to initiate this roll, accepting the positional advancement even if the submission doesn't finish.",
+        "your_response": "Follow the roll with the figure-four grip closed but without turning the arm, keeping your chest connected to their shoulder. As they roll, use the momentum to establish mount or side control position. The Kimura grip remains intact and can be used to control them in the new position. Some practitioners intentionally use the Kimura to initiate this roll, accepting the positional advancement even if the submission doesn't finish.",
         "targets_outcome": "Half Guard/Bottom"
       },
       {
@@ -256,7 +256,7 @@
       {
         "counter": "Grabbing their own gi or belt with the trapped hand",
         "effectiveness": "High",
-        "your_response": "If they secure a defensive grip on their gi or belt, breaking this grip becomes the immediate priority. Use your free hand to strip the grip, or adjust your angle to make maintaining the grip painful or impossible. You can also use increased hip pressure and body weight to force them to release the grip to post and defend their base. In some cases, transitioning to a different attack while maintaining top control may be more efficient.",
+        "your_response": "If they secure a defensive grip on their gi or belt, breaking this grip becomes the immediate priority. Use your free hand to strip the grip, or adjust your angle so that the grip is hard to hold, with the figure-four still; stop the moment it opens. You can also use increased hip pressure and body weight to force them to release the grip to post and defend their base. In some cases, transitioning to a different attack while maintaining top control may be more efficient.",
         "targets_outcome": "Turtle/Top"
       },
       {
@@ -270,7 +270,7 @@
       {
         "error": "Applying explosive rotational pressure or jerking the arm suddenly",
         "consequence": "Severe injury risk including rotator cuff tears, shoulder dislocation, and potential permanent damage to the shoulder joint",
-        "correction": "Always apply rotational pressure slowly and progressively over minimum 3-5 seconds in training. The submission should feel like a continuous, controlled pressure increase. Focus on structural control and positioning rather than speed of application. Remember that in training, your partner's safety is paramount."
+        "correction": "Always apply rotational pressure slowly and progressively over minimum 3-5 seconds. The submission should feel like a continuous, controlled pressure increase. Focus on structural control and positioning rather than speed of application. Your partner's safety is paramount."
       },
       {
         "error": "Failing to control opponent's posture and base before attempting submission",
@@ -295,7 +295,7 @@
       {
         "error": "Continuing to apply pressure after partner begins to tap or shows distress",
         "consequence": "Serious injury to training partner, violation of training safety protocols, potential permanent damage to shoulder complex",
-        "correction": "Develop heightened awareness for tap signals (verbal, hand, foot, or any distress signal). Release immediately upon any indication of submission. In training, err on the side of caution - if there's any question about whether partner is tapping, stop and ask. Safety must always be the top priority in submission training."
+        "correction": "Develop heightened awareness for tap signals (verbal, hand, foot, or any distress signal). Release immediately upon any indication of submission. Err on the side of caution - if there's any question about whether partner is tapping, stop and ask. Safety must always be the top priority in submission training."
       },
       {
         "error": "Gripping with fingers interlaced rather than proper wrist-to-wrist figure-four",
@@ -338,7 +338,7 @@
     "flashcards": [
       {
         "question": "How slowly should you apply Kimura rotation from turtle in training, and why does that matter?",
-        "answer": "You must apply rotational pressure slowly and progressively over a minimum of 3-5 seconds in training. This is critical because the shoulder joint is extremely vulnerable to injury, and explosive or rapid application can cause rotator cuff tears, shoulder dislocation, or labrum damage before your partner can safely tap. The slow application allows your partner time to recognize the danger, make the decision to tap, and signal submission before injury occurs. In training, the goal is technical development and safety, not speed of submission.",
+        "answer": "You must apply rotational pressure slowly and progressively over a minimum of 3-5 seconds. This is critical because the shoulder joint is extremely vulnerable to injury, and explosive or rapid application can cause rotator cuff tears, shoulder dislocation, or labrum damage before your partner can safely tap. The slow application allows your partner time to recognize the danger, make the decision to tap, and signal submission before injury occurs. The goal is technical development and safety, not speed of submission.",
         "safety_critical": true,
         "answer_line": "3-5 seconds, slow and steady",
         "distractors": {
@@ -358,8 +358,8 @@
         "answer_line": "Stop pressure, ease off slowly",
         "distractors": {
           "plausible": [
-            "Let go and step away at once",
-            "Release grip fast, no easing"
+            "Turn them over first, then let go",
+            "Wait for a second tap, then ease off"
           ],
           "trap": [
             "Keep light pressure after tap"
@@ -413,7 +413,7 @@
       },
       {
         "question": "They grip their own gi or belt against your Kimura from turtle. How should you respond?",
-        "answer": "If the opponent secures a defensive grip on their gi or belt, you should recognize this as an effective defense and respond appropriately rather than forcing through with excessive pressure. Options include: (1) Use your free hand to methodically strip their defensive grip; (2) Adjust your angle or increase hip pressure to make maintaining the grip painful or untenable; (3) Use body weight and positional pressure to force them to release the grip to defend their base; (4) Transition to a different attack (such as taking the back or establishing crucifix control) while maintaining your dominant position. Never use explosive or excessive force to overcome the defensive grip, as this significantly increases injury risk and violates training safety protocols.",
+        "answer": "If the opponent secures a defensive grip on their gi or belt, you should recognize this as an effective defense and respond appropriately rather than forcing through with excessive pressure. Options include: (1) Use your free hand to methodically strip their defensive grip; (2) Adjust your angle or increase hip pressure so that the grip is hard to hold, with the figure-four still, and stop the moment it opens; (3) Use body weight and positional pressure to force them to release the grip to defend their base; (4) Transition to a different attack (such as taking the back or establishing crucifix control) while maintaining your dominant position. Never use explosive or excessive force to overcome the defensive grip, as this significantly increases injury risk and violates training safety protocols.",
         "safety_critical": true,
         "answer_line": "Strip grip, add pressure not force",
         "distractors": {
@@ -428,7 +428,7 @@
       },
       {
         "question": "What is the strategic advantage of the rolling Kimura from turtle over finishing on top?",
-        "answer": "The rolling Kimura variation offers strategic advantages when the opponent maintains strong defensive posture and won't submit from the top turtle position. By initiating the forward roll with the Kimura grip secured, you accomplish multiple objectives: (1) You sweep the opponent and establish dominant top position (typically mount or side control) while maintaining the submission grip; (2) The rolling motion often overcomes their base and defensive structure that was effective in turtle; (3) You gain positional points in competition while maintaining the submission threat; (4) The dynamic movement can surprise opponents who are focused solely on defending the static Kimura. This variation exemplifies the concept of using submissions as vehicles for positional advancement, not just as finishing techniques.",
+        "answer": "The rolling Kimura variation offers strategic advantages when the opponent maintains strong defensive posture and won't submit from the top turtle position. By initiating the forward roll with the Kimura grip secured but not turning, you accomplish multiple objectives: (1) You sweep the opponent and establish dominant top position (typically mount or side control) while maintaining the submission grip; (2) The rolling motion often overcomes their base and defensive structure that was effective in turtle; (3) You gain positional points in competition while maintaining the submission threat; (4) The dynamic movement can surprise opponents who are focused solely on defending the static Kimura. This variation exemplifies the concept of using submissions as vehicles for positional advancement, not just as finishing techniques.",
         "safety_critical": false,
         "answer_line": "Roll to sweep into dominant top",
         "distractors": {
@@ -437,13 +437,13 @@
             "Roll only if grip is broken"
           ],
           "trap": [
-            "Release grip mid-roll for safety"
+            "Turn the arm further as you roll"
           ]
         }
       },
       {
         "question": "They roll with your Kimura pressure from turtle instead of tapping. How do you keep control?",
-        "answer": "When an opponent rolls with the Kimura pressure, you must follow the roll while maintaining three critical elements: (1) Keep the figure-four grip locked with your chest connected to their shoulder throughout the roll; (2) Use your body to guide where the roll ends, aiming to land in mount or side control; (3) As you land in the new position, immediately re-establish your base before resuming submission pressure. The key is treating the roll as a positional transition opportunity. Once stabilized in mount or side control with grip intact, you can reapply rotational pressure from an even more dominant position. Never fight the roll by staying static - use it to your advantage.",
+        "answer": "When an opponent rolls with the Kimura pressure, you must follow the roll while maintaining three critical elements: (1) Keep the figure-four grip closed, without turning the arm, and your chest connected to their shoulder throughout the roll; (2) Use your body to guide where the roll ends, aiming to land in mount or side control; (3) As you land in the new position, immediately re-establish your base before resuming submission pressure. The key is treating the roll as a positional transition opportunity. Once stabilized in mount or side control with grip intact, you can go on slowly from an even more dominant position. Never fight the roll by staying static - use it to your advantage.",
         "safety_critical": false,
         "answer_line": "Follow roll, keep grip and chest",
         "distractors": {
@@ -458,7 +458,7 @@
       },
       {
         "question": "Attacking the Kimura from turtle, what indicates the point of no escape for your opponent?",
-        "answer": "The point of no escape occurs when several control elements align simultaneously: (1) Their elbow is pinned tight to your body with no space to extract; (2) Your chest is sealed against their shoulder blade eliminating rotational escape; (3) Their base is broken so they cannot generate power to resist; (4) The forearm rotation has begun driving their wrist toward their lower back behind them. At this point, further rotation will exceed the shoulder's structural tolerance. The opponent feels this as deep pressure in the shoulder joint and often increased discomfort in the biceps tendon. Recognizing this moment is crucial - you must apply final pressure slowly and be hyper-vigilant for the tap, as injury occurs rapidly beyond this threshold.",
+        "answer": "The point of no escape occurs when several control elements align simultaneously: (1) Their elbow is pinned tight to your body with no space to extract; (2) Your chest is sealed against their shoulder blade eliminating rotational escape; (3) Their base is broken so they cannot generate power to resist; (4) The forearm rotation has begun driving their wrist toward their lower back behind them. At this point, further rotation will exceed the shoulder's structural tolerance. The opponent feels this as deep pressure in the shoulder joint and often increased discomfort in the biceps tendon. Recognizing this moment is crucial - stop turning, hold and be hyper-vigilant for the tap, as injury occurs rapidly beyond this threshold.",
         "safety_critical": true,
         "answer_line": "Elbow pinned, base broken, sealed",
         "distractors": {
@@ -488,7 +488,7 @@
       },
       {
         "question": "In competition, how do you finish a Kimura from turtle against maximum resistance?",
-        "answer": "Against maximum resistance in competition, the optimal strategy involves systematic escalation: (1) First, ensure positional dominance - break their base with hip pressure and flatten their posture before pursuing the finish; (2) Use the grip as a control tool to tire them while looking for the submission opening; (3) If they defend the direct finish by gripping their gi/belt, use the Kimura grip to roll them to a new position (mount or side control) where you maintain the grip and can re-attack; (4) Chain between the Kimura and back take attempts - their defense of one opens the other; (5) Apply progressive pressure in waves, allowing them to partially recover between attempts, which burns their energy faster than continuous pressure. The Kimura from turtle is as much a positional control tool as a submission - use it to accumulate points while hunting the finish.",
+        "answer": "Against maximum resistance in competition, the optimal strategy involves systematic escalation: (1) First, ensure positional dominance - break their base with hip pressure and flatten their posture before pursuing the finish; (2) Use the grip as a control tool to tire them while looking for the submission opening; (3) If they defend the direct finish by gripping their gi/belt, use the Kimura grip to roll them to a new position (mount or side control) where you maintain the grip and can re-attack; (4) Chain between the Kimura and back take attempts - their defense of one opens the other; (5) Tire them with your weight on their back, not with the lock: hold the figure-four still between attempts and turn slowly only once their grip is open. The Kimura from turtle is as much a positional control tool as a submission - use it to accumulate points while hunting the finish.",
         "safety_critical": false,
         "answer_line": "Break base, roll, chain to back",
         "distractors": {
@@ -557,7 +557,7 @@
   "defender": {
     "name": "Kimura from Turtle Defender",
     "description": "In Turtle, hold your own wrist, lapel or belt to block the Kimura. Rolling toward the trapped side or sitting back into them can get you to guard.",
-    "overview": "Defending the Kimura from turtle requires immediate recognition and decisive action before the attacker can consolidate their figure-four grip and establish chest-to-shoulder control. The turtle position inherently exposes the arms, making Kimura defense a critical skill for anyone who uses turtle as a transitional or recovery position. The defender's primary objective is to prevent the figure-four grip from being established, and if it is established, to deny the attacker the body angle and chest connection needed to generate finishing torque on the shoulder. Unlike defending the Kimura from other positions, turtle defense has the unique challenge that your base is already compromised and you cannot rely on guard retention as a fallback. Instead, the defender must use a combination of arm retraction, grip fighting, rolling mechanics, and positional transitions to either neutralize the attack entirely or convert the situation into a guard recovery. The most dangerous moment is when the attacker secures the figure-four and seals their chest against your shoulder blade, as escape probability drops dramatically once both control elements are in place. Early recognition and prevention are always superior to late-stage escape attempts.",
+    "overview": "Defending the Kimura from turtle requires immediate recognition and decisive action before the attacker can consolidate their figure-four grip and establish chest-to-shoulder control. The turtle position inherently exposes the arms, making Kimura defense a critical skill for anyone who uses turtle as a transitional or recovery position. The defender's primary objective is to prevent the figure-four grip from being established, and if it is established, to deny the attacker the body angle and chest connection needed to generate finishing torque on the shoulder. Unlike defending the Kimura from other positions, turtle defense has the unique challenge that your base is already compromised and you cannot rely on guard retention as a fallback. Instead, the defender must use a combination of arm retraction, grip fighting, rolling mechanics, and positional transitions to either neutralize the attack entirely or convert the situation into a guard recovery. The most dangerous moment is when the attacker secures the figure-four and seals their chest against your shoulder blade, as escape probability drops dramatically once both control elements are in place. Early recognition and prevention are always better than a late escape: once the rotation has begun and you cannot stop it, tap.",
     "key_principles": [
       "Keep elbows tight to your body and knees throughout turtle to deny arm exposure and prevent the attacker from threading their arm underneath",
       "Recognize the Kimura threat early through tactile cues and react before the figure-four grip is fully locked",
@@ -584,7 +584,7 @@
       },
       {
         "action": "Roll toward the trapped arm side, tucking chin and pulling the attacker over you",
-        "when_to_use": "When the figure-four is locked but the attacker has not yet sealed chest-to-shoulder contact or broken your base completely",
+        "when_to_use": "When the figure-four is locked but not turning, and the attacker has not yet sealed chest-to-shoulder contact or broken your base; once the arm turns and you cannot stop it, tap",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "You end up in guard or half guard with the attacker on top, neutralizing the Kimura angle and recovering a defensive guard position",
         "risk": "If the attacker follows the roll while maintaining the grip, they may finish the Kimura from mount or side control, or use the grip to establish dominant top position"
@@ -605,10 +605,10 @@
       }
     ],
     "escape_paths": [
-      "Roll toward the trapped arm side to invert the position, pulling the attacker over and recovering guard or half guard beneath them while their Kimura angle is disrupted",
+      "Before the arm turns, roll toward the trapped arm side to invert the position, pulling the attacker over and recovering guard or half guard beneath them while their Kimura angle is disrupted",
       "Sit back into the attacker while turning to face them, inserting butterfly hooks or recovering closed guard to neutralize the shoulder lock angle",
       "Explosively stand while clamping the elbow tight, using the elevation change to break the attacker's chest connection and transition to a standing grappling position",
-      "Granby roll away from the trapped arm, using the rotation to extract the arm and recover a defensive guard position"
+      "Granby roll toward the trapped arm side, chin tucked, before the arm turns, and recover a defensive guard position"
     ],
     "favorable_outcomes": [
       {
@@ -629,7 +629,7 @@
       {
         "error": "Staying flat and static in turtle after the figure-four grip is established",
         "consequence": "Allows the attacker unlimited time to perfect their angle, seal chest-to-shoulder contact, break your base, and apply the submission with maximum control",
-        "correction": "React immediately to the grip with explosive movement - either roll toward the trapped arm, sit back to guard, or stand up. Every second spent static with the figure-four locked dramatically reduces escape probability."
+        "correction": "React immediately to the grip, before the figure-four is locked, with one committed movement - either roll toward the trapped arm, sit back to guard, or stand up. Every second spent static with the figure-four locked dramatically reduces escape probability."
       },
       {
         "error": "Rolling away from the trapped arm side (toward the attacker's body)",
@@ -665,7 +665,7 @@
       },
       {
         "question": "The figure-four is locked from turtle and rotation is starting. What is your first priority and why?",
-        "answer": "Your immediate priority must be clamping the trapped arm's elbow as tightly as possible to your own body while simultaneously grabbing your own wrist, lapel, or belt with your trapped hand. This creates a structural defense that prevents the attacker from generating the rotational torque needed to damage the shoulder. The reason this takes priority over positional escape is safety - if you try to roll or move before neutralizing the rotational pressure, you risk the attacker finishing the submission during your movement. Stabilize the shoulder first, then work your positional escape. If the pressure is already causing pain, tap immediately rather than attempting a late escape.",
+        "answer": "Your immediate priority must be clamping the trapped arm's elbow as tightly as possible to your own body while simultaneously grabbing your own wrist, lapel, or belt with your trapped hand. This creates a structural defense that prevents the attacker from generating the rotational torque needed to damage the shoulder. The reason this takes priority over positional escape is safety - if you try to roll or move before neutralizing the rotational pressure, you risk the attacker finishing the submission during your movement. Stabilize the shoulder first, then work your positional escape. If the clamp does not stop the rotation at once, tap immediately: do not wait for pain.",
         "safety_critical": true,
         "answer_line": "Clamp elbow, grab own wrist/belt",
         "distractors": {
@@ -696,7 +696,7 @@
       },
       {
         "question": "They have the Kimura grip from turtle but your base is intact. What is the best escape sequence?",
-        "answer": "With the grip established but your base still intact, execute this sequence: (1) Immediately clamp your trapped elbow to your ribcage and grab your own wrist or belt with the trapped hand; (2) Begin moving your hips toward the trapped arm side, lowering your hip to the mat on that side; (3) Continue the rotation by sitting through toward the trapped arm, pulling the attacker's weight over you; (4) As you rotate, insert your near-side knee as a guard hook between you and the attacker; (5) Complete the turn to establish half guard or closed guard facing the attacker. Throughout this sequence, maintain your defensive grip on the trapped arm and keep the elbow pinned. The attacker's inability to prevent your rotation when they haven't broken your base makes this a high-percentage escape.",
+        "answer": "With the grip established but your base still intact, execute this sequence: (1) Immediately clamp your trapped elbow to your ribcage and grab your own wrist or belt with the trapped hand; (2) Begin moving your hips toward the trapped arm side, lowering your hip to the mat on that side; (3) Continue the rotation by sitting through toward the trapped arm, pulling the attacker's weight over you; (4) As you rotate, insert your near-side knee as a guard hook between you and the attacker; (5) Complete the turn to establish half guard or closed guard facing the attacker. Throughout this sequence, maintain your defensive grip on the trapped arm and keep the elbow pinned. The attacker's inability to prevent your rotation when they haven't broken your base makes this a high-percentage escape. Do it before the arm turns; once it turns and you cannot stop it, tap.",
         "safety_critical": false,
         "answer_line": "Clamp elbow, hip toward trapped arm",
         "distractors": {
@@ -734,12 +734,12 @@
       {
         "phase": "Phase 2: Grip Defense and Stabilization",
         "focus": "Defensive grip establishment and shoulder protection when caught",
-        "description": "Partner establishes the figure-four grip and holds position while you practice grabbing your own wrist, belt, or lapel with the trapped hand and clamping the elbow tight. Drill the defensive grip from various angles and levels of attacker control. Partner provides light rotational pressure so you learn to feel when the defense is effective versus when it needs adjustment."
+        "description": "Partner establishes the figure-four grip and holds position while you practice grabbing your own wrist, belt, or lapel with the trapped hand and clamping the elbow tight. Drill the defensive grip from various angles and levels of attacker control. Partner turns very lightly so that you learn to feel when the defense holds; tap as soon as your shoulder begins to turn."
       },
       {
         "phase": "Phase 3: Escape Mechanics Under Controlled Pressure",
         "focus": "Rolling escapes, sit-back to guard, and standing escapes",
-        "description": "With partner holding established Kimura grip at moderate pressure, practice each escape path individually: roll toward trapped arm to half guard, sit back to butterfly guard, and explosive standup. Partner provides controlled resistance, allowing the escape to succeed but requiring proper technique. Drill 10 repetitions of each escape per side before progressing."
+        "description": "With the partner holding the Kimura grip loosely and turning nothing, practice each escape path individually: roll toward trapped arm to half guard, sit back to butterfly guard, and explosive standup. Partner provides controlled resistance, allowing the escape to succeed but requiring proper technique. Drill 10 repetitions of each escape per side before progressing."
       },
       {
         "phase": "Phase 4: Live Defensive Positional Sparring",
@@ -761,7 +761,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Rolling Kimura from Turtle",
-      "description": "Instead of finishing the Kimura from top position, use the figure-four grip to initiate a forward roll, taking the opponent with you. As you roll, you transition through guard or sweep positions, often ending in mount or side control with the Kimura grip still secured. This variation is excellent when the opponent is defending the submission by keeping their base strong.",
+      "description": "Instead of finishing the Kimura from top position, use the figure-four grip to initiate a forward roll, taking the opponent with you. Hold the grip still and do not turn the arm: the roll itself loads the shoulder. As you roll, you transition through guard or sweep positions, often ending in mount or side control with the Kimura grip still secured. This variation is excellent when the opponent is defending the submission by keeping their base strong.",
       "when_to_use": "When opponent has strong defensive posture and won't give up the submission from top turtle; when you want to secure dominant position while maintaining submission threat"
     },
     {

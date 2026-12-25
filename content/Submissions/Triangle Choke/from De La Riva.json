@@ -190,7 +190,7 @@
       {
         "step_number": 6,
         "action": "Finish with leg extension and hip pressure",
-        "description": "Extend your locking leg while simultaneously squeezing your knees together and arching your hips upward. The choking pressure comes from the combination of their trapped arm against one carotid and your leg against the other. Maintain head control and optimal angle throughout. Apply pressure progressively, never explosively, monitoring for tap constantly.",
+        "description": "Extend your locking leg while simultaneously squeezing your knees together and arching your hips upward. The choking pressure comes from the combination of their trapped arm against one carotid and your leg against the other. Maintain head control and optimal angle throughout. Apply pressure progressively, never explosively, monitoring for tap constantly. Once both sides of the neck are closed, hold and add nothing; if they go limp, let go at once.",
         "timing": "3-5 seconds progressive tightening"
       }
     ],
@@ -337,7 +337,7 @@
       },
       {
         "question": "Why must pressure be applied progressively over 3-5 seconds rather than explosively?",
-        "answer": "Progressive pressure application ensures training partner safety by giving them time to recognize the submission and tap before injury occurs. Explosive application risks neck injury from sudden compression, makes it difficult for partner to tap in time, and creates dangerous training culture. In training, partner safety always supersedes submission completion.",
+        "answer": "Progressive pressure application ensures training partner safety by giving them time to recognize the submission and tap before injury occurs. Explosive application risks neck injury from sudden compression, makes it difficult for partner to tap in time, and creates dangerous training culture. The safety of your partner always comes before the finish.",
         "safety_critical": true,
         "answer_line": "Gives partner time to tap safely",
         "distractors": {
@@ -397,9 +397,9 @@
       },
       {
         "question": "What indicators tell you the choke is properly aligned versus just causing neck discomfort?",
-        "answer": "A properly aligned blood choke creates rapid facial color change (reddening or purpling), visible distress without ability to speak clearly, and rapid onset of effects within 5-10 seconds. If opponent is only experiencing neck discomfort without these signs after 10+ seconds, the choke is likely an air choke or misaligned blood choke. Reposition by adjusting your angle and ensuring the trapped arm crosses their centerline before reapplying pressure.",
+        "answer": "A properly aligned blood choke presses on both sides of the neck, and the face reddens rapidly. If the face turns purple or they can no longer speak clearly, let go at once: they are passing out. If the opponent only feels neck discomfort, the choke is likely an air choke or misaligned blood choke: do not hold on or push harder. Reposition by adjusting your angle and ensuring the trapped arm crosses their centerline before reapplying pressure.",
         "safety_critical": true,
-        "answer_line": "Fast color change = true choke",
+        "answer_line": "Pressure on both sides of the neck",
         "distractors": {
           "plausible": [
             "Neck pain alone confirms it's on",
@@ -486,7 +486,7 @@
       "Recognize the leg swim early and immediately posture up or stack before the triangle configuration can lock",
       "Once caught, posture is your primary weapon - standing tall prevents the attacker from creating the perpendicular angle needed to finish",
       "Address the trapped arm immediately by pulling it free or tucking it tight to your body to deny the cross-neck pressure",
-      "Use explosive posture recovery in combination with arm extraction rather than attempting one without the other",
+      "Recover posture and pull the arm out together, before the angle is cut; once both sides of your neck are pressed, tap",
       "When stacking, drive forward and to the side to create a passing angle rather than pushing straight into the attacker"
     ],
     "recognition_cues": [
@@ -509,21 +509,22 @@
         "when_to_use": "Mid-stage - when the triangle is partially locked but attacker has not yet achieved perpendicular angle or full arm control",
         "targets_outcome": "Open Guard/Top",
         "if_successful": "Break free of the triangle by stacking and passing to side control or at minimum resetting to open guard top",
-        "risk": "Medium risk - if stacking fails and you remain bent forward, attacker can adjust angle and finish from underneath your stack"
+        "risk": "Medium risk - if stacking fails and you remain bent forward, attacker can adjust angle and finish from underneath your stack; once both sides of your neck are pressed, tap"
       },
       {
         "action": "Extract trapped arm while maintaining strong posture to deny the cross-neck choke mechanism",
         "when_to_use": "Post-lock stage - when triangle is locked but you still have posture and the arm is not yet fully pulled across your centerline",
         "targets_outcome": "De La Riva Guard/Top",
         "if_successful": "Denying the arm-across-neck position eliminates the primary choking mechanism and forces attacker to readjust or abandon",
-        "risk": "Medium risk - attempting to extract arm while posture is broken accelerates the choke rather than defending it"
+        "risk": "Medium risk - attempting to extract arm while posture is broken accelerates the choke rather than defending it; once both sides of your neck are pressed, tap"
       },
       {
-        "action": "Stand up explosively and use height to remove attacker's angle and hip connection",
+        "id": "c5169ec4",
+        "action": "Stand up early and under control, and use height to remove attacker's angle and hip connection",
         "when_to_use": "Any stage before full angle and head control are established - particularly effective when attacker's grips behind your head are not yet secure",
         "targets_outcome": "Open Guard/Top",
-        "if_successful": "Standing removes the attacker's ability to create perpendicular angle and can lead to slam-pass or stack-pass opportunities to escape",
-        "risk": "High risk in competition if attacker maintains locked triangle during standing - potential slam penalties and gravity assists the choke if you fall"
+        "if_successful": "Standing removes the attacker's ability to create perpendicular angle and can lead to a stack pass to escape",
+        "risk": "High risk if attacker keeps the triangle locked: they hang on you and can fall on their neck, and a fall tightens the choke. Stand up under control, never lift or drop them; once both sides of your neck are pressed, tap"
       }
     ],
     "escape_paths": [
@@ -538,7 +539,7 @@
       },
       {
         "outcome": "Open Guard/Top",
-        "how": "If caught in the triangle, use explosive standing combined with stacking pressure to break the attacker's angle and pass their guard during the escape sequence"
+        "how": "If the triangle is on but the angle is not cut yet, stand up under control and stack to break the attacker's angle and pass their guard during the escape sequence"
       }
     ],
     "common_errors": [
@@ -555,7 +556,7 @@
       {
         "error": "Trying to muscle out of a fully locked triangle by pulling straight backward",
         "consequence": "Pulling backward against a locked figure-four triangle actually tightens the choke mechanism and burns enormous energy with zero defensive benefit",
-        "correction": "Once locked, work laterally - either stack to the side, extract the trapped arm, or use the hitchhiker escape by turning away. Never pull straight back against the lock."
+        "correction": "Once locked, work laterally - either stack to the side, extract the trapped arm, or use the hitchhiker escape by turning away. Never pull straight back against the lock. Once both sides of your neck are pressed, tap."
       },
       {
         "error": "Neglecting to address the trapped arm position while focusing only on posture",
@@ -565,7 +566,7 @@
       {
         "error": "Staying on knees instead of standing when caught in the triangle",
         "consequence": "Remaining on knees gives the attacker maximum leverage to control your posture and create the perpendicular angle, limiting your defensive options to arm-only defenses",
-        "correction": "Stand up explosively when caught in a triangle. Standing gives you structural advantage through gravity and height, making it much harder for the attacker to maintain the perpendicular angle needed to finish."
+        "correction": "Stand up early and under control, before the angle is cut, never with a jerk: the partner hangs on you and can fall on their neck. Standing gives you structural advantage through gravity and height, making it much harder for the attacker to maintain the perpendicular angle needed to finish. Once both sides of your neck are pressed, tap."
       }
     ],
     "flashcards": [
@@ -586,7 +587,7 @@
       },
       {
         "question": "Why is standing up one of the most effective defensive responses once caught in a triangle?",
-        "answer": "Standing removes the attacker's ability to create the perpendicular angle needed for effective choking pressure. It changes the mechanical relationship by using gravity and your height advantage to stretch their leg configuration. Standing also gives you structural base through your legs rather than relying on upper body strength alone. However, you must be aware of competition rules regarding lifting and slamming, and the attacker may still finish if you fall back down with the triangle locked.",
+        "answer": "Standing removes the attacker's ability to create the perpendicular angle needed for effective choking pressure. It changes the mechanical relationship by using gravity and your height advantage to stretch their leg configuration. Standing also gives you structural base through your legs rather than relying on upper body strength alone. Stand up early and under control, and never lift and drop them: a slam lands on their neck. The attacker may still finish; once both sides of your neck are pressed, tap.",
         "safety_critical": false,
         "answer_line": "Removes angle, stretches their legs",
         "distractors": {
@@ -601,7 +602,7 @@
       },
       {
         "question": "What should you do if you feel yourself losing consciousness while caught in a triangle?",
-        "answer": "Tap immediately using any available method - hand tap, foot tap, or verbal signal. Never attempt to tough out a blood choke, as unconsciousness can occur within 8-12 seconds of full arterial compression and there is no reliable way to predict when you will lose consciousness. If you feel lightheaded, experience visual changes, or sense cognitive impairment, tap instantly. Your training partner's safety and your own depend on early recognition and honest tapping behavior.",
+        "answer": "Tap immediately using any available method - hand tap, foot tap, or verbal signal. Never attempt to tough out a blood choke, as unconsciousness can occur within 8-12 seconds of full arterial compression and there is no reliable way to predict when you will lose consciousness. The right moment was earlier: when both sides of your neck are pressed and one try does not open it. If you feel lightheaded or your sight changes, you are already late, so tap instantly. Your training partner's safety and your own depend on early recognition and honest tapping behavior.",
         "safety_critical": true,
         "answer_line": "Tap immediately, any method",
         "distractors": {
@@ -631,7 +632,7 @@
       },
       {
         "question": "What makes the stack pass escape effective and what is the primary risk?",
-        "answer": "The stack pass works by driving your weight forward and to one side, compressing the attacker's body and preventing them from maintaining the perpendicular angle needed for the choke. Walking around their body while maintaining forward pressure breaks the triangle's geometry. The primary risk is that if you stack straight forward without lateral movement, a skilled attacker can still maintain their angle underneath the stack and finish the choke while you carry their weight. Always stack to the side, never straight forward.",
+        "answer": "The stack pass works by driving your weight forward and to one side, compressing the attacker's body and preventing them from maintaining the perpendicular angle needed for the choke. Walking around their body while maintaining forward pressure breaks the triangle's geometry. The primary risk is that if you stack straight forward without lateral movement, a skilled attacker can still maintain their angle underneath the stack and finish the choke while you carry their weight. Always stack to the side, never straight forward. Once both sides of your neck are pressed, tap.",
         "safety_critical": false,
         "answer_line": "Stack to the side, walk around",
         "distractors": {

@@ -39,7 +39,7 @@ description: "Defend the kneebar from straight ankle lock control. Recognition c
     {
       "@type": "HowToStep",
       "name": "Counter-grip the attacker's far leg and threaten your own leg entanglement",
-      "text": "When extraction attempts have failed but the attacker has not yet applied finishing pressure If successful: Forces the attacker to address your counter-threat, potentially releasing kneebar pressure to defend",
+      "text": "Before the attacker has closed the leg triangle, while your knee is still bent; once your leg is held, work free or tap If successful: Forces the attacker to address your counter-threat, potentially releasing kneebar pressure to defend",
       "position": 4
     }
   ],
@@ -240,7 +240,7 @@ Defending the kneebar from straight ankle lock control requires recognizing the 
 
 - Recognize the grip transition from ankle to thigh immediately - the earlier you detect the switch, the more defensive options remain available
 - Maintain knee flexion as the primary structural defense - a bent knee cannot be hyperextended regardless of the attacker's hip position
-- Rotate your hip in the direction that takes your knee off the attacker's hip line, not the direction they want you to go
+- While the knee is still bent, rotate your hip in the direction that takes your knee off the attacker's hip line, not the direction they want you to go
 - Address the leg triangle around your thigh before it locks - once both legs cross over your thigh, extraction becomes exponentially harder
 - Use your free leg actively for pushing, posting, and creating distance rather than leaving it passive on the mat
 - Tap early when caught - kneebar injuries occur suddenly and the damage threshold arrives before pain fully registers
@@ -279,7 +279,7 @@ Defending the kneebar from straight ankle lock control requires recognizing the 
 
 ### 4. Counter-grip the attacker's far leg and threaten your own leg entanglement
 
-- **When to use**: When extraction attempts have failed but the attacker has not yet applied finishing pressure
+- **When to use**: Before the attacker has closed the leg triangle, while your knee is still bent; once your leg is held, work free or tap
 - **Targets**: [[Positions/Straight Ankle Lock Control]]
 - **If successful**: Forces the attacker to address your counter-threat, potentially releasing kneebar pressure to defend
 - **Risk**: Engaging in mutual leg entanglement while one of your legs is already trapped can deepen your positional disadvantage
@@ -338,7 +338,7 @@ Defend the kneebar through aggressive knee flexion and hip rotation, forcing the
 ### 3. Rotating your hip in the direction the attacker wants, inadvertently tightening the kneebar
 
 - **Consequence**: Your rotation brings your knee deeper over the attacker's hip bone and may actually complete their finishing alignment for them, making the submission tighter rather than escaping it
-- **Correction**: Analyze the attacker's body position before rotating. Rotate toward them to take the knee off the hip line, not away from them where the kneebar typically tightens.
+- **Correction**: Rotate only while the knee is still bent, and look at the attacker's body position first. Rotate toward them to take the knee off the hip line, not away from them where the kneebar typically tightens.
 
 ### 4. Ignoring the leg triangle and only fighting the arm grip around the thigh
 
@@ -359,10 +359,10 @@ Defend the kneebar through aggressive knee flexion and hip rotation, forcing the
 Partner alternates between maintaining the ankle lock and transitioning to the kneebar. Defender practices identifying the grip change and hip repositioning as early as possible. Call out the transition verbally when recognized. No finishing pressure applied.
 
 **Phase 2: Escape Mechanics** - Technical defense execution
-From established kneebar position at 30-50% control, practice each defensive response: knee flexion, hip rotation, free leg push, and leg triangle prevention. Focus on correct mechanics and sequence. Partner provides moderate resistance but allows successful escapes.
+Partner sets the kneebar with your knee still bent and holds it without pressing. Practice each defensive response: knee flexion, hip rotation, free leg push, and leg triangle prevention. Focus on correct mechanics and sequence. Partner provides moderate resistance but allows successful escapes.
 
 **Phase 3: Live Defense** - Full resistance defensive scenarios
-Start from straight ankle lock control with partner attacking at 70-100% intensity. Practice the full defensive sequence from ankle lock defense through kneebar recognition and escape. Include tapping practice to calibrate safety thresholds under realistic pressure.
+Start from straight ankle lock control with partner entering at 70-100% intensity, but pressing slowly every time. Practice the full defensive sequence from ankle lock defense through kneebar recognition and escape. Tap as soon as you cannot bend the knee again at once.
 
 
 

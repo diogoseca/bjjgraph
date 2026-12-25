@@ -75,7 +75,7 @@ description: "Defend the cross collar choke from closed guard with early grip re
       "name": "Cross Collar Choke in Closed Guard: what is your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the first grip is established, maintain strong upright posture with hands controlling the opponent's biceps or hips to prevent collar access entirely. Once the first grip enters, strip it immediately with both hands before the second is attempted, as this is the highest-percentage defensive window. If both grips are set, tuck your chin and turn your head to block carotid access while working to strip the more recently established grip. Standing up in base is effective at any early stage, as it opens the guard and removes you from choking range completely. The later you defend, the lower your success probability."
+        "text": "Before the first grip is established, maintain strong upright posture with hands controlling the opponent's biceps or hips to prevent collar access entirely. Once the first grip enters, strip it immediately with both hands before the second is attempted, as this is the highest-percentage defensive window. If both grips are set, tuck your chin and turn your head to block carotid access while making one try to strip the more recently established grip; if both sides of your neck are pressed, tap. Standing up in base is effective at any early stage, as it opens the guard and removes you from choking range completely. The later you defend, the lower your success probability."
       }
     },
     {
@@ -290,7 +290,7 @@ Defending the cross collar choke from closed guard demands constant awareness of
 - **When to use**: Emergency defense when both grips are already established and stripping is not possible; buys time but is not a complete defense
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Prevents the choke from being effective by blocking forearm-to-artery contact; creates a window to begin grip stripping or posture recovery
-- **Risk**: Skilled attackers adjust angle to bypass chin tuck; this is a temporary stalling defense, not a solution
+- **Risk**: Skilled attackers adjust angle to bypass chin tuck; this is a temporary stalling defense, not a solution; if both sides of your neck are pressed, tap
 
 
 
@@ -304,7 +304,7 @@ Defending the cross collar choke from closed guard demands constant awareness of
 
 - Strip the first collar grip with both hands before the second grip is established, then immediately posture up with hands on the opponent's hips to create distance
 - Stand up in base while controlling the opponent's hips to break guard and disengage from collar choke range entirely
-- Drive one arm across the opponent's throat or jaw line to create a frame that prevents them from pulling your head down, then use the frame to posture up and initiate guard passing
+- Drive one arm across the opponent's collarbones to create a frame that prevents them from pulling your head down, then use the frame to posture up and initiate guard passing
 
 
 </section>
@@ -351,7 +351,7 @@ Successfully strip the first collar grip and posture up, resetting to neutral cl
 ### 4. Dropping both hands to the mat in panic when the choke is applied instead of addressing the grips
 
 - **Consequence**: Hands on the mat provide zero collar defense and allow the attacker to finish freely. Additionally, both hands on the mat makes you vulnerable to sweeps as you have no posting ability.
-- **Correction**: When the choke is applied, immediately bring at least one hand to the collar grip area and begin stripping while the other hand maintains a frame. Address the choke directly rather than posting defensively.
+- **Correction**: When the choke is applied, immediately bring at least one hand to the collar grip area and begin stripping while the other hand maintains a frame. Address the choke directly rather than posting defensively. If one pull does not open it and both sides of your neck are pressed, tap.
 
 
 
@@ -373,7 +373,7 @@ Partner attempts to break your posture using collar drags and leg pressure while
 Partner alternates between choke attempts and guard retention while you balance collar defense with guard passing strategy. Five-minute rounds at 70-80% intensity. The goal is to strip grips, recover posture, and immediately begin guard opening rather than simply resetting to neutral top position. Build the habit of converting defensive success into passing offense.
 
 **Live Positional Sparring from Closed Guard Top** - Full-resistance defense against all closed guard attacks including the cross collar choke
-Full-speed positional sparring starting in closed guard top against a partner who actively attacks with the cross collar choke and its chain attacks. Three-minute rounds with the goal of opening guard and passing without being submitted. Track which phase of defense fails most frequently and address specific weaknesses in subsequent drilling sessions.
+Full-speed positional sparring starting in closed guard top against a partner who actively attacks with the cross collar choke and its chain attacks, and closes every choke slowly. Three-minute rounds with the goal of opening guard and passing; tap as soon as both sides of your neck are pressed. Track which phase of defense fails most frequently and address specific weaknesses in subsequent drilling sessions.
 
 
 

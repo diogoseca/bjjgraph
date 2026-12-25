@@ -185,13 +185,13 @@
       {
         "step_number": 6,
         "action": "Establish finishing position and align the fulcrum",
-        "description": "Complete the belly-down position with your chest facing the mat, the opponent's arm trapped between your thighs, and their wrist controlled with both hands. Walk your hips slightly toward their shoulder to position the fulcrum point directly on the back of their elbow joint. Your body weight should be centered over the arm with legs extended behind for stability.",
+        "description": "Complete the belly-down position with your chest facing the mat, the opponent's arm trapped between your thighs, and their wrist controlled with both hands. Walk your hips slightly toward their shoulder to position the fulcrum point directly on the back of their elbow joint. Carry your weight on your legs, stretched out behind you for balance, and not on the arm.",
         "timing": "1-2 seconds for final adjustment"
       },
       {
         "step_number": 7,
         "action": "Apply controlled extension for the finish",
-        "description": "Press your hips forward into the back of the opponent's elbow while lifting their wrist toward the ceiling with both hands. Apply extension slowly and progressively, giving your opponent adequate time to recognize the submission and tap. Maintain bilateral knee squeeze throughout the finish. Monitor for all tap signals including verbal, hand tap, or foot tap, and release immediately upon any indication.",
+        "description": "Press your hips forward into the back of the opponent's elbow while lifting their wrist toward the ceiling with both hands. Apply extension slowly; when the arm is straight (if it already is, do not press at all) or gives no more before that, hold there and wait for the tap. Maintain bilateral knee squeeze throughout the finish. Monitor for all tap signals including verbal, hand tap, or foot tap, and release immediately upon any indication.",
         "timing": "3-5 seconds of progressive pressure"
       }
     ],
@@ -205,19 +205,19 @@
       {
         "counter": "Bridge and hip escape during step-over transition — opponent times a bridge as you lift your posting foot, disrupting your base and creating space to escape the pin",
         "effectiveness": "Medium",
-        "your_response": "Accelerate the step-over and drop your weight immediately after clearing the head. If the bridge is strong enough to displace you, abandon the armbar attempt and re-establish knee on belly or settle to side control before reattacking.",
+        "your_response": "Finish the step-over and lower your weight as soon as you have cleared the head, without dropping it on the arm. If the bridge is strong enough to displace you, abandon the armbar attempt and re-establish knee on belly or settle to side control before reattacking.",
         "targets_outcome": "Knee on Belly/Top"
       },
       {
         "counter": "Turning into attacker and closing guard during rotation — opponent follows your belly-down rotation by turning toward you and threading legs to recover closed guard",
         "effectiveness": "Medium",
-        "your_response": "Complete the rotation quickly and maintain strong knee squeeze to prevent them from pulling the arm free. If they recover guard before the rotation completes, maintain wrist control and work the armbar from inside their guard or transition to a different arm attack.",
+        "your_response": "Keep the rotation smooth and maintain a firm knee squeeze to prevent them from pulling the arm free. If they recover guard before the rotation completes, maintain wrist control and work the armbar from inside their guard or transition to a different arm attack.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Grip fighting and wrist rotation to break two-on-one control — opponent actively strips grips by spinning their wrist or grabbing their own lapel",
         "effectiveness": "Low",
-        "your_response": "Use your two-on-one mechanical advantage to maintain control. Cup the wrist deeply and reinforce by squeezing your elbows together. If they grab their own lapel for defense, continue the step-over as the grip will break under the rotational pressure of the belly-down transition.",
+        "your_response": "Use your two-on-one mechanical advantage to maintain control. Cup the wrist deeply and reinforce by squeezing your elbows together. If they grab their own lapel for defense, peel the grip before you turn: if it breaks during the turn, the arm shoots straight.",
         "targets_outcome": "Knee on Belly/Top"
       }
     ],
@@ -278,7 +278,7 @@
     "flashcards": [
       {
         "question": "Belly Down Armbar: what does the finish mainly attack?",
-        "answer": "The primary target is the elbow joint, specifically attacking hyperextension of the ulnar collateral ligament and the joint capsule. The belly-down position creates a lever system where the hip serves as the fulcrum against the back of the elbow while the wrist is lifted, forcing the joint beyond its natural range of extension. Secondary structures at risk include the biceps tendon and the anterior joint capsule.",
+        "answer": "The primary target is the elbow joint, specifically attacking hyperextension of the ulnar collateral ligament and the joint capsule. The belly-down position creates a lever system where the hip serves as the fulcrum against the back of the elbow while the wrist is lifted, which straightens the arm; past straight the elbow is hyperextended. Secondary structures at risk include the biceps tendon and the anterior joint capsule.",
         "safety_critical": false,
         "answer_line": "Elbow joint hyperextension",
         "distractors": {
@@ -369,12 +369,12 @@
       },
       {
         "question": "Belly Down Armbar, they tap: in what order do you release it?",
-        "answer": "Release in a specific sequence to prevent injury: first lower the wrist to remove extension pressure from the elbow joint, then open your knees to release the compression on their upper arm, and finally disengage your hips and move away from their arm completely. Do not release everything simultaneously in a sudden motion, as the arm may rebound into an awkward position. After release, check your training partner's arm mobility and ask about any pain before continuing.",
+        "answer": "Release in a specific sequence to prevent injury: first lower the wrist to remove extension pressure from the elbow joint, then open your knees to release the compression on their upper arm, and finally disengage your hips and move away from their arm completely. All of this takes a second: the pressure ends at once, and the order never makes you hold on longer. After release, check your training partner's arm mobility and ask about any pain before continuing.",
         "safety_critical": true,
         "answer_line": "Lower wrist, then open knees",
         "distractors": {
           "plausible": [
-            "Release everything at once",
+            "Ask them first, then lower the wrist",
             "Open knees before wrist"
           ],
           "trap": [
@@ -385,9 +385,9 @@
       },
       {
         "question": "How do you adjust your finishing strategy in competition when your opponent is defending well?",
-        "answer": "In competition against strong defense, focus on incremental pressure increases rather than trying to force the finish. Use micro-adjustments to walk your hips closer to their shoulder for better fulcrum placement. Apply rhythmic pressure — squeeze, hold, squeeze harder — rather than constant force, as the pulsing makes it harder for the defender to brace. If the belly-down finish stalls completely, consider transitioning to a wrist lock on the trapped arm or releasing to re-establish knee on belly for a fresh attack cycle.",
+        "answer": "In competition against strong defense, do not press harder: improve the position instead. Use micro-adjustments to walk your hips closer to their shoulder for better fulcrum placement. Keep the pressure steady, never in pulses, and stop when the arm is straight or gives no more: hold there and wait for the tap or the referee. If the belly-down finish stalls completely, consider transitioning to a wrist lock on the trapped arm or releasing to re-establish knee on belly for a fresh attack cycle.",
         "safety_critical": false,
-        "answer_line": "Rhythmic pressure, walk hips in",
+        "answer_line": "Steady pressure, walk hips in",
         "distractors": {
           "plausible": [
             "Abandon and pass guard",
@@ -463,7 +463,7 @@
       }
     ],
     "escape_paths": [
-      "Hitchhiker escape — rotate your trapped arm by turning your thumb toward your own head and turning your body in the direction your thumb points, creating rotational force that misaligns the elbow from the hyperextension plane",
+      "Hitchhiker escape, before the belly-down turn is finished and while the elbow is still bent — rotate your trapped arm by turning your thumb toward your own head and turning your body in the direction your thumb points, creating rotational force that misaligns the elbow from the hyperextension plane",
       "Bridge and roll during transition — time a strong bridge toward the attacker as they lower their hips for the armbar position, using the momentum to roll them over your body and extract your arm before the belly-down rotation begins"
     ],
     "favorable_outcomes": [
@@ -512,7 +512,7 @@
       },
       {
         "question": "Why is it critical to tap early when caught in a fully secured belly down armbar?",
-        "answer": "The belly-down position creates significantly more mechanical advantage than a standard supine armbar because gravity, hip drive, and bilateral knee compression all work together. The elbow reaches its breaking point much faster than in a standard armbar, and the extreme leverage means that even a brief delay between recognizing the submission and tapping can result in ligament damage or fracture. Tap as soon as you feel full extension beginning and cannot free your arm.",
+        "answer": "The belly-down position creates significantly more mechanical advantage than a standard supine armbar because gravity, hip drive, and bilateral knee compression all work together. The elbow reaches its breaking point much faster than in a standard armbar, and the extreme leverage means that even a brief delay between recognizing the submission and tapping can result in ligament damage or fracture. Tap as soon as the belly-down position is secured on your arm, before the arm is straight.",
         "safety_critical": true,
         "answer_line": "Extreme leverage breaks it instantly",
         "distractors": {

@@ -215,7 +215,7 @@ From dominant top side control, the Mir Lock weaponizes the same arm isolation t
 
 - **Applying rotational pressure too quickly or explosively**
   - Consequence: Catastrophic shoulder injury including rotator cuff tears, labral damage, or complete dislocation
-  - Correction: ALWAYS apply progressive pressure over minimum 5-7 seconds in training, monitoring constantly for tap signals and stopping at first indication of discomfort
+  - Correction: ALWAYS apply progressive pressure over minimum 5-7 seconds, monitoring constantly for tap signals and stopping at first indication of discomfort
 
 - **Failing to elevate the elbow sufficiently before applying rotation**
   - Consequence: Submission lacks mechanical effectiveness and opponent easily defends by keeping arm flat
@@ -239,7 +239,7 @@ From dominant top side control, the Mir Lock weaponizes the same arm isolation t
 
 - Fight the grip before the elbow elevation - once the elbow is lifted, defensive options narrow dramatically
 
-- Use explosive bridging timed with the attacker's weight shift to create escape angles
+- Before the elbow is lifted, use explosive bridging timed with the attacker's weight shift to create escape angles
 
 - Turn your body toward the trapped arm to reduce the hyperextension angle on the shoulder
 
@@ -267,11 +267,11 @@ From dominant top side control, the Mir Lock weaponizes the same arm isolation t
 ### Escape Paths
 
 
-- Bridge and turn into the attacker to close the shoulder angle, then fight the grip to free your arm and recover half guard with an immediate knee shield
+- Before the elbow is lifted, bridge and turn into the attacker to close the shoulder angle, then fight the grip to free your arm and recover half guard with an immediate knee shield
 
 - Grip your own clothing to anchor the arm, then use hip escape movement to create distance and extract the arm once the attacker adjusts their grip
 
-- Roll toward the trapped arm as an emergency escape, using the momentum to come to turtle or top position if the attacker releases the grip during the scramble
+- Before the elbow is lifted: roll toward the trapped arm to come to turtle or top position if the attacker releases the grip during the scramble
 
 
 </section>
@@ -282,16 +282,16 @@ From dominant top side control, the Mir Lock weaponizes the same arm isolation t
 ## Variations
 
 
-**Mir Lock from North-South Position**: Apply the same shoulder lock mechanics from north-south control by capturing the near arm, establishing figure-four grip, and driving your chest weight downward through the shoulder while lifting the elbow. This variation provides excellent control as the opponent has limited escape options from this angle. (When to use: When you achieve north-south position and the opponent extends their arm defensively or attempts to frame against your chest)
+**Mir Lock from North-South Position**: Apply the same shoulder lock mechanics from north-south control by capturing the near arm, establishing figure-four grip, and lowering your chest weight slowly onto the shoulder while lifting the elbow, up to the first firm resistance. This variation provides excellent control as the opponent has limited escape options from this angle. (When to use: When you achieve north-south position and the opponent extends their arm defensively or attempts to frame against your chest)
 
 
-**Mir Lock from Modified Mount**: From modified mount position with one leg stepped over the opponent's body, isolate the trapped-side arm and apply the Mir Lock by dropping your weight to that side while maintaining mount control with your posted leg. This allows you to threaten both mount attacks and the shoulder lock simultaneously. (When to use: When opponent defends mount by turning to their side and extends their bottom arm for framing or posting)
+**Mir Lock from Modified Mount**: From modified mount position with one leg stepped over the opponent's body, isolate the trapped-side arm and apply the Mir Lock by lowering your weight slowly to that side, up to the first firm resistance, while maintaining mount control with your posted leg. This allows you to threaten both mount attacks and the shoulder lock simultaneously. (When to use: When opponent defends mount by turning to their side and extends their bottom arm for framing or posting)
 
 
 **Reverse Mir Lock (Kimura Mechanics)**: Apply similar shoulder rotation but with the figure-four grip positioned to create internal rotation rather than external rotation, functioning more like a Kimura but with the extended arm mechanics of the Mir Lock. This variation attacks the shoulder from a different angle when the standard Mir Lock angle is defended. (When to use: When opponent defends the standard Mir Lock by straightening their arm and turning their palm upward)
 
 
-**Standing Mir Lock from Turtle Position**: When opponent is in turtle and posts their arm to the side for base, capture the wrist with both hands and drive your hips forward while lifting the elbow and pulling the wrist backward. This standing variation creates tremendous leverage but requires careful application due to the difficulty of controlling the opponent's body position. (When to use: When attacking turtle position and opponent makes the mistake of posting their arm wide for base rather than keeping elbows tight)
+**Standing Mir Lock from Turtle Position**: When opponent is in turtle and posts their arm to the side for base, capture the wrist with both hands and drive your hips forward while lifting the elbow and pulling the wrist backward. This standing variation creates tremendous leverage but requires careful application due to the difficulty of controlling the opponent's body position. Move slowly and stop at the first firm resistance. (When to use: When attacking turtle position and opponent makes the mistake of posting their arm wide for base rather than keeping elbows tight)
 
 
 

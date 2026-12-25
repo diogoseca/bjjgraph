@@ -283,7 +283,7 @@ Defending the belly down armbar from side control requires recognizing the attac
 
 - Turn into the attacker during the step-over phase by bridging toward them and inserting a knee to recover half guard or closed guard
 - Grip fight to break the two-on-one wrist control and retract the isolated arm back to your body before the rotation completes
-- If the attacker has achieved belly down but has not yet secured knee squeeze, rotate the trapped arm by turning the thumb toward the mat and pulling the elbow free laterally
+- If the attacker has achieved belly down but has not yet secured knee squeeze, and your elbow is still bent, rotate the trapped arm by turning the thumb toward the mat and pulling the elbow free laterally
 
 
 </section>

@@ -27,7 +27,7 @@ description: "A Gogoplata from Gogoplata Control needs flexible hips to bring yo
     {
       "@type": "HowToStep",
       "name": "Break opponent's posture completely",
-      "text": "Using your rubber guard control and both hands gripping behind opponent's head or controlling their arms, pull their head down aggressively until their face is close to your chest. Their posture must be completely broken - if they can maintain any upright posture, the submission will not work.",
+      "text": "Using your rubber guard control and both hands gripping behind opponent's head or controlling their arms, pull their head down steadily, without a jerk, until their face is close to your chest. Their posture must be completely broken - if they can maintain any upright posture, the submission will not work.",
       "position": 2
     },
     {
@@ -45,7 +45,7 @@ description: "A Gogoplata from Gogoplata Control needs flexible hips to bring yo
     {
       "@type": "HowToStep",
       "name": "Control the head with both hands",
-      "text": "With your shin in position, secure a strong grip on the back of opponent's head with both hands. Your grip might be palm-to-palm, fingers interlaced, or gripping their hair or gi collar (in gi). This grip will allow you to pull their head forward into your shin, creating the choking pressure.",
+      "text": "With your shin in position, secure a strong grip on the back of opponent's head with both hands. Your grip might be palm-to-palm, fingers interlaced, or, in the gi, gripping their collar. This grip will allow you to pull their head forward into your shin, creating the choking pressure.",
       "position": 5
     },
     {
@@ -57,7 +57,7 @@ description: "A Gogoplata from Gogoplata Control needs flexible hips to bring yo
     {
       "@type": "HowToStep",
       "name": "Maintain position and adjust pressure",
-      "text": "As opponent feels the pressure, they will attempt to escape. Maintain your shin position, keep their posture broken, and adjust your pulling angle to maximize the choke. Your non-choking leg should hook over their back or shoulder to prevent them from posturing up. Continue gradual pressure increase until tap is achieved.",
+      "text": "As opponent feels the pressure, they will attempt to escape. Maintain your shin position, keep their posture broken, and keep your pulling angle as it is. Your non-choking leg should hook over their back or shoulder to prevent them from posturing up. Hold steady pressure and wait for the tap; if they go limp, let go at once.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "A Gogoplata from Gogoplata Control needs flexible hips to bring yo
       "name": "In the gogoplata, what indicates the opponent has reached the point of no escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs when three conditions are simultaneously met: your shin is locked across the trachea with the blade of the bone creating pressure, your hands have secured deep control behind their head preventing any posture recovery, and your non-choking leg is hooked over their back eliminating their ability to create distance. At this point, you'll feel their defensive movements become weaker and less coordinated as the choke begins affecting them. They may begin tapping frantically, making distressed sounds, or their body may start going limp. Any of these signals means the finish is imminent and you should be prepared to release immediately upon the tap."
+        "text": "The point of no escape occurs when three conditions are simultaneously met: your shin is locked across the trachea with the blade of the bone creating pressure, your hands have secured deep control behind their head preventing any posture recovery, and your non-choking leg is hooked over their back eliminating their ability to create distance. At this point add nothing and wait for the tap; a distressed sound is a tap. If their movements become weak and uncoordinated or their body starts going limp, let go at once: they are passing out."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "A Gogoplata from Gogoplata Control needs flexible hips to bring yo
       "name": "They start to posture up during your gogoplata — what adjustment keeps the threat alive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When opponent begins posturing, immediately pull harder with your hands on their head while simultaneously squeezing your knees together to trap their arms. Your non-choking leg should hook deeper over their back, pulling them forward. If they continue gaining posture despite these adjustments, you have two options: either abandon the gogoplata and transition to triangle choke using their upward momentum to swing your leg across, or switch to omoplata by following their arm with your hips. The key is recognizing early when posture recovery is happening and either countering it immediately or flowing to an alternative attack rather than stubbornly holding a compromised position."
+        "text": "When opponent begins posturing, bring their head back down with a steady pull, never a jerk, while simultaneously squeezing your knees together to trap their arms. Your non-choking leg should hook deeper over their back, pulling them forward. If they continue gaining posture despite these adjustments, you have two options: either abandon the gogoplata and transition to triangle choke using their upward momentum to swing your leg across, or switch to omoplata by following their arm with your hips. The key is recognizing early when posture recovery is happening and either countering it immediately or flowing to an alternative attack rather than stubbornly holding a compromised position."
       }
     },
     {
@@ -300,12 +300,12 @@ While the Gogoplata has a reputation as a low-percentage submission due to its t
 <p class="section-subtitle">How do you execute Gogoplata from Gogoplata Control step by step?</p>
 
 1. **Establish high guard control**: From closed guard or open guard, establish a high guard position by climbing your legs up your opponent's back. Secure one foot across their back in rubber guard position, with your shin behind their head. Your other leg should maintain control around their body or be prepared to become the choking mechanism. (Timing: 0-2 seconds)
-2. **Break opponent's posture completely**: Using your rubber guard control and both hands gripping behind opponent's head or controlling their arms, pull their head down aggressively until their face is close to your chest. Their posture must be completely broken - if they can maintain any upright posture, the submission will not work. (Timing: 2-4 seconds)
+2. **Break opponent's posture completely**: Using your rubber guard control and both hands gripping behind opponent's head or controlling their arms, pull their head down steadily, without a jerk, until their face is close to your chest. Their posture must be completely broken - if they can maintain any upright posture, the submission will not work. (Timing: 2-4 seconds)
 3. **Thread the choking leg across the throat**: From your high guard position, begin to thread your free leg (the one not in rubber guard) across the front of opponent's throat. Your shin bone should come across their trachea while your foot moves toward the opposite side of their neck. This requires significant hip flexibility and must be done while maintaining broken posture. (Timing: 4-7 seconds)
 4. **Secure the shin position across the throat**: Position the blade of your shin bone directly across opponent's trachea and throat area. Your foot should be positioned behind their head or over their opposite shoulder. The shin placement is critical - it must be centered on the throat with the hard bone creating the compression point, not the soft calf muscle. (Timing: 7-10 seconds)
-5. **Control the head with both hands**: With your shin in position, secure a strong grip on the back of opponent's head with both hands. Your grip might be palm-to-palm, fingers interlaced, or gripping their hair or gi collar (in gi). This grip will allow you to pull their head forward into your shin, creating the choking pressure. (Timing: 10-12 seconds)
+5. **Control the head with both hands**: With your shin in position, secure a strong grip on the back of opponent's head with both hands. Your grip might be palm-to-palm, fingers interlaced, or, in the gi, gripping their collar. This grip will allow you to pull their head forward into your shin, creating the choking pressure. (Timing: 10-12 seconds)
 6. **Create choking pressure by pulling head forward**: While maintaining your shin position across their throat, pull opponent's head forward with your hands. Simultaneously extend your hips slightly upward to increase pressure. The combination of pulling their head into your shin while the shin remains stationary creates the choke. Apply pressure SLOWLY over 3-5 seconds. (Timing: 12-17 seconds)
-7. **Maintain position and adjust pressure**: As opponent feels the pressure, they will attempt to escape. Maintain your shin position, keep their posture broken, and adjust your pulling angle to maximize the choke. Your non-choking leg should hook over their back or shoulder to prevent them from posturing up. Continue gradual pressure increase until tap is achieved. (Timing: 17-22 seconds to completion)
+7. **Maintain position and adjust pressure**: As opponent feels the pressure, they will attempt to escape. Maintain your shin position, keep their posture broken, and keep your pulling angle as it is. Your non-choking leg should hook over their back or shoulder to prevent them from posturing up. Hold steady pressure and wait for the tap; if they go limp, let go at once. (Timing: Hold until the tap; if limp, let go)
 
 
 </section>
@@ -329,10 +329,10 @@ While the Gogoplata has a reputation as a low-percentage submission due to its t
 
 <p class="section-subtitle">How might your opponent defend against Gogoplata from Gogoplata Control?</p>
 
-- **Posture up aggressively to create space and prevent shin placement** (Effectiveness: High) - Your Response: Anticipate the posture attempt and use your rubber guard leg to pull their head back down immediately. Secure head control with both hands before they can create significant space. If they succeed in posturing, abandon the submission and transition to triangle or omoplata. → Leads to [[Positions/Gogoplata Control]]
-- **Turn head to the side to prevent shin from settling across throat** (Effectiveness: Medium) - Your Response: Follow the direction of their head turn and adjust your shin angle accordingly. Use your hand grips to force their head back to center position. If they persist in turning, you can attack the exposed neck with an arm triangle or switch to a different submission. → Leads to [[Positions/Gogoplata Control]]
-- **Push against your hips to create distance and remove choking pressure** (Effectiveness: Medium) - Your Response: Squeeze your knees together to trap their arms and prevent effective pushing. Your non-choking leg should hook deeper over their back to maintain proximity. Pull their head more aggressively to counteract any distance they create. → Leads to [[Positions/Closed Guard]]
-- **Grab the choking leg and attempt to push it away from throat** (Effectiveness: Low) - Your Response: If they commit both hands to gripping your choking leg, their head becomes vulnerable. Increase head control and pulling pressure. The act of them reaching for your leg often drives their head deeper into the choke. Maintain shin pressure and continue the submission. → Leads to [[game-over]]
+- **Posture up aggressively to create space and prevent shin placement** (Effectiveness: High) - Your Response: Anticipate the posture attempt and use your rubber guard leg to bring their head back down, without a jerk. Secure head control with both hands before they can create significant space. If they succeed in posturing, abandon the submission and transition to triangle or omoplata. → Leads to [[Positions/Gogoplata Control]]
+- **Turn head to the side to prevent shin from settling across throat** (Effectiveness: Medium) - Your Response: Follow the direction of their head turn and adjust your shin angle accordingly. Do not force their head back: that twists the neck with your shin on the throat. If they persist in turning, you can attack the exposed neck with an arm triangle or switch to a different submission. → Leads to [[Positions/Gogoplata Control]]
+- **Push against your hips to create distance and remove choking pressure** (Effectiveness: Medium) - Your Response: Squeeze your knees together to trap their arms and prevent effective pushing. Your non-choking leg should hook deeper over their back to maintain proximity. Do not pull the head harder: the shin already lies on the throat. → Leads to [[Positions/Closed Guard]]
+- **Grab the choking leg and attempt to push it away from throat** (Effectiveness: Low) - Your Response: If they commit both hands to gripping your choking leg, their head becomes vulnerable. Keep hold of the head, but do not pull harder: the act of them reaching for your leg already drives their throat onto the shin. Hold still and wait for the tap. → Leads to [[game-over]]
 
 
 </section>
@@ -361,12 +361,12 @@ While the Gogoplata has a reputation as a low-percentage submission due to its t
 ### 4. Applying pressure too quickly without allowing time for tap
 
 - **Consequence**: CRITICAL DANGER - rapid pressure on the trachea can cause serious injury including tracheal collapse, loss of consciousness, or permanent damage
-- **Correction**: ALWAYS apply pressure slowly and progressively over 5-7 seconds minimum. Watch for tap signals constantly. This is one of the most dangerous submissions due to direct tracheal pressure. In training, use minimal pressure - just enough for partner to feel the position. Never spike or jerk the submission.
+- **Correction**: ALWAYS apply pressure slowly and progressively over 5-7 seconds minimum. Watch for tap signals constantly. This is one of the most dangerous submissions due to direct tracheal pressure. Use minimal pressure - just enough for your partner to feel the position. Never spike or jerk the submission.
 
 ### 5. Losing control of opponent's head during the submission
 
 - **Consequence**: Opponent can posture up or turn their head to escape the choke. Without head control, the submission becomes ineffective
-- **Correction**: Maintain strong two-hand control on the back of opponent's head throughout the entire submission. Your hands should be pulling their head forward into your shin constantly. Never release head control until the tap occurs or you abandon the submission.
+- **Correction**: Maintain strong two-hand control on the back of opponent's head throughout the entire submission. Your hands hold their head steadily against your shin; once it presses the throat, do not pull harder. Never release head control until the tap occurs or you abandon the submission.
 
 ### 6. Neglecting to control opponent's body with the non-choking leg
 
@@ -395,7 +395,7 @@ Spend 4-6 weeks developing the hip flexibility required for gogoplata through da
 With a trusted training partner, drill the complete gogoplata sequence from mission control entry through shin placement and head control. Partner provides 20-30% resistance, allowing you to feel realistic body positioning while maintaining technical precision. Practice the hand grips on the head and pulling mechanics with minimal pressure. Introduce the concept of the non-choking leg as an anchor. Begin recognizing when the position is properly locked versus when adjustments are needed.
 
 **Phase 3: Progressive Resistance and Transition Chains** - Executing gogoplata against increasing defensive resistance and developing transition awareness to alternative submissions
-Increase partner resistance to 50-70% while drilling the full submission. Practice recognizing when opponent is defending effectively and transitioning to triangle choke or omoplata instead of forcing the gogoplata. Drill the triangle-to-gogoplata and gogoplata-to-triangle chains. Begin applying light finishing pressure with careful attention to partner's safety signals. Work on timing the shin placement during the brief window when opponent's posture is broken.
+Increase partner resistance to 50-70% while drilling the full submission. Practice recognizing when opponent is defending effectively and transitioning to triangle choke or omoplata instead of forcing the gogoplata. Drill the triangle-to-gogoplata and gogoplata-to-triangle chains. Stop where the shin touches the throat: your partner taps there, before it presses. Work on timing the shin placement during the brief window when opponent's posture is broken.
 
 **Phase 4: Live Application and Competition Integration** - Implementing gogoplata in live rolling with full resistance while maintaining safety awareness and chain attack mentality
 Attempt gogoplata during live training rounds against progressively skilled training partners. Focus on recognizing when the submission opportunity presents itself naturally from rubber guard rather than forcing entries. Develop the instinct to release and transition when the position is not properly secured. Train the safety awareness to apply pressure gradually even under competition-like intensity. Refine timing, adjust for different body types, and build confidence in the submission as a genuine finishing threat within your overall guard game.

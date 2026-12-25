@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Inside Sankaku Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the kneebar from Inside Sankaku. Recognition cues, escape techniques, and defensive protocols to protect your knee joint in leg entanglement situations."
+description: "The Kneebar from Inside Sankaku starts when their hands go from heel to ankle. Keep that foot moving, bend your knee hard and slip out as the grip changes."
 ---
 
 
@@ -53,7 +53,7 @@ description: "Defend against the kneebar from Inside Sankaku. Recognition cues, 
       "name": "How do you recognise the attacker switching from heel hook to kneebar in Inside Sankaku?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary recognition cues are: the attacker releases their heel hook grip configuration and reaches toward your ankle or lower shin, you feel your foot being directed toward their armpit rather than their hands working your heel, their hip orientation shifts to face the back of your knee, and you feel increased squeeze pressure from their knees closing around your thigh above the knee joint. Recognizing these cues during the transition window is critical for successful defense."
+        "text": "The primary recognition cues are: the attacker releases their heel hook grip configuration and reaches toward your ankle or lower shin, you feel your foot being directed toward their armpit rather than their hands working your heel, their hips shift onto the front of your knee, and you feel increased squeeze pressure from their knees closing around your thigh above the knee joint. Recognizing these cues during the transition window is critical for successful defense."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "Defend against the kneebar from Inside Sankaku. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Inside Sankaku Defender",
-  "description": "Defend against the kneebar from Inside Sankaku. Recognition cues, escape techniques, and defensive protocols to protect your knee joint in leg entanglement situations.",
+  "description": "The Kneebar from Inside Sankaku starts when their hands go from heel to ankle. Keep that foot moving, bend your knee hard and slip out as the grip changes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -209,7 +209,7 @@ Defending the kneebar from Inside Sankaku requires recognizing the grip transiti
 
 - Attacker releases heel hook grip configuration and reaches toward your ankle or lower shin instead
 - Feeling of your foot being pulled toward or trapped under the attacker's armpit rather than their hands working your heel
-- Attacker's hips shifting to face the back of your knee rather than staying oriented toward your heel
+- Attacker's hips shifting onto the front of your knee rather than staying oriented toward your heel
 - Increasing squeeze pressure around your thigh above the knee joint from the attacker's knees closing together
 
 
@@ -338,10 +338,10 @@ Partner slowly demonstrates the transition from heel hook to kneebar while you f
 Practice each defensive option in isolation against a cooperative partner. Drill boot escapes, active knee bending, and hip escape recoveries separately until each technique is smooth and automatic. Partner provides the kneebar setup but does not resist your escape attempts.
 
 **Phase 3: Progressive Resistance Defense** - Applying correct defenses against increasing pressure
-Partner increases resistance from light to moderate while you practice selecting and executing the appropriate defense based on timing and position. Learn to assess which defense is available at each phase of the kneebar development and when to tap instead of escape.
+Partner increases resistance from light to moderate while you practice selecting and executing the appropriate defense based on timing and position. Partner stops at each phase without pressing. Learn which defense is available there: once the ankle is trapped and you cannot bend the knee again at once, tap.
 
 **Phase 4: Live Positional Defense** - Full defensive application under realistic conditions
-Start in Inside Sankaku bottom with partner free to attack heel hooks and kneebars at full intensity. Practice recognizing which attack is developing, selecting the correct defensive response, and executing under pressure. Includes tap awareness training and energy management.
+Start in Inside Sankaku bottom with partner free to attack heel hooks and kneebars at full intensity. Practice recognizing which attack is developing, selecting the correct defensive response, and executing under pressure. Includes tap awareness training and energy management. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses.
 
 
 

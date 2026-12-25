@@ -45,7 +45,7 @@ description: "Kimura from an established triangle entanglement, with attack and 
     {
       "@type": "HowToStep",
       "name": "Apply controlled finishing pressure",
-      "text": "Increase pressure progressively only while the joint alignment and control remain established.",
+      "text": "Increase pressure progressively only while the joint alignment and control remain established. At firm resistance, hold there and wait for the tap.",
       "position": 5
     },
     {
@@ -260,7 +260,7 @@ Kimura from Triangle Control is a distinct submission state: the bottom player r
 2. **Identify the available arm position**: Confirm that the arm position supports a bent arm with internal shoulder rotation attack.
 3. **Secure the wrist and elbow**: Keep the elbow bent and control the wrist while using the triangle entanglement to limit the opponent’s posture.
 4. **Address the defensive grip**: If the opponent connects their hands, preserve control and address the connection before adding pressure.
-5. **Apply controlled finishing pressure**: Increase pressure progressively only while the joint alignment and control remain established.
+5. **Apply controlled finishing pressure**: Increase pressure progressively only while the joint alignment and control remain established. At firm resistance, hold there and wait for the tap.
 6. **Release or follow the defense**: Release immediately on a tap. If the opponent successfully protects the arm, reassess the triangle choke and other available branches.
 
 

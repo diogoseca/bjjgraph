@@ -4,7 +4,7 @@
 
 ---
 title: "Meathook Entry from Rubber Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Meathook Entry from Rubber Guard bottom. Master the 10th Planet shin-over-arm climb into Meathook control with step-by-step mechanics and timing windows."
+description: "In the Meathook Entry from Rubber Guard, keep your collar grip on the free side. Turn your hips toward the trapped arm, climb the shin and press the tricep."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Meathook Entry from Rubber Guard bottom. Master the 10
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Meathook Entry from Rubber Guard Attacker",
-  "description": "Execute the Meathook Entry from Rubber Guard bottom. Master the 10th Planet shin-over-arm climb into Meathook control with step-by-step mechanics and timing windows.",
+  "description": "In the Meathook Entry from Rubber Guard, keep your collar grip on the free side. Turn your hips toward the trapped arm, climb the shin and press the tricep.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

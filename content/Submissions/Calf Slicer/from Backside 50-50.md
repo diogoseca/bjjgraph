@@ -204,7 +204,7 @@ This submission serves as a critical secondary threat within the backside 50-50 
 
 - Recognize the calf slicer opportunity when opponents bend their knee defensively against heel hook threats - their defense creates your attack
 
-- Apply compression gradually in training, allowing time for your partner to tap before tissue damage occurs
+- Apply compression gradually, in training and in competition, and stop when the calf is firmly pressed: hold there for the tap
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -224,7 +224,7 @@ This submission serves as a critical secondary threat within the backside 50-50 
 
 - **Extend hips to generate compression**: Bridge your hips forward and upward while pulling the opponent's foot toward your chest. This foldin...
 
-- **Apply controlled finishing pressure**: Increase compression gradually by extending your hips further while maintaining foot control and fig...
+- **Apply controlled finishing pressure**: Increase compression gradually by extending your hips a little further while maintaining foot contro...
 
 
 ### Common Mistakes
@@ -299,7 +299,7 @@ This submission serves as a critical secondary threat within the backside 50-50 
 ## Variations
 
 
-**Figure-Four Reinforced Calf Slicer**: Lock your outside leg over your attacking shin in a figure-four before extending hips. This reinforced structure prevents your shin from being pushed out and amplifies compression force significantly. (When to use: When the opponent is actively resisting and you need maximum compression power to finish against a strong defender)
+**Figure-Four Reinforced Calf Slicer**: Lock your outside leg over your attacking shin in a figure-four before extending hips. This reinforced structure prevents your shin from being pushed out and amplifies compression force significantly. (When to use: When the opponent keeps pushing your shin out. It presses much harder, so go even more slowly and stop at the first firm resistance)
 
 
 **Heel Hook to Calf Slicer Transition**: Begin attacking the heel hook to force the opponent to bend their knee and hide the heel. As they defend by curling the leg, immediately redirect your shin behind their knee and switch to the calf slicer. (When to use: When the opponent has strong heel hook defense and consistently hides their heel by bending the knee deeply)

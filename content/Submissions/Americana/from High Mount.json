@@ -1,7 +1,7 @@
 {
   "name": "Americana from High Mount",
   "description": "From High Mount, the Americana pins their wrist to the mat before the figure four. Squeeze your elbows together and drag the wrist in an arc to their hip.",
-  "summary": "The Americana from High Mount is a figure-four shoulder lock where the top player pins the opponent's wrist to the mat and rotates the arm toward the hip, torquing the shoulder joint until they tap.",
+  "summary": "The Americana from High Mount is a figure-four shoulder lock where the top player pins the opponent's wrist to the mat and rotates the arm toward the hip to firm resistance in the shoulder, held there for the tap.",
   "tags": [
     "bjj",
     "submission",
@@ -169,7 +169,7 @@
   ],
   "attacker": {
     "name": "Americana from High Mount Attacker",
-    "description": "Execute the Americana shoulder lock from High Mount. Attacking guide covering wrist isolation, figure-four grip establishment, paint stroke finishing, and countering defensive responses.",
+    "description": "High Mount pins their shoulder blade with your weight for the Americana. Pick the arm within reach, lock the figure four and turn it slowly to the hip.",
     "overview": "Attacking the Americana from high mount gives you a structural advantage unmatched by other positions. Your weight pins the opponent's shoulder blade to the mat, creating a fixed pivot point for the rotational shoulder lock. The high knee position prevents bridging and severely limits defensive arm movement, allowing deliberate wrist isolation and grip establishment without the urgency required from less dominant positions. Patience and methodical pressure define this attack—the position does most of the work for you. The key is recognizing that your positional dominance means you can take time to establish grips correctly rather than rushing and creating scramble opportunities.",
     "key_principles": [
       "Maintain forward weight distribution through your hips onto the opponent's upper chest throughout the entire attack sequence to prevent bridge escapes",
@@ -220,8 +220,8 @@
       {
         "step_number": 6,
         "action": "Apply Finishing Pressure",
-        "description": "As the wrist reaches the midpoint of the arc (roughly beside their ear), increase downward pressure through your figure-four while continuing the rotational arc toward the hip. The shoulder should now be at its end range of external rotation. Maintain steady pressure and wait for the tap—do not jerk or spike. If the opponent has not tapped, hold position and apply incremental pressure.",
-        "timing": "2-3 seconds of sustained finishing pressure before tap"
+        "description": "As the wrist reaches the midpoint of the arc (roughly beside their ear), increase downward pressure through your figure-four while continuing the rotational arc toward the hip. Stop where the shoulder first resists: that is its end, wherever the wrist is. Maintain steady pressure and wait for the tap—do not jerk or spike. If the opponent has not tapped, hold and add nothing: ask them, or let go.",
+        "timing": "3-5 seconds, slowly, then hold"
       },
       {
         "step_number": 7,
@@ -234,7 +234,7 @@
       {
         "counter": "Straightening the arm to prevent figure-four grip establishment",
         "effectiveness": "High",
-        "your_response": "Immediately transition to armbar—the straightened arm is the exact position you need for the armbar finish. Step over the head and fall back for the armbar, using their defensive reaction as your setup.",
+        "your_response": "Immediately transition to armbar—the straightened arm is the exact position you need for the armbar finish. Step over the head and sit back slowly for the armbar, without lifting, using their defensive reaction as your setup.",
         "targets_outcome": "High Mount/Top"
       },
       {
@@ -318,7 +318,7 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the Americana from High Mount primarily attack?",
-        "answer": "The Americana primarily attacks the glenohumeral (shoulder) joint by forcing external rotation beyond its natural range of motion. The rotational pressure stresses the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the labrum. Secondary stress is placed on the AC joint and biceps tendon. The mechanism is a forced external rotation with the elbow pinned as a fulcrum, creating a lever that amplifies rotational force on the shoulder joint.",
+        "answer": "The Americana primarily attacks the glenohumeral (shoulder) joint by turning it outward to the end of its range. The rotational pressure stresses the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the labrum. Secondary stress is placed on the AC joint and biceps tendon. The mechanism is a forced external rotation with the elbow pinned as a fulcrum, creating a lever that amplifies rotational force on the shoulder joint.",
         "safety_critical": false,
         "answer_line": "Shoulder joint forced outward",
         "distractors": {
@@ -333,9 +333,9 @@
       },
       {
         "question": "From High Mount, they straighten the arm as you set the Americana figure-four—what do you do?",
-        "answer": "A straightened arm is actually an invitation to armbar rather than a failed Americana attempt. Immediately transition by stepping your leg over their head, controlling the straightened arm at the wrist with both hands, and falling back for the armbar finish. The key is recognizing that the opponent's defensive reaction to the Americana creates the exact arm position needed for the armbar. This is why the Americana-to-armbar chain is one of the highest-percentage sequences from high mount.",
+        "answer": "A straightened arm is actually an invitation to armbar rather than a failed Americana attempt. Immediately transition by stepping your leg over their head, controlling the straightened arm at the wrist with both hands, and sitting back slowly, without lifting: the arm is straight already. The key is recognizing that the opponent's defensive reaction to the Americana creates the exact arm position needed for the armbar. This is why the Americana-to-armbar chain is one of the highest-percentage sequences from high mount.",
         "safety_critical": false,
-        "answer_line": "Step over head, fall back, armbar",
+        "answer_line": "Step over head, sit back slowly",
         "distractors": {
           "plausible": [
             "Force the figure-four anyway",
@@ -363,7 +363,7 @@
       },
       {
         "question": "Your opponent begins bridging as you have the figure-four locked - how do you maintain the attack?",
-        "answer": "Drive your hips down into their chest and widen your base slightly by spreading your knees. If they bridge toward the attacked arm side, use the bridge momentum to transition to technical mount while maintaining the figure-four grip if possible—the Americana can often be finished from technical mount with a modified angle. If they bridge away from the attacked arm, their bridge actually increases rotational pressure on the shoulder, potentially accelerating the tap. The key is staying heavy and using their movement rather than fighting it.",
+        "answer": "Drive your hips down into their chest and widen your base slightly by spreading your knees. If they bridge toward the attacked arm side, use the bridge momentum to transition to technical mount while maintaining the figure-four grip if possible—the Americana can often be finished from technical mount with a modified angle. If they bridge away from the attacked arm, their bridge turns the shoulder by itself: turn it no further until they lie flat again. The key is staying heavy and using their movement rather than fighting it.",
         "safety_critical": false,
         "answer_line": "Drive hips down, spread your knees",
         "distractors": {
@@ -408,9 +408,9 @@
       },
       {
         "question": "Your opponent grabs their own belt to resist the arm rotation - how do you break this grip?",
-        "answer": "Several options exist for breaking the belt grip. First, insert your fingers under their grip hand and peel it away while maintaining your figure-four on the wrist—strip the weakest fingers first (pinky and ring finger). Second, drive their elbow toward the mat with increased downward pressure through your figure-four, which stretches their arm and makes maintaining the grip progressively harder. Third, if the grip proves difficult to break, switch targets—attack the other arm or transition to a cross-collar choke while both their hands are occupied below their waist.",
+        "answer": "Several options exist for breaking the belt grip. First, insert your fingers under their grip hand and peel it away while maintaining your figure-four on the wrist—strip the weakest fingers first (pinky and ring finger). Second, hold the figure-four still, keep your weight on their chest and let their grip tire; stop the moment it opens. Third, if the grip proves difficult to break, switch targets—attack the other arm or transition to a cross-collar choke while both their hands are occupied below their waist.",
         "safety_critical": false,
-        "answer_line": "Strip pinky/ring, drive elbow down",
+        "answer_line": "Strip pinky/ring, lock stays still",
         "distractors": {
           "plausible": [
             "Yank the wrist away hard",
@@ -423,7 +423,7 @@
       },
       {
         "question": "What grip adjustments are needed if the opponent has unusually flexible shoulders?",
-        "answer": "Against flexible opponents, the standard paint stroke arc may not generate enough rotational pressure to force the tap. Adjust by driving the wrist further toward the hip rather than stopping at the standard finishing point, extending the arc of rotation. You can also increase the leverage by lifting your elbow slightly to create a steeper downward angle on the wrist while keeping their elbow pinned. If flexibility prevents the finish entirely, use the Americana attempt as a setup to chain into armbar or transition to mounted triangle, as their flexibility defense still commits their arm to a vulnerable position.",
+        "answer": "Against flexible opponents, the standard paint stroke arc may not generate enough rotational pressure to force the tap. Follow the arc slowly further toward the hip until the shoulder first resists: that resistance is the end, not a mark on the mat. You can also increase the leverage by lifting your elbow slightly to create a steeper downward angle on the wrist while keeping their elbow pinned. If flexibility prevents the finish entirely, use the Americana attempt as a setup to chain into armbar or transition to mounted triangle, as their flexibility defense still commits their arm to a vulnerable position.",
         "safety_critical": false,
         "answer_line": "Drive wrist further toward hip",
         "distractors": {
@@ -462,7 +462,7 @@
             "Loosen grip, keep mount pressure"
           ],
           "trap": [
-            "Let go and drop the arm"
+            "Press down once more, then let go"
           ]
         }
       }
@@ -489,7 +489,7 @@
   },
   "defender": {
     "name": "Americana from High Mount Defender",
-    "description": "Defend the Americana shoulder lock from High Mount. Recognition cues, escape timing, and defensive techniques to survive this dominant position submission attack.",
+    "description": "When the Americana comes from High Mount, clasp your hands or grab your lapel before the wrist is pinned. Once you cannot stop the rotation, tap early.",
     "overview": "Defending the Americana from high mount requires early recognition and immediate action. Once the figure-four grip is secured, your options diminish rapidly because the attacker's weight prevents you from bridging or generating the rotational force needed to free your arm. Survival depends on preventing wrist isolation in the first place, timing defensive bridges during grip transitions, and understanding that your best escape windows occur when the attacker commits weight to establishing the submission grip. The fundamental defensive principle is that every offensive adjustment the attacker makes requires a weight shift—and weight shifts create escape opportunities that you must be prepared to exploit instantly.",
     "key_principles": [
       "Keep elbows tight to your ribs at all times—the Americana requires wrist isolation, so denying access to your wrist is your first line of defense",
@@ -530,7 +530,7 @@
       },
       {
         "action": "Turn your body toward the attacked arm to reduce external rotation range and relieve shoulder pressure",
-        "when_to_use": "When the figure-four is already locked and the paint stroke has begun—this is a late-stage survival defense",
+        "when_to_use": "At once when the figure-four is locked and the paint stroke begins: one try, and if the pressure does not go, tap",
         "targets_outcome": "High Mount/Top",
         "if_successful": "Reduces the available rotational range enough to survive the current attempt, potentially forcing the attacker to reset or transition",
         "risk": "Turning exposes your back and may allow the attacker to transition to technical mount or take the back"
@@ -606,7 +606,7 @@
       },
       {
         "question": "What defensive options are available against the Americana from High Mount?",
-        "answer": "The primary defensive options in order of preference are: (1) keep elbows tight and hands clasped to prevent wrist isolation entirely, (2) fight the wrist pin aggressively during the initial grip phase, (3) bridge toward the attacked arm when the attacker shifts weight for the grip transition, (4) straighten the arm as a last resort to prevent figure-four establishment while accepting armbar risk, and (5) turn toward the attacked arm to reduce rotational range if the lock is already established. The key is defending early—each progressive stage offers fewer options.",
+        "answer": "The primary defensive options in order of preference are: (1) keep elbows tight and hands clasped to prevent wrist isolation entirely, (2) fight the wrist pin aggressively during the initial grip phase, (3) bridge toward the attacked arm when the attacker shifts weight for the grip transition, (4) straighten the arm as a last resort to prevent figure-four establishment while accepting armbar risk, and (5) turn toward the attacked arm to reduce rotational range as the lock is being closed; once it is closed and the arm turns, tap. The key is defending early—each progressive stage offers fewer options.",
         "safety_critical": false,
         "answer_line": "Elbows tight, hands clasped",
         "distractors": {
@@ -664,7 +664,7 @@
       {
         "phase": "Phase 3: Late Defense and Escape",
         "focus": "Escaping after the figure-four is locked",
-        "description": "Start with the figure-four already established (partner holds position without applying the paint stroke). Practice turning toward the attacked arm, bridging under the locked grip, and timing escapes during the attacker's adjustment moments. Accept that success rate will be low—the goal is developing options for worst-case scenarios. Always practice tapping at appropriate thresholds."
+        "description": "Start with the figure-four already established (partner holds it loosely, turns nothing, and lets go if your shoulder begins to turn). Practice turning toward the attacked arm, bridging under the locked grip, and timing escapes during the attacker's adjustment moments. Accept that success rate will be low—the goal is developing options for worst-case scenarios. Always practice tapping at appropriate thresholds."
       },
       {
         "phase": "Phase 4: Live Positional Defense",

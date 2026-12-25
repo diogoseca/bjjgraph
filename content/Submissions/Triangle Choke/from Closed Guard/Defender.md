@@ -67,7 +67,7 @@ description: "Defending the Triangle Choke from Closed Guard means posture first
       "name": "Triangle locked on you: which way should you turn?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Turn toward the choking leg - the leg whose knee is pressed against the side of your neck. Turning this direction compresses the space between your shoulder and the attacker's thigh, reducing the pressure the knee can apply to your neck. Turning away from the choking leg exposes the vulnerable back of your neck to the choking knee and actually increases the bilateral compression. Additionally, turning away creates the exact rotation the attacker needs to transition to omoplata on your trapped arm, adding a second submission threat."
+        "text": "Turn toward the choking leg - the leg whose knee is pressed against the side of your neck. Turning this direction compresses the space between your shoulder and the attacker's thigh, reducing the pressure the knee can apply to your neck. Turning away from the choking leg exposes the vulnerable back of your neck to the choking knee and actually increases the bilateral compression. Additionally, turning away creates the exact rotation the attacker needs to transition to omoplata on your trapped arm, adding a second submission threat. If one turn does not ease the pressure on both sides of your neck, tap."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defending the Triangle Choke from Closed Guard means posture first
       "name": "Locked Triangle: what must you do before freeing your trapped arm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pulling the trapped arm straight back while the triangle is locked feeds directly into an armbar. The attacker simply pivots their legs over your face while your arm is already extended from the extraction attempt, creating a fully locked armbar position. The arm extraction movement also temporarily increases space in the triangle, allowing the attacker to adjust their angle or deepen the lock. Instead of pulling the arm out directly, you must first address the triangle structure by turning toward the choking leg or stacking to change the angle, then extract the arm from a position where the armbar transition is blocked by your body positioning."
+        "text": "Pulling the trapped arm straight back while the triangle is locked feeds directly into an armbar. The attacker simply pivots their legs over your face while your arm is already extended from the extraction attempt, creating a fully locked armbar position. The arm extraction movement also temporarily increases space in the triangle, allowing the attacker to adjust their angle or deepen the lock. Instead of pulling the arm out directly, you must first address the triangle structure by turning toward the choking leg or stacking to change the angle, then extract the arm from a position where the armbar transition is blocked by your body positioning. Once both sides of your neck are pressed, tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defending the Triangle Choke from Closed Guard means posture first
       "name": "Locked Triangle: which warning signs mean you must tap now?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The first sign is the one to tap to: the triangle is locked, it presses on both sides of your neck and you cannot open it or regain posture. Do not wait for the later signs: vision narrowing or darkening at the edges (tunnel vision), hearing becoming muffled or distant, difficulty thinking clearly, muscles that relax despite wanting to resist, or a warm or tingling sensation in your face. They mean you are already late, as unconsciousness can follow within seconds. In training, there is no tactical benefit to pushing past these warning signs - tap, reset, and drill the defense from an earlier stage."
+        "text": "The first sign is the one to tap to: the triangle is locked, it presses on both sides of your neck and you cannot open it or regain posture. Do not wait for the later signs: vision narrowing or darkening at the edges (tunnel vision), hearing becoming muffled or distant, difficulty thinking clearly, muscles that relax despite wanting to resist, or a warm or tingling sensation in your face. They mean you are already late, as unconsciousness can follow within seconds. There is no benefit in pushing past these warning signs - tap, reset, and drill the defense from an earlier stage."
       }
     }
   ]
@@ -202,7 +202,7 @@ description: "Defending the Triangle Choke from Closed Guard means posture first
 
 Defending the triangle choke from closed guard is one of the most essential defensive skills in Brazilian Jiu-Jitsu, as the triangle is among the most common submissions attempted from bottom position. The defender's challenge is multi-layered: first recognizing the attack before the triangle locks, then neutralizing the choking mechanics if caught, and finally escaping to a safe position without exposing themselves to the armbar-omoplata chain that the attacker will use to punish poor defensive decisions. Understanding that the triangle becomes exponentially harder to escape once the attacker achieves proper angle, ankle lock, and posture break is critical - early recognition and immediate defensive action are far more effective than late-stage escape attempts.
 
-The defensive framework against the triangle from closed guard operates on a timeline. Prevention is the highest-percentage defense - maintaining proper posture, keeping elbows tight, and never allowing one arm to be isolated inside the guard eliminates the triangle threat entirely. If the attacker begins setting up by controlling a wrist and opening their guard, the defender's window for posture recovery is narrow but still available. Once the leg swings over the shoulder, defensive options narrow to stacking, turning, and arm extraction. After the triangle is fully locked with proper angle, the defender faces a race against time before the blood choke takes effect, making composed technical defense essential over panicked escape attempts.
+The defensive framework against the triangle from closed guard operates on a timeline. Prevention is the highest-percentage defense - maintaining proper posture, keeping elbows tight, and never allowing one arm to be isolated inside the guard eliminates the triangle threat entirely. If the attacker begins setting up by controlling a wrist and opening their guard, the defender's window for posture recovery is narrow but still available. Once the leg swings over the shoulder, defensive options narrow to stacking, turning, and arm extraction. After the triangle is fully locked with proper angle, the defender has one composed try left. If the pressure on both sides of the neck does not ease at once, tap.
 
 Successful triangle defense requires understanding the attacker's mechanics in reverse. The defender must address the three pillars that make the triangle effective: angle (by squaring up), posture (by driving upward), and arm isolation (by extracting or repositioning the trapped arm). Each defensive action carries risk - posturing can feed the armbar, turning can open the omoplata, and stacking without technique can worsen the choke. This is why systematic defensive training that accounts for the attacker's follow-up options is essential for developing reliable triangle defense at the purple belt level and above.
 
@@ -294,21 +294,21 @@ Successful triangle defense requires understanding the attacker's mechanics in r
 - **When to use**: When triangle is partially locked but opponent has not yet achieved proper angle; most effective in the first 2-3 seconds after leg swings over shoulder
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Opponent's triangle loosens as their hips are compressed, allowing you to extract arm and recover to closed guard top or begin passing
-- **Risk**: If opponent has good angle, stacking can actually tighten the choke; also exposes you to omoplata if they redirect your forward pressure
+- **Risk**: If opponent has good angle, stacking can actually tighten the choke; also exposes you to omoplata if they redirect your forward pressure; if both sides of your neck are pressed, tap
 
 ### 2. Turn toward the choking leg and drive shoulder into opponent's inner thigh to create space and relieve neck pressure
 
 - **When to use**: When triangle is locked and stacking is not possible due to opponent's angle; turning toward the choking leg relieves the most pressure
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Pressure on neck is relieved, creating window to extract trapped arm and begin working to pass or recover posture
-- **Risk**: If you turn too far, opponent can transition to armbar on your trapped arm; must maintain awareness of arm position during the turn
+- **Risk**: If you turn too far, opponent can transition to armbar on your trapped arm; must maintain awareness of arm position during the turn; if both sides of your neck are pressed, tap
 
 ### 3. Stand up in base while maintaining posture and drive opponent's hips to the mat to break the triangle configuration
 
 - **When to use**: When you still have base and opponent's triangle is not fully locked; requires good balance and timing before they complete the lock
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: Standing breaks the triangle's structural advantage; you can then work to pass guard or shake loose the triangle entirely
-- **Risk**: Opponent may transition to armbar from the standing triangle position; in competition, slamming from standing triangle is illegal
+- **Risk**: Opponent may transition to armbar from the standing triangle position; never lift and drop them: a slam lands on their neck, and it is illegal in competition
 
 ### 4. Two-on-one grip break on controlling hand while driving posture upward to prevent triangle lock completion
 
@@ -329,8 +329,8 @@ Successful triangle defense requires understanding the attacker's mechanics in r
 
 - Stack and pass - drive weight forward to compress opponent's triangle, walk hands toward their head to fold them, then extract trapped arm and pass to side control as their triangle loosens under compression
 - Turn and extract - turn body toward the choking leg side to relieve neck pressure, use free hand to push opponent's knee off your neck while extracting trapped arm backward, then recover posture and re-establish guard top position
-- Stand and break - post on both feet and drive upward to standing position, use height advantage to break triangle geometry by straightening your posture completely, then work to open and pass the guard
-- Shoulder walk escape - with posture partially recovered, walk shoulders backward while keeping chin tucked to gradually create space between your neck and opponent's legs, extracting yourself incrementally from the triangle
+- Stand and break - post on both feet and drive upward to standing position, break the triangle geometry by straightening your posture completely, without lifting or dropping them, then work to open and pass the guard
+- Shoulder walk escape - with posture partially recovered and before both sides of your neck are pressed, walk shoulders backward while keeping chin tucked to gradually create space between your neck and opponent's legs, extracting yourself incrementally from the triangle
 
 
 </section>
@@ -367,7 +367,7 @@ Use the stack defense to fold opponent and pass directly to side control as thei
 ### 2. Panicking and attempting explosive posture recovery without addressing the ankle lock behind your neck
 
 - **Consequence**: Explosive upward movement while triangle is locked can actually tighten the choke by driving your own neck into the triangle; also wastes critical energy
-- **Correction**: First address the triangle structure by turning or stacking to relieve pressure, then work posture recovery gradually while monitoring the choke tightness
+- **Correction**: First address the triangle structure by turning or stacking to relieve pressure, then work posture recovery gradually while monitoring the choke tightness; if the first of these does not ease it at once, tap
 
 ### 3. Allowing opponent to break your posture before defending - waiting too long to react to triangle setup
 
@@ -401,10 +401,10 @@ Partner attempts triangle setups from closed guard at 30% speed. Defender practi
 Partner initiates triangle setup at moderate speed. Defender practices the critical window between guard opening and triangle locking - pulling arm free, posturing up, and squaring shoulders before the ankle locks behind the knee. Drill two-on-one grip breaks and posture recovery against progressive resistance. Build automatic reactions to the recognition cues.
 
 **Phase 3: Locked Triangle Escapes** - Escaping fully locked triangles through stacking, turning, and standing
-Start with partner's triangle fully locked with proper angle. Defender practices each escape path separately - stack and pass, turn and extract, stand and break - against 50-70% resistance. Partner provides feedback on which escapes create armbar or omoplata openings. Develop ability to choose the correct escape based on attacker's angle and grip configuration.
+Start with partner's triangle locked at the proper angle, but not squeezed. Defender practices each escape path separately - stack and pass, turn and extract, stand and break - against 50-70% resistance, and taps as soon as both sides of the neck are pressed. Partner provides feedback on which escapes create armbar or omoplata openings. Develop ability to choose the correct escape based on attacker's angle and grip configuration.
 
 **Phase 4: Live Defense Against Submission Chains** - Defending triangle while managing armbar and omoplata threats
-Full resistance positional sparring where partner attacks triangle and follows up with armbar and omoplata based on defensive reactions. Defender must escape the triangle without getting caught in follow-up submissions. Builds the decision-making ability to choose defensive actions that don't feed the attacker's next technique in the chain.
+Full resistance positional sparring where partner attacks triangle and follows up with armbar and omoplata based on defensive reactions, closing every lock slowly. Defender must escape the triangle without getting caught in follow-up submissions, and taps early when caught. Builds the decision-making ability to choose defensive actions that don't feed the attacker's next technique in the chain.
 
 
 

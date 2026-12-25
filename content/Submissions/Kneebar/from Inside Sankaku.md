@@ -103,7 +103,7 @@ description: "The Kneebar from Inside Sankaku is there when they hide their heel
 
 <section id="overview" class="content-section">
 
-The kneebar from Inside Sankaku exploits the leg isolation already established by the entanglement to attack the posterior knee joint through controlled hip extension. When the opponent successfully defends the primary inside heel hook threat by hiding their heel against their own hip, the kneebar becomes a high-percentage secondary attack that leverages the existing control structure without requiring positional transition. The attacker redirects from heel hook grips to securing the opponent's ankle below the armpit while extending hips against the back of the knee, creating hyperextension pressure on the PCL, MCL, and joint capsule.
+The kneebar from Inside Sankaku exploits the leg isolation already established by the entanglement to attack the knee joint through controlled hip extension. When the opponent successfully defends the primary inside heel hook threat by hiding their heel against their own hip, the kneebar becomes a high-percentage secondary attack that leverages the existing control structure without requiring positional transition. The attacker redirects from heel hook grips to securing the opponent's ankle below the armpit while extending the hips just above the kneecap, creating hyperextension pressure on the PCL, MCL, and joint capsule.
 
 This attack is particularly effective from Inside Sankaku because the figure-four leg entanglement already restricts the opponent's hip mobility and prevents the rotational defense that normally defeats kneebars. The existing knee line control means the opponent cannot simply straighten their leg or turn to relieve pressure. Combined with the heel hook threat, the kneebar creates a submission dilemma where defending one attack exposes the other, forcing the opponent to address both threats simultaneously from a compromised position.
 
@@ -179,11 +179,11 @@ The kneebar from Inside Sankaku represents an essential component of a complete 
 
 - Secure the opponent's ankle deeply under your armpit before initiating any hip extension pressure against the knee
 
-- Align your hips directly behind the opponent's knee joint to create the optimal fulcrum for hyperextension force
+- Align your hips just above the opponent's kneecap to create the optimal fulcrum for hyperextension force
 
 - Squeeze knees together around the opponent's thigh above the knee to prevent bending and leg extraction
 
-- Apply progressive hip extension rather than explosive jerking to allow safe tapping in training
+- Apply progressive hip extension rather than explosive jerking to allow safe tapping, in competition too
 
 - Use the kneebar threat to force heel exposure, creating a submission dilemma that increases overall finishing rate
 
@@ -197,13 +197,13 @@ The kneebar from Inside Sankaku represents an essential component of a complete 
 
 - **Transition grip to ankle control**: Release your heel hook grips and immediately secure control of the opponent's ankle and lower shin. ...
 
-- **Adjust hip alignment**: Shift your hips to align directly behind the opponent's knee joint so your hip bones face the poster...
+- **Adjust hip alignment**: Shift your hips to sit just above the opponent's kneecap so your hip bones press on the front of the...
 
 - **Secure thigh control with knee squeeze**: Squeeze your knees together tightly around the opponent's thigh just above the knee joint. This uppe...
 
-- **Begin controlled hip extension**: Drive your hips forward progressively against the posterior side of the knee while pulling the trapp...
+- **Begin controlled hip extension**: Drive your hips forward progressively into the front of the leg, just above the kneecap, while pulli...
 
-- **Complete the finish with full extension**: Continue extending hips while maintaining tight thigh squeeze and deep ankle control until the oppon...
+- **Finish slowly and stop when the leg is straight**: Extend the hips slowly until the leg is straight or gives no more before that, then hold with a tigh...
 
 
 ### Common Mistakes
@@ -217,9 +217,9 @@ The kneebar from Inside Sankaku represents an essential component of a complete 
   - Consequence: Opponent pulls foot free before hip extension can generate meaningful pressure, wasting the kneebar attempt and potentially exposing your own legs
   - Correction: Trap the ankle deeply under your armpit with your arm clamping against the Achilles tendon. Keep your elbow pinched tight to your ribs and your forearm wrapped around the shin throughout the finish.
 
-- **Initiating hip extension pressure before establishing proper alignment behind the knee**
+- **Initiating hip extension pressure before the hips sit just above the kneecap**
   - Consequence: Force is directed at the wrong angle causing discomfort but not threatening the joint structures, wasting energy and giving the opponent time to organize their defense
-  - Correction: Position your hips directly behind the knee joint before initiating any extension. Verify the fulcrum point is correct by feeling hip bone contact against the posterior knee before committing to the finish.
+  - Correction: Position your hips just above the kneecap before initiating any extension. Verify the fulcrum point is correct by feeling hip bone contact on the front of the leg before committing to the finish.
 
 
 </section>
@@ -253,7 +253,7 @@ The kneebar from Inside Sankaku represents an essential component of a complete 
 
 - Feeling of your foot being pulled toward or trapped under the attacker's armpit rather than their hands working your heel
 
-- Attacker's hips shifting to face the back of your knee rather than staying oriented toward your heel
+- Attacker's hips shifting onto the front of your knee rather than staying oriented toward your heel
 
 - Increasing squeeze pressure around your thigh above the knee joint from the attacker's knees closing together
 
@@ -278,13 +278,13 @@ The kneebar from Inside Sankaku represents an essential component of a complete 
 ## Variations
 
 
-**Heel Hook Defense Transition**: When the opponent successfully hides their heel against their hip to defend the inside heel hook, transition to the kneebar by releasing heel hook grips, securing the ankle under your armpit, and redirecting hip extension against the posterior knee. The most common and highest-percentage entry. (When to use: When heel hook defense is strong and the heel remains hidden despite multiple grip attempts)
+**Heel Hook Defense Transition**: When the opponent successfully hides their heel against their hip to defend the inside heel hook, transition to the kneebar by releasing heel hook grips, securing the ankle under your armpit, and redirecting hip extension to the front of the leg, just above the kneecap. The most common and highest-percentage entry. (When to use: When heel hook defense is strong and the heel remains hidden despite multiple grip attempts)
 
 
 **Direct Kneebar Entry**: Skip the heel hook entirely and go directly to kneebar position from initial Inside Sankaku establishment. Trap the ankle immediately upon entering the entanglement and establish hip alignment for knee hyperextension. Catches opponents who are prepared only for heel hook threats. (When to use: Against strong heel hook defenders or when competition rules restrict heel hooks but allow kneebars)
 
 
-**Toe Hold to Kneebar Chain**: Begin with a toe hold attempt that forces the opponent to address rotational foot pressure. When they defend by pulling their foot back, redirect to the kneebar by switching from rotational grip to ankle control and hip extension against the newly exposed knee angle. (When to use: When the opponent reacts predictably to toe hold threats, creating the kneebar opening through their defensive movement)
+**Toe Hold to Kneebar Chain**: Begin with a toe hold, turned slowly and never past the first resistance, that makes the opponent address the foot. When they defend by pulling their foot back, redirect to the kneebar by switching from rotational grip to ankle control and hip extension against the newly exposed knee angle. (When to use: When the opponent reacts predictably to toe hold threats, creating the kneebar opening through their defensive movement)
 
 
 

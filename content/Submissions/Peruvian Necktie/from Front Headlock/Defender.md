@@ -61,7 +61,7 @@ description: "Defend against the Peruvian Necktie from front headlock. Recogniti
       "name": "What is the safest way to tap to the Peruvian Necktie and when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately once the leg is over your head, the grip is locked, and the sit-through begins. Do not wait to see if you can survive — this choke produces unconsciousness within seconds of a clean lock and you may not have time to tap once it fully sets. Use a clear hand tap on the attacker's body or the mat, combined with a verbal tap if possible. Because your far arm may be trapped, ensure your near hand is free to tap. If both hands are trapped, tap with your feet on the mat and verbalize loudly. Never attempt to tough out a locked Peruvian Necktie in training."
+        "text": "Tap immediately once the leg is over your head, the grip is locked, and the sit-through begins. Do not wait to see if you can survive — this choke produces unconsciousness within seconds of a clean lock and you may not have time to tap once it fully sets. Use a clear hand tap on the attacker's body or the mat, combined with a verbal tap if possible. Because your far arm may be trapped, ensure your near hand is free to tap. If both hands are trapped, tap with your feet on the mat and verbalize loudly. Never attempt to tough out a locked Peruvian Necktie."
       }
     },
     {

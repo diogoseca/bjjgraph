@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Crackhead Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "A triangle from Crackhead Control requires changing the two-leg high clinch into a head-and-one-arm enclosure, establishing the angle, and releasing immediately at a tap."
+description: "For the Triangle Choke from Crackhead Control, leave only their head and one arm between your legs. Put a leg across the shoulder line, lock it and angle off."
 ---
 
 
@@ -45,7 +45,7 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
     {
       "@type": "HowToStep",
       "name": "Apply controlled pressure",
-      "text": "Apply pressure gradually with close attention to the partner's signal; never wait for visible distress or fading resistance.",
+      "text": "Apply pressure gradually with close attention to the partner's signal; never wait for visible distress or fading resistance. When your legs have closed both sides of the neck, keep them as they are and wait for the tap. Open them at once at the tap, or if they go limp or quiet.",
       "position": 5
     },
     {
@@ -124,7 +124,7 @@ description: "A triangle from Crackhead Control requires changing the two-leg hi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Crackhead Control Attacker",
-  "description": "A triangle from Crackhead Control requires changing the two-leg high clinch into a head-and-one-arm enclosure, establishing the angle, and releasing immediately at a tap.",
+  "description": "For the Triangle Choke from Crackhead Control, leave only their head and one arm between your legs. Put a leg across the shoulder line, lock it and angle off.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -275,7 +275,7 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 2. **Create the one-arm-out shape**: Separate the arm configuration so the head and only one arm remain in the intended triangle enclosure.
 3. **Place the choking leg**: Bring the leg across the shoulder line while preserving a comfortable hip and knee angle.
 4. **Close and align the triangle**: Set the figure-four and body angle around the head and one arm before adding any closing pressure.
-5. **Apply controlled pressure**: Apply pressure gradually with close attention to the partner's signal; never wait for visible distress or fading resistance.
+5. **Apply controlled pressure**: Apply pressure gradually with close attention to the partner's signal; never wait for visible distress or fading resistance. When your legs have closed both sides of the neck, keep them as they are and wait for the tap. Open them at once at the tap, or if they go limp or quiet.
 6. **Release immediately**: Release fully on any tap or verbal signal. Any loss of responsiveness ends the drill immediately.
 
 

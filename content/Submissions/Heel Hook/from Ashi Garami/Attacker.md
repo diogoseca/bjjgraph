@@ -51,13 +51,13 @@ description: "The Heel Hook from Ashi Garami is taken when a chance opens, not f
     {
       "@type": "HowToStep",
       "name": "Initiate progressive hip rotation",
-      "text": "Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped knee while maintaining the foot clamped to your chest. The rotation must be gradual and progressive over five to seven seconds minimum in training, generating twisting force through the tibia into the knee ligaments.",
+      "text": "Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped knee while maintaining the foot clamped to your chest. The rotation must be gradual and progressive over five to seven seconds minimum, in competition too, generating twisting force through the tibia into the knee ligaments.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Follow through to finish or advance",
-      "text": "Continue progressive rotation until the opponent taps, or if they successfully defend by straightening or stripping, immediately transition the defensive reaction into a positional advancement by threading deeper for Inside Ashi or following their roll to establish Saddle control where finishing percentages increase dramatically.",
+      "text": "When the slack is gone, stop the rotation, hold, and wait for the tap. If they successfully defend by straightening or stripping, immediately transition the defensive reaction into a positional advancement by threading deeper for Inside Ashi or following their roll to establish Saddle control where finishing percentages increase dramatically.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "The Heel Hook from Ashi Garami is taken when a chance opens, not f
       "name": "Why does the heel hook produce minimal pain before causing structural damage to the knee?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Knee ligaments have significantly fewer pain receptors compared to joint capsules and tendons targeted by other submissions like armbars or kimuras. The rotational stress on the ACL, MCL, and LCL can exceed their structural failure threshold before the defender experiences meaningful pain signals. This is why early tap recognition based on positional awareness rather than pain is critical for safe training and competition."
+        "text": "Knee ligaments have few pain receptors. The rotational stress on the ACL, MCL, and LCL can exceed their structural failure threshold before the defender experiences meaningful pain signals. This is why early tap recognition based on positional awareness rather than pain is critical for safe training and competition. The same holds for armbars and kimuras, where damage can also come before pain."
       }
     },
     {
@@ -323,8 +323,8 @@ Attacking the heel hook from outside Ashi Garami requires understanding that thi
 3. **Capture the heel**: Thread your primary hand from the outside of the opponent's foot underneath the Achilles tendon, cupping the heel bone so it sits firmly in the crook of your wrist. The palm wraps the calcaneus, not the forefoot or toes, establishing the primary connection point for transmitting rotational force into the knee joint. (Timing: 1-2 seconds)
 4. **Establish figure-four grip**: Lock a figure-four grip by clasping your free hand around the wrist of your heel-gripping hand, creating a closed loop around the opponent's heel and lower leg that resists stripping from multiple angles and provides mechanical advantage for controlled rotation without muscular fatigue. (Timing: 1 second)
 5. **Clamp foot to chest and control knee line**: Pull the captured foot tight against your sternum, eliminating all space between the foot and your torso. Simultaneously pinch your knees together firmly around the opponent's thigh to control the knee line, creating a fulcrum point that prevents their knee from rotating freely with the heel hook pressure. (Timing: 1 second)
-6. **Initiate progressive hip rotation**: Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped knee while maintaining the foot clamped to your chest. The rotation must be gradual and progressive over five to seven seconds minimum in training, generating twisting force through the tibia into the knee ligaments. (Timing: 5-7 seconds minimum in training)
-7. **Follow through to finish or advance**: Continue progressive rotation until the opponent taps, or if they successfully defend by straightening or stripping, immediately transition the defensive reaction into a positional advancement by threading deeper for Inside Ashi or following their roll to establish Saddle control where finishing percentages increase dramatically. (Timing: 2-4 seconds)
+6. **Initiate progressive hip rotation**: Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped knee while maintaining the foot clamped to your chest. The rotation must be gradual and progressive over five to seven seconds minimum, in competition too, generating twisting force through the tibia into the knee ligaments. (Timing: At least 5-7 seconds, until the slack is gone)
+7. **Follow through to finish or advance**: When the slack is gone, stop the rotation, hold, and wait for the tap. If they successfully defend by straightening or stripping, immediately transition the defensive reaction into a positional advancement by threading deeper for Inside Ashi or following their roll to establish Saddle control where finishing percentages increase dramatically. (Timing: 2-4 seconds)
 
 
 </section>
@@ -350,7 +350,7 @@ Attacking the heel hook from outside Ashi Garami requires understanding that thi
 
 - **Boot defense by straightening the trapped leg and pointing knee inward to align with rotation direction** (Effectiveness: High) - Your Response: Anticipate the straightening by clamping your knees tighter around their thigh and use the straightening motion as an entry to thread your inside leg deeper toward Inside Ashi before they complete the defense → Leads to [[Positions/Ashi Garami]]
 - **Two-hand grip strip targeting the wrist of the heel-gripping hand to break the figure-four configuration** (Effectiveness: Medium) - Your Response: Switch to a butterfly grip that is harder to strip, or if grip breaks, immediately re-engage with the opposite hand while using their hand commitment to advance your leg position up the hierarchy → Leads to [[Positions/Ashi Garami]]
-- **Rolling with the rotation direction to relieve ligament stress and create scramble opportunity** (Effectiveness: Medium) - Your Response: Follow the roll with your hips to maintain relative position and use their rolling momentum to transition to a belly-down heel hook finish or advance to Saddle as they expose their back during the roll → Leads to [[Positions/Ashi Garami]]
+- **Rolling with the rotation direction to relieve ligament stress and create scramble opportunity** (Effectiveness: Medium) - Your Response: Follow the roll with your hips to maintain relative position and use their rolling momentum to transition to a belly-down heel hook finish or advance to Saddle as they expose their back during the roll. Do not turn the heel while you both roll → Leads to [[Positions/Ashi Garami]]
 - **Standing up explosively to create distance and strip the entanglement through posture and base recovery** (Effectiveness: High) - Your Response: Transition immediately to a sweep attempt using their standing momentum against them, or switch to a straight ankle lock entry as their extension creates ankle exposure that is easier to attack than the heel → Leads to [[Positions/Closed Guard]]
 
 

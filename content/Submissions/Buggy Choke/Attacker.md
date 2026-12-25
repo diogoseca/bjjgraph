@@ -51,7 +51,7 @@ description: "Attack the Buggy Choke from bottom half guard: trap the arm and he
     {
       "@type": "HowToStep",
       "name": "Compress and finish",
-      "text": "Draw your knee toward your head, squeeze elbow and knee together, and bridge or turn into the opponent to ratchet the carotid compression; apply progressively over three to five seconds and expect the tap as blood flow is cut.",
+      "text": "Draw your knee toward your head, squeeze elbow and knee together, and bridge or turn into the opponent to tighten the choke; apply progressively over three to five seconds. Once both sides of the neck are closed, hold and add nothing. Open the loop at once at the tap, or if they go limp or quiet.",
       "position": 6
     }
   ],
@@ -111,7 +111,7 @@ description: "Attack the Buggy Choke from bottom half guard: trap the arm and he
       "name": "Your opponent goes quiet seconds into the buggy choke — what is happening and what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Quietness or going limp can signal the blood choke is working and unconsciousness is near; if there is no tap, maintain control but be ready to release the instant they tap or go fully limp, and never hold past unconsciousness."
+        "text": "Quietness or going limp can signal the blood choke is working and unconsciousness is near; do not wait for a tap or for them to go limp: let go and check that they respond."
       }
     }
   ]
@@ -309,7 +309,7 @@ As the attacker you are on the bottom, often already flattened, and your goal is
 3. **Insert the choking arm**: Thread your top-side arm over the back of the opponent's neck and around their trapped head and shoulder, beginning the first wall of the strap that will compress one carotid artery. (Timing: Immediately after trapping the arm)
 4. **Chamber the knee to your head**: Drive your same-side knee up and over the opponent's trapped head and arm, bringing the knee toward your own ear so your thigh and shin form the second wall of the choking loop. (Timing: As the choking arm clears the neck)
 5. **Connect hand to shin**: Grip your own shin or instep with your choking-side hand to close the loop between your arm and leg, trapping the opponent's head and their own shoulder inside a sealed frame with no slack to spin out of. (Timing: The moment the knee reaches your head)
-6. **Compress and finish**: Draw your knee toward your head, squeeze elbow and knee together, and bridge or turn into the opponent to ratchet the carotid compression; apply progressively over three to five seconds and expect the tap as blood flow is cut. (Timing: Once the loop is sealed)
+6. **Compress and finish**: Draw your knee toward your head, squeeze elbow and knee together, and bridge or turn into the opponent to tighten the choke; apply progressively over three to five seconds. Once both sides of the neck are closed, hold and add nothing. Open the loop at once at the tap, or if they go limp or quiet. (Timing: Once the loop is sealed)
 
 
 </section>

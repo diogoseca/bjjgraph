@@ -212,7 +212,7 @@
       {
         "step_number": 6,
         "action": "Apply Slow Rotational Pressure",
-        "description": "Paint the defender's knuckles toward the mat in an arc away from their body, using your entire torso to generate the rotation rather than just arm strength. Move slowly and steadily with a minimum of three to five seconds from initial pressure to expected tap. The shoulder joint will reach its rotational limit and the defender will signal submission.",
+        "description": "Paint the defender's knuckles toward the mat in an arc away from their body, using your entire torso to generate the rotation rather than just arm strength. Move slowly and steadily with a minimum of three to five seconds from initial pressure to expected tap. At firm resistance in the shoulder, hold there and wait for the tap.",
         "timing": "3-5 seconds of progressive pressure"
       },
       {
@@ -232,7 +232,7 @@
       {
         "counter": "Gripping own belt, lapel, or far hip to anchor the arm against isolation",
         "effectiveness": "Medium",
-        "your_response": "Increase chest pressure to create discomfort and use your body weight to gradually peel their defensive grip. Alternatively, switch to an arm triangle attack if they commit both hands to anchoring their far arm.",
+        "your_response": "Keep your chest weight on them, hold the lock still and peel their defensive grip finger by finger; stop the moment it opens. Alternatively, switch to an arm triangle attack if they commit both hands to anchoring their far arm.",
         "targets_outcome": "Ushiro Kesa Gatame/Top"
       },
       {
@@ -244,7 +244,7 @@
       {
         "counter": "Turning into the attacker to close distance and prevent rotational leverage",
         "effectiveness": "Low",
-        "your_response": "Maintain arm control and follow their rotation. If they turn in, their back becomes exposed for a back take, or switch to an arm triangle as their arm naturally crosses their own neck during the turn.",
+        "your_response": "Maintain arm control without turning the arm, and follow their rotation. If they turn in, their back becomes exposed for a back take, or switch to an arm triangle as their arm naturally crosses their own neck during the turn.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -310,7 +310,7 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the Americana from Ushiro Kesa Gatame primarily attack?",
-        "answer": "The Americana primarily attacks the glenohumeral joint of the shoulder, specifically targeting the rotator cuff complex including the supraspinatus, infraspinatus, subscapularis, and teres minor muscles. The figure-four grip creates external rotation and abduction of the humerus beyond its natural range of motion, placing extreme stress on the shoulder capsule and surrounding ligaments. Secondary stress affects the AC joint.",
+        "answer": "The Americana primarily attacks the glenohumeral joint of the shoulder, specifically targeting the rotator cuff complex including the supraspinatus, infraspinatus, subscapularis, and teres minor muscles. The figure-four grip creates external rotation and abduction of the humerus to the end of its range of motion, placing extreme stress on the shoulder capsule and surrounding ligaments. Secondary stress affects the AC joint.",
         "safety_critical": false,
         "answer_line": "Shoulder joint (glenohumeral)",
         "distractors": {
@@ -406,7 +406,7 @@
         "distractors": {
           "plausible": [
             "Speed up if they start escaping",
-            "Hold static and wait them out"
+            "One second, if it is smooth"
           ],
           "trap": [
             "Snap it before they can defend"
@@ -449,7 +449,7 @@
       "Anchor your far arm to your own body by gripping your belt, lapel, or far hip to prevent the attacker from isolating it",
       "Keep the elbow bent at ninety degrees and tight to your body rather than extending the arm, which exposes you to a kimura transition",
       "Time bridge and hip escape attempts for moments when the attacker lifts chest pressure to work on arm control",
-      "Tap early and clearly when the shoulder reaches its rotational limit—there is no benefit to testing your joint integrity in training",
+      "Tap early and clearly before the shoulder reaches its rotational limit—there is no benefit to testing your joint integrity",
       "Combine grip defense with systematic hip escapes rather than relying on either strategy in isolation"
     ],
     "recognition_cues": [
@@ -522,7 +522,7 @@
       {
         "error": "Delaying the tap when the shoulder reaches its rotational limit",
         "consequence": "Serious risk of rotator cuff tear, labral damage, shoulder dislocation, or long-term joint instability that can require months of recovery and surgery",
-        "correction": "Tap immediately and clearly when you feel significant pressure on the shoulder joint. In training always tap early rather than late—there is no benefit to testing your shoulder's structural limits against a locked Americana"
+        "correction": "Tap immediately and clearly when you feel pressure on the shoulder joint that you cannot stop at once. Always tap early rather than late—there is no benefit to testing your shoulder's structural limits against a locked Americana"
       }
     ],
     "flashcards": [
@@ -543,7 +543,7 @@
       },
       {
         "question": "What is the safest approach to tapping when caught in the Americana from Ushiro Kesa Gatame?",
-        "answer": "Tap early and clearly using multiple simultaneous signals. Use your free hand to tap firmly on the attacker's body or the mat at least two times while giving a verbal tap by saying 'tap' clearly. If your free hand is trapped, use foot taps on the mat. Never try to tough out a locked Americana in training because the shoulder joint can sustain permanent damage within seconds once the rotational limit is reached, potentially requiring months of recovery.",
+        "answer": "Tap early and clearly using multiple simultaneous signals. Use your free hand to tap firmly on the attacker's body or the mat at least two times while giving a verbal tap by saying 'tap' clearly. If your free hand is trapped, use foot taps on the mat. Never try to tough out a locked Americana because the shoulder joint can sustain permanent damage within seconds once the rotational limit is reached, potentially requiring months of recovery.",
         "safety_critical": true,
         "answer_line": "Tap early, loud voice plus hand",
         "distractors": {
@@ -601,7 +601,7 @@
       {
         "phase": "Integrated Escape Sequences",
         "focus": "Combining grip defense with hip escapes and guard recovery",
-        "description": "Partner applies the Americana at increasing resistance levels from thirty to seventy-five percent. Practice the full defensive sequence: recognize setup, fight grips, time a bridge when attacker commits weight forward, execute hip escape, recover guard. Reset and repeat each round."
+        "description": "Partner applies the Americana at increasing resistance levels from thirty to seventy-five percent. Practice the full defensive sequence: recognize setup, fight grips, time a bridge when attacker commits weight forward, execute hip escape, recover guard. Reset and repeat each round. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn."
       },
       {
         "phase": "Live Defensive Sparring",

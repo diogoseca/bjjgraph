@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata to Armbar Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the gogoplata to armbar chain attack. Learn recognition cues, arm protection timing, and escape strategies to survive this advanced rubber guard submission transition."
+description: "Gogoplata to Armbar opens a gap when their foot leaves your head. Tuck your arms, clasp your hands if a wrist is caught, and stack as they pivot."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Defend against the gogoplata to armbar chain attack. Learn recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata to Armbar Defender",
-  "description": "Defend against the gogoplata to armbar chain attack. Learn recognition cues, arm protection timing, and escape strategies to survive this advanced rubber guard submission transition.",
+  "description": "Gogoplata to Armbar opens a gap when their foot leaves your head. Tuck your arms, clasp your hands if a wrist is caught, and stack as they pivot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Chill Dog Defender | BJJ Defense Guide | BJJ Graph"
-description: "Stack from Chill Dog (defender): Keep the opposing hand on the mat and hug the knee before changing the head-side grip. Bring the knee toward the chest through hip movement so the neck-clearing motion does not twist the knee."
+description: "Against the Stack from Chill Dog you hold the high guard. Keep their hand on the mat, hug your own knee and turn your hip to bring it toward your chest."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Stack from Chill Dog (defender): Keep the opposing hand on the mat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Chill Dog Defender",
-  "description": "Stack from Chill Dog (defender): Keep the opposing hand on the mat and hug the knee before changing the head-side grip. Bring the knee toward the chest through hip movement so the neck-clearing motion does not twist the knee.",
+  "description": "Against the Stack from Chill Dog you hold the high guard. Keep their hand on the mat, hug your own knee and turn your hip to bring it toward your chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

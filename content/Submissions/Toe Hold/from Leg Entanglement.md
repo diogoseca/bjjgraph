@@ -220,7 +220,7 @@ What makes the toe hold particularly effective from leg entanglement is the inhe
 
 - **Initiate controlled torso rotation**: Begin the finishing rotation by turning your entire torso, shoulders, and hips as a unified structur...
 
-- **Complete the finish with sustained pressure**: Continue the full-body rotation while maintaining the compact elbow-to-body connection and tight hip...
+- **Complete the finish with sustained pressure**: Continue the full-body rotation, only until the slack is gone, while maintaining the compact elbow-t...
 
 
 ### Common Mistakes
@@ -284,7 +284,7 @@ What makes the toe hold particularly effective from leg entanglement is the inhe
 
 - Strip the figure-four grip at the wrist connection and immediately retract your foot by pulling your knee to your chest
 
-- Extend the captured leg fully to neutralize rotational leverage, then use the straight leg to push off and disengage the entanglement
+- Before the figure-four closes, extend the captured leg fully and use the straight leg to push off and disengage the entanglement
 
 - Initiate counter leg entanglement on the attacker's exposed leg to force them to abandon the toe hold and address the bilateral threat
 

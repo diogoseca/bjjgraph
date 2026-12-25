@@ -97,7 +97,7 @@ This technique occupies an important but infrequent role in the bottom player's 
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute technique | Prevent or counter |
-| **Key Principles** | Establish defensive frames before initiating any leg movemen... | Maintain heavy chest-to-back pressure to eliminate the space... |
+| **Key Principles** | Establish defensive frames before initiating any leg movemen... | Maintain heavy chest-to-chest pressure to eliminate the spac... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -169,7 +169,7 @@ This technique occupies an important but infrequent role in the bottom player's 
 ### Key Principles
 
 
-- Maintain heavy chest-to-back pressure to eliminate the space needed for hip escape and guard closure
+- Maintain heavy chest-to-chest pressure to eliminate the space needed for hip escape and guard closure
 
 - Control the opponent's hips with your body positioning to prevent the angular movement required for reguarding
 

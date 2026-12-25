@@ -21,13 +21,13 @@ description: "The Arm Drag to Back starts in Butterfly Guard. Drag their arm acr
     {
       "@type": "HowToStep",
       "name": "Establish double grip control",
-      "text": "Secure a same-side wrist grip with your right hand on opponent's right wrist, palm facing down with four fingers wrapped around their wrist. Simultaneously grip their right triceps or lat with your left hand, creating a frame that will allow you to pull their arm across your body. Your grips should be tight but not telegraphing your intention to drag.",
+      "text": "Secure a same-side wrist grip with your left hand on opponent's right wrist, palm facing down with four fingers wrapped around their wrist. Simultaneously grip their right triceps or lat with your right hand, creating a frame that will allow you to pull their arm across your body. Your grips should be tight but not telegraphing your intention to drag.",
       "position": 1
     },
     {
       "@type": "HowToStep",
       "name": "Pull arm across centerline",
-      "text": "Explosively pull the opponent's wrist across your body toward your left hip while your left hand pushes their triceps in the same direction. The motion should be diagonal, bringing their arm across their own centerline. This removes their posting base on that side and begins to turn their shoulders away from you.",
+      "text": "Explosively pull the opponent's wrist across your body toward your right hip while your right hand pulls their triceps in the same direction. The motion should be diagonal, bringing their arm across their own centerline. This removes their posting base on that side and begins to turn their shoulders away from you.",
       "position": 2
     },
     {
@@ -275,7 +275,7 @@ The Arm Drag to Back from the attacker's perspective is about converting grip co
 <p class="section-subtitle">What do you need before attempting Arm Drag to Back?</p>
 
 - Establish butterfly guard position with both hooks active and opponent engaged within dragging range; from Open Guard or Seated Guard, a close opponent's exposed or reaching arm allows this without butterfly hooks
-- Control opponent's wrist with same-side grip (right hand to their right wrist) with thumb-down C-grip
+- Control opponent's wrist with same-side grip (left hand to their right wrist) with thumb-down C-grip
 - Secure grip on opponent's triceps or lat with opposite hand to create the two-point control frame
 - Opponent must have forward pressure or weight commitment that prevents them from simply pulling away
 - Your hips must be mobile and positioned to execute explosive hip escape away from drag side
@@ -291,8 +291,8 @@ The Arm Drag to Back from the attacker's perspective is about converting grip co
 
 <p class="section-subtitle">How do you execute Arm Drag to Back step by step?</p>
 
-1. **Establish double grip control**: Secure a same-side wrist grip with your right hand on opponent's right wrist, palm facing down with four fingers wrapped around their wrist. Simultaneously grip their right triceps or lat with your left hand, creating a frame that will allow you to pull their arm across your body. Your grips should be tight but not telegraphing your intention to drag.
-2. **Pull arm across centerline**: Explosively pull the opponent's wrist across your body toward your left hip while your left hand pushes their triceps in the same direction. The motion should be diagonal, bringing their arm across their own centerline. This removes their posting base on that side and begins to turn their shoulders away from you.
+1. **Establish double grip control**: Secure a same-side wrist grip with your left hand on opponent's right wrist, palm facing down with four fingers wrapped around their wrist. Simultaneously grip their right triceps or lat with your right hand, creating a frame that will allow you to pull their arm across your body. Your grips should be tight but not telegraphing your intention to drag.
+2. **Pull arm across centerline**: Explosively pull the opponent's wrist across your body toward your right hip while your right hand pulls their triceps in the same direction. The motion should be diagonal, bringing their arm across their own centerline. This removes their posting base on that side and begins to turn their shoulders away from you.
 3. **Hip escape and angle creation**: As you drag the arm, simultaneously hip escape away from the dragged arm (to your left if dragging their right arm). This creates the crucial angle that allows you to move perpendicular to their body rather than remaining directly in front of them. Your hips should move explosively, creating space between you and opponent.
 4. **Transition to perpendicular position**: Continue rotating your hips while maintaining control of the dragged arm until you achieve a perpendicular angle to opponent's torso. Your chest should now be facing their side ribs rather than their chest. Post your outside hand on the mat for base if needed, but maintain wrist control with your dragging hand.
 5. **Circle to back position**: Release the triceps grip and use that hand to reach around opponent's back, establishing an underhook while maintaining wrist control. Circle your body behind theirs by continuing your rotational movement. Your head should stay glued to their ribs and back to prevent them from turning into you. Walk your hooks behind their body to assist the rotation.
@@ -369,7 +369,7 @@ The Arm Drag to Back from the attacker's perspective is about converting grip co
 ### 7. Not circling far enough behind opponent
 
 - **Consequence**: You end up at their side rather than their back, giving them easy recovery options. They can turn into you or re-guard.
-- **Correction**: Continue your circular motion until your chest is completely behind their back, perpendicular to their spine. Do not settle for a side angle - complete the full rotation to their back.
+- **Correction**: Continue your circular motion until your chest is completely behind their back, in line with their spine. Do not settle for a side angle - complete the full rotation to their back.
 
 
 

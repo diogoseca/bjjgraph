@@ -186,7 +186,7 @@ Strategically, this finish represents a high-percentage option when the defender
 
 - **Pinch knees and anchor position**: Squeeze your knees tightly together around the upper arm just above the elbow to prevent any lateral...
 
-- **Apply progressive extension pressure**: Lift the wrist slowly upward toward the ceiling while driving your hips down into the elbow joint. T...
+- **Apply progressive extension pressure**: Lift the wrist slowly upward toward the ceiling while pressing your hips down gently. Extend gradual...
 
 
 ### Common Mistakes
@@ -218,7 +218,7 @@ Strategically, this finish represents a high-percentage option when the defender
 
 - Recognize wrist control as the primary indicator that the belly down transition is imminent
 
-- Defend before the rotation completes - once belly down, escape probability drops dramatically
+- Defend before the rotation completes - once they are belly down with their hips on your elbow, tap
 
 - Keep the trapped elbow bent and tight to your body to prevent the arm from straightening during rotation
 

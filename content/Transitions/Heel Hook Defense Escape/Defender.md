@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook Defense Escape Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against heel hook escape attempts from Honey Hole top. Control maintenance strategies, escape prevention techniques, and submission transitions during active defense."
+description: "In the Heel Hook Defense Escape you are the one holding the heel. Keep your leg triangle tight, regrip the heel if it slips and follow the roll with your hips."
 ---
 
 
@@ -21,7 +21,7 @@ description: "Defend against heel hook escape attempts from Honey Hole top. Cont
     {
       "@type": "HowToStep",
       "name": "Tighten triangle and immediately re-grip heel with cup configuration",
-      "text": "At the first sign of escape attempt — when opponent begins rotating or grip fighting before they build momentum If successful: Opponent remains trapped with heel re-exposed, enabling continuation of heel hook finishing sequence",
+      "text": "At the first sign of an escape attempt, when the opponent fights your grip or posts the foot. Once the body turns, hold with your legs and leave the heel alone If successful: Opponent remains trapped with heel re-exposed, enabling continuation of heel hook finishing sequence",
       "position": 1
     },
     {
@@ -104,7 +104,7 @@ description: "Defend against heel hook escape attempts from Honey Hole top. Cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook Defense Escape Defender",
-  "description": "Defend against heel hook escape attempts from Honey Hole top. Control maintenance strategies, escape prevention techniques, and submission transitions during active defense.",
+  "description": "In the Heel Hook Defense Escape you are the one holding the heel. Keep your leg triangle tight, regrip the heel if it slips and follow the roll with your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -231,7 +231,7 @@ As the Honey Hole top player, your opponent is attempting to escape your inside 
 - Follow your opponent's rotation with your hips to preserve positional dominance and heel exposure throughout their escape attempts
 - Re-establish heel grip immediately after any successful grip break using your secondary hand as backup
 - Transition to alternative submissions like kneebar when the primary heel hook access is denied by their defense
-- Apply progressive heel hook pressure to force a tap before escape momentum can build beyond your control
+- Take up the slack slowly once the grip is set, and never turn the heel faster because they begin to escape
 - Control your opponent's free leg to eliminate their primary posting and framing tool that drives escape rotation
 
 
@@ -245,7 +245,7 @@ As the Honey Hole top player, your opponent is attempting to escape your inside 
 
 ### 1. Tighten triangle and immediately re-grip heel with cup configuration
 
-- **When to use**: At the first sign of escape attempt — when opponent begins rotating or grip fighting before they build momentum
+- **When to use**: At the first sign of an escape attempt, when the opponent fights your grip or posts the foot. Once the body turns, hold with your legs and leave the heel alone
 - **Targets**: [[Positions/Ashi Garami/Honey Hole]]
 - **If successful**: Opponent remains trapped with heel re-exposed, enabling continuation of heel hook finishing sequence
 - **Risk**: If re-grip is slow, opponent may complete rotation during the transition and escape to open guard
@@ -283,11 +283,11 @@ As the Honey Hole top player, your opponent is attempting to escape your inside 
 
 ### → [[Positions/Ashi Garami/Honey Hole]]
 
-Maintain tight triangle configuration, follow all rotation attempts with your hips, and immediately re-grip the heel after any successful grip break. Apply progressive heel hook pressure to force tap before escape builds momentum.
+Maintain tight triangle configuration, follow all rotation attempts with your hips, and immediately re-grip the heel after any successful grip break. Then take up the slack slowly, only until it is gone; if they turn against the grip, let go of the heel and follow with your hips.
 
 ### → [[Positions/Kneebar Control]]
 
-When opponent's rotational escape creates leg extension during extraction, immediately transition your control from triangle to kneebar by securing their extended leg with your arms and driving your hips forward over their knee line. This capitalizes on the space created by their escape attempt.
+When opponent's rotational escape creates leg extension during extraction, immediately transition your control from triangle to kneebar by securing their extended leg with your arms and bringing your hips close, above the knee. Extend slowly, and only once both of you are still. This capitalizes on the space created by their escape attempt.
 
 
 
@@ -299,7 +299,7 @@ When opponent's rotational escape creates leg extension during extraction, immed
 
 <p class="section-subtitle">What mistakes should you avoid when defending Heel Hook Defense Escape?</p>
 
-### 1. Loosening the triangle configuration when transitioning to apply heel hook breaking pressure
+### 1. Loosening the triangle configuration when transitioning to apply the heel hook
 
 - **Consequence**: The loose triangle creates exactly the space the opponent needs for rotational escape, converting a dominant position into an escape opportunity
 - **Correction**: Maintain constant triangle tightness throughout the entire submission sequence — squeeze with your legs while applying heel hook pressure with your hands, never sacrificing positional control for submission speed
@@ -336,10 +336,10 @@ Partner in Honey Hole bottom announces their escape intention, then attempts at 
 Partner attempts all three escape variants at 70% resistance while you focus exclusively on maintaining triangle tightness and hip pressure. No submission attempts — purely positional control. Develop the hip-following movement pattern that neutralizes rotational escapes.
 
 **Phase 3: Submission Transition Chaining** - Switching between heel hook and kneebar based on escape type
-Partner alternates between different escape methods while you practice transitioning from heel hook to kneebar and back based on which submission opportunity their escape creates. Build fluidity between submission paths during dynamic defense.
+Partner alternates between different escape methods while you practice transitioning from heel hook to kneebar and back based on which submission opportunity their escape creates. Take the grip only, and add no pressure while your partner moves.
 
-**Phase 4: Live Positional Sparring** - Full-speed escape prevention and submission finishing
-Positional sparring from Honey Hole top at 100% intensity. 30-second rounds where partner attempts escape and you attempt to finish or maintain. Track retention rate and submission rate across rounds. Develop realistic timing for when to finish versus when to focus on control.
+**Phase 4: Live Positional Sparring** - Escape prevention against full resistance
+Positional sparring from Honey Hole top against full resistance. 30-second rounds where partner attempts escape and you attempt to maintain. A held heel ends the round; do not turn it. Track retention rate and heel grips across rounds. Develop realistic timing for when to take the heel versus when to focus on control.
 
 
 

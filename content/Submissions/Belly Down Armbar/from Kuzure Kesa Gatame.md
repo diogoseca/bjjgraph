@@ -94,7 +94,7 @@ description: "The Belly Down Armbar from Kuzure Kesa Gatame moves your armpit tr
 
 The belly down armbar finish from Kuzure Kesa Gatame exploits the arm isolation inherent in the modified scarf hold to create one of the most mechanically powerful armbar finishes in grappling. Unlike belly down armbars initiated from mount or guard, the Kuzure Kesa Gatame entry provides a pre-trapped arm that eliminates the most difficult phase of armbar attacks—securing initial arm control. The practitioner transitions from the sitting scarf hold position to a prone armbar by rotating over the opponent's head while maintaining continuous wrist control, creating an exceptionally tight finishing position.
 
-The technique's effectiveness stems from the belly down position's mechanical advantage. Once prone with the opponent's arm isolated between the knees and hips, the attacker generates extension force through hip drive rather than arm strength. This creates significantly more breaking pressure than a standard supine armbar while making the hold nearly impossible to stack or roll out of. The opponent's defensive options narrow dramatically once the belly down position is established, making early recognition and prevention the defender's primary strategy.
+The technique's effectiveness stems from the belly down position's mechanical advantage. Once prone with the opponent's arm isolated between the knees and hips, the attacker generates extension force through hip drive rather than arm strength. This creates significantly more pressure than a standard supine armbar while making the hold nearly impossible to stack or roll out of. The opponent's defensive options narrow dramatically once the belly down position is established, making early recognition and prevention the defender's primary strategy.
 
 From a strategic perspective, this finish serves as a high-percentage completion to the arm isolation game that begins in Kuzure Kesa Gatame. When opponents successfully defend the americana and kimura threats from the scarf hold, the belly down armbar provides a third submission pathway that uses completely different mechanics. This creates a three-way dilemma where defending one attack opens vulnerability to the others, making the Kuzure Kesa Gatame position increasingly dangerous as the attacker develops proficiency across all three finishes.
 
@@ -250,7 +250,7 @@ From a strategic perspective, this finish serves as a high-percentage completion
 
 - Turn into the attacker during the step-over to prevent belly down establishment, scramble to turtle or recover closed guard
 
-- Hitchhiker escape by rotating the thumb toward the floor and spinning the body to follow the arm, removing the hyperextension angle and recovering guard
+- While your elbow is still bent, hitchhiker escape by rotating the thumb toward the floor and spinning the body to follow the arm, removing the hyperextension angle and recovering guard
 
 
 </section>

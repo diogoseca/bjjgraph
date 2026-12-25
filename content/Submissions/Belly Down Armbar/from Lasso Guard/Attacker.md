@@ -51,19 +51,19 @@ description: "Threaten sweeps from Lasso Guard to make them commit weight, then 
     {
       "@type": "HowToStep",
       "name": "Rotate to belly down position",
-      "text": "Roll toward the opponent's legs while maintaining wrist control and knee squeeze. Your chest should rotate to face the mat as your body weight transfers onto the opponent's back and trapped arm. Keep the wrist pulled tight against your chest throughout the rotation to prevent any slack in the arm.",
+      "text": "Roll toward the opponent's legs while maintaining wrist control and knee squeeze. Your chest should rotate to face the mat as your weight moves onto your knees and feet, not onto the trapped arm. Keep the wrist pulled tight against your chest throughout the rotation to prevent any slack in the arm.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Settle weight and establish base",
-      "text": "Once belly down, spread your legs slightly for base and press your hips down to pin the opponent flat. Your body weight should be centered over the trapped arm. Ensure the elbow joint remains aligned against your hip crease and the opponent cannot create any rotational movement.",
+      "text": "Once belly down, spread your legs slightly for base and keep your weight on your knees and feet. Your hips touch the trapped arm and do not press yet. Ensure the elbow joint remains aligned against your hip crease and the opponent cannot create any rotational movement.",
       "position": 7
     },
     {
       "@type": "HowToStep",
       "name": "Apply controlled extension for the finish",
-      "text": "Lift the wrist slowly and progressively by arching your back and raising your hips while keeping the arm pinned at the elbow against your pelvis. Apply extension gradually — the mechanical advantage is extreme. Monitor for tap signals continuously and release immediately upon any indication of submission.",
+      "text": "Lift the wrist slowly and progressively by arching your back gently and pressing your hips down while keeping the arm pinned at the elbow against your pelvis. Apply extension gradually — the mechanical advantage is extreme. When the arm is straight or gives no more before that, hold there, watch for the tap, and release immediately at any sign of it.",
       "position": 8
     }
   ],
@@ -83,7 +83,7 @@ description: "Threaten sweeps from Lasso Guard to make them commit weight, then 
       "name": "What anatomical structure does the belly down armbar from lasso guard primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The submission primarily attacks the elbow joint, targeting hyperextension of the ulnar collateral ligament and the joint capsule. The controlled extension against the natural range of motion creates pressure at the elbow that forces the tap before structural damage occurs. Secondary stress is placed on the biceps tendon as it resists the forced extension."
+        "text": "The submission primarily attacks the elbow joint, targeting hyperextension of the ulnar collateral ligament and the joint capsule. The controlled extension against the natural range of motion creates pressure at the elbow: stop when the arm is straight and wait for the tap, because the damage can come before the pain. Secondary stress is placed on the biceps tendon as it resists the forced extension."
       }
     },
     {
@@ -283,9 +283,9 @@ Attacking the belly down armbar from lasso guard leverages the pre-existing arm 
 3. **Create angle and initiate leg swing**: Remove your non-lasso foot from the hip and begin swinging it over the opponent's head or across their face. Simultaneously hip-escape slightly away from the lasso side to create the rotational angle needed for the armbar. Your hips should move underneath the opponent's trapped arm as the leg swings over. (Timing: 1-2 seconds)
 4. **Secure armbar position with both legs**: Land the swinging leg across the opponent's neck or upper back while your lasso leg maintains its position across the arm. Squeeze both knees together tightly to clamp the arm between your thighs. The arm should be pinned with the elbow joint aligned against your hip crease for the finish. (Timing: 1-2 seconds)
 5. **Release lasso and transition to wrist control**: Only now release the lasso threading by withdrawing your shin from across the arm. Immediately switch to two-handed wrist control, gripping the opponent's wrist with both hands and pulling it tight to your chest. Your legs maintain the clamp around the arm throughout this grip transition. (Timing: 1-2 seconds)
-6. **Rotate to belly down position**: Roll toward the opponent's legs while maintaining wrist control and knee squeeze. Your chest should rotate to face the mat as your body weight transfers onto the opponent's back and trapped arm. Keep the wrist pulled tight against your chest throughout the rotation to prevent any slack in the arm. (Timing: 1-3 seconds)
-7. **Settle weight and establish base**: Once belly down, spread your legs slightly for base and press your hips down to pin the opponent flat. Your body weight should be centered over the trapped arm. Ensure the elbow joint remains aligned against your hip crease and the opponent cannot create any rotational movement. (Timing: 1-2 seconds)
-8. **Apply controlled extension for the finish**: Lift the wrist slowly and progressively by arching your back and raising your hips while keeping the arm pinned at the elbow against your pelvis. Apply extension gradually — the mechanical advantage is extreme. Monitor for tap signals continuously and release immediately upon any indication of submission. (Timing: 2-5 seconds, progressive)
+6. **Rotate to belly down position**: Roll toward the opponent's legs while maintaining wrist control and knee squeeze. Your chest should rotate to face the mat as your weight moves onto your knees and feet, not onto the trapped arm. Keep the wrist pulled tight against your chest throughout the rotation to prevent any slack in the arm. (Timing: 1-3 seconds)
+7. **Settle weight and establish base**: Once belly down, spread your legs slightly for base and keep your weight on your knees and feet. Your hips touch the trapped arm and do not press yet. Ensure the elbow joint remains aligned against your hip crease and the opponent cannot create any rotational movement. (Timing: 1-2 seconds)
+8. **Apply controlled extension for the finish**: Lift the wrist slowly and progressively by arching your back gently and pressing your hips down while keeping the arm pinned at the elbow against your pelvis. Apply extension gradually — the mechanical advantage is extreme. When the arm is straight or gives no more before that, hold there, watch for the tap, and release immediately at any sign of it. (Timing: 2-5 seconds, progressive)
 
 
 </section>
@@ -312,7 +312,7 @@ Attacking the belly down armbar from lasso guard leverages the pre-existing arm 
 - **Opponent stacks weight forward and drives into you before rotation completes** (Effectiveness: High) - Your Response: Switch to an overhead sweep using their forward momentum, or abandon the armbar and transition to a triangle or omoplata entry that capitalizes on their broken posture and committed weight → Leads to [[Positions/Lasso Guard]]
 - **Opponent strips the sleeve grip and retracts arm during the lasso-to-armbar transition window** (Effectiveness: Medium) - Your Response: Immediately re-establish lasso control or transition to spider guard on the same arm. If the arm is partially free, redirect to a wrist-controlled armbar without the lasso, using your legs to maintain the arm position → Leads to [[Positions/Lasso Guard]]
 - **Opponent postures up aggressively to break lasso tension before any attack develops** (Effectiveness: Medium) - Your Response: Use the upright posture as a sweep opportunity — their elevated center of gravity makes them vulnerable to sickle sweeps and off-balancing attacks that expose the arm for future attempts → Leads to [[Positions/Lasso Guard]]
-- **Opponent clasps hands together or grabs own wrist to prevent arm extension once in belly down position** (Effectiveness: Low) - Your Response: Bridge your hips to change the angle and peel the grip. Alternatively, switch to a two-on-one wrist peel or transition to a triangle by releasing one leg and threading it under the defending arm → Leads to [[Positions/Closed Guard]]
+- **Opponent clasps hands together or grabs own wrist to prevent arm extension once in belly down position** (Effectiveness: Low) - Your Response: Keep your hips still and peel the grip finger by finger. Alternatively, switch to a two-on-one wrist peel or transition to a triangle by releasing one leg and threading it under the defending arm → Leads to [[Positions/Closed Guard]]
 
 
 </section>

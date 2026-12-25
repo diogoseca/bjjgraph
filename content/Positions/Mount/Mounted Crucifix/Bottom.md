@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Bottom | BJJ Position Guide | BJJ Graph"
-description: "Escape the mounted crucifix position in BJJ. Comprehensive guide covering arm extraction, explosive escapes, damage mitigation, and survival strategies from this dangerous bottom position."
+description: "In Mounted Crucifix Bottom their legs trap one or both of your arms. Protect your neck, wait for them to move and free an arm before you try to escape."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Escape the mounted crucifix position in BJJ. Comprehensive guide c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix Bottom",
-  "description": "Escape the mounted crucifix position in BJJ. Comprehensive guide covering arm extraction, explosive escapes, damage mitigation, and survival strategies from this dangerous bottom position.",
+  "description": "In Mounted Crucifix Bottom their legs trap one or both of your arms. Protect your neck, wait for them to move and free an arm before you try to escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

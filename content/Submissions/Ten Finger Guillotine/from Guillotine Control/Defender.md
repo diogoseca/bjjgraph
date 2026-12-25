@@ -27,7 +27,7 @@ description: "Defending the Ten Finger Guillotine from Guillotine Control, stop 
     {
       "@type": "HowToStep",
       "name": "Drive forward aggressively to stack and pass to side control",
-      "text": "When the attacker is on their back in guard and you still have enough posture to generate forward pressure through your legs If successful: You pass to side control and the choke angle becomes ineffective, potentially setting up Von Flue counter-choke",
+      "text": "When the attacker is on their back in guard and you still have enough posture to generate forward pressure through your legs, before the choke is sealed. Never ignore a sealed choke: tap If successful: You pass to side control and the choke angle becomes ineffective, potentially setting up Von Flue counter-choke",
       "position": 2
     },
     {
@@ -67,7 +67,7 @@ description: "Defending the Ten Finger Guillotine from Guillotine Control, stop 
       "name": "Ten Finger Guillotine: what is the safest way to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately using the clearest available signal—verbal tap (saying 'tap'), physical hand tap on the attacker's body or the mat, or foot tap on the mat. Use multiple signals simultaneously for clarity. Do not wait to see if you can escape once the squeeze is engaged, and do not wait for lightheadedness. The ten finger grip tightens rapidly and consciousness can be lost within 4-6 seconds of full carotid compression. Tap early in training—there is no benefit to risking unconsciousness."
+        "text": "Tap immediately using the clearest available signal—verbal tap (saying 'tap'), physical hand tap on the attacker's body or the mat, or foot tap on the mat. Use multiple signals simultaneously for clarity. Do not wait to see if you can escape once the squeeze is engaged, and do not wait for lightheadedness. The ten finger grip tightens rapidly and consciousness can be lost within 4-6 seconds of full carotid compression. Tap early—there is no benefit to risking unconsciousness."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defending the Ten Finger Guillotine from Guillotine Control, stop 
       "name": "What defensive options are available once the ten finger grip has already locked in?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once locked, options are limited but include: turning your chin toward the choking arm to reduce direct throat exposure, swimming your near-side arm inside the grip to create a frame, driving forward to pass guard and change the choke angle, and circle-walking toward the choking arm side while posturing. If you feel the squeeze engaging and none of these relieves it at once, tap immediately rather than risking unconsciousness."
+        "text": "Once locked, options are limited but include: turning your chin toward the choking arm to reduce direct throat exposure, swimming your near-side arm inside the grip to create a frame, driving forward to pass guard and change the choke angle, and circle-walking toward the choking arm side while posturing. If you feel the squeeze engaging and the first of these does not relieve it at once, tap immediately. Do not work through the list."
       }
     },
     {
@@ -228,7 +228,7 @@ Defending the Ten Finger Guillotine from Guillotine Control requires early recog
 <p class="section-subtitle">What are the key principles for defending Ten Finger Guillotine from Guillotine Control?</p>
 
 - Defend the grip transition before the fingers interlace—this is the highest-percentage window for escape
-- Maintain posture at all costs by driving the chin up and creating upward shoulder pressure through the attacker's grip
+- Maintain posture at all costs by lifting the head with the chin tucked and creating upward shoulder pressure through the attacker's grip
 - Use two-handed grip fighting to prevent the non-choking hand from reaching the choking hand during transition
 - Turn your chin toward the choking arm to reduce direct throat exposure and create space for the jaw
 - Create distance between your neck and the attacker's chest to reduce compression effectiveness
@@ -250,11 +250,11 @@ Defending the Ten Finger Guillotine from Guillotine Control requires early recog
 - **When to use**: As soon as you feel the attacker's non-choking hand moving to meet the choking hand—this is the primary escape window
 - **Targets**: [[Positions/Guillotine Control]]
 - **If successful**: You break the guillotine control and return to neutral position or top position with the opponent's grip broken
-- **Risk**: If you posture late and the grip locks, you've wasted energy and the attacker may use your upward momentum to tighten the choke
+- **Risk**: If you posture late and the grip locks, you've wasted energy and the attacker may use your upward momentum to tighten the choke; if both sides of your neck are pressed, tap
 
 ### 2. Drive forward aggressively to stack and pass to side control
 
-- **When to use**: When the attacker is on their back in guard and you still have enough posture to generate forward pressure through your legs
+- **When to use**: When the attacker is on their back in guard and you still have enough posture to generate forward pressure through your legs, before the choke is sealed. Never ignore a sealed choke: tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You pass to side control and the choke angle becomes ineffective, potentially setting up Von Flue counter-choke
 - **Risk**: Driving forward into a fully locked ten finger guillotine in closed guard amplifies the choke pressure—only commit if you can maintain posture throughout
@@ -264,7 +264,7 @@ Defending the Ten Finger Guillotine from Guillotine Control requires early recog
 - **When to use**: When the grip has already locked but the squeeze has not fully engaged—use the transition between grip lock and full compression
 - **Targets**: [[Positions/Guillotine Control]]
 - **If successful**: Your chin and arm create enough space to relieve carotid compression and you can begin working head extraction
-- **Risk**: Arm inside the guillotine can become trapped, but the arm-in position is generally less dangerous than clean no-arm guillotine
+- **Risk**: Arm inside the guillotine can become trapped, but the arm-in position is generally less dangerous than clean no-arm guillotine. One try: once both sides of your neck are pressed, tap
 
 ### 4. Tap immediately if the choke locks in and you cannot loosen it
 
@@ -333,7 +333,7 @@ Drive forward aggressively while maintaining posture to pass the opponent's guar
 ### 4. Refusing to tap when the choke is fully locked due to ego or competition mindset in training
 
 - **Consequence**: Loss of consciousness can occur within 4-6 seconds of full carotid compression. Repeated unconsciousness episodes carry cumulative neurological risk. The ten finger grip leaves almost no margin for late escapes once the squeeze engages.
-- **Correction**: Tap early and often in training. The ten finger guillotine from guillotine control is one of the highest-percentage finishes in the guillotine family—recognize when the position is lost and preserve your health for the next round.
+- **Correction**: Tap early and often. The ten finger guillotine from guillotine control is one of the highest-percentage finishes in the guillotine family—recognize when the position is lost and preserve your health for the next round.
 
 
 
@@ -352,10 +352,10 @@ Partner establishes guillotine control and slowly transitions to ten finger grip
 Partner transitions to ten finger grip at 50% speed. Defender practices posturing up, hand fighting, and driving forward at the moment they feel the non-choking hand move. Success measured by whether defender escapes before fingers interlace. Work 10 repetitions per defensive option with partner feedback on timing accuracy.
 
 **Phase 3: Survival and Late Defense** - Managing the position when the grip is already locked and squeeze is beginning
-Start with ten finger grip already established but squeeze not yet engaged. Defender practices chin positioning, arm swimming, and posture recovery against progressive resistance. Partner increases squeeze slowly—defender must either escape or tap. Develops judgment for when escape is still possible versus when tapping is the correct response. Work 3-minute rounds.
+Start with ten finger grip already established but squeeze not yet engaged. Defender practices chin positioning, arm swimming, and posture recovery against progressive resistance. Partner increases squeeze slowly—defender taps as soon as both sides of the neck are pressed. Develops the feeling for that moment. Work 3-minute rounds.
 
 **Phase 4: Live Positional Defense** - Defending the complete submission sequence under realistic conditions
-Partner begins in Guillotine Control with intent to finish via ten finger guillotine at full speed and resistance. Defender must escape or survive for 30 seconds. Track escape success rate across multiple rounds and identify which defensive option produces the best results. Develop personalized defensive strategy based on body type and grappling style.
+Partner begins in Guillotine Control with intent to finish via ten finger guillotine at full speed up to the grip, closing the choke slowly. Defender escapes, or taps as soon as the grip closes on both sides of the neck. Track escape success rate across multiple rounds and identify which defensive option produces the best results. Develop personalized defensive strategy based on body type and grappling style.
 
 
 

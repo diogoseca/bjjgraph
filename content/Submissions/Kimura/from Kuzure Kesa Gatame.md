@@ -203,7 +203,7 @@ The submission chains available from this position further elevate its strategic
 
 - **Initiate rotational pressure**: Begin rotating the opponent's wrist toward the mat behind their back. Drive this rotation with your ...
 
-- **Complete the finish progressively**: Continue smooth rotation until the opponent taps. The critical breaking point occurs when the wrist ...
+- **Complete the finish progressively**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. The...
 
 
 ### Common Mistakes
@@ -281,10 +281,10 @@ The submission chains available from this position further elevate its strategic
 **Standard Figure-Four Entry**: From established Kuzure Kesa Gatame with the arm already trapped, release your near hand to pin the opponent's wrist to your chest, then thread your far arm underneath their forearm to complete the figure-four grip. This is the primary entry and works best when the opponent's arm is bent at approximately 90 degrees. (When to use: When opponent maintains a bent-arm defensive posture and you have solid hip pressure established)
 
 
-**Kimura-to-Armbar Chain**: When the opponent straightens their arm to prevent the figure-four grip, abandon the Kimura entry and transition to an armbar by controlling the straightened arm at the wrist, stepping over the head with your far leg, and falling back. The opponent's defensive reaction to one submission creates the opening for the other. (When to use: When opponent extends their trapped arm to resist the figure-four grip acquisition)
+**Kimura-to-Armbar Chain**: When the opponent straightens their arm to prevent the figure-four grip, abandon the Kimura entry and transition to an armbar by controlling the straightened arm at the wrist, stepping over the head with your far leg, and leaning back slowly without pulling on the arm. The opponent's defensive reaction to one submission creates the opening for the other. (When to use: When opponent extends their trapped arm to resist the figure-four grip acquisition)
 
 
-**Grip-Peel to Finish**: When the opponent grabs their own belt, pants, or opposite wrist to block the Kimura rotation, use your posting hand to attack the weakest link in their defensive chain—typically the fingers of the gripping hand. Peel one finger at a time while maintaining rotational tension with the figure-four, then complete the finish once the grip breaks. (When to use: When opponent establishes a connected defensive grip that blocks the rotational finish)
+**Grip-Peel to Finish**: When the opponent grabs their own belt, pants, or opposite wrist to block the Kimura rotation, use your posting hand to attack the weakest link in their defensive chain—typically the fingers of the gripping hand. Peel one finger at a time while the figure-four stays still, stop the moment the grip opens, and finish slowly after that. (When to use: When opponent establishes a connected defensive grip that blocks the rotational finish)
 
 
 

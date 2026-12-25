@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke to Triangle Control | BJJ Technique | BJJ Graph"
-description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg triangle around the neck and one arm, preserving the bottom actor through a continuous control transition."
+description: "Buggy Choke to Triangle Control swaps one hold for another from the bottom: the arm and leg loop becomes a leg triangle around the neck and one arm."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The bottom Buggy holder exchanges the arm-and-leg loop for a leg t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke to Triangle Control",
-  "description": "The bottom Buggy holder exchanges the arm-and-leg loop for a leg triangle around the neck and one arm, preserving the bottom actor through a continuous control transition.",
+  "description": "Buggy Choke to Triangle Control swaps one hold for another from the bottom: the arm and leg loop becomes a leg triangle around the neck and one arm.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

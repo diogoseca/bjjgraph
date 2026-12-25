@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix Top | BJJ Position Guide | BJJ Graph"
-description: "Defend against Matrix back take attempts from top position. Strategic guide to recognizing entry cues, countering rotational attacks, and maintaining dominant positioning against dynamic opponents."
+description: "The Matrix from the top is something to stop. Read a raised hip or a posted shoulder early, keep a wide base and match the roll with your own rotation."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Defend against Matrix back take attempts from top position. Strate
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix Top",
-  "description": "Defend against Matrix back take attempts from top position. Strategic guide to recognizing entry cues, countering rotational attacks, and maintaining dominant positioning against dynamic opponents.",
+  "description": "The Matrix from the top is something to stop. Read a raised hip or a posted shoulder early, keep a wide base and match the roll with your own rotation.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

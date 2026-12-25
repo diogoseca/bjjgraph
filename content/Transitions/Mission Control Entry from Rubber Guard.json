@@ -1,7 +1,7 @@
 {
   "name": "Mission Control Entry from Rubber Guard",
   "description": "Mission Control Entry from Rubber Guard breaks posture, then threads your arm under your own raised shin and locks it against their trapped shoulder.",
-  "summary": "Mission Control Entry from Rubber Guard is the 10th Planet transition where the bottom player threads the overhook arm under their own elevated shin and locks the grip, converting basic rubber guard into the shoulder-isolating Mission Control control position.",
+  "summary": "Mission Control Entry from Rubber Guard is the 10th Planet transition where the bottom player threads the overhook arm under their own elevated shin and locks the grip, converting basic rubber guard into the shoulder-isolating Mission Control position.",
   "tags": [
     "bjj",
     "transition",
@@ -114,7 +114,7 @@
   ],
   "attacker": {
     "name": "Mission Control Entry from Rubber Guard Attacker",
-    "description": "Execute the Mission Control entry from Rubber Guard with precise grip transitions and hip mechanics. Step-by-step guide to securing the dominant 10th Planet control position.",
+    "description": "In the Mission Control Entry from Rubber Guard, your opposite hand takes over the head. Pop your hips up, thread your arm under your own leg and lock the shin.",
     "overview": "From the attacker's perspective, entering Mission Control from Rubber Guard is about converting a controlling but limited position into a full offensive platform. The bottom player already has the essential elements in place: a high guard with the leg across the opponent's back, broken posture, and a trapped arm. The challenge is completing the structural lock by securing the shin with the overhook hand. This grip transition is the most technically demanding moment in the entire rubber guard entry sequence because it requires temporarily releasing one control point to establish a more dominant one. The attacker must manage this vulnerability window through precise timing, hip elevation, and maintained pressure with the remaining grip. Once the shin is secured and Mission Control is locked, the attacker transitions from a practitioner holding a guard position to one controlling a systematic submission platform.",
     "key_principles": [
       "Maintain unbroken posture control with at least one grip throughout the entire grip transition to prevent escape",
@@ -410,7 +410,7 @@
   },
   "defender": {
     "name": "Mission Control Entry from Rubber Guard Defender",
-    "description": "Defend and counter the Mission Control entry from Rubber Guard. Learn recognition cues, timing windows, and escape techniques to prevent this 10th Planet control lock.",
+    "description": "Stop the Mission Control Entry from Rubber Guard while they change grips. Keep your head above your hips, pull your trapped arm out, or stack forward on them.",
     "overview": "From the defender's (top player's) perspective, the Mission Control entry represents the critical moment where rubber guard transitions from uncomfortable but manageable to genuinely dangerous. Before the shin grip is secured, the top player faces a controllable high guard situation with viable escape routes. Once Mission Control locks in, escape difficulty increases dramatically and submission threats multiply. The defender's primary strategic goal is recognizing the entry attempt during the grip transition vulnerability window and exploiting that momentary gap to either recover posture, extract the trapped arm, or clear the rubber guard entirely. Understanding that the grip switch creates a brief period where the bottom player has reduced control is essential: this window, typically lasting one to two seconds, is the defender's best opportunity to escape before the system fully engages. Defenders who learn to read the tactile and visual cues signaling the entry attempt gain a decisive advantage, as preemptive defense during the transition is far more effective than reactive escape after Mission Control is established.",
     "key_principles": [
       "The grip transition is your escape window: the moment the bottom player releases one grip to reach for their shin is when you have maximum defensive opportunity",

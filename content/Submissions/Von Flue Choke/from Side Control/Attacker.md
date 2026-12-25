@@ -21,13 +21,13 @@ description: "The Von Flue Choke from Side Control uses their own trapped arm on
     {
       "@type": "HowToStep",
       "name": "Secure side control position",
-      "text": "As you pass the guard or establish side control against an opponent holding a guillotine, ensure your chest is heavy on their chest and your hips are low. Your head should be on the far side of their body, away from the arm executing the guillotine grip. Do not try to pull your head out of any partial guillotine pressure—instead, accept the position and focus on establishing dominant control.",
+      "text": "As you pass the guard or establish side control against an opponent holding a guillotine, ensure your chest is heavy on their chest and your hips are low. Your head should be on the far side of their body, under the arm executing the guillotine grip. Do not try to pull your head out of any partial guillotine pressure—instead, accept the position and focus on establishing dominant control.",
       "position": 1
     },
     {
       "@type": "HowToStep",
       "name": "Position your shoulder against their neck",
-      "text": "Drive your near-side shoulder (the shoulder closest to their head) directly into the side of their neck on the same side as their gripping arm. This shoulder should make contact with the soft tissue of the neck, not the jaw or chin. Your shoulder becomes the primary pressure point that will compress one carotid artery. Ensure your posture is tight with your head connected to their far shoulder.",
+      "text": "Drive your near-side shoulder (the shoulder closest to their head) directly into the side of their neck away from their gripping arm. This shoulder should make contact with the soft tissue of the neck, not the jaw or chin. Your shoulder becomes the primary pressure point that will compress one carotid artery. Ensure your posture is tight with your head connected to their far shoulder.",
       "position": 2
     },
     {
@@ -45,7 +45,7 @@ description: "The Von Flue Choke from Side Control uses their own trapped arm on
     {
       "@type": "HowToStep",
       "name": "Drive weight through the shoulder",
-      "text": "Begin to gradually transfer your body weight through your shoulder into their neck. The key is to drive your weight forward and down at approximately a 45-degree angle, as if you're trying to push their head toward their far shoulder. This angle maximizes carotid compression while their own arm (still holding the guillotine) compresses the opposite carotid. Apply pressure progressively over 3-5 seconds, not suddenly.",
+      "text": "Begin to gradually transfer your body weight through your shoulder into their neck. The key is to lower your weight forward and down at approximately a 45-degree angle, slowly, without bending their neck to the side. This angle maximizes carotid compression while their own arm (still holding the guillotine) compresses the opposite carotid. Apply pressure progressively over 3-5 seconds, not suddenly.",
       "position": 5
     },
     {
@@ -57,7 +57,7 @@ description: "The Von Flue Choke from Side Control uses their own trapped arm on
     {
       "@type": "HowToStep",
       "name": "Maintain position until tap or release",
-      "text": "Hold steady pressure without increasing it further. Most opponents will tap within 3-5 seconds of full pressure application. Be prepared to release immediately upon any tap signal. Never increase pressure once full pressure is achieved—the choke either works or the opponent escapes by releasing their grip.",
+      "text": "Hold steady pressure without increasing it further. Most opponents will tap within 3-5 seconds of full pressure application. Be prepared to release immediately upon any tap signal, and at once if they go limp or their grip loosens: they may be passing out. Never increase pressure once full pressure is achieved—the choke either works or the opponent escapes by releasing their grip.",
       "position": 7
     }
   ],
@@ -312,13 +312,13 @@ The Von Flue Choke is a devastating counter-submission that punishes opponents w
 
 <p class="section-subtitle">How do you execute Von Flue Choke from Side Control step by step?</p>
 
-1. **Secure side control position**: As you pass the guard or establish side control against an opponent holding a guillotine, ensure your chest is heavy on their chest and your hips are low. Your head should be on the far side of their body, away from the arm executing the guillotine grip. Do not try to pull your head out of any partial guillotine pressure—instead, accept the position and focus on establishing dominant control. (Timing: 2-3 seconds)
-2. **Position your shoulder against their neck**: Drive your near-side shoulder (the shoulder closest to their head) directly into the side of their neck on the same side as their gripping arm. This shoulder should make contact with the soft tissue of the neck, not the jaw or chin. Your shoulder becomes the primary pressure point that will compress one carotid artery. Ensure your posture is tight with your head connected to their far shoulder. (Timing: 1-2 seconds)
+1. **Secure side control position**: As you pass the guard or establish side control against an opponent holding a guillotine, ensure your chest is heavy on their chest and your hips are low. Your head should be on the far side of their body, under the arm executing the guillotine grip. Do not try to pull your head out of any partial guillotine pressure—instead, accept the position and focus on establishing dominant control. (Timing: 2-3 seconds)
+2. **Position your shoulder against their neck**: Drive your near-side shoulder (the shoulder closest to their head) directly into the side of their neck away from their gripping arm. This shoulder should make contact with the soft tissue of the neck, not the jaw or chin. Your shoulder becomes the primary pressure point that will compress one carotid artery. Ensure your posture is tight with your head connected to their far shoulder. (Timing: 1-2 seconds)
 3. **Establish crossface control**: Your near arm should cross their face, with your hand gripping behind their far shoulder or under their far armpit. This crossface serves multiple purposes: it prevents them from turning into you, it helps you maintain head position, and it allows you to drive additional pressure through your shoulder into their neck. Your elbow should be tight to their near side to prevent space. (Timing: 1-2 seconds)
 4. **Control the far hip**: Your far arm should reach across their body to control their far hip, either by gripping their belt, pants, or simply posting your hand on their hip bone. This control prevents them from shrimping away or turning into you. Keep your elbow tight to their ribs to maintain connection and prevent them from creating the space needed to adjust their position. (Timing: 1-2 seconds)
-5. **Drive weight through the shoulder**: Begin to gradually transfer your body weight through your shoulder into their neck. The key is to drive your weight forward and down at approximately a 45-degree angle, as if you're trying to push their head toward their far shoulder. This angle maximizes carotid compression while their own arm (still holding the guillotine) compresses the opposite carotid. Apply pressure progressively over 3-5 seconds, not suddenly. (Timing: 3-5 seconds progressive application)
+5. **Drive weight through the shoulder**: Begin to gradually transfer your body weight through your shoulder into their neck. The key is to lower your weight forward and down at approximately a 45-degree angle, slowly, without bending their neck to the side. This angle maximizes carotid compression while their own arm (still holding the guillotine) compresses the opposite carotid. Apply pressure progressively over 3-5 seconds, not suddenly. (Timing: 3-5 seconds progressive application)
 6. **Walk your hips toward their head**: To increase the pressure and eliminate any escape routes, walk your hips in small steps toward their head. This movement serves multiple functions: it increases the downward angle of your shoulder pressure, it prevents them from using their legs to push you away, and it makes it nearly impossible for them to turn into you. Your chest should remain heavy throughout this movement. (Timing: 2-3 seconds)
-7. **Maintain position until tap or release**: Hold steady pressure without increasing it further. Most opponents will tap within 3-5 seconds of full pressure application. Be prepared to release immediately upon any tap signal. Never increase pressure once full pressure is achieved—the choke either works or the opponent escapes by releasing their grip. (Timing: Hold until tap)
+7. **Maintain position until tap or release**: Hold steady pressure without increasing it further. Most opponents will tap within 3-5 seconds of full pressure application. Be prepared to release immediately upon any tap signal, and at once if they go limp or their grip loosens: they may be passing out. Never increase pressure once full pressure is achieved—the choke either works or the opponent escapes by releasing their grip. (Timing: Hold until tap)
 
 
 </section>
@@ -343,8 +343,8 @@ The Von Flue Choke is a devastating counter-submission that punishes opponents w
 <p class="section-subtitle">How might your opponent defend against Von Flue Choke from Side Control?</p>
 
 - **Releasing the guillotine grip immediately** (Effectiveness: High) - Your Response: This is the desired outcome—maintain side control and continue your passing or submission attack from the improved position. Do not continue applying pressure once they release. → Leads to [[Positions/Side Control]]
-- **Attempting to turn into you to recover guard** (Effectiveness: Low) - Your Response: Your crossface and hip control should prevent this entirely. If they create any turning motion, increase your crossface pressure and walk your hips higher to shut down the movement. → Leads to [[Positions/Half Guard]]
-- **Using legs to push your hips away and create distance** (Effectiveness: Medium) - Your Response: Counter by walking your hips even higher toward their head, which removes their leverage to push. Alternatively, if they successfully create distance, transition to mount while maintaining shoulder pressure. → Leads to [[Positions/Side Control]]
+- **Attempting to turn into you to recover guard** (Effectiveness: Low) - Your Response: Your crossface and hip control should prevent this entirely. If they create any turning motion, keep your crossface, add nothing on the neck while they turn, and walk your hips higher to shut down the movement. → Leads to [[Positions/Half Guard]]
+- **Using legs to push your hips away and create distance** (Effectiveness: Medium) - Your Response: Counter by walking your hips even higher toward their head, which removes their leverage to push. Alternatively, if they successfully create distance, take the weight off the neck and transition to mount. → Leads to [[Positions/Side Control]]
 - **Switching to a different grip or attempting to re-guard** (Effectiveness: Medium) - Your Response: As soon as they release the original guillotine grip, immediately remove the Von Flue pressure and consolidate your side control position. Don't give them time to establish a new defensive structure. → Leads to [[Positions/Side Control]]
 
 
@@ -400,10 +400,10 @@ The Von Flue Choke is a devastating counter-submission that punishes opponents w
 Drill recognizing when an opponent maintains a guillotine grip from bottom side control. Practice transitioning from guard pass to side control while maintaining awareness of the guillotine grip. Focus on correct shoulder placement on the neck—not the jaw—and establishing the crossface grip. Partner holds a static guillotine while you repeatedly set up the correct position without applying pressure. 20-30 repetitions per side.
 
 **Phase 2: Pressure Mechanics and Safety Protocol** - Developing progressive pressure application and safety awareness
-With the correct position established, practice applying gradual shoulder pressure over 3-5 seconds while partner communicates the pressure level they feel. Develop sensitivity to grip changes that indicate your partner is approaching their limit. Practice the complete release protocol after every repetition—remove pressure, create space, check partner. Emphasize that the choke is complete when they release their grip, not when they tap.
+With the correct position established, practice applying gradual shoulder pressure over 3-5 seconds while partner communicates the pressure level they feel. Let go as soon as their grip loosens. Practice the complete release protocol after every repetition—remove pressure, create space, check partner. The choke ends when they release their grip, tap or go limp, whichever comes first.
 
 **Phase 3: Counter Integration and Hip Walking** - Addressing defensive reactions while maintaining the submission
-Partner now provides active resistance: attempting to turn in, pushing hips away with legs, and bridging. Practice the hip-walking adjustment to counter leg pushes, crossface reinforcement against turning attempts, and maintaining pressure through bridge attempts. Chain the Von Flue with the mount transition when the opponent creates bridging space. Alternate between finishing the choke and consolidating side control when they release their grip.
+Partner now provides active resistance: attempting to turn in, pushing hips away with legs, and bridging. Practice the hip-walking adjustment to counter leg pushes, crossface reinforcement against turning attempts, and staying on them through bridge attempts without adding weight on the neck. Chain the Von Flue with the mount transition when the opponent creates bridging space. Alternate between finishing the choke and consolidating side control when they release their grip.
 
 **Phase 4: Live Application and Situational Sparring** - Applying the Von Flue in live rolling conditions with full resistance
 Positional sparring starting from closed guard with bottom player holding a guillotine grip. Top player must pass guard, recognize the Von Flue opportunity, and finish or consolidate. Bottom player uses full resistance and can release the guillotine at any time. Progress to fully live rolls where you specifically look for Von Flue opportunities during guard passing. Track success rate and identify which passing sequences create the best Von Flue setups.

@@ -1,4 +1,4 @@
-// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.427.0). A dot linked to the place you stand on that is out of sight stands on
+// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.428.0). A dot linked to the place you stand on that is out of sight stands on
 // the edge of the map its own line leaves by; dots that would touch are one number; one single line, never a second row.
 //
 // A FILE OF ITS OWN, fetched with the belt's drawing after the first playable hand (`_ensureBeltArt`, app.src.jsx): no part of the first

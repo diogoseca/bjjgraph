@@ -215,7 +215,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure",
-        "description": "Maintaining tight wrist control pulled to your chest, extend your hips upward toward their shoulder while keeping your knees squeezed together. The extension should be slow and controlled, creating pressure on their elbow joint by using your hips as a lever against their hyperextended arm. Keep their thumb pointing up throughout. Apply pressure progressively until they tap, never explosively. Your legs remain active, controlling their upper body and preventing rolling escapes.",
+        "description": "Maintaining tight wrist control pulled to your chest, extend your hips upward toward their shoulder while keeping your knees squeezed together. The extension should be slow and controlled, creating pressure on their elbow joint by using your hips as a lever against their straight arm. Keep their thumb pointing up throughout. Apply pressure slowly, never explosively; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Your legs remain active, controlling their upper body and preventing rolling escapes.",
         "timing": "2-3 seconds progressive pressure"
       }
     ],
@@ -223,13 +223,13 @@
       {
         "counter": "Rolling forward over their trapped shoulder to relieve pressure",
         "effectiveness": "Medium",
-        "your_response": "Anticipate the roll by keeping your top leg heavy across their face and your bottom leg hooked under their far shoulder. If they commit to rolling, follow the roll while maintaining wrist control and re-establish the position on top. Some advanced practitioners will allow the roll and finish the armbar from the top position.",
+        "your_response": "Anticipate the roll by keeping your top leg heavy across their face and your bottom leg hooked under their far shoulder. If they commit to rolling, follow the roll with wrist control only and let the arm bend. Close it again slowly once you both lie still.",
         "targets_outcome": "Back Control/Top"
       },
       {
         "counter": "Grabbing their own gi lapel or belt to create a defensive grip",
         "effectiveness": "Low",
-        "your_response": "This grip only delays the inevitable if you have proper position. Continue to extend their arm and elevate your hips. The defensive grip will break under sufficient hip pressure, or you can attack the fingers to break the grip before applying full extension pressure.",
+        "your_response": "This grip only delays the inevitable if you have proper position. Peel the fingers first, with the hips still; if the grip opens under hip pressure, the arm shoots straight. Only then extend slowly.",
         "targets_outcome": "Back Control/Top"
       },
       {
@@ -247,7 +247,7 @@
       {
         "counter": "Hitchhiker escape by rotating their thumb downward and turning belly-down",
         "effectiveness": "Low",
-        "your_response": "Maintain constant awareness of thumb position throughout the submission. If you feel them attempting to rotate their thumb down, immediately adjust your wrist control to prevent the rotation. Pulling their wrist tighter to your chest and squeezing your knees eliminates the space needed for this escape. If they commit fully, follow their rotation and transition to a belly-down armbar.",
+        "your_response": "Maintain constant awareness of thumb position throughout the submission. If you feel them attempting to rotate their thumb down, immediately adjust your wrist control to prevent the rotation. Pulling their wrist tighter to your chest and squeezing your knees eliminates the space needed for this escape. If they commit fully, let the arm bend, follow their rotation and transition to a belly-down armbar; close it slowly once you both lie still.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -275,7 +275,7 @@
       {
         "error": "Explosive or jerking hip extension when applying finishing pressure",
         "consequence": "SEVERE elbow dislocation or ligament rupture before opponent can tap, causing permanent injury",
-        "correction": "ALWAYS apply hip extension pressure gradually over 3-5 seconds minimum. The submission should feel like a steadily increasing force, not a sudden snap. Give your partner time to recognize the danger and tap. In training, never exceed 70% of maximum pressure."
+        "correction": "ALWAYS apply hip extension pressure gradually over 3-5 seconds minimum. The submission should feel like a steadily increasing force, not a sudden snap. Give your partner time to recognize the danger and tap. Stop when the arm is straight or gives no more before that, and hold."
       },
       {
         "error": "Positioning their elbow too high on your torso instead of over hip bones",
@@ -443,7 +443,7 @@
       },
       {
         "question": "Armbar from back with legs: what shows it is locked before you apply finishing pressure?",
-        "answer": "Key indicators include: their elbow is positioned directly over your hip bones, their thumb points upward toward their head, your knees are squeezed tightly together with no space around their shoulder, their wrist is pulled tight to your chest with no slack in your grip, your top leg is heavy across their face preventing rotation, and their body is relatively flat rather than angled toward you. Additionally, you should feel their arm is fully extended with no bend in the elbow before you begin hip extension. If any of these indicators are absent, improve your position before applying pressure.",
+        "answer": "Key indicators include: their elbow is positioned directly over your hip bones, their thumb points upward toward their head, your knees are squeezed tightly together with no space around their shoulder, their wrist is pulled tight to your chest with no slack in your grip, your top leg is heavy across their face preventing rotation, and their body is relatively flat rather than angled toward you. The arm may still be a little bent: that bend is all your hips have to take up. If it is already straight, do not lift at all. If any of these indicators are absent, improve your position before applying pressure.",
         "safety_critical": false,
         "answer_line": "Elbow on hips, thumb up, knees tight",
         "distractors": {
@@ -567,7 +567,7 @@
       },
       {
         "action": "Roll forward over your trapped shoulder to relieve arm extension pressure",
-        "when_to_use": "When the armbar is nearly locked and turning into the attacker is no longer viable. The forward roll disrupts their hip alignment and may create space to extract the arm.",
+        "when_to_use": "When turning into the attacker is no longer viable, and only while your arm is still bent. Once it is straight, do not roll: tap. The forward roll disrupts their hip alignment and may create space to extract the arm.",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You escape the armbar entirely and may end up in a scramble or top position if you follow through on the roll",
         "risk": "A prepared attacker will follow the roll and finish from the top, potentially ending in an even tighter armbar position"
@@ -582,8 +582,8 @@
     ],
     "escape_paths": [
       "Turn into attacker and stack their hips during the transition phase before leg configuration is complete, driving forward to compress their space and nullify the armbar angle",
-      "Forward roll over the trapped shoulder when the armbar is partially locked, using momentum to disrupt the attacker's hip alignment and create scramble opportunities",
-      "Hitchhiker escape by rotating the thumb downward and turning belly-down, threading the elbow out between the attacker's legs while they lose the proper finishing angle",
+      "Forward roll over the trapped shoulder while the arm is still bent, using momentum to disrupt the attacker's hip alignment and create scramble opportunities",
+      "Hitchhiker escape, while the elbow is still bent, by rotating the thumb downward and turning belly-down, threading the elbow out between the attacker's legs while they lose the proper finishing angle",
       "Hand clasping defense combined with systematic grip breaking of the attacker's wrist control, followed by arm extraction once their grip weakens from sustained effort"
     ],
     "favorable_outcomes": [
@@ -686,7 +686,7 @@
       },
       {
         "question": "How does the forward roll escape work mechanically, and what is its primary risk?",
-        "answer": "The forward roll works by rotating your body over your trapped shoulder in the direction the arm is extended. This rotation disrupts the attacker's hip alignment because their hips were positioned perpendicular to your original body angle. As you roll, their legs lose the optimal squeezing angle and their hip extension becomes misaligned with your elbow. The primary risk is that a prepared attacker will maintain wrist control throughout the roll and simply finish the armbar from the new top position, potentially with even tighter control since gravity now assists their hip extension. This escape works best against opponents who do not anticipate it and release pressure during the roll.",
+        "answer": "The forward roll works by rotating your body over your trapped shoulder in the direction the arm is extended. This rotation disrupts the attacker's hip alignment because their hips were positioned perpendicular to your original body angle. As you roll, their legs lose the optimal squeezing angle and their hip extension becomes misaligned with your elbow. The primary risk is that a prepared attacker will maintain wrist control throughout the roll and simply finish the armbar from the new top position, potentially with even tighter control since gravity now assists their hip extension. This escape works best against opponents who do not anticipate it and release pressure during the roll. Roll only while your arm is still bent; once it is straight, tap.",
         "safety_critical": false,
         "answer_line": "Roll over shoulder; risk belly-down",
         "distractors": {
@@ -714,7 +714,7 @@
       {
         "phase": "Phase 3: Timed Defensive Windows",
         "focus": "Matching the correct defense to each phase of the submission",
-        "description": "Partner initiates the armbar at 50% speed and resistance. Practice selecting the appropriate defense based on how far the submission has progressed: early phase uses turning in, mid-phase uses grip defense and leg clearing, late phase uses forward roll or tap. Develops decision-making under increasing pressure and teaches when each defense is still viable versus when it is too late."
+        "description": "Partner initiates the armbar at 50% speed and resistance. Practice selecting the appropriate defense based on how far the submission has progressed: early phase uses turning in, mid-phase uses grip defense and leg clearing, late phase uses the forward roll only while the arm is still bent, and otherwise the tap. Develops decision-making under increasing pressure and teaches when each defense is still viable versus when it is too late."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",

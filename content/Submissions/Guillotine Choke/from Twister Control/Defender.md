@@ -33,7 +33,7 @@ description: "Defend against the guillotine choke from Twister Control. Recognit
     {
       "@type": "HowToStep",
       "name": "Spin through toward the choking arm side to relieve carotid pressure and scramble to top position",
-      "text": "When the guillotine is locked but the attacker has not established guard or maintained leg control If successful: You pass to a dominant position with the attacker on bottom, forcing them to finish from a weaker guard position or release the grip entirely",
+      "text": "As the grip closes, before the choke is sealed and while the attacker has no guard or leg control: one try. Once it is sealed, tap If successful: You pass to a dominant position with the attacker on bottom, forcing them to finish from a weaker guard position or release the grip entirely",
       "position": 3
     }
   ],
@@ -77,7 +77,7 @@ description: "Defend against the guillotine choke from Twister Control. Recognit
       "name": "Guillotine from Twister Control: when do you strip the grip?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Prioritize the grip strip when the guillotine is not yet fully clasped and the attacker still has partial leg entanglement. Attempt the spin-through when the grip is locked but the attacker has lost leg control or has not yet pulled guard. The grip strip is safer because it eliminates the choke directly, while the spin-through risks temporarily tightening the choke during the transition."
+        "text": "Prioritize the grip strip when the guillotine is not yet fully clasped and the attacker still has partial leg entanglement. Attempt the spin-through once, as the grip closes, if the attacker has lost leg control and has not yet pulled guard. Once the choke is sealed, tap. The grip strip is safer because it eliminates the choke directly, while the spin-through risks temporarily tightening the choke during the transition."
       }
     },
     {
@@ -270,11 +270,11 @@ Defending the guillotine from Twister Control requires recognizing that your esc
 - **When to use**: When the guillotine grip is partially established but the attacker has not yet angled their hips or pulled guard
 - **Targets**: [[Positions/Twister Control]]
 - **If successful**: Your posture creates enough space to strip the grip or pull your head free, returning to Twister Control where you can attempt a different escape
-- **Risk**: If the attacker pulls guard during your posture attempt, they use your forward drive to tighten the choke
+- **Risk**: If the attacker pulls guard during your posture attempt, they use your forward drive to tighten the choke; if both sides of your neck are pressed, tap
 
 ### 3. Spin through toward the choking arm side to relieve carotid pressure and scramble to top position
 
-- **When to use**: When the guillotine is locked but the attacker has not established guard or maintained leg control
+- **When to use**: As the grip closes, before the choke is sealed and while the attacker has no guard or leg control: one try. Once it is sealed, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You pass to a dominant position with the attacker on bottom, forcing them to finish from a weaker guard position or release the grip entirely
 - **Risk**: The spin can tighten the choke momentarily before relieving it. If you stall mid-spin, the choke becomes worse than the starting position.
@@ -291,7 +291,7 @@ Defending the guillotine from Twister Control requires recognizing that your esc
 
 - Strip the guillotine grip with two-on-one wrist control before the attacker clasps their hands, then return to defending Twister Control
 - Posture aggressively by driving hips forward and extending the spine to create space, then pull your head free from the loosened grip
-- Spin through toward the choking arm side to pass the opponent's legs and relieve neck pressure while transitioning to top position
+- Before the choke is sealed, spin through toward the choking arm side to pass the opponent's legs and relieve neck pressure while transitioning to top position
 
 
 </section>
@@ -304,7 +304,7 @@ Defending the guillotine from Twister Control requires recognizing that your esc
 
 ### → [[Positions/Closed Guard]]
 
-Spin through the guillotine toward the choking arm side, passing the opponent's legs and establishing top position inside their guard. The attacker ends up on bottom with a weakened guillotine grip that you can strip from the top.
+Before the choke is sealed, spin through toward the choking arm side, passing the opponent's legs and establishing top position inside their guard. The attacker ends up on bottom with a weakened guillotine grip that you can strip from the top.
 
 ### → [[Positions/Twister Control]]
 
@@ -333,7 +333,7 @@ Strip the guillotine grip before it locks using two-on-one wrist control, forcin
 ### 3. Using only one hand to fight the guillotine grip while trying to post with the other
 
 - **Consequence**: One hand is insufficient to strip an established high-elbow guillotine grip, and the posting arm provides no defensive value against the choke
-- **Correction**: Commit both hands to the two-on-one grip strip. If you cannot break the grip with two hands, it will not break with one. Posture provides more defensive value than posting.
+- **Correction**: Commit both hands to the two-on-one grip strip. If you cannot break the grip with two hands at once, tap. Posture provides more defensive value than posting.
 
 ### 4. Waiting too long to tap when the high-elbow grip is fully locked and hips are angled
 
@@ -354,10 +354,10 @@ Strip the guillotine grip before it locks using two-on-one wrist control, forcin
 Partner establishes Twister Control and transitions to guillotine at various speeds. Practice recognizing the grip change and automatically tucking the chin before any turn-in. No escape attempts, focus purely on recognition and chin protection. Build the habit until chin tuck becomes reflexive.
 
 **Phase 2: Grips and Strip Techniques** - Two-on-one grip stripping before and after the guillotine locks
-Partner secures guillotine at various stages of establishment, from loose to locked. Practice the two-on-one wrist strip at each stage with increasing resistance. Develop timing for when the strip is still possible versus when alternative defenses are needed.
+Partner secures the guillotine at various stages, from loose to closed, without squeezing. Practice the two-on-one wrist strip at each stage with increasing resistance. Develop timing for when the strip is still possible versus when alternative defenses are needed.
 
 **Phase 3: Escape Mechanics Under Pressure** - Executing posture escapes and spin-throughs against active resistance
-Partner holds an established guillotine from the Twister Control angle. Practice posture escapes and spin-through techniques against progressive resistance. Build to 70% resistance. Include tap timing drills where the partner locks the choke fully to develop recognition of the submission threshold.
+Partner holds a closed guillotine from the Twister Control angle without squeezing. Practice posture escapes and spin-through techniques against progressive resistance. Build to 70% resistance. Include tap timing drills where the partner closes the choke slowly and you tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Full Defense Integration** - Complete defensive decision-making from Twister Control through guillotine defense
 Full positional sparring starting from Twister Control bottom. Partner attacks freely with Twister, guillotine, and other options. Practice the full defensive sequence: prevent the Twister, protect chin on turn-in, fight the guillotine grip, escape or tap. Builds complete defensive pattern recognition.

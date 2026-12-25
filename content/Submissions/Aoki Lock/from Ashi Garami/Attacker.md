@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock from Ashi Garami Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Aoki Lock from Ashi Garami (attacker): Identify the turned-out foot without forcing it to rotate against resistance. Bring the instep under the upper arm and support the heel/Achilles region with the forearm."
+description: "In Ashi Garami, a foot offered on your hip can open the Aoki Lock. See that it is turned outward, enclose it under your upper arm and let go on any tap."
 ---
 
 
@@ -45,7 +45,7 @@ description: "Aoki Lock from Ashi Garami (attacker): Identify the turned-out foo
     {
       "@type": "HowToStep",
       "name": "Stop at controlled capture",
-      "text": "Recognize that a small body extension can create rotational ankle and knee pressure; do not search for a large finishing movement.",
+      "text": "Recognize that a small body extension can create rotational ankle and knee pressure; do not search for a large finishing movement. At the first resistance keep still, hold and wait for the tap.",
       "position": 5
     },
     {
@@ -124,7 +124,7 @@ description: "Aoki Lock from Ashi Garami (attacker): Identify the turned-out foo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Lock from Ashi Garami Attacker",
-  "description": "Aoki Lock from Ashi Garami (attacker): Identify the turned-out foot without forcing it to rotate against resistance. Bring the instep under the upper arm and support the heel/Achilles region with the forearm.",
+  "description": "In Ashi Garami, a foot offered on your hip can open the Aoki Lock. See that it is turned outward, enclose it under your upper arm and let go on any tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -315,7 +315,7 @@ A failed Aoki entry does not justify changing targets while the foot remains twi
 2. **Enclose the foot**: Bring the instep under the upper arm and support the heel/Achilles region with the forearm.
 3. **Connect the hands**: Secure the upper-body enclosure while leaving the foot unloaded during practice.
 4. **Manage the hip**: Use the legs and hip connection to limit free movement without twisting a planted knee.
-5. **Stop at controlled capture**: Recognize that a small body extension can create rotational ankle and knee pressure; do not search for a large finishing movement.
+5. **Stop at controlled capture**: Recognize that a small body extension can create rotational ankle and knee pressure; do not search for a large finishing movement. At the first resistance keep still, hold and wait for the tap.
 6. **Release before movement**: Open the arms and leg connection on a tap, sudden turn, or loss of communication.
 
 

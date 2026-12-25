@@ -369,7 +369,7 @@ Start from straight ankle lock control and flow through all major transitions ba
 
 ### Submission Finishing Mechanics
 
-With fully compliant partner in straight ankle lock control, practice proper breaking mechanics with emphasis on hip extension, back arch, heel pull, and ankle dorsiflexion coordination. Partner provides feedback on pressure application and tap timing. STOP at first sign of discomfort.
+With fully compliant partner in straight ankle lock control, practice proper breaking mechanics with emphasis on hip extension, back arch, heel pull, and ankle extension coordination. Partner provides feedback on pressure application and tap timing. STOP at first sign of discomfort.
 
 **Duration**: 3 minutes
 

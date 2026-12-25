@@ -76,7 +76,7 @@ description: "Modified Mount lets you attack the Americana on the arm by your ac
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Americana from Modified Mount",
-  "description": "The Americana from Modified Mount is a figure-four shoulder lock applied from the asymmetric top mount, using the posted leg's stability to pin the near-side wrist to the mat and externally rotate the trapped shoulder until the opponent taps.",
+  "description": "The Americana from Modified Mount is a figure-four shoulder lock applied from the asymmetric top mount, using the posted leg's stability to pin the near-side wrist to the mat and externally rotate the trapped shoulder to firm resistance, held there for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "Modified Mount lets you attack the Americana on the arm by your ac
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Americana from Modified Mount is a figure-four shoulder lock applied from the asymmetric top mount, using the posted leg's stability to pin the near-side wrist to the mat and externally rotate the trapped shoulder until the opponent taps.**
+**The Americana from Modified Mount is a figure-four shoulder lock applied from the asymmetric top mount, using the posted leg's stability to pin the near-side wrist to the mat and externally rotate the trapped shoulder to firm resistance, held there for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -265,7 +265,7 @@ The Americana from Modified Mount is a strong finishing option, with the positio
 ### Escape Paths
 
 
-- Straighten the trapped arm forcefully to break the figure-four structure, then immediately recover the elbow tight to your hip before the opponent can transition to armbar
+- Straighten the trapped arm forcefully before the figure-four closes, then immediately recover the elbow tight to your hip before the opponent can transition to armbar
 
 - Bridge toward the posted leg side during grip establishment and hip escape aggressively to recover closed guard or half guard before the figure-four locks
 

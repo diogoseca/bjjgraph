@@ -4,7 +4,7 @@
 
 ---
 title: "Dead Orchard Control | BJJ Position Guide | BJJ Graph"
-description: "Dead Orchard Control is Nathan Orchard's high rubber-guard trap in which the bottom player triangles the legs around the opponent's shoulders with both arms inside, creating short arm-lock opportunities."
+description: "Dead Orchard Control is a high Rubber Guard trap. The bottom player's legs form a figure four around the shoulders with both arms inside, open to arm locks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Dead Orchard Control is Nathan Orchard's high rubber-guard trap in
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Dead Orchard Control",
-  "description": "Dead Orchard Control is Nathan Orchard\u0027s high rubber-guard trap in which the bottom player triangles the legs around the opponent\u0027s shoulders with both arms inside, creating short arm-lock opportunities.",
+  "description": "Dead Orchard Control is a high Rubber Guard trap. The bottom player\u0027s legs form a figure four around the shoulders with both arms inside, open to arm locks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

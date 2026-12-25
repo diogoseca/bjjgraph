@@ -180,7 +180,7 @@ Strategic deployment of this armbar centers on reading the defender's reactions 
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute and finish | Escape and survive |
-| **Key Principles** | Secure complete arm isolation with dual grip control on wris... | Keep the trapped arm bent at 90 degrees or greater at all ti... |
+| **Key Principles** | Secure complete arm isolation with dual grip control on wris... | Keep the trapped arm bent at a right angle or tighter at all... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -256,7 +256,7 @@ Strategic deployment of this armbar centers on reading the defender's reactions 
 ### Key Principles
 
 
-- Keep the trapped arm bent at 90 degrees or greater at all times — a straightened arm is a finished armbar
+- Keep the trapped arm bent at a right angle or tighter at all times — a straightened arm is a finished armbar
 
 - Grip your own collar, clasp hands, or grab your opposite shoulder the instant you feel arm isolation beginning
 
@@ -268,7 +268,7 @@ Strategic deployment of this armbar centers on reading the defender's reactions 
 
 - Maintain defensive composure under pressure — panic creates arm extension which accelerates the submission
 
-- If the arm reaches full extension with hips engaged, tap immediately to prevent serious elbow injury
+- If your arm is pulled straight and you cannot bend it again at once, tap immediately; do not wait for the hips to press
 
 
 ### Recognition Cues
@@ -292,7 +292,7 @@ Strategic deployment of this armbar centers on reading the defender's reactions 
 
 - Stack defense: follow the attacker as they sit back by bridging forward with hips, driving into them to compress the space and create opportunity to extract the arm and recover guard
 
-- Hitchhiker escape: rotate toward the trapped arm's direction, rolling to your belly to relieve hyperextension pressure and extract the elbow past the attacker's hip fulcrum
+- Hitchhiker escape, while the elbow is still bent: rotate toward the trapped arm's direction, rolling to your belly to relieve hyperextension pressure and extract the elbow past the attacker's hip fulcrum
 
 - Bridge during swing-over: time an explosive bridge during the leg transition to displace the attacker's base and recover to closed guard before the armbar is secured
 

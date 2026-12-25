@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery to Closed Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Posture Recovery to Closed Guard (attacker): Avoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem."
+description: "Posture Recovery to Closed Guard gets you out of Crackhead Control. Do not stand up suddenly or reach between the high legs. Free the shoulder first, then rise."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Posture Recovery to Closed Guard (attacker): Avoid extending an ar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery to Closed Guard Attacker",
-  "description": "Posture Recovery to Closed Guard (attacker): Avoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem.",
+  "description": "Posture Recovery to Closed Guard gets you out of Crackhead Control. Do not stand up suddenly or reach between the high legs. Free the shoulder first, then rise.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

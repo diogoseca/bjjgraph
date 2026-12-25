@@ -184,7 +184,7 @@ This submission demands absolute respect for its injury potential. Rotational fo
 
 - Controlled rotation over explosive force: Apply steady, progressive lateral rotation rather than explosive jerking, which increases finish percentage and reduces injury risk to training partners
 
-- Hip extension as finishing amplifier: Combine heel rotation with posterior hip drive to amplify breaking pressure while maintaining control through the leg entanglement
+- Hip extension as finishing amplifier: Combine heel rotation with a slow posterior hip drive, only until the slack is gone, while maintaining control through the leg entanglement
 
 - Read defensive reactions before committing: If opponent hides heel effectively, transition to alternative attacks rather than forcing a well-defended heel hook
 
@@ -206,9 +206,9 @@ This submission demands absolute respect for its injury potential. Rotational fo
 
 - **Apply controlled lateral rotation**: Begin applying steady lateral rotation by turning the opponent's heel outward, away from their cente...
 
-- **Extend hips to amplify finishing pressure**: While maintaining lateral heel rotation, drive your hips forward in a posterior extension movement. ...
+- **Extend hips to amplify finishing pressure**: Your hips are only for slack that is still left: bring them forward slowly while the heel stays wher...
 
-- **Complete submission and release on tap**: Hold the finishing position with controlled, steady pressure until your opponent taps verbally, phys...
+- **Complete submission and release on tap**: When the slack is gone, add nothing: hold the position until your opponent taps verbally, physically...
 
 
 ### Common Mistakes
@@ -220,7 +220,7 @@ This submission demands absolute respect for its injury potential. Rotational fo
 
 - **Applying explosive rotational force rather than controlled progressive rotation**
   - Consequence: Dramatically increases injury risk to training partner's knee ligaments, which provide almost no pain signal before structural failure. Also reduces finish percentage as explosive movement often breaks grip structure.
-  - Correction: Rotate the heel steadily over 2-3 seconds minimum. Think of wringing a towel slowly rather than snapping a stick. In training, always apply at a speed that allows your partner to tap before damage occurs.
+  - Correction: Turn the heel steadily over at least 5-7 seconds, in competition too. Stop as soon as the slack is gone, hold there and wait for the tap.
 
 - **Gripping the toes or forefoot instead of cupping the heel bone properly**
   - Consequence: Insufficient leverage for rotational finish because the force is applied too far from the knee joint. Opponent can easily strip a toe grip and the mechanical advantage is significantly reduced.
@@ -246,9 +246,9 @@ This submission demands absolute respect for its injury potential. Rotational fo
 
 - Early recognition saves ligaments: Detect the heel hook setup during the attacker's grip establishment phase when defense is still viable, not during the rotation phase when structural damage may already be occurring
 
-- Tap early and protect your training career: Heel hooks provide minimal proprioceptive warning before ligament failure, making early tapping in training essential for long-term joint health
+- Tap early and protect your training career: Heel hooks provide minimal proprioceptive warning before ligament failure, so tap as soon as the heel turns, in training and in competition alike
 
-- Rotate toward the attack direction: Turn your body toward the attacker to neutralize rotational pressure on the knee rather than turning away, which amplifies the rotational force
+- Rotate toward the attack direction: As the grip closes, before the heel turns, turn your body toward the attacker and never away, which adds to the force; once the heel turns, tap
 
 
 ### Recognition Cues
@@ -274,7 +274,7 @@ This submission demands absolute respect for its injury potential. Rotational fo
 
 - Extract trapped leg through internal hip rotation combined with explosive bridging and framing against attacker's hips, recovering to open guard or standing when attacker's knee-line control is momentarily reduced
 
-- Counter-attack the attacker's own heel when they overcommit both hands to your heel, creating a mutual threat that forces them to release your heel to defend their own knee
+- Counter-attack the attacker's own heel only while yours is still hidden and they reach for it with both hands, creating a mutual threat; once they hold your heel, do not race them
 
 
 </section>

@@ -63,7 +63,7 @@ description: "The Omoplata from De La Riva Guard uses your cross grip to hold th
     {
       "@type": "HowToStep",
       "name": "Finish or transition",
-      "text": "Continue progressive pressure until the opponent taps. If they begin to posture up or extract the arm, immediately transition to a sweep by lifting with your legs and driving forward, or switch to a triangle by bringing your free leg across their neck. Never force a stalled omoplata against strong resistance.",
+      "text": "As soon as the shoulder resists, hold there and wait for the tap. If they begin to posture up or extract the arm, immediately transition to a sweep by lifting with your legs and driving forward, or switch to a triangle by bringing your free leg across their neck. Never force a stalled omoplata against strong resistance.",
       "position": 8
     }
   ],
@@ -83,7 +83,7 @@ description: "The Omoplata from De La Riva Guard uses your cross grip to hold th
       "name": "What anatomical structures does the omoplata attack when applied from De La Riva Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The omoplata primarily attacks the shoulder joint by forcing external rotation beyond its normal range. The structures at risk include the rotator cuff muscles and tendons, the glenohumeral joint capsule, the AC joint, and the labrum. The lever created by the leg across the shoulder blade generates torque that rotates the humerus relative to the scapula, stressing the entire shoulder girdle."
+        "text": "The omoplata primarily attacks the shoulder joint by internal rotation to the end of its range. The structures at risk include the rotator cuff muscles and tendons, the glenohumeral joint capsule, the AC joint, and the labrum. The lever created by the leg across the shoulder blade generates torque that rotates the humerus relative to the scapula, stressing the entire shoulder girdle."
       }
     },
     {
@@ -342,7 +342,7 @@ Attacking the omoplata from De La Riva Guard requires reading the opponent's wei
 5. **Establish hip control and sit up**: Immediately reach across and grip the opponent's far hip or belt to block the forward roll escape. Sit up to an upright position while keeping your leg heavy across their shoulder. Your weight should be pressing down through their shoulder blade, flattening them to the mat. (Timing: 2-3 seconds)
 6. **Secure wrist control for the finish**: Control the opponent's wrist on the trapped arm using an overhook or direct grip. Pin their hand to your hip or the mat to prevent them from rotating their elbow inward. This eliminates their ability to relieve shoulder pressure by changing arm angle. (Timing: 1-2 seconds)
 7. **Apply shoulder pressure progressively**: Lean your torso forward over the opponent's trapped arm while maintaining the perpendicular angle. Apply pressure slowly and progressively by driving your hips forward and dropping your chest weight onto the shoulder. Control the rate of rotation to allow time for the tap. (Timing: 4-6 seconds)
-8. **Finish or transition**: Continue progressive pressure until the opponent taps. If they begin to posture up or extract the arm, immediately transition to a sweep by lifting with your legs and driving forward, or switch to a triangle by bringing your free leg across their neck. Never force a stalled omoplata against strong resistance. (Timing: Variable)
+8. **Finish or transition**: As soon as the shoulder resists, hold there and wait for the tap. If they begin to posture up or extract the arm, immediately transition to a sweep by lifting with your legs and driving forward, or switch to a triangle by bringing your free leg across their neck. Never force a stalled omoplata against strong resistance. (Timing: Variable)
 
 
 </section>
@@ -366,7 +366,7 @@ Attacking the omoplata from De La Riva Guard requires reading the opponent's wei
 
 <p class="section-subtitle">How might your opponent defend against Omoplata from De La Riva Guard?</p>
 
-- **Forward roll escape before hip control is established** (Effectiveness: High) - Your Response: Follow the roll by maintaining leg contact on the shoulder and immediately taking the back as they complete the roll. Alternatively, block the roll preemptively by gripping the far hip the moment your leg clears the shoulder. → Leads to [[Positions/De La Riva Guard]]
+- **Forward roll escape before hip control is established** (Effectiveness: High) - Your Response: Follow the roll by keeping leg contact, without weight on the shoulder, and immediately taking the back as they complete the roll. Alternatively, block the roll preemptively by gripping the far hip the moment your leg clears the shoulder. → Leads to [[Positions/De La Riva Guard]]
 - **Posture up and extract the trapped arm by pulling elbow inward** (Effectiveness: Medium) - Your Response: Tighten the leg across the shoulder and pull the wrist outward to prevent elbow retraction. If the arm begins to slip, transition to a triangle by swinging the free leg across the neck while the arm is partially extracted. → Leads to [[Positions/De La Riva Guard]]
 - **Stack and drive forward to pass the guard during the hip switch** (Effectiveness: Medium) - Your Response: Use the stacking momentum to invert underneath and complete the omoplata from the inverted angle, or release the omoplata attempt and recover to closed guard or DLR using the stacking energy to reset your hip position. → Leads to [[Positions/Closed Guard]]
 - **Limp arm and withdraw before the leg clears the shoulder** (Effectiveness: High) - Your Response: If the arm is extracted before the leg clears, immediately re-establish the DLR hook and cross grip to reset. Use the opponent's retraction motion to off-balance them for a sweep or re-attempt when they extend again. → Leads to [[Positions/De La Riva Guard]]

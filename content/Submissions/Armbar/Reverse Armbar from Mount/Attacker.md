@@ -45,13 +45,13 @@ description: "Reverse Armbar from Mount: you turn all the way to face their feet
     {
       "@type": "HowToStep",
       "name": "Adjust Hip Positioning for Breaking Angle",
-      "text": "Elevate your hips slightly and ensure their elbow is positioned just below your pubic bone. The breaking point of the elbow must align with your hip fulcrum for maximum leverage. Your lower back should be slightly arched, and your grip should shift to their wrist with thumbs on top. This position creates the mechanical advantage—their arm is isolated with no escape route, and your hip position generates all the breaking force.",
+      "text": "Elevate your hips slightly and ensure their elbow is positioned just below your pubic bone. The breaking point of the elbow must align with your hip fulcrum for maximum leverage. Your lower back should be slightly arched, and your grip should shift to their wrist with thumbs on top. This position creates the mechanical advantage—their arm is isolated with no escape route, and your hips straighten the arm slowly.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Apply Controlled Extension",
-      "text": "Slowly elevate your hips upward while pulling their wrist toward your chest with both hands. The extension must be gradual and progressive—this is where injuries occur if rushed. Focus on hip elevation rather than wrist pulling. Maintain constant communication with your partner. Stop immediately at any tap signal. The submission pressure comes from your hips pressing down on their elbow while their wrist is pulled in the opposite direction, creating hyperextension in the reverse plane.",
+      "text": "Slowly elevate your hips upward while pulling their wrist toward your chest with both hands. The extension must be gradual and progressive—this is where injuries occur if rushed. Focus on hip elevation rather than wrist pulling. Maintain constant communication with your partner. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap; let go immediately at any tap signal. The submission pressure comes from your hips pressing down on their elbow while their wrist is pulled in the opposite direction.",
       "position": 6
     }
   ],
@@ -103,7 +103,7 @@ description: "Reverse Armbar from Mount: you turn all the way to face their feet
       "name": "What is the correct release protocol if your opponent taps during the extension phase?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately stop hip extension and rotation, lower your hips away from their elbow joint to remove breaking pressure, release leg pressure on their head and shoulder, return their arm to a neutral position before releasing your grip, and allow them to extract their arm at their own pace without rushing. Never release grip before lowering hips, as this can cause the arm to snap back under tension. The release must be as controlled as the application."
+        "text": "Immediately stop hip extension and rotation, lower your hips away from their elbow joint to remove breaking pressure, release leg pressure on their head and shoulder, return their arm to a neutral position before releasing your grip, and allow them to extract their arm at their own pace without rushing. The pressure ends at once: the hips go down first because they are what presses on the elbow. Only the rest of the release is calm."
       }
     },
     {
@@ -198,7 +198,7 @@ description: "Reverse Armbar from Mount: you turn all the way to face their feet
 
 <section id="overview" class="content-section">
 
-The Reverse Armbar is an advanced elbow hyperextension technique distinguished by its inverted body positioning relative to the standard armbar. Unlike the traditional armbar where you face toward your opponent's head, the reverse armbar requires you to rotate your body 180 degrees so your hips face toward their feet while maintaining control of their arm. This submission is particularly effective in scramble situations, failed standard armbar attempts, or when opponents defend the conventional armbar by turning their thumb down. The reverse mechanics create unexpected leverage angles that catch even experienced practitioners off-guard, as defensive instincts trained for standard armbars often fail against this variation. The technique demands precise hip positioning, tight arm isolation, and careful rotational control to prevent escape while maintaining submission pressure. Success hinges on understanding how the reversed body angle changes the leverage dynamics—your legs must control their shoulder and head differently, and your hip placement becomes critical for generating breaking force without losing control.
+The Reverse Armbar is an advanced elbow hyperextension technique distinguished by its inverted body positioning relative to the standard armbar. Unlike the traditional armbar where you face toward your opponent's head, the reverse armbar requires you to rotate your body 180 degrees so your hips face toward their feet while maintaining control of their arm. This submission is particularly effective in scramble situations, failed standard armbar attempts, or when opponents defend the conventional armbar by turning their thumb down. The reverse mechanics create unexpected leverage angles that catch even experienced practitioners off-guard, as defensive instincts trained for standard armbars often fail against this variation. The technique demands precise hip positioning, tight arm isolation, and careful rotational control to prevent escape while maintaining submission pressure. Success hinges on understanding how the reversed body angle changes the leverage dynamics—your legs must control their shoulder and head differently, and your hip placement becomes critical for straightening the arm slowly without losing control.
 
 **From Position**: [[Positions/Mount]] (Top)
 
@@ -273,8 +273,8 @@ The Reverse Armbar is an advanced elbow hyperextension technique distinguished b
 2. **Pin Arm to Your Chest**: Pull opponent's arm tightly across your chest, pinning their tricep against your sternum with both hands maintaining wrist control. This pin is critical—any space between their arm and your body will allow escape during rotation. Your elbows should be tight to your sides, creating an unbreakable connection. Keep their elbow slightly bent to prevent them from pulling out. (Timing: 1-2 seconds)
 3. **Initiate Hip Rotation**: Begin rotating your entire body 180 degrees toward opponent's feet while maintaining the arm pin to your chest. This rotation must be smooth and controlled—jerky movement will lose arm control. Your head should track toward their feet as your hips rotate over their arm. Keep your knees tight together during this phase to prevent their arm from slipping between your legs. The rotation happens around the axis of their trapped arm. (Timing: 2-3 seconds controlled rotation)
 4. **Reestablish Leg Control in Reverse**: As you complete the 180-degree rotation, reposition your legs so your near leg crosses their head/neck area and your far leg pins their near shoulder. Your body is now inverted—your hips face their feet while controlling their arm. Squeeze your knees together to trap their arm between your thighs. Their arm should be deeply isolated with their elbow pointing upward and their wrist still secured at your chest. (Timing: 2-3 seconds to stabilize)
-5. **Adjust Hip Positioning for Breaking Angle**: Elevate your hips slightly and ensure their elbow is positioned just below your pubic bone. The breaking point of the elbow must align with your hip fulcrum for maximum leverage. Your lower back should be slightly arched, and your grip should shift to their wrist with thumbs on top. This position creates the mechanical advantage—their arm is isolated with no escape route, and your hip position generates all the breaking force. (Timing: 1-2 seconds)
-6. **Apply Controlled Extension**: Slowly elevate your hips upward while pulling their wrist toward your chest with both hands. The extension must be gradual and progressive—this is where injuries occur if rushed. Focus on hip elevation rather than wrist pulling. Maintain constant communication with your partner. Stop immediately at any tap signal. The submission pressure comes from your hips pressing down on their elbow while their wrist is pulled in the opposite direction, creating hyperextension in the reverse plane. (Timing: 3-5 seconds progressive pressure)
+5. **Adjust Hip Positioning for Breaking Angle**: Elevate your hips slightly and ensure their elbow is positioned just below your pubic bone. The breaking point of the elbow must align with your hip fulcrum for maximum leverage. Your lower back should be slightly arched, and your grip should shift to their wrist with thumbs on top. This position creates the mechanical advantage—their arm is isolated with no escape route, and your hips straighten the arm slowly. (Timing: 1-2 seconds)
+6. **Apply Controlled Extension**: Slowly elevate your hips upward while pulling their wrist toward your chest with both hands. The extension must be gradual and progressive—this is where injuries occur if rushed. Focus on hip elevation rather than wrist pulling. Maintain constant communication with your partner. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap; let go immediately at any tap signal. The submission pressure comes from your hips pressing down on their elbow while their wrist is pulled in the opposite direction. (Timing: 3-5 seconds progressive pressure)
 
 
 </section>
@@ -298,10 +298,10 @@ The Reverse Armbar is an advanced elbow hyperextension technique distinguished b
 
 <p class="section-subtitle">How might your opponent defend against Reverse Armbar from Mount?</p>
 
-- **Rolling toward you during rotation phase** (Effectiveness: High) - Your Response: Widen your base with legs spread, pin their head more aggressively with your leg, and accelerate through the rotation before they can build momentum. If they succeed in rolling, follow through to mount or side control. → Leads to [[Positions/Mount]]
-- **Grabbing their own gi/body to create defensive frame** (Effectiveness: Medium) - Your Response: Break the grip immediately by pulling their arm deeper across your chest before rotating. Use your leg pressure on their head to disrupt their grip attempt. Once rotation begins, their ability to grip decreases significantly. → Leads to [[Positions/Mount]]
-- **Pulling elbow back to create bend during rotation** (Effectiveness: High) - Your Response: Keep the arm pinned extremely tight to your chest throughout the entire rotation. If they create any bend, pause the rotation and re-extend the arm fully before continuing. Never attempt to finish with a bent arm. → Leads to [[Positions/Mount]]
-- **Stacking pressure by driving forward during setup** (Effectiveness: Medium) - Your Response: Use their forward pressure to facilitate your rotation by timing the reversal as they press. Their momentum helps your rotation. Alternatively, abandon the reverse armbar and transition to triangle or omoplata. → Leads to [[Positions/Closed Guard]]
+- **Rolling toward you during rotation phase** (Effectiveness: High) - Your Response: Widen your base with legs spread, pin their head more aggressively with your leg, and go through the rotation smoothly, with the arm pinned and without a jerk. If they bridge hard, stop and hold. If they succeed in rolling, follow through to mount or side control. → Leads to [[Positions/Mount]]
+- **Grabbing their own gi/body to create defensive frame** (Effectiveness: Medium) - Your Response: Break the grip immediately by pulling their arm deeper across your chest before rotating. Use your leg pressure on their head to disrupt their grip attempt. Rotate only once the grip is open: if it breaks during the turn, the arm shoots straight. → Leads to [[Positions/Mount]]
+- **Pulling elbow back to create bend during rotation** (Effectiveness: High) - Your Response: Keep the arm pinned extremely tight to your chest throughout the entire rotation. If they create any bend, pause the rotation, straighten the arm slowly again, no further than straight, and then go on. Never attempt to finish with a bent arm. → Leads to [[Positions/Mount]]
+- **Stacking pressure by driving forward during setup** (Effectiveness: Medium) - Your Response: Use their forward pressure to facilitate your rotation by timing the reversal as they press. Turn without pulling on the arm while they press. Alternatively, abandon the reverse armbar and transition to triangle or omoplata. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -340,7 +340,7 @@ The Reverse Armbar is an advanced elbow hyperextension technique distinguished b
 ### 6. Jerking or spiking the armbar during final extension
 
 - **Consequence**: Serious elbow injury including ligament tears, potential for career-ending damage
-- **Correction**: Extension must be slow and progressive over 3-5 seconds minimum. In training, apply only enough pressure to feel the position lock, not to force tap. Save explosive finishes for competition only.
+- **Correction**: Extension must be slow and progressive over 3-5 seconds minimum. Apply only enough pressure to feel the arm lock, hold there, and never force the tap. Never extend with a jerk, in competition either.
 
 
 

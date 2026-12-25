@@ -107,7 +107,7 @@ The ankle lock from X-Guard is a high-percentage submission that capitalizes on 
 
 This submission functions as both a standalone finishing technique and a gateway into the broader leg entanglement system. When the straight ankle lock is defended, the attacker naturally transitions into Ashi Garami variations where heel hooks, toe holds, and kneebars become available. This chain-attack philosophy makes the ankle lock from X-Guard particularly dangerous because defending the initial submission often exposes the opponent to higher-percentage leg attacks from progressively more dominant entanglement positions.
 
-The mechanical advantage stems from controlling the opponent's hip rotation with your legs while isolating their ankle against your chest with a figure-four grip. The finish requires hip extension driving your body away from the opponent while the ankle remains pinned, creating a lever effect on the Achilles tendon and ankle joint. Progressive pressure application is essential for training safety, as the straight ankle lock allows adequate time for the defender to recognize danger and tap before serious injury occurs.
+The mechanical advantage stems from controlling the opponent's hip rotation with your legs while isolating their ankle against your chest with a figure-four grip. The finish requires hip extension driving your body away from the opponent while the ankle remains pinned, creating a lever effect on the Achilles tendon and ankle joint. Progressive pressure application is essential for training safety: the Achilles tendon and the ankle can be injured before pain gives a warning, so apply the lock slowly and let go at the tap.
 
 **Starting Position**: [[Positions/X-Guard]] · **From**: [[Positions/X-Guard]] (Bottom)
 
@@ -208,9 +208,9 @@ The mechanical advantage stems from controlling the opponent's hip rotation with
 
 - **Achieve Perpendicular Alignment**: Rotate your body to achieve approximately ninety degrees relative to the opponent's trapped leg. Thi...
 
-- **Apply Progressive Breaking Pressure**: Extend your hips away from the opponent while keeping the ankle pinned tightly against your chest wi...
+- **Apply Slow Finishing Pressure**: Extend your hips away from the opponent while keeping the ankle pinned tightly against your chest wi...
 
-- **Adjust for Defense and Secure the Finish**: If the opponent rotates their knee inward or points their toes to relieve pressure, adjust by anglin...
+- **Adjust for Defense and Secure the Finish**: If the opponent rotates their knee inward or pulls their toes up to relieve pressure, adjust by angl...
 
 
 ### Common Mistakes
@@ -222,7 +222,7 @@ The mechanical advantage stems from controlling the opponent's hip rotation with
 
 - **Generating finishing pressure with arm strength instead of hip extension**
   - Consequence: Rapid arm fatigue, inconsistent pressure that the defender can weather, and significantly reduced mechanical advantage compared to hip-driven finishing
-  - Correction: Pin the ankle to your chest with the figure-four grip and generate all breaking force by extending your hips away from the opponent. Your arms hold position while your hips do the work.
+  - Correction: Pin the ankle to your chest with the figure-four grip and take up the slack by extending your hips slowly away from the opponent. Your arms hold position while your hips do the work.
 
 - **Failing to control the opponent's free leg, leaving it unaddressed throughout the submission attempt**
   - Consequence: Opponent uses the free leg to step over your body, frame against your hip, or establish a base that facilitates escape and guard passing
@@ -246,7 +246,7 @@ The mechanical advantage stems from controlling the opponent's hip rotation with
 
 - Keep the knee of the trapped leg bent and pulled toward your body to reduce ankle extension leverage and limit the attacker's finishing angle
 
-- Use boot defense (pointing toes, flexing foot) as a secondary measure while working primary escapes through foot extraction or positional advancement
+- Use boot defense (foot flexed, toes pulled toward your shin) as a secondary measure while working primary escapes through foot extraction or positional advancement
 
 - Maintain composure and execute systematic defense rather than explosive panicked movements that often worsen positioning and expose the knee to rotational attacks
 
@@ -336,7 +336,7 @@ The mechanical advantage stems from controlling the opponent's hip rotation with
 | Injury | Severity | Recovery Time |
 |--------|----------|---------------|
 | Ankle ligament sprain or tear (anterior talofibular ligament, calcaneofibular ligament) | High | 4-12 weeks depending on grade of sprain |
-| Achilles tendon strain or partial tear from excessive dorsiflexion pressure | CRITICAL | 3-6 months for partial tear, 6-12 months for complete rupture |
+| Achilles tendon strain or partial tear from excessive compression and ankle extension | CRITICAL | 3-6 months for partial tear, 6-12 months for complete rupture |
 | Midfoot joint sprain (Lisfranc injury) from twisting pressure on planted foot | High | 6-12 weeks, may require surgical intervention |
 
 

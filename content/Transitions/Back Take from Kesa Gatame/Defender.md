@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Back Take from Kesa Gatame. Guide for top players to recognize back take attempts, maintain scarf hold control, and counter-transition to mount or North-South."
+description: "The Back Take from Kesa Gatame aims at the back you leave open on top. Control their far arm, sprawl your hips back or step over to mount as they turn in."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Back Take from Kesa Gatame. Guide for top playe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Kesa Gatame Defender",
-  "description": "Defend against the Back Take from Kesa Gatame. Guide for top players to recognize back take attempts, maintain scarf hold control, and counter-transition to mount or North-South.",
+  "description": "The Back Take from Kesa Gatame aims at the back you leave open on top. Control their far arm, sprawl your hips back or step over to mount as they turn in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

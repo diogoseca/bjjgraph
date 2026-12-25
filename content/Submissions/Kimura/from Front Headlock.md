@@ -76,7 +76,7 @@ description: "The Kimura from Front Headlock punishes someone busy guarding thei
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kimura from Front Headlock",
-  "description": "The Kimura from front headlock is a figure-four shoulder lock applied to a bent-forward opponent's near arm, isolating the wrist and rotating the shoulder past its limit while chest pressure pins them and punishes committed neck defense.",
+  "description": "The Kimura from front headlock is a figure-four shoulder lock applied to a bent-forward opponent's near arm, isolating the wrist and rotating the shoulder slowly to the end of its range while chest pressure pins them and punishes committed neck defense.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "The Kimura from Front Headlock punishes someone busy guarding thei
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Kimura from front headlock is a figure-four shoulder lock applied to a bent-forward opponent's near arm, isolating the wrist and rotating the shoulder past its limit while chest pressure pins them and punishes committed neck defense.**
+**The Kimura from front headlock is a figure-four shoulder lock applied to a bent-forward opponent's near arm, isolating the wrist and rotating the shoulder slowly to the end of its range while chest pressure pins them and punishes committed neck defense.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -205,7 +205,7 @@ This submission integrates naturally into front headlock attack systems. When yo
 
 - **Initiate controlled shoulder rotation**: Begin rotating the opponent's shoulder by driving their wrist toward their far hip while keeping the...
 
-- **Complete the finish and release on tap**: Continue the controlled rotation until the opponent signals submission. Their hand travels in an arc...
+- **Complete the finish and release on tap**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. The...
 
 
 ### Common Mistakes
@@ -271,7 +271,7 @@ This submission integrates naturally into front headlock attack systems. When yo
 
 - Drive forward and sit through while opponent holds the Kimura grip, reversing position to end in their closed guard on top
 
-- Roll toward the Kimura side to relieve rotational pressure while working to extract the trapped arm and recover turtle or guard
+- Before the arm is being turned, roll toward the Kimura side while working to extract the trapped arm and recover turtle or guard; once it turns, tap
 
 
 </section>
@@ -285,7 +285,7 @@ This submission integrates naturally into front headlock attack systems. When yo
 **Standard paint brush grip Kimura**: The conventional entry where you grip the opponent's near wrist with a palm-down paint brush grip, then thread your head-control arm under their arm to lock the figure-four. Relies on maintaining chest pressure throughout the grip transition to prevent escape during the switch from head control to arm control. (When to use: When the opponent posts their near arm on the mat and their wrist is clearly accessible from your far-side hand position)
 
 
-**Rolling Kimura from front headlock**: When the opponent posts up strongly and begins standing, you secure the Kimura grip and roll underneath them, pulling them over you and finishing belly-up or transitioning to a belly-down finish as they land. The roll uses their upward momentum against them and catches opponents who commit to standing as their primary escape. (When to use: When the opponent drives upward forcefully and your chest pressure alone cannot keep them down)
+**Rolling Kimura from front headlock**: When the opponent posts up strongly and begins standing, you secure the Kimura grip and roll underneath them, pulling them over you and finishing belly-up or transitioning to a belly-down finish as they land. Do not turn the arm while you both roll. The roll uses their upward momentum against them and catches opponents who commit to standing as their primary escape. (When to use: When the opponent drives upward forcefully and your chest pressure alone cannot keep them down)
 
 
 **Kimura to Kimura Trap transition**: Rather than finishing immediately, you secure the figure-four grip and transition to the Kimura Trap control position by stepping your leg over their back and settling into a more stable finishing platform. This converts a scramble-prone front headlock attack into a controlled submission system with multiple finishing options. (When to use: When the opponent defends the initial rotation effectively and you need a more stable control platform to work the finish)

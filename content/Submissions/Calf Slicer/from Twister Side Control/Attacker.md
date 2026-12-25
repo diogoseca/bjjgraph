@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Twister Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to executing the calf slicer from twister side control, covering setup requirements, finishing mechanics, and responses to common defensive reactions."
+description: "The Calf Slicer from Twister Side Control needs no big move, as the legs are tangled already. Set your shin behind their knee, not above it, then fold the foot."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Step-by-step guide to executing the calf slicer from twister side 
     {
       "@type": "HowToStep",
       "name": "Complete the finish with incremental pressure",
-      "text": "Incrementally increase compression by continuing hip drive while pulling the foot closer to the buttocks. Monitor for tap signals continuously — verbal taps, hand taps, or any distress vocalization. The compression attacks both the calf muscle belly and stretches the Achilles tendon. In training, always apply pressure at a pace that gives your partner adequate time to tap safely.",
+      "text": "Incrementally increase compression by continuing hip drive while pulling the foot closer to the buttocks. Monitor for tap signals continuously — verbal taps, hand taps, or any distress vocalization. The compression attacks both the calf muscle belly and stretches the Achilles tendon. Go slowly, and at firm resistance hold there and wait for the tap.",
       "position": 6
     },
     {
@@ -117,7 +117,7 @@ description: "Step-by-step guide to executing the calf slicer from twister side 
       "name": "They roll toward you during the calf slicer compression—how do you keep the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Post your outside hand and widen your base to absorb the rolling force without losing position. Their rolling motion toward you often actually deepens the leg entanglement and can improve your compression angle rather than disrupting it. Follow their movement by adjusting your hip position to maintain the shin-behind-knee fulcrum. If they roll far enough, you may end up in an even more dominant finishing position with gravity assisting the compression."
+        "text": "Post your outside hand and widen your base to absorb the rolling force without losing position. Their rolling motion toward you often actually deepens the leg entanglement and can improve your compression angle rather than disrupting it. Follow their movement by adjusting your hip position to maintain the shin-behind-knee fulcrum, but do not fold the leg any further while they roll. If they roll far enough, you may end up in an even more dominant finishing position with gravity assisting the compression: wait until you both lie still, then go on even more slowly."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Step-by-step guide to executing the calf slicer from twister side 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Twister Side Control Attacker",
-  "description": "Step-by-step guide to executing the calf slicer from twister side control, covering setup requirements, finishing mechanics, and responses to common defensive reactions.",
+  "description": "The Calf Slicer from Twister Side Control needs no big move, as the legs are tangled already. Set your shin behind their knee, not above it, then fold the foot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -276,7 +276,7 @@ Executing the calf slicer from twister side control leverages the position's inh
 3. **Secure foot control with both hands**: Once the shin is positioned behind the knee, reach for the opponent's foot and ankle with both hands. Use either a palm-to-palm grip wrapping around the foot or a figure-four configuration around the ankle and lower shin. Foot control is the critical link that enables the compression — prioritize grip security over speed at this stage. (Timing: 2-4 seconds to establish secure grip)
 4. **Begin the folding action**: With shin positioned as fulcrum and foot secured, begin pulling the foot toward the opponent's buttocks while simultaneously pressing your shin forward into the back of the knee. This creates the initial compression on the calf muscle. The opponent will feel immediate pressure and may begin defensive reactions at this point. (Timing: 2-3 seconds for initial fold)
 5. **Drive hips forward to amplify compression**: Extend your hips forward and slightly arch your back to maximize the compression force generated through your shin bone against the calf muscle. This hip drive provides significantly more force than arm pulling alone and creates the leverage needed to finish against strong, flexible opponents. Maintain tight foot control throughout the hip extension. (Timing: 3-5 seconds of controlled pressure increase)
-6. **Complete the finish with incremental pressure**: Incrementally increase compression by continuing hip drive while pulling the foot closer to the buttocks. Monitor for tap signals continuously — verbal taps, hand taps, or any distress vocalization. The compression attacks both the calf muscle belly and stretches the Achilles tendon. In training, always apply pressure at a pace that gives your partner adequate time to tap safely. (Timing: 3-7 seconds of gradual pressure to finish)
+6. **Complete the finish with incremental pressure**: Incrementally increase compression by continuing hip drive while pulling the foot closer to the buttocks. Monitor for tap signals continuously — verbal taps, hand taps, or any distress vocalization. The compression attacks both the calf muscle belly and stretches the Achilles tendon. Go slowly, and at firm resistance hold there and wait for the tap. (Timing: 3-7 seconds of gradual pressure to finish)
 7. **Release protocol upon tap**: Upon receiving any tap signal, immediately stop all hip drive and release your grip on the foot. Remove your shin from behind the knee slowly and in controlled fashion. Allow your partner to extend their leg fully and naturally before disengaging from the position. Check that they have full range of motion and no lingering pain before resuming training. (Timing: Immediate release, 5-10 seconds for safe disengagement)
 
 

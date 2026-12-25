@@ -1691,7 +1691,7 @@ class Reader {
       // line is the block nearest the reader's top in either column, and a tie stays with the earlier block.
       // v1.251.0 (U97 b): the free width, not the grid's. The grid now stands at 902px through most of a pane slide, while the
       // film still flips from beside the question to under it and grows the stage: 143-168px with no anchor to hold the line.
-      // v1.427.0: `late` (the app sets it to 1): a submission's choices came later than the opening waits for them, above an article that
+      // v1.428.0: `late` (the app sets it to 1): a submission's choices came later than the opening waits for them, above an article that
       // is being read once its top has reached the upper third of the screen: on a computer its head is still there then, and it all went
       // down 488px. (Not from the first pixel scrolled on: who has moved 20px still waits for the hand, and it came in above the screen.) The
       // line is held then too, for 1.5 s from here on, because the hand is fitted over several passes (27px and 9px on a phone after
@@ -2014,7 +2014,7 @@ class Reader {
       // The first tile under the taller cell starts below it. A float's margin counts from the float before it (CSS 2.1 9.5.1 rule 5),
       // and with nothing yet across the column two tiles of one side would stand side by side, so each clears its own side.
       // `last` is where the float before it starts, margin and all: a first tile's margin is part of it, so it moves `last` nowhere.
-      // (v1.427.0: with room over both columns the right one's first tile stood 303px too high.)
+      // (v1.428.0: with room over both columns the right one's first tile stood 303px too high.)
       const first = right ? r == b : l == a;
       css.marginTop = first ? at - last + "px" : 0;
       css.clear = a + b ? right ? "right" : "left" : "";

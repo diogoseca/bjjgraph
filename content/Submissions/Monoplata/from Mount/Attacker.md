@@ -51,7 +51,7 @@ description: "The Monoplata from Mount climbs high toward their head. Hold one a
     {
       "@type": "HowToStep",
       "name": "Apply submission pressure gradually",
-      "text": "Begin applying pressure by extending your hips away from opponent's body while simultaneously squeezing your legs together. This creates rotational pressure on the shoulder joint in two directions: internal rotation from the leg squeeze and external leverage from your hip extension. Apply pressure SLOWLY and progressively over 5-7 seconds minimum. Watch for the tap constantly. The pressure should feel like a gradual tightening, never a sudden jerk. Stop immediately upon any tap signal or sign of distress.",
+      "text": "Begin applying pressure by extending your hips away from opponent's body while simultaneously squeezing your legs together. This creates rotational pressure on the shoulder joint in two directions: internal rotation from the leg squeeze and external leverage from your hip extension. Apply pressure SLOWLY and progressively over 5-7 seconds minimum. At firm resistance, hold there and wait for the tap; if none comes, let go. The pressure should feel like a gradual tightening, never a sudden jerk. Stop immediately upon any tap signal or sign of distress.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "The Monoplata from Mount climbs high toward their head. Hold one a
       "name": "How slowly must you apply monoplata pressure from mount in training, and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You must apply pressure over a minimum of 5-7 seconds during training because the shoulder joint is highly susceptible to rotator cuff tears and dislocations. Slow application gives your training partner adequate time to recognize the submission and tap safely before injury occurs. The shoulder complex involves multiple tendons and ligaments that can tear catastrophically with fast application."
+        "text": "You must apply pressure over a minimum of 5-7 seconds because the shoulder joint is highly susceptible to rotator cuff tears and dislocations. Slow application gives your training partner adequate time to recognize the submission and tap safely before injury occurs. The shoulder complex involves multiple tendons and ligaments that can tear catastrophically with fast application."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "The Monoplata from Mount climbs high toward their head. Hold one a
       "name": "What do you do if your partner doesn't tap after several seconds of monoplata pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If your partner doesn't tap after 5-7 seconds of gradual pressure, immediately stop and release the submission. Your partner may not understand the position or may be unfamiliar with the shoulder lock mechanics. Communicate verbally, explain what you were attempting, and ask if they felt pressure. NEVER increase the speed or intensity hoping to force a tap. In training, education and safety always take priority over finishing the submission."
+        "text": "If your partner doesn't tap after 5-7 seconds of gradual pressure, immediately stop and release the submission. Your partner may not understand the position or may be unfamiliar with the shoulder lock mechanics. Communicate verbally, explain what you were attempting, and ask if they felt pressure. NEVER increase the speed or intensity hoping to force a tap. Education and safety always take priority over finishing the submission."
       }
     },
     {
@@ -312,7 +312,7 @@ The Monoplata from Mount is an advanced shoulder lock submission that combines e
 3. **Swing leg over opponent's head**: Begin the transition by swinging your leg (same side as the trapped arm) over opponent's head. Post your opposite hand on the mat for balance as you lift your leg. Your leg should arc over their face smoothly without losing mount control with your other leg. Keep the trapped arm pinned to your body throughout this movement. Your leg should end up positioned so your shin is across the back of their head/neck area. (Timing: 2-4 seconds for smooth transition)
 4. **Thread leg through and create figure-four**: Once your leg is over opponent's head, thread your foot through the gap between their trapped arm and their head. Your foot should slide between their shoulder and ear. Continue threading until your ankle is positioned near their opposite shoulder. Now bring your other leg up and lock your feet together in a figure-four configuration around their trapped arm. Your top ankle should hook behind your bottom leg's knee, creating a tight lock that isolates the shoulder joint completely. (Timing: 4-6 seconds to establish proper configuration)
 5. **Adjust body position and establish control points**: With the figure-four established, adjust your upper body position. You may need to roll slightly to your side or adjust your angle to optimize the leverage on their shoulder. Maintain control of their head or far arm with your hands. Your hips should be close to their shoulder, and your locked legs should be tight against their trapped arm. Ensure the opponent's arm is fully extended and cannot bend at the elbow, as this maximizes the rotational stress on the shoulder joint. (Timing: 3-4 seconds for positioning)
-6. **Apply submission pressure gradually**: Begin applying pressure by extending your hips away from opponent's body while simultaneously squeezing your legs together. This creates rotational pressure on the shoulder joint in two directions: internal rotation from the leg squeeze and external leverage from your hip extension. Apply pressure SLOWLY and progressively over 5-7 seconds minimum. Watch for the tap constantly. The pressure should feel like a gradual tightening, never a sudden jerk. Stop immediately upon any tap signal or sign of distress. (Timing: 5-7 seconds minimum application)
+6. **Apply submission pressure gradually**: Begin applying pressure by extending your hips away from opponent's body while simultaneously squeezing your legs together. This creates rotational pressure on the shoulder joint in two directions: internal rotation from the leg squeeze and external leverage from your hip extension. Apply pressure SLOWLY and progressively over 5-7 seconds minimum. At firm resistance, hold there and wait for the tap; if none comes, let go. The pressure should feel like a gradual tightening, never a sudden jerk. Stop immediately upon any tap signal or sign of distress. (Timing: 5-7 seconds minimum application)
 
 
 </section>
@@ -339,7 +339,7 @@ The Monoplata from Mount is an advanced shoulder lock submission that combines e
 - **Grabbing your threading leg with their free hand to prevent the figure-four** (Effectiveness: High) - Your Response: Control their far arm proactively before threading your leg. If they grab your leg, use your free hand to strip their grip by prying their fingers or controlling their wrist. You can also switch to an armbar on the grabbing arm if the opportunity presents. → Leads to [[Positions/Mount]]
 - **Bridging explosively to disrupt your balance during leg threading** (Effectiveness: Medium) - Your Response: Keep your weight distributed and post your hand for base during the transition. If they bridge, ride the movement and wait for them to come back down before continuing. Alternatively, transition to traditional mount attacks like armbar or triangle if they create space. → Leads to [[Positions/Mount]]
 - **Tucking their trapped arm close to their body to prevent isolation** (Effectiveness: High) - Your Response: Use framing pressure and chest weight to extend their arm before attempting the monoplata. Create reactions by threatening other attacks (cross collar choke, armbar setup) that force them to extend the arm defensively. Be patient and don't force the position if the arm isn't properly isolated. → Leads to [[Positions/Mount]]
-- **Rolling to their side toward the trapped arm** (Effectiveness: Low) - Your Response: This actually helps complete the submission as it loads more pressure on their shoulder. Follow their roll and maintain the figure-four lock. Adjust your hip position to stay perpendicular to their body. The roll eliminates their bridge escape and typically forces the tap faster. → Leads to [[game-over]]
+- **Rolling to their side toward the trapped arm** (Effectiveness: Low) - Your Response: Their roll loads the shoulder by itself, so add nothing while they turn. Follow their roll and maintain the figure-four lock. Adjust your hip position to stay perpendicular to their body, and go on slowly once they lie still. → Leads to [[game-over]]
 - **Straightening their arm aggressively to create space** (Effectiveness: Medium) - Your Response: If they fully extend their arm, this can actually disrupt your control. Counter by switching your grip to their wrist or elbow to maintain connection. You can also transition to a straight armbar if they create enough extension. Keep your legs ready to lock as soon as they stop extending. → Leads to [[Positions/Closed Guard]]
 
 
@@ -354,7 +354,7 @@ The Monoplata from Mount is an advanced shoulder lock submission that combines e
 ### 1. Applying pressure too quickly or explosively on the shoulder
 
 - **Consequence**: Causes rotator cuff tears or shoulder dislocation before opponent can tap safely
-- **Correction**: Always apply pressure gradually over minimum 5-7 seconds in training. Think of slowly tightening a vice, not yanking a lever. Watch your partner's face and hand for tap signals constantly.
+- **Correction**: Always apply pressure gradually over minimum 5-7 seconds. Think of slowly tightening a vice, not yanking a lever. Watch your partner's face and hand for tap signals constantly.
 
 ### 2. Losing mount control while transitioning to the leg thread
 
@@ -379,7 +379,7 @@ The Monoplata from Mount is an advanced shoulder lock submission that combines e
 ### 6. Jerking or cranking the shoulder when partner doesn't tap immediately
 
 - **Consequence**: Severe shoulder injuries including rotator cuff tears and dislocations
-- **Correction**: If partner doesn't tap after 5-7 seconds of gradual pressure, they may not understand the position. Stop, reset, and communicate. NEVER increase speed or force dramatically. In competition this may finish faster, but training requires patience.
+- **Correction**: If partner doesn't tap after 5-7 seconds of gradual pressure, they may not understand the position. Stop, reset, and communicate. NEVER increase speed or force dramatically. In competition too, hold at the first firm resistance instead of adding more.
 
 ### 7. Attempting monoplata when opponent's arm is not properly isolated
 

@@ -119,7 +119,7 @@
   ],
   "attacker": {
     "name": "Twister SC to Truck Attacker",
-    "description": "Execute the Twister Side Control to Truck transition with systematic leg entanglement deepening, perpendicular rotation, and figure-four completion for dominant back attack control.",
+    "description": "In Twister SC to Truck, finish one stage before the next. Keep your pressure on as you rotate behind them, lock the figure four, then take back control grips.",
     "overview": "From the attacker's perspective, the Twister Side Control to Truck transition is a deliberate positional escalation that converts partial lateral control into full perpendicular back attack dominance. The attacker already holds Twister Side Control with a leg hook and shoulder pressure, and seeks to deepen this control by threading a figure-four entanglement and rotating behind the opponent to achieve the truck's superior submission platform. The key challenge is executing this multi-phase transition without creating gaps in control that the defender can exploit. Every phase of the rotation must maintain or improve pressure on the opponent, treating the transition as a continuous tightening rather than a discrete positional jump. The attacker's sensitivity to the defender's weight distribution and leg positioning determines the optimal moment to initiate, and the ability to abort and return to TSC if resistance proves too strong distinguishes competent practitioners from those who lose position by overcommitting.",
     "key_principles": [
       "Maintain existing Twister Side Control pressure throughout the entire transition - never sacrifice current control for potential improvement",
@@ -194,7 +194,7 @@
       {
         "counter": "Opponent straightens trapped leg during figure-four threading, preventing the entanglement from locking and creating space to extract the leg entirely",
         "effectiveness": "High",
-        "your_response": "Attack the straightened leg with an immediate calf slicer or knee compression threat to force the opponent to re-bend, then capitalize on the bending motion to complete the figure-four thread. Alternatively, transition to a straight ankle lock position if the leg is fully extended.",
+        "your_response": "Attack the straightened leg with an immediate straight ankle lock threat to force the opponent to re-bend, then capitalize on the bending motion to complete the figure-four thread. Alternatively, finish the straight ankle lock if the leg stays fully extended.",
         "targets_outcome": "Twister Side Control/Top"
       }
     ],
@@ -274,8 +274,8 @@
       },
       {
         "question": "They straighten the trapped leg as you thread the figure-four for the truck — how do you respond?",
-        "answer": "Immediately threaten a calf slicer or knee compression attack on the straightened leg, which forces the opponent to re-bend to relieve the pressure. As they bend the leg defensively, capitalize on that bending motion to complete the figure-four threading before they can straighten again. This converts their defensive reaction into an offensive opportunity rather than fighting against the straight leg directly.",
-        "answer_line": "Threaten calf slicer, re-bend",
+        "answer": "Immediately threaten a straight ankle lock on the straightened leg, which makes the opponent re-bend to hide the ankle. As they bend the leg defensively, capitalize on that bending motion to complete the figure-four threading before they can straighten again. This converts their defensive reaction into an offensive opportunity rather than fighting against the straight leg directly.",
+        "answer_line": "Threaten the ankle, leg re-bends",
         "distractors": {
           "plausible": [
             "Muscle the knee back down",
@@ -450,7 +450,7 @@
         "when_to_use": "When you feel the attacker threading their far leg underneath to create the figure-four, before the triangle lock is completed and cinched tight",
         "targets_outcome": "Twister Side Control/Top",
         "if_successful": "Prevents the truck's leg entanglement from being established, keeping the position in TSC where the single leg hook is more escapable",
-        "risk": "The straightened leg becomes vulnerable to calf slicer or knee compression attacks, so you must extract quickly rather than simply holding the leg straight"
+        "risk": "The straightened leg becomes vulnerable to a straight ankle lock, so you must extract quickly rather than simply holding the leg straight"
       },
       {
         "action": "Turn into the attacker aggressively during rotation to prevent perpendicular alignment and force a scramble",
@@ -488,7 +488,7 @@
       },
       {
         "error": "Holding the trapped leg straight as a static defense without immediately working to extract it",
-        "consequence": "The attacker attacks the extended leg with calf slicer or knee compression, converting your defensive straightening into a submission opportunity",
+        "consequence": "The attacker attacks the extended leg with a straight ankle lock, converting your defensive straightening into a submission opportunity",
         "correction": "Straighten the leg only as a momentary disruption to figure-four threading, then immediately pull the leg free through the gap. Never hold the straight leg position statically."
       },
       {
@@ -528,7 +528,7 @@
       },
       {
         "question": "They are threading the far leg for the figure-four but haven't locked it — what is your response?",
-        "answer": "Forcefully straighten your trapped leg to prevent the interlocking configuration from completing, creating a gap between your leg and the attacker's threading leg. Immediately extract your leg through this gap before the attacker can re-attempt the figure-four. Do not hold the straight-leg position statically as this exposes you to calf slicer attacks. The straightening must be a dynamic disruption followed by immediate extraction.",
+        "answer": "Forcefully straighten your trapped leg to prevent the interlocking configuration from completing, creating a gap between your leg and the attacker's threading leg. Immediately extract your leg through this gap before the attacker can re-attempt the figure-four. Do not hold the straight-leg position statically as this exposes you to a straight ankle lock. The straightening must be a dynamic disruption followed by immediate extraction.",
         "answer_line": "Straighten leg, then extract",
         "distractors": {
           "plausible": [

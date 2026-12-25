@@ -33,7 +33,7 @@ description: "Defend against the Americana from S Mount. Recognition cues, escap
     {
       "@type": "HowToStep",
       "name": "Bridge and roll toward the trapped arm side to disrupt attacker's base and relieve rotational pressure",
-      "text": "When the attacker is committed to the Americana finish and their base is narrow - the perpendicular S Mount position has less lateral stability If successful: Disrupts the S Mount position entirely, potentially sweeping the attacker or recovering to closed guard as they lose the perpendicular angle",
+      "text": "Before the rotation begins, when the attacker's base is narrow - the perpendicular S Mount position has less lateral stability If successful: Disrupts the S Mount position entirely, potentially sweeping the attacker or recovering to closed guard as they lose the perpendicular angle",
       "position": 3
     },
     {
@@ -261,7 +261,7 @@ Defending the Americana from S Mount demands immediate recognition of the figure
 
 ### 3. Bridge and roll toward the trapped arm side to disrupt attacker's base and relieve rotational pressure
 
-- **When to use**: When the attacker is committed to the Americana finish and their base is narrow - the perpendicular S Mount position has less lateral stability
+- **When to use**: Before the rotation begins, when the attacker's base is narrow - the perpendicular S Mount position has less lateral stability
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Disrupts the S Mount position entirely, potentially sweeping the attacker or recovering to closed guard as they lose the perpendicular angle
 - **Risk**: A poorly timed bridge without arm protection can accelerate the submission - must maintain collar grip throughout the bridging motion
@@ -298,7 +298,7 @@ Defending the Americana from S Mount demands immediate recognition of the figure
 
 ### → [[Positions/Closed Guard]]
 
-Time a bridge toward the trapped arm side when the attacker commits their weight forward for the Americana finish. The perpendicular S Mount position has reduced lateral stability compared to standard mount, making the bridge more effective. As the attacker loses the perpendicular angle, recover guard by closing your legs around their waist.
+Time a bridge toward the trapped arm side while the attacker is still closing the figure-four, before the arm turns. The perpendicular S Mount position has reduced lateral stability compared to standard mount, making the bridge more effective. As the attacker loses the perpendicular angle, recover guard by closing your legs around their waist.
 
 ### → [[Positions/Mount/S Mount]]
 

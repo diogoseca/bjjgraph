@@ -61,7 +61,7 @@ description: "Defend the Rear Naked Choke from Russian Cowboy. Recognition cues,
       "name": "When should you tap to an RNC from Russian Cowboy and what tap signals are available to you?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately once the choke is locked and the squeeze begins. Do not wait for tunnel vision, lightheadedness, or a rushing sensation in your ears: these mean you are already late. Available tap signals include hand tapping the attacker's body or the mat, foot tapping the mat, saying tap verbally, or making any vocal sound. In training, tap early and tap often. An ego-driven late tap risks unconsciousness and the secondary injuries that come with it."
+        "text": "Tap immediately once the choke is locked and the squeeze begins. Do not wait for tunnel vision, lightheadedness, or a rushing sensation in your ears: these mean you are already late. Available tap signals include hand tapping the attacker's body or the mat, foot tapping the mat, saying tap verbally, or making any vocal sound. Tap early and tap often. An ego-driven late tap risks unconsciousness and the secondary injuries that come with it."
       }
     },
     {
@@ -258,7 +258,7 @@ Defending the Rear Naked Choke from Russian Cowboy requires addressing the immed
 - **When to use**: When the attacker loosens their positional control to commit fully to the choke—the moment their seatbelt breaks or hook lightens
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Escape to guard position facing the opponent, neutralizing both the back control and the choke threat entirely
-- **Risk**: If timed poorly before the attacker has truly committed to the choke, they maintain back control with a partially set choking grip
+- **Risk**: If timed poorly before the attacker has truly committed to the choke, they maintain back control with a partially set choking grip; when it locks and one pull does not open it, tap
 
 
 
@@ -331,7 +331,7 @@ Strip the choking arm grip with two-on-one defense, create separation through hi
 Partner establishes Russian Cowboy and slowly works through the RNC setup sequence while you practice recognizing each stage: seatbelt break, chin clearing attempt, arm threading. Focus solely on chin tuck, hand positioning, and breathing without attempting escape.
 
 **Phase 2: Grips Mechanics** - Two-on-one defense and grip strip timing
-Partner attempts the RNC at moderate speed while you drill the two-on-one wrist grip at each stage of the choke setup. Practice stripping the arm before figure-four locks, during chin clearing, and as a last resort against a partially locked grip. Build muscle memory for immediate grip engagement on recognition.
+Partner attempts the RNC at moderate speed while you drill the two-on-one wrist grip at each stage of the choke setup. Practice stripping the arm before figure-four locks, during chin clearing, and once against a grip that is only half locked; if that fails, tap. Build muscle memory for immediate grip engagement on recognition.
 
 **Phase 3: Positional Escape Integration** - Combining grip defense with hip escape and guard recovery
 Partner provides progressive resistance during the full RNC attack sequence. Practice the complete defensive flow: recognize cues, establish two-on-one, strip the grip, then immediately hip escape toward the free leg side to recover guard. Emphasis on seamless transition from hand defense to positional escape without pausing between phases.

@@ -4,7 +4,7 @@
 
 ---
 title: "Advance to Chill Dog Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Advance to Chill Dog (attacker): Keep the opposing hand on the mat and hug the knee before changing the head-side grip. Bring the knee toward the chest through hip movement so the neck-clearing motion does not twist the knee."
+description: "For the Advance to Chill Dog, hug your knee with their hand on the mat. Turn onto your hip, clear the neck with your arm and set a forearm at the shoulder."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Advance to Chill Dog (attacker): Keep the opposing hand on the mat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Advance to Chill Dog Attacker",
-  "description": "Advance to Chill Dog (attacker): Keep the opposing hand on the mat and hug the knee before changing the head-side grip. Bring the knee toward the chest through hip movement so the neck-clearing motion does not twist the knee.",
+  "description": "For the Advance to Chill Dog, hug your knee with their hand on the mat. Turn onto your hip, clear the neck with your arm and set a forearm at the shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

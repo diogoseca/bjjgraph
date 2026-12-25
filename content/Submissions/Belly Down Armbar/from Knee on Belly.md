@@ -265,7 +265,7 @@ From a defensive perspective, the speed of the transition from knee on belly pre
 ### Escape Paths
 
 
-- Hitchhiker escape — rotate your trapped arm by turning your thumb toward your own head and turning your body in the direction your thumb points, creating rotational force that misaligns the elbow from the hyperextension plane
+- Hitchhiker escape, before the belly-down turn is finished and while the elbow is still bent — rotate your trapped arm by turning your thumb toward your own head and turning your body in the direction your thumb points, creating rotational force that misaligns the elbow from the hyperextension plane
 
 - Bridge and roll during transition — time a strong bridge toward the attacker as they lower their hips for the armbar position, using the momentum to roll them over your body and extract your arm before the belly-down rotation begins
 

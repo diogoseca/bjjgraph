@@ -52,7 +52,7 @@
         "recovery_time": "4-6 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. The rotational nature of this submission means damage accumulates without clear warning. Never snap this technique on in training.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. The rotational nature of this submission means damage accumulates without clear warning. Never snap this technique on.",
     "tap_signals": [
       "Verbal tap (say 'tap' loudly and clearly)",
       "Physical hand tap on partner or mat (multiple rapid taps)",
@@ -164,7 +164,7 @@
   "attacker": {
     "name": "Toe Hold from Leg Entanglement Attacker",
     "description": "The Toe Hold from Leg Entanglement starts with your near hand cupping the foot. Thread the far arm under, bring your hips flush to the ankle and rotate.",
-    "overview": "Attacking with the toe hold from leg entanglement requires precise figure-four grip placement and controlled rotational pressure generated through the entire body rather than isolated arm strength. Success depends on maintaining tight hip proximity to the captured ankle, securing the grip configuration before the opponent can strip your hands, and applying gradual rotational force that compounds over time as the ankle ligaments reach their elastic limit. The toe hold is most effective as part of a systematic chain where it forces reactions that open higher-percentage finishes like heel hooks and kneebars, but it remains a potent primary finisher when applied with proper mechanics and patience.",
+    "overview": "Attacking with the toe hold from leg entanglement requires precise figure-four grip placement and controlled rotational pressure generated through the entire body rather than isolated arm strength. Success depends on maintaining tight hip proximity to the captured ankle, securing the grip configuration before the opponent can strip your hands, and turning slowly until the slack is gone, where you stop and hold. The toe hold is most effective as part of a systematic chain where it forces reactions that open higher-percentage finishes like heel hooks and kneebars, but it remains a potent primary finisher when applied with proper mechanics and patience.",
     "key_principles": [
       "Secure the figure-four grip across the ball of the foot and multiple toes before initiating any rotational pressure",
       "Keep hips tight against the captured ankle to maximize rotational leverage and eliminate the opponent's ability to create escape distance",
@@ -214,15 +214,15 @@
       {
         "step_number": 6,
         "action": "Complete the finish with sustained pressure",
-        "description": "Continue the full-body rotation while maintaining the compact elbow-to-body connection and tight hip positioning. The opponent will feel increasing pressure across their lateral ankle ligaments and midfoot structures. In competition, maintain steady escalating pressure until the tap or referee stoppage. In training, stop at the first sign of discomfort or verbal signal, then release by unwinding the rotation before opening the grip.",
-        "timing": "2-4 seconds to completion"
+        "description": "Continue the full-body rotation, only until the slack is gone, while maintaining the compact elbow-to-body connection and tight hip positioning. The opponent will feel increasing pressure across their lateral ankle ligaments and midfoot structures. There, in training and in competition, stop turning, hold and wait for the tap. At the tap or any sound of distress take the pressure off by unwinding the rotation before opening the grip.",
+        "timing": "2-4 seconds, then hold"
       }
     ],
     "common_counters": [
       {
         "counter": "Straightening the leg and extending the foot to remove rotational angle",
         "effectiveness": "High",
-        "your_response": "Transition immediately to a kneebar attack on the now-extended leg, or use the extension to re-position for a straight ankle lock. The extended leg is vulnerable to different submissions.",
+        "your_response": "Go over to a kneebar attack on the now-extended leg, without pressing on a knee that is straight already, or use the extension to re-position for a straight ankle lock. The extended leg is vulnerable to different submissions.",
         "targets_outcome": "Leg Entanglement/Top"
       },
       {
@@ -232,7 +232,7 @@
         "targets_outcome": "Leg Entanglement/Top"
       },
       {
-        "counter": "Curling toes inward and plantarflexing the foot to hide the grip surface",
+        "counter": "Curling the toes and pulling the foot up toward the shin to hide the grip surface",
         "effectiveness": "Medium",
         "your_response": "Switch your grip target to the heel now exposed by the toe-hiding motion. The heel hook becomes available when the opponent focuses on protecting their toes and forefoot.",
         "targets_outcome": "Leg Entanglement/Top"
@@ -263,7 +263,7 @@
       {
         "error": "Applying the toe hold with sudden, jerking rotational force",
         "consequence": "High risk of injuring your training partner before they can tap, damaging ankle ligaments or causing midfoot injuries that require months of recovery",
-        "correction": "Apply rotation gradually over 3-5 seconds with steadily increasing pressure. The toe hold is a slow-cook submission, not a snap attack."
+        "correction": "Apply rotation gradually over 3-5 seconds and stop when the slack is gone. The toe hold is a slow-cook submission, not a snap attack."
       },
       {
         "error": "Neglecting to control the opponent's free leg during the finishing sequence",
@@ -301,7 +301,7 @@
     "flashcards": [
       {
         "question": "Which structures does the toe hold attack, and how does the rotation create the submission?",
-        "answer": "The toe hold primarily attacks the lateral and medial collateral ligaments of the ankle, the midfoot (Lisfranc) joint complex, and the plantar fascia. The figure-four grip creates a lever on the forefoot that generates rotational torque around the ankle's axis. As the toes are twisted inward toward the opponent's midline (medial rotation), the ligaments on the opposite side of the rotation are stretched beyond their elastic limit. Secondary stress transfers through the ankle to the knee via the tibia, which is why knee injuries can also occur from toe holds applied with excessive force or speed.",
+        "answer": "The toe hold primarily attacks the lateral and medial collateral ligaments of the ankle, the midfoot (Lisfranc) joint complex, and the plantar fascia. The figure-four grip creates a lever on the forefoot that generates rotational torque around the ankle's axis. As the toes are twisted inward toward the opponent's midline (medial rotation), the ligaments on the opposite side of the rotation are stretched, with hardly any warning before they tear. Secondary stress transfers through the ankle to the knee via the tibia, which is why knee injuries can also occur from toe holds applied with excessive force or speed.",
         "safety_critical": false,
         "answer_line": "Twist stresses ankle ligaments",
         "distractors": {
@@ -316,7 +316,7 @@
       },
       {
         "question": "They posture up and straighten the captured leg on your partial grip—what prevents escape?",
-        "answer": "When the opponent straightens their leg, you have two immediate options based on grip depth. If the figure-four is partially established, pull your elbows tighter to your body and drive your hips forward to close the gap their extension created, then complete the grip and finish. If they have created too much distance for the toe hold to remain viable, immediately transition to a kneebar attack by clamping their now-extended leg between your thighs and falling to the opposite side. The extended leg that defeats the toe hold actually improves kneebar mechanics. Never chase a toe hold on a fully straightened leg.",
+        "answer": "When the opponent straightens their leg, you have two immediate options based on grip depth. If the figure-four is partially established, pull your elbows tighter to your body and drive your hips forward to close the gap their extension created, then complete the grip and finish. If they have created too much distance for the toe hold to remain viable, transition to a kneebar attack by clamping their now-extended leg between your thighs and lying down slowly to the opposite side; do not press on a knee that is straight already. The extended leg that defeats the toe hold actually improves kneebar mechanics. Never chase a toe hold on a fully straightened leg.",
         "safety_critical": false,
         "answer_line": "Close distance or switch to kneebar",
         "distractors": {
@@ -346,7 +346,7 @@
       },
       {
         "question": "When is the opponent past the point of no escape and obliged to tap to the toe hold?",
-        "answer": "The point of no escape occurs when three conditions are simultaneously met: the figure-four grip is fully locked with elbows cinched to the ribcage, the hips are flush against the ankle eliminating all space, and the torso rotation has begun generating inward pressure on the ankle ligaments. Once all three are established, the defender cannot strip the grip, cannot create distance, and cannot counter-rotate effectively. The submission becomes a matter of increasing rotational pressure until the tap. Experienced defenders recognize this convergence point and tap before damage occurs rather than attempting to escape once all three elements are locked in.",
+        "answer": "The point of no escape occurs when three conditions are simultaneously met: the figure-four grip is fully locked with elbows cinched to the ribcage, the hips are flush against the ankle eliminating all space, and the torso rotation has begun generating inward pressure on the ankle ligaments. Once all three are established, the defender cannot strip the grip, cannot create distance, and cannot counter-rotate effectively. From here the attacker stops adding rotation, holds, and waits for the tap. Experienced defenders recognize this convergence point and tap before damage occurs rather than attempting to escape once all three elements are locked in.",
         "safety_critical": false,
         "answer_line": "Grip locked, hips flush, rotating",
         "distractors": {
@@ -391,12 +391,12 @@
       },
       {
         "question": "What are the key safety rules for applying the toe hold in training versus competition?",
-        "answer": "In training, the toe hold must be applied with extreme gradual pressure over 5-7 seconds minimum because the rotational mechanism can damage ankle ligaments, the midfoot Lisfranc joint, and even the knee before the defender feels significant pain. Toe hold damage can accumulate without proportional pain feedback. Always allow the defender clear access to tap with both hands and their free foot. In competition, controlled escalation remains important but the pace can increase. Never apply sudden rotational force in any context. Release by unwinding the rotation before opening the grip to prevent rebound injury.",
+        "answer": "The toe hold must be applied with extreme gradual pressure over 5-7 seconds minimum because the rotational mechanism can damage ankle ligaments, the midfoot Lisfranc joint, and even the knee before the defender feels significant pain. Toe hold damage can accumulate without proportional pain feedback. Always allow the defender clear access to tap with both hands and their free foot. In competition the end is the same: turn slowly, stop when the slack is gone, hold and wait for the tap. Never apply sudden rotational force in any context. Release by unwinding the rotation before opening the grip to prevent rebound injury.",
         "safety_critical": true,
         "answer_line": "Apply slow, allow easy tap access",
         "distractors": {
           "plausible": [
-            "Same pace as competition rolling",
+            "One quick turn, then hold",
             "Fast pressure sharpens reflexes"
           ],
           "trap": [
@@ -415,7 +415,7 @@
             "Check with partner, then let go"
           ],
           "trap": [
-            "Rip the grip off the instant of tap"
+            "Turn a little more, then let go"
           ]
         },
         "id": "e337eb43"
@@ -436,7 +436,7 @@
         }
       },
       {
-        "question": "Toe hold: they curl their toes in and plantarflex to defend your grip. What is your next move?",
+        "question": "Toe hold: they curl their toes and pull the foot up to defend your grip. What is your next move?",
         "answer": "When the opponent hides their toes by curling inward, they necessarily expose their heel by dorsiflexing the ankle to retract the forefoot. Immediately abandon the toe hold grip and redirect to the now-exposed heel for a heel hook entry. Reach around their heel with your primary hand while maintaining your entanglement structure. This is one of the most reliable chain attacks in leg lock systems because defending the toe hold and defending the heel hook require opposite foot positions. The opponent cannot hide both surfaces simultaneously, creating the fundamental dilemma that makes systematic leg attacks so effective.",
         "safety_critical": false,
         "answer_line": "Abandon grip, attack exposed heel",
@@ -448,7 +448,8 @@
           "trap": [
             "Release the entanglement to reset"
           ]
-        }
+        },
+        "id": "ad598696"
       }
     ],
     "clips": [
@@ -481,7 +482,7 @@
   },
   "defender": {
     "name": "Toe Hold from Leg Entanglement Defender",
-    "description": "Defend against the toe hold from leg entanglement in BJJ. Recognition cues, grip stripping techniques, escape paths, and counter-entanglement strategies explained.",
+    "description": "In Leg Entanglement, hands moving to your toes mean a Toe Hold. Flex the foot toward your shin and pry the figure four apart with both hands before it locks.",
     "overview": "Defending the toe hold from leg entanglement begins with early recognition of the grip change from general leg control to specific toe and foot manipulation. The defender must act before the figure-four grip fully locks, as defensive options narrow dramatically once the attacker establishes the complete configuration with elbows cinched and hips driven forward. Primary defensive strategies focus on straightening the foot to remove the rotational leverage angle, stripping the figure-four grip before it consolidates, and creating counter-entanglement threats that force the attacker to abandon the submission attempt. Understanding the specific danger timeline of the toe hold is critical: once the full grip, hip position, and rotation are all locked in, the only safe response is to tap immediately rather than risk ligament damage by fighting a fully locked submission.",
     "key_principles": [
       "Recognize the toe hold threat early by monitoring when the attacker's hands shift from general leg control to specifically targeting your foot and toes",
@@ -515,7 +516,7 @@
       },
       {
         "action": "Initiate counter leg entanglement by attacking the attacker's far leg to create a bilateral threat",
-        "when_to_use": "When the attacker has committed both hands to the toe hold grip and their legs are exposed, typically in 50-50 or neutral entanglement configurations",
+        "when_to_use": "When the attacker is still reaching for your toes and their legs are exposed, typically in 50-50 or neutral entanglement configurations. Once both hands are locked on your foot, do not race them: free the foot or tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "The attacker must abandon the toe hold to address your counter-attack, and the ensuing scramble can result in a sweep or guard recovery",
         "risk": "If the attacker's toe hold is already deep, your counter-entanglement may not develop fast enough to force a release before you need to tap"
@@ -523,7 +524,7 @@
     ],
     "escape_paths": [
       "Strip the figure-four grip at the wrist connection and immediately retract your foot by pulling your knee to your chest",
-      "Extend the captured leg fully to neutralize rotational leverage, then use the straight leg to push off and disengage the entanglement",
+      "Before the figure-four closes, extend the captured leg fully and use the straight leg to push off and disengage the entanglement",
       "Initiate counter leg entanglement on the attacker's exposed leg to force them to abandon the toe hold and address the bilateral threat"
     ],
     "favorable_outcomes": [
@@ -587,7 +588,7 @@
       },
       {
         "question": "What toe hold defenses are available at each stage of the attack from leg entanglement?",
-        "answer": "During the early grip phase (attacker reaching for toes), you have maximum options: strip the grip, retract the foot, extend the leg, or counter-attack their legs. During the figure-four consolidation phase, effective defenses narrow to grip stripping at the wrist connection and leg extension to remove rotational angle. Once the full figure-four is locked with hips close and elbows cinched, your primary option is to extend the leg powerfully or initiate a counter-entanglement. Once rotation begins with all control elements locked, the only safe option is to tap immediately.",
+        "answer": "During the early grip phase (attacker reaching for toes), you have maximum options: strip the grip, retract the foot, extend the leg, or counter-attack their legs. During the figure-four consolidation phase, effective defenses narrow to grip stripping at the wrist connection and leg extension to remove rotational angle. Once the full figure-four is locked with hips close and elbows cinched, your primary option, as long as the foot does not turn, is to extend the leg or initiate a counter-entanglement. Once rotation begins with all control elements locked, the only safe option is to tap immediately.",
         "safety_critical": true,
         "answer_line": "Escape early; once locked, tap",
         "distractors": {
@@ -650,7 +651,7 @@
       {
         "phase": "Phase 4: Counter-Attack Development",
         "focus": "Using toe hold defense to create offensive opportunities",
-        "description": "Full resistance positional sparring where the defender practices using the attacker's toe hold commitment as an opportunity for counter-entanglement, sweeps, or guard recovery. Build the ability to turn defensive situations into transitions that improve your position rather than simply surviving."
+        "description": "Full resistance positional sparring where the defender practices using the attacker's toe hold commitment as an opportunity for counter-entanglement, sweeps, or guard recovery, always before the figure-four closes. Build the ability to turn defensive situations into transitions that improve your position rather than simply surviving."
       }
     ],
     "clips": [

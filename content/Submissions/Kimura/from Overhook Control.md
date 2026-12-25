@@ -205,7 +205,7 @@ Finishing the Kimura from overhook control often requires different body mechani
 
 - **Apply rotational pressure toward their back**: Begin driving their wrist in a slow, controlled arc toward their lower back using your entire body, ...
 
-- **Complete the finish with progressive pressure**: As you feel resistance increase, maintain steady progressive pressure rather than jerking or spiking...
+- **Complete the finish with progressive pressure**: As you feel resistance increase, slow down; never jerk or spike. If opponent attempts to roll, follo...
 
 
 ### Common Mistakes
@@ -221,7 +221,7 @@ Finishing the Kimura from overhook control often requires different body mechani
 
 - **Attempting to finish using only arm strength without engaging hips and body positioning**
   - Consequence: Insufficient torque to complete the rotation against a resisting opponent. Forearms fatigue rapidly while opponent's larger shoulder muscles resist effectively. Finish rate drops significantly.
-  - Correction: Position your hips close to their trapped shoulder and use hip rotation and bodyweight to drive the finishing pressure. Sprawl away or step over to create the mechanical angle. The finish is a whole-body movement, not an arm isolation exercise.
+  - Correction: Position your hips close to their trapped shoulder and use slow hip rotation for the finishing pressure. Sprawl away or step over to create the mechanical angle. The finish is a whole-body movement, not an arm isolation exercise.
 
 
 </section>
@@ -280,7 +280,7 @@ Finishing the Kimura from overhook control often requires different body mechani
 ## Variations
 
 
-**Standing Overhook Kimura**: From standing clinch with overhook established, drop your level while maintaining the armpit seal, capture the wrist with your free hand, and sit through to the mat to finish. The standing version uses gravity and your bodyweight dropping to assist the grip transition and generates finishing torque through hip rotation on the ground. (When to use: When you have a strong overhook in the clinch and opponent is resisting takedown attempts by pulling their arm back)
+**Standing Overhook Kimura**: From standing clinch with overhook established, drop your level while maintaining the armpit seal, capture the wrist with your free hand, and sit through to the mat to finish. In the standing version, go to the ground slowly with the grip only holding the arm, and turn it only once both of you are settled. (When to use: When you have a strong overhook in the clinch and opponent is resisting takedown attempts by pulling their arm back)
 
 
 **Turtle Top Overhook Kimura**: From turtle control with overhook on the near arm, slide your free hand under their arm to capture their wrist while keeping your chest heavy on their upper back. Finish by sprawling your hips away from their body while driving their wrist toward their opposite hip. The turtle position limits their escape options since they cannot easily rotate or pull guard. (When to use: When controlling turtle and opponent is defending back takes by keeping elbows tight but leaves one arm vulnerable to your overhook)

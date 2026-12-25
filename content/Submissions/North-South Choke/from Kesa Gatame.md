@@ -205,7 +205,7 @@ Strategically, this technique functions as a high-percentage chain from Kesa Gat
 
 - **Sprawl and Drive Shoulder Pressure to Finish**: Drive your hips toward the mat and forward into the opponent while squeezing your elbows together. Y...
 
-- **Fine-Tune Angle if Choke Is Not Finishing**: If the opponent is surviving the initial pressure, micro-adjust your angle by walking your hips slig...
+- **Fine-Tune Angle if Choke Is Not Finishing**: If they are still fighting, the choke is not closed yet: micro-adjust your angle by walking your hip...
 
 
 ### Common Mistakes
@@ -221,7 +221,7 @@ Strategically, this technique functions as a high-percentage chain from Kesa Gat
 
 - **Squeezing primarily with arm strength rather than using sprawl pressure to finish**
   - Consequence: Arms fatigue rapidly within 10-15 seconds, the choke loosens as you tire, and the opponent survives long enough to mount an escape
-  - Correction: Generate choking force through your hips and shoulders by sprawling hard and walking your hips forward. Your arms maintain the grip position while your body weight and sprawl do the actual compressing. This is sustainable for minutes rather than seconds.
+  - Correction: Generate choking force through your hips and shoulders by sprawling and walking your hips forward slowly. Your arms maintain the grip position while your body weight and sprawl do the actual compressing. This does not tire your arms.
 
 
 </section>

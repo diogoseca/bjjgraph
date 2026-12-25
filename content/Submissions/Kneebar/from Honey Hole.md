@@ -185,7 +185,7 @@ In competition, this attack chain is a hallmark of systematic leg lock play. Eli
 
 - Control the ankle and foot to prevent the opponent from rotating their knee out of alignment
 
-- Apply pressure gradually in training - the knee joint can be damaged before pain signals register
+- Apply pressure gradually, in competition too, and hold when the leg is straight - the knee joint can be damaged before pain signals register
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -197,15 +197,15 @@ In competition, this attack chain is a hallmark of systematic leg lock play. Eli
 
 - **Release heel grip and secure the leg against your body**: Release whatever heel or ankle grip you had and immediately wrap both arms around the opponent's thi...
 
-- **Adjust hip position for optimal leverage**: Shift your hips so they are positioned directly behind the opponent's knee joint. The back of their ...
+- **Adjust hip position for optimal leverage**: Shift your hips so they sit just above the opponent's kneecap. The front of their leg should rest on...
 
 - **Lock arm configuration around the thigh**: Clasp your hands together using a gable grip or S-grip behind the opponent's knee. Pull the thigh ti...
 
 - **Control the ankle with your legs and body position**: Pin the opponent's ankle between your legs or against your hip to prevent them from rotating their k...
 
-- **Initiate progressive hip extension**: Drive your hips forward slowly and progressively, pushing the back of the opponent's knee against th...
+- **Initiate progressive hip extension**: Drive your hips forward slowly and progressively, with the fulcrum of your hip pressing just above t...
 
-- **Complete the finish with controlled full extension**: Continue hip extension while maintaining the tight arm clamp and ankle control. The opponent's knee ...
+- **Finish slowly and stop when the leg is straight**: Continue hip extension while maintaining the tight arm clamp and ankle control. When the leg is stra...
 
 
 ### Common Mistakes
@@ -217,7 +217,7 @@ In competition, this attack chain is a hallmark of systematic leg lock play. Eli
 
 - **Holding the leg too far from your hip creating a loose clamp**
   - Consequence: Insufficient leverage for the finish because the fulcrum point is not aligned with the knee joint, allowing the opponent to bend their knee and withdraw the leg through the gap
-  - Correction: Pull the leg tight against your hip bone so there is zero space between your body and their thigh. Your hip should be directly behind their knee joint as the fulcrum.
+  - Correction: Pull the leg tight against your hip bone so there is zero space between your body and their thigh. Your hip should sit just above their kneecap as the fulcrum.
 
 - **Failing to control the ankle allowing knee rotation**
   - Consequence: The opponent rotates their knee out of the extension plane, converting hyperextension pressure into a less dangerous lateral force that they can resist or escape
@@ -253,13 +253,13 @@ In competition, this attack chain is a hallmark of systematic leg lock play. Eli
 
 - Attacker releases your heel or ankle and their hands move up toward your thigh or knee area
 
-- You feel the attacker's hips shifting to align directly behind your knee joint rather than alongside your leg
+- You feel the attacker's hips shifting to line up just above your kneecap rather than alongside your leg
 
 - Attacker wraps both arms around your thigh just above the knee and begins pulling your leg tight against their chest
 
 - The pressure dynamic changes from rotational force on your heel to linear extension force on your knee
 
-- Attacker's body weight settles more heavily against the back of your knee as they prepare hip extension
+- Attacker's body weight settles more heavily against the front of your knee as they prepare hip extension
 
 
 > Tap early and often. [Injury risks ↓](#safety-considerations)
@@ -267,9 +267,9 @@ In competition, this attack chain is a hallmark of systematic leg lock play. Eli
 ### Escape Paths
 
 
-- Bend knee forcefully and rotate toward attacker to break extension alignment, then use free leg to push their hips away and extract trapped leg
+- Before their hips press, bend knee forcefully and rotate toward attacker to break extension alignment, then use free leg to push their hips away and extract trapped leg
 
-- Explosive hip escape combined with pushing attacker's hips with free leg to create space for leg extraction and transition to guard
+- While the knee is still bent, an explosive hip escape combined with pushing attacker's hips with free leg to create space for leg extraction and transition to guard
 
 - Counter-entangle into 50-50 guard by rotating hips and threading your free leg around attacker's leg to neutralize positional advantage
 
@@ -288,7 +288,7 @@ In competition, this attack chain is a hallmark of systematic leg lock play. Eli
 **Quick Switch Kneebar**: Rapid transition directly from a failed heel hook grip attempt where you immediately redirect to the kneebar without resetting position. Requires releasing the heel grip and immediately clasping your hands around the thigh above the knee. (When to use: When opponent strips your heel hook grip and you have a brief window before they initiate escape)
 
 
-**Rolling Kneebar from Honey Hole**: Used when the opponent begins rotating away from you to escape. You follow their rotation by rolling over their trapped leg, ending belly-down with superior kneebar control and finishing leverage. (When to use: When opponent commits to rotation escape and you cannot maintain standard Honey Hole alignment)
+**Rolling Kneebar from Honey Hole**: Used when the opponent begins rotating away from you to escape. You follow their rotation by rolling over their trapped leg, ending belly-down with superior kneebar control. Keep your hips off the knee during the roll, and press slowly only once they lie still. (When to use: When opponent commits to rotation escape and you cannot maintain standard Honey Hole alignment)
 
 
 

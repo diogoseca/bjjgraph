@@ -304,7 +304,7 @@ Prevent the roll through strong base maintenance with a wide post and hip sprawl
 
 ### 3. Over-committing weight forward to resist the roll, inadvertently creating the omoplata finish opening
 
-- **Consequence**: Driving forward to counter the sweep shifts your shoulder into deeper external rotation, allowing the opponent to abandon the roll attempt and finish the omoplata shoulder lock submission instead
+- **Consequence**: Driving forward to counter the sweep shifts your shoulder into deeper internal rotation, allowing the opponent to abandon the roll attempt and finish the omoplata shoulder lock submission instead
 - **Correction**: Resist the roll by sprawling hips laterally rather than driving weight straight forward. Maintain a neutral weight distribution that defends both the sweep and the submission simultaneously without over-committing in either direction
 
 ### 4. Attempting to roll through the omoplata in the same direction as the opponent's roll momentum

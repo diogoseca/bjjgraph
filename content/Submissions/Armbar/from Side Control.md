@@ -92,7 +92,7 @@ description: "From Side Control, the Armbar isolates their near arm before you s
 
 <section id="overview" class="content-section">
 
-As one of the most reliable joint locks available to the top player, this armbar converts the positional dominance and control established in side control directly into a fight-ending attack on the elbow joint. It works by isolating the opponent's arm, typically the near arm, and creating a fulcrum across your hips while extending their elbow beyond its natural range of motion.
+As one of the most reliable joint locks available to the top player, this armbar converts the positional dominance and control established in side control directly into a fight-ending attack on the elbow joint. It works by isolating the opponent's arm, typically the near arm, and creating a fulcrum across your hips while straightening their elbow slowly to the end of its range.
 
 The effectiveness of this armbar lies in the combination of positional control and precise technical execution. Unlike the armbar from mount or guard, the side control variation requires careful attention to maintaining weight distribution and preventing the opponent from turning into you or escaping their hips. The transitional phase—stepping your leg over the opponent's head while maintaining arm isolation—is the most vulnerable moment and demands methodical setup.
 
@@ -226,7 +226,7 @@ The submission can be entered from various side control variations including sta
 
 - Control the attacker's leg crossing your face—if you can prevent the leg from settling, the armbar cannot be finished
 
-- Stack the attacker by driving your weight forward if caught in the finished position, closing the angle needed for hip extension
+- Stack the attacker by driving your weight forward if caught in the finished position with your elbow still bent, closing the angle needed for hip extension
 
 - Never allow both your arm to be isolated and your head to be controlled simultaneously—defend one to prevent the other
 
@@ -252,7 +252,7 @@ The submission can be entered from various side control variations including sta
 
 - Turn into the attacker during the step-over transition to prevent perpendicular positioning and recover to side control bottom or half guard
 
-- Stack forward and drive weight over the attacker to close the extension angle, then extract the arm and recover top position
+- While your elbow is still bent, stack forward and drive weight over the attacker to close the extension angle, then extract the arm and recover top position
 
 - Bridge explosively as the attacker commits to the step-over, using their transitional instability to create a scramble
 

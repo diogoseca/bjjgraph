@@ -52,7 +52,7 @@
         "recovery_time": "4-6 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. This is NOT a technique to 'snap on' in training.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. This is NOT a technique to 'snap on'.",
     "tap_signals": [
       "Verbal tap (say 'tap' loudly)",
       "Physical hand tap on partner or mat (multiple taps)",
@@ -184,7 +184,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure to finish",
-        "description": "Begin turning the opponent's foot toward their opposite hip using gradual body rotation through the figure-four grip. The pressure should increase slowly over five to seven seconds minimum, giving the opponent clear time to recognize and tap. Monitor their reaction continuously and release immediately upon any tap signal.",
+        "description": "Begin turning the opponent's foot toward their opposite hip using gradual body rotation through the figure-four grip. Increase the pressure slowly over five to seven seconds minimum, only until the slack is gone, then hold there and wait for the tap. Monitor their reaction continuously and release immediately upon any tap signal.",
         "timing": "5-7 seconds of gradual pressure application minimum"
       }
     ],
@@ -198,13 +198,13 @@
       {
         "counter": "Opponent sits up and establishes frames on your hips to push you away",
         "effectiveness": "Medium",
-        "your_response": "Use your legs to control their free leg mobility, preventing them from generating effective pushing force. Increase rotational pressure timing to finish before they can generate enough distance. If frames are strong, circle your body angle to negate their push direction.",
+        "your_response": "Use your legs to control their free leg mobility, preventing them from generating effective pushing force. Never turn the foot faster because they push. If frames are strong, circle your body angle to negate their push direction.",
         "targets_outcome": "Estima Lock Control/Top"
       },
       {
         "counter": "Opponent rolls toward the attack direction to relieve rotational pressure and recover guard",
         "effectiveness": "Low",
-        "your_response": "Follow the roll while maintaining your figure-four grip, using their rolling momentum to adjust your own body position into a more favorable finishing angle. Re-establish hip contact and continue gradual pressure from the new position.",
+        "your_response": "Follow the roll while maintaining your figure-four grip, without turning the foot: their own roll already loads the ankle. Re-establish hip contact, and go on slowly once the roll has ended.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -249,7 +249,7 @@
       {
         "phase": "Phase 3: Controlled Application",
         "focus": "Safe pressure application and submission completion",
-        "description": "Full transition from Estima Lock to toe hold finish at 50% resistance. Partner provides realistic defense and taps when pressure reaches submission threshold. Focus on gradual pressure application speed, monitoring partner comfort through verbal check-ins, and proper release protocol after every tap."
+        "description": "Full transition from Estima Lock to toe hold finish at 50% resistance. Partner provides realistic defense and taps at the first turn of the foot. Focus on gradual pressure application speed, monitoring partner comfort through verbal check-ins, and proper release protocol after every tap."
       },
       {
         "phase": "Phase 4: Live Integration",
@@ -305,7 +305,7 @@
       },
       {
         "question": "What is the minimum toe hold application time, and why is that safety-critical?",
-        "answer": "The toe hold must be applied over a minimum of five to seven seconds from initial grip establishment to full pressure. The small joints of the foot and ankle have very low injury thresholds compared to larger joints like the knee or shoulder. Rapid application can cause ligament tears, toe fractures, or Lisfranc injuries before the defender has time to recognize the danger and tap. In training, always err on the side of slower application.",
+        "answer": "The toe hold must be applied over a minimum of five to seven seconds from initial grip establishment to the first firm resistance, where you stop and hold. The small joints of the foot and ankle have very low injury thresholds compared to larger joints like the knee or shoulder. Rapid application can cause ligament tears, toe fractures, or Lisfranc injuries before the defender has time to recognize the danger and tap. Always err on the side of slower application.",
         "safety_critical": true,
         "answer_line": "5-7 seconds minimum, slow build",
         "distractors": {
@@ -340,7 +340,7 @@
         "answer_line": "Circle your hips for a new angle",
         "distractors": {
           "plausible": [
-            "Hold the grip and wait it out",
+            "Turn with your whole body weight",
             "Sit up to shorten the lever"
           ],
           "trap": [
@@ -421,8 +421,8 @@
         }
       },
       {
-        "question": "They point their toes in a boot defence during your grip switch—how do you adjust?",
-        "answer": "The boot defense removes the toe hold's leverage point by eliminating the angle needed for rotational grip engagement. Maintain your hand position around the foot without forcing through the defense. Wait for any momentary relaxation in their foot tension, or transition back to the Estima Lock angle where the pointed-toe position actually improves your leverage for the original attack. The key is patience—holding position costs less energy than maintaining active boot defense.",
+        "question": "They pull their toes up in a boot defence during your grip switch—how do you adjust?",
+        "answer": "The boot defense removes the toe hold's leverage point by eliminating the angle needed for rotational grip engagement. Maintain your hand position around the foot without forcing through the defense. Wait for any momentary relaxation in their foot tension, or transition back to the Estima Lock and start again from there. The key is patience—holding position costs less energy than maintaining active boot defense.",
         "answer_line": "Wait, or revert to Estima Lock",
         "distractors": {
           "plausible": [
@@ -432,7 +432,8 @@
           "trap": [
             "Force the grip through by muscle"
           ]
-        }
+        },
+        "id": "8e8bac12"
       },
       {
         "question": "How do the Estima Lock and toe hold together create a dilemma for the defender?",
@@ -482,7 +483,7 @@
         "answer_line": "Strong boot defense or knee escapes",
         "distractors": {
           "plausible": [
-            "Opponent taps lightly, ease off",
+            "The moment they touch your hands",
             "Any resistance at all"
           ],
           "trap": [
@@ -504,12 +505,12 @@
   },
   "defender": {
     "name": "from Estima Lock Defender",
-    "description": "Defend the toe hold from Estima Lock in BJJ. Recognition cues, escape techniques, and defensive protocols to protect your ankle from this dangerous leg lock chain attack.",
-    "overview": "Defending the toe hold from Estima Lock requires immediate recognition of the grip transition and proactive foot protection before the figure-four is fully established. The defender faces a dual threat where defending the primary Estima Lock can expose them to the toe hold, requiring simultaneous awareness of both attacks. Early intervention during the grip change provides the best escape window, as the attacker momentarily reduces their control completeness to transition between submission configurations. Understanding the rotational mechanics allows the defender to counter-rotate effectively and protect the vulnerable ankle and foot structures while working toward leg extraction or guard recovery.",
+    "description": "Defending the first lock can open you to the Toe Hold from Estima Lock. As the grip changes, pull your knee to your chest and turn the foot against the twist.",
+    "overview": "Defending the toe hold from Estima Lock requires immediate recognition of the grip transition and proactive foot protection before the figure-four is fully established. The defender faces a dual threat where defending the primary Estima Lock can expose them to the toe hold, requiring simultaneous awareness of both attacks. Early intervention during the grip change provides the best escape window, as the attacker momentarily reduces their control completeness to transition between submission configurations. Understanding the rotational mechanics allows the defender to turn the right way, with the hold and before the foot turns, and protect the vulnerable ankle and foot structures while working toward leg extraction or guard recovery.",
     "key_principles": [
       "Recognize the grip transition from Estima Lock to toe hold immediately—the moment between grips is your best and often only viable escape window",
-      "Counter-rotate your foot against the direction of the toe hold pressure to reduce strain on ankle ligaments and buy time for escape",
-      "Keep your toes pointed together and foot actively flexed to present a compact surface that is difficult to cup with the figure-four grip",
+      "Before the foot turns, turn your knee and body in the direction of the toe hold, never the foot against it; once it turns, tap",
+      "Keep your toes together and pulled up toward your shin to present a compact surface that is difficult to cup with the figure-four grip",
       "Use your free leg actively to push the attacker's hips and create the distance needed for leg extraction before the grip solidifies",
       "Address body position and hip framing before fighting individual grips—space creation makes grip maintenance structurally difficult",
       "Tap immediately when rotational pressure reaches the ankle joint—small foot joints have extremely low injury thresholds and damage occurs rapidly"
@@ -522,7 +523,7 @@
     ],
     "defensive_options": [
       {
-        "action": "Retract foot during grip transition window by pulling knee toward chest while counter-rotating ankle",
+        "action": "Retract foot during grip transition window by pulling knee toward chest",
         "when_to_use": "Immediately when you feel the attacker release the Estima Lock forearm position and before the toe hold figure-four is established",
         "targets_outcome": "Estima Lock Control/Top",
         "if_successful": "Return to Estima Lock defensive position where the submission threat is reduced and better escape options are available",
@@ -544,7 +545,7 @@
       }
     ],
     "escape_paths": [
-      "Foot retraction through coordinated hip movement and counter-rotation during the grip transition window before the figure-four is consolidated",
+      "Foot retraction through coordinated hip movement during the grip transition window before the figure-four is consolidated",
       "Guard recovery by establishing frames on the attacker's hips, pushing to create distance with both hands and free leg, then threading legs to closed guard"
     ],
     "favorable_outcomes": [
@@ -557,7 +558,7 @@
       {
         "error": "Pulling straight back against the toe hold grip in a linear tug-of-war",
         "consequence": "Linear pulling directly into the rotational axis increases pressure on ankle and foot joints, accelerating the submission and potentially causing self-inflicted injury",
-        "correction": "Use circular hip movement and counter-rotation rather than straight pulls—move perpendicular to the submission force to reduce pressure while creating viable escape angles"
+        "correction": "Before the foot turns, use circular hip movement in the direction of the hold rather than straight pulls. Once it turns, tap"
       },
       {
         "error": "Continuing to defend the Estima Lock without recognizing the grip transition to toe hold",
@@ -567,7 +568,7 @@
       {
         "error": "Relaxing or spreading toes during the toe hold grip establishment",
         "consequence": "Spread toes create gaps that allow the attacker to establish a deeper, more secure cupping grip with better mechanical advantage for rotation",
-        "correction": "Keep toes pointed together and foot actively flexed throughout the entire defense, presenting the most compact and difficult-to-grip surface possible"
+        "correction": "Keep your toes together and pulled up toward your shin throughout the entire defense, presenting the most compact and difficult-to-grip surface possible"
       },
       {
         "error": "Waiting too long to tap when rotational pressure reaches the ankle joint",
@@ -623,7 +624,7 @@
       },
       {
         "question": "Why is pulling straight back against the toe hold a dangerous defensive error?",
-        "answer": "Pulling straight back creates a linear force that aligns directly with the rotational axis of the toe hold, which paradoxically increases the mechanical advantage of the submission rather than reducing it. The straight pull also tenses the ankle ligaments in the worst possible orientation for resisting rotational force. Instead, circular hip movement perpendicular to the submission direction reduces pressure while creating escape angles that the attacker's grip cannot easily follow.",
+        "answer": "Pulling straight back creates a linear force that aligns directly with the rotational axis of the toe hold, which paradoxically increases the mechanical advantage of the submission rather than reducing it. The straight pull also tenses the ankle ligaments in the worst possible orientation for resisting rotational force. Instead, before the foot turns, a circular hip movement across the direction of the lock creates escape angles that the attacker's grip cannot easily follow. Once the foot turns, do not move it: tap.",
         "safety_critical": true,
         "answer_line": "It aligns with the rotation axis",
         "distractors": {
@@ -668,7 +669,7 @@
       },
       {
         "question": "Which three tactile signs confirm the figure-four is locked and foot retraction is gone?",
-        "answer": "First, you feel their cupping hand seated over the ball of your foot and toes rather than just brushing it. Second, you feel their forearm or biceps threaded snugly behind your Achilles tendon, completing the figure-four structure. Third, you feel their hip driven tight against your calf, removing the slack you would need to pull your knee back. When all three are present simultaneously, leg extraction is gone and your only remaining options are counter-rotation to buy time or an immediate tap.",
+        "answer": "First, you feel their cupping hand seated over the ball of your foot and toes rather than just brushing it. Second, you feel their forearm or biceps threaded snugly behind your Achilles tendon, completing the figure-four structure. Third, you feel their hip driven tight against your calf, removing the slack you would need to pull your knee back. When all three are present simultaneously, leg extraction is gone and your only remaining option is an immediate tap.",
         "safety_critical": false,
         "answer_line": "Hand, Achilles, and hip all locked",
         "distractors": {
@@ -683,9 +684,9 @@
       },
       {
         "question": "How should your risk tolerance defending this toe hold differ in training versus competition?",
-        "answer": "In competition you may ride slightly closer to the threshold to attempt a counter-rotation escape or a scramble, because conceding the position can cost the match. However, foot and ankle locks give an extremely short injury window—often one to two seconds from lock to damage—so the practical margin is far smaller than with shoulder or elbow locks. In training there is no justification for testing that margin: tap early, protect the Lisfranc and ankle ligaments, and treat every repetition as a chance to refine recognition rather than to prove escape ability.",
+        "answer": "It should not differ. Foot and ankle locks give an extremely short injury window—often one to two seconds from lock to damage—and the pain comes late, so there is no margin to ride, not even when conceding the position can cost the match. In training and in competition alike: once the figure-four is locked and the foot begins to turn, tap. What you can do earlier in competition is the defense itself, at the grip change.",
         "safety_critical": true,
-        "answer_line": "Tap earlier in training than comp",
+        "answer_line": "No difference: tap once it turns",
         "distractors": {
           "plausible": [
             "Treat it like an armbar window",
@@ -712,11 +713,11 @@
       },
       {
         "question": "They thread their wrist under your arch—what does it signal and how do you respond?",
-        "answer": "This signals the transition to a toe hold grip configuration where the attacker is establishing the wrap needed for inward rotational pressure. Your immediate response should be boot defense—actively point your toes and plantar flex your foot to eliminate the grip angle. Simultaneously pull your knee toward your chest and push their hips with your free leg. Acting before the figure-four grip is completed dramatically increases your escape success rate.",
-        "answer_line": "Point toes, pull knee to chest",
+        "answer": "This signals the transition to a toe hold grip configuration where the attacker is establishing the wrap needed for inward rotational pressure. Your immediate response should be boot defense—pull your toes up hard toward your shin, out of the grip. Simultaneously pull your knee toward your chest and push their hips with your free leg. Acting before the figure-four grip is completed dramatically increases your escape success rate.",
+        "answer_line": "Toes up, pull knee to chest",
         "distractors": {
           "plausible": [
-            "Curl toes back, push with arms",
+            "Point toes, push with arms",
             "Wait for figure-four to lock"
           ],
           "trap": [
@@ -726,7 +727,7 @@
       },
       {
         "question": "Why is counter-rotating toward the Estima Lock angle risky without a leg extraction plan?",
-        "answer": "Counter-rotating toward the Estima Lock angle neutralizes the toe hold but reopens the original Estima Lock submission threat. This creates a defensive cycle where you oscillate between two dangerous positions without actually escaping the entanglement. The correct approach combines counter-rotation with active leg extraction—use the counter-rotation to buy time while simultaneously pulling your knee to chest and pushing their hips to create space for complete disengagement.",
+        "answer": "Counter-rotating toward the Estima Lock angle neutralizes the toe hold but reopens the original Estima Lock submission threat. This creates a defensive cycle where you oscillate between two dangerous positions without actually escaping the entanglement. And turning the foot against a toe hold that is already closed loads the ankle even more. So get the leg out during the grip change, with your knee to your chest and your hands on their hips; once the foot turns, tap.",
         "answer_line": "Reopens the Estima Lock threat",
         "distractors": {
           "plausible": [
@@ -740,8 +741,8 @@
       },
       {
         "question": "Which signs mean you should tap immediately instead of defending the toe hold further?",
-        "answer": "Tap when your counter-rotation no longer reduces the rotational pressure, when the attacker's figure-four is fully locked with hip pressure driving forward and deepening, or when you feel stress transmitting through to your knee joint. Do not wait for sharp pain. The toe hold attacks multiple structures simultaneously through the kinetic chain, and delayed tapping risks injury to the ankle, surrounding ligaments, and potentially the knee.",
-        "answer_line": "Figure-four locked, can't unwind it",
+        "answer": "Tap when the attacker's figure-four is locked with their hip tight against your calf, and at the latest when the foot begins to turn, long before you feel it in your knee. Do not wait for sharp pain. The toe hold attacks multiple structures simultaneously through the kinetic chain, and delayed tapping risks injury to the ankle, surrounding ligaments, and potentially the knee.",
+        "answer_line": "Figure-four locked, foot turning",
         "distractors": {
           "plausible": [
             "Only a pain that will not go away",
@@ -765,9 +766,9 @@
         "description": "Partner performs the Estima Lock to toe hold transition at 30% speed while you practice the foot retraction, counter-rotation, and framing sequence. Focus on timing your escape to the grip transition moment. Progress to free leg activation drills where you practice pushing the attacker's hips while simultaneously counter-rotating your trapped foot."
       },
       {
-        "phase": "Phase 3: Pressure Tolerance and Tap Awareness",
-        "focus": "Understanding tap thresholds and safe defense under controlled pressure",
-        "description": "Partner applies the completed toe hold at gradually increasing pressure levels while you practice both escape attempts and tap recognition. Learn your personal tap threshold—the point where escape is no longer viable and tapping preserves joint health. This phase builds the judgment needed to make fast decisions under submission pressure in live training."
+        "phase": "Phase 3: Early Tap Awareness",
+        "focus": "Tapping before anything hurts",
+        "description": "Partner closes the complete toe hold and then turns the foot very slowly. Escape attempts belong before the foot turns: the moment it turns, you tap and partner lets go. Repeat until the tap comes before any discomfort. Never use this drill to find out how much pressure you can take."
       },
       {
         "phase": "Phase 4: Live Positional Defense",

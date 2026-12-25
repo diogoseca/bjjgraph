@@ -162,7 +162,7 @@ Defensively, the armbar from S Mount presents an extremely challenging scenario.
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute and finish | Escape and survive |
-| **Key Principles** | Maintain continuous two-on-one wrist control from arm isolat... | Keep the trapped arm bent at 90 degrees or greater at all ti... |
+| **Key Principles** | Maintain continuous two-on-one wrist control from arm isolat... | Keep the trapped arm bent at a right angle or tighter at all... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -208,7 +208,7 @@ Defensively, the armbar from S Mount presents an extremely challenging scenario.
 
 - **Initiate controlled lean-back**: With the arm fully isolated and positioned across your hips, begin leaning your upper body backward ...
 
-- **Elevate hips for finishing pressure**: As you lean back, elevate your hips upward into the opponent's elbow joint, creating a bridge-like p...
+- **Elevate hips for finishing pressure**: As you lean back, raise your hips under the opponent's elbow in a small, slow bridge. The hips going...
 
 
 ### Common Mistakes
@@ -218,7 +218,7 @@ Defensively, the armbar from S Mount presents an extremely challenging scenario.
   - Consequence: Opponent immediately pulls arm back to safety, escaping the submission and potentially the position entirely
   - Correction: Maintain continuous wrist control from initial isolation through complete finish—never release the wrist for any reason during the submission sequence
 
-- **Leaning back for the finish before the arm is fully extended across the hips**
+- **Leaning back for the finish before the arm lies across the hips**
   - Consequence: Opponent curls arm back, stacks you, or rolls to escape, potentially reversing position to closed guard
   - Correction: Ensure the elbow is positioned directly against your hip bone with the arm perpendicular to your body before initiating any lean-back
 
@@ -238,7 +238,7 @@ Defensively, the armbar from S Mount presents an extremely challenging scenario.
 ### Key Principles
 
 
-- Keep the trapped arm bent at 90 degrees or greater at all times—a straight arm is an armbar
+- Keep the trapped arm bent at a right angle or tighter at all times—a straight arm is an armbar
 
 - Grip your own collar or lapel with the trapped hand to create a structural connection that resists extension
 
@@ -292,7 +292,7 @@ Defensively, the armbar from S Mount presents an extremely challenging scenario.
 **Standard S Mount Armbar**: Classic armbar finish from established S Mount with full leg-over-head control. The attacker maintains wrist control, squeezes knees together, and leans back to extend the arm across the hips for the tap. (When to use: When you have clean arm isolation with opponent's arm fully between your legs and your leg is planted over their head)
 
 
-**Spinning Armbar from S Mount**: When opponent partially defends the standard finish by turning toward you, rotate your body 180 degrees to attack the arm from the opposite angle. This variation uses momentum and angle change to overcome grip defense. (When to use: When opponent turns into you and begins to stack, making the standard lean-back finish difficult)
+**Spinning Armbar from S Mount**: When opponent partially defends the standard finish by turning toward you, rotate your body 180 degrees to attack the arm from the opposite angle. This variation uses the change of angle, not momentum. If they hold a grip, open it before you turn: if it breaks during the turn, the arm shoots straight. (When to use: When opponent turns into you and begins to stack, making the standard lean-back finish difficult)
 
 
 **Belly Down Armbar Transition**: If the opponent attempts to sit up or roll during the armbar, transition to a belly-down armbar by following their movement and pinning them face-down with the arm controlled behind their body. (When to use: When opponent rolls or turns face-down to escape the standard armbar position)

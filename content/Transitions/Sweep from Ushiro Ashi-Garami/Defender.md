@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Ushiro Ashi-Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the sweep from Ushiro Ashi-Garami top. Learn to maintain base during heel hook attempts, recognize sweep initiation cues, and transition to saddle when sweep is detected."
+description: "Going for the heel hook brings your weight forward, and the Sweep from Ushiro Ashi-Garami feeds on it. Keep your far hand free to post and sit your hips back."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the sweep from Ushiro Ashi-Garami top. Learn to mai
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Ushiro Ashi-Garami Defender",
-  "description": "Defend against the sweep from Ushiro Ashi-Garami top. Learn to maintain base during heel hook attempts, recognize sweep initiation cues, and transition to saddle when sweep is detected.",
+  "description": "Going for the heel hook brings your weight forward, and the Sweep from Ushiro Ashi-Garami feeds on it. Keep your far hand free to post and sit your hips back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

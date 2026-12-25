@@ -27,7 +27,7 @@ description: "Defending the Mir Lock from Side Control means keeping your elbows
     {
       "@type": "HowToStep",
       "name": "Explosive bridge toward the trapped arm while turning your body into the attacker to close the hyperextension angle",
-      "text": "When the attacker commits their weight forward to apply finishing pressure, creating a momentary balance vulnerability If successful: The bridge disrupts the attacker's base and the body turn reduces the shoulder angle, allowing you to extract your arm and recover half guard or close guard",
+      "text": "Before the elbow is lifted, when the attacker shifts their weight; once their weight is on the shoulder, do not bridge, tap If successful: The bridge disrupts the attacker's base and the body turn reduces the shoulder angle, allowing you to extract your arm and recover half guard or close guard",
       "position": 2
     },
     {
@@ -39,7 +39,7 @@ description: "Defending the Mir Lock from Side Control means keeping your elbows
     {
       "@type": "HowToStep",
       "name": "Roll toward the trapped arm to invert the shoulder angle and reduce hyperextension pressure",
-      "text": "When the lock is partially applied and you cannot break the grip - this is an emergency defense to buy time If successful: Rolling inverts the mechanical angle and can cause the attacker to lose their figure-four grip, potentially allowing you to come to top position",
+      "text": "One try, at once, while your elbow is still down; if the pressure does not go, tap If successful: Rolling inverts the mechanical angle and can cause the attacker to lose their figure-four grip, potentially allowing you to come to top position",
       "position": 4
     }
   ],
@@ -231,7 +231,7 @@ Defending the Mir Lock requires early recognition and immediate preventive actio
 - Keep elbows tight to your torso at all times when under side control to prevent arm isolation
 - Recognize the arm capture and figure-four grip setup early before the submission is locked
 - Fight the grip before the elbow elevation - once the elbow is lifted, defensive options narrow dramatically
-- Use explosive bridging timed with the attacker's weight shift to create escape angles
+- Before the elbow is lifted, use explosive bridging timed with the attacker's weight shift to create escape angles
 - Turn your body toward the trapped arm to reduce the hyperextension angle on the shoulder
 - Tap early and decisively - the Mir Lock can cause catastrophic injury with minimal warning once the breaking angle is achieved
 - Chain defensive responses together rather than relying on a single escape attempt
@@ -256,7 +256,7 @@ Defending the Mir Lock requires early recognition and immediate preventive actio
 
 ### 2. Explosive bridge toward the trapped arm while turning your body into the attacker to close the hyperextension angle
 
-- **When to use**: When the attacker commits their weight forward to apply finishing pressure, creating a momentary balance vulnerability
+- **When to use**: Before the elbow is lifted, when the attacker shifts their weight; once their weight is on the shoulder, do not bridge, tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: The bridge disrupts the attacker's base and the body turn reduces the shoulder angle, allowing you to extract your arm and recover half guard or close guard
 - **Risk**: Medium risk - if mistimed, the bridge can actually accelerate the submission by driving your shoulder further into the lock
@@ -270,7 +270,7 @@ Defending the Mir Lock requires early recognition and immediate preventive actio
 
 ### 4. Roll toward the trapped arm to invert the shoulder angle and reduce hyperextension pressure
 
-- **When to use**: When the lock is partially applied and you cannot break the grip - this is an emergency defense to buy time
+- **When to use**: One try, at once, while your elbow is still down; if the pressure does not go, tap
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: Rolling inverts the mechanical angle and can cause the attacker to lose their figure-four grip, potentially allowing you to come to top position
 - **Risk**: High risk - if the attacker follows the roll while maintaining grip, the submission can be finished from the new angle
@@ -285,9 +285,9 @@ Defending the Mir Lock requires early recognition and immediate preventive actio
 
 <p class="section-subtitle">How do you escape Mir Lock from Side Control?</p>
 
-- Bridge and turn into the attacker to close the shoulder angle, then fight the grip to free your arm and recover half guard with an immediate knee shield
+- Before the elbow is lifted, bridge and turn into the attacker to close the shoulder angle, then fight the grip to free your arm and recover half guard with an immediate knee shield
 - Grip your own clothing to anchor the arm, then use hip escape movement to create distance and extract the arm once the attacker adjusts their grip
-- Roll toward the trapped arm as an emergency escape, using the momentum to come to turtle or top position if the attacker releases the grip during the scramble
+- Before the elbow is lifted: roll toward the trapped arm to come to turtle or top position if the attacker releases the grip during the scramble
 
 
 </section>
@@ -300,11 +300,11 @@ Defending the Mir Lock requires early recognition and immediate preventive actio
 
 ### → [[Positions/Half Guard]]
 
-Time an explosive bridge during the attacker's weight commitment, turn into them to close the shoulder angle, extract the trapped arm, and immediately insert your knee to establish half guard with knee shield before they can re-isolate the arm
+Time an explosive bridge before the elbow is lifted, when the attacker shifts their weight, turn into them to close the shoulder angle, extract the trapped arm, and immediately insert your knee to establish half guard with knee shield before they can re-isolate the arm
 
 ### → [[Positions/Side Control]]
 
-When the attacker overcommits their weight forward during the finishing sequence, use a perfectly timed bridge and roll toward the trapped arm to reverse position, coming to top as the attacker loses their grip during the scramble
+When the attacker overcommits their weight forward before the elbow is lifted, use a perfectly timed bridge and roll toward the trapped arm to reverse position, coming to top as the attacker loses their grip during the scramble
 
 
 
@@ -355,10 +355,10 @@ When the attacker overcommits their weight forward during the finishing sequence
 From bottom side control, partner slowly demonstrates each stage of the Mir Lock setup while you practice recognizing each cue: wrist capture, figure-four establishment, body angle adjustment, elbow elevation. Focus on keeping elbows tight to your body and immediately gripping your gi or belt when you feel the arm being isolated. Build automatic recognition of the attack before it develops.
 
 **Phase 2: Grips and Early Escape** - Breaking the figure-four grip and escaping before the lock is applied
-Partner establishes the figure-four grip at moderate resistance while you practice breaking the grip through a combination of arm rotation, elbow retraction, and bridging. Drill the defensive grip anchor (grabbing your own clothing) and the hip escape sequence to create distance. Focus on the timing window between grip establishment and elbow elevation where defense is most effective.
+Partner establishes the figure-four grip at moderate resistance while you practice breaking the grip through a combination of arm rotation, elbow retraction, and bridging. Drill the defensive grip anchor (grabbing your own clothing) and the hip escape sequence to create distance. Focus on the timing window between grip establishment and elbow elevation where defense is most effective. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 3: Emergency Defense Under Pressure** - Late-stage defense when the submission is partially applied
-Partner applies the Mir Lock with progressive pressure while you practice the bridge-and-turn escape, rolling toward the trapped arm, and the emergency tap protocol. Build confidence in your ability to recognize when escape is still possible versus when tapping is the correct decision. Partner should vary pressure speed to simulate different levels of urgency and build your decision-making under stress.
+Partner sets up the Mir Lock without lifting your elbow while you practice the bridge-and-turn escape, rolling toward the trapped arm, and the emergency tap protocol. Build confidence in your ability to recognize when escape is still possible versus when tapping is the correct decision. Then the partner lifts slowly, always slowly, and stops at the first firm resistance; tap as soon as you cannot keep your elbow down.
 
 **Phase 4: Live Defensive Sparring Integration** - Full resistance defense within complete side control bottom game
 Begin from bottom side control against a partner who actively hunts for the Mir Lock alongside other submissions. Practice integrating Mir Lock defense into your broader side control escape system, recognizing when the Mir Lock threat is developing versus Americana or Kimura setups, and selecting the correct defensive response for each. Evaluate how often you escape versus tap and identify which defensive stage needs the most improvement.

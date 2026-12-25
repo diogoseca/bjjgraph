@@ -4,7 +4,7 @@
 
 ---
 title: "Bicep Slicer from Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "Spot the shin going behind your elbow: that is the Bicep Slicer. Straighten the arm at once, push the shin off with your free hand or roll into them."
+description: "Spot the shin going into the crook of your elbow: that is the Bicep Slicer. Straighten the arm at once or push the shin off. If it is already tight, tap."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Spot the shin going behind your elbow: that is the Bicep Slicer. S
     {
       "@type": "HowToStep",
       "name": "Roll toward the attacker while pulling the trapped arm free during the positional scramble",
-      "text": "When positional control begins to loosen during the submission attempt, particularly when the attacker commits weight to the compression and reduces their base stability. If successful: Creates a scramble that disrupts both the submission and the dominant position, potentially recovering to half guard or turtle.",
+      "text": "When positional control begins to loosen during the submission attempt, particularly when the attacker reduces their base stability, and always before the compression begins. If successful: Creates a scramble that disrupts both the submission and the dominant position, potentially recovering to half guard or turtle.",
       "position": 3
     },
     {
@@ -91,7 +91,7 @@ description: "Spot the shin going behind your elbow: that is the Bicep Slicer. S
       "name": "What makes rolling escapes risky when defending the bicep slicer, and when should you attempt them?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rolling escapes are risky because the rolling motion can actually tighten the bicep slicer if the attacker maintains shin-elbow-wrist connection throughout the movement. The rotation may increase compression on the bicep or change the angle to make the hyperextension worse. Rolling should only be attempted when the attacker's base is compromised—specifically when they commit weight to the finishing pressure and reduce their stabilizing controls. The roll must be explosive and committed, aiming to disrupt the entire positional structure rather than just changing the angle of the submission."
+        "text": "Rolling escapes are risky because the rolling motion can actually tighten the bicep slicer if the attacker maintains shin-elbow-wrist connection throughout the movement. The rotation may increase compression on the bicep or change the angle to make the hyperextension worse. Rolling should only be attempted when the attacker's base is compromised and the compression has not begun. Once the shin is seated, the wrist is held and the compression begins, do not roll: tap. An early roll must be committed, aiming to disrupt the entire positional structure rather than just changing the angle of the submission."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "Spot the shin going behind your elbow: that is the Bicep Slicer. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bicep Slicer from Crucifix Defender",
-  "description": "Spot the shin going behind your elbow: that is the Bicep Slicer. Straighten the arm at once, push the shin off with your free hand or roll into them.",
+  "description": "Spot the shin going into the crook of your elbow: that is the Bicep Slicer. Straighten the arm at once or push the shin off. If it is already tight, tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -222,7 +222,7 @@ Defending the Bicep Slicer requires early recognition and decisive action, as th
 
 ### 3. Roll toward the attacker while pulling the trapped arm free during the positional scramble
 
-- **When to use**: When positional control begins to loosen during the submission attempt, particularly when the attacker commits weight to the compression and reduces their base stability.
+- **When to use**: When positional control begins to loosen during the submission attempt, particularly when the attacker reduces their base stability, and always before the compression begins.
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Creates a scramble that disrupts both the submission and the dominant position, potentially recovering to half guard or turtle.
 - **Risk**: Rolling incorrectly can tighten the submission. If the attacker follows the roll and maintains shin-elbow connection, the bicep slicer may finish in the new position.
@@ -246,7 +246,7 @@ Defending the Bicep Slicer requires early recognition and decisive action, as th
 
 - Arm straightening escape: Drive the elbow toward full extension before the fulcrum locks, then use the extended arm to frame and escape the underlying dominant position through hip escape or bridging
 - Shin displacement escape: Use the free hand to push the attacker's shin out of the crook of your elbow while simultaneously shrimping the hips to create space, then work to recover guard or turtle position
-- Rolling escape: When the attacker's base is compromised during the submission attempt, roll toward them to disrupt both the bicep slicer and the dominant position, fighting to turtle or half guard during the scramble
+- Rolling escape: Only before the compression begins, and only when the attacker's base is broken, roll toward them to disrupt both the bicep slicer and the dominant position, fighting to turtle or half guard during the scramble
 
 
 </section>

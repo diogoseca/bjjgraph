@@ -83,7 +83,7 @@ description: "Defending the Outside Heel Hook from Honey Hole hinges on their ch
       "name": "They are rotating for the outside heel hook but lack the figure-four; what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Attack the cupping hand with both of your hands using a two-on-one grip strip, peeling their fingers off your heel while simultaneously initiating a hip rotation toward 50-50. This dual-action approach works because the grip is at its weakest before the figure-four locks it in place. If you successfully strip the grip, immediately commit to a full positional escape attempt before they can re-establish any heel hook grip."
+        "text": "If your heel already turns, tap, with or without the figure-four. While only their body turns, attack the cupping hand with both of your hands using a two-on-one grip strip, peeling their fingers off your heel while simultaneously initiating a hip rotation toward 50-50. This dual-action approach works because the grip is at its weakest before the figure-four locks it in place. If you successfully strip the grip, immediately commit to a full positional escape attempt before they can re-establish any heel hook grip."
       }
     },
     {
@@ -232,7 +232,7 @@ Defending the outside heel hook from Honey Hole requires recognizing the grip tr
 - Never rotate your knee inward when you suspect the outside heel hook setup, as this exposes the lateral angle the attack targets
 - Fight grips before the heel cup is established - two-on-one grip fighting is more effective than attempting to escape after the lock
 - Tap immediately when rotational pressure begins on the lateral side of your knee - LCL damage occurs faster than you can perceive it
-- Maintain free leg mobility at all costs because your free leg is your primary tool for creating space and initiating counter-rotation
+- Maintain free leg mobility at all costs because your free leg is your primary tool for creating space and for turning your body with the hold, never against it
 - When in doubt, tap early - the outside heel hook attacks structures with minimal pain warning before catastrophic failure occurs
 
 
@@ -314,7 +314,7 @@ Exploit the grip transition window by explosively rotating into 50-50, then cont
 ### 1. Rotating knee inward when suspecting outside heel hook setup
 
 - **Consequence**: Inward knee rotation directly exposes the lateral angle that the outside heel hook targets, making the grip easier to secure and accelerating the finish
-- **Correction**: Keep your knee pointing toward the ceiling or rotate your entire body away from the attacker rather than isolating knee joint rotation
+- **Correction**: Keep your knee pointing toward the ceiling or turn your entire body toward the attacker's legs into 50-50 before the heel is held, rather than isolating knee joint rotation
 
 ### 2. Waiting to identify which heel hook direction before reacting defensively
 

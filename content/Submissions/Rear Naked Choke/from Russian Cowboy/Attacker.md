@@ -45,13 +45,13 @@ description: "The Rear Naked Choke from Russian Cowboy sets the seatbelt, then t
     {
       "@type": "HowToStep",
       "name": "Engage the diagonal stretch",
-      "text": "Increase pressure through your leg hook by pulling the opponent's hips toward you while simultaneously driving your chest forward into their upper back. This diagonal stretch extends their body along two opposing axes, preventing the defensive curl that would relieve pressure on the neck and creating structural tension that amplifies the choke.",
+      "text": "Keep the leg hook where it is, so that the opponent's hips stay close to you, with your chest on their upper back. This keeps their body long and prevents the defensive curl. Do not pull their hips away while you hold the neck: the choke comes from your arms, not from a stretched neck.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Apply progressive squeeze",
-      "text": "Expand your chest against their back while squeezing your elbows together and driving the back of their head forward with your free hand. Build choking pressure progressively over three to five seconds—never jerk or snap the squeeze. The combination of chest expansion, elbow compression, and head drive creates multilateral pressure on both carotid arteries.",
+      "text": "Expand your chest against their back while squeezing your elbows together and driving the back of their head forward with your free hand. Build choking pressure progressively over three to five seconds—never jerk or snap the squeeze. The combination of chest expansion, elbow compression, and head drive creates multilateral pressure on both carotid arteries. As soon as both are closed, stop driving the head forward and hold the rest as it is.",
       "position": 6
     },
     {
@@ -117,7 +117,7 @@ description: "The Rear Naked Choke from Russian Cowboy sets the seatbelt, then t
       "name": "RNC from Russian Cowboy: they wedge fingers under your forearm, what grip change kills the space?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rather than fighting their fingers directly, shift to a palm-to-palm grip variation by releasing the bicep grip and clasping both hands together behind the opponent's head in a Gable grip or S-grip. This changes the compression vector and eliminates the gap their fingers were exploiting. Simultaneously increase the diagonal stretch through your hook to extend their body, which pulls the neck deeper into whatever grip configuration you hold. Switching grip style is faster than stripping fingers."
+        "text": "Rather than fighting their fingers directly, shift to a palm-to-palm grip variation by releasing the bicep grip and clasping both hands together behind the opponent's head in a Gable grip or S-grip. This changes the compression vector and eliminates the gap their fingers were exploiting. Keep your hook as it is meanwhile: stretching their body would pull on the neck you hold. Switching grip style is faster than stripping fingers."
       }
     }
   ]
@@ -276,8 +276,8 @@ The Rear Naked Choke from Russian Cowboy demands precise grip management during 
 2. **Clear the chin line**: Use your overhook hand to cup the opponent's forehead or jaw and rotate their head away from your choking arm side. Simultaneously press your temple firmly into the back of their skull to prevent them from tucking their chin back toward the choking side. This creates the gap needed for forearm insertion across the neck. (Timing: 1-2 seconds of head control before threading arm)
 3. **Thread the choking arm**: Slide your forearm blade across the exposed side of the opponent's neck, covering one carotid artery with the radius bone. Position the crook of your elbow directly beneath the chin rather than across the trachea, ensuring the bicep muscle closes against the opposite carotid artery when the arm bends. (Timing: Smooth insertion over 1-2 seconds, adjusting depth before locking)
 4. **Lock the figure-four**: Bring your choking hand to grip your opposite bicep and place your free hand flat behind the opponent's head or on their crown. This figure-four configuration creates the mechanical compression needed to close both carotid arteries simultaneously while the supporting hand drives the head forward into the forearm blade. (Timing: Lock grip within 1 second of arm insertion to prevent defensive hand fighting)
-5. **Engage the diagonal stretch**: Increase pressure through your leg hook by pulling the opponent's hips toward you while simultaneously driving your chest forward into their upper back. This diagonal stretch extends their body along two opposing axes, preventing the defensive curl that would relieve pressure on the neck and creating structural tension that amplifies the choke. (Timing: Begin stretch simultaneously with grip lock)
-6. **Apply progressive squeeze**: Expand your chest against their back while squeezing your elbows together and driving the back of their head forward with your free hand. Build choking pressure progressively over three to five seconds—never jerk or snap the squeeze. The combination of chest expansion, elbow compression, and head drive creates multilateral pressure on both carotid arteries. (Timing: 3-5 seconds progressive application, monitoring for tap throughout)
+5. **Engage the diagonal stretch**: Keep the leg hook where it is, so that the opponent's hips stay close to you, with your chest on their upper back. This keeps their body long and prevents the defensive curl. Do not pull their hips away while you hold the neck: the choke comes from your arms, not from a stretched neck. (Timing: Begin stretch simultaneously with grip lock)
+6. **Apply progressive squeeze**: Expand your chest against their back while squeezing your elbows together and driving the back of their head forward with your free hand. Build choking pressure progressively over three to five seconds—never jerk or snap the squeeze. The combination of chest expansion, elbow compression, and head drive creates multilateral pressure on both carotid arteries. As soon as both are closed, stop driving the head forward and hold the rest as it is. (Timing: 3-5 seconds progressive application, monitoring for tap throughout)
 7. **Release on tap signal**: The moment you feel or hear any tap signal—hand tap, foot tap, verbal tap, or observe your partner going limp—immediately release the choking arm and remove all pressure. Guide your partner to a side-lying recovery position and monitor their consciousness and breathing for at least thirty seconds before allowing them to sit up. (Timing: Immediate release with zero delay upon any tap signal)
 
 
@@ -304,7 +304,7 @@ The Rear Naked Choke from Russian Cowboy demands precise grip management during 
 
 - **Two-on-one grip fighting on the choking arm wrist before figure-four is locked** (Effectiveness: High) - Your Response: Strip their grip by rotating your wrist and re-inserting from a different angle, or switch to a short choke variation by cupping your own wrist instead of grabbing the bicep → Leads to [[Positions/Russian Cowboy]]
 - **Chin tuck defense with shoulder shrug to deny the forearm entry across the neck** (Effectiveness: Medium) - Your Response: Use your free hand to cup their forehead and physically rotate their head away, or apply a palm-to-palm squeeze that works over the chin by compressing through the jawline → Leads to [[Positions/Russian Cowboy]]
-- **Opponent rolls their body toward the hook side attempting to turn and face you** (Effectiveness: Low) - Your Response: Follow the roll maintaining chest contact and hook tension—the roll actually feeds into a tighter choke position as you end on top, or transition to truck if they overcommit to the roll → Leads to [[Positions/Closed Guard]]
+- **Opponent rolls their body toward the hook side attempting to turn and face you** (Effectiveness: Low) - Your Response: Follow the roll with chest contact and the hook in place, without squeezing, and go on slowly once you end on top, or transition to truck if they overcommit to the roll → Leads to [[Positions/Closed Guard]]
 - **Opponent strips the leg hook and shrimps away to create distance for guard recovery** (Effectiveness: Medium) - Your Response: Immediately re-engage the hook by driving your knee back under their thigh while pulling with your seatbelt to collapse the space they created, or follow into standard back control with both hooks → Leads to [[Positions/Closed Guard]]
 
 
@@ -334,17 +334,17 @@ The Rear Naked Choke from Russian Cowboy demands precise grip management during 
 ### 4. Squeezing with arms only without engaging the hook stretch or chest expansion
 
 - **Consequence**: Burns grip endurance rapidly and produces a weaker choke that experienced opponents can weather while preparing their escape
-- **Correction**: Coordinate the finish as a system: expand chest into their back, engage hook to stretch their hips, and squeeze elbows together simultaneously for maximum multilateral compression
+- **Correction**: Coordinate the finish as a system: expand your chest into their back, keep the hook in place, and bring the elbows together slowly
 
 ### 5. Applying the choke with a sudden jerk or snap instead of progressive pressure
 
 - **Consequence**: Risk of serious neck injury to training partner and violation of training safety protocols
-- **Correction**: Build pressure progressively over three to five seconds in training, allowing your partner full opportunity to recognize and signal a tap before pressure becomes dangerous
+- **Correction**: Build pressure progressively over three to five seconds, allowing your partner full opportunity to recognize and signal a tap before pressure becomes dangerous
 
 ### 6. Neglecting the leg hook during the finishing sequence and allowing it to become shallow
 
 - **Consequence**: Opponent extracts the hooked leg, eliminates the diagonal stretch advantage, and escapes to guard or turtle
-- **Correction**: Actively maintain hook depth by pulling your heel toward your buttock throughout the choke, using the hook tension to complement the upper body squeeze
+- **Correction**: Actively maintain hook depth by pulling your heel toward your buttock throughout the choke, so that their hips stay with you, without stretching them further
 
 
 

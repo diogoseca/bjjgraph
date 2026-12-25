@@ -98,7 +98,7 @@
   ],
   "attacker": {
     "name": "from Hindulotine Attacker",
-    "description": "High Elbow Guillotine from Hindulotine (attacker): Control the lowered head with a stable base before seeking the finishing grip. Place the choking forearm beside the neck without pulling the head into extension.",
+    "description": "The High Elbow Guillotine from Hindulotine asks you to control the lowered head first. Set the neck arm, join hands, then lift the support elbow high.",
     "overview": "The attacker is in front of the lowered head with a neck-wrapping arm and a supporting hand whose elbow can rise over the shoulder. The high elbow belongs to the supporting arm in this guillotine configuration. Hindu Control instead routes an arm over a raised foot; a separate re-grip is needed to change between the two.\n\nControl the lowered head with a stable base before seeking the finishing grip. Place the choking forearm beside the neck without pulling the head into extension. Close the hand connection while leaving space during the learning drill.\n\nBring the supporting elbow over the shoulder through a comfortable arm path. Adjust body position and elbow connection gradually rather than cranking the neck upward. Open the hands and remove all neck pressure on the first stop signal.\n\nRaise the elbow through available space, never by wrenching the shoulder or neck. Stop at a controlled enclosure in drills and release immediately on any tap.",
     "key_principles": [
       "Establish front head control: Control the lowered head with a stable base before seeking the finishing grip.",
@@ -138,12 +138,12 @@
       {
         "step_number": 5,
         "action": "Close the enclosure",
-        "description": "Adjust body position and elbow connection gradually rather than cranking the neck upward."
+        "description": "Adjust body position and elbow connection gradually rather than cranking the neck upward. When both sides of the neck are closed, keep the elbow at that height and wait."
       },
       {
         "step_number": 6,
         "action": "Release the grip",
-        "description": "Open the hands and remove all neck pressure on the first stop signal."
+        "description": "Open the hands and remove all neck pressure at the first stop signal, or if they go limp or quiet."
       }
     ],
     "common_counters": [
@@ -400,7 +400,7 @@
   },
   "defender": {
     "name": "from Hindulotine Defender",
-    "description": "High Elbow Guillotine from Hindulotine (defender): A support elbow traveling above the shoulder signals the high-elbow variation. Hand fight before the support hand locks into place.",
+    "description": "A support elbow rising over your shoulder signals the High Elbow Guillotine from Hindulotine. Fight that hand before it locks and keep your neck aligned.",
     "overview": "The attacker is in front of the lowered head with a neck-wrapping arm and a supporting hand whose elbow can rise over the shoulder. The high elbow belongs to the supporting arm in this guillotine configuration. Hindu Control instead routes an arm over a raised foot; a separate re-grip is needed to change between the two.\n\nA support elbow traveling above the shoulder signals the high-elbow variation. Hand fight before the support hand locks into place. Do not force the head backward against the closed arm loop.\n\nUse inside frames before the raised elbow blocks the shoulder space. Do not rely on passing the legs to remove a completed neck enclosure. Recover posture only when the neck-wrapping arm and support hand have opened.\n\nRaise the elbow through available space, never by wrenching the shoulder or neck. Stop at a controlled enclosure in drills and release immediately on any tap.\n\nProtect the neck with early inside frames and aligned posture before the hand connection closes. Once the enclosure is secure, tap rather than relying on a tucked chin or twisting the head.\n\nAn early escape must interrupt the supporting hand before the high elbow seals the neck space. Keep the head aligned as that connection opens; turning into a closed grip only makes the shoulder-and-neck enclosure harder to unwind.",
     "key_principles": [
       "Recognize the raised elbow: A support elbow traveling above the shoulder signals the high-elbow variation.",

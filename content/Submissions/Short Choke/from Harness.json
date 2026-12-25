@@ -23,7 +23,7 @@
     "gi": 58,
     "nogi": 58
   },
-  "overview": "Few back-control finishes solve the chin-tuck problem as cleanly as this attack. When an opponent buries their chin and fights the choking arm with both hands, the traditional Rear Naked Choke stalls because it must thread fully behind the head to lock the figure-four. By feeding the choking hand into the opposite gi sleeve instead of reaching for the far shoulder, the attacker converts the fabric into a structural anchor and shortens the lever, so the carotid compression survives even a committed defensive frame.\n\nThis makes it most valuable precisely when the opponent has invested everything in classic RNC defense. The sleeve connection prevents the choking arm from being stripped no matter how hard they two-on-one the wrist, and because the forearm only needs to ride across the throat rather than circle the head, there is far less travel for the defender to interrupt. The result is a short, tight loop that compresses both carotid arteries while the attacker retains every layer of back control.\n\nFrom the Harness position specifically, the seatbelt grip provides the ideal starting configuration. The over-arm already sits near the neck, so the transition demands minimal positional adjustment, and chest-to-back connection plus hook control are maintained throughout. That preservation of position is what makes the Short Choke a low-risk, high-reward attack: a failed attempt almost always returns to dominant Harness control rather than surrendering the back.",
+  "overview": "Few back-control finishes solve the chin-tuck problem as cleanly as this attack. When an opponent buries their chin and fights the choking arm with both hands, the traditional Rear Naked Choke stalls because it must thread fully behind the head to lock the figure-four. By feeding the choking hand into the opposite gi sleeve instead of reaching for the far shoulder, the attacker converts the fabric into a structural anchor and shortens the lever, so the carotid compression survives even a committed defensive frame.\n\nThis makes it most valuable precisely when the opponent has invested everything in classic RNC defense. The sleeve connection prevents the choking arm from being stripped no matter how hard they two-on-one the wrist, and because the forearm only needs to reach past the windpipe to the side of the neck rather than circle the head, there is far less travel for the defender to interrupt. The result is a short, tight loop that compresses both carotid arteries while the attacker retains every layer of back control.\n\nFrom the Harness position specifically, the seatbelt grip provides the ideal starting configuration. The over-arm already sits near the neck, so the transition demands minimal positional adjustment, and chest-to-back connection plus hook control are maintained throughout. That preservation of position is what makes the Short Choke a low-risk, high-reward attack: a failed attempt almost always returns to dominant Harness control rather than surrendering the back.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -159,7 +159,7 @@
       {
         "step_number": 3,
         "action": "Thread the choking arm across the neck",
-        "description": "With the defensive hand controlled, slide your forearm blade across the opponent's throat, positioning the radius bone directly against the near-side carotid artery. Keep your elbow tight to your body and do not flare it outward, as this creates space for the opponent to insert their chin or hand to block the advance.",
+        "description": "With the defensive hand controlled, slide your forearm under the opponent's chin and past the windpipe, until the bone lies against the side of the neck. Keep your elbow tight to your body and do not flare it outward, as this creates space for the opponent to insert their chin or hand to block the advance.",
         "timing": "1-2 seconds"
       },
       {
@@ -171,14 +171,14 @@
       {
         "step_number": 5,
         "action": "Secure the connection and close gaps",
-        "description": "Pull your sleeve-gripping hand slightly back while driving the choking forearm forward into the neck. Your under-arm should come up to support the back of the opponent's head or grip your own bicep to create additional structural reinforcement. Squeeze your elbows together to tighten the loop around the neck and eliminate any remaining gaps.",
+        "description": "Pull your sleeve-gripping hand slightly back while bringing the choking forearm slowly against the side of the neck. Your under-arm should come up to support the back of the opponent's head or grip your own bicep to create additional structural reinforcement. Squeeze your elbows together to tighten the loop around the neck and eliminate any remaining gaps.",
         "timing": "1-2 seconds"
       },
       {
         "step_number": 6,
         "action": "Finish with body mechanics",
-        "description": "Complete the choke by expanding your chest against their back while simultaneously squeezing your arms together. Arch slightly backward to increase the pressure on both carotid arteries. The finish should feel like you are trying to touch your own elbows together behind their neck. Maintain hook control throughout to prevent any last-moment escape attempts.",
-        "timing": "3-5 seconds (slow and controlled in training)"
+        "description": "Complete the choke by expanding your chest against their back while simultaneously squeezing your arms together. Arch slightly backward to increase the pressure on both carotid arteries. The finish should feel like you are trying to touch your own elbows together behind their neck. Maintain hook control throughout to prevent any last-moment escape attempts. When the forearm and the sleeve have closed both sides of the neck, stay at that pressure, however much closer your elbows could still come. Let go of the sleeve at once at the tap, or if they go limp or quiet.",
+        "timing": "3-5 seconds (slow and controlled)"
       }
     ],
     "common_counters": [
@@ -294,22 +294,22 @@
       },
       {
         "question": "What are the key indicators that the choke is properly set and the opponent is close to tapping?",
-        "answer": "The opponent's hand fighting becomes weaker or more frantic, their breathing changes to rapid gasping, and their body may begin to stiffen or go slack. The forearm should feel locked against the neck with no gaps between the radius bone and the carotid. When you squeeze, you should feel bilateral pressure through both the forearm and sleeve connection. If the opponent's face changes color or they stop resisting entirely, be prepared for an immediate tap or loss of consciousness and apply pressure slowly.",
+        "answer": "The opponent's hand fighting becomes frantic and their face may change color. The forearm should feel locked against the neck with no gaps between the radius bone and the carotid. When you squeeze, you should feel bilateral pressure through both the forearm and sleeve connection. Hold that pressure, add nothing and wait for the tap. If their hands weaken, their body goes slack or they stop resisting, let go at once: they are passing out.",
         "safety_critical": true,
-        "answer_line": "Weak grip fight, gasping breath",
+        "answer_line": "No gap left, hands turn frantic",
         "distractors": {
           "plausible": [
             "They start posturing up",
             "Opponent bridges and shrimps"
           ],
           "trap": [
-            "Release, assuming they tapped"
+            "They go quiet, so squeeze on"
           ]
         }
       },
       {
         "question": "What control elements must be established before committing to the Short Choke from Harness?",
-        "answer": "You need an established seatbelt grip with the over-arm on the choking side positioned near the neck, at least one hook inserted for lower body control, maintained chest-to-back pressure with no space between torsos, and the opponent's primary defensive hand either controlled or momentarily redirected. Attempting the choke without these prerequisites significantly reduces the success rate and risks losing the dominant four-point back position.",
+        "answer": "You need an established seatbelt grip with the over-arm on the choking side positioned near the neck, at least one hook inserted for lower body control, maintained chest-to-back pressure with no space between torsos, and the opponent's primary defensive hand either controlled or momentarily redirected. Attempting the choke without these prerequisites significantly reduces the success rate and risks losing the dominant back position.",
         "safety_critical": false,
         "answer_line": "Seatbelt, hook, chest pressure",
         "distractors": {
@@ -354,7 +354,7 @@
       },
       {
         "question": "What are the critical safety considerations when applying the Short Choke in training?",
-        "answer": "Apply the choke slowly over 3-5 seconds minimum in training, giving your partner adequate time to recognize the pressure and tap. Blood chokes can cause unconsciousness in as little as 4-6 seconds when fully locked, so never apply sudden explosive pressure. Release immediately upon any tap signal including verbal taps, hand taps, or foot taps on the mat. Monitor your partner for signs of unconsciousness such as going limp, and if they lose consciousness, release immediately, elevate their legs, and monitor their airway until they recover.",
+        "answer": "Apply the choke slowly over 3-5 seconds minimum, giving your partner adequate time to recognize the pressure and tap. Blood chokes can cause unconsciousness in as little as 4-6 seconds when fully locked, so never apply sudden explosive pressure. Release immediately upon any tap signal including verbal taps, hand taps, or foot taps on the mat. Monitor your partner for signs of unconsciousness such as going limp, and if they lose consciousness, release immediately, elevate their legs, and monitor their airway until they recover.",
         "safety_critical": true,
         "answer_line": "Apply slowly, release on tap",
         "distractors": {
@@ -483,7 +483,7 @@
         "when_to_use": "When the choking arm is partially across but not yet locked with the sleeve grip, and you have enough hip mobility to initiate rotation",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Escapes back control entirely and recovers to a neutral guard position where the choke threat is eliminated",
-        "risk": "Incomplete rotation may allow the opponent to secure a deeper choke or follow the turn to maintain back control"
+        "risk": "Incomplete rotation may allow the opponent to secure a deeper choke or follow the turn to maintain back control; if the sleeve grip locks and does not open at one try, tap"
       },
       {
         "action": "Hip escape and clear hooks to create distance and disrupt the choking angle",
@@ -523,7 +523,7 @@
       {
         "error": "Ignoring the sleeve grip once established and only fighting against the forearm pressure on the neck",
         "consequence": "The sleeve anchor prevents the arm from being stripped even with strong two-handed fighting, allowing the choke to progressively tighten with each squeeze",
-        "correction": "If the hand reaches the sleeve, immediately redirect both hands to breaking the sleeve grip connection before attempting to address the forearm position on the neck"
+        "correction": "If the hand reaches the sleeve, immediately put both hands on the sleeve grip, not on the forearm: one try. If it does not open and both sides of your neck are pressed, tap"
       }
     ],
     "flashcards": [
@@ -559,7 +559,7 @@
       },
       {
         "question": "What defensive options are available against the Short Choke at different stages of completion?",
-        "answer": "Before the forearm crosses the neck: maintain two-on-one grip control on the choking arm and keep chin tucked to physically block threading. After the forearm crosses but before the sleeve grip: strip the forearm with both hands while turning toward the underhook side to escape. After the sleeve grip is established: target the sleeve connection itself with both hands to break the anchor before addressing the forearm. Once fully locked and tightening: tuck chin, make one attempt to peel the sleeve grip, and if pressure increases, tap immediately.",
+        "answer": "Before the forearm crosses the neck: maintain two-on-one grip control on the choking arm and keep chin tucked to physically block threading. After the forearm crosses but before the sleeve grip: strip the forearm with both hands while turning toward the underhook side to escape. After the sleeve grip is established: target the sleeve connection itself with both hands to break the anchor before addressing the forearm. Once fully locked and tightening: tuck chin, make one attempt to peel the sleeve grip, and if it does not open at once, tap immediately.",
         "safety_critical": false,
         "answer_line": "Strip forearm before sleeve locks",
         "distractors": {
@@ -597,12 +597,12 @@
       {
         "phase": "Phase 2: Grip Stripping and Escape Timing",
         "focus": "Breaking the choke grip at each stage of completion",
-        "description": "Partner establishes the choke to varying degrees of completion while the defender practices stripping at each stage: before crossing, after crossing but before sleeve insertion, and after sleeve grip is secured. Practice the turn and hip escape at each defensive checkpoint."
+        "description": "Partner sets the choke to varying degrees of completion, without squeezing, while the defender practices stripping at each stage: before crossing, after crossing but before sleeve insertion, and after sleeve grip is secured. Practice the turn and hip escape at each defensive checkpoint."
       },
       {
         "phase": "Phase 3: Live Defensive Sparring",
         "focus": "Full resistance defense and escape under pressure",
-        "description": "Start from harness bottom against a partner actively attacking with the Short Choke at full intensity. Defend and escape under realistic resistance. Track success rates at each defensive stage to identify where your defense breaks down and focus future training on those specific checkpoints."
+        "description": "Start from harness bottom against a partner actively attacking with the Short Choke at full speed up to the sleeve grip, closing it slowly. Defend and escape under realistic resistance. Track success rates at each defensive stage to identify where your defense breaks down and focus future training on those specific checkpoints."
       }
     ],
     "clips": []

@@ -53,7 +53,7 @@ description: "Defending the Kneebar from Top is easiest during their step over. 
       "name": "Kneebar, defending: what single action best kills it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maximally bending the attacked knee (curling heel toward buttocks) is the single most important defensive action because the kneebar requires a straightened or near-straightened leg to generate hyperextension force. The submission mechanism works by using a fulcrum at the knee crease combined with hip extension to push the knee joint past its natural range of motion. When the knee is maximally bent, the attacker's hip extension simply pushes against the hamstring's resistance without creating hyperextension angles. This bent-knee position eliminates the leveraged geometry the kneebar depends on, buying critical time for additional escape mechanics including leg extraction and positional recovery."
+        "text": "Maximally bending the attacked knee (curling heel toward buttocks) is the single most important defensive action because the kneebar requires a straightened or near-straightened leg to generate hyperextension force. The submission mechanism works by using a fulcrum just above the kneecap combined with hip extension to straighten the knee and, if nobody stops, to bend it backward. When the knee is maximally bent, the attacker's hip extension simply pushes against the hamstring's resistance without creating hyperextension angles. This bent-knee position eliminates the leveraged geometry the kneebar depends on, buying critical time for additional escape mechanics including leg extraction and positional recovery."
       }
     },
     {
@@ -69,7 +69,7 @@ description: "Defending the Kneebar from Top is easiest during their step over. 
       "name": "Kneebar: what tells you tapping is the only safe option?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The kneebar has reached the point of no return when three conditions exist simultaneously: (1) your leg is straightened or nearly straightened despite your best bending efforts—the attacker has broken your primary defense; (2) the attacker's fulcrum is positioned precisely at your knee crease with tight leg squeeze preventing any extraction; (3) the attacker's hips are beginning to extend with your ankle controlled against their shoulder. When all three conditions are present, further resistance risks catastrophic ligament damage as the hyperextension force will exceed tissue tolerance within seconds. Tapping immediately is the only safe response. Attempting heroic escapes from this position in training risks ACL and meniscus injuries that require months of recovery."
+        "text": "The kneebar has reached the point of no return when three conditions exist simultaneously: (1) your leg is straightened or nearly straightened despite your best bending efforts—the attacker has broken your primary defense; (2) the attacker's fulcrum is positioned just above your kneecap with tight leg squeeze preventing any extraction; (3) your ankle is controlled against their shoulder. Tap then, and do not wait until their hips begin to extend: from a straight leg the knee is past its end within a moment. Attempting heroic escapes from this position risks ACL and meniscus injuries that require months of recovery."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Defending the Kneebar from Top is easiest during their step over. 
       "name": "Kneebar, knee bent: what else do you do to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "While maintaining the knee bend as your foundation defense, simultaneously work three additional escape actions: (1) Push on the attacker's top hip or knee with your free leg to create separation between their thighs and your trapped leg—this loosens their squeeze and creates extraction space. (2) Rotate your trapped knee inward (toward the attacker's body) while pulling your leg toward yourself—internal rotation makes the leg harder to control and assists extraction. (3) Use your hands to grip your own shin, ankle, or foot to reinforce the bent-knee position while the attacker applies straightening force. These combined actions degrade the attacker's control over time and create incremental escape progress while the bent knee prevents the finish."
+        "text": "While maintaining the knee bend as your foundation defense, simultaneously work three additional escape actions: (1) Push on the attacker's top hip or knee with your free leg to create separation between their thighs and your trapped leg—this loosens their squeeze and creates extraction space. (2) Rotate your trapped knee inward (toward the attacker's body) while pulling your leg toward yourself—internal rotation makes the leg harder to control and assists extraction. (3) Use your hands to grip your own shin, ankle, or foot to reinforce the bent-knee position while the attacker applies straightening force. These combined actions work only while the knee stays bent. If you cannot bend it again at once, tap."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Defending the Kneebar from Top is easiest during their step over. 
       "name": "Kneebar, rolling toward the pressure: what is the upside and risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rolling toward the kneebar (in the direction the attacker is applying force) can relieve hyperextension pressure by reducing the angle between your leg and the attacker's body. This rolling motion can also create momentary loosening of the attacker's leg squeeze as your body rotates, potentially allowing leg extraction. However, this strategy carries significant risks: if the attacker follows your roll and maintains alignment, you may end up in a worse position with less space to defend. Additionally, rolling may expose your heel for heel hook access if the ruleset permits, converting a defendable kneebar into a more dangerous heel hook situation. Use rolling defense only when static defense is failing and extraction attempts are blocked."
+        "text": "Rolling toward the kneebar (in the direction the attacker is applying force) can relieve hyperextension pressure by reducing the angle between your leg and the attacker's body. This rolling motion can also create momentary loosening of the attacker's leg squeeze as your body rotates, potentially allowing leg extraction. However, this strategy carries significant risks: if the attacker follows your roll and maintains alignment, you may end up in a worse position with less space to defend. Additionally, rolling may expose your heel for heel hook access if the ruleset permits, converting a defendable kneebar into a more dangerous heel hook situation. Roll only while your knee is still bent. Once the leg is being straightened, do not roll: tap."
       }
     }
   ]
@@ -194,7 +194,7 @@ description: "Defending the Kneebar from Top is easiest during their step over. 
 
 <section id="overview" class="content-section">
 
-Defending the kneebar from top position requires a fundamentally different mindset than defending bottom-initiated leg attacks. When an opponent abandons dominant top position to attack your knee, a critical window exists during their transition where defensive intervention is most effective. The defender's primary advantage is that the attacker must sacrifice positional control to pursue the submission—recognizing this transition early and responding with structured defensive mechanics can prevent the kneebar from reaching a dangerous finishing position. The defensive hierarchy prioritizes three sequential objectives: first, prevent the attacker from completing the step-over and establishing perpendicular alignment; second, if the position is established, maximize knee bend to neutralize hyperextension mechanics; third, create space and extract the leg to recover guard or scramble to a neutral position. Understanding the biomechanics of the kneebar—specifically that hyperextension requires a straightened leg against a fulcrum at the knee crease—informs every defensive decision, as maintaining knee flexion eliminates the primary finishing mechanism.
+Defending the kneebar from top position requires a fundamentally different mindset than defending bottom-initiated leg attacks. When an opponent abandons dominant top position to attack your knee, a critical window exists during their transition where defensive intervention is most effective. The defender's primary advantage is that the attacker must sacrifice positional control to pursue the submission—recognizing this transition early and responding with structured defensive mechanics can prevent the kneebar from reaching a dangerous finishing position. The defensive hierarchy prioritizes three sequential objectives: first, prevent the attacker from completing the step-over and establishing perpendicular alignment; second, if the position is established, maximize knee bend to neutralize hyperextension mechanics; third, create space and extract the leg to recover guard or scramble to a neutral position. Understanding the biomechanics of the kneebar—specifically that hyperextension requires a straightened leg against a fulcrum just above the kneecap—informs every defensive decision, as maintaining knee flexion eliminates the primary finishing mechanism.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
@@ -263,7 +263,7 @@ Defending the kneebar from top position requires a fundamentally different minds
 - **Knee Bend as Primary Defense**: Maximally bending the attacked knee (heel toward buttocks) removes the straightened-leg requirement for hyperextension—this single defensive action neutralizes the kneebar's primary finishing mechanism and buys time for additional escapes
 - **Leg Extraction Priority**: Once knee bend defense is established, immediately work to extract the leg from between the attacker's thighs by rotating the knee inward, pushing on their hips, and creating space through controlled hip movement
 - **Sit-Up Counter During Entry**: If the attacker has not fully committed to the kneebar position, sitting up and driving weight forward onto them collapses their alignment and can prevent the submission from being established entirely
-- **Never Accept the Straightened Leg**: Once the attacker breaks the knee bend defense and achieves a straightened leg with proper fulcrum placement, the submission becomes mechanically inevitable—all defensive effort must focus on maintaining knee flexion before this point of no return
+- **Never Accept the Straightened Leg**: Once the attacker breaks the knee bend defense and achieves a straightened leg with proper fulcrum placement, the only answer left is the tap—all defensive effort must go into keeping the knee bent before that
 - **Counter-Attack Awareness**: The attacker's commitment to leg control creates opportunities for guard recovery, scrambles to top position, or counter-leg attacks—defense should transition to offense once the immediate submission threat is neutralized
 
 
@@ -289,7 +289,7 @@ Defending the kneebar from top position requires a fundamentally different minds
 - **When to use**: Once opponent has established the kneebar position with your leg controlled between their thighs—this is your primary defense when the entry phase is missed
 - **Targets**: [[Positions/Kneebar Control]]
 - **If successful**: Neutralizes hyperextension mechanics entirely, forcing opponent to spend energy attempting to straighten your leg while you work additional escape mechanics
-- **Risk**: Knee bend alone is insufficient as a complete defense—opponent can use three-directional force to progressively break the bend, so you must simultaneously work leg extraction
+- **Risk**: Knee bend alone is insufficient as a complete defense—a tired hamstring gives all at once, so work leg extraction at the same time, and tap when the knee cannot be bent again at once
 
 ### 3. Rotate leg inward and push on opponent's hips to extract trapped leg
 
@@ -309,7 +309,7 @@ Defending the kneebar from top position requires a fundamentally different minds
 <p class="section-subtitle">How do you escape Kneebar from Top?</p>
 
 - Sit up and stack weight onto opponent during entry phase to collapse their alignment, then recover to half guard or closed guard by inserting knee shield while they attempt to re-establish position
-- Maintain maximum knee bend while rotating your entire body toward the kneebar (rolling with the submission) to relieve pressure and create space—use the rotation to extract your leg or transition to a counter-leg entanglement position
+- Only while the knee is still bent, rotate your entire body toward the kneebar (rolling with the submission) to create space—use the rotation to extract your leg or transition to a counter-leg entanglement position
 - Push on opponent's top hip with your free leg while pulling your trapped leg toward your body—the opposing forces create separation that allows leg extraction, then immediately recover guard before opponent can re-establish top control
 
 
@@ -327,7 +327,7 @@ Successfully extract leg during kneebar entry or after defending the finish, the
 
 ### → [[Positions/Kneebar Control]]
 
-Defend the kneebar finish through sustained knee bend defense, then gradually work leg extraction while opponent's energy depletes from failed finishing attempts—the failed kneebar transitions to a control position where you can methodically escape
+Keep the knee bent and work the leg out at the same time; if the knee cannot be bent again at once, tap—the failed kneebar transitions to a control position where you can methodically escape
 
 
 
@@ -373,13 +373,13 @@ Defend the kneebar finish through sustained knee bend defense, then gradually wo
 Partner slowly executes kneebar from top entries from side control, mount, and knee on belly at 25% speed. Defender practices recognizing the grip shift from upper body to leg control and the step-over initiation. Drill the sit-up counter response during the entry window repeatedly until the reaction becomes automatic. No finishing pressure applied—focus entirely on recognition timing and defensive intervention speed.
 
 **Phase 2: Bent-Knee Defense Conditioning** - Building hamstring endurance and knee bend maintenance under sustained pressure
-Partner establishes kneebar position and applies moderate straightening force (30-50% effort) for extended periods (30-60 seconds). Defender practices maintaining maximum knee bend while managing breathing and energy expenditure under pressure. Develop sensitivity for when the bend is being broken versus holding effectively. Build the hamstring endurance necessary to sustain bent-knee defense for realistic timeframes.
+Partner establishes kneebar position with the hips still and holds the ankle with a light, even pull of the arms for 30-60 seconds. Defender practices maintaining maximum knee bend while managing breathing and energy. Partner lets go of the pull as soon as the knee begins to open: a tired hamstring gives all at once, and that moment is the tap.
 
 **Phase 3: Escape Integration Under Resistance** - Combining knee bend defense with active leg extraction and positional recovery
-Partner establishes kneebar and provides 50-70% resistance while defender chains defensive actions: maintain knee bend, push on hips to create space, rotate leg inward, and extract to guard recovery. Practice the complete defensive sequence against escalating resistance levels. Include the sit-up counter during entry phases and the rolling escape when static defense is insufficient. Develop the ability to transition from defense to guard recovery fluidly.
+Partner establishes kneebar and holds it at 50-70% without lifting the hips, while defender chains defensive actions: maintain knee bend, push on hips to create space, rotate leg inward, and extract to guard recovery. Practice the complete defensive sequence against escalating resistance levels. Include the sit-up counter during entry phases, and the rolling escape only while the knee is still bent. Develop the ability to transition from defense to guard recovery fluidly.
 
 **Phase 4: Live Defensive Sparring from Kneebar Scenarios** - Competition-realistic defense with full resistance and tapping judgment
-Begin from live positions where partner hunts for top kneebar entries at 100% effort. Defender must recognize entries, select appropriate defensive response, and execute escapes under full resistance. Critically, develop judgment for when to tap versus when continued defense is viable—recognizing the point of no return and tapping before injury risk is essential. Include post-round analysis of defensive decision quality and areas where earlier intervention would have improved outcomes.
+Begin from live positions where partner hunts for top kneebar entries at 100% effort. Defender must recognize entries, select appropriate defensive response, and execute escapes under full resistance. Partner still presses slowly every time. Tap as soon as you cannot bend the knee again at once. Include post-round analysis of defensive decision quality and areas where earlier intervention would have improved outcomes.
 
 
 

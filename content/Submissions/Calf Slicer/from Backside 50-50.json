@@ -47,7 +47,7 @@
         "recovery_time": "2-4 weeks, rare cases require emergency surgery"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum in training, never spike or jerk",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum, never spike or jerk",
     "tap_signals": [
       "Verbal tap (encouraged due to leg entanglement)",
       "Physical hand tap on partner or mat",
@@ -134,7 +134,7 @@
     {
       "variation_name": "Figure-Four Reinforced Calf Slicer",
       "description": "Lock your outside leg over your attacking shin in a figure-four before extending hips. This reinforced structure prevents your shin from being pushed out and amplifies compression force significantly.",
-      "when_to_use": "When the opponent is actively resisting and you need maximum compression power to finish against a strong defender"
+      "when_to_use": "When the opponent keeps pushing your shin out. It presses much harder, so go even more slowly and stop at the first firm resistance"
     },
     {
       "variation_name": "Heel Hook to Calf Slicer Transition",
@@ -152,7 +152,7 @@
       "Control the opponent's foot by gripping the toes or ankle to prevent them from rotating or extracting their leg from the compression",
       "Use hip extension and bridge mechanics to generate finishing pressure rather than pulling with your arms, which fatigues quickly and generates less force",
       "Recognize the calf slicer opportunity when opponents bend their knee defensively against heel hook threats - their defense creates your attack",
-      "Apply compression gradually in training, allowing time for your partner to tap before tissue damage occurs"
+      "Apply compression gradually, in training and in competition, and stop when the calf is firmly pressed: hold there for the tap"
     ],
     "setup_requirements": [
       "Established Backside 50-50 with the trapped knee line controlled from behind the leg",
@@ -201,7 +201,7 @@
       {
         "step_number": 7,
         "action": "Apply controlled finishing pressure",
-        "description": "Increase compression gradually by extending your hips further while maintaining foot control and figure-four lock. Monitor your partner's response for tap signals. The finish comes from steady folding pressure, never from jerking or spiking.",
+        "description": "Increase compression gradually by extending your hips a little further while maintaining foot control and figure-four lock, never jerking or spiking. When the calf is firmly pressed against your shin and the fold gives no more, hold there and wait for the tap.",
         "timing": "5-7 seconds, allowing time for tap recognition"
       }
     ],
@@ -215,7 +215,7 @@
       {
         "counter": "Roll toward the attacker to change the compression angle",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll and maintain knee-line control, adjusting your shin position to keep compression effective as you settle into the new angle",
+        "your_response": "Follow their roll with the knee line and the figure-four held still, and add no pressure while they turn. Go on slowly once you both lie still",
         "targets_outcome": "Backside 50-50/Top"
       },
       {
@@ -227,7 +227,7 @@
       {
         "counter": "Pull knee to chest to create slack and extract the trapped leg",
         "effectiveness": "Low",
-        "your_response": "Tighten your figure-four grip and drive hips forward to absorb the slack, then increase compression to punish their movement",
+        "your_response": "Tighten your figure-four grip and drive hips forward to absorb the slack, then hold still while they move: their own movement already presses the calf",
         "targets_outcome": "Backside 50-50/Top"
       }
     ],
@@ -260,7 +260,7 @@
       {
         "error": "Spiking or jerking the compression to force a quick tap",
         "consequence": "Risk of serious calf muscle tear, Achilles tendon rupture, or nerve damage to your training partner, potentially ending their training for months",
-        "correction": "Apply compression gradually with steady hip extension, giving your partner adequate time to recognize and signal the tap before tissue damage occurs"
+        "correction": "Apply compression gradually with steady hip extension, stop when the calf is firmly pressed, hold there and wait for the tap"
       }
     ],
     "training_progressions": [
@@ -282,7 +282,7 @@
       {
         "phase": "Phase 4: Chain Attacks Integration",
         "focus": "Integrating calf slicer into complete backside 50-50 attack system",
-        "description": "Flow between heel hook, toe hold, and calf slicer based on opponent's defensive reactions during full resistance positional sparring starting from backside 50-50. Develop the ability to read defensive posture and select the highest-percentage attack in real time."
+        "description": "Flow between heel hook, toe hold, and calf slicer based on opponent's defensive reactions during full resistance positional sparring starting from backside 50-50. Develop the ability to read defensive posture and select the highest-percentage attack in real time. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -363,7 +363,7 @@
       },
       {
         "question": "What are the key indicators that the calf slicer is reaching dangerous levels of compression?",
-        "answer": "Watch for the opponent's body stiffening as pain increases, verbal distress signals or gasping, frantic hand movement searching for a tap surface, and their free leg kicking or pushing against you. The trapped calf will visibly deform against your shin bone. If the opponent's foot begins involuntarily pointing as compression deepens, significant force is being applied and tissue damage is imminent. Always give partners time to tap before these late-stage indicators appear.",
+        "answer": "Watch for the opponent's body stiffening as pain increases, verbal distress signals or gasping, frantic hand movement searching for a tap surface, and their free leg kicking or pushing against you. The trapped calf will visibly deform against your shin bone. If the opponent's foot begins involuntarily pointing as compression deepens, significant force is being applied and tissue damage is imminent. Do not wait for these signs: stop as soon as the calf is firmly pressed, hold, and wait for the tap. A gasp or a sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Body stiffens, gasps, hunts to tap",
         "distractors": {
@@ -592,7 +592,7 @@
       },
       {
         "question": "What is the primary escape if the calf slicer is partially locked but not yet fully compressed?",
-        "answer": "Strip the opponent's foot grip with both hands as your first priority, since without foot control they cannot prevent you from straightening your leg. Simultaneously bridge your hips to create space and reduce the attacker's compression leverage. If the figure-four is locked but your foot is free, kick your leg straight with controlled force. Work to create any slack in the system and extract your leg before the attacker can readjust their position.",
+        "answer": "Strip the opponent's foot grip with both hands as your first priority, since without foot control they cannot prevent you from straightening your leg. Simultaneously bridge your hips to create space and reduce the attacker's compression leverage. If the figure-four is locked but your foot is free, kick your leg straight with controlled force. Do it once, at once. If the leg does not come free, tap: do not wait for the compression to build.",
         "safety_critical": false,
         "answer_line": "Strip foot grip, bridge, straighten",
         "distractors": {
@@ -620,7 +620,7 @@
       {
         "phase": "Phase 3: Tap Awareness and Late Defense",
         "focus": "Recognizing when to tap versus when escape is still possible",
-        "description": "Partner locks the calf slicer at various depths of control. Practice determining when escape is still viable versus when tapping is the correct decision. Build awareness of compression intensity and develop honest assessment of your escape window."
+        "description": "Partner sets the calf slicer at various depths and holds it there without pressing. Practice telling when one try is still possible and when tapping is the correct decision: once the figure-four is locked and the foot is held, tap."
       },
       {
         "phase": "Phase 4: Integrated Defense in Live Rolling",

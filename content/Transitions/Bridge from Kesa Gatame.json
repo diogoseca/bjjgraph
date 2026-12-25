@@ -101,7 +101,7 @@
   ],
   "attacker": {
     "name": "Bridge from Kesa Gatame Attacker",
-    "description": "Execute the complete bridge-and-roll reversal from scarf hold bottom in BJJ. Arm trapping, leg hooking, explosive bridging mechanics, and follow-through for full kesa gatame reversal to top position.",
+    "description": "The Bridge from Kesa Gatame begins with a frame for breathing space and feet close to your hips. Once their arm and leg are trapped, bridge toward their back.",
     "overview": "The bridge-and-roll reversal from scarf hold bottom is executed by the bottom player who must coordinate three control points before committing to an all-or-nothing explosive bridge. The attacker's challenge is overcoming the perpendicular weight distribution of kesa gatame, which eliminates lateral shrimping as a viable escape method. Instead, the bottom player systematically compromises the top player's base by trapping their head-wrapping arm across the chest, hooking their near leg at the ankle, and then generating maximum hip extension at a 45-degree angle toward the top player's back. Unlike the partial bridge escape that targets guard recovery, this technique aims for a complete position reversal, rolling the opponent entirely over their shoulder and following through to land inside their closed guard on top. Success demands patience in establishing control points, recognition of optimal timing windows, and total commitment to the explosive bridge without hesitation.",
     "key_principles": [
       "Trap the head-wrapping arm across your chest before bridging to eliminate the opponent's primary posting base and create the structural weakness required for the complete roll",
@@ -392,7 +392,7 @@
   },
   "defender": {
     "name": "Bridge from Kesa Gatame Defender",
-    "description": "Defend against the bridge-and-roll reversal from scarf hold top in BJJ. Recognize bridge setup indicators, maintain base under explosive bridging, and counter with mount transition.",
+    "description": "Beat the Bridge from Kesa Gatame before the arm trap and leg hook are set. Post your far arm wide, stretch the back leg, and step over to Mount if they lift.",
     "overview": "Defending against the bridge-and-roll reversal from scarf hold requires the top player to recognize the three-element setup sequence and preemptively disrupt it before the bottom player can coordinate arm trap, leg hook, and explosive bridge. The defender's primary objective is maintaining a structural base that resists rotational force while keeping their head-wrapping arm mobile and free from trapping. Understanding the mechanics of the bridge reversal allows the defender to anticipate each setup element and address it individually rather than fighting the fully coordinated explosive bridge. The most effective defenders convert failed bridge attempts into positional advancement by stepping over to mount when the bottom player's hips elevate, turning the escape attempt into a catastrophic positional loss for the bottom player. Maintaining scarf hold control requires constant vigilance against bridge setups and proactive base adjustment whenever the bottom player repositions their feet or reaches for your arm.",
     "key_principles": [
       "Maintain wide structural base with far arm posted and back leg extended to create a triangle that resists rotational bridging force from any angle",

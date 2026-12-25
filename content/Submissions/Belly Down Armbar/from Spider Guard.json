@@ -22,7 +22,7 @@
     "nogi": 50
   },
   "summary": "The belly down armbar from Spider Guard is a gi submission in which the bottom player converts double-sleeve and bicep control into a rotational armbar, then turns belly-down to hyperextend the trapped elbow while shutting down standard escapes.",
-  "overview": "The belly down armbar finish from Spider Guard exploits the inherent arm isolation available when controlling both sleeves with feet on biceps. From the bottom of Spider Guard, the attacker already has the opponent's arms extended and controlled, providing the ideal starting point for an armbar transition. By releasing one bicep hook while maintaining the opposite sleeve grip, the attacker creates the hip angle necessary to swing their leg over the opponent's head and secure the initial armbar position.\n\nWhat distinguishes this entry from other armbar setups is the seamless conversion from pushing frames to rotational hip movement. The spider guard grip structure means the opponent's arm is already extended and isolated before the armbar rotation begins, eliminating the common problem of arm retraction during setup. The feet-on-biceps control acts as a launching platform for the hip pivot that initiates the armbar sequence.\n\nOnce the initial armbar position is secured, the attacker rotates to belly-down by turning toward the trapped arm. This prone finishing position removes the hitchhiker escape, eliminates stacking defense, and generates tremendous breaking pressure through hip extension against the pinned elbow. The attacker's entire body weight drives the extension rather than just hip elevation, making this finish particularly effective against larger or stronger opponents who might otherwise power out of a traditional supine armbar.",
+  "overview": "The belly down armbar finish from Spider Guard exploits the inherent arm isolation available when controlling both sleeves with feet on biceps. From the bottom of Spider Guard, the attacker already has the opponent's arms extended and controlled, providing the ideal starting point for an armbar transition. By releasing one bicep hook while maintaining the opposite sleeve grip, the attacker creates the hip angle necessary to swing their leg over the opponent's head and secure the initial armbar position.\n\nWhat distinguishes this entry from other armbar setups is the seamless conversion from pushing frames to rotational hip movement. The spider guard grip structure means the opponent's arm is already extended and isolated before the armbar rotation begins, eliminating the common problem of arm retraction during setup. The feet-on-biceps control acts as a launching platform for the hip pivot that initiates the armbar sequence.\n\nOnce the initial armbar position is secured, the attacker rotates to belly-down by turning toward the trapped arm. This prone finishing position removes the hitchhiker escape, eliminates stacking defense, and generates great pressure through a slow hip extension against the pinned elbow, making this finish particularly effective against larger or stronger opponents who might otherwise power out of a traditional supine armbar.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -181,7 +181,7 @@
       {
         "step_number": 6,
         "action": "Finish with progressive hip extension",
-        "description": "In the belly-down position, extend your hips forward into the mat while lifting the opponent's wrist toward the ceiling with both hands. The fulcrum point is your hip bone pressing against the back of their elbow. Apply this pressure slowly and progressively because the prone position generates tremendous force. Your entire body weight drives the extension, making this finish extremely powerful even against larger opponents.",
+        "description": "In the belly-down position, extend your hips forward into the mat while lifting the opponent's wrist toward the ceiling with both hands. The fulcrum point is your hip bone pressing against the back of their elbow. Apply this pressure slowly and progressively because the prone position generates tremendous force. When the arm is straight (if it already is, do not press at all) or gives no more before that, hold there and wait for the tap: your entire body weight is behind it.",
         "timing": "2-3 seconds, slow and controlled"
       }
     ],
@@ -207,7 +207,7 @@
       {
         "counter": "Rolling through the belly-down position to relieve pressure and create scramble",
         "effectiveness": "Low",
-        "your_response": "Keep your knees pinched tight and follow the roll by rotating with the opponent, maintaining the arm trapped position throughout the scramble to reapply the finish",
+        "your_response": "Keep your knees pinched tight and follow the roll by rotating with the opponent, keeping the arm trapped without pressing on it; press again, slowly, only once you both lie still",
         "targets_outcome": "Spider Guard/Bottom"
       }
     ],
@@ -359,7 +359,7 @@
       },
       {
         "question": "What tells you the elbow is nearing its breaking point during the belly-down finish?",
-        "answer": "Key indicators include the opponent's arm becoming rigid as they reflexively resist extension, visible straightening of the arm past its natural resting angle, the opponent's body tensing or lifting as they attempt to relieve pressure, and any vocalization of discomfort. When you feel the arm fully straighten against your hip fulcrum with no remaining bend, you are at the breaking threshold. At this point, hold steady pressure and wait for the tap rather than pushing further.",
+        "answer": "Key indicators include the opponent's arm becoming rigid as they reflexively resist extension, visible straightening of the arm past its natural resting angle, the opponent's body tensing or lifting as they attempt to relieve pressure, and any vocalization of discomfort. When the arm is straight against your hip fulcrum, or gives no more before that, you are at the breaking threshold. At this point, add nothing, hold and wait for the tap. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Arm fully straightens, no give",
         "distractors": {
@@ -374,8 +374,8 @@
       },
       {
         "question": "From spider guard, they clasp their hands to block extension—how do you break it and finish?",
-        "answer": "From the belly-down position, use progressive hip pressure against the joined arms to fatigue the grip. You can also walk your hands down to their wrist and peel fingers individually, or create a lever by pulling their wrist laterally while maintaining hip pressure to separate the hands. Another competition-proven method is to squeeze your knees tighter and slowly extend your hips in micro-increments, which gradually overcomes static grip strength through sustained mechanical advantage.",
-        "answer_line": "Hip pressure, peel the grip apart",
+        "answer": "From the belly-down position, keep your hips still, walk your hands down to their wrist and peel the fingers individually, or pull their wrist slowly to the side to separate the hands. You can also squeeze your knees tighter and wait until their grip tires. The moment the hands come apart, stop: the arm must not shoot straight. Then extend slowly.",
+        "answer_line": "Hips still, peel the grip apart",
         "distractors": {
           "plausible": [
             "Pull their head to break grip",

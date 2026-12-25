@@ -44,8 +44,8 @@ description: "The Ankle Lock Finish attacks the Achilles tendon. Set your forear
     },
     {
       "@type": "HowToStep",
-      "name": "Apply breaking pressure",
-      "text": "Simultaneously arch your back strongly, extend your hips upward, and pull the heel toward your shoulder. The pressure comes from your entire body coordination, not arm strength alone. Dorsiflex the ankle by driving toes toward shin.",
+      "name": "Straighten the foot slowly",
+      "text": "Slowly arch your back, extend your hips upward, and pull the heel toward your shoulder, all at the same time. The pressure comes from your entire body coordination, not arm strength alone. It brings the foot straight, toes away from their shin. Stop when the slack is gone: hold, wait for the tap, and let go at once.",
       "position": 5
     },
     {
@@ -92,7 +92,7 @@ description: "The Ankle Lock Finish attacks the Achilles tendon. Set your forear
     },
     {
       "@type": "Question",
-      "name": "Ankle Lock Finish, they flex the foot, toes pointed: how do you adapt?",
+      "name": "Ankle Lock Finish, they flex the foot, toes up: how do you adapt?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "When the opponent employs boot defense, switch to an Estima Lock grip where your hands clasp on top of their foot rather than the heel. Alternatively, if rules permit, transition to a heel hook attack since their flexed foot creates heel exposure from a different angle. The key is recognizing that continued pressure on the same configuration will be ineffective."
@@ -103,7 +103,7 @@ description: "The Ankle Lock Finish attacks the Achilles tendon. Set your forear
       "name": "What breaking mechanics generate effective pressure for the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The break comes from arching your back and extending your hips while pulling the heel tight to your chest — not from arm strength alone. Coordinate the full body: arch strongly as you pull the heel to your chest, extend your hips upward to drive downward pressure into the ankle, and dorsiflex the joint by driving their toes toward their shin. Hip extension and back arch working together produce the finishing force."
+        "text": "The break comes from arching your back and extending your hips while pulling the heel tight to your chest — not from arm strength alone. Coordinate the full body: arch slowly as you pull the heel to your chest and extend your hips upward, so that the foot is brought straight, toes away from their shin. Stop when the slack is gone. Hip extension and back arch working together produce the finishing force."
       }
     },
     {
@@ -232,7 +232,7 @@ Strategically, the Ankle Lock Finish serves as a high-percentage option when hee
 2. **Consolidate leg control**: Tighten your figure-four leg configuration around the opponent's trapped leg, using your outside leg to press their knee line while your inside leg maintains underneath control. This prevents the hip rotation that would relieve ankle pressure.
 3. **Create initial tension**: Pull the opponent's heel tight to your chest while slightly elevating your hips. This removes slack from the system and establishes the connection needed for effective breaking mechanics. Feel for the opponent's resistance level.
 4. **Position hips for extension**: Adjust your hip angle to allow full back arch and extension. Your hips should be positioned underneath the opponent's lower leg with your body perpendicular to their trapped limb. This alignment maximizes mechanical advantage.
-5. **Apply breaking pressure**: Simultaneously arch your back strongly, extend your hips upward, and pull the heel toward your shoulder. The pressure comes from your entire body coordination, not arm strength alone. Dorsiflex the ankle by driving toes toward shin.
+5. **Straighten the foot slowly**: Slowly arch your back, extend your hips upward, and pull the heel toward your shoulder, all at the same time. The pressure comes from your entire body coordination, not arm strength alone. It brings the foot straight, toes away from their shin. Stop when the slack is gone: hold, wait for the tap, and let go at once.
 6. **Finish or transition**: If the opponent taps, release immediately. If they begin escaping before the finish, maintain ankle grip and follow their movement to re-establish control or transition to Straight Ankle Lock Control position for continued attack.
 
 
@@ -257,7 +257,7 @@ Strategically, the Ankle Lock Finish serves as a high-percentage option when hee
 
 <p class="section-subtitle">How might your opponent counter Ankle Lock Finish?</p>
 
-- **Boot defense - opponent flexes foot strongly and points toes to protect heel** (Effectiveness: High) - Your Response: Switch to Estima Lock grip or transition to heel hook if rules permit → Leads to [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
+- **Boot defense - opponent flexes foot strongly and pulls toes toward the shin to protect the ankle** (Effectiveness: High) - Your Response: Switch to Estima Lock grip or transition to heel hook if rules permit → Leads to [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
 - **Hip rotation escape - opponent rotates hip to relieve ankle pressure** (Effectiveness: Medium) - Your Response: Tighten leg control and follow their rotation, maintaining entanglement while adjusting angle → Leads to [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
 - **Hand fighting - opponent strips your grip before you can apply breaking pressure** (Effectiveness: Medium) - Your Response: Maintain leg control while re-establishing grip; consider transitioning to kneebar → Leads to [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
 - **Turtle roll through - opponent completes inversion and escapes to turtle** (Effectiveness: Low) - Your Response: Follow to back control or re-enter leg entanglement from turtle → Leads to [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
@@ -330,7 +330,7 @@ Incorporate into positional sparring from leg entanglement positions. Work entri
 
 <p class="section-subtitle">What are the safety concerns for Ankle Lock Finish?</p>
 
-The Ankle Lock Finish attacks the ankle joint and Achilles tendon, which can sustain serious injury if pressure is applied too quickly or without proper control. Always apply submission pressure gradually and tap immediately when caught - the ankle provides less warning before injury than larger joints. During training, stop at the first sign of discomfort from your partner and never 'crank' the finish. Be especially cautious with training partners who have previous ankle injuries. When drilling, practice the motion without pressure until mechanics are smooth, then add controlled pressure progressively. In competition, maintain awareness that the finishing pressure point arrives quickly - release immediately upon tap to prevent injury to your opponent.
+The Ankle Lock Finish attacks the ankle joint and Achilles tendon, which can sustain serious injury if pressure is applied too quickly or without proper control. Always apply submission pressure gradually and tap immediately when caught - the ankle can be injured before pain gives a warning. During training, stop at the first sign of discomfort from your partner and never 'crank' the finish. Be especially cautious with training partners who have previous ankle injuries. When drilling, practice the motion without pressure until mechanics are smooth, then add controlled pressure progressively. In competition, maintain awareness that the finishing pressure point arrives quickly - release immediately upon tap to prevent injury to your opponent.
 
 </section>
 

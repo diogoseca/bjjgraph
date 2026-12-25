@@ -287,7 +287,7 @@ Strategically, this submission serves as the primary finishing threat from mount
 
 - Turn toward the choking arm side to reduce leverage rather than away which exposes the neck further
 
-- Tap early in training - this choke from mounted crucifix completes extremely quickly once the grip locks
+- Tap early - this choke from mounted crucifix completes extremely quickly once the grip locks
 
 
 ### Recognition Cues

@@ -51,13 +51,13 @@ description: "The Toe Hold from Kneebar Control only works if the kneebar is a r
     {
       "@type": "HowToStep",
       "name": "Apply rotational pressure",
-      "text": "Twist the foot inward toward the opponent's centerline while pulling the toes toward your chest. Use your entire torso rotation rather than arm strength alone. The rotation should be gradual and steady, giving the opponent clear time to recognize the submission and tap.",
+      "text": "Twist the foot inward toward the opponent's centerline while pulling the toes toward your chest. Use your entire torso rotation rather than arm strength alone. Turn gradually, and only until the slack is gone: then hold there and wait for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish or transition back",
-      "text": "Continue gradual rotational pressure while maintaining hip connection and leg entanglement. If the opponent straightens their leg to escape the toe hold, immediately release the foot grip and transition back to the kneebar attack, exploiting their now-extended knee. This chain creates the central dilemma.",
+      "text": "Hold the foot at that point, adding nothing, while maintaining hip connection and leg entanglement. If the opponent straightens their leg to escape the toe hold, immediately release the foot grip and transition back to the kneebar attack. The knee is already straight then: do not push, hold and wait for the tap. This chain creates the central dilemma.",
       "position": 7
     }
   ],
@@ -109,7 +109,7 @@ description: "The Toe Hold from Kneebar Control only works if the kneebar is a r
       "name": "They straighten the leg while your toe hold grip is only partial—what should you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately release the toe hold grip and transition back to the kneebar attack. The leg extension that strips the toe hold simultaneously re-exposes the knee joint to hyperextension, which is the core mechanic of this chain attack. Fighting to maintain the toe hold against a straightening leg wastes the better submission opportunity and reduces your finishing percentage."
+        "text": "Immediately release the toe hold grip and transition back to the kneebar attack, without a push: the leg is already straight. The leg extension that strips the toe hold simultaneously re-exposes the knee joint to hyperextension, which is the core mechanic of this chain attack. Fighting to maintain the toe hold against a straightening leg wastes the better submission opportunity and reduces your finishing percentage."
       }
     },
     {
@@ -296,8 +296,8 @@ Attacking with the toe hold from kneebar control exploits a fundamental defensiv
 3. **Release kneebar grip and reach for foot**: Release the figure-four or gable grip around the lower leg while maintaining hip connection and leg hook. Immediately reach with your near hand toward the opponent's toes and forefoot. This is the most vulnerable moment of the transition - speed here is critical. (Timing: 1 second transition)
 4. **Secure toe hold grip**: Cup your attacking hand over the top of the opponent's toes and ball of the foot, wrapping fingers around the forefoot as a unit. Never grip individual toes. Thread your far arm under their ankle from the outside, reaching toward your attacking wrist to begin establishing the figure-four. (Timing: 1-2 seconds grip establishment)
 5. **Establish figure-four configuration**: Connect your hands in a figure-four by gripping your attacking wrist with your threading arm. Pull the grip tight against the ankle joint to eliminate all slack. Squeeze your elbows together and draw the foot close to your chest to maximize control before applying any rotational pressure. (Timing: 1-2 seconds consolidation)
-6. **Apply rotational pressure**: Twist the foot inward toward the opponent's centerline while pulling the toes toward your chest. Use your entire torso rotation rather than arm strength alone. The rotation should be gradual and steady, giving the opponent clear time to recognize the submission and tap. (Timing: 3-5 seconds gradual application)
-7. **Complete the finish or transition back**: Continue gradual rotational pressure while maintaining hip connection and leg entanglement. If the opponent straightens their leg to escape the toe hold, immediately release the foot grip and transition back to the kneebar attack, exploiting their now-extended knee. This chain creates the central dilemma. (Timing: 2-4 seconds to completion or transition)
+6. **Apply rotational pressure**: Twist the foot inward toward the opponent's centerline while pulling the toes toward your chest. Use your entire torso rotation rather than arm strength alone. Turn gradually, and only until the slack is gone: then hold there and wait for the tap. (Timing: 3-5 seconds gradual application)
+7. **Complete the finish or transition back**: Hold the foot at that point, adding nothing, while maintaining hip connection and leg entanglement. If the opponent straightens their leg to escape the toe hold, immediately release the foot grip and transition back to the kneebar attack. The knee is already straight then: do not push, hold and wait for the tap. This chain creates the central dilemma. (Timing: Hold until the tap, or change over)
 
 
 </section>
@@ -358,7 +358,7 @@ Attacking with the toe hold from kneebar control exploits a fundamental defensiv
 ### 5. Jerking or snapping the toe hold application instead of applying gradual rotational pressure
 
 - **Consequence**: Severe ankle injury risk - the opponent may suffer ligament tears or fractures before they have time to recognize and signal a tap
-- **Correction**: Apply all rotational pressure gradually over 5-7 seconds minimum. In training, treat every toe hold application as if your partner's ankle depends on your control.
+- **Correction**: Apply all rotational pressure gradually over 5-7 seconds minimum. Treat every toe hold application as if your partner's ankle depends on your control.
 
 ### 6. Continuing to attack the toe hold when the opponent straightens their leg rather than transitioning back to the kneebar
 
@@ -388,7 +388,7 @@ With the toe hold grip fully established, practice applying rotational pressure 
 Drill the full chain with progressive resistance. Partner alternates between straightening their leg (triggering kneebar return) and bending their knee (triggering toe hold). Develop automatic recognition of defensive posture changes and seamless switching between the two attacks.
 
 **Live Positional Sparring** - Full resistance application from kneebar control
-Start from established kneebar control with full resistance. Attacker works the kneebar-toe hold chain while defender uses all available escapes and counters. Track submissions achieved, escapes conceded, and chain fluency under competition-speed conditions.
+Start from established kneebar control with full resistance. Attacker works the kneebar-toe hold chain while defender uses all available escapes and counters. Track submissions achieved, escapes conceded, and chain fluency under competition-speed conditions. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

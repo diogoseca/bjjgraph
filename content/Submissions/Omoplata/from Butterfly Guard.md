@@ -282,9 +282,9 @@ Strategically, the Omoplata from Butterfly Guard occupies a high-value position 
 
 - Early arm withdrawal by pulling the trapped arm free and posturing upward before the leg clears over the shoulder
 
-- Forward roll escape over the trapped shoulder to relieve rotational pressure before the attacker secures far hip control
+- Forward roll escape over the trapped shoulder before your shoulder is under pressure and before the attacker secures far hip control
 
-- Turn into the attacker by rotating your body toward the attacking leg to reduce the shoulder rotation angle and create space to extract your arm
+- Turn into the attacker by rotating your body toward the attacking leg to reduce the shoulder rotation angle and create space to extract your arm; once your shoulder is under pressure and it does not go at once, tap
 
 
 </section>

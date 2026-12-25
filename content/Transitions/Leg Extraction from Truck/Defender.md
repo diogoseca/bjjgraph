@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Truck Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the leg extraction from truck as the top player. Maintain entanglement control through hook adjustments, calf slicer threats, and strategic transitions to back control."
+description: "From Truck top, answer Leg Extraction from Truck early. Tighten your figure four when their ankle turns, push the boot and lay your chest weight on them."
 ---
 
 
@@ -27,7 +27,7 @@ description: "Counter the leg extraction from truck as the top player. Maintain 
     {
       "@type": "HowToStep",
       "name": "Attack calf slicer on the partially extracted leg to punish the movement",
-      "text": "When the bottom player's knee begins driving outward and the leg is partially extending during the extraction spiral If successful: Bottom player must abandon extraction to defend the calf slicer, resetting to full defensive mode and burning energy on submission defense",
+      "text": "When the bottom player's knee begins driving outward and the knee is still bent during the extraction spiral If successful: Bottom player must abandon extraction to defend the calf slicer, resetting to full defensive mode and burning energy on submission defense",
       "position": 2
     },
     {
@@ -75,7 +75,7 @@ description: "Counter the leg extraction from truck as the top player. Maintain 
       "name": "Holding the truck, how do you use the calf slicer threat to stop extraction without losing control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply calf slicer pressure as a disruptive threat rather than a full commitment. When you feel the knee driving outward during extraction, apply compression on the calf to force the bottom player to bend their knee sharply and abandon the outward drive. This resets their extraction progress without requiring you to shift your weight significantly or release upper body control. Only escalate to a full calf slicer commitment when the submission is clearly available."
+        "text": "Apply calf slicer pressure as a disruptive threat rather than a full commitment. When you feel the knee driving outward during extraction, apply compression on the calf to force the bottom player to abandon the outward drive. This resets their extraction progress without requiring you to shift your weight significantly or release upper body control. Only escalate to a full calf slicer commitment when the submission is clearly available."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Counter the leg extraction from truck as the top player. Maintain 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Truck Defender",
-  "description": "Counter the leg extraction from truck as the top player. Maintain entanglement control through hook adjustments, calf slicer threats, and strategic transitions to back control.",
+  "description": "From Truck top, answer Leg Extraction from Truck early. Tighten your figure four when their ankle turns, push the boot and lay your chest weight on them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -205,10 +205,10 @@ Your defensive strategy combines reactive hook tightening with proactive submiss
 
 ### 2. Attack calf slicer on the partially extracted leg to punish the movement
 
-- **When to use**: When the bottom player's knee begins driving outward and the leg is partially extending during the extraction spiral
+- **When to use**: When the bottom player's knee begins driving outward and the knee is still bent during the extraction spiral
 - **Targets**: [[Positions/Twister Control/Truck]]
 - **If successful**: Bottom player must abandon extraction to defend the calf slicer, resetting to full defensive mode and burning energy on submission defense
-- **Risk**: Committing to the calf slicer requires extending the leg further, which may actually accelerate the extraction if the submission is not secured
+- **Risk**: Committing to the calf slicer makes them straighten the leg, which may actually accelerate the extraction if the submission is not secured
 
 ### 3. Increase boot pressure and flatten with chest weight to restrict hip rotation
 
@@ -269,7 +269,7 @@ When the entanglement is irreversibly loosening, proactively transition to back 
 
 ### 4. Over-committing to the calf slicer and losing positional control
 
-- **Consequence**: The calf slicer attempt extends the bottom player's leg further, and if the submission fails, the changed leg position may actually complete the extraction
+- **Consequence**: The calf slicer attempt makes the bottom player straighten the leg, and if the submission fails, the changed leg position may actually complete the extraction
 - **Correction**: Use the calf slicer as a threat to disrupt the escape sequence rather than fully committing to the finish. If the bottom player defends the slicer, return to full truck control. Only commit fully when the calf slicer is clearly locked.
 
 

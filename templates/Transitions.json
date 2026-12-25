@@ -39,7 +39,7 @@
       "type": "string",
       "description": "SEO meta description 140-160 characters",
       "minLength": 140,
-      "maxLength": 180,
+      "maxLength": 160,
       "examples": [
         "The Hip Bump Sweep goes from Closed Guard to Mount. Break the posture, post a hand, control the arm on the sweeping side and bump the hips at an angle."
       ]

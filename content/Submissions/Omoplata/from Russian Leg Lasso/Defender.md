@@ -351,7 +351,7 @@ Partner establishes Russian Leg Lasso and slowly initiates the omoplata transiti
 Partner establishes omoplata position after the leg transition and begins sitting up. Defender practices the forward roll escape with focus on timing the roll to the window before hip control. Partner gradually increases speed of hip control establishment to narrow the window. Build confidence in committing to the roll when the window is available.
 
 **Phase 3: Full Defense with Progressive Resistance** - Complete defensive sequence from recognition through escape
-Partner works the full omoplata from Russian Leg Lasso sequence with 50-75% resistance. Defender must choose and execute appropriate defense based on which stage they recognize the attack. Three-minute positional rounds with resets. Develops real-time decision-making about which defensive option to deploy based on how far the attack has progressed.
+Partner works the full omoplata from Russian Leg Lasso sequence with 50-75% resistance. Defender must choose and execute appropriate defense based on which stage they recognize the attack. Three-minute positional rounds with resets. Develops real-time decision-making about which defensive option to deploy based on how far the attack has progressed. Roll only before your shoulder is under pressure; once it is, tap.
 
 **Phase 4: Live Defensive Sparring** - Defending under full competition conditions
 Full resistance positional sparring starting from Russian Leg Lasso. Top player must defend all attacks including omoplata, triangle, and sweep threats. Bottom player uses full offensive system. Develops the ability to distinguish omoplata attempts from other attacks and apply the correct defensive response under pressure.

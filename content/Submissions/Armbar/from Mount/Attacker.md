@@ -51,7 +51,7 @@ description: "On the Armbar from Mount, go after the arm they push you with. The
     {
       "@type": "HowToStep",
       "name": "Final position adjustment and submission finish",
-      "text": "Pinch your knees tightly together to control opponent's head and prevent them from turning into you. Keep their arm tight to your chest with thumb pointing up. Scoot your hips close to their shoulder to eliminate space. Squeeze your heels together and point your toes. To finish, slowly and progressively extend your hips upward while pulling their wrist down slightly toward your chest. The elbow should be directly over your hips as you create the hyperextension.",
+      "text": "Pinch your knees tightly together to control opponent's head and prevent them from turning into you. Keep their arm tight to your chest with thumb pointing up. Scoot your hips close to their shoulder to eliminate space. Squeeze your heels together and point your toes. The elbow should be directly over your hips. To finish, slowly and progressively raise your hips while pulling their wrist down slightly toward your chest. When the arm is straight, or the elbow gives firm resistance before that, stop your hips, hold and wait for the tap. The moment it comes, lower your hips first, then open your legs and let the wrist go.",
       "position": 6
     }
   ],
@@ -103,7 +103,7 @@ description: "On the Armbar from Mount, go after the arm they push you with. The
       "name": "What is the correct hip position during the armbar finish and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your hips should be elevated off the mat with your lower back arched, while only your shoulder blades touch the mat. This elevated hip position is crucial because the submission force comes from hip extension, not arm pulling. When hips are flat on the mat, you have minimal extension range and significantly reduced leverage. The elevated position allows you to thrust your hips upward into opponent's elbow joint while pulling their wrist toward your chest, creating maximum hyperextension force through proper biomechanical alignment."
+        "text": "Your hips should be elevated off the mat with your lower back arched, while only your shoulder blades touch the mat. This elevated hip position is crucial because the submission force comes from hip extension, not arm pulling. When hips are flat on the mat, you have minimal extension range and significantly reduced leverage. The elevated position lets you raise your hips slowly under the opponent's elbow while pulling their wrist toward your chest, until the arm is straight or the elbow gives no more. Hold there and wait for the tap."
       }
     },
     {
@@ -292,7 +292,7 @@ The Armbar from Mount represents one of the most fundamental and high-percentage
 3. **Secure two-on-one wrist control**: Transition to gripping the captured wrist with both of your hands, ensuring the opponent's thumb is pointing upward (supinated position). Pull the wrist slightly toward you while keeping their elbow tight to your chest. This two-on-one control prevents the opponent from pulling their arm free during the transition. (Timing: 1 second to establish double grip)
 4. **Shift angle and prepare leg position**: While maintaining wrist control, shift your hips at a 45-degree angle toward the trapped arm side. Keep your weight heavy on their chest as you begin to bring your leg (on the same side as the trapped arm) up near their head. Your other leg remains posted wide for base during the transition. (Timing: 2 seconds to shift hips and position leg)
 5. **Swing leg over head and establish armbar position**: In one smooth motion, swing your leg over opponent's head while keeping their arm pinned tight to your chest. Your leg should land across their face/neck area. Immediately bring your other leg over their torso, clamping both knees together. Keep your weight back and hips elevated off the mat while maintaining constant control of the wrist. (Timing: 2-3 seconds for complete transition)
-6. **Final position adjustment and submission finish**: Pinch your knees tightly together to control opponent's head and prevent them from turning into you. Keep their arm tight to your chest with thumb pointing up. Scoot your hips close to their shoulder to eliminate space. Squeeze your heels together and point your toes. To finish, slowly and progressively extend your hips upward while pulling their wrist down slightly toward your chest. The elbow should be directly over your hips as you create the hyperextension. (Timing: 3-5 seconds progressive pressure to submission)
+6. **Final position adjustment and submission finish**: Pinch your knees tightly together to control opponent's head and prevent them from turning into you. Keep their arm tight to your chest with thumb pointing up. Scoot your hips close to their shoulder to eliminate space. Squeeze your heels together and point your toes. The elbow should be directly over your hips. To finish, slowly and progressively raise your hips while pulling their wrist down slightly toward your chest. When the arm is straight, or the elbow gives firm resistance before that, stop your hips, hold and wait for the tap. The moment it comes, lower your hips first, then open your legs and let the wrist go. (Timing: 3-5 seconds of progressive pressure until the elbow gives no more, then hold)
 
 
 </section>
@@ -316,11 +316,11 @@ The Armbar from Mount represents one of the most fundamental and high-percentage
 
 <p class="section-subtitle">How might your opponent defend against Armbar from Mount?</p>
 
-- **Pulling arm free before leg swing** (Effectiveness: High) - Your Response: Maintain two-on-one wrist control with maximum grip strength. Keep their elbow pinched to your chest and shift your weight onto the trapped arm. If they begin to escape, abandon the armbar and return to mount rather than losing position completely. Alternatively, chain to triangle or Americana attacks. → Leads to [[Positions/Mount]]
+- **Pulling arm free before leg swing** (Effectiveness: High) - Your Response: Maintain two-on-one wrist control with maximum grip strength. Keep their elbow pinched to your chest and keep your weight on their body. If they begin to escape, abandon the armbar and return to mount rather than losing position completely. Alternatively, chain to triangle or Americana attacks. → Leads to [[Positions/Mount]]
 - **Stacking and driving forward during transition** (Effectiveness: High) - Your Response: As opponent stacks, maintain wrist control and use their forward momentum to pivot underneath them, often resulting in a sweep to mounted armbar position. Alternatively, release one leg and use the underhook to take the back as they drive forward. Never try to force the armbar against a successful stack. → Leads to [[Positions/Mount]]
 - **Tucking elbow and making fist to prevent extension** (Effectiveness: Medium) - Your Response: First ensure knees are squeezed tightly together to control their head. Then use both hands to peel their grip open - one hand controlling the wrist, the other hand prying fingers away from the palm. Alternatively, adjust angle by walking your shoulders toward their head to change the leverage point and break the grip. If defense persists, transition to omoplata or triangle. → Leads to [[Positions/Mount]]
 - **Turning into you to release pressure** (Effectiveness: Medium) - Your Response: Squeeze knees together more tightly to prevent head movement. If they manage to turn slightly, slide your bottom leg under their head deeper and consider transitioning to triangle position. Maintain wrist control throughout. You can also walk your hips closer to their shoulder to cut off the turning angle. → Leads to [[Positions/Closed Guard]]
-- **Grabbing your gi pants or belt during transition** (Effectiveness: Low) - Your Response: Once in full armbar position with both legs secured, opponent's grip becomes largely irrelevant. Focus on proper hip extension rather than trying to break their defensive grip. The submission force comes from your hips, not from pulling their arm. If needed, adjust your angle slightly to increase pressure despite the grip. → Leads to [[game-over]]
+- **Grabbing your gi pants or belt during transition** (Effectiveness: Low) - Your Response: Once in full armbar position with both legs secured, this grip only delays the finish. Keep your hips still and peel it open first: if it breaks under your hips, the arm shoots straight. Only then raise your hips slowly. The force comes from your hips, not from pulling their arm. → Leads to [[game-over]]
 
 
 </section>
@@ -344,7 +344,7 @@ The Armbar from Mount represents one of the most fundamental and high-percentage
 ### 3. Laying flat on back instead of keeping hips elevated
 
 - **Consequence**: Reduces pressure on elbow joint and allows opponent to stack or escape more easily
-- **Correction**: Keep your hips elevated off the mat throughout the finish. Your shoulder blades should touch the mat but your lower back should be arched. This creates maximum extension force through the hip thrust.
+- **Correction**: Keep your hips elevated off the mat throughout the finish. Your shoulder blades should touch the mat but your lower back should be arched. Then the hips straighten the arm, slowly, and not your hands.
 
 ### 4. Allowing space between opponent's arm and your chest
 
@@ -354,7 +354,7 @@ The Armbar from Mount represents one of the most fundamental and high-percentage
 ### 5. Jerking or spiking the armbar suddenly
 
 - **Consequence**: CRITICAL INJURY RISK - Can cause immediate elbow dislocation or ligament rupture requiring surgery
-- **Correction**: ALWAYS apply progressive pressure over 3-5 seconds minimum in training. Extend hips smoothly and steadily. In competition, faster application is acceptable, but in training this is the most common cause of serious elbow injuries. Respect your training partners' safety.
+- **Correction**: ALWAYS apply progressive pressure over 3-5 seconds minimum. Extend hips smoothly and steadily. In competition too the extension stays smooth and slow; in training a sudden one is the most common cause of serious elbow injuries. Respect your training partners' safety.
 
 ### 6. Failing to control opponent's head with knees
 

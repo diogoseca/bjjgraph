@@ -214,7 +214,7 @@
       {
         "step_number": 7,
         "action": "Complete the finish with progressive pressure",
-        "description": "Continue the controlled hip rotation while maintaining the heel tight against your chest. The finish occurs when the rotational torque transmitted through the ankle exceeds the structural tolerance of the knee ligaments. In training, stop at the first sign of resistance or tap. In competition, maintain steady progressive pressure until the opponent taps or the referee intervenes.",
+        "description": "Continue the controlled hip rotation while maintaining the heel tight against your chest. The tap must come long before the torque reaches the limit of the knee ligaments. In training, stop at the first sign of resistance or tap. In competition, stop when the slack is gone and hold there without adding until the opponent taps or the referee intervenes.",
         "timing": "Immediate release upon any tap signal"
       }
     ],
@@ -331,7 +331,7 @@
       },
       {
         "question": "What are the indicators that the heel hook is approaching the breaking point?",
-        "answer": "The breaking point approaches when the opponent's foot begins externally rotating relative to their knee with the rotational force building progressively. Visual indicators include the toes pointing outward beyond their natural range while the knee remains relatively fixed. Tactile indicators include feeling the ankle joint reaching maximum rotation and the ligament tension transmitting through your grip. In training, you must stop well before this point since knee ligament damage occurs without warning pain signals.",
+        "answer": "The breaking point approaches when the opponent's foot begins externally rotating relative to their knee with the rotational force building progressively. Visual indicators include the toes pointing outward while the knee remains relatively fixed. Tactile indicators include feeling the ligament tension through your grip. Stop well before this point, in competition too: when the slack is gone, hold and wait for the tap, because knee ligaments are hurt without warning pain.",
         "safety_critical": true,
         "answer_line": "Foot rotates out, no warning",
         "distractors": {
@@ -436,9 +436,9 @@
       },
       {
         "question": "Why is the heel hook more dangerous than other joint locks, and how should that shape training?",
-        "answer": "The heel hook is more dangerous because knee ligaments lack significant pain receptors that would provide warning before structural failure. The heel hook can rupture the ACL, MCL, or LCL before the defender feels meaningful discomfort. This means the attacker bears primary responsibility for controlled application speed. Training must always use slow progressive pressure over 5-7 seconds minimum, and both partners must understand tap signals and release protocols.",
+        "answer": "The heel hook is more dangerous because rotation loads several knee ligaments at once, and they can fail with no warning pain. The heel hook can rupture the ACL, MCL, or LCL before the defender feels meaningful discomfort. This means the attacker bears primary responsibility for controlled application speed. Training must always use slow progressive pressure over 5-7 seconds minimum, and both partners must understand tap signals and release protocols.",
         "safety_critical": true,
-        "answer_line": "No pain warning before injury",
+        "answer_line": "Many ligaments at once, no warning",
         "distractors": {
           "plausible": [
             "Knee ligaments are weaker tissue",

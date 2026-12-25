@@ -57,7 +57,7 @@ description: "With the Heel Hook from Cross Ashi-Garami, first check your inside
     {
       "@type": "HowToStep",
       "name": "Complete the finish with progressive pressure",
-      "text": "Continue the rotational pressure progressively, never jerking or accelerating suddenly. In training, apply force over 5-7 seconds minimum, pausing at each increment to allow your partner to tap. In competition, maintain steady increasing pressure while keeping your entanglement tight. Release immediately upon any tap signal and carefully unwrap the leg configuration.",
+      "text": "Continue the rotational pressure progressively, never jerking or accelerating suddenly. Apply force over 5-7 seconds minimum, pausing at each increment to allow your partner to tap. When the slack is gone, hold there and wait for the tap, in competition too, while keeping your entanglement tight. Release immediately upon any tap signal and carefully unwrap the leg configuration.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "With the Heel Hook from Cross Ashi-Garami, first check your inside
       "name": "What physical indicators tell you the heel hook is approaching the submission threshold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's heel beginning to rotate beyond its natural range, visible tension in the Achilles tendon area, the opponent's body stiffening or becoming rigid as ligament strain increases, and verbal or physical distress signals. In training, you should feel progressive resistance through the grip that suddenly decreases as structures begin to yield. Stop well before this point and allow your partner to tap during the progressive loading phase."
+        "text": "Key indicators include the opponent's heel giving no more when you turn it, visible tension in the Achilles tendon area, the opponent's body stiffening or becoming rigid as ligament strain increases, and verbal or physical distress signals. Do not go looking for these signs: stop when the slack is gone, hold there and wait for the tap. When the resistance suddenly drops, structures are already tearing. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -314,9 +314,9 @@ Attacking the heel hook from Cross Ashi-Garami requires precise control of the o
 2. **Win the hand fight for heel access**: Use your hands to strip the defender's grip fighting by attacking their wrists and breaking their hand position one hand at a time. Control their near-side wrist with your outside hand while your inside hand begins working toward the heel. This phase requires patience since rushing past active hand fighting leads to loose grips and failed finishes. (Timing: 3-8 seconds)
 3. **Expose and cup the heel**: Once hand fighting is neutralized, slide your primary hand (closest to the heel) underneath the Achilles tendon with your palm facing the heel. Your fingers should point toward the toes and your thumb wraps around the outside of the heel. Pull the heel snug against your chest to prevent any rotational clearance by the defender. (Timing: 1-2 seconds)
 4. **Lock the figure-four grip configuration**: Bring your second hand over the top to complete a figure-four or S-grip on the heel. Your wrist bone should sit directly across the Achilles tendon with the blade of your forearm creating a fulcrum point. Clamp your elbows tight to your ribs and pull your hands into your sternum to eliminate any slack in the grip before applying rotation. (Timing: 1-2 seconds)
-5. **Angle hips and generate rotational pressure**: Rotate your entire upper body and hips away from the opponent while simultaneously driving your hips forward into the back of their knee. The heel should turn toward the ceiling as your body rotates. Use your core and hip drive to generate torque rather than relying on arm strength alone, which creates more sustainable and powerful rotational force on the knee ligaments. (Timing: 2-4 seconds (SLOW in training))
+5. **Angle hips and generate rotational pressure**: Rotate your entire upper body and hips away from the opponent while simultaneously driving your hips forward into the back of their knee. The heel should turn toward the ceiling as your body rotates. Use your core and hip drive to generate torque rather than relying on arm strength alone, which creates more sustainable and powerful rotational force on the knee ligaments. (Timing: Slowly, and only while there is slack)
 6. **Control the foot angle throughout the finish**: Pin the opponent's toes and forefoot against your chest using your forearms to prevent them from spinning their heel free or rotating their foot to relieve pressure. The foot must remain in a fixed position relative to your body while your hip rotation creates the torque differential that attacks the knee. Maintain this toe control until the tap. (Timing: Continuous through finish)
-7. **Complete the finish with progressive pressure**: Continue the rotational pressure progressively, never jerking or accelerating suddenly. In training, apply force over 5-7 seconds minimum, pausing at each increment to allow your partner to tap. In competition, maintain steady increasing pressure while keeping your entanglement tight. Release immediately upon any tap signal and carefully unwrap the leg configuration. (Timing: 5-7 seconds minimum in training)
+7. **Complete the finish with progressive pressure**: Continue the rotational pressure progressively, never jerking or accelerating suddenly. Apply force over 5-7 seconds minimum, pausing at each increment to allow your partner to tap. When the slack is gone, hold there and wait for the tap, in competition too, while keeping your entanglement tight. Release immediately upon any tap signal and carefully unwrap the leg configuration. (Timing: At least 5-7 seconds, until the slack is gone)
 
 
 </section>
@@ -342,9 +342,9 @@ Attacking the heel hook from Cross Ashi-Garami requires precise control of the o
 
 - **Boot defense - defender flexes knee and pulls heel toward their hip to hide it** (Effectiveness: High) - Your Response: Transition to a straight ankle lock or toe hold, which are available when the knee is flexed and the heel is hidden. Alternatively, use wrist-to-wrist grip breaks to pry the heel free before they can fully retract. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
 - **Spinning out - defender rotates their entire body in the direction of the heel hook to relieve pressure** (Effectiveness: Medium) - Your Response: Follow their rotation by scooting your hips and maintaining your cross configuration. Their rotation often exposes the heel more clearly as they turn. Transition to Saddle or Inside Ashi if they complete the spin to maintain control. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
-- **Clearing the cross - defender kicks or pushes your outside leg off to break the crossed configuration** (Effectiveness: Medium) - Your Response: If you have the heel grip, their leg clearing attempt actually helps your finish by removing the structural support around their knee. If grip is not yet secured, immediately re-cross or transition to standard Ashi-Garami to maintain control. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
-- **Sitting up with aggressive frames - defender posts up and pushes on your body to create separation** (Effectiveness: Medium) - Your Response: Drive your inside hook deeper behind their hip and pull their heel tighter to your chest. Their upward movement often exposes the heel more clearly. Attack immediately with the heel hook to punish the sit-up attempt and force them back down. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
-- **Counter leg entanglement - defender threads their free leg to enter their own ashi garami** (Effectiveness: High) - Your Response: Maintain offensive pressure and prioritize finishing your heel hook before they can consolidate their counter-position. If their counter-entanglement is established, assess whether you have the superior finishing position and either race to finish or disengage to reset. → Leads to [[Positions/Closed Guard]]
+- **Clearing the cross - defender kicks or pushes your outside leg off to break the crossed configuration** (Effectiveness: Medium) - Your Response: If you have the heel grip, their leg clearing attempt takes away the support around their own knee: hold the heel and turn no further until the leg has come to rest. If grip is not yet secured, immediately re-cross or transition to standard Ashi-Garami to maintain control. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
+- **Sitting up with aggressive frames - defender posts up and pushes on your body to create separation** (Effectiveness: Medium) - Your Response: Drive your inside hook deeper behind their hip and pull their heel tighter to your chest. Their upward movement often exposes the heel more clearly. Take the heel grip then, but turn slowly and only once your legs are tight, never in time with their movement. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
+- **Counter leg entanglement - defender threads their free leg to enter their own ashi garami** (Effectiveness: High) - Your Response: Stop their counter-entanglement with your legs first; the heel hook keeps its slow pace. If their counter-entanglement is established, do not race them to the finish: disengage and reset. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -383,7 +383,7 @@ Attacking the heel hook from Cross Ashi-Garami requires precise control of the o
 ### 6. Applying the heel hook with sudden explosive force in training
 
 - **Consequence**: Catastrophic knee injury to training partner including ACL, MCL, or LCL tears that may require surgery and months of recovery
-- **Correction**: Always apply rotational pressure progressively over 5-7 seconds minimum, pausing at increments to allow tap. Never jerk or accelerate force.
+- **Correction**: Always apply rotational pressure progressively over 5-7 seconds minimum, pausing at increments to allow the tap, and stop when the slack is gone. Never jerk or accelerate force.
 
 ### 7. Overcommitting to the heel hook when the defender has already freed their heel
 

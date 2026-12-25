@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Armbar from Mounted Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand clasp defense, bridge timing, escape strategies, and survival tactics from this dangerous position."
+description: "The Mounted Crucifix Armbar attacks an arm that is already trapped. Bend the elbow when they grip your wrist, and bridge toward them as their hips turn."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix Armbar from Mounted Crucifix Defender",
-  "description": "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand clasp defense, bridge timing, escape strategies, and survival tactics from this dangerous position.",
+  "description": "The Mounted Crucifix Armbar attacks an arm that is already trapped. Bend the elbow when they grip your wrist, and bridge toward them as their hips turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -352,7 +352,7 @@ Partner establishes mounted crucifix and slowly initiates the armbar sequence. P
 Partner initiates the armbar at moderate speed. Practice bending the elbow and clasping hands as soon as wrist control is felt, while keeping your free arm defending the neck. Focus on defensive positioning rather than escape. Partner provides enough pressure to test your defense but does not complete the submission.
 
 **Phase 3: Bridge Timing** - Explosive bridge execution during the hip pivot window
-Partner executes the full armbar sequence at realistic speed. Practice timing the explosive bridge to the exact moment of the hip pivot. Partner provides feedback on timing accuracy. Progress from telegraphed pivots to normal-speed pivots as timing improves.
+Partner executes the full armbar sequence at realistic speed. Practice timing the explosive bridge to the exact moment of the hip pivot. Partner provides feedback on timing accuracy. Progress from telegraphed pivots to normal-speed pivots as timing improves. Partner stops the moment the arm is straight; then tap.
 
 **Phase 4: Live Defense** - Full-speed defense with progressive resistance and escape completion
 Defend the mounted crucifix armbar in live sparring scenarios. Partner hunts the armbar with full technique while you integrate recognition, defensive positioning, and bridge timing into a complete defensive response. Emphasize tapping early when defense fails rather than fighting through locked submissions.

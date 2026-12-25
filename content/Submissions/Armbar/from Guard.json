@@ -214,7 +214,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure through hip extension",
-        "description": "Keeping your hips elevated and tight to their shoulder, create pressure by gently extending your hips upward (like a small pelvic thrust) while pulling their wrist down toward your chest. The extension comes from hip movement, not from yanking the arm. The pressure should be slow, controlled, and progressive. Stop immediately at tap signal. The elbow should hyperextend over your hips as the fulcrum point.",
+        "description": "Keeping your hips elevated and tight to their shoulder, create pressure by gently extending your hips upward (like a small pelvic thrust) while pulling their wrist down toward your chest. The extension comes from hip movement, not from yanking the arm. The pressure should be slow, controlled, and progressive. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Let go immediately at the tap signal.",
         "timing": "SLOW application - 3-5 seconds minimum"
       }
     ],
@@ -246,7 +246,7 @@
       {
         "counter": "Opponent locks their hands together in defensive grip",
         "effectiveness": "Low",
-        "your_response": "Apply progressive hip pressure to break the grip—most grips will break under sustained pressure. Can also peel the defensive hand away by attacking the thumb, or transition to triangle while they focus on grip defense.",
+        "your_response": "Peel the defensive hand away by attacking the thumb, with your hips still. If you use hip pressure, keep it slow and stop the moment the grip opens, or transition to triangle while they focus on grip defense.",
         "targets_outcome": "game-over"
       }
     ],
@@ -301,7 +301,7 @@
       {
         "phase": "Phase 3: Live Finishing Under Resistance",
         "focus": "Finishing against active defensive responses",
-        "description": "Begin from established armbar position with partner defending at 70-80% using hitchhiker escape, hand clasping, stacking, and arm extraction. Focus on reading their specific defense and selecting the correct counter: knee squeeze for rotation, hip pressure for grip breaks, angle adjustment for stacking. Develop finishing sensitivity to apply progressive pressure safely under realistic conditions."
+        "description": "Begin from established armbar position with partner defending at 70-80% using hitchhiker escape, hand clasping, stacking, and arm extraction. Focus on reading their specific defense and selecting the correct counter: knee squeeze for rotation, peeling with the hips still for grip breaks, angle adjustment for stacking. Develop finishing sensitivity to apply progressive pressure safely under realistic conditions."
       },
       {
         "phase": "Phase 4: Full Positional Sparring",
@@ -312,7 +312,7 @@
     "flashcards": [
       {
         "question": "Armbar from Guard: why finish slowly and progressively in training?",
-        "answer": "Slow, progressive application allows your training partner adequate time to recognize the danger and tap before injury occurs. Elbow joints can be damaged in fractions of a second with explosive pressure, potentially requiring surgery and months of recovery. The elbow joint has less sensory feedback than other joints, so partners may not feel pain until structural damage is already occurring. Training is about learning and improvement, not injury, so controlled application is essential for long-term training partner relationships and safety culture.",
+        "answer": "Slow, progressive application allows your training partner adequate time to recognize the danger and tap before injury occurs. Elbow joints can be damaged in fractions of a second with explosive pressure, potentially requiring surgery and months of recovery. Your partner may not feel pain until structural damage is already occurring, so do not wait for a sign of pain. Training is about learning and improvement, not injury, so controlled application is essential for long-term training partner relationships and safety culture.",
         "safety_critical": true,
         "answer_line": "Partner needs time to tap safely",
         "distractors": {
@@ -438,7 +438,7 @@
       },
       {
         "question": "Armbar from Guard: what three things show the escape is gone?",
-        "answer": "Escape is gone once your hips are tight to their shoulder, both legs are locked down over face and chest, and their arm is fully extended thumb-up. Specifically, your tailbone is nearly touching their deltoid, one hamstring presses firmly across their face while the other leg controls their chest, and the arm lies fully extended across your hips with the thumb pointing up. At this point, even minimal hip extension creates immediate submission pressure. Indicators include their free hand reaching toward their trapped arm (rather than toward your legs) and cessation of bridging or postural recovery attempts.",
+        "answer": "Escape is gone once your hips are tight to their shoulder, both legs are locked down over face and chest, and their arm is fully extended thumb-up. Specifically, your tailbone is nearly touching their deltoid, one hamstring presses firmly across their face while the other leg controls their chest, and the arm lies fully extended across your hips with the thumb pointing up. At this point the elbow is at its end already: do not lift your hips, hold and wait for the tap. Indicators include their free hand reaching toward their trapped arm (rather than toward your legs) and cessation of bridging or postural recovery attempts.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -486,7 +486,7 @@
       },
       {
         "question": "Armbar in competition: how do you treat entry speed versus the finish?",
-        "answer": "In competition, entry speed can be maximized—the pivot, leg swing, and position establishment should be explosive. However, even in competition, finishing pressure should still be controlled and progressive over 1-2 seconds rather than explosive. This is because sudden explosive pressure can cause serious injury before the opponent or referee can stop the match, potentially resulting in disqualification and long-term consequences for your opponent. Elite competitors finish with controlled pressure, using their positional dominance rather than explosive force to secure the tap.",
+        "answer": "In competition, entry speed can be maximized—the pivot, leg swing, and position establishment should be explosive. However, even in competition, the finishing pressure stays as slow as in training: stop when the arm is straight or gives no more before that, hold and wait for the tap. This is because sudden explosive pressure can cause serious injury before the opponent or referee can stop the match, potentially resulting in disqualification and long-term consequences for your opponent. Elite competitors finish with controlled pressure, using their positional dominance rather than explosive force to secure the tap.",
         "safety_critical": true,
         "answer_line": "Fast entry, controlled finish",
         "distractors": {
@@ -557,14 +557,14 @@
       },
       {
         "action": "Hitchhiker escape by rotating thumb down and walking toward opponent's head",
-        "when_to_use": "Late stage—when armbar is nearly locked and you cannot stack or extract your arm, but opponent has not yet achieved full hip extension",
+        "when_to_use": "Late stage—when you cannot stack or extract your arm but the elbow is still bent; once the arm is straight, do not turn: tap",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Rotate your arm out of the hyperextension plane and extract it by walking your body toward opponent's head, returning to top position",
         "risk": "Medium-high risk—requires precise timing and if the attacker squeezes knees or transitions to belly-down armbar, escape becomes much harder"
       },
       {
         "action": "Grip defense with hand clasp and forward pressure",
-        "when_to_use": "Emergency defense—when arm is fully extended between opponent's legs and finishing pressure is imminent, buying time to set up a proper escape",
+        "when_to_use": "Emergency defense—when your arm is between opponent's legs but the elbow is still bent, buying time to set up a proper escape; once the arm is straight, tap",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Prevent immediate finish and create window to stack, hitchhike, or extract the arm while opponent works to break your grip",
         "risk": "High risk—this is a temporary measure only. Sustained hip pressure will eventually break any grip, and you are burning energy while the attacker conserves theirs"
@@ -572,7 +572,7 @@
     ],
     "escape_paths": [
       "Stack and pass: drive forward pressure to compress attacker's hips, walk around their guard to pass to side control as the armbar position collapses",
-      "Hitchhiker escape: rotate the trapped arm so thumb points toward the mat, then walk your body in a circle toward the attacker's head, extracting the arm from the hyperextension plane",
+      "Hitchhiker escape, while the elbow is still bent: rotate the trapped arm so thumb points toward the mat, then walk your body in a circle toward the attacker's head, extracting the arm from the hyperextension plane",
       "Posture recovery: before the armbar is established, drive hips back and chest up to restore structural posture, strip the controlling grip, and return to neutral guard top"
     ],
     "favorable_outcomes": [
@@ -604,7 +604,7 @@
       {
         "error": "Panicking and thrashing when caught in the armbar rather than defending systematically",
         "consequence": "Frantic movement burns energy rapidly, often actually helps the attacker achieve tighter position, and prevents you from executing proper escape technique. Panic responses rarely succeed against trained attackers",
-        "correction": "When caught, immediately clasp hands together to buy time. Take one breath. Assess whether you can stack (hips not locked), hitchhike (can rotate arm), or need to grip-fight while creating a plan. Systematic defense beats panicked reactions"
+        "correction": "While your arm is still bent, immediately clasp hands together. Once it is straight, tap. Assess at once whether you can stack (hips not locked), hitchhike (can rotate arm), or need to grip-fight while creating a plan. Systematic defense beats panicked reactions"
       },
       {
         "error": "Attempting to stand up without addressing the leg over your head first",
@@ -679,7 +679,7 @@
       },
       {
         "question": "Hitchhiker Escape: what are the key arm and body movements?",
-        "answer": "The hitchhiker escape exploits the fact that the armbar attacks the elbow in one specific plane of hyperextension—with the thumb pointing up. By rotating your trapped arm so the thumb points toward the mat, you move the elbow joint out of the hyperextension plane, redirecting pressure to the shoulder rather than the elbow. You then walk your body in a circular path toward the attacker's head, using their own leg as a pivot point. This is most effective when the attacker has committed to the finish but has slight looseness in their knee squeeze, allowing the rotation. It becomes ineffective once they clamp knees tightly or transition to belly-down control.",
+        "answer": "The hitchhiker escape exploits the fact that the armbar attacks the elbow in one specific plane of hyperextension—with the thumb pointing up. By rotating your trapped arm so the thumb points toward the mat, you move the elbow joint out of the hyperextension plane, redirecting pressure to the shoulder rather than the elbow. You then walk your body in a circular path toward the attacker's head, using their own leg as a pivot point. This is most effective when the attacker has committed to the finish but has slight looseness in their knee squeeze, allowing the rotation. It becomes ineffective once they clamp knees tightly or transition to belly-down control. Turn only while your elbow is still bent; once the arm is straight, tap.",
         "safety_critical": false,
         "answer_line": "Rotate thumb down, walk in",
         "distractors": {
@@ -708,7 +708,7 @@
       {
         "phase": "Phase 3: Mid and Late Stage Escapes",
         "focus": "Stack defense and hitchhiker escape from established armbar positions",
-        "description": "Start from progressively worse positions: first from angle-created stage, then from legs-positioned stage, then from full armbar with grip defense only. Practice stacking at 60-70% resistance and hitchhiker escapes at controlled speed. Develop sensitivity for which escape is available based on the tightness of the attacker's position."
+        "description": "Start from progressively worse positions: first from angle-created stage, then from legs-positioned stage, then from full armbar with grip defense only. Practice stacking at 60-70% resistance and hitchhiker escapes at controlled speed. Develop sensitivity for which escape is available based on the tightness of the attacker's position. Partner stops the moment the arm is straight; then tap."
       }
     ],
     "clips": [

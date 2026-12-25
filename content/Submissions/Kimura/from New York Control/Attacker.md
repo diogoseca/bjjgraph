@@ -45,7 +45,7 @@ description: "The New York Control Kimura is a backup when they post. It is not 
     {
       "@type": "HowToStep",
       "name": "Break defensive grip connections",
-      "text": "If the opponent clasps their hands together or grabs their own body, use combined leg pressure and hip driving to peel their defensive grip apart. Push your knee into their arm while pulling the figure-four toward your hip to separate their hands and expose the shoulder.",
+      "text": "If the opponent clasps their hands together or grabs their own body, use your legs to peel their defensive grip apart. Push your knee into their arm while the figure-four stays still, and stop the moment their hands come apart.",
       "position": 5
     },
     {
@@ -57,7 +57,7 @@ description: "The New York Control Kimura is a backup when they post. It is not 
     {
       "@type": "HowToStep",
       "name": "Complete the finish",
-      "text": "Continue driving the wrist toward the mat while maintaining your hip escape angle and active leg pressure across their back. The combination of figure-four leverage, rotational force, and positional control isolates the shoulder joint and produces the tap through controlled progressive pressure.",
+      "text": "Continue the same turn slowly while maintaining your hip escape angle and active leg pressure across their back. The combination of figure-four leverage, rotational force, and positional control isolates the shoulder joint, so little force is needed. Where the shoulder first resists firmly, stop your hands and your hips, hold and wait for the tap. When it comes, take the pressure off before you unlock the figure-four.",
       "position": 7
     }
   ],
@@ -314,9 +314,9 @@ Attacking with the Kimura from New York Control capitalizes on the rubber guard 
 2. **Control the opponent's wrist**: Use your free hand to grip the opponent's wrist on the overhook side, pulling their hand away from your body and toward your hip. This isolates the arm and begins positioning for the figure-four Kimura grip transition. (Timing: 2-4 seconds)
 3. **Convert overhook to figure-four grip**: Thread your overhook arm under the opponent's elbow while maintaining firm wrist control with your other hand. Clasp your own wrist to establish the figure-four Kimura grip, keeping elbows tight throughout the transition to prevent the opponent from extracting their arm. (Timing: 1-3 seconds)
 4. **Hip escape to create finishing angle**: Perform a sharp hip escape toward the trapped arm side, creating approximately a forty-five degree angle relative to the opponent. This lateral displacement generates the mechanical advantage needed for rotational force on the shoulder while maintaining leg control across their back. (Timing: 1-2 seconds)
-5. **Break defensive grip connections**: If the opponent clasps their hands together or grabs their own body, use combined leg pressure and hip driving to peel their defensive grip apart. Push your knee into their arm while pulling the figure-four toward your hip to separate their hands and expose the shoulder. (Timing: 3-8 seconds)
+5. **Break defensive grip connections**: If the opponent clasps their hands together or grabs their own body, use your legs to peel their defensive grip apart. Push your knee into their arm while the figure-four stays still, and stop the moment their hands come apart. (Timing: 3-8 seconds)
 6. **Apply controlled rotational pressure**: With proper angle established and defensive grips broken, rotate the opponent's wrist toward the mat in a paintbrush motion while lifting their elbow away from their body. Apply steady progressive pressure to the shoulder joint, allowing your partner time to recognize the danger and tap. (Timing: 2-5 seconds)
-7. **Complete the finish**: Continue driving the wrist toward the mat while maintaining your hip escape angle and active leg pressure across their back. The combination of figure-four leverage, rotational force, and positional control isolates the shoulder joint and produces the tap through controlled progressive pressure. (Timing: 1-3 seconds)
+7. **Complete the finish**: Continue the same turn slowly while maintaining your hip escape angle and active leg pressure across their back. The combination of figure-four leverage, rotational force, and positional control isolates the shoulder joint, so little force is needed. Where the shoulder first resists firmly, stop your hands and your hips, hold and wait for the tap. When it comes, take the pressure off before you unlock the figure-four. (Timing: 1-3 seconds to firm resistance, then hold)
 
 
 </section>
@@ -341,9 +341,9 @@ Attacking with the Kimura from New York Control capitalizes on the rubber guard 
 <p class="section-subtitle">How might your opponent defend against Kimura from New York Control?</p>
 
 - **Straightening the trapped arm to prevent figure-four grip establishment** (Effectiveness: High) - Your Response: Maintain wrist control and use your legs to curl their arm back toward their body. If the arm stays straight, transition to an armbar attempt by swinging your leg over their face while controlling the wrist. → Leads to [[Positions/Rubber Guard/New York Control]]
-- **Clasping hands together in a defensive grip to prevent rotation** (Effectiveness: Medium) - Your Response: Hip escape deeper to increase mechanical advantage, then use knee pressure against their top arm while pulling the figure-four toward your hip. Alternatively, switch to attacking the grip connection point with your legs. → Leads to [[Positions/Rubber Guard/New York Control]]
+- **Clasping hands together in a defensive grip to prevent rotation** (Effectiveness: Medium) - Your Response: Hip escape deeper to increase mechanical advantage, then use knee pressure against their top arm while the figure-four stays still, and stop the moment the hands come apart. Alternatively, switch to attacking the grip connection point with your legs. → Leads to [[Positions/Rubber Guard/New York Control]]
 - **Posturing up explosively to break New York Control structure and extract the arm** (Effectiveness: Medium) - Your Response: Tighten leg pressure across their back and pull down with both arms simultaneously. If they partially escape, immediately transition to triangle or gogoplata setup as their posture creates space for leg attacks. → Leads to [[Positions/Closed Guard]]
-- **Rolling toward the Kimura side to relieve shoulder pressure** (Effectiveness: Low) - Your Response: Follow the roll by maintaining the figure-four grip and transitioning to top position. Their roll gives you a sweep opportunity where you end up in a mounted Kimura position with the grip already established. → Leads to [[Positions/Rubber Guard/New York Control]]
+- **Rolling toward the Kimura side to relieve shoulder pressure** (Effectiveness: Low) - Your Response: Follow the roll with the figure-four grip closed but without turning the arm, and come to top position. Their roll gives you a sweep opportunity where you end up in a mounted Kimura position with the grip already established. → Leads to [[Positions/Rubber Guard/New York Control]]
 
 
 </section>

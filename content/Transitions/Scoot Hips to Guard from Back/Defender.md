@@ -4,7 +4,7 @@
 
 ---
 title: "Scoot Hips to Guard from Back Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the hip scoot escape from back control. Learn to maintain hooks, follow hip movement, and prevent guard recovery through systematic retention techniques."
+description: "The Scoot Hips to Guard from Back escape slides under your hooks. Move your hips down with them, keep hooks deep and attack the neck when their hands leave it."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Counter the hip scoot escape from back control. Learn to maintain 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scoot Hips to Guard from Back Defender",
-  "description": "Counter the hip scoot escape from back control. Learn to maintain hooks, follow hip movement, and prevent guard recovery through systematic retention techniques.",
+  "description": "The Scoot Hips to Guard from Back escape slides under your hooks. Move your hips down with them, keep hooks deep and attack the neck when their hands leave it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

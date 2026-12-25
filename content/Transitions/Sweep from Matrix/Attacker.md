@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Matrix Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Sweep from Matrix in BJJ. Technical guide to hip elevation mechanics, grip connections, sweeping force direction, and back control establishment from the bottom Matrix position."
+description: "For the Sweep from Matrix, grip the belt or hips, then feel where their weight leans. Lift and rotate that way, then set both hooks as their base goes."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Sweep from Matrix in BJJ. Technical guide to hip eleva
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Matrix Attacker",
-  "description": "Execute the Sweep from Matrix in BJJ. Technical guide to hip elevation mechanics, grip connections, sweeping force direction, and back control establishment from the bottom Matrix position.",
+  "description": "For the Sweep from Matrix, grip the belt or hips, then feel where their weight leans. Lift and rotate that way, then set both hooks as their base goes.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

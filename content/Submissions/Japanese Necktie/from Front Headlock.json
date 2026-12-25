@@ -172,7 +172,7 @@
       "Use hip extension and back arch to generate choking force, not arm strength",
       "Maintain tight connection between your chest and opponent's shoulder throughout",
       "Control opponent's head position to prevent them from turning into you",
-      "Finish with legs extended and hips driving forward for maximum pressure"
+      "Finish with legs extended and hips moving slowly forward, until both sides of the neck are closed"
     ],
     "setup_requirements": [
       "Secure front headlock control with opponent in turtle or bent-over position",
@@ -211,20 +211,20 @@
       {
         "step_number": 5,
         "action": "Extend Hips and Arch Back",
-        "description": "With grips secured and shoulder positioned, begin extending your hips forward while simultaneously arching your back and driving your shoulder into their neck. This creates a powerful scissoring action where your shoulder compresses one side while their own shoulder (held by your overhook) compresses the other side. Your choking arm functions primarily as a restraint rather than the main source of pressure. Extend your legs fully and drive your hips toward the ceiling.",
+        "description": "With grips secured and shoulder positioned, begin extending your hips forward slowly while arching your back and bringing your shoulder against their neck. This creates a powerful scissoring action where your shoulder compresses one side while their own shoulder (held by your overhook) compresses the other side. Your choking arm functions primarily as a restraint rather than the main source of pressure. Raise your hips only until both sides of the neck are closed.",
         "timing": "3-5 seconds gradual pressure increase"
       },
       {
         "step_number": 6,
         "action": "Maintain Position Through Tap",
-        "description": "Continue driving your hips forward and shoulder into their neck while keeping their arm trapped. The choke should tighten progressively as you increase hip extension. Monitor your partner closely for tap signals, as this choke can render opponents unconscious rapidly once fully locked. In training, maintain steady pressure rather than explosive force. Release immediately upon any tap signal. The finish position should have your legs fully extended, hips high, back arched, and shoulder driving into their neck.",
-        "timing": "2-4 seconds until tap in training"
+        "description": "Bring your hips forward slowly while keeping their arm trapped. Once both sides of the neck are closed, stop there, hold and add nothing. Monitor your partner closely for tap signals, as this choke can render opponents unconscious rapidly once fully locked. Keep the pressure steady, never explosive. Release immediately upon any tap signal, and at once if they go limp. In the finish position your legs are long, your hips are high and your shoulder stays in contact.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       },
       {
         "step_number": 7,
         "action": "Alternative Finish - Rolling Variation",
-        "description": "If the standard finish doesn't produce immediate pressure, you can enhance the choke by rolling over your far shoulder, inverting yourself while maintaining all grips. This rolling motion often tightens the choke dramatically by changing the angle of pressure on the neck. As you roll, keep the overhook tight and your choking arm locked. You may end up on your back or side with opponent's weight falling into the choke. This variation is particularly effective when opponent has good base.",
-        "timing": "2-3 seconds for roll execution"
+        "description": "If the standard finish does not close, you can roll over your far shoulder to your back or side. Loosen the squeeze before you roll and let them come with you: a roll with the choke closed drops their weight on their own neck. Keep the overhook and the grip connected, without pulling. Close the choke slowly only when you both lie still, then hold. This variation helps against an opponent with a good base.",
+        "timing": "A slow roll; close the choke only afterwards"
       }
     ],
     "common_counters": [
@@ -237,7 +237,7 @@
       {
         "counter": "Rolling toward you to relieve neck pressure",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll by rolling with them, maintaining the same perpendicular angle throughout the rotation. Often their roll actually tightens the choke as it loads more weight into the position. Keep your grips locked and your shoulder pressure consistent during the roll.",
+        "your_response": "Follow their roll by rolling with them, maintaining the same perpendicular angle throughout the rotation. Their roll tightens the choke by itself, with their weight on their own neck: keep your grips closed and the squeeze loose. Close it slowly again when you both lie still.",
         "targets_outcome": "game-over"
       },
       {
@@ -283,7 +283,7 @@
       {
         "error": "Applying explosive, jerking pressure instead of gradual compression",
         "consequence": "Risk of trachea damage, neck injury, or causing partner to panic and sustain injury while attempting escape",
-        "correction": "In training, apply pressure gradually over 5-7 seconds. Use smooth, controlled hip extension. Save explosive application only for competition scenarios. Your training partner should have time to recognize the choke and tap safely."
+        "correction": "Apply pressure gradually over 5-7 seconds. Use smooth, controlled hip extension. In competition too, tighten steadily and never with a jerk. Your training partner should have time to recognize the choke and tap safely."
       },
       {
         "error": "Raising your head higher than opponent's head during setup",
@@ -315,7 +315,7 @@
       {
         "phase": "Phase 4: Live Application and Competition Scenarios",
         "focus": "Full-speed execution with timing and pressure management",
-        "description": "Integrate Japanese Necktie into live rolling from all entry positions. Practice recognizing the ideal moment to attack during scrambles, turtle escapes, and failed takedowns. Develop the ability to execute at competition speed while maintaining safety awareness. Work on finishing against fully resisting opponents and troubleshooting grip failures under pressure. Include competition-specific drilling where you chain from takedown defense directly into Japanese Necktie setup."
+        "description": "Integrate Japanese Necktie into live rolling from all entry positions. Practice recognizing the ideal moment to attack during scrambles, turtle escapes, and failed takedowns. Take the position at full speed, but close the choke itself slowly every time. Work on finishing against fully resisting opponents and troubleshooting grip failures under pressure. Include competition-specific drilling where you chain from takedown defense directly into Japanese Necktie setup."
       }
     ],
     "flashcards": [
@@ -411,7 +411,7 @@
       },
       {
         "question": "They posture and lift their head during your Japanese Necktie setup: how do you adjust?",
-        "answer": "When an opponent lifts their head during Japanese Necktie setup, immediately tighten your grip around their neck and use the opportunity to sink your choking arm deeper under their chin. Their postured position actually makes the neck more accessible. Drop your weight sharply while pulling their head down with your arm, then immediately begin your rotation to perpendicular angle. If they continue lifting despite pressure, transition to a standing guillotine by releasing the arm trap momentarily but maintaining deep neck control. Their upward momentum can be redirected into a pulling motion that accelerates your submission setup rather than allowing their escape.",
+        "answer": "When an opponent lifts their head during Japanese Necktie setup, immediately tighten your grip around their neck and use the opportunity to sink your choking arm deeper under their chin. Their postured position actually makes the neck more accessible. Drop your weight while steadily pulling their head down with your arm, then immediately begin your rotation to perpendicular angle. If they continue lifting despite pressure, transition to a standing guillotine by releasing the arm trap momentarily but maintaining deep neck control. Their upward momentum can be redirected into a pulling motion that accelerates your submission setup rather than allowing their escape.",
         "safety_critical": false,
         "answer_line": "Drop weight, pull head down",
         "distractors": {
@@ -426,9 +426,9 @@
       },
       {
         "question": "What does the Japanese Necktie target, and what sensations show it's applied correctly?",
-        "answer": "The Japanese Necktie targets the carotid arteries on both sides of the neck, creating bilateral blood choke compression that restricts blood flow to the brain. When properly applied, the opponent will feel immediate pressure on both sides of their neck without significant windpipe compression. The sensation is of tightness around the neck with rapid lightheadedness and tunnel vision rather than choking or breathing difficulty. If the opponent reports pressure on the throat or difficulty breathing, the choke is misaligned and applying airway compression rather than blood choke - adjust your shoulder angle to compress the sides of the neck rather than the front. A properly applied Japanese Necktie should produce unconsciousness in 3-8 seconds.",
+        "answer": "The Japanese Necktie targets the carotid arteries on both sides of the neck, creating bilateral blood choke compression that restricts blood flow to the brain. When properly applied, the opponent will feel immediate pressure on both sides of their neck without significant windpipe compression. The sensation is of tightness at the sides of the neck rather than choking or breathing difficulty. Do not wait for dizziness or tunnel vision: they come just before somebody passes out. If the opponent reports pressure on the throat or difficulty breathing, the choke is misaligned and applying airway compression rather than blood choke - adjust your shoulder angle to compress the sides of the neck rather than the front. A closed Japanese Necktie can make somebody pass out in 3-8 seconds: hold, add nothing, and let go at the tap or when they go limp.",
         "safety_critical": true,
-        "answer_line": "Carotids: tightness, tunnel vision",
+        "answer_line": "Carotids: tight at the sides",
         "distractors": {
           "plausible": [
             "Sharp pain along the jawline",
@@ -725,7 +725,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Rolling Japanese Necktie",
-      "description": "After securing the initial position, instead of finishing with hip extension from the side, you roll over your far shoulder into an inverted position. This rolling motion often dramatically tightens the choke by changing the pressure angle on the carotid arteries. The inversion also uses gravity to load opponent's bodyweight into the choke, making it extremely effective against larger opponents with good base.",
+      "description": "After securing the initial position, instead of finishing with hip extension from the side, you roll over your far shoulder into an inverted position. Loosen the squeeze before you roll: the roll puts their weight on their own neck. Close the choke slowly only when you both lie still. It helps against larger opponents with a good base.",
       "when_to_use": "When opponent has excellent base and won't allow you to extend your hips effectively, or when the standard finish isn't generating sufficient pressure. Also effective when opponent is attempting to stand up from turtle position."
     },
     {

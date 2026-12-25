@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami Escape Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The Ashi Garami Escape is worked from on top. Sit up, keep your toes pointed out, frame on their hips or knees and stand once the leg is free."
+description: "The Ashi Garami Escape is worked from on top. Sit up, keep your foot flexed to guard the heel, frame on their hips or knees and stand once the leg is free."
 ---
 
 
@@ -130,7 +130,7 @@ description: "The Ashi Garami Escape is worked from on top. Sit up, keep your to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami Escape Attacker",
-  "description": "The Ashi Garami Escape is worked from on top. Sit up, keep your toes pointed out, frame on their hips or knees and stand once the leg is free.",
+  "description": "The Ashi Garami Escape is worked from on top. Sit up, keep your foot flexed to guard the heel, frame on their hips or knees and stand once the leg is free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

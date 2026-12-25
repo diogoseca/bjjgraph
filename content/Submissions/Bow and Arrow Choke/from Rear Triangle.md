@@ -221,7 +221,7 @@ Strategically, this submission sits at the intersection of two high-control syst
 
 - **Extending explosively without progressive pressure application**
   - Consequence: Risk of neck injury to training partner and potential jaw or TMJ damage from rapid force application before the opponent can recognize and signal a tap
-  - Correction: Apply the extension gradually over 3-5 seconds. Start with light tension and progressively increase until you feel the opponent tap or the choke is clearly engaged.
+  - Correction: Apply the extension gradually over 3-5 seconds. Start with light tension and progressively increase until both sides of the neck are closed; then hold there, add nothing and wait for the tap.
 
 
 </section>
@@ -243,7 +243,7 @@ Strategically, this submission sits at the intersection of two high-control syst
 
 - Create rotation toward the collar grip side to reduce the extension angle and prevent the attacker from achieving full bow and arrow leverage
 
-- Manage breathing and stay calm despite restricted airway - panicked explosive movements accelerate oxygen depletion and expose you to the finish
+- Breathe and stay calm while the grips are not both set yet - panicked explosive movements tire you and expose you to the finish
 
 - Recognize that the pants grip establishment is the final defensive window - once both grips are set, tap immediately rather than risk unconsciousness
 
@@ -269,7 +269,7 @@ Strategically, this submission sits at the intersection of two high-control syst
 
 - Strip the collar grip with two-on-one defense and return to rear triangle survival position with active hand fighting to prevent re-establishment
 
-- Roll toward the collar grip side during the extension phase while controlling the attacker's wrist to prevent re-gripping, working to recover closed guard
+- Roll toward the collar grip side before the extension begins, while controlling the attacker's wrist to prevent re-gripping, working to recover closed guard
 
 - Extract the trapped arm from the triangle structure to eliminate both the positional control and the collar choke threat simultaneously
 

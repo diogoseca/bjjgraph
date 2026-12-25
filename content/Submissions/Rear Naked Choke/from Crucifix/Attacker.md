@@ -51,7 +51,7 @@ description: "The Rear Naked Choke from Crucifix asks you to check the leg trian
     {
       "@type": "HowToStep",
       "name": "Apply Controlled Squeeze and Finish",
-      "text": "Squeeze by retracting your shoulders and expanding your chest rather than flexing your bicep. Keep your head tight against the opponent's temple to prevent turning escape. In training, apply pressure progressively over 3-5 seconds. A properly positioned RNC from crucifix produces unconsciousness within 4-6 seconds at full compression, so controlled application is essential.",
+      "text": "Squeeze by retracting your shoulders and expanding your chest rather than flexing your bicep. Keep your head tight against the opponent's temple to prevent turning escape. Apply pressure progressively over 3-5 seconds. A properly positioned RNC from crucifix produces unconsciousness within 4-6 seconds at full compression, so controlled application is essential. Once the crook of your elbow closes both sides of the neck, keep your chest where it is and add nothing. Both their arms are caught, so the tap may only be a word or a foot: let go at once at any of them, and also if they go limp or quiet.",
       "position": 6
     }
   ],
@@ -111,7 +111,7 @@ description: "The Rear Naked Choke from Crucifix asks you to check the leg trian
       "name": "What are the indicators that the choke is properly positioned and will produce a finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's face rapidly changing color, involuntary body tension followed by progressive relaxation, the opponent's movements becoming slower and less coordinated, and the feeling of arterial pulse against your forearm diminishing. In training, a properly locked choke typically produces a tap within 2-3 seconds. If you are squeezing hard but the opponent shows no distress after 5 seconds, your forearm placement is likely off-center and needs adjustment."
+        "text": "Key indicators are the crook of your elbow under the chin, forearm and biceps snug on the two sides of the neck, no pressure on the windpipe, and a face that begins to change color. In training, a properly locked choke typically produces a tap within 2-3 seconds. If their body relaxes or their movements fade before a tap, let go at once: they are passing out. If no tap comes within 5 seconds, do not squeeze harder: let go, check that they respond, and correct a forearm that sits off-center."
       }
     }
   ]
@@ -290,7 +290,7 @@ Executing the Rear Naked Choke from Crucifix capitalizes on the most advantageou
 3. **Release Far Arm and Thread Choking Arm**: This is the critical transition moment. Release control of the far arm and immediately drive your choking-side forearm toward the opponent's neck, threading it palm-down along their jawline. Speed matters here—the defender has a brief 1-2 second window to bring their freed hand to their neck for defense before you can lock the grip. (Timing: 1-2 seconds maximum)
 4. **Slide Forearm Under the Chin**: Guide your forearm under the chin by using the blade of your wrist against the jawline as a wedge. Keep your elbow tight against the opponent's chest to eliminate space. The crook of your elbow should align with the center of the throat so the radius compresses one carotid and the bicep compresses the other. (Timing: 1-2 seconds)
 5. **Lock the Figure-Four Behind the Head**: Bring your non-choking hand to grip your own bicep on the choking arm, forming the classic figure-four configuration. Place the non-choking hand behind the opponent's skull, not behind the neck. Press the head forward with your palm to drive the neck into the choking forearm and eliminate any remaining chin tuck defense. (Timing: 1-2 seconds)
-6. **Apply Controlled Squeeze and Finish**: Squeeze by retracting your shoulders and expanding your chest rather than flexing your bicep. Keep your head tight against the opponent's temple to prevent turning escape. In training, apply pressure progressively over 3-5 seconds. A properly positioned RNC from crucifix produces unconsciousness within 4-6 seconds at full compression, so controlled application is essential. (Timing: 3-5 seconds progressive application in training)
+6. **Apply Controlled Squeeze and Finish**: Squeeze by retracting your shoulders and expanding your chest rather than flexing your bicep. Keep your head tight against the opponent's temple to prevent turning escape. Apply pressure progressively over 3-5 seconds. A properly positioned RNC from crucifix produces unconsciousness within 4-6 seconds at full compression, so controlled application is essential. Once the crook of your elbow closes both sides of the neck, keep your chest where it is and add nothing. Both their arms are caught, so the tap may only be a word or a foot: let go at once at any of them, and also if they go limp or quiet. (Timing: 3-5 seconds progressive application)
 
 
 </section>
@@ -315,7 +315,7 @@ Executing the Rear Naked Choke from Crucifix capitalizes on the most advantageou
 <p class="section-subtitle">How might your opponent defend against Rear Naked Choke from Crucifix?</p>
 
 - **Freed hand immediately goes to neck defense upon far arm release** (Effectiveness: High) - Your Response: Anticipate this by threading the choking arm as rapidly as possible during the transition window. If the hand reaches the neck, use your non-choking hand to strip the grip by peeling fingers from your wrist starting from the pinky side before they establish a two-on-one defense. → Leads to [[Positions/Crucifix]]
-- **Explosive bridge and turn toward attacker during transition** (Effectiveness: Medium) - Your Response: Maintain heavy hip pressure and keep your head against theirs to prevent rotation. If they begin to turn, accelerate the choke entry rather than resettling—the turning motion often further exposes the neck as their chin lifts. → Leads to [[Positions/Crucifix]]
+- **Explosive bridge and turn toward attacker during transition** (Effectiveness: Medium) - Your Response: Maintain heavy hip pressure and keep your head against theirs to prevent rotation. If they begin to turn, slide the choking arm in rather than resettling—the turning motion often further exposes the neck as their chin lifts. Squeeze only once they have stopped turning. → Leads to [[Positions/Crucifix]]
 - **Opponent extracts trapped arm from leg triangle during choke transition** (Effectiveness: High) - Your Response: If the arm is partially out, immediately convert to standard back control hooks and continue the RNC from conventional back position. Do not attempt to re-establish crucifix once the choke sequence has begun—transition is more efficient than recovery. → Leads to [[Positions/Closed Guard]]
 - **Aggressive chin tuck and shoulder raise to block forearm entry** (Effectiveness: Medium) - Your Response: Use the non-choking hand to pry the chin up from the opposite side. Alternatively, apply the choke over the chin—with both arms trapped, jaw pressure alone can force a tap or create space under the chin as the opponent lifts to relieve pressure. → Leads to [[Positions/Crucifix]]
 
@@ -350,13 +350,13 @@ Executing the Rear Naked Choke from Crucifix capitalizes on the most advantageou
 
 ### 5. Squeezing with bicep flexion instead of shoulder retraction
 
-- **Consequence**: Rapid forearm fatigue without sufficient arterial compression—the choke feels tight but does not produce unconsciousness efficiently
+- **Consequence**: Rapid forearm fatigue without sufficient arterial compression—the choke feels tight but does not close the arteries
 - **Correction**: Drive the squeeze by pulling your elbows together and expanding your chest. Think of squeezing shoulder blades together rather than curling your arm.
 
-### 6. Rushing choke application in training without progressive pressure
+### 6. Rushing choke application without progressive pressure
 
 - **Consequence**: Risk of injury through sudden blood flow interruption or tracheal damage from imprecise forearm placement under speed
-- **Correction**: Apply the choke slowly and progressively in training, giving your partner time to tap. Competition speed should never be used in drilling or positional sparring.
+- **Correction**: Apply the choke slowly and progressively, in training and in competition, giving the other person time to tap.
 
 
 
@@ -372,7 +372,7 @@ Executing the Rear Naked Choke from Crucifix capitalizes on the most advantageou
 Practice establishing crucifix and transitioning from dual arm control to single arm release with a cooperative partner. Focus on minimizing the window between releasing the far arm and threading the choking arm. No finishing—repetitions of the entry transition only until the movement becomes fluid and automatic.
 
 **Phase 2: Choking Mechanics** - Forearm placement and figure-four lock precision
-From pre-set crucifix position, practice threading the choking arm and locking the figure-four with correct placement behind the head. Partner provides feedback on pressure location and whether compression is on the carotid arteries or trachea. Apply only light squeeze to verify correct targeting without risk.
+From pre-set crucifix position, practice threading the choking arm and locking the figure-four with correct placement behind the head. Partner provides feedback on pressure location and whether compression is on the carotid arteries or trachea. Close only until both sides of the neck are touched; that is enough to check the place.
 
 **Phase 3: Resistance Drilling** - Timing against graduated defensive reactions
 Partner defends with specific counters at increasing intensity: chin tuck defense at 50%, freed hand to neck at 75%, explosive bridging at 90%. Attacker practices timing the transition and adjusting to each defensive response while maintaining crucifix leg triangle integrity throughout.

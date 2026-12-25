@@ -96,7 +96,7 @@ Reaching this finish depends entirely on first establishing twister side control
 
 Execution from twister side control follows a precise sequence: consolidate the leg entanglement to anchor the hips, drive the near shoulder flat, thread the far arm under the head, secure a clasping grip connecting to the far wrist, and then create opposing rotational forces between the fixed lower body and the cranked upper torso. The submission finishes when the separation between the anchored hips and the rotated head and shoulders generates sufficient pressure on the spinal column. This mechanic makes the twister one of the most biomechanically powerful submissions in grappling, targeting structures that have very low tolerance for rotational force.
 
-The twister carries extreme injury risk to the spine and neck, demanding exceptionally slow and controlled application in training. Practitioners must develop acute sensitivity to their partner's tap signals, as the submission can cause permanent damage if applied recklessly. In competition, the twister from twister side control remains a feared finisher among 10th Planet practitioners, though its setup requirements and the specialized positional knowledge needed to reach twister side control limit its frequency compared to more common submissions.
+The twister carries extreme injury risk to the spine and neck, demanding exceptionally slow and controlled application. Practitioners must develop acute sensitivity to their partner's tap signals, as the submission can cause permanent damage if applied recklessly. In competition, the twister from twister side control remains a feared finisher among 10th Planet practitioners, though its setup requirements and the specialized positional knowledge needed to reach twister side control limit its frequency compared to more common submissions.
 
 **Starting Position**: [[Positions/Twister Control/Twister Side Control]] · **From**: [[Positions/Twister Control/Twister Side Control]] (Top)
 
@@ -164,7 +164,7 @@ The twister carries extreme injury risk to the spine and neck, demanding excepti
 
 - Control the far arm to prevent the opponent from framing against the head rotation or blocking the grip connection
 
-- Use hip positioning to amplify torque on the thoracic spine by creating maximum distance between anchored hips and rotated shoulders
+- Use hip positioning so that the turn reaches the thoracic spine and not the neck, by creating distance between anchored hips and rotated shoulders
 
 - Maintain base with the outside leg posted wide to prevent bridge-and-roll reversals during the finishing sequence
 
@@ -186,7 +186,7 @@ The twister carries extreme injury risk to the spine and neck, demanding excepti
 
 - **Apply progressive spinal rotation**: Begin rotating the opponent's head and shoulders toward their hips by pulling with your clasped grip...
 
-- **Complete finish and monitor for tap**: Maintain steady rotational pressure until the opponent taps verbally, physically, or shows any sign ...
+- **Complete finish and monitor for tap**: As soon as their trunk resists, hold there and wait for a verbal or physical tap. If none comes, or ...
 
 
 ### Common Mistakes
@@ -198,7 +198,7 @@ The twister carries extreme injury risk to the spine and neck, demanding excepti
 
 - **Applying explosive or jerking force to the spinal rotation instead of progressive pressure**
   - Consequence: Extreme risk of permanent cervical spine injury to training partner, and in competition may result in disqualification for dangerous technique application
-  - Correction: Always apply rotation over 5-7 seconds minimum. The structural mechanics provide sufficient force—explosive application adds injury risk without improving effectiveness.
+  - Correction: Always apply rotation over 5-7 seconds minimum, and stop where the trunk first resists. The structural mechanics provide sufficient force—explosive application adds injury risk without improving effectiveness.
 
 - **Neglecting the leg entanglement while focused on upper body grip work**
   - Consequence: Opponent extracts hips and the submission loses its primary anchor point, resulting in complete loss of the twister position
@@ -216,7 +216,7 @@ The twister carries extreme injury risk to the spine and neck, demanding excepti
 ### Key Principles
 
 
-- Protect spinal alignment as the highest and most urgent priority the moment you feel rotational torque beginning
+- Protect spinal alignment as the highest and most urgent priority before any turn begins; once you feel it begin, tap
 
 - Block the arm thread under the head by tucking the chin and framing with both hands against the threading forearm
 
@@ -234,7 +234,7 @@ The twister carries extreme injury risk to the spine and neck, demanding excepti
 
 - Opponent's arm begins reaching under your head from the far side while maintaining lateral pressure on your shoulder
 
-- Increasing rotational torque felt in the thoracic and cervical spine as the opponent drives your shoulder flat while your hips remain fixed
+- Increasing rotational torque felt in the thoracic and cervical spine as the opponent drives your shoulder flat while your hips remain fixed: this is a late sign, and with your head held it means tap
 
 - Opponent controlling or hunting for your far wrist while their legs maintain active entanglement on your near leg
 

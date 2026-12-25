@@ -99,7 +99,7 @@ description: "The Americana is a figure-four shoulder lock, also called the keyl
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Americana",
-  "description": "The Americana is a figure-four shoulder lock — also called the keylock or ude garami — that pins the opponent's bent arm at 90 degrees and externally rotates the shoulder past its range, most often finished from mount or side control.",
+  "description": "The Americana is a figure-four shoulder lock — also called the keylock or ude garami — that pins the opponent's bent arm at 90 degrees and externally rotates the shoulder to the end of its range, most often finished from mount or side control.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -112,7 +112,7 @@ description: "The Americana is a figure-four shoulder lock, also called the keyl
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "What is the Americana?", "acceptedAnswer": { "@type": "Answer", "text": "The Americana is a figure-four shoulder lock \u2014 also called the keylock or ude garami \u2014 that pins the opponent\u0027s bent arm at 90 degrees and externally rotates the shoulder past its range, most often finished from mount or side control." } },
+    { "@type": "Question", "name": "What is the Americana?", "acceptedAnswer": { "@type": "Answer", "text": "The Americana is a figure-four shoulder lock \u2014 also called the keylock or ude garami \u2014 that pins the opponent\u0027s bent arm at 90 degrees and externally rotates the shoulder to the end of its range, most often finished from mount or side control." } },
     { "@type": "Question", "name": "What positions can you finish the Americana from?", "acceptedAnswer": { "@type": "Answer", "text": "You can finish the Americana from High Mount, Kimura Trap, Kuzure Kesa Gatame, Modified Mount, North-South, Ushiro Kesa Gatame, S Mount, Shoulder of Justice, Kesa Gatame, Side Control, Triangle Control, Mount, 3-4 Mount, Technical Mount." } },
     { "@type": "Question", "name": "Is the Americana dangerous?", "acceptedAnswer": { "@type": "Answer", "text": "Americana targets the Shoulder joint (specifically glenohumeral joint and rotator cuff). Primary risk: Rotator cuff tear (supraspinatus, infraspinatus, teres minor). Tap early and release immediately on the tap." } }
   ]
@@ -124,7 +124,7 @@ description: "The Americana is a figure-four shoulder lock, also called the keyl
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Americana is a figure-four shoulder lock — also called the keylock or ude garami — that pins the opponent's bent arm at 90 degrees and externally rotates the shoulder past its range, most often finished from mount or side control.**
+**The Americana is a figure-four shoulder lock — also called the keylock or ude garami — that pins the opponent's bent arm at 90 degrees and externally rotates the shoulder to the end of its range, most often finished from mount or side control.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -138,7 +138,7 @@ description: "The Americana is a figure-four shoulder lock, also called the keyl
 </aside>
 <section id="overview" class="content-section">
 
-The Americana, also known as the keylock or ude garami, is a fundamental shoulder lock that attacks the glenohumeral joint through external rotation and hyperextension. This submission is one of the first joint locks taught to beginners due to its mechanical simplicity and high-percentage nature from dominant positions like mount and side control. The Americana works by isolating the opponent's arm at a 90-degree angle and applying rotational pressure that forces the shoulder joint beyond its natural range of motion. The technique's effectiveness stems from leverage advantage rather than strength, making it accessible to practitioners of all sizes when executed with proper mechanics.
+The Americana, also known as the keylock or ude garami, is a fundamental shoulder lock that attacks the glenohumeral joint through external rotation and hyperextension. This submission is one of the first joint locks taught to beginners due to its mechanical simplicity and high-percentage nature from dominant positions like mount and side control. The Americana works by isolating the opponent's arm at a 90-degree angle and applying rotational pressure that turns the shoulder joint to the end of its range of motion. The technique's effectiveness stems from leverage advantage rather than strength, making it accessible to practitioners of all sizes when executed with proper mechanics.
 
 Historically, the Americana has been a staple of Brazilian Jiu-Jitsu competition and self-defense applications, particularly effective in gi and no-gi contexts. The submission creates a powerful control position before the finish, allowing the attacker to maintain dominant position even if the submission attempt fails. This dual-purpose nature makes it invaluable for positional advancement and securing finishes. The Americana also serves as an excellent entry point for understanding shoulder mechanics, which translates to more advanced submissions like the Kimura and omoplata.
 

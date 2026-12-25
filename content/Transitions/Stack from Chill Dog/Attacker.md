@@ -4,7 +4,7 @@
 
 ---
 title: "Stack from Chill Dog Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Stack from Chill Dog (attacker): Keep the free hand available for framing while preventing the isolated elbow from being pulled further away from your torso. The opponent changing the hand around your head signals the move beyond New York, not a turtle escape."
+description: "In Stack from Chill Dog, keep your trapped elbow near your torso. Frame early from a steady base, make slack at their hip and thigh, then draw the arm out."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Stack from Chill Dog (attacker): Keep the free hand available for 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack from Chill Dog Attacker",
-  "description": "Stack from Chill Dog (attacker): Keep the free hand available for framing while preventing the isolated elbow from being pulled further away from your torso. The opponent changing the hand around your head signals the move beyond New York, not a turtle escape.",
+  "description": "In Stack from Chill Dog, keep your trapped elbow near your torso. Frame early from a steady base, make slack at their hip and thigh, then draw the arm out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

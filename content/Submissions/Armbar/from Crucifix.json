@@ -208,13 +208,13 @@
       {
         "step_number": 5,
         "action": "Secure the Arm Position",
-        "description": "Pull the opponent's attacking arm across your hips, positioning their elbow pointing upward and their thumb pointing toward the ceiling. Both of your hands should control their wrist and forearm area. Your hips should be tight to their shoulder, creating the lever. Ensure their arm is straight but not yet hyperextended - you want control before finishing pressure.",
+        "description": "Pull the opponent's attacking arm across your hips, positioning their elbow pointing upward and their thumb pointing toward the ceiling. Both of your hands should control their wrist and forearm area. Your hips should be tight to their shoulder, creating the lever. Keep their arm nearly straight, not yet at its end - you want control before finishing pressure.",
         "timing": "Establish position over 1-2 seconds"
       },
       {
         "step_number": 6,
         "action": "Apply Finishing Pressure",
-        "description": "Squeeze your knees together to secure your leg position, then slowly lift your hips while pulling the wrist down toward your chest. The pressure should be applied by extending your hips upward, not by pulling with your arms. The opponent's elbow should bend the wrong way as your hips create a fulcrum against their humerus bone. Apply pressure slowly and progressively, giving your partner time to tap.",
+        "description": "Squeeze your knees together to secure your leg position, then slowly lift your hips while pulling the wrist down toward your chest. The pressure should be applied by extending your hips upward, not by pulling with your arms. Your hips are the fulcrum, so a small lift is enough. Apply pressure slowly; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap.",
         "timing": "3-5 seconds of progressive pressure application"
       }
     ],
@@ -228,7 +228,7 @@
       {
         "counter": "Trying to turn into you or roll to escape the crucifix",
         "effectiveness": "Low",
-        "your_response": "Use your chest pressure and leg control to prevent rotation. Your top leg across their face and bottom leg hooking their armpit should make turning impossible. If they attempt to roll, follow their movement while maintaining the arm isolation and finish the armbar as they complete the roll.",
+        "your_response": "Use your chest pressure and leg control to prevent rotation. Your top leg across their face and bottom leg hooking their armpit should make turning impossible. If they attempt to roll, follow their movement with the arm isolated but not extended, and finish slowly once you both lie still.",
         "targets_outcome": "Crucifix/Top"
       },
       {
@@ -279,7 +279,7 @@
       {
         "error": "Not isolating the arm completely before applying pressure",
         "consequence": "The opponent can defend by keeping their elbow bent and arm close to their body, or can pull their arm free",
-        "correction": "Ensure the opponent's arm is fully extended and isolated before beginning hip extension. Their elbow should already be straight (but not hyperextended) when you start the finishing motion"
+        "correction": "Isolate the arm and lay it tight across your hips before beginning hip extension. If the elbow is already straight by then, do not lift: hold and wait for the tap"
       },
       {
         "error": "Allowing the opponent to grip their own gi or make a defensive fist",
@@ -417,13 +417,13 @@
       },
       {
         "question": "Competition: crucifix armbar locked, arm extended, no tap — how do you finish safely?",
-        "answer": "In competition, apply progressive pressure steadily while watching for signs of injury or referee intervention. The finish should still be controlled - approximately 1-2 seconds of progressive pressure rather than the 3-5 seconds used in training. Watch for the referee stepping in to stop the match. If you feel or hear a pop, IMMEDIATELY release even in competition, as continuing risks catastrophic permanent injury. The submission should be tight enough that if properly applied, the tap or referee stoppage should occur quickly. Never spike or jerk even in competition - the goal is to win by submission, not to injure your opponent. Your reputation as a safe training partner extends to competition behavior.",
+        "answer": "In competition, the arm is straight, so add nothing: hold it there under steady pressure while watching for signs of injury or referee intervention. The way there is as slow as in training. Watch for the referee stepping in to stop the match. If you feel or hear a pop, IMMEDIATELY release even in competition, as continuing risks catastrophic permanent injury. The submission should be tight enough that if properly applied, the tap or referee stoppage should occur quickly. Never spike or jerk even in competition - the goal is to win by submission, not to injure your opponent. Your reputation as a safe training partner extends to competition behavior.",
         "safety_critical": true,
-        "answer_line": "Steady pressure, release on pop",
+        "answer_line": "Hold it straight, watch the referee",
         "distractors": {
           "plausible": [
             "Stretch it out over five seconds",
-            "Let go and switch to a choke"
+            "Add a little until the tap comes"
           ],
           "trap": [
             "Snap it fast to force the tap"
@@ -432,7 +432,7 @@
       },
       {
         "question": "What is the point of no escape in the crucifix armbar, and how do you recognize it?",
-        "answer": "The point of no escape occurs when three conditions are met simultaneously: (1) the opponent's elbow is completely isolated past your hip line with their thumb pointing upward, (2) your knees are squeezed together preventing any arm extraction or rotation, and (3) your hips are tight against their shoulder creating the fulcrum with no gap. At this point, any hip extension will create hyperextension pressure on the elbow. You recognize this point when you can feel their tricep bone resting directly against your hip, their wrist is secured below your sternum, and their attempting to pull free creates no movement in the arm position. Once reached, finish slowly and give them time to tap.",
+        "answer": "The point of no escape occurs when three conditions are met simultaneously: (1) the opponent's elbow is completely isolated past your hip line with their thumb pointing upward, (2) your knees are squeezed together preventing any arm extraction or rotation, and (3) your hips are tight against their shoulder creating the fulcrum with no gap. At this point, any hip extension will create hyperextension pressure on the elbow. You recognize this point when you can feel their tricep bone resting directly against your hip, their wrist is secured below your sternum, and their attempting to pull free creates no movement in the arm position. Once reached, lift only until the arm is straight or gives no more, hold there and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Elbow past hip, knees squeezed",
         "distractors": {
@@ -548,12 +548,12 @@
       },
       {
         "question": "They clasp their hands as you isolate the arm from crucifix — how do you beat that grip?",
-        "answer": "Use a grip break by wedging your forearm between their clasped hands, applying a peeling motion to separate the fingers. Alternatively, use a two-on-one wrist pull to overcome the grip strength. If the grip is too strong to break directly, transition back to threatening the choke—the opponent must release the clasp to defend the neck, which recreates the armbar opportunity. The most effective approach is cycling between threats rather than fighting the grip directly.",
+        "answer": "Use a grip break by wedging your forearm between their clasped hands, applying a peeling motion to separate the fingers. Alternatively, use a slow two-on-one wrist pull. Stop the moment the grip opens. If the grip is too strong to break directly, transition back to threatening the choke—the opponent must release the clasp to defend the neck, which recreates the armbar opportunity. The most effective approach is cycling between threats rather than fighting the grip directly.",
         "answer_line": "Cycle back to the choke threat",
         "distractors": {
           "plausible": [
-            "Wedge forearm, peel the grip",
-            "Two-on-one pull on the wrist"
+            "Lift the hips against the grip",
+            "Let the arm go and start again"
           ],
           "trap": [
             "Yank the arm straight through"
@@ -702,12 +702,12 @@
       },
       {
         "question": "They defend your armbar extension with a tight Gable grip — what are your options?",
-        "answer": "Three primary options: First, wedge your forearm between their wrists and lever the grip apart using your body weight rather than hand strength. Second, attack individual fingers with a two-on-one peel, stripping their weakest grip point. Third, maintain your position with gradual hip pressure and wait — the sustained isometric effort of holding a Gable grip under armbar pressure fatigues grip muscles rapidly, typically within 15-30 seconds at competition intensity. A fourth option is to keep the armbar threat active while switching to a wrist lock on the gripping hand, creating a secondary submission threat that forces them to release.",
+        "answer": "Three primary options: First, wedge your forearm between their wrists and lever the grip apart slowly, with your hips still, so that the arm does not shoot straight. Second, attack individual fingers with a two-on-one peel, stripping their weakest grip point. Third, keep the position with your hips still and wait — holding a Gable grip tires the grip muscles rapidly, typically within 15-30 seconds at competition intensity. When it opens, stop: the arm must not shoot straight. A fourth option is to keep the armbar threat active while switching to a wrist lock on the gripping hand, creating a secondary submission threat that forces them to release.",
         "answer_line": "Wedge forearm and pry apart",
         "distractors": {
           "plausible": [
-            "Wait for their grip to fatigue",
-            "Peel one finger at a time"
+            "Let the wrist go and grip again",
+            "Open your legs to sit up higher"
           ],
           "trap": [
             "Grip and pull with raw strength"
@@ -730,7 +730,7 @@
       },
       {
         "question": "Your opponent begins stacking into you during the armbar attempt — how do you adjust?",
-        "answer": "When the opponent stacks forward, angle your hips away from the stacking direction to maintain extension leverage. If the stack progresses significantly, transition to a belly-down armbar by rolling to your stomach while maintaining firm wrist control. The belly-down position makes stacking physically impossible because you drive their arm toward the mat rather than away from it. Throughout the transition, keep knees squeezed tight and wrist pulled to your chest — losing either of these during the scramble will release the arm. If you cannot maintain the armbar through either variation, accept the positional reset to mounted crucifix rather than losing position entirely.",
+        "answer": "When the opponent stacks forward, angle your hips away from the stacking direction to maintain extension leverage. If the stack progresses significantly, transition to a belly-down armbar by rolling to your stomach while maintaining firm wrist control. The belly-down position makes stacking physically impossible because you drive their arm toward the mat rather than away from it. Throughout the transition, let the arm bend, but keep your knees closed and the wrist held — losing either of these during the scramble will release the arm. If you cannot maintain the armbar through either variation, accept the positional reset to mounted crucifix rather than losing position entirely.",
         "answer_line": "Angle hips away, go belly-down",
         "distractors": {
           "plausible": [
@@ -843,14 +843,14 @@
       },
       {
         "action": "Rotate your attacked arm's thumb downward toward the mat (hitchhiker escape) while simultaneously turning your body toward the arm being attacked to relieve elbow pressure",
-        "when_to_use": "When the armbar is nearly locked and your arm is being extended past the point where grip defense is viable - this is your last-resort escape before the submission is complete",
+        "when_to_use": "When your grip is lost but the elbow is still bent: one try. Once the arm is straight, do not turn: tap",
         "targets_outcome": "Crucifix/Top",
         "if_successful": "Converts the elbow attack into a shoulder rotation that relieves hyperextension pressure, potentially creating enough space to retract the arm or force your opponent to readjust their grip",
         "risk": "The hitchhiker rotation transfers stress to the shoulder joint, which can result in shoulder injury if your opponent continues applying force. Once the arm is straight or your shoulder is under pressure, tap"
       },
       {
         "action": "Bridge explosively while turning your body toward the trapped arm side, using the momentum to disrupt your opponent's hip positioning and create space for arm extraction",
-        "when_to_use": "When your opponent has committed to the armbar but has not yet fully secured the finishing position - particularly effective when their weight is shifted toward the armbar side, making them vulnerable to being rolled",
+        "when_to_use": "When your opponent has committed to the armbar but your elbow is still bent - particularly effective when their weight is shifted toward the armbar side; once the arm is straight, do not bridge: tap",
         "targets_outcome": "Back Control/Bottom",
         "if_successful": "Disrupts the armbar positioning and may reverse the crucifix entirely, returning to a scramble or back control situation where defensive options improve significantly",
         "risk": "Failed bridges waste significant energy and can result in your opponent tightening their leg control. If your opponent anticipates the bridge, they may use your momentum to accelerate the armbar finish"
@@ -858,7 +858,7 @@
     ],
     "escape_paths": [
       "Extract the trapped arm during the leg repositioning window by hip escaping toward the trapped arm side, then immediately establish defensive hand fighting to prevent the armbar from being re-established, working to turn into your opponent for guard recovery",
-      "Use the hitchhiker escape by rotating the attacked arm's thumb downward and turning your body toward the arm, relieving elbow pressure and creating space to pull the arm free, then immediately turtle and work to re-establish guard position",
+      "While the elbow is still bent, use the hitchhiker escape by rotating the attacked arm's thumb downward and turning your body toward the arm, relieving elbow pressure and creating space to pull the arm free, then immediately turtle and work to re-establish guard position",
       "Time an explosive bridge during the transition from crucifix to armbar positioning, disrupting your opponent's hip placement and leg threading, using the momentum to extract one or both arms and revert to back control or scramble to turtle"
     ],
     "favorable_outcomes": [
@@ -946,7 +946,7 @@
       },
       {
         "question": "Your crucifix armbar defensive grip is failing as the arm extends — what is the correct sequence?",
-        "answer": "When the defensive grip fails and the arm begins extending: (1) Immediately initiate the hitchhiker rotation by turning your thumb toward the mat and rotating your body toward the attacked arm to relieve elbow pressure, (2) Simultaneously attempt an explosive bridge toward the side of the trapped arm to disrupt your opponent's hip positioning, (3) If the arm is straight, or these combined actions do not relieve the elbow pressure at once, TAP IMMEDIATELY - do not wait for pain or popping sounds. Your elbow can sustain permanent damage in less than a second once past the extension threshold. Ego has no place in this decision - a tap preserves your training longevity.",
+        "answer": "When the defensive grip fails and the arm begins extending: (1) While the elbow is still bent, immediately initiate the hitchhiker rotation by turning your thumb toward the mat and rotating your body toward the attacked arm to relieve elbow pressure, (2) Bridge with it, without a jerk, toward the side of the trapped arm to disrupt your opponent's hip positioning, (3) If the arm is straight, or these combined actions do not relieve the elbow pressure at once, TAP IMMEDIATELY - do not wait for pain or popping sounds. Your elbow can sustain permanent damage in less than a second once past the extension threshold. Ego has no place in this decision - a tap preserves your training longevity.",
         "safety_critical": true,
         "answer_line": "Hitchhiker, bridge, then tap",
         "distractors": {
@@ -1032,7 +1032,7 @@
       },
       {
         "question": "The attacker has your wrist and is straightening the arm from crucifix — what is your priority?",
-        "answer": "Your immediate priority is preventing full arm extension by bending the elbow against the attacker's grip. Use your shoulder and bicep to curl the arm in while simultaneously grip fighting on the wrist to strip or rotate the attacker's hold. Combine this with hip movement to change the angle. If you cannot prevent extension, clasp your own hands together for additional resistance. If the arm becomes fully extended with the attacker's legs clamped, the position is nearly finished—prioritize disrupting the position through bridging before the hip drive completes the hyperextension.",
+        "answer": "Your immediate priority is preventing full arm extension by bending the elbow against the attacker's grip. Use your shoulder and bicep to curl the arm in while simultaneously grip fighting on the wrist to strip or rotate the attacker's hold. Combine this with hip movement to change the angle. If you cannot prevent extension, clasp your own hands together for additional resistance. If the arm is pulled straight and the attacker's legs are clamped, do not bridge: tap.",
         "answer_line": "Bend elbow, grip fight the wrist",
         "distractors": {
           "plausible": [
@@ -1129,7 +1129,7 @@
       {
         "phase": "Phase 3: Last-Resort Defenses",
         "focus": "Hitchhiker escape and emergency bridge under pressure",
-        "description": "Starting from a position where the armbar is nearly locked, practice the hitchhiker thumb rotation with simultaneous body turn. Partner applies controlled pressure (50-75%) while you execute the escape. Emphasize recognizing when to tap versus when the escape is viable. Practice the explosive bridge timing as a secondary option. Safety emphasis: partner must release immediately on tap, and both partners discuss comfort levels before each round."
+        "description": "Starting from a position where the armbar is nearly locked, practice the hitchhiker thumb rotation with simultaneous body turn. Turn while the elbow is still bent. Partner straightens the arm slowly and stops the moment it is straight. Emphasize recognizing when to tap versus when the escape is viable. Practice the explosive bridge timing as a secondary option. Safety emphasis: partner must release immediately on tap, and both partners discuss comfort levels before each round."
       },
       {
         "phase": "Phase 4: Full Defensive Flow Under Resistance",
@@ -1169,13 +1169,13 @@
   "variations_and_setups": [
     {
       "variation_name": "Armbar from Mounted Crucifix",
-      "description": "When you have the crucifix from mount position (sitting on their chest with their arms trapped), the armbar mechanics are similar but your weight distribution is different. You can use your mount position to maintain pressure while isolating the arm, then fall back into the traditional armbar finish.",
+      "description": "When you have the crucifix from mount position (sitting on their chest with their arms trapped), the armbar mechanics are similar but your weight distribution is different. You can use your mount position to maintain pressure while isolating the arm, then sit back slowly into the traditional armbar finish.",
       "when_to_use": "When you achieve crucifix control from top mount or when transitioning from mount attacks. This variation provides excellent control and multiple submission options."
     },
     {
       "variation_name": "Rolling Armbar from Crucifix",
-      "description": "If the opponent attempts to defend by turning away from you or if you need to transition, you can maintain arm control and perform a rolling motion to complete the armbar from a different angle. This uses the momentum of the roll to help extend the arm and finish the submission.",
-      "when_to_use": "When the opponent is attempting to escape the crucifix by rolling, or when you want to use momentum to assist with the finish. Particularly effective in no-gi where grip control is more challenging."
+      "description": "If the opponent attempts to defend by turning away from you or if you need to transition, you can maintain arm control and perform a rolling motion to complete the armbar from a different angle. Hold the arm without extending it while you roll, and finish slowly once you both lie still.",
+      "when_to_use": "When the opponent is attempting to escape the crucifix by rolling, or when the first angle does not work. Particularly effective in no-gi where grip control is more challenging."
     },
     {
       "variation_name": "Near-Side Armbar from Crucifix",
@@ -1184,7 +1184,7 @@
     },
     {
       "variation_name": "Crucifix Armbar from Turtle Attack",
-      "description": "When attacking the turtle position, establish crucifix control by trapping one arm with your legs while pulling the far arm away from their body. From here, you can immediately transition to the armbar without fully establishing back control first, using the momentum of the turtle break to extend the arm.",
+      "description": "When attacking the turtle position, establish crucifix control by trapping one arm with your legs while pulling the far arm away from their body. From here, you can immediately transition to the armbar without fully establishing back control first, taking the arm as the turtle opens, and extending it slowly once you both lie still.",
       "when_to_use": "When attacking turtle position and the opponent is defending their neck but leaving their arms exposed. This is a fast transition that can catch opponents before they stabilize their defensive posture."
     }
   ]

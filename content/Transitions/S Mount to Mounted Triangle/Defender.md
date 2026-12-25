@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount to Mounted Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the S Mount to Mounted Triangle transition. Recognition cues for early detection, arm extraction timing, frame positioning, and escape sequences to prevent the triangle lock."
+description: "S Mount to Mounted Triangle comes at your neck. Tuck your chin, frame your forearm on their near hip before the leg can thread, and pull your elbow in tight."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the S Mount to Mounted Triangle transition. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount to Mounted Triangle Defender",
-  "description": "Defend the S Mount to Mounted Triangle transition. Recognition cues for early detection, arm extraction timing, frame positioning, and escape sequences to prevent the triangle lock.",
+  "description": "S Mount to Mounted Triangle comes at your neck. Tuck your chin, frame your forearm on their near hip before the leg can thread, and pull your elbow in tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

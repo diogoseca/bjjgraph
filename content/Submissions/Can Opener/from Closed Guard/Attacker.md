@@ -33,7 +33,7 @@ description: "The Can Opener is banned in most rule sets for the harm it can do 
     {
       "@type": "HowToStep",
       "name": "Position forearms against neck",
-      "text": "Adjust your arm position so the bony portions of your forearms contact the sides and front of opponent's neck while your hands remain locked behind their head. The forearms should frame their neck creating a compression structure. Ensure your arms create an inverted V-shape that will drive downward pressure through the neck.",
+      "text": "Adjust your arm position so the bony portions of your forearms contact the sides of opponent's neck, not the front, while your hands remain locked behind their head. The forearms should frame their neck creating a compression structure. Ensure your arms create an inverted V-shape that will drive downward pressure through the neck.",
       "position": 3
     },
     {
@@ -45,13 +45,13 @@ description: "The Can Opener is banned in most rule sets for the harm it can do 
     {
       "@type": "HowToStep",
       "name": "Drive elbows together",
-      "text": "Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates pressure on the neck. This increases the compression force while limiting opponent's ability to create space. The combined forward pull, downward pressure, and inward elbow drive maximizes discomfort forcing guard opening.",
+      "text": "Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates pressure on the neck. This increases the compression force while limiting opponent's ability to create space. Move small and slow: the first resistance in the neck is the end, and an injury can come without any warning.",
       "position": 5
     },
     {
       "@type": "HowToStep",
-      "name": "Maintain pressure until guard opens",
-      "text": "Continue the compression until opponent opens their guard to relieve neck pressure. The moment guard opens, immediately release all neck pressure and transition to a legal guard passing position. Never maintain this pressure longer than absolutely necessary, and never use in competitive or live training contexts where it is prohibited.",
+      "name": "Hold briefly, then let go",
+      "text": "Add nothing past that first resistance: hold there, and let go at a tap, at any sound, or if the guard does not open at once. The moment guard opens, immediately release all neck pressure and transition to a legal guard passing position. Never maintain this pressure longer than absolutely necessary, and never use in competitive or live training contexts where it is prohibited.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "The Can Opener is banned in most rule sets for the harm it can do 
       "name": "Can Opener on your neck: which signs mean injury is imminent?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Cervical injuries from the Can Opener often lack clear warning signs before catastrophic damage occurs. Indicators include sharp, shooting pain radiating down the arms or spine, sudden numbness or tingling in extremities, inability to resist the pressure despite muscular effort, and audible popping or grinding sounds from the neck. The critical danger is that serious disc herniation or vertebral damage can occur without these warning signs, making the technique inherently unpredictable. Practitioners must tap immediately at the first sign of discomfort rather than waiting for clear breaking point indicators."
+        "text": "Cervical injuries from the Can Opener often lack clear warning signs before catastrophic damage occurs. Indicators include sharp, shooting pain radiating down the arms or spine, sudden numbness or tingling in extremities, inability to resist the pressure despite muscular effort, and audible popping or grinding sounds from the neck. The critical danger is that serious disc herniation or vertebral damage can occur without these warning signs, making the technique inherently unpredictable. The one caught taps as soon as the neck is pulled, and the attacker lets go at any of these signs, without waiting for a tap."
       }
     },
     {
@@ -309,10 +309,10 @@ The Can Opener attack is documented here strictly for educational and defensive 
 
 1. **Establish head control**: From within closed guard, swim both hands behind opponent's head while they attempt to break your posture. Focus on getting deep hand position near the base of their skull rather than shallow neck contact. This requires timing when opponent momentarily releases collar grips or attempts to adjust their guard. (Timing: Initial setup phase - 2-3 seconds)
 2. **Interlace fingers**: Lock your fingers together behind opponent's head creating a strong structural frame with your arms. The finger interlace should be tight with palms pressing against the back of their skull. This grip must be secure as it provides the foundation for all subsequent pressure. Position your elbows to point outward creating a wide base. (Timing: Grip establishment - 1-2 seconds)
-3. **Position forearms against neck**: Adjust your arm position so the bony portions of your forearms contact the sides and front of opponent's neck while your hands remain locked behind their head. The forearms should frame their neck creating a compression structure. Ensure your arms create an inverted V-shape that will drive downward pressure through the neck. (Timing: Structural positioning - 2-3 seconds)
+3. **Position forearms against neck**: Adjust your arm position so the bony portions of your forearms contact the sides of opponent's neck, not the front, while your hands remain locked behind their head. The forearms should frame their neck creating a compression structure. Ensure your arms create an inverted V-shape that will drive downward pressure through the neck. (Timing: Structural positioning - 2-3 seconds)
 4. **Pull head forward and down**: Using your interlaced hands, pull opponent's head toward your chest while simultaneously driving your forearms into their neck. The motion combines forward pulling with downward compression. Their own closed guard prevents them from creating distance, trapping them in the compression. This creates the characteristic flexion overload on the cervical spine. (Timing: ONLY IF EDUCATIONAL DEMONSTRATION - 3-4 seconds minimum)
-5. **Drive elbows together**: Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates pressure on the neck. This increases the compression force while limiting opponent's ability to create space. The combined forward pull, downward pressure, and inward elbow drive maximizes discomfort forcing guard opening. (Timing: ONLY IF EDUCATIONAL DEMONSTRATION - 2-3 seconds)
-6. **Maintain pressure until guard opens**: Continue the compression until opponent opens their guard to relieve neck pressure. The moment guard opens, immediately release all neck pressure and transition to a legal guard passing position. Never maintain this pressure longer than absolutely necessary, and never use in competitive or live training contexts where it is prohibited. (Timing: RELEASE IMMEDIATELY upon guard opening or any distress signal)
+5. **Drive elbows together**: Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates pressure on the neck. This increases the compression force while limiting opponent's ability to create space. Move small and slow: the first resistance in the neck is the end, and an injury can come without any warning. (Timing: ONLY IF EDUCATIONAL DEMONSTRATION - 2-3 seconds)
+6. **Hold briefly, then let go**: Add nothing past that first resistance: hold there, and let go at a tap, at any sound, or if the guard does not open at once. The moment guard opens, immediately release all neck pressure and transition to a legal guard passing position. Never maintain this pressure longer than absolutely necessary, and never use in competitive or live training contexts where it is prohibited. (Timing: RELEASE IMMEDIATELY upon guard opening or any distress signal)
 
 
 </section>
@@ -339,7 +339,7 @@ The Can Opener attack is documented here strictly for educational and defensive 
 - **Strong collar and sleeve grips preventing hand positioning** (Effectiveness: High) - Your Response: This is the primary and most effective defense. If opponent maintains proper grips, Can Opener setup becomes nearly impossible. Cannot effectively counter strong grip fighting. → Leads to [[Positions/Closed Guard]]
 - **Breaking attacker's posture down to chest level** (Effectiveness: High) - Your Response: When posture is fully broken, your arms cannot generate the mechanical advantage needed for compression. Opponent's defensive posture break neutralizes the technique completely. → Leads to [[Positions/Closed Guard]]
 - **Opening guard immediately and transitioning to different guard** (Effectiveness: High) - Your Response: Smart opponent opens guard voluntarily before pressure builds, moving to open guard, butterfly, or scrambling position. This achieves your goal of opening guard but maintains opponent's defensive control. → Leads to [[Positions/Open Guard]]
-- **Framing against hips and creating distance** (Effectiveness: Medium) - Your Response: Opponent uses frames on your hips to push away creating space that reduces neck pressure. You can counter by sitting back and maintaining hand position, but effectiveness drops significantly. → Leads to [[Positions/Open Guard]]
+- **Framing against hips and creating distance** (Effectiveness: Medium) - Your Response: Opponent uses frames on your hips to push away creating space that reduces neck pressure. Let go of the head then. Sitting back with your hands still locked pulls on their neck with your whole weight. → Leads to [[Positions/Open Guard]]
 - **Hand fighting to break finger clasp** (Effectiveness: Medium) - Your Response: Opponent reaches up to peel fingers apart or strike wrists to break grip. If successful, entire technique structure collapses. Maintaining grip becomes primary battle. → Leads to [[Positions/Closed Guard]]
 - **Angle change and hip escape** (Effectiveness: Medium) - Your Response: By angling body and shrimping, opponent can reduce compression angle making technique less effective. Creates opportunities for them to establish better guard position or sweep. → Leads to [[Positions/Open Guard]]
 

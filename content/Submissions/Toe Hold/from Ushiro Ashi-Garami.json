@@ -52,7 +52,7 @@
         "recovery_time": "4-6 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. The reversed ushiro angle amplifies rotational force unpredictably. This is NOT a technique to snap on in training.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. The reversed ushiro angle amplifies rotational force unpredictably. This is NOT a technique to snap on.",
     "tap_signals": [
       "Verbal tap (say 'tap' loudly)",
       "Physical hand tap on partner or mat (multiple taps)",
@@ -188,14 +188,14 @@
       {
         "step_number": 6,
         "action": "Engage hip extension for the finish",
-        "description": "As the rotation reaches the point where the opponent's foot begins resisting further movement, add controlled hip extension by leaning your torso backward while maintaining the rotational angle. This combines twisting and extension forces on the ankle simultaneously, creating the breaking pressure that forces the tap.",
+        "description": "While there is still slack, lean your torso slowly backward and maintain the rotational angle, so that your whole body holds the foot and not your arms alone. Where the opponent's foot first resists, stop both the turn and the lean: hold there and wait for the tap.",
         "timing": "2-4 seconds"
       },
       {
         "step_number": 7,
         "action": "Monitor and control the finish",
-        "description": "Watch and feel for the tap signal while maintaining steady, incremental pressure. Do not jerk or pulse the grip. If the opponent begins defending actively, assess whether to continue the toe hold or transition to a heel hook by adjusting your grip upward toward the heel while maintaining the figure-four structure.",
-        "timing": "Ongoing until tap"
+        "description": "Watch and feel for the tap signal while holding the foot where it resists, without adding to it. Do not jerk or pulse the grip. If the opponent begins defending actively, assess whether to continue the toe hold or transition to a heel hook by adjusting your grip upward toward the heel while maintaining the figure-four structure.",
+        "timing": "Hold without adding rotation until the tap"
       }
     ],
     "common_counters": [
@@ -208,7 +208,7 @@
       {
         "counter": "Counter-entanglement on your free leg during the grip establishment phase",
         "effectiveness": "Medium",
-        "your_response": "Use your outside leg to actively push their attacking leg away from your center. If they succeed in establishing counter-entanglement, accelerate your toe hold finish before they can load their own submission pressure.",
+        "your_response": "Use your outside leg to actively push their attacking leg away from your center. If they succeed in establishing counter-entanglement, let the toe hold go and free your own leg first; never turn the foot faster to win the race.",
         "targets_outcome": "Ashi Garami/Bottom"
       },
       {
@@ -248,7 +248,7 @@
       {
         "error": "Rushing the application speed in competition or training",
         "consequence": "The ankle joint can sustain catastrophic damage before the opponent has time to recognize and signal the tap, leading to serious training injuries",
-        "correction": "Apply all rotational pressure over a minimum of 5-7 seconds, pausing briefly at each increment to allow the opponent to assess and tap if needed"
+        "correction": "Apply all rotational pressure over a minimum of 5-7 seconds, pausing briefly at each increment, and stop at the first resistance: hold there for the tap"
       },
       {
         "error": "Neglecting to control the opponent's free leg with your outside leg during the finish",
@@ -326,7 +326,7 @@
       },
       {
         "question": "What indicators show your opponent is nearing their breaking point during the toe hold?",
-        "answer": "Key indicators include the opponent's leg becoming rigid and resisting further rotation, a noticeable change in their breathing pattern such as holding breath or sharp exhales, their free hand abandoning grip fighting to tap, verbal signals of distress, and the ankle reaching the end range of its natural rotation where the ligaments begin to stretch. When you feel the ankle reaching maximum rotation resistance, slow your application further.",
+        "answer": "Key indicators include the opponent's leg becoming rigid and resisting further rotation, a noticeable change in their breathing pattern such as holding breath or sharp exhales, their free hand abandoning grip fighting to tap, verbal signals of distress, and the ankle reaching the end range of its natural rotation where the ligaments begin to stretch. Do not wait for these signs: stop when the slack is gone, hold, and wait for the tap. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Leg stiffens, breathing changes",
         "distractors": {
@@ -387,12 +387,12 @@
       },
       {
         "question": "Ushiro ashi-garami toe hold: how do you adjust when they work to counter-entangle your legs?",
-        "answer": "When facing counter-entanglement attempts, you must accelerate your grip establishment timeline while maintaining enough leg control to prevent the reversal. Prioritize locking the figure-four grip quickly and beginning rotation before they can establish their own attacking position. If they succeed in reaching your leg before you finish, consider abandoning the toe hold to defend the counter-attack rather than fighting both the finish and the defense simultaneously.",
+        "answer": "When facing counter-entanglement attempts, you must accelerate your grip establishment timeline while maintaining enough leg control to prevent the reversal. Lock the figure-four grip early, before they can establish their own attacking position; the turn itself stays slow. If they succeed in reaching your leg before you finish, consider abandoning the toe hold to defend the counter-attack rather than fighting both the finish and the defense simultaneously.",
         "safety_critical": false,
         "answer_line": "Speed up grip, keep leg control",
         "distractors": {
           "plausible": [
-            "Slow down to stay safe",
+            "Let go with your legs first",
             "Abandon toe hold immediately"
           ],
           "trap": [
@@ -425,13 +425,13 @@
   "defender": {
     "name": "from Ushiro Ashi-Garami Defender",
     "description": "Defend the toe hold from ushiro ashi-garami with early recognition cues, grip prevention techniques, and proven escape paths from reversed entanglement.",
-    "overview": "Defending the toe hold from ushiro ashi-garami presents unique challenges because the reversed hip orientation limits your ability to use standard toe hold defenses that rely on hip rotation to relieve pressure. The inverted position means your foot is exposed from an unusual angle, making early recognition and grip prevention far more important than in standard entanglements. The defender must focus on controlling the attacker's wrists before the figure-four grip can be fully established, while simultaneously working to clear the leg entanglement. If the figure-four grip is already locked, the primary defense shifts to straightening the foot and fighting the rotational pressure while attempting to extract the leg or counter-entangle the attacker's own legs to create a positional reversal.",
+    "overview": "Defending the toe hold from ushiro ashi-garami presents unique challenges because the reversed hip orientation limits your ability to use standard toe hold defenses that rely on hip rotation to relieve pressure. The inverted position means your foot is exposed from an unusual angle, making early recognition and grip prevention far more important than in standard entanglements. The defender must focus on controlling the attacker's wrists before the figure-four grip can be fully established, while simultaneously working to clear the leg entanglement. If the figure-four grip is already locked, you have one try, at once: pull your toes toward your shin and draw the foot back to your own body. Do not straighten the foot, and do not start a counter-attack any more. Once the foot begins to turn, tap at once.",
     "key_principles": [
       "Prevent the figure-four grip establishment as the highest priority, since breaking a fully locked grip under rotation is extremely difficult",
       "Maintain dorsiflexion by pulling your toes toward your shin to reduce the available rotation angle the attacker can exploit",
       "Use your hands to control the attacker's wrists before they can transition from entanglement control to foot grip",
       "Monitor the attacker's elbow position as the primary indicator of how close they are to finishing the submission",
-      "Create counter-entanglement threats on the attacker's free leg to force them to choose between offense and defense",
+      "Create counter-entanglement threats on the attacker's free leg while their hands are still changing grips; once the figure-four is closed, do not race them",
       "Tap early and clearly when the rotation engages your ankle ligaments, as the ushiro angle makes this submission escalate rapidly"
     ],
     "recognition_cues": [
@@ -465,7 +465,7 @@
       },
       {
         "action": "Roll toward the rotation direction to relieve ankle pressure while working to clear the entanglement",
-        "when_to_use": "At the first rotation, before the figure-four is fully locked; if the roll does not relieve the pressure at once, tap",
+        "when_to_use": "Before the figure-four is fully locked and before the foot turns; once it turns, tap",
         "targets_outcome": "Ushiro Ashi-Garami/Top",
         "if_successful": "Temporarily relieves rotational pressure on the ankle and may create enough space to strip the grip or extract the foot",
         "risk": "Less effective from ushiro than standard positions because the entanglement restricts hip rotation range"
@@ -474,7 +474,7 @@
     "escape_paths": [
       "Strip the figure-four grip at the wrist connection before rotation begins, then work systematic leg extraction from ushiro ashi-garami",
       "Counter-entangle the attacker's free leg during their grip transition to reverse the positional advantage and create your own attacking position",
-      "Complete the inversion to turtle position by committing to full rotation, clearing the entanglement while the attacker is focused on the toe hold grip"
+      "Complete the inversion to turtle position before the figure-four is locked on your foot, clearing the entanglement while the attacker still reaches for the grip"
     ],
     "favorable_outcomes": [
       {
@@ -537,7 +537,7 @@
       },
       {
         "question": "What are your toe hold defenses at each stage of the attack from ushiro ashi-garami?",
-        "answer": "Before grip establishment: control the attacker's wrists to prevent the figure-four and work systematic leg extraction. During grip establishment: forceful dorsiflexion combined with pulling your foot toward your body to deny rotation angle. After grip is locked: counter-entangle the attacker's free leg to create a positional reversal, or roll toward the rotation direction to relieve pressure while stripping the grip. If the rotation starts and you cannot relieve it at once: tap immediately to prevent injury.",
+        "answer": "Before grip establishment: control the attacker's wrists to prevent the figure-four and work systematic leg extraction. During grip establishment: forceful dorsiflexion combined with pulling your foot toward your body to deny rotation angle. After grip is locked, but before the foot turns: counter-entangle the attacker's free leg to create a positional reversal, or roll toward the rotation direction to relieve pressure while stripping the grip. If the rotation starts and you cannot relieve it at once: tap immediately to prevent injury.",
         "safety_critical": false,
         "answer_line": "Control wrists, deny grip early",
         "distractors": {
@@ -567,7 +567,7 @@
       },
       {
         "question": "When should you prioritize tapping rather than continuing to fight the toe hold defense?",
-        "answer": "Tap immediately whenever you feel rotational pressure on the outside of your ankle that you cannot relieve at once, when the figure-four is fully locked with elbows compressed and you cannot strip the grip, when you hear or feel any popping sensation in the ankle or foot regardless of pain level, or when your defensive options are exhausted and continued resistance would only delay the inevitable while increasing injury risk. In training, always err on the side of tapping early.",
+        "answer": "Tap immediately whenever you feel rotational pressure on the outside of your ankle that you cannot relieve at once, when the figure-four is fully locked with elbows compressed and you cannot strip the grip, when you hear or feel any popping sensation in the ankle or foot regardless of pain level, or when your defensive options are exhausted and continued resistance would only delay the inevitable while increasing injury risk. Always err on the side of tapping early.",
         "safety_critical": true,
         "answer_line": "Tap at first rotational pressure",
         "distractors": {

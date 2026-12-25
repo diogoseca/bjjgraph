@@ -308,7 +308,7 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
     release()
     await expect(page.locator("[data-tech]").first(), "...and the hand is there once they are in").toBeVisible({ timeout: 20_000 })
   })
-  test("READ: choices that come while the article is being read move no line of it", async ({ page }) => {   // (v1.427.0)
+  test("READ: choices that come while the article is being read move no line of it", async ({ page }) => {   // (v1.428.0)
     let release!: () => void; const held = new Promise<void>((r) => { release = r })
     await page.route("**/submission-details/*.json*", async (r) => { await held; await r.continue() })
     await page.goto(at + "Attacker", { waitUntil: "commit" })
@@ -334,7 +334,7 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
   })
   // ...and who has hardly scrolled is still at the board, waiting for the hand: held there too, the line under it threw the page down by the
   // hand's own height, and the hand came in above the screen (390x691, 20 px: at -186)
-  test("SEEN: choices that come after a scroll of a few pixels bring their hand onto the screen", async ({ page }) => {   // (v1.427.0)
+  test("SEEN: choices that come after a scroll of a few pixels bring their hand onto the screen", async ({ page }) => {   // (v1.428.0)
     let release!: () => void; const held = new Promise<void>((r) => { release = r })
     await page.route("**/submission-details/*.json*", async (r) => { await held; await r.continue() })
     await page.goto(at + "Attacker", { waitUntil: "commit" })

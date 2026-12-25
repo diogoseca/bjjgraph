@@ -121,7 +121,7 @@
     {
       "variation_name": "Leg-Assisted Shoulder Torque",
       "description": "Uses the inside leg to hook over the opponent's shoulder on the controlled arm side, adding leg drive to the rotational force and preventing the opponent from posturing to relieve pressure.",
-      "when_to_use": "Against strong opponents who can resist hip-generated torque alone, or when you want to accelerate the finish while maintaining control"
+      "when_to_use": "Against strong opponents who can resist hip-generated torque alone, while the arm still turns freely. It is no way to make the finish faster"
     }
   ],
   "outcomes": [
@@ -204,7 +204,7 @@
       {
         "step_number": 6,
         "action": "Finish with Progressive Pressure",
-        "description": "Complete the submission by continuing gradual internal rotation while maintaining all control points. The finish comes from sustained increasing pressure not sudden force. Watch for tap signals continuously as the opponent should feel progressive discomfort building steadily with clear opportunity to tap.",
+        "description": "Complete the submission by continuing gradual internal rotation while maintaining all control points. The finish comes from slow, steady pressure, not sudden force. When you feel firm resistance in the joint, hold there and wait for the tap. Watch for tap signals continuously, and do not count on pain to warn your partner.",
         "timing": "8-15 seconds"
       },
       {
@@ -218,7 +218,7 @@
       {
         "counter": "Posture and stack to compress guard space and relieve shoulder pressure",
         "effectiveness": "High",
-        "your_response": "Use outside leg to push their hip and restore distance, then re-angle hips further to restore shoulder lock torque before they can settle",
+        "your_response": "Use outside leg to push their hip and restore distance, then re-angle your hips and take up the shoulder lock again slowly",
         "targets_outcome": "Williams Guard/Bottom"
       },
       {
@@ -230,7 +230,7 @@
       {
         "counter": "Drive forward aggressively to bulldoze through guard structure",
         "effectiveness": "Medium",
-        "your_response": "Use their forward momentum to accelerate omoplata or triangle transition rather than fighting the pressure directly—forward drive feeds your attack chains",
+        "your_response": "Use their forward momentum to accelerate omoplata or triangle transition without turning the trapped arm while they drive, rather than fighting the pressure directly—forward drive feeds your attack chains",
         "targets_outcome": "Closed Guard/Top"
       },
       {
@@ -302,7 +302,7 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the Williams Shoulder Lock primarily attack and why is it vulnerable?",
-        "answer": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced internal rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that exceed its normal internal rotation capacity, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint.",
+        "answer": "The Williams Shoulder Lock primarily attacks the glenohumeral joint through forced internal rotation, targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) and the joint capsule. The shoulder's large range of motion makes it vulnerable to rotational locks that take it to the end of its internal rotation, particularly when the elbow is pinned as a fixed fulcrum point that concentrates all rotational force on the joint.",
         "safety_critical": false,
         "answer_line": "Shoulder joint, internal rotation",
         "distractors": {
@@ -377,7 +377,7 @@
       },
       {
         "question": "They drive forward instead of pulling back in Williams guard — how do you convert that to a finish?",
-        "answer": "Forward drive is advantageous for your attack chains. Use their momentum to accelerate the omoplata transition—swing your outside leg over their shoulder as they drive forward, converting their force into rotational energy that either finishes the original shoulder lock at a sharper angle or transitions directly to omoplata control. Never fight forward pressure statically; redirect it into your submission and sweep chains where their energy works for you.",
+        "answer": "Forward drive is advantageous for your attack chains. Use their momentum to accelerate the omoplata transition—swing your outside leg over their shoulder as they drive forward, without turning the trapped arm while they drive, because that loads the shoulder suddenly. Settle in omoplata control, or go back slowly to the original shoulder lock. Never fight forward pressure statically; redirect it into your submission and sweep chains where their energy works for you.",
         "safety_critical": false,
         "answer_line": "Redirect into omoplata",
         "distractors": {
@@ -392,7 +392,7 @@
       },
       {
         "question": "What is the minimum safe application speed for this submission in training and why?",
-        "answer": "The Williams Shoulder Lock should be applied over a minimum of 5-7 seconds of progressive pressure and never spiked or jerked. The shoulder joint has significantly less structural reinforcement than the elbow or knee, making it extremely vulnerable to sudden rotational forces. In training always err on the side of slower application. If your partner does not tap within 7-10 seconds of progressive pressure, reassess your position mechanics rather than rapidly increasing force.",
+        "answer": "The Williams Shoulder Lock should be applied over a minimum of 5-7 seconds of progressive pressure and never spiked or jerked. The shoulder joint has significantly less structural reinforcement than the elbow or knee, making it extremely vulnerable to sudden rotational forces. In training always err on the side of slower application. If your partner does not tap within 7-10 seconds of progressive pressure, let go and check your position rather than increasing force.",
         "safety_critical": true,
         "answer_line": "Build over 5-7 seconds",
         "distractors": {
@@ -494,7 +494,7 @@
       },
       {
         "action": "Circle toward controlled arm using small steps to reduce the rotation angle",
-        "when_to_use": "During lock application before the point of no escape, when you still have base mobility",
+        "when_to_use": "As soon as the figure-four closes, before your arm turns: one try. Once it turns, tap",
         "targets_outcome": "Williams Guard/Bottom",
         "if_successful": "Reduces rotational leverage on shoulder and creates arm extraction opportunity through angle change",
         "risk": "Over-committing to the circle exposes your back and opens back take transition for the bottom player"
@@ -508,7 +508,7 @@
       },
       {
         "action": "Drive forward with controlled pressure to collapse guard structure",
-        "when_to_use": "When opponent's leg frames are weak and cannot maintain distance effectively",
+        "when_to_use": "When opponent's leg frames are weak and cannot maintain distance effectively, and your arm is not in the lock yet: driving forward with the lock on loads your own shoulder",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Guard structure breaks down and shoulder lock loses the distance needed for effective rotation",
         "risk": "Forward drive directly feeds omoplata and triangle transitions if opponent's legs remain active"
@@ -544,7 +544,7 @@
       {
         "error": "Staying static without creating movement or angle changes while trapped",
         "consequence": "Opponent settles into optimal finishing position and progressively tightens submission without facing any resistance or disruption",
-        "correction": "Create constant small movements and angle changes to disrupt opponent's control mechanics and generate extraction opportunities"
+        "correction": "Create constant small movements and angle changes while the lock is not closed yet, to disrupt opponent's control mechanics and generate extraction opportunities. Once your arm turns, stop moving and tap"
       }
     ],
     "flashcards": [
@@ -565,9 +565,9 @@
       },
       {
         "question": "When should you tap to the Williams Shoulder Lock to prevent injury?",
-        "answer": "Tap immediately when you feel progressive rotational pressure on your shoulder that you cannot relieve through defensive movement. The shoulder joint has minimal structural reinforcement compared to the elbow, and damage occurs rapidly once the lock reaches its mechanical endpoint. If you feel pressure building and your defensive options are exhausted, tap before it hurts. Shoulder injuries from delayed tapping can require 6-12 months of recovery and may cause chronic joint instability.",
+        "answer": "Tap immediately when you feel progressive rotational pressure on your shoulder and one quick try has not freed you. The shoulder joint has minimal structural reinforcement compared to the elbow, and damage occurs rapidly once the lock reaches its mechanical endpoint. If you feel the pressure building, tap before it hurts. Shoulder injuries from delayed tapping can require 6-12 months of recovery and may cause chronic joint instability.",
         "safety_critical": true,
-        "answer_line": "When rotation can't be defended",
+        "answer_line": "When it turns and one try fails",
         "distractors": {
           "plausible": [
             "When the elbow starts to hurt",
@@ -580,7 +580,7 @@
       },
       {
         "question": "What defensive options are available at different stages of the Williams Shoulder Lock?",
-        "answer": "Early stage when grip is being established: strip grips immediately before figure-four locks, maintain strong posture to prevent hip angle. Middle stage when lock is applied but hip angle developing: circle toward controlled arm to reduce rotation, use circular arm extraction while maintaining base. Late stage with full lock and hip angle set: if you cannot relieve pressure through movement, tap immediately. Each stage offers fewer options—early recognition and response dramatically increases defensive success rate.",
+        "answer": "Early stage when grip is being established: strip grips immediately before figure-four locks, maintain strong posture to prevent hip angle. Middle stage when lock is applied but hip angle developing: circle toward controlled arm to reduce rotation, use circular arm extraction while maintaining base. Late stage with full lock and hip angle set: tap immediately. Each stage offers fewer options—early recognition and response dramatically increases defensive success rate.",
         "safety_critical": false,
         "answer_line": "Strip grips before figure-four",
         "distractors": {

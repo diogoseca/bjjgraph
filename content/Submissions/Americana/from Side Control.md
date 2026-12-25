@@ -76,7 +76,7 @@ description: "From Side Control, the Americana isolates their near arm under a h
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Americana from Side Control",
-  "description": "The Americana from Side Control is a figure-four shoulder lock that pins the opponent's bent near arm to the mat and externally rotates the shoulder until they tap, while you maintain a heavy cross-body pin.",
+  "description": "The Americana from Side Control is a figure-four shoulder lock that pins the opponent's bent near arm to the mat and externally rotates the shoulder to firm resistance, while you maintain a heavy cross-body pin.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "From Side Control, the Americana isolates their near arm under a h
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Americana from Side Control is a figure-four shoulder lock that pins the opponent's bent near arm to the mat and externally rotates the shoulder until they tap, while you maintain a heavy cross-body pin.**
+**The Americana from Side Control is a figure-four shoulder lock that pins the opponent's bent near arm to the mat and externally rotates the shoulder to firm resistance, while you maintain a heavy cross-body pin.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -253,7 +253,7 @@ The Americana from Side Control exemplifies the principle of positional dominanc
 
 - Opponent's near-side hand slides underneath your elbow or grabs your wrist while maintaining side control, indicating the beginning of arm isolation
 
-- Opponent shifts their weight forward and removes their cross-face to bring their far arm over your trapped arm, signaling figure-four grip establishment
+- Opponent shifts their weight forward and removes their cross-face to slide their far arm under your trapped arm, signaling figure-four grip establishment
 
 - You feel your wrist being pinned to the mat while simultaneous pressure appears under your elbow from their forearm threading through
 

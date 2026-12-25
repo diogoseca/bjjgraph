@@ -4,7 +4,7 @@
 
 ---
 title: "Invisible Collar Top | BJJ Position Guide | BJJ Graph"
-description: "Invisible Collar top perspective: The free leg moving behind your head is an attempt to reinforce posture control, even without a collar grip. Keep the head aligned and the captured elbow compact rather than twisting against the enclosure."
+description: "Invisible Collar Top has one arm captured and a second leg coming behind your head. Keep the elbow compact, and open space at hip and thigh before you rise."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Invisible Collar top perspective: The free leg moving behind your 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invisible Collar Top",
-  "description": "Invisible Collar top perspective: The free leg moving behind your head is an attempt to reinforce posture control, even without a collar grip. Keep the head aligned and the captured elbow compact rather than twisting against the enclosure.",
+  "description": "Invisible Collar Top has one arm captured and a second leg coming behind your head. Keep the elbow compact, and open space at hip and thigh before you rise.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

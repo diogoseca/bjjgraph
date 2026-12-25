@@ -4,7 +4,7 @@
 
 ---
 title: "Progression to Zombie | BJJ Technique | BJJ Graph"
-description: "Progression to Zombie starts the contested hand-clearing pummel from Mission Control. Retain posture control and support the high knee while seeking inside space."
+description: "Progression to Zombie is the contest for the top player's inside hand in Mission Control. Once the hand is cleared and the knee hugged, it becomes New York."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Progression to Zombie starts the contested hand-clearing pummel fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Progression to Zombie",
-  "description": "Progression to Zombie starts the contested hand-clearing pummel from Mission Control. Retain posture control and support the high knee while seeking inside space.",
+  "description": "Progression to Zombie is the contest for the top player\u0027s inside hand in Mission Control. Once the hand is cleared and the knee hugged, it becomes New York.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

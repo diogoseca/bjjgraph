@@ -186,7 +186,7 @@ The technical execution of the triangle from closed guard requires precise angle
 
 - **Hip Extension and Triangle Tightening**: With opponent's posture broken and your angle correct, elevate your hips by driving them toward the ...
 
-- **Final Adjustments and Submission**: If opponent is not tapping, make micro-adjustments: ensure your ankle lock is tight behind your knee...
+- **Final Adjustments and Submission**: If they are still fighting, make micro-adjustments: ensure your ankle lock is tight behind your knee...
 
 
 ### Common Mistakes
@@ -254,9 +254,9 @@ The technical execution of the triangle from closed guard requires precise angle
 
 - Turn and extract - turn body toward the choking leg side to relieve neck pressure, use free hand to push opponent's knee off your neck while extracting trapped arm backward, then recover posture and re-establish guard top position
 
-- Stand and break - post on both feet and drive upward to standing position, use height advantage to break triangle geometry by straightening your posture completely, then work to open and pass the guard
+- Stand and break - post on both feet and drive upward to standing position, break the triangle geometry by straightening your posture completely, without lifting or dropping them, then work to open and pass the guard
 
-- Shoulder walk escape - with posture partially recovered, walk shoulders backward while keeping chin tucked to gradually create space between your neck and opponent's legs, extracting yourself incrementally from the triangle
+- Shoulder walk escape - with posture partially recovered and before both sides of your neck are pressed, walk shoulders backward while keeping chin tucked to gradually create space between your neck and opponent's legs, extracting yourself incrementally from the triangle
 
 
 </section>

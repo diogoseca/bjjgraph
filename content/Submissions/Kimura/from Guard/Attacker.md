@@ -51,7 +51,7 @@ description: "A Kimura from Guard locks a figure four on one arm from the bottom
     {
       "@type": "HowToStep",
       "name": "Apply controlled rotational pressure",
-      "text": "Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure progressively over 3-5 seconds, constantly monitoring for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back.",
+      "text": "Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure slowly over 3-5 seconds, and at firm resistance hold there and wait for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "A Kimura from Guard locks a figure four on one arm from the bottom
       "name": "Kimura in training: what is the minimum safe application time?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum safe application time is 3-5 seconds of progressive, smooth pressure. This is critical because shoulder joints have multiple structures (rotator cuff, labrum, capsule, ligaments) that can be catastrophically damaged by sudden force. Gradual pressure allows your training partner to recognize the danger and tap before injury occurs, whereas explosive application can cause permanent damage before they can signal submission. In training, safety always supersedes finishing the submission quickly."
+        "text": "The minimum safe application time is 3-5 seconds of progressive, smooth pressure. This is critical because shoulder joints have multiple structures (rotator cuff, labrum, capsule, ligaments) that can be catastrophically damaged by sudden force. Gradual pressure allows your training partner to recognize the danger and tap before injury occurs, whereas explosive application can cause permanent damage before they can signal submission. Safety always supersedes finishing the submission quickly."
       }
     },
     {
@@ -103,7 +103,7 @@ description: "A Kimura from Guard locks a figure four on one arm from the bottom
       "name": "Kimura, they grip their own gi to block: what are your three options?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When opponents grip their own gi to defend the Kimura, attack with sweeps, switch to other submissions, or create angles that break the grip. First, recognize that their defensive grip significantly weakens their base and posture, making sweeps highly effective — execute hip bump sweep, scissor sweep, or other guard sweeps. Second, transition to alternative submissions that capitalize on their compromised structure, such as triangle choke or omoplata, while maintaining wrist control. Third, use your body weight and positioning to methodically break their defensive grip by creating angles that make holding their own gi mechanically disadvantageous. The key principle is that forcing the finish against strong defense is lower percentage than transitioning to attacks that their defense actually facilitates."
+        "text": "When opponents grip their own gi to defend the Kimura, attack with sweeps, switch to other submissions, or create angles that break the grip. First, recognize that their defensive grip significantly weakens their base and posture, making sweeps highly effective — execute hip bump sweep, scissor sweep, or other guard sweeps. Second, transition to alternative submissions that capitalize on their compromised structure, such as triangle choke or omoplata, while maintaining wrist control. Third, hold the lock still, change your angle so that their own grip is hard to hold, and peel it open; stop the moment it opens. The key principle is that forcing the finish against strong defense is lower percentage than transitioning to attacks that their defense actually facilitates."
       }
     },
     {
@@ -111,7 +111,7 @@ description: "A Kimura from Guard locks a figure four on one arm from the bottom
       "name": "Kimura: which structures does it endanger, and how long to recover?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura mainly risks the rotator cuff, shoulder capsule and labrum, and posterior dislocation, with recoveries of 3 to 12+ months. Rotator cuff tears (supraspinatus, infraspinatus, teres minor) require 3-6 months recovery and potentially surgery; capsule and labrum damage requires 4-8 months including possible surgical repair; posterior shoulder dislocation is catastrophic, requiring 6-12 months with surgery; and in extreme cases a spiral fracture of the humerus requires 6-12+ months with surgical fixation. These extended recovery times emphasize why controlled, progressive application is absolutely mandatory in training environments. Competition intensity is never appropriate during drilling or regular sparring."
+        "text": "The Kimura mainly risks the rotator cuff, shoulder capsule and labrum, and posterior dislocation, with recoveries of 3 to 12+ months. Rotator cuff tears (supraspinatus, infraspinatus, teres minor) require 3-6 months recovery and potentially surgery; capsule and labrum damage requires 4-8 months including possible surgical repair; posterior shoulder dislocation is catastrophic, requiring 6-12 months with surgery; and in extreme cases a spiral fracture of the humerus requires 6-12+ months with surgical fixation. These extended recovery times emphasize why controlled, progressive application is absolutely mandatory, in training and in competition."
       }
     }
   ]
@@ -274,7 +274,7 @@ The Kimura from Guard is a fundamental shoulder lock that can be applied from mu
 3. **Secure figure-four grip configuration**: Grab your own right wrist with your left hand, creating the characteristic figure-four shape. Ensure the grip is tight with no gaps - your thumb should connect with your thumb or your fingers should overlap significantly. This grip creates the mechanical lock that generates shoulder pressure. (Timing: 4-6 seconds - Grip establishment)
 4. **Hip escape and angle creation**: Open your guard and perform a hip escape (shrimp) to your right side, creating a perpendicular angle to opponent's body. Your shoulders should be approximately 90 degrees to their shoulders. This angle is essential for proper leverage and prevents opponent from simply rolling through the submission. (Timing: 6-8 seconds - Positional adjustment)
 5. **Secure hip connection and arm positioning**: Bring opponent's elbow tight to your chest while placing your right leg over their back or shoulder. Ensure their elbow is pinned to your centerline. Your left leg should hook under their body or maintain connection to prevent them from creating space. The elbow must remain stationary as you prepare to apply rotational pressure. (Timing: 8-10 seconds - Final position stabilization)
-6. **Apply controlled rotational pressure**: Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure progressively over 3-5 seconds, constantly monitoring for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back. (Timing: 10-15 seconds - Submission application)
+6. **Apply controlled rotational pressure**: Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure slowly over 3-5 seconds, and at firm resistance hold there and wait for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back. (Timing: 10-15 seconds - Submission application)
 
 
 </section>
@@ -298,8 +298,8 @@ The Kimura from Guard is a fundamental shoulder lock that can be applied from mu
 
 <p class="section-subtitle">How might your opponent defend against Kimura from Guard?</p>
 
-- **Grabbing their own belt, gi, or pants to prevent figure-four completion** (Effectiveness: High) - Your Response: Use your body weight to pry their defensive grip loose, or transition to triangle choke, omoplata, or hip bump sweep while maintaining wrist control. The grip itself weakens their base for sweeping. → Leads to [[Positions/Closed Guard]]
-- **Rolling forward over their trapped shoulder to relieve pressure** (Effectiveness: Medium) - Your Response: Follow the roll and transition to mounted Kimura or take the back during their roll attempt. Alternatively, extend your legs and maintain the angle to prevent the roll from completing, then reapply pressure. → Leads to [[Positions/Closed Guard]]
+- **Grabbing their own belt, gi, or pants to prevent figure-four completion** (Effectiveness: High) - Your Response: Hold the lock still and peel their defensive grip open, or transition to triangle choke, omoplata, or hip bump sweep while maintaining wrist control. The grip itself weakens their base for sweeping. → Leads to [[Positions/Closed Guard]]
+- **Rolling forward over their trapped shoulder to relieve pressure** (Effectiveness: Medium) - Your Response: Follow the roll with the grip closed but without turning the arm, and transition to mounted Kimura or take the back during their roll attempt. Alternatively, extend your legs and maintain the angle to prevent the roll from completing, then go on slowly once they lie still. → Leads to [[Positions/Closed Guard]]
 - **Posturing up and creating distance to pull the arm free** (Effectiveness: High) - Your Response: Use your legs to pull them back down while maintaining the figure-four grip. If they create significant distance, transition to hip bump sweep or use the Kimura grip to off-balance them forward into alternative attacks. → Leads to [[Positions/Side Control]]
 - **Turning their thumb up and pointing the hand toward the ceiling (resisting internal rotation) to reduce shoulder pressure** (Effectiveness: Medium) - Your Response: Increase your grip control on their wrist and use your body position to keep driving the forearm toward their lower back. If they rigidly resist the internal rotation, transition to straight armbar or adjust your angle to reestablish the internal-rotation leverage behind their back. → Leads to [[Positions/Closed Guard]]
 - **Stacking forward and driving their shoulder toward the mat** (Effectiveness: Low) - Your Response: Use the stack momentum to sweep them over to side control or mount while maintaining the Kimura grip. The forward stack actually helps you execute a reversal if you follow their momentum. → Leads to [[Positions/Side Control]]
@@ -326,7 +326,7 @@ The Kimura from Guard is a fundamental shoulder lock that can be applied from mu
 ### 3. Jerking or spiking the submission with explosive, sudden force
 
 - **Consequence**: Catastrophic shoulder injury including rotator cuff tears, dislocations, or spiral humerus fractures
-- **Correction**: ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum. Never use sudden jerking motions, especially in training.
+- **Correction**: ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum. Never use sudden jerking motions, in competition either.
 
 ### 4. Allowing opponent's elbow to drift away from your centerline
 

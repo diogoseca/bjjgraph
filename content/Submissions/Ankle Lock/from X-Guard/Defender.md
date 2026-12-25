@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock from X-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the ankle lock from X-Guard in BJJ. Recognition cues, escape techniques, defensive options, and training progressions for effective submission defense."
+description: "Against the Ankle Lock from X-Guard, act when they drop their upper grips to reach for your ankle. Keep the trapped knee bent and pull the foot out early."
 ---
 
 
@@ -26,20 +26,20 @@ description: "Defend against the ankle lock from X-Guard in BJJ. Recognition cue
     },
     {
       "@type": "HowToStep",
-      "name": "Boot defense with toe pointing combined with knee rotation to neutralize Achilles pressure",
+      "name": "Boot defense with toes pulled up, combined with knee rotation to neutralize Achilles pressure",
       "text": "When the figure-four grip is already partially or fully secured but the attacker has not yet achieved perpendicular alignment or begun hip extension If successful: You stall the submission and force the attacker to release or transition, buying time for a more complete escape or grip strip",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Step over with free leg to initiate guard pass while ankle is controlled",
-      "text": "When the attacker has committed both arms to the ankle grip, leaving no hands available to control your free leg or address your upper body movement If successful: You escape the ankle lock and begin advancing to a passing or top position, potentially forcing the attacker to release the grip entirely",
+      "text": "As the attacker reaches for the ankle with both arms, before their hips extend. Once the ankle is stretched, do not step over: tap If successful: You escape the ankle lock and begin advancing to a passing or top position, potentially forcing the attacker to release the grip entirely",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Sit down and engage counter leg entanglement to neutralize the submission while establishing your own offensive position",
-      "text": "When foot extraction is not immediately possible and the attacker has strong grip and leg control that prevents simple escape If successful: You neutralize the ankle lock threat by changing the positional dynamics and establish your own leg attack opportunities",
+      "text": "While their grip and their legs are still loose. Once the ankle is held tight and stretched, do not sit down into it: tap If successful: You neutralize the ankle lock threat by changing the positional dynamics and establish your own leg attack opportunities",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defend against the ankle lock from X-Guard in BJJ. Recognition cue
       "name": "They have a figure-four grip on your ankle — what is your defensive sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Begin boot defense by pointing your toes and flexing your foot to create space between the Achilles tendon and the attacker's wrist blade. Simultaneously rotate your knee inward toward the attacker to reduce ankle extension leverage. With your free leg, post on the attacker's hip or bicep to create a frame preventing them from achieving full hip extension. If these defenses stall the submission, work to strip the figure-four grip by inserting your free hand between their clasped hands and peeling the top hand away. Throughout this sequence remain ready to tap immediately if pressure becomes dangerous to your ankle or Achilles tendon."
+        "text": "Begin boot defense by flexing your foot and pulling your toes toward your shin to create space between the Achilles tendon and the attacker's wrist blade. Simultaneously rotate your knee inward toward the attacker to reduce ankle extension leverage. With your free leg, post on the attacker's hip or bicep to create a frame preventing them from achieving full hip extension. If these defenses stall the submission, work to strip the figure-four grip by inserting your free hand between their clasped hands and peeling the top hand away. Do all this before their hips extend. Once the foot gives no more, tap at once: the Achilles tendon gives very little warning, so do not wait for pain."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Defend against the ankle lock from X-Guard in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock from X-Guard Defender",
-  "description": "Defend against the ankle lock from X-Guard in BJJ. Recognition cues, escape techniques, defensive options, and training progressions for effective submission defense.",
+  "description": "Against the Ankle Lock from X-Guard, act when they drop their upper grips to reach for your ankle. Keep the trapped knee bent and pull the foot out early.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -241,7 +241,7 @@ Defending the ankle lock from X-Guard demands early recognition and systematic r
 - Recognize the transition from sweep threat to submission attempt through attacker grip changes and hip repositioning as early as possible
 - Address the ankle lock attempt immediately — waiting allows the attacker to improve grip quality and transition to more dangerous leg entanglements
 - Keep the knee of the trapped leg bent and pulled toward your body to reduce ankle extension leverage and limit the attacker's finishing angle
-- Use boot defense (pointing toes, flexing foot) as a secondary measure while working primary escapes through foot extraction or positional advancement
+- Use boot defense (foot flexed, toes pulled toward your shin) as a secondary measure while working primary escapes through foot extraction or positional advancement
 - Maintain composure and execute systematic defense rather than explosive panicked movements that often worsen positioning and expose the knee to rotational attacks
 - Prioritize complete disengagement from the leg entanglement over winning grip fights — escaping the position entirely is safer than neutralizing one submission while remaining entangled
 
@@ -263,7 +263,7 @@ Defending the ankle lock from X-Guard demands early recognition and systematic r
 - **If successful**: You escape the leg entanglement entirely and can re-establish standing base or begin passing the now-compromised guard
 - **Risk**: If timed too late, pulling the foot back can actually tighten the attacker's grip and accelerate the transition to Ashi Garami
 
-### 2. Boot defense with toe pointing combined with knee rotation to neutralize Achilles pressure
+### 2. Boot defense with toes pulled up, combined with knee rotation to neutralize Achilles pressure
 
 - **When to use**: When the figure-four grip is already partially or fully secured but the attacker has not yet achieved perpendicular alignment or begun hip extension
 - **Targets**: [[Positions/X-Guard]]
@@ -272,14 +272,14 @@ Defending the ankle lock from X-Guard demands early recognition and systematic r
 
 ### 3. Step over with free leg to initiate guard pass while ankle is controlled
 
-- **When to use**: When the attacker has committed both arms to the ankle grip, leaving no hands available to control your free leg or address your upper body movement
+- **When to use**: As the attacker reaches for the ankle with both arms, before their hips extend. Once the ankle is stretched, do not step over: tap
 - **Targets**: [[Positions/Open Guard]]
 - **If successful**: You escape the ankle lock and begin advancing to a passing or top position, potentially forcing the attacker to release the grip entirely
 - **Risk**: If the ankle grip is deep and the Ashi Garami legs are controlling your hip, stepping over can be difficult and may expose the knee to heel hook entries during the transition
 
 ### 4. Sit down and engage counter leg entanglement to neutralize the submission while establishing your own offensive position
 
-- **When to use**: When foot extraction is not immediately possible and the attacker has strong grip and leg control that prevents simple escape
+- **When to use**: While their grip and their legs are still loose. Once the ankle is held tight and stretched, do not sit down into it: tap
 - **Targets**: [[Positions/Ashi Garami]]
 - **If successful**: You neutralize the ankle lock threat by changing the positional dynamics and establish your own leg attack opportunities
 - **Risk**: Entering a leg entanglement exchange requires strong offensive and defensive leg lock knowledge — without it, you may trade one bad position for a worse one
@@ -313,7 +313,7 @@ Extract the trapped foot early by rotating the knee inward and pulling sharply b
 
 ### → [[Positions/X-Guard]]
 
-Successfully strip the figure-four grip through persistent hand fighting combined with boot defense, forcing the attacker to abandon the submission and return to sweep-based guard play
+Before their hips extend, strip the figure-four grip with your hands combined with boot defense, forcing the attacker to abandon the submission and return to sweep-based guard play
 
 
 
@@ -362,7 +362,7 @@ Partner alternates between genuine sweep attempts and ankle lock transitions fro
 Partner initiates the ankle lock transition at 50% speed. Defender practices extracting the foot through knee rotation and pulling before the figure-four grip locks. Track success rate over 20 attempts per round, gradually increasing partner speed and resistance as recognition improves. Target 80% extraction rate before advancing.
 
 **Phase 3: Late Defense** - Escaping established ankle locks through boot defense, grip stripping, and positional counters
-Partner establishes the full ankle lock grip and Ashi Garami leg position before defender begins escape attempts. Practice the complete defensive sequence: boot defense, grip strip, step over, and counter entanglement. Partner applies progressive pressure to create realistic urgency while maintaining training safety. Include tap protocol practice.
+Partner establishes the full ankle lock grip and Ashi Garami leg position before defender begins escape attempts. Practice the complete defensive sequence: boot defense, grip strip, step over, and counter entanglement. Partner presses slowly and stops at the first resistance. Make one try, and tap if it does not free the foot at once.
 
 **Phase 4: Live Integration** - Full-speed positional sparring with ankle lock defense as a specific training goal
 Positional sparring starting from X-Guard with both players at full intensity. Defender focuses on recognizing and defending ankle lock attempts while also addressing sweep threats and guard passing. Track defensive success rates and identify patterns in defensive failures for targeted improvement in subsequent sessions.

@@ -103,7 +103,7 @@ description: "The Inside Heel Hook from Honey Hole presses your outside leg down
 
 <section id="overview" class="content-section">
 
-The Inside Heel Hook from Honey Hole represents the highest-percentage finishing technique in modern no-gi Brazilian Jiu-Jitsu leg lock systems. Executed from the dominant Honey Hole (also known as Inside Sankaku, Saddle, or 411) entanglement, this submission attacks the knee joint through controlled rotational force applied via the heel, targeting the medial collateral ligament, anterior cruciate ligament, and meniscus simultaneously. The Honey Hole's structural control—inside leg triangle restricting hip rotation, perpendicular body alignment creating optimal leverage—allows the attacker to methodically establish grip, clear defenses, and apply breaking pressure without rushing.
+The Inside Heel Hook from Honey Hole represents the highest-percentage finishing technique in modern no-gi Brazilian Jiu-Jitsu leg lock systems. Executed from the dominant Honey Hole (also known as Inside Sankaku, Saddle, or 411) entanglement, this submission attacks the knee joint through controlled rotational force applied via the heel, targeting the medial collateral ligament, anterior cruciate ligament, and meniscus simultaneously. The Honey Hole's structural control—inside leg triangle restricting hip rotation, perpendicular body alignment creating optimal leverage—allows the attacker to methodically establish grip, clear defenses, and take up the slack without rushing.
 
 From a competitive standpoint, the Inside Heel Hook from Honey Hole has become the most feared finish in submission grappling, consistently appearing as the dominant submission at elite no-gi events. The position's inherent control means success rates are significantly higher than heel hooks attempted from looser entanglements like Outside Ashi-Garami or standard Ashi Garami. The inside configuration exposes the heel at an angle that maximizes rotational leverage against the knee's weakest axis, creating mechanical advantage that neutralizes size and strength differentials.
 
@@ -205,7 +205,7 @@ This submission demands absolute safety awareness. The rotational force attacks 
 
 - **Create initial rotational tension**: Begin rotating the heel toward the outside of opponent's hip by driving your elbows toward your own ...
 
-- **Apply controlled finishing pressure**: Continue the rotational arc smoothly until the opponent taps or the referee stops the match. The rot...
+- **Apply controlled finishing pressure**: Turn the heel slowly until the slack is gone, then hold there and wait for the tap or the referee. T...
 
 
 ### Common Mistakes
@@ -217,7 +217,7 @@ This submission demands absolute safety awareness. The rotational force attacks 
 
 - **Jerking or spiking the rotational pressure instead of gradual controlled application**
   - Consequence: Catastrophic knee injury to training partner including ACL, MCL, and meniscus tears requiring surgery. Explosive application bypasses the defender's ability to tap before damage occurs.
-  - Correction: Apply rotation slowly over 2-3 seconds minimum, driving elbows toward your chest in a smooth arc. In training, always give your partner time to perceive the pressure and tap safely.
+  - Correction: Apply rotation slowly over at least 5-7 seconds, driving elbows toward your chest in a smooth arc. Stop when the slack is gone, hold there and wait for the tap, in training and in competition.
 
 - **Losing hip pressure while reaching forward for the heel grip**
   - Consequence: Creates space between your hips and opponent's trapped leg, allowing them to rotate their knee past the barrier and escape the entanglement entirely.
@@ -285,10 +285,10 @@ This submission demands absolute safety awareness. The rotational force attacks 
 **Standard Inside Heel Hook**: Classical finish from fully established Honey Hole with perpendicular body alignment. Cup heel with blade-of-wrist against Achilles, establish figure-four Kimura grip, and apply controlled rotation toward the outside of opponent's hip. (When to use: When you have full positional control with all defensive barriers broken and heel fully exposed)
 
 
-**Belly-Down Inside Heel Hook**: Rolling finish where you rotate over your shoulder while maintaining heel grip, ending belly-down with opponent's leg trapped under your body. Creates enormous rotational torque by using your entire body weight as the lever arm. (When to use: When opponent attempts to rotate away or sit up during your standard finishing sequence, making the belly-down transition a natural follow)
+**Belly-Down Inside Heel Hook**: Rolling finish where you rotate over your shoulder with the heel held still, ending belly-down with opponent's leg trapped under your body: do not turn the heel while you roll. Belly down, your whole weight stands behind the turn, so a very small and slow movement reaches the end; stop at the first resistance. (When to use: When opponent attempts to rotate away or sit up during your standard finishing sequence, making the belly-down transition a natural follow)
 
 
-**Standing Opponent Heel Hook**: Applied when opponent attempts to stand from Honey Hole. Maintain leg triangle while elevating your hips to follow their standup, then pull them back down using heel grip as a lever. The standing attempt often exposes the heel more than floor defense. (When to use: When opponent commits to standing escape and you maintain tight leg triangle configuration throughout their elevation)
+**Standing Opponent Heel Hook**: Applied when opponent attempts to stand from Honey Hole. Maintain leg triangle while elevating your hips to follow their standup, then bring them down slowly with your legs and hips, the heel held still. Never pull on the heel: they stand on that leg, so the pull turns the knee under their own weight. The standing attempt often exposes the heel more than floor defense. (When to use: When opponent commits to standing escape and you maintain tight leg triangle configuration throughout their elevation)
 
 
 

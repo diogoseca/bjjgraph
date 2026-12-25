@@ -51,13 +51,13 @@ description: "The Outside Heel Hook from Leg Entanglement places your wrist blad
     {
       "@type": "HowToStep",
       "name": "Apply controlled outward rotation",
-      "text": "Extend your hips forward while simultaneously rotating the heel outward, away from the opponent's centerline. The force comes from your entire body rotating as a unit - hips driving forward, torso turning, shoulders pulling the heel laterally. Apply pressure progressively over 5-7 seconds minimum until you feel the tap signal.",
+      "text": "Extend your hips forward while simultaneously rotating the heel outward, away from the opponent's centerline. The force comes from your entire body rotating as a unit - hips driving forward, torso turning, shoulders pulling the heel laterally. Apply pressure progressively over 5-7 seconds minimum, stop when the slack is gone, and wait for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish and release protocol",
-      "text": "Maintain constant rotational pressure and hip extension until you feel or hear a definitive tap signal. Do not release and reapply pressure in pulses. Upon receiving any tap signal, immediately release all rotational force first, then release the grip, then allow the opponent to straighten their leg naturally. Check on your partner before continuing.",
+      "text": "Hold the rotation and the hip extension where they are, without adding to them, until you feel or hear any tap signal. Do not release and reapply pressure in pulses. Upon receiving any tap signal, immediately release all rotational force first, then release the grip, then allow the opponent to straighten their leg naturally. Check on your partner before continuing.",
       "position": 7
     }
   ],
@@ -215,7 +215,7 @@ description: "The Outside Heel Hook from Leg Entanglement places your wrist blad
 
 <section id="overview" class="content-section">
 
-Attacking with the outside heel hook from leg entanglement requires establishing proper outside positioning on the trapped leg before committing to the finish. The key sequence involves securing the entanglement, adjusting to an outside angle, cupping the heel with precise grip placement, and applying controlled outward rotation through hip extension. Unlike arm-based submissions where finishing force comes from isolating a single joint, the outside heel hook generates torsional force through your entire body rotating as a unit while your legs anchor the opponent's knee in place. Mastery requires understanding when the outside angle is available versus when you should transition to inside heel hook or other attacks based on your positioning within the entanglement. The finishing window is narrow and demands commitment once the heel cup is secured.
+Attacking with the outside heel hook from leg entanglement requires establishing proper outside positioning on the trapped leg before committing to the finish. The key sequence involves securing the entanglement, adjusting to an outside angle, cupping the heel with precise grip placement, and applying controlled outward rotation through hip extension. Unlike arm-based submissions where finishing force comes from isolating a single joint, the outside heel hook generates torsional force through your entire body rotating as a unit while your legs anchor the opponent's knee in place. Mastery requires understanding when the outside angle is available versus when you should transition to inside heel hook or other attacks based on your positioning within the entanglement. Once the heel cup is secured there is no hurry: turn slowly and stop when the slack is gone.
 
 **From Position**: [[Positions/Leg Entanglement]] (Top)
 
@@ -262,7 +262,7 @@ Attacking with the outside heel hook from leg entanglement requires establishing
 - Cup the heel with the blade of your wrist pressing across the Achilles tendon, fingers wrapping around the heel bone for maximum rotational leverage on the joint
 - Generate finishing torque through hip extension and full-body rotation rather than arm strength alone - the power comes from your hips driving forward as your torso turns
 - Maintain outside leg positioning by threading your far leg across the opponent's hip line to prevent them from turning into you and neutralizing the rotational angle
-- Apply rotational force progressively in a controlled arc over 5-7 seconds minimum in training - never jerk, snap, or suddenly accelerate the rotation on the heel
+- Apply rotational force progressively in a controlled arc over 5-7 seconds minimum - never jerk, snap, or suddenly accelerate the rotation on the heel
 - Clamp your knees together around the trapped leg to isolate the knee joint and prevent the opponent from spinning or rotating their leg to relieve torsional pressure
 
 
@@ -296,8 +296,8 @@ Attacking with the outside heel hook from leg entanglement requires establishing
 3. **Cup the heel with proper grip**: Slide your cupping hand under the heel with the blade of your wrist pressing firmly against the Achilles tendon. Your fingers wrap around the heel bone itself, not the toes or midfoot. The heel cup must be deep and secure before any rotation begins. A shallow or misplaced grip will slip under rotational force. (Timing: 5-7 seconds)
 4. **Reinforce with figure-four lock**: Lock a figure-four or S-grip behind the heel cup by bringing your second hand over or under the wrist of your cupping hand. This reinforcement prevents the grip from slipping during the rotation phase and distributes the force across both arms. The figure-four structure creates a mechanical amplifier for your rotational torque. (Timing: 7-8 seconds)
 5. **Clamp the knee and align the rotation axis**: Squeeze your knees together to clamp the opponent's leg and stabilize the knee joint as the fixed point against which rotation will occur. Align your forearms with the rotational axis so the force travels cleanly through the heel into the knee ligaments. Your elbows should be tucked tight to your torso for structural integrity. (Timing: 8-9 seconds)
-6. **Apply controlled outward rotation**: Extend your hips forward while simultaneously rotating the heel outward, away from the opponent's centerline. The force comes from your entire body rotating as a unit - hips driving forward, torso turning, shoulders pulling the heel laterally. Apply pressure progressively over 5-7 seconds minimum until you feel the tap signal. (Timing: 9-14 seconds minimum)
-7. **Complete the finish and release protocol**: Maintain constant rotational pressure and hip extension until you feel or hear a definitive tap signal. Do not release and reapply pressure in pulses. Upon receiving any tap signal, immediately release all rotational force first, then release the grip, then allow the opponent to straighten their leg naturally. Check on your partner before continuing. (Timing: Until tap, then immediate release)
+6. **Apply controlled outward rotation**: Extend your hips forward while simultaneously rotating the heel outward, away from the opponent's centerline. The force comes from your entire body rotating as a unit - hips driving forward, torso turning, shoulders pulling the heel laterally. Apply pressure progressively over 5-7 seconds minimum, stop when the slack is gone, and wait for the tap. (Timing: 9-14 seconds minimum)
+7. **Complete the finish and release protocol**: Hold the rotation and the hip extension where they are, without adding to them, until you feel or hear any tap signal. Do not release and reapply pressure in pulses. Upon receiving any tap signal, immediately release all rotational force first, then release the grip, then allow the opponent to straighten their leg naturally. Check on your partner before continuing. (Timing: Until tap, then immediate release)
 
 
 </section>
@@ -323,8 +323,8 @@ Attacking with the outside heel hook from leg entanglement requires establishing
 
 - **Boot defense - opponent curls toes and rotates foot inward to hide the heel from cupping access** (Effectiveness: High) - Your Response: Use your free hand to fight for the heel by prying the foot open, or transition to a straight ankle lock that attacks the exposed ankle. Alternatively, switch to an inside heel hook angle where the foot rotation actually exposes the opposite side. → Leads to [[Positions/Leg Entanglement]]
 - **Knee line clearing - opponent hip escapes and pushes your body above their knee to remove submission access** (Effectiveness: High) - Your Response: Chase their hips by scooting forward and re-pummeling your hooks below the knee line. If they fully clear, immediately transition to kneebar on the straightening leg or disengage to pass their guard from the top position. → Leads to [[Positions/Open Guard]]
-- **Rolling with rotation - opponent barrel rolls in the direction of heel rotation to relieve torsional pressure on the knee** (Effectiveness: Medium) - Your Response: Follow their roll by adjusting your body angle to maintain the rotational vector. If they roll far enough to expose their back, release the heel hook and transition to back control instead. Keep the heel cup tight throughout their movement. → Leads to [[Positions/Leg Entanglement]]
-- **Counter leg entanglement - opponent grabs your exposed foot and initiates their own heel hook or ankle lock attack** (Effectiveness: Medium) - Your Response: If you have positional superiority (deeper entanglement, better heel access), accelerate your finish before their counter develops. If in neutral position, disengage your endangered leg by pulling your knee to your chest and circling free, then re-enter with dominant angle. → Leads to [[Positions/Leg Entanglement]]
+- **Rolling with rotation - opponent barrel rolls in the direction of heel rotation to relieve torsional pressure on the knee** (Effectiveness: Medium) - Your Response: Follow their roll without turning the heel any further: their own roll already loads the knee. If they roll far enough to expose their back, release the heel hook and transition to back control instead. Keep the heel cup tight throughout their movement. → Leads to [[Positions/Leg Entanglement]]
+- **Counter leg entanglement - opponent grabs your exposed foot and initiates their own heel hook or ankle lock attack** (Effectiveness: Medium) - Your Response: Do not turn the heel faster to beat their counter. Disengage your endangered leg by pulling your knee to your chest and circling free, then re-enter with dominant angle. → Leads to [[Positions/Leg Entanglement]]
 
 
 </section>
@@ -358,7 +358,7 @@ Attacking with the outside heel hook from leg entanglement requires establishing
 ### 5. Jerking or suddenly accelerating rotational force on the heel
 
 - **Consequence**: Catastrophic knee ligament damage to training partner with potential career-ending injury occurring faster than they can tap
-- **Correction**: Always apply progressive, controlled pressure over 5-7 seconds minimum in training. Build the rotation gradually and give your partner time to recognize and respond to the pressure.
+- **Correction**: Always apply progressive, controlled pressure over 5-7 seconds minimum, in competition too, and stop when the slack is gone. Build the rotation gradually and give your partner time to recognize and respond to the pressure.
 
 ### 6. Neglecting to control the opponent's free leg before committing to the finish
 
@@ -390,10 +390,10 @@ Execute the complete 7-step finishing sequence from established leg entanglement
 Partner provides gradually increasing resistance using specific defenses: boot defense, knee line clearing, and rolling escapes. Attacker practices recognizing each defense and applying the appropriate counter-response while maintaining controlled application speed. Start at 30% resistance and increase by 10% each round.
 
 **Phase 4: Positional Sparring from Leg Entanglement** - Live application with full resistance in controlled rounds
-Begin rounds from established leg entanglement with both partners working at full resistance. Attacker works for the outside heel hook finish while defender works for escape. 2-minute rounds with mandatory tap-early culture. Focus on recognizing when the outside angle is available versus when to transition to alternative attacks.
+Begin rounds from established leg entanglement with both partners working at full resistance. Attacker works for the outside heel hook finish while defender works for escape. 2-minute rounds with mandatory tap-early culture. Focus on recognizing when the outside angle is available versus when to transition to alternative attacks. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 **Phase 5: Entry-to-Finish Integration** - Connecting entries from various positions to the complete finishing sequence
-Start from standing, guard passing, or guard playing positions and work the full sequence of entry, entanglement establishment, outside angle development, and controlled finish. Builds the complete attacking chain from initial engagement through submission. Only with experienced training partners who have completed phases 1-4.
+Start from standing, guard passing, or guard playing positions and work the full sequence of entry, entanglement establishment, outside angle development, and controlled finish. Builds the complete attacking chain from initial engagement through submission. Only with experienced training partners who have completed phases 1-4. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

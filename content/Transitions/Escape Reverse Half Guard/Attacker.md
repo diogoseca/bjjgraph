@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Reverse Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Escape from Reverse Half Guard as the bottom player. Complete guide covering hip rotation mechanics, frame establishment, timing windows, and guard recovery techniques."
+description: "Escape Reverse Half Guard starts with your back to them. Push a frame into their hip, turn as their weight or grips shift, then set up a knee shield."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Escape from Reverse Half Guard as the bottom player. C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Reverse Half Guard Attacker",
-  "description": "Execute the Escape from Reverse Half Guard as the bottom player. Complete guide covering hip rotation mechanics, frame establishment, timing windows, and guard recovery techniques.",
+  "description": "Escape Reverse Half Guard starts with your back to them. Push a frame into their hip, turn as their weight or grips shift, then set up a knee shield.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

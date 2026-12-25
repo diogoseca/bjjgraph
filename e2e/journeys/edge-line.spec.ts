@@ -1,7 +1,7 @@
 import { expect, test, type Browser, type Page } from "@playwright/test"
 
 /**
- * ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.427.0), in the page as a player has it: the real cards, buttons, drawer and
+ * ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.428.0), in the page as a player has it: the real cards, buttons, drawer and
  * hand. A dot linked to the place you stand on that is out of sight stands on the edge its line leaves by; dots that would touch are
  * one number. The rule itself, frame by frame against the wire, needs no browser: tests/edge_line.test.mjs (73 mutants). Here:
  *   at rest and in EVERY frame the map draws under a real drag, at 390x631, 390x691 and 1280x800, Side Control Top (the busiest

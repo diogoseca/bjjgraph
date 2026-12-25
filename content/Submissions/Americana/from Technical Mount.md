@@ -118,7 +118,7 @@ The Americana from Technical Mount exploits the asymmetric leg positioning and s
 
 This submission is most commonly available when the opponent bends their near arm defensively to protect against armbar attempts from technical mount. The posture of tucking the elbow creates the ideal Americana starting configuration: a bent arm with the wrist accessible near the mat. This relationship makes the Americana the natural counterpart to the armbar in the technical mount submission chain. When the opponent extends their arm, the armbar is available. When they bend it to defend, the Americana opens. Understanding this binary threat is essential for maximizing finishing efficiency from technical mount.
 
-The finishing mechanics require a slow, paint-brush rotation of the opponent's elbow toward their head while the wrist remains anchored to the mat. The torque attacks the glenohumeral joint through combined external rotation and abduction, creating progressive pressure that forces the tap. Speed control is critical due to the shoulder joint's vulnerability to sudden rotational force. The posted leg provides base stability throughout the finishing sequence, allowing the attacker to commit fully to the rotational pressure without risking position loss.
+The finishing mechanics require a slow, paint-brush slide of the opponent's wrist toward their hip while the elbow stays low on the mat. The torque attacks the glenohumeral joint through combined external rotation and abduction, creating progressive pressure that forces the tap. Speed control is critical due to the shoulder joint's vulnerability to sudden rotational force. The posted leg provides base stability throughout the finishing sequence, allowing the attacker to commit fully to the rotational pressure without risking position loss.
 
 **Starting Position**: [[Positions/Mount/Technical Mount]] · **From**: [[Positions/Mount/Technical Mount]] (Top)
 
@@ -205,7 +205,7 @@ The finishing mechanics require a slow, paint-brush rotation of the opponent's e
 
 - Apply the paint-brush rotation slowly and progressively—the shoulder joint is vulnerable to sudden rotational injury
 
-- Drive the opponent's elbow toward their ear while keeping the wrist firmly anchored to create maximum glenohumeral torque
+- Slide the opponent's wrist toward their hip while keeping the elbow low and pinned to create maximum glenohumeral torque
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -223,9 +223,9 @@ The finishing mechanics require a slow, paint-brush rotation of the opponent's e
 
 - **Adjust hip position for leverage**: Shift your hips slightly toward the trapped arm side, loading your weight onto the opponent's should...
 
-- **Execute the paint-brush rotation**: Drive the opponent's elbow along the mat toward their ear using a slow, controlled sweeping motion w...
+- **Execute the paint-brush rotation**: Slide the opponent's wrist along the mat toward their hip using a slow, controlled sweeping motion w...
 
-- **Apply progressive finishing pressure**: Continue the rotational arc steadily, monitoring the opponent's shoulder tension and body language f...
+- **Apply progressive finishing pressure**: Continue the arc slowly to the first firm resistance in the shoulder, wherever their hand is by then...
 
 
 ### Common Mistakes
@@ -239,9 +239,9 @@ The finishing mechanics require a slow, paint-brush rotation of the opponent's e
   - Consequence: Opponent retracts their arm during the threading motion, escaping the submission setup entirely and forcing a reset. Energy is wasted and the opponent is now alert to the Americana threat.
   - Correction: Ensure the wrist is firmly planted on the mat with full chest weight assistance before threading the underhook. The wrist pin is the foundation—everything fails without it.
 
-- **Rotating the opponent's arm outward (away from the body) instead of driving the elbow toward the head**
+- **Rotating the opponent's arm outward (away from the body) instead of sliding the wrist toward the hip**
   - Consequence: Force is directed into the elbow joint rather than the shoulder, reducing submission effectiveness and potentially allowing the opponent to straighten the arm and escape the figure-four configuration.
-  - Correction: Drive the elbow in an arc toward the opponent's ear while keeping the wrist anchored. The paint-brush motion follows the mat surface in a sweeping arc, not a lateral push away from the body.
+  - Correction: Slide the wrist in an arc toward the opponent's hip while keeping the elbow pinned. The paint-brush motion follows the mat surface in a sweeping arc, not a lateral push away from the body.
 
 
 </section>
@@ -289,7 +289,7 @@ The finishing mechanics require a slow, paint-brush rotation of the opponent's e
 
 - Straighten the trapped arm before the figure-four locks to deny the grip, then immediately retract the elbow tight to the body and use the free arm to frame against the attacker's hip to prevent re-isolation
 
-- Bridge explosively toward the posted leg side during the attacker's weight shift for the finish, creating space to turn to the side and insert a knee shield for half guard recovery
+- Bridge explosively toward the posted leg side during the attacker's weight shift, before the arm turns, creating space to turn to the side and insert a knee shield for half guard recovery
 
 - Grip fight the figure-four by inserting the free hand between the attacker's wrist connection and peeling it apart before the lock tightens, then immediately protect the arm against the body
 

@@ -116,9 +116,9 @@ description: "The Heel Hook from Honey Hole starts by tightening the inside leg 
 
 The heel hook from Honey Hole represents the highest-percentage leg lock finish in modern no-gi grappling. The Honey Hole position, also known as Inside Sankaku or 411, creates an inside leg triangle configuration that traps the opponent's leg and exposes the heel for rotational attack. This specific entanglement provides superior heel access compared to outside ashi garami or standard ashi positions because the inside triangle prevents the primary rotational escape that defends against most heel hooks.
 
-The finishing mechanics involve a specific grip sequence: securing upper body control to prevent rotation, exposing the heel by stripping the foot free, establishing a cup grip with fingers on top and thumb underneath, then applying rotational force toward the opponent's little toe while using hip extension to amplify breaking pressure. The inside leg triangle maintains knee-line control throughout, ensuring the opponent cannot rotate their knee away from the attack vector.
+The finishing mechanics involve a specific grip sequence: securing upper body control to prevent rotation, exposing the heel by stripping the foot free, establishing a cup grip with fingers on top and thumb underneath, then turning slowly toward the opponent's little toe, helped by hip extension, until the slack is gone. The inside leg triangle maintains knee-line control throughout, ensuring the opponent cannot rotate their knee away from the attack vector.
 
-This submission is the primary reason Honey Hole is considered one of the most dominant positions in competition. The combination of positional control and direct submission access creates a situation where the defender has extremely limited time to escape before the finish becomes inevitable. The rotational force attacks the ACL, MCL, and LCL simultaneously, making this one of the most dangerous submissions in the sport and demanding strict adherence to safety protocols during training.
+This submission is the primary reason Honey Hole is considered one of the most dominant positions in competition. The combination of positional control and direct submission access creates a situation where the defender has extremely limited time to escape before the finish becomes inevitable. The rotational force attacks the ACL, MCL, and LCL simultaneously, making this one of the most dangerous submissions in the sport and demanding strict adherence to safety protocols.
 
 **Starting Position**: [[Positions/Ashi Garami/Honey Hole]] · **From**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
@@ -200,11 +200,11 @@ This submission is the primary reason Honey Hole is considered one of the most d
 
 - Expose the heel before gripping — strip the foot free from any hiding position by prying with your near-side hand before committing to the cup grip
 
-- Apply rotational force toward the opponent's little toe using your entire body, not just arm strength — hip bridge and torso rotation amplify breaking pressure
+- Apply rotational force toward the opponent's little toe using your entire body, not just arm strength — hip bridge and torso rotation multiply the force, so move slowly and stop at the first resistance
 
 - Establish upper body control before attacking the heel — gripping their far leg, shorts, or wrist prevents the rotation that defeats most heel hook attempts
 
-- Progress pressure gradually in training — the knee has no pain warning before structural failure, making controlled application essential for partner safety
+- Progress pressure gradually — the knee has no pain warning before structural failure, making controlled application essential for partner safety
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -224,7 +224,7 @@ This submission is the primary reason Honey Hole is considered one of the most d
 
 - **Apply Rotational Breaking Pressure**: Rotate the heel toward the opponent's little toe by turning your wrists and forearms as a unit while...
 
-- **Hip Bridge to Complete Finish**: Bridge your hips upward while maintaining the rotational grip to amplify breaking pressure through y...
+- **Hip Bridge to Complete Finish**: The bridge is only for slack that is still left: if the heel already resists, do not bridge at all. ...
 
 
 ### Common Mistakes
@@ -236,7 +236,7 @@ This submission is the primary reason Honey Hole is considered one of the most d
 
 - **Using only arm strength for rotational breaking force instead of engaging the full posterior chain**
   - Consequence: Insufficient breaking force allows the opponent to resist and grip-fight their way free, while your arms fatigue rapidly and lose grip integrity
-  - Correction: Drive rotation through hip bridge and torso turning, treating your arms as rigid connectors between the heel and your core. The lats, back, and hip extensors provide sustainable force that overwhelms grip-fighting defense.
+  - Correction: Drive rotation through hip bridge and torso turning, treating your arms as rigid connectors between the heel and your core. The lats, back, and hip extensors tire far later than the arms, so the turn stays slow and even until the slack is gone, and there you hold.
 
 - **Shallow cup grip where fingers only reach the mid-foot rather than wrapping fully over the heel bone**
   - Consequence: The grip slips under pressure as the foot slides out, and the shallow angle creates compression on the ankle rather than rotation on the knee, reducing effectiveness and allowing escape
@@ -258,7 +258,7 @@ This submission is the primary reason Honey Hole is considered one of the most d
 
 - Prevent heel exposure at all costs by tucking your foot and curling your toes toward your own body, denying the attacker access to the cup grip
 
-- Commit fully to escape attempts with explosive force — half-committed escapes fail and burn critical energy while the attacker tightens control
+- Commit fully to escape attempts before the heel is held — half-committed escapes fail and burn critical energy while the attacker tightens control; once the heel turns, an explosive move injures the knee: tap
 
 - Recognize when escape is no longer viable and tap immediately — the knee provides no pain warning before structural failure occurs
 
@@ -288,9 +288,9 @@ This submission is the primary reason Honey Hole is considered one of the most d
 ### Escape Paths
 
 
-- Explosive hip rotation into 50-50 guard — rotate your entire body toward opponent's legs to establish symmetrical entanglement and neutralize their inside position
+- Explosive hip rotation into 50-50 guard before the heel is held — rotate your entire body toward opponent's legs to establish symmetrical entanglement and neutralize their inside position
 
-- Inversion escape to turtle or open guard — roll away from the opponent while threading your free leg to disrupt the triangle configuration
+- Inversion escape to turtle or open guard, only before the heel is held — roll away from the opponent while threading your free leg to disrupt the triangle configuration
 
 - Grip strip to standing — clear the heel grip with two-on-one fighting, extract your leg during the brief window, and stand up to disengage completely
 

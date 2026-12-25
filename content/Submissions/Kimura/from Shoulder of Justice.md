@@ -116,7 +116,7 @@ description: "The Kimura from Shoulder of Justice waits for them to push your sh
 
 The Kimura from Shoulder of Justice exploits the positional dilemma inherent in this crushing side control variation. When the top player drives intense shoulder pressure into the opponent's jaw, the natural defensive reaction is to extend the near arm to push away the source of discomfort. This arm extension creates the opening for a figure-four grip that attacks the shoulder joint through forced internal rotation, making the Kimura one of the highest-percentage submissions from this position because the setup flows directly from the opponent's instinctive defensive response.
 
-The biomechanical advantage is significant. The Shoulder of Justice pins the opponent flat, limits their hip mobility through connected hips, and drives their head away from the attack—all of which compromise the defensive posture needed to prevent the kimura. The figure-four grip creates a two-on-one mechanical advantage against the shoulder's rotational limits, and the top player can drive the rotation using their entire body weight while the pinned opponent has minimal leverage to resist. The finish can be applied by rotating the arm behind the opponent's back in the traditional paint-brush motion, or by stepping over the head into a belly-down position for greater leverage when the opponent clasps their hands defensively.
+The biomechanical advantage is significant. The Shoulder of Justice pins the opponent flat, limits their hip mobility through connected hips, and drives their head away from the attack—all of which compromise the defensive posture needed to prevent the kimura. The figure-four grip creates a two-on-one mechanical advantage against the shoulder's rotational limits, and the top player can turn the arm slowly with the whole upper body while the pinned opponent has minimal leverage to resist. The finish can be applied by rotating the arm behind the opponent's back in the traditional paint-brush motion, or by stepping over the head into a belly-down position for greater leverage when the opponent clasps their hands defensively.
 
 Strategically, this submission creates a powerful dilemma: the opponent must choose between enduring unbearable jaw pressure or extending an arm that will be immediately attacked. This lose-lose dynamic makes the Kimura from Shoulder of Justice a cornerstone technique for pressure-based top control practitioners who systematically funnel defensive reactions into submission opportunities.
 
@@ -222,7 +222,7 @@ Strategically, this submission creates a powerful dilemma: the opponent must cho
 
 - **Transition weight for rotational clearance**: Release your shoulder pressure from their jaw and sit your hips back slightly to create the rotation...
 
-- **Apply controlled finishing rotation**: Drive their hand in a slow, controlled arc toward their opposite hip. The rotation forces internal r...
+- **Apply controlled finishing rotation**: Drive their hand in a slow, controlled arc toward their opposite hip. The arc turns the shoulder inw...
 
 - **Counter clasped-hands defense or secure the tap**: If the opponent clasps their hands together to resist the rotation, step your far leg over their hea...
 
@@ -302,7 +302,7 @@ Strategically, this submission creates a powerful dilemma: the opponent must cho
 **Traditional Paint-Brush Kimura**: Standard finish rotating the opponent's forearm behind their back toward the opposite hip. The attacker maintains side position with their chest over the opponent while driving the figure-four rotation using upper body torque and hip pressure. (When to use: When you have a secure figure-four grip and the opponent is not clasping their hands or has weak grip defense)
 
 
-**Belly-Down Kimura Finish**: Step the far leg over the opponent's head and drop to a belly-down position to generate significantly greater rotational leverage. The prone position uses hip extension and full body weight to break even the strongest clasped-hands defense. (When to use: When the opponent clasps their hands together to defend and the traditional finish lacks sufficient leverage to break the grip)
+**Belly-Down Kimura Finish**: Step the far leg over the opponent's head and drop to a belly-down position to generate significantly greater rotational leverage. The prone position uses hip extension to open a clasped-hands defense. Go slowly, and stop the moment the hands come apart. (When to use: When the opponent clasps their hands together to defend and the traditional finish lacks sufficient leverage to break the grip)
 
 
 **Kimura to Back Take**: Use the kimura grip as a control handle to rotate the opponent to their side or stomach, then release the submission grip and transition to back control with hooks. The figure-four grip prevents the opponent from defending the rotation. (When to use: When the opponent successfully defends the submission finish but you maintain the grip and can use it to manipulate their body position)

@@ -191,7 +191,7 @@
       {
         "step_number": 6,
         "action": "Apply Progressive Finishing Pressure",
-        "description": "Sit up tall and lean forward over the opponent's trapped arm while maintaining hip control. The combination of your body weight, perpendicular hip position, and leg pressure creates rotational torque on the shoulder joint. Apply pressure slowly and progressively over 4-6 seconds until the opponent taps.",
+        "description": "Sit up tall and lean forward over the opponent's trapped arm while maintaining hip control. The combination of your body weight, perpendicular hip position, and leg pressure creates rotational torque on the shoulder joint. Apply pressure slowly and progressively over 4-6 seconds; as soon as the shoulder resists, hold there and wait for the tap.",
         "timing": "4-6 seconds minimum for safe pressure application"
       }
     ],
@@ -205,7 +205,7 @@
       {
         "counter": "Forward roll escape over the trapped shoulder to relieve rotational pressure",
         "effectiveness": "Medium",
-        "your_response": "Maintain tight hip control by gripping their far hip or belt; follow the roll by adjusting your angle and re-establishing the perpendicular finishing position",
+        "your_response": "Maintain tight hip control by gripping their far hip or belt; if they roll anyway, follow with your hips without leaning on the shoulder, and go on slowly only once they lie still",
         "targets_outcome": "Butterfly Guard/Bottom"
       },
       {
@@ -239,7 +239,7 @@
       {
         "error": "Rushing the finish with jerky or explosive pressure instead of progressive application",
         "consequence": "Serious risk of catastrophic injury to training partner's shoulder from sudden rotational force, including potential rotator cuff tears or labrum damage",
-        "correction": "Apply finishing pressure slowly over 4-6 seconds with controlled forward lean; competitive speed should only ever be used in actual competition"
+        "correction": "Apply finishing pressure slowly over 4-6 seconds with controlled forward lean; in competition too the pressure builds this slowly"
       },
       {
         "error": "Neglecting to flatten opponent's upper body before applying finishing rotation",
@@ -337,7 +337,7 @@
       },
       {
         "question": "What cues show the omoplata has reached the shoulder's end range and a tap is imminent?",
-        "answer": "As you walk your hips away and lean forward, the opponent's shoulder reaches its rotational limit when their elbow points upward and the upper arm can no longer internally rotate. Their torso pins flat with the trapped arm wound tight; at this point even small increments of forward lean generate sharp pressure, so apply the final degrees slowly and expect the tap immediately.",
+        "answer": "As you walk your hips away and lean forward, the opponent's shoulder reaches its rotational limit when their elbow points upward and the upper arm can no longer internally rotate. Their torso pins flat with the trapped arm wound tight; at this point even small increments of forward lean generate sharp pressure, so stop leaning, hold, and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Elbow up, torso flat, arm wound",
         "distractors": {
@@ -352,7 +352,7 @@
       },
       {
         "question": "What is the proper speed for applying finishing pressure in training, and why is this critical?",
-        "answer": "Finishing pressure must be applied slowly and progressively over a minimum of 4-6 seconds, gradually increasing the forward lean and rotational torque. The shoulder joint is vulnerable to sudden catastrophic damage including rotator cuff tears and labrum injuries requiring surgical intervention. Competition-speed application must never be used in training.",
+        "answer": "Finishing pressure must be applied slowly and progressively over a minimum of 4-6 seconds, gradually increasing the forward lean and rotational torque. The shoulder joint is vulnerable to sudden catastrophic damage including rotator cuff tears and labrum injuries requiring surgical intervention. In competition too it builds this slowly.",
         "safety_critical": true,
         "answer_line": "Slow, gradual over 4-6 seconds",
         "distractors": {
@@ -488,7 +488,7 @@
       },
       {
         "action": "Forward roll over the trapped shoulder to relieve rotational pressure and scramble to neutral",
-        "when_to_use": "Late stage when the omoplata is partially locked but attacker has not yet secured your far hip with their grip",
+        "when_to_use": "Late stage when the omoplata is partially locked but attacker has not yet secured your far hip with their grip and your shoulder is not under pressure yet; once it is, do not roll: tap",
         "targets_outcome": "Butterfly Guard/Bottom",
         "if_successful": "Relieve all shoulder pressure and scramble back to neutral position in the opponent's guard",
         "risk": "Medium; if attacker follows the roll with maintained hip control, you may end up in a worse finishing position"
@@ -496,8 +496,8 @@
     ],
     "escape_paths": [
       "Early arm withdrawal by pulling the trapped arm free and posturing upward before the leg clears over the shoulder",
-      "Forward roll escape over the trapped shoulder to relieve rotational pressure before the attacker secures far hip control",
-      "Turn into the attacker by rotating your body toward the attacking leg to reduce the shoulder rotation angle and create space to extract your arm"
+      "Forward roll escape over the trapped shoulder before your shoulder is under pressure and before the attacker secures far hip control",
+      "Turn into the attacker by rotating your body toward the attacking leg to reduce the shoulder rotation angle and create space to extract your arm; once your shoulder is under pressure and it does not go at once, tap"
     ],
     "favorable_outcomes": [
       {
@@ -519,7 +519,7 @@
       {
         "error": "Attempting the forward roll escape after the attacker has already secured far hip control",
         "consequence": "The roll is blocked by the hip grip and the rolling attempt actually accelerates the shoulder rotation, dramatically increasing injury risk",
-        "correction": "Only attempt the forward roll when the attacker's hands are still transitioning from overhook to hip control; if hip control is established, focus on turning into the attacker instead"
+        "correction": "Only attempt the forward roll when the attacker's hands are still transitioning from overhook to hip control; if hip control is established, focus on turning into the attacker instead; if the pressure on your shoulder does not go at once, tap"
       },
       {
         "error": "Extending the trapped arm away from the body while trying to muscle out of the finish",
@@ -598,7 +598,7 @@
       {
         "phase": "Phase 2: Early Defense and Escape Mechanics",
         "focus": "Posture recovery, arm withdrawal, and forward roll techniques",
-        "description": "Practice maintaining posture and extracting the arm during early stages, then transition to forward roll and stack escapes from later stages. Partner applies progressive resistance while you develop the timing for when each defensive option is still viable."
+        "description": "Practice maintaining posture and extracting the arm during early stages, then transition to forward roll and stack escapes from later stages. Partner applies progressive resistance while you develop the timing for when each defensive option is still viable. Roll or stack only before your shoulder is under pressure; once it is, tap."
       },
       {
         "phase": "Phase 3: Positional Sparring Defense",

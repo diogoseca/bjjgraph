@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Ashi Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the heel hook from Ashi Garami with early recognition cues, grip stripping sequences, leg extraction mechanics, and counter-positioning strategies."
+description: "Defending the Heel Hook from Ashi Garami, keep the leg straight and point your knee inward to hide the heel. Strip their wrist before the figure four locks."
 ---
 
 
@@ -27,7 +27,7 @@ description: "Defend against the heel hook from Ashi Garami with early recogniti
     {
       "@type": "HowToStep",
       "name": "Boot defense by straightening the trapped leg and pointing the knee inward toward the attacker",
-      "text": "When the attacker has established grip but has not yet generated significant rotational pressure on the knee If successful: Neutralizes rotational force by aligning the knee with the rotation direction, buying time for grip strip or systematic leg extraction",
+      "text": "When the attacker has established grip but has not yet begun to turn the heel If successful: Neutralizes rotational force by aligning the knee with the rotation direction, buying time for grip strip or systematic leg extraction",
       "position": 2
     },
     {
@@ -39,7 +39,7 @@ description: "Defend against the heel hook from Ashi Garami with early recogniti
     {
       "@type": "HowToStep",
       "name": "Roll with the rotation direction to relieve ligament stress while simultaneously working grip strip",
-      "text": "When rotational pressure has already been applied to the knee and grip stripping alone is insufficient to neutralize the immediate threat If successful: Relieves immediate danger on knee ligaments and creates a scramble opportunity to reset or escape",
+      "text": "As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once If successful: Relieves immediate danger on knee ligaments and creates a scramble opportunity to reset or escape",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend against the heel hook from Ashi Garami with early recogniti
       "name": "What defensive options are available at each stage of the heel hook attack from Ashi Garami?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During early heel capture, two-hand the attacker's wrist to strip the grip before the figure-four locks into place. Once the figure-four is established, use boot defense by straightening the leg and pointing the knee inward to neutralize rotation. If rotation has already begun, roll with the direction of force to relieve ligament stress while working to strip grips. If rotational pressure on the knee cannot be neutralized through any available defensive measure, tap immediately to prevent structural ligament damage."
+        "text": "During early heel capture, two-hand the attacker's wrist to strip the grip before the figure-four locks into place. Once the figure-four is established, use boot defense by straightening the leg and pointing the knee inward to neutralize rotation. You have one try, as the grip closes and before the heel turns: roll with them, never against the turn. Once the heel turns, tap immediately; do not go through every defense first."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend against the heel hook from Ashi Garami with early recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Ashi Garami Defender",
-  "description": "Defend against the heel hook from Ashi Garami with early recognition cues, grip stripping sequences, leg extraction mechanics, and counter-positioning strategies.",
+  "description": "Defending the Heel Hook from Ashi Garami, keep the leg straight and point your knee inward to hide the heel. Strip their wrist before the figure four locks.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -281,7 +281,7 @@ Defending the heel hook from Ashi Garami demands early recognition and immediate
 
 ### 2. Boot defense by straightening the trapped leg and pointing the knee inward toward the attacker
 
-- **When to use**: When the attacker has established grip but has not yet generated significant rotational pressure on the knee
+- **When to use**: When the attacker has established grip but has not yet begun to turn the heel
 - **Targets**: [[Positions/Ashi Garami]]
 - **If successful**: Neutralizes rotational force by aligning the knee with the rotation direction, buying time for grip strip or systematic leg extraction
 - **Risk**: Straightening the leg can expose the ankle for a straight ankle lock transition if the attacker reads the defense
@@ -295,7 +295,7 @@ Defending the heel hook from Ashi Garami demands early recognition and immediate
 
 ### 4. Roll with the rotation direction to relieve ligament stress while simultaneously working grip strip
 
-- **When to use**: When rotational pressure has already been applied to the knee and grip stripping alone is insufficient to neutralize the immediate threat
+- **When to use**: As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once
 - **Targets**: [[Positions/Ashi Garami]]
 - **If successful**: Relieves immediate danger on knee ligaments and creates a scramble opportunity to reset or escape
 - **Risk**: Rolling can give the attacker back exposure and enable transition to a belly-down heel hook with enhanced finishing leverage
@@ -311,8 +311,8 @@ Defending the heel hook from Ashi Garami demands early recognition and immediate
 <p class="section-subtitle">How do you escape Heel Hook from Ashi Garami?</p>
 
 - Two-hand grip strip on the attacker's wrist followed by leg straightening and systematic extraction through hip escape and connection point clearing
-- Boot defense to neutralize immediate rotation, then backstep to clear the inside hook and recover standing base position
-- Roll with the rotation direction to relieve ligament pressure, then scramble to standing while stripping the remaining entanglement grips
+- Boot defense before the heel turns, then backstep to clear the inside hook and recover standing base position
+- Before the heel turns, roll in the direction they will turn it to relieve ligament pressure, then scramble to standing while stripping the remaining entanglement grips
 
 
 </section>
@@ -344,7 +344,7 @@ Neutralize the heel hook attempt through boot defense or grip stripping without 
 ### 1. Waiting for pain signals before tapping to the heel hook
 
 - **Consequence**: Knee ligament structural failure occurs before pain is felt due to low receptor density in the ACL, MCL, and LCL, resulting in tears that require surgical reconstruction and six to twelve months of rehabilitation
-- **Correction**: Tap immediately when rotational pressure is felt on the knee that cannot be neutralized through defensive positioning, regardless of current pain level—positional recognition must replace pain as the tap trigger
+- **Correction**: Tap immediately when rotational pressure is felt on the knee, regardless of current pain level—positional recognition must replace pain as the tap trigger
 
 ### 2. Explosively ripping the trapped leg out of the entanglement in a panic response
 
@@ -372,13 +372,13 @@ Neutralize the heel hook attempt through boot defense or grip stripping without 
 <p class="section-subtitle">How do you train defense against Heel Hook from Ashi Garami?</p>
 
 **Phase 1: Recognition and Tap Timing** - Identifying heel hook attack stages and developing safe tap habits
-Partner walks through the heel hook sequence at slow speed while you practice identifying each stage: heel capture, figure-four establishment, foot clamping, knee line control, and rotation initiation. Practice tapping at the correct moment—when rotational pressure begins that you cannot immediately neutralize—rather than waiting for pain. Build the critical habit of early positional recognition and immediate tap response.
+Partner walks through the heel hook sequence at slow speed while you practice identifying each stage: heel capture, figure-four establishment, foot clamping, knee line control, and rotation initiation. Practice tapping at the correct moment—as soon as the heel begins to turn—rather than waiting for pain. Build the critical habit of early positional recognition and immediate tap response.
 
 **Phase 2: Grip Stripping Under Pressure** - Breaking heel hook grips before figure-four solidifies
 Partner attacks the heel hook at moderate speed with increasing grip tenacity. Practice the two-hand grip strip on their wrist, focusing on timing the strip during the brief transition window between single-hand heel capture and completed figure-four configuration. Develop sensitivity to the moment where the grip is most vulnerable to stripping.
 
 **Phase 3: Integrated Escape Sequences** - Chaining defensive responses with systematic leg extraction
-Partner attacks with full technique at controlled intensity. Practice chaining defensive responses in sequence: boot defense to neutralize immediate rotation, grip strip to break heel control, then systematic leg extraction through hip escape and connection point clearing. Build fluid multi-step defensive sequences rather than isolated individual techniques.
+Partner attacks with full technique at controlled intensity. Practice chaining defensive responses in sequence: boot defense before the heel turns, grip strip to break heel control, then systematic leg extraction through hip escape and connection point clearing. Build fluid multi-step defensive sequences rather than isolated individual techniques.
 
 **Phase 4: Live Defensive Sparring** - Defending heel hooks in dynamic competitive exchanges
 Positional sparring starting in Ashi Garami with the partner attacking heel hooks at increasing intensity levels. Practice maintaining composure under pressure, reading attack timing, selecting appropriate defensive responses based on the attack stage, and escaping to safe positions. Include scenarios where tapping is the correct and intelligent defensive choice to reinforce safety-first awareness.

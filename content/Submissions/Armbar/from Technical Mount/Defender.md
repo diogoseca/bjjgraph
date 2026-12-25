@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Technical Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the Armbar from Technical Mount in BJJ. Recognition cues, arm protection strategies, escape timing, grip defense, and survival techniques against this high-percentage submission."
+description: "In the Armbar from Technical Mount, their base is weakest as the leg swings over. Block it with your free hand and keep the trapped arm bent and gripped."
 ---
 
 
@@ -59,7 +59,7 @@ description: "Defend and escape the Armbar from Technical Mount in BJJ. Recognit
       "name": "Technical Mount armbar: what do you do first to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately grip your own collar or clasp your hands together, keeping the threatened elbow bent at 90 degrees or greater. This bent-arm position is structurally resistant to extension and buys time for secondary defensive actions. The grip must be established before the attacker secures full two-on-one wrist control — once they have both hands on your wrist with the arm extended, the submission is effectively complete and only the tap remains."
+        "text": "Immediately grip your own collar or clasp your hands together, keeping the threatened elbow bent at a right angle or tighter. This bent-arm position is structurally resistant to extension and buys time for secondary defensive actions. The grip must be established before the attacker secures full two-on-one wrist control — once they have both hands on your wrist with the arm extended, the submission is effectively complete and only the tap remains."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend and escape the Armbar from Technical Mount in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Technical Mount Defender",
-  "description": "Defend and escape the Armbar from Technical Mount in BJJ. Recognition cues, arm protection strategies, escape timing, grip defense, and survival techniques against this high-percentage submission.",
+  "description": "In the Armbar from Technical Mount, their base is weakest as the leg swings over. Block it with your free hand and keep the trapped arm bent and gripped.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -202,7 +202,7 @@ description: "Defend and escape the Armbar from Technical Mount in BJJ. Recognit
 
 Defending the Armbar from Technical Mount is one of the most challenging defensive scenarios in Brazilian Jiu-Jitsu because the attacker has already achieved the dominant arm isolation and leg positioning that precedes the finish. The defender's priority hierarchy is strict and non-negotiable: protect the trapped arm first by keeping it bent and gripped to the body, control the attacker's leg to prevent the swing-over, and exploit the attacker's transition windows to create escape opportunities. The margin for error is extremely small — once the attacker completes the swing-over and sits back with the arm extended, the submission is functionally complete and continued resistance risks serious injury.
 
-The critical defensive principle is that a bent arm cannot be armbarred. As long as the defender maintains their elbow at 90 degrees or greater with the hand gripping their own collar, clasping the opposite hand, or grabbing their own shoulder, the attacker cannot complete the hyperextension. Every defensive action — framing, escaping, grip fighting — must be performed while maintaining this bent-arm protection. Understanding the timing distinction between a defensible position and a finished submission is the foundation of armbar survival from Technical Mount.
+The critical defensive principle is that a bent arm cannot be armbarred. As long as the defender keeps their elbow bent at a right angle or tighter with the hand gripping their own collar, clasping the opposite hand, or grabbing their own shoulder, the attacker cannot complete the hyperextension. Every defensive action — framing, escaping, grip fighting — must be performed while maintaining this bent-arm protection. Understanding the timing distinction between a defensible position and a finished submission is the foundation of armbar survival from Technical Mount.
 
 **Opponent's Starting Position**: [[Positions/Mount/Technical Mount]] (Top)
 
@@ -268,13 +268,13 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 
 <p class="section-subtitle">What are the key principles for defending Armbar from Technical Mount?</p>
 
-- Keep the trapped arm bent at 90 degrees or greater at all times — a straightened arm is a finished armbar
+- Keep the trapped arm bent at a right angle or tighter at all times — a straightened arm is a finished armbar
 - Grip your own collar, clasp hands, or grab your opposite shoulder the instant you feel arm isolation beginning
 - Time escape attempts during the attacker's swing-over transition when their base is weakest and most compromised
 - Turn your body toward the trapped arm rather than pulling away to prevent full extension and improve escape angles
 - Use your free hand to control the attacker's swinging leg to prevent completion of the step-over
 - Maintain defensive composure under pressure — panic creates arm extension which accelerates the submission
-- If the arm reaches full extension with hips engaged, tap immediately to prevent serious elbow injury
+- If your arm is pulled straight and you cannot bend it again at once, tap immediately; do not wait for the hips to press
 
 
 </section>
@@ -326,7 +326,7 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 <p class="section-subtitle">How do you escape Armbar from Technical Mount?</p>
 
 - Stack defense: follow the attacker as they sit back by bridging forward with hips, driving into them to compress the space and create opportunity to extract the arm and recover guard
-- Hitchhiker escape: rotate toward the trapped arm's direction, rolling to your belly to relieve hyperextension pressure and extract the elbow past the attacker's hip fulcrum
+- Hitchhiker escape, while the elbow is still bent: rotate toward the trapped arm's direction, rolling to your belly to relieve hyperextension pressure and extract the elbow past the attacker's hip fulcrum
 - Bridge during swing-over: time an explosive bridge during the leg transition to displace the attacker's base and recover to closed guard before the armbar is secured
 - Arm extraction and guard recovery: turn the thumb down and pull the elbow tight to your ribs during a momentary grip release, then immediately shrimp to recover half guard or full guard
 
@@ -341,7 +341,7 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 
 ### → [[Positions/Closed Guard]]
 
-Time an explosive bridge during the attacker's swing-over phase or sit-back, following their momentum to stack them and recover to closed guard position before the armbar is secured
+Time an explosive bridge during the attacker's swing-over phase, following their momentum to stack them and recover to closed guard position before the armbar is secured
 
 
 
@@ -395,10 +395,10 @@ Partner slowly demonstrates the armbar setup sequence from Technical Mount while
 Partner establishes Technical Mount and works to isolate and extend your arm at progressive resistance levels. Practice maintaining the bent-arm position through collar grip or hand clasp against figure-four breaks, stacking, and wrist manipulation. Build grip endurance and learn which grip variations resist specific breaking methods most effectively.
 
 **Phase 3: Escape Timing** - Capitalizing on transition windows for escape
-Partner performs the full armbar sequence from Technical Mount at controlled speed. Practice bridging during the swing-over, stacking during the sit-back, and turning in during the finish. Partner adjusts speed to match your defensive timing and develop sensitivity to the correct moments for each escape path.
+Partner performs the full armbar sequence from Technical Mount at controlled speed. Practice bridging during the swing-over, stacking during the sit-back, and turning in during the finish. Partner adjusts speed to match your defensive timing and develop sensitivity to the correct moments for each escape path. Partner stops the moment the arm is straight; then tap.
 
-**Phase 4: Live Defense** - Full resistance survival and escape
-Positional sparring from Technical Mount bottom against full-resistance armbar attacks. Goal is either escape or survival for a specified time period. Partner attacks with competition intensity while you apply all defensive skills. Track success rate over multiple rounds and identify which defensive phase needs improvement.
+**Phase 4: Live Defense** - Full resistance defense and escape
+Positional sparring from Technical Mount bottom against full-resistance armbar attacks. Goal is to escape before the arm is straight; once it is, tap at once and begin again. Partner attacks with competition intensity while you apply all defensive skills. Track success rate over multiple rounds and identify which defensive phase needs improvement.
 
 
 

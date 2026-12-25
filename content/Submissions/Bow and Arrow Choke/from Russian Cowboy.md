@@ -182,7 +182,7 @@ Strategically, this choke fits naturally into the Russian Cowboy attack chain al
 
 - **Secure pant or hip control**: Release your underhook and grip the opponent's far-side pant leg near the knee, or hook their hip wi...
 
-- **Begin the extension and angle change**: Start falling to your back while simultaneously extending your hooking leg and pulling the pant grip...
+- **Begin the extension and angle change**: Lower yourself slowly to your back, without falling, while extending your hooking leg and pulling th...
 
 - **Complete the bow-and-arrow stretch**: Fully extend your hooking leg while arching your back slightly and pulling the collar grip toward yo...
 
@@ -224,7 +224,7 @@ Strategically, this choke fits naturally into the Russian Cowboy attack chain al
 
 - Address the collar grip and the leg hook as connected threats—solving one without the other allows the attacker to cycle back to the choke
 
-- Recognize the point of no return: once the pant grip is secured and the attacker begins the extension, survival requires immediate rotation rather than grip fighting
+- Recognize the point of no return: once the pant grip is secured and the attacker begins the extension, tap immediately; the rotation belongs before the pant grip
 
 
 ### Recognition Cues

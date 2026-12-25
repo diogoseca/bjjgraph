@@ -224,7 +224,7 @@ Strategically, this Americana integrates into a powerful submission chain from r
 
 - Time bridge and hip escape attempts for moments when the attacker lifts chest pressure to work on arm control
 
-- Tap early and clearly when the shoulder reaches its rotational limit—there is no benefit to testing your joint integrity in training
+- Tap early and clearly before the shoulder reaches its rotational limit—there is no benefit to testing your joint integrity
 
 - Combine grip defense with systematic hip escapes rather than relying on either strategy in isolation
 

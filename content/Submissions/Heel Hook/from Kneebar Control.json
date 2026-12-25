@@ -24,7 +24,7 @@
     "gi": 45,
     "nogi": 45
   },
-  "overview": "The heel hook from kneebar control exploits a fundamental defensive dilemma in the leg lock game. When an attacker establishes kneebar control and threatens knee hyperextension, the defender's natural response is to bend the knee strongly, preventing the straight-line extension that powers the kneebar. This bent-knee defense, while effective against the kneebar, directly exposes the heel for a rotational attack — creating a catch-22 where defending one submission opens vulnerability to another.\n\nThis transition represents a core concept in systematic leg lock play: submissions exist in chains rather than isolation. The attacker reads defensive reactions and redirects to whichever attack the defense creates. From kneebar control, the grip change is mechanically straightforward — shifting from arms hugging the leg across the torso to hands cupping the heel with rotational control — but the attacking vector changes dramatically from linear extension to rotational torsion against the knee's ligamentous structures.\n\nThe danger level escalates significantly with this transition. Kneebars provide relatively clear proprioceptive feedback, giving defenders time to recognize pressure and tap. Heel hooks attack the ACL, MCL, and LCL with far less warning, as rotational damage to these structures often occurs before the defender perceives pain. This makes the heel hook from kneebar control one of the most dangerous transitions in grappling, demanding strict adherence to safety protocols during training.",
+  "overview": "The heel hook from kneebar control exploits a fundamental defensive dilemma in the leg lock game. When an attacker establishes kneebar control and threatens knee hyperextension, the defender's natural response is to bend the knee strongly, preventing the straight-line extension that powers the kneebar. This bent-knee defense, while effective against the kneebar, directly exposes the heel for a rotational attack — creating a catch-22 where defending one submission opens vulnerability to another.\n\nThis transition represents a core concept in systematic leg lock play: submissions exist in chains rather than isolation. The attacker reads defensive reactions and redirects to whichever attack the defense creates. From kneebar control, the grip change is mechanically straightforward — shifting from arms hugging the leg across the torso to hands cupping the heel with rotational control — but the attacking vector changes dramatically from linear extension to rotational torsion against the knee's ligamentous structures.\n\nThe danger level escalates significantly with this transition. A kneebar can already injure the knee before pain comes. A heel hook adds rotation, which loads the ACL, MCL, and LCL at once, and the damage often occurs before the defender perceives pain. This makes the heel hook from kneebar control one of the most dangerous transitions in grappling, demanding strict adherence to safety protocols.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -53,7 +53,7 @@
         "recovery_time": "3-6 months, potential permanent mobility issues"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to maximum force in training. NEVER apply sudden rotational force.",
+    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to the point where the slack is gone. NEVER apply sudden rotational force.",
     "tap_signals": [
       "Verbal tap (primary signal)",
       "Physical hand tap on opponent or mat",
@@ -166,7 +166,7 @@
       "Maintain leg entanglement control throughout the grip transition — never release legs to adjust hands",
       "Overlap the attacks during transition by securing the heel before fully releasing kneebar pressure",
       "Control the opponent's hip rotation to prevent them from spinning with the heel hook torque and relieving pressure",
-      "Apply rotational force progressively and slowly — the heel hook finishes with minimal visible movement but devastating structural force",
+      "Apply rotational force progressively and slowly — a heel hook needs almost no movement, and stops when the slack is gone",
       "Use the constant kneebar threat to dictate the opponent's defensive posture and keep them reactive"
     ],
     "setup_requirements": [
@@ -180,7 +180,7 @@
       {
         "step_number": 1,
         "action": "Maintain kneebar pressure",
-        "description": "Continue applying genuine kneebar pressure to force the opponent into a deep bent-knee defensive posture. Pull their leg tight to your chest and drive your hips forward to maintain the threat. This is not a feint — apply enough pressure that the opponent must commit fully to bending their knee to survive.",
+        "description": "Continue applying genuine kneebar pressure, slowly and never past the first resistance of the knee, to force the opponent into a deep bent-knee defensive posture. Pull their leg tight to your chest and drive your hips forward to maintain the threat. This is not a feint — apply enough pressure that the opponent must commit fully to bending their knee to survive.",
         "timing": "2-3 seconds of sustained kneebar threat"
       },
       {
@@ -210,21 +210,21 @@
       {
         "step_number": 6,
         "action": "Clamp and begin rotation",
-        "description": "Squeeze your elbows together, pull the heel tight to your chest, and begin applying slow rotational pressure using your entire upper body — not just your arms. The rotation should come from your torso turning, transmitting force through your locked arms into the heel and creating torsion at the knee. Apply pressure progressively over several seconds.",
-        "timing": "3-5 seconds of slow, progressive rotational pressure"
+        "description": "Squeeze your elbows together, pull the heel tight to your chest, and begin applying slow rotational pressure using your entire upper body — not just your arms. The rotation should come from your torso turning, transmitting force through your locked arms into the heel and creating torsion at the knee. Turn slowly, and only until the slack is gone: then hold there and wait for the tap.",
+        "timing": "3-5 seconds, slowly, until the slack is gone"
       },
       {
         "step_number": 7,
-        "action": "Finish with controlled torque",
-        "description": "Complete the submission by continuing the slow rotational pressure while maintaining your leg entanglement. Keep your legs controlling the opponent's hip to prevent them from rotating with the torque. The finish requires minimal additional movement once the grip and angle are correct — small adjustments in torque are sufficient. In training, wait for the tap and release immediately.",
-        "timing": "2-3 seconds to completion or tap"
+        "action": "Hold and wait for the tap",
+        "description": "Keep the heel where it is while maintaining your leg entanglement. Keep your legs controlling the opponent's hip to prevent them from rotating with the torque. Do not turn any further: there is hardly any warning before the knee gives. Release immediately at the tap; if none comes, let go.",
+        "timing": "Hold without turning further; let go at once at the tap"
       }
     ],
     "common_counters": [
       {
         "counter": "Boot defense — opponent straightens leg forcefully during grip transition to prevent heel capture",
         "effectiveness": "High",
-        "your_response": "Maintain leg entanglement and return to kneebar pressure on the now-straightened leg. The boot defense re-exposes the knee to extension, allowing you to cycle back to the kneebar and force another bent-knee reaction.",
+        "your_response": "Maintain leg entanglement and hold the now-straightened leg: do not press on a knee that is straight already, hold and wait for the tap. The boot defense re-exposes the knee to extension, allowing you to cycle back to the kneebar and force another bent-knee reaction.",
         "targets_outcome": "Kneebar Control/Bottom"
       },
       {
@@ -255,7 +255,7 @@
       {
         "error": "Applying explosive rotational force instead of slow progressive pressure",
         "consequence": "Causes ligament damage before the opponent can tap, potentially causing career-ending ACL or MCL tears that could have been prevented",
-        "correction": "Apply rotation over 3-5 seconds minimum. The finish requires less force than most practitioners expect — slow, steady torque is both safer and more mechanically efficient"
+        "correction": "Apply rotation over 3-5 seconds minimum and stop when the slack is gone. The finish requires less force than most practitioners expect — slow, steady torque is both safer and more mechanically efficient"
       },
       {
         "error": "Cupping the toes or ball of the foot instead of securing the heel bone",
@@ -292,7 +292,7 @@
       {
         "phase": "Phase 4: Live Integration and Competition Simulation",
         "focus": "Integrating the chain into full leg lock exchanges under realistic conditions",
-        "description": "Full positional sparring from various leg entanglements with all submissions available. Practitioner must find kneebar control organically and execute the heel hook redirect against full resistance. Maintain strict safety protocols. Review and analyze decision-making after each round."
+        "description": "Full positional sparring from various leg entanglements with all submissions available. Practitioner must find kneebar control organically and execute the heel hook redirect against full resistance. Maintain strict safety protocols. Review and analyze decision-making after each round. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -313,12 +313,12 @@
       },
       {
         "question": "What physical indicators suggest the heel hook is approaching the breaking point?",
-        "answer": "Key indicators include feeling the opponent's knee begin to rotate involuntarily with your torque, sensing a sudden loss of muscular resistance as ligaments reach their elastic limit, and the opponent's body stiffening reflexively. In training, you must stop well before these indicators become apparent — the moment you feel the knee beginning to give rotationally, immediately reduce pressure and wait for the tap. Heel hooks cause damage before pain signals arrive.",
+        "answer": "The sign to act on is the first resistance once the slack is gone: stop there, hold and wait for the tap. If the opponent's knee begins to rotate with your torque, or the resistance is suddenly lost, the ligaments are at their limit already: let go at once. Heel hooks cause damage before pain signals arrive. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
-        "answer_line": "Knee rotates, resistance fades",
+        "answer_line": "Slack gone, the heel resists",
         "distractors": {
           "plausible": [
-            "Loud pain response from partner",
+            "Your own grip begins to tire",
             "Foot goes numb in the grip"
           ],
           "trap": [
@@ -388,7 +388,7 @@
       },
       {
         "question": "What makes the heel hook from kneebar control more dangerous than the kneebar itself?",
-        "answer": "The kneebar attacks through extension, which provides clear proprioceptive feedback — the defender feels increasing stretch and pressure, allowing time to tap before damage occurs. The heel hook attacks through rotation, which damages the ACL, MCL, and LCL with minimal pain warning. Defenders often do not perceive significant pain until structural damage has already occurred. This reduced feedback window makes the heel hook substantially more dangerous, demanding extremely slow application in training and immediate release on any tap signal.",
+        "answer": "The kneebar attacks through extension, mainly the posterior cruciate ligament and the joint capsule, and it too can do damage before pain comes. The heel hook attacks through rotation, which loads the ACL, MCL, and LCL at once with minimal pain warning. Defenders often do not perceive significant pain until structural damage has already occurred. This makes the heel hook substantially more dangerous, demanding extremely slow application, in competition too, and immediate release on any tap signal.",
         "safety_critical": true,
         "answer_line": "Rotation tears ligaments silently",
         "distractors": {
@@ -403,7 +403,7 @@
       },
       {
         "question": "How should you set up the kneebar-to-heel-hook chain in a competition context?",
-        "answer": "In competition, commit to genuine kneebar pressure first to force the bent-knee defensive reaction. The kneebar must be a real threat, not a feint — apply enough force that the opponent must fully commit to bending their knee. As they commit to defense, redirect to the heel immediately. Time the grip change to coincide with their maximum defensive commitment, when the heel is most exposed and their attention is focused on preventing extension. The transition should feel like a continuous flow rather than two separate attacks.",
+        "answer": "In competition, commit to genuine kneebar pressure first to force the bent-knee defensive reaction. The kneebar must be a real threat, not a feint — build it slowly, stop where the knee first resists, and most opponents bend the knee long before that. As they commit to defense, redirect to the heel immediately. Time the grip change to coincide with their maximum defensive commitment, when the heel is most exposed and their attention is focused on preventing extension. The transition should feel like a continuous flow rather than two separate attacks.",
         "safety_critical": false,
         "answer_line": "Real pressure, then redirect",
         "distractors": {
@@ -453,7 +453,7 @@
       "Recognize that your bent-knee kneebar defense directly exposes your heel — defending one attack must not create another",
       "The grip transition window is your best escape opportunity — act decisively when the attacker releases kneebar pressure to reach for the heel",
       "Protect the heel actively by tucking your foot behind the attacker's body or between their legs where hands cannot reach",
-      "Control your own hip rotation — if a heel hook grip is established, rotate your hips in the direction of torque to relieve pressure",
+      "Control your own hip rotation — while the heel hook grip is not locked yet, turn your hips the same way as the twist, never against it",
       "Tap early and without hesitation if the heel hook grip locks and rotation begins — ligament damage occurs before pain",
       "Fight hands before the grip consolidates rather than trying to escape after the figure-four is locked"
     ],
@@ -465,7 +465,7 @@
     ],
     "defensive_options": [
       {
-        "action": "Boot defense — forcefully straighten your leg during the grip transition window to remove the heel from reach and re-expose the knee to extension rather than rotation",
+        "action": "Boot defense — straighten your leg without a jerk during the grip transition window, and stop before the knee is locked to remove the heel from reach and re-expose the knee to extension rather than rotation",
         "when_to_use": "The moment you feel the attacker's kneebar pressure release as they begin reaching for your heel — this narrow window is when their arm control is weakest",
         "targets_outcome": "Kneebar Control/Bottom",
         "if_successful": "Returns to kneebar defense position where you must now defend the extension threat, but you have eliminated the more dangerous heel hook",
@@ -480,21 +480,21 @@
       },
       {
         "action": "Full leg extraction — explosively pull your entire leg free from the entanglement while the attacker's grips are transitioning",
-        "when_to_use": "When the attacker releases kneebar pressure to reach for the heel and their leg entanglement is momentarily loose — requires explosive movement",
+        "when_to_use": "When the attacker releases kneebar pressure to reach for the heel and their leg entanglement is momentarily loose — only while no hand holds your heel",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Complete escape from the leg entanglement, recovering to a neutral or dominant position depending on scramble outcome",
         "risk": "If extraction fails halfway, you may end up in a worse entanglement with the attacker now having partial heel hook grip"
       }
     ],
     "escape_paths": [
-      "Straighten leg forcefully during grip transition to prevent heel capture, then work to clear the leg entanglement entirely",
-      "Rotate hips in the direction of heel hook torque to relieve pressure, then extract leg while attacker adjusts angle",
+      "Straighten the leg without a jerk during the grip transition to prevent heel capture, stopping before the knee is locked, then work to clear the leg entanglement entirely",
+      "Before the grip is locked, rotate your hips the way they will turn the heel, never against it, and pull the leg out; once the heel turns, tap at once",
       "Strip attacker's hands from heel before the figure-four grip locks, using both hands to pry and peel their fingers"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Top",
-        "how": "Explode out of the leg entanglement during the grip transition window when the attacker's control is weakest, then consolidate top position before they can re-engage"
+        "how": "Get out of the leg entanglement during the grip transition window, while no hand holds your heel, then consolidate top position before they can re-engage"
       },
       {
         "outcome": "Kneebar Control/Bottom",
@@ -505,7 +505,7 @@
       {
         "error": "Waiting to feel pain before tapping to the heel hook",
         "consequence": "ACL, MCL, or LCL damage occurs before significant pain is felt, potentially requiring surgical reconstruction and 6-12 months of recovery",
-        "correction": "Tap immediately when you feel rotational pressure on your knee that you cannot relieve by rotating your hips. Do not wait for pain — the absence of pain does not mean the submission is not working"
+        "correction": "Tap immediately when the grip is locked and you feel the heel begin to turn. Do not wait for pain — the absence of pain does not mean the submission is not working"
       },
       {
         "error": "Defending only the kneebar without protecting the heel, leaving the foot floating freely when knee is bent",
@@ -541,9 +541,9 @@
       },
       {
         "question": "When should you tap to a heel hook from kneebar control to prevent injury?",
-        "answer": "Tap immediately when you feel rotational pressure on your knee that you cannot counter by rotating your hips in the same direction. Do not wait for pain — heel hooks cause ligament damage before pain signals arrive. If the attacker has a locked grip on your heel with elbows tight and begins any rotational movement you cannot neutralize, tap immediately. It is far better to tap early and train again tomorrow than to suffer an ACL tear requiring months of rehabilitation.",
+        "answer": "Tap immediately when the grip on your heel is locked and the heel begins to turn. Turning your hips the same way helps only before that. Do not wait for pain — heel hooks cause ligament damage before pain signals arrive. It is far better to tap early and train again tomorrow than to suffer an ACL tear requiring months of rehabilitation.",
         "safety_critical": true,
-        "answer_line": "Tap at rotation you can't counter",
+        "answer_line": "Grip locked, the heel turns: tap",
         "distractors": {
           "plausible": [
             "Tap only when pain begins",
@@ -556,7 +556,7 @@
       },
       {
         "question": "What are the primary defensive techniques against the heel hook from kneebar control?",
-        "answer": "Three primary defenses exist: First, straighten your leg forcefully during the grip transition window to prevent the attacker from capturing your heel and restore kneebar defense positioning. Second, rotate your hips in the same direction as the heel hook torque to relieve rotational pressure on your knee. Third, fight the heel grip actively before it locks by pulling your foot free, prying their hands apart, or tucking your heel behind their body where they cannot access it.",
+        "answer": "Three primary defenses exist: First, straighten your leg without a jerk, not quite to the end, during the grip transition window to prevent the attacker from capturing your heel and restore kneebar defense positioning. Second, before the grip is locked, rotate your hips in the same direction as the heel hook, never against it. Third, fight the heel grip actively before it locks by pulling your foot free, prying their hands apart, or tucking your heel behind their body where they cannot access it.",
         "safety_critical": false,
         "answer_line": "Straighten, rotate hips, fight grip",
         "distractors": {
@@ -571,7 +571,7 @@
       },
       {
         "question": "Why is the grip transition from kneebar to heel hook a critical defensive window?",
-        "answer": "During the grip transition, the attacker must release their standard kneebar arm configuration and re-grip the heel, momentarily reducing their control strength. This creates a brief window where arm control is compromised and only the leg entanglement is maintaining position. An explosive leg straightening or hip escape during this window has the highest success probability because the attacker cannot simultaneously maintain kneebar pressure and secure the heel hook grip.",
+        "answer": "During the grip transition, the attacker must release their standard kneebar arm configuration and re-grip the heel, momentarily reducing their control strength. This creates a brief window where arm control is compromised and only the leg entanglement is maintaining position. A quick hip escape, or straightening the leg without locking the knee, has the highest success probability in this window because the attacker cannot simultaneously maintain kneebar pressure and secure the heel hook grip.",
         "safety_critical": false,
         "answer_line": "Control weakens mid-grip switch",
         "distractors": {

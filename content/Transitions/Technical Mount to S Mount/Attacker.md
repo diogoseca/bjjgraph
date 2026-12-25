@@ -51,13 +51,13 @@ description: "In Technical Mount to S Mount, your hips stay tight to their shoul
     {
       "@type": "HowToStep",
       "name": "Settle hips and establish final S Mount control",
-      "text": "Lower your hips into the final S Mount position, driving your weight down through the hip-to-shoulder connection. Adjust your grips for armbar finishing position—the arm should now be extended across your centerline with your hips tight against their shoulder. Both legs provide structural control preventing escape in any direction.",
+      "text": "Lower your hips into the final S Mount position, driving your weight down through the hip-to-shoulder connection. Adjust your grips for armbar finishing position—the arm should now lie across your centerline with your hips tight against their shoulder. Both legs provide structural control preventing escape in any direction.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Verify control and prepare submission attack",
-      "text": "Confirm that your legs are creating immovable barriers on both sides, your hips are sealed against their shoulder, and the isolated arm is fully extended across your body. From this established position you can immediately attack the armbar by falling back, or maintain S Mount pressure while assessing the opponent's defensive reactions to choose your next attack.",
+      "text": "Confirm that your legs are creating immovable barriers on both sides, your hips are sealed against their shoulder, and the isolated arm lies across your body. From this established position you can immediately attack the armbar by leaning back while the arm is still bent and straightening it slowly after that, or maintain S Mount pressure while assessing the opponent's defensive reactions to choose your next attack.",
       "position": 7
     }
   ],
@@ -234,8 +234,8 @@ Executing the Technical Mount to S Mount transition requires converting your dia
 3. **Shift weight to posted leg and begin hip rotation**: Transfer your weight predominantly to your posted leg, which serves as the stable base for the rotation. Begin rotating your hips to pivot around the controlled arm axis. Keep your chest low and connected to the opponent to prevent them from exploiting the weight shift with a bridge or hip escape.
 4. **Swing inside leg across opponent's torso**: As your hips rotate, swing your inside leg from its hooked position underneath the opponent to cross over their torso at chest level. This leg creates the lower barrier of the S Mount configuration. The shin should lay across their chest perpendicular to their spine, with your foot positioned beyond their far side.
 5. **Complete perpendicular body alignment**: Finish the hip rotation until your body sits fully perpendicular to the opponent's torso. Your head-side leg should remain extended beyond their far shoulder with foot planted on the mat. Both legs now form the characteristic S-shape—one over the head and one across the chest. Your torso faces sideways relative to their body.
-6. **Settle hips and establish final S Mount control**: Lower your hips into the final S Mount position, driving your weight down through the hip-to-shoulder connection. Adjust your grips for armbar finishing position—the arm should now be extended across your centerline with your hips tight against their shoulder. Both legs provide structural control preventing escape in any direction.
-7. **Verify control and prepare submission attack**: Confirm that your legs are creating immovable barriers on both sides, your hips are sealed against their shoulder, and the isolated arm is fully extended across your body. From this established position you can immediately attack the armbar by falling back, or maintain S Mount pressure while assessing the opponent's defensive reactions to choose your next attack.
+6. **Settle hips and establish final S Mount control**: Lower your hips into the final S Mount position, driving your weight down through the hip-to-shoulder connection. Adjust your grips for armbar finishing position—the arm should now lie across your centerline with your hips tight against their shoulder. Both legs provide structural control preventing escape in any direction.
+7. **Verify control and prepare submission attack**: Confirm that your legs are creating immovable barriers on both sides, your hips are sealed against their shoulder, and the isolated arm lies across your body. From this established position you can immediately attack the armbar by leaning back while the arm is still bent and straightening it slowly after that, or maintain S Mount pressure while assessing the opponent's defensive reactions to choose your next attack.
 
 
 </section>

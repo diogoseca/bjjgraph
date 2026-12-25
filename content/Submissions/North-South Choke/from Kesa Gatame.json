@@ -202,13 +202,13 @@
       {
         "step_number": 6,
         "action": "Sprawl and Drive Shoulder Pressure to Finish",
-        "description": "Drive your hips toward the mat and forward into the opponent while squeezing your elbows together. Your shoulder drops heavy into the side of their neck while the encircling arm tightens the opposite side. The choke tightens as you sprawl and walk your hips slightly toward their far shoulder. Maintain steady progressive pressure until they tap.",
+        "description": "Drive your hips toward the mat and forward into the opponent while squeezing your elbows together. Your shoulder comes down slowly onto the side of their neck while the encircling arm tightens the opposite side. The choke tightens as you sprawl and walk your hips slightly toward their far shoulder. Once both sides of the neck are closed, hold without adding and wait; let go at once at the tap, or if they go limp.",
         "timing": "3-8 seconds of progressive pressure application"
       },
       {
         "step_number": 7,
         "action": "Fine-Tune Angle if Choke Is Not Finishing",
-        "description": "If the opponent is surviving the initial pressure, micro-adjust your angle by walking your hips slightly toward their choking-arm side. This changes the compression vector on the carotid arteries. You can also try pulling your choking elbow tighter toward your own hip to increase arm compression while maintaining sprawl pressure with your hips and chest.",
+        "description": "If they are still fighting, the choke is not closed yet: micro-adjust your angle by walking your hips slightly toward their choking-arm side. This changes the compression vector on the carotid arteries. You can also try pulling your choking elbow tighter toward your own hip to increase arm compression while maintaining sprawl pressure with your hips and chest. If they go limp or quiet, let go at once.",
         "timing": "5-10 seconds of patient angle adjustment"
       }
     ],
@@ -252,7 +252,7 @@
       {
         "error": "Squeezing primarily with arm strength rather than using sprawl pressure to finish",
         "consequence": "Arms fatigue rapidly within 10-15 seconds, the choke loosens as you tire, and the opponent survives long enough to mount an escape",
-        "correction": "Generate choking force through your hips and shoulders by sprawling hard and walking your hips forward. Your arms maintain the grip position while your body weight and sprawl do the actual compressing. This is sustainable for minutes rather than seconds."
+        "correction": "Generate choking force through your hips and shoulders by sprawling and walking your hips forward slowly. Your arms maintain the grip position while your body weight and sprawl do the actual compressing. This does not tire your arms."
       },
       {
         "error": "Failing to control the opponent's near arm before initiating rotation",
@@ -267,7 +267,7 @@
       {
         "error": "Arriving in North-South with hips too high off the mat",
         "consequence": "Insufficient downward pressure on the neck means the choke lacks compression force, and the opponent can slide out from under you or turn to escape",
-        "correction": "As you complete the rotation, immediately sprawl your hips flat toward the mat. Your belt line should be close to the ground. Walk your toes forward to drive additional downward pressure through your shoulder into their neck."
+        "correction": "As you complete the rotation, lower your hips slowly toward the mat. Your belt line should be close to the ground. That is enough pressure: do not drive more weight onto the neck."
       }
     ],
     "training_progressions": [
@@ -345,7 +345,7 @@
       },
       {
         "question": "What is the correct way to generate finishing pressure - arm squeezing or sprawling?",
-        "answer": "Finishing pressure must come primarily from sprawling your hips toward the mat and walking them forward, driving your shoulder weight into the opponent's neck. The arms maintain grip position but do not generate the primary compression force. Arm squeezing alone fatigues within 10-15 seconds and produces inconsistent pressure, while sprawl-based pressure uses your entire bodyweight and can be sustained for minutes. The shoulders squeeze together as a consequence of the sprawl, not from active arm contraction.",
+        "answer": "Finishing pressure must come primarily from sprawling your hips toward the mat and walking them forward, which brings your shoulder slowly against the side of the opponent's neck. The arms maintain grip position but do not generate the primary compression force. Arm squeezing alone fatigues within 10-15 seconds and produces inconsistent pressure, while sprawl-based pressure uses your bodyweight and does not tire you. Once both sides of the neck are closed, hold it there for the tap; if none comes in a few seconds, let go and set it again. The shoulders squeeze together as a consequence of the sprawl, not from active arm contraction.",
         "safety_critical": false,
         "answer_line": "Sprawl hips drive shoulder weight",
         "distractors": {
@@ -390,7 +390,7 @@
       },
       {
         "question": "The north-south choke is close but they survive your sprawl—what micro-adjustment should you try?",
-        "answer": "Walk your hips slightly toward the choking-arm side to change the compression angle on the carotid arteries. This small lateral shift often closes the gap between almost-finishing and a clean tap. You can also try pulling your choking elbow tighter toward your own hip to increase the arm's compression while maintaining sprawl weight. Another adjustment is driving your shoulder forward and slightly downward, aiming to press the bony point of your shoulder directly into the carotid groove on the neck.",
+        "answer": "Walk your hips slightly toward the choking-arm side to change the compression angle on the carotid arteries. This small lateral shift often closes the gap between almost-finishing and a clean tap. You can also try pulling your choking elbow tighter toward your own hip to increase the arm's compression while maintaining sprawl weight. If neither closes it, let go and set the arm deeper instead of driving the bony point of your shoulder into the neck.",
         "safety_critical": false,
         "answer_line": "Walk hips toward choking arm",
         "distractors": {
@@ -405,9 +405,9 @@
       },
       {
         "question": "How do you know the choke has passed the point of no escape, and what should you do once it has?",
-        "answer": "Once both carotid arteries are fully compressed - your shoulder buried into one side of the neck and your forearm locked across the other - the opponent has roughly three to five seconds before unconsciousness. The reliable indicators are their defensive frames going slack, their bridging slowing or stopping, and a short surge of panicked movement followed by stillness. At that point the finish is locked and they must tap. Maintain steady progressive pressure rather than cranking harder, and release instantly the moment they tap or go limp.",
+        "answer": "Once both carotid arteries are fully compressed - your shoulder buried into one side of the neck and your forearm locked across the other - the opponent has roughly three to five seconds before unconsciousness. The reliable indicator is the structure: no space on either side of the neck, and frames that no longer move you. Hold there, add nothing and wait for the tap. If their frames go slack, their bridging slows or stops, or panicked movement is followed by stillness, let go at once, without waiting for a tap: they are passing out.",
         "safety_critical": true,
-        "answer_line": "Frames go slack, then stillness",
+        "answer_line": "Both sides closed: hold, don't add",
         "distractors": {
           "plausible": [
             "Loud verbal tap only sign",
@@ -488,7 +488,7 @@
         "when_to_use": "During the mid-rotation phase when the attacker is between Kesa Gatame and North-South and their base is least stable",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You recover closed guard and the choke attempt is fully neutralized with you in a relatively safe position",
-        "risk": "If the attacker's arm is already deep enough, turning toward them can actually tighten the choke as you rotate into the compression"
+        "risk": "If the attacker's arm is already deep enough, turning toward them can actually tighten the choke as you rotate into the compression; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Grip fight to prevent the choking arm from threading deep enough by using your near hand to push against their forearm or wrist under your neck",
@@ -502,7 +502,7 @@
         "when_to_use": "As a last resort when the rotation is nearly complete but the choke grip is not yet fully locked",
         "targets_outcome": "Kesa Gatame/Top",
         "if_successful": "You create enough space to prevent the choke from locking and may recover a defensive position",
-        "risk": "If the arm is deep, bridging away can tighten the choke rather than relieve it, and you expend significant energy"
+        "risk": "If the arm is deep, bridging away can tighten the choke rather than relieve it, and you expend significant energy; if both sides of your neck are pressed, tap"
       }
     ],
     "escape_paths": [
@@ -524,7 +524,7 @@
       {
         "error": "Waiting until the attacker has fully arrived in North-South before beginning any defensive action",
         "consequence": "Once the attacker is settled in North-South with the choking arm locked and hips sprawled, escape success drops below 10 percent and the choke finishes rapidly",
-        "correction": "Defend during the threading and rotation phases while the attacker is between positions. Your defensive window is during the transition, not after it completes."
+        "correction": "Defend during the threading and rotation phases while the attacker is between positions. Your defensive window is during the transition. After it, once both sides of your neck are pressed, tap."
       },
       {
         "error": "Pushing the attacker away with extended arms rather than turning your body toward them",

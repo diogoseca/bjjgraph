@@ -45,13 +45,13 @@ description: "Armbar from Crucifix: your legs already hold one arm, so both hand
     {
       "@type": "HowToStep",
       "name": "Secure the Arm Position",
-      "text": "Pull the opponent's attacking arm across your hips, positioning their elbow pointing upward and their thumb pointing toward the ceiling. Both of your hands should control their wrist and forearm area. Your hips should be tight to their shoulder, creating the lever. Ensure their arm is straight but not yet hyperextended - you want control before finishing pressure.",
+      "text": "Pull the opponent's attacking arm across your hips, positioning their elbow pointing upward and their thumb pointing toward the ceiling. Both of your hands should control their wrist and forearm area. Your hips should be tight to their shoulder, creating the lever. Keep their arm nearly straight, not yet at its end - you want control before finishing pressure.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Apply Finishing Pressure",
-      "text": "Squeeze your knees together to secure your leg position, then slowly lift your hips while pulling the wrist down toward your chest. The pressure should be applied by extending your hips upward, not by pulling with your arms. The opponent's elbow should bend the wrong way as your hips create a fulcrum against their humerus bone. Apply pressure slowly and progressively, giving your partner time to tap.",
+      "text": "Squeeze your knees together to secure your leg position, then slowly lift your hips while pulling the wrist down toward your chest. The pressure should be applied by extending your hips upward, not by pulling with your arms. Your hips are the fulcrum, so a small lift is enough. Apply pressure slowly; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap.",
       "position": 6
     }
   ],
@@ -292,8 +292,8 @@ The Armbar from Crucifix represents one of the most dominant finishing positions
 2. **Isolate the Target Arm**: With both hands, control the opponent's far arm (the one not trapped by your legs). Grip their wrist with one hand and their forearm or triceps area with the other. Pull this arm away from their body and extend it slightly, ensuring they cannot retract it. This isolation is critical - the opponent should not be able to make a fist near their chest or grab their own gi/body. (Timing: 2-3 seconds of controlled extension)
 3. **Position Your Hips**: Shift your hips toward the opponent's shoulder on the side of the arm you're attacking. Your hip should be positioned close to their shoulder joint, creating a fulcrum point for the armbar. Maintain pressure with your chest against their back to prevent them from turning into you. Your body should form a 'T' shape with theirs. (Timing: Smooth repositioning over 1-2 seconds)
 4. **Thread Your Leg Across**: While maintaining wrist control, carefully thread your top leg over the opponent's face and shoulder, positioning your knee or thigh across their face. This leg will help control their upper body and prevent them from sitting up or turning. Keep your bottom leg hooked under their armpit to maintain the arm trap. Your legs should now control both of their arms completely. (Timing: Controlled movement over 2-3 seconds)
-5. **Secure the Arm Position**: Pull the opponent's attacking arm across your hips, positioning their elbow pointing upward and their thumb pointing toward the ceiling. Both of your hands should control their wrist and forearm area. Your hips should be tight to their shoulder, creating the lever. Ensure their arm is straight but not yet hyperextended - you want control before finishing pressure. (Timing: Establish position over 1-2 seconds)
-6. **Apply Finishing Pressure**: Squeeze your knees together to secure your leg position, then slowly lift your hips while pulling the wrist down toward your chest. The pressure should be applied by extending your hips upward, not by pulling with your arms. The opponent's elbow should bend the wrong way as your hips create a fulcrum against their humerus bone. Apply pressure slowly and progressively, giving your partner time to tap. (Timing: 3-5 seconds of progressive pressure application)
+5. **Secure the Arm Position**: Pull the opponent's attacking arm across your hips, positioning their elbow pointing upward and their thumb pointing toward the ceiling. Both of your hands should control their wrist and forearm area. Your hips should be tight to their shoulder, creating the lever. Keep their arm nearly straight, not yet at its end - you want control before finishing pressure. (Timing: Establish position over 1-2 seconds)
+6. **Apply Finishing Pressure**: Squeeze your knees together to secure your leg position, then slowly lift your hips while pulling the wrist down toward your chest. The pressure should be applied by extending your hips upward, not by pulling with your arms. Your hips are the fulcrum, so a small lift is enough. Apply pressure slowly; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. (Timing: 3-5 seconds of progressive pressure application)
 
 
 </section>
@@ -318,7 +318,7 @@ The Armbar from Crucifix represents one of the most dominant finishing positions
 <p class="section-subtitle">How might your opponent defend against Armbar from Crucifix?</p>
 
 - **Attempting to pull the attacked arm back toward their body** (Effectiveness: Low) - Your Response: Maintain tight wrist control with both hands and keep your hips pressured into their shoulder. The crucifix position makes this defense very difficult as they lack the leverage to pull their arm free. If they attempt this, simply tighten your grip and maintain hip pressure. → Leads to [[Positions/Crucifix]]
-- **Trying to turn into you or roll to escape the crucifix** (Effectiveness: Low) - Your Response: Use your chest pressure and leg control to prevent rotation. Your top leg across their face and bottom leg hooking their armpit should make turning impossible. If they attempt to roll, follow their movement while maintaining the arm isolation and finish the armbar as they complete the roll. → Leads to [[Positions/Crucifix]]
+- **Trying to turn into you or roll to escape the crucifix** (Effectiveness: Low) - Your Response: Use your chest pressure and leg control to prevent rotation. Your top leg across their face and bottom leg hooking their armpit should make turning impossible. If they attempt to roll, follow their movement with the arm isolated but not extended, and finish slowly once you both lie still. → Leads to [[Positions/Crucifix]]
 - **Grabbing their own gi or belt with their free hand to create a defensive grip** (Effectiveness: Medium) - Your Response: This defense is only available in the early stages before you fully isolate the arm. Break any grips by controlling above their grip point (wrist or forearm) and extending their arm away from their body. Once their arm is extended, they cannot re-establish this defensive grip. → Leads to [[Positions/Crucifix]]
 - **Attempting to bridge or elevate their hips to relieve pressure** (Effectiveness: Low) - Your Response: The crucifix position limits bridging options significantly. If they attempt to bridge, maintain your chest pressure on their back and use your leg control to keep them flattened. Their trapped arm prevents them from generating effective bridging power. → Leads to [[Positions/Crucifix]]
 - **Explosive hip escape creating enough space to extract trapped arm and turn to guard** (Effectiveness: Medium) - Your Response: If the opponent times a hip escape during your transition to the armbar, immediately abandon the armbar attempt and re-consolidate crucifix control. Use your leg that was threading across their face to re-hook their armpit. Follow their hip movement and maintain chest-to-back connection. If they successfully extract one arm, transition to back control before they can fully recover guard. → Leads to [[Positions/Back Control]]
@@ -360,7 +360,7 @@ The Armbar from Crucifix represents one of the most dominant finishing positions
 ### 6. Not isolating the arm completely before applying pressure
 
 - **Consequence**: The opponent can defend by keeping their elbow bent and arm close to their body, or can pull their arm free
-- **Correction**: Ensure the opponent's arm is fully extended and isolated before beginning hip extension. Their elbow should already be straight (but not hyperextended) when you start the finishing motion
+- **Correction**: Isolate the arm and lay it tight across your hips before beginning hip extension. If the elbow is already straight by then, do not lift: hold and wait for the tap
 
 ### 7. Allowing the opponent to grip their own gi or make a defensive fist
 

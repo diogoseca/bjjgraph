@@ -161,10 +161,10 @@
   ],
   "attacker": {
     "name": "Guillotine Choke from Clinch Attacker",
-    "description": "Execute the Guillotine Choke from Clinch in BJJ. Step-by-step guide to grip placement, hip mechanics, finishing pressure, and transitional options when the standing choke stalls.",
-    "overview": "Attacking with the standing guillotine from clinch requires understanding the precise interplay between grip depth, hip positioning, and directional pressure that produces the tap while standing. Unlike ground-based guillotines where you can use guard control and gravity to consolidate the choke, the standing version demands that you create all finishing pressure through your arm mechanics and hip drive alone. The attacker must secure a deep grip under the chin during the narrow window when the opponent's head drops in the clinch, then rapidly close all space and apply a shearing upward force across the carotid arteries. The standing position offers the advantage of mobility—you can adjust angles and follow the defender's movement—but requires constant awareness of your own base and balance. The best practitioners treat the standing guillotine as the first stage of a two-part system: finish standing if possible, pull guard to guillotine control if the standing finish stalls, creating a submission sequence that is extremely difficult to survive once the initial grip is established.",
+    "description": "With the Guillotine Choke from Clinch, your wrist goes under the chin to the side of the neck. Step in and lift. If it stalls, keep the grip and sit to guard.",
+    "overview": "Attacking with the standing guillotine from clinch requires understanding the precise interplay between grip depth, hip positioning, and directional pressure that produces the tap while standing. Unlike ground-based guillotines where you can use guard control and gravity to consolidate the choke, the standing version demands that you create all finishing pressure through your arm mechanics and hip drive alone. The attacker must secure a deep grip under the chin during the narrow window when the opponent's head drops in the clinch, then close all space and lift slowly against both sides of the neck. The standing position offers the advantage of mobility—you can adjust angles and follow the defender's movement—but requires constant awareness of your own base and balance. The best practitioners treat the standing guillotine as the first stage of a two-part system: finish standing if possible, pull guard to guillotine control if the standing finish stalls, creating a submission sequence that is extremely difficult to survive once the initial grip is established.",
     "key_principles": [
-      "Grip depth determines everything: the wrist bone must sit directly under the chin, not on the chest or throat, before you commit to the squeeze",
+      "Grip depth determines everything: the wrist bone must go under the chin and past the windpipe to the side of the neck, not stay on the chest or throat, before you commit to the squeeze",
       "Close all space between your chest and the crown of the opponent's head to eliminate their ability to posture or create defensive angles",
       "Use hip drive forward as the primary finishing force, not arm strength alone—your hip creates the fulcrum that amplifies choking pressure",
       "Maintain balanced base throughout the standing finish; crossing feet or overextending compromises your structure and allows the opponent to drive through",
@@ -212,13 +212,13 @@
       {
         "step_number": 6,
         "action": "Arch and drive for the finish",
-        "description": "Extend your hips forward and arch your upper body slightly backward, driving the opponent's head down with your chest while your arms pull upward. This opposing force—chest driving down, arms pulling up—maximizes compression on the neck and creates the finishing mechanic. Keep your weight centered over your base and avoid leaning too far backward, which would compromise your balance and allow the opponent to drive forward for a takedown.",
-        "timing": "Final 2-3 seconds of the submission"
+        "description": "Extend your hips forward and arch your upper body slightly backward, driving the opponent's head down with your chest while your arms pull upward. This opposing force—chest driving down, arms pulling up—closes both sides of the neck. Build it slowly; once both sides of the neck are closed, hold, add nothing and wait for the tap. If they go limp, let go and guide them down. Keep your weight centered over your base and avoid leaning too far backward, which would compromise your balance and allow the opponent to drive forward for a takedown.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       },
       {
         "step_number": 7,
         "action": "Transition to guard if standing finish stalls",
-        "description": "If the opponent survives the initial standing pressure beyond three to four seconds, immediately sit to guard while maintaining your grip. Pull guard by sitting your hips to the mat and closing your legs around the opponent's waist or hooking butterfly hooks inside their thighs. This transition to guillotine control on the ground preserves your attacking grip while adding gravity and guard control mechanics that make the choke significantly harder to escape. Do not release the grip to pull guard—maintain constant pressure throughout the transition.",
+        "description": "If no tap comes within three to four seconds, ease the squeeze, keep the grip closed and sit to guard slowly. Pull guard by sitting your hips to the mat and closing your legs around the opponent's waist or hooking butterfly hooks inside their thighs. This transition to guillotine control on the ground preserves your attacking grip while adding gravity and guard control mechanics that make the choke significantly harder to escape. Keep the grip to pull guard, but do not squeeze harder while you sit: their neck comes down with you. If they go limp, let go and guide them down.",
         "timing": "3-4 seconds after initial squeeze if no tap"
       }
     ],
@@ -232,7 +232,7 @@
       {
         "counter": "Opponent drives forward aggressively, attempting to run through the choke and take the attacker down to pass to side control",
         "effectiveness": "Medium",
-        "your_response": "Sprawl your hips back to absorb the drive while maintaining the guillotine grip. If the forward pressure is too strong to resist standing, sit to guard and close your legs around their waist, converting to a ground guillotine finish from closed guard or butterfly guard. The forward drive actually tightens the choke if you maintain proper hip position.",
+        "your_response": "Sprawl your hips back to absorb the drive while maintaining the guillotine grip. If the forward pressure is too strong to resist standing, sit to guard and close your legs around their waist, converting to a ground guillotine finish from closed guard or butterfly guard. Their drive tightens the choke by itself, so do not squeeze while they drive or while you sit.",
         "targets_outcome": "Side Control/Bottom"
       },
       {
@@ -244,7 +244,7 @@
       {
         "counter": "Opponent tucks chin tightly to chest and turns their head to the side, blocking the forearm from settling under the jawline",
         "effectiveness": "Medium",
-        "your_response": "Drive your wrist deeper by using short pumping motions while increasing chest pressure on the crown of their head. The chin tuck protects momentarily but cannot be maintained indefinitely under increasing pressure. If the chin remains tucked, shift to a high-elbow grip where the elbow rises above their shoulder line, creating an angle that bypasses the chin defense by attacking from above rather than directly under.",
+        "your_response": "Work your wrist deeper with small, slow movements while your chest stays on the crown of their head. The chin tuck protects momentarily but cannot be maintained indefinitely under increasing pressure. If the chin remains tucked, shift to a high-elbow grip where the elbow rises above their shoulder line, creating an angle that bypasses the chin defense by attacking from above rather than directly under.",
         "targets_outcome": "Guillotine Control/Bottom"
       }
     ],
@@ -252,7 +252,7 @@
       {
         "error": "Gripping too low on the chest or upper throat instead of seating the wrist directly under the chin",
         "consequence": "The choke becomes a neck crank rather than a blood choke, requiring significantly more force to finish and allowing the opponent more time to defend. The trachea bears unnecessary pressure, increasing injury risk without improving submission effectiveness.",
-        "correction": "Before committing to the squeeze, verify that your wrist bone is positioned directly under the opponent's jawline. Use your free hand to adjust the choking arm's depth by pulling it deeper before locking the grip. If the grip is too shallow, re-grip rather than squeezing harder from a poor position."
+        "correction": "Before committing to the squeeze, check that your wrist bone has gone under the opponent's jaw and past the windpipe to the side of the neck. Use your free hand to adjust the choking arm's depth by pulling it deeper before locking the grip. If the grip is too shallow, re-grip rather than squeezing harder from a poor position."
       },
       {
         "error": "Leaving space between chest and the crown of opponent's head during the finish attempt",
@@ -272,7 +272,7 @@
       {
         "error": "Holding the standing guillotine for too long when the finish is not progressing instead of transitioning to the ground",
         "consequence": "Grip strength depletes rapidly in the standing position, energy is wasted, and the opponent has extended time to work their defense. By the time you decide to pull guard, your grip is too weakened to finish on the ground either.",
-        "correction": "Set a mental timer of three to four seconds for the standing finish. If the opponent is not showing signs of distress (face color change, grip weakening, slowing movement), immediately sit to guard and transition to guillotine control on the ground where gravity assists and grip fatigue is less of a factor."
+        "correction": "Set a mental timer of three to four seconds for the standing finish. If the opponent shows no sign that the tap is close (face color change, hands pawing at your arms), immediately sit to guard and transition to guillotine control on the ground where gravity assists and grip fatigue is less of a factor. If their grip weakens or they slow down, do not sit: let go at once, they are passing out."
       },
       {
         "error": "Attempting the guillotine when the opponent's posture is fully upright and their head is above your shoulder level",
@@ -289,7 +289,7 @@
       {
         "phase": "Phase 2: Body Mechanics Integration",
         "focus": "Hip positioning, chest pressure, and finishing force",
-        "description": "With the grip established, practice the full finishing sequence: chest-to-crown contact, hip fulcrum positioning, upward shearing force, and arch. Partner provides light resistance and taps early to confirm the choke is mechanically sound. Focus on generating pressure through body mechanics rather than arm strength. Drill the standing-to-guard transition when the partner survives the initial three-second window."
+        "description": "With the grip established, practice the full finishing sequence: chest-to-crown contact, hip fulcrum positioning, upward shearing force, and arch. Partner provides light resistance and taps early to confirm the choke is mechanically sound. Focus on generating pressure through body mechanics rather than arm strength. Drill the standing-to-guard transition with the grip closed but not squeezed."
       },
       {
         "phase": "Phase 3: Entry Timing and Setup",
@@ -299,7 +299,7 @@
       {
         "phase": "Phase 4: Live Application with Transitions",
         "focus": "Full-speed execution against progressive resistance",
-        "description": "Positional sparring starting from clinch. Attacker works to establish and finish the standing guillotine against full resistance. If the standing finish fails, practice the transition to guard-based guillotine. Include the defensive counter responses (opponent drives forward, postures up, strips grip) and drill the attacker's appropriate response to each. Alternate between standing-only rounds and rounds allowing the guard pull transition."
+        "description": "Positional sparring starting from clinch. Attacker works to establish and finish the standing guillotine against full resistance, always closing the choke slowly. If the standing finish fails, practice the transition to guard-based guillotine. Include the defensive counter responses (opponent drives forward, postures up, strips grip) and drill the attacker's appropriate response to each. Alternate between standing-only rounds and rounds allowing the guard pull transition."
       }
     ],
     "flashcards": [
@@ -320,7 +320,7 @@
       },
       {
         "question": "They posture up hard during your standing guillotine — what adjustment prevents the escape?",
-        "answer": "Step forward with your lead foot to follow their posture and maintain chest-to-crown contact. Increase the downward curl of your shoulders around their head to prevent the seal from breaking. If they generate enough upward force to begin separating, immediately transition to pulling guard by sitting your hips to the mat while maintaining the guillotine grip. The guard pull converts their upward energy into a downward pull using your body weight and gravity. Never try to hold a standing guillotine against a successful posture recovery—the transition to ground guillotine control preserves the attack.",
+        "answer": "Step forward with your lead foot to follow their posture and maintain chest-to-crown contact. Increase the downward curl of your shoulders around their head to prevent the seal from breaking. If they generate enough upward force to begin separating, immediately transition to pulling guard by sitting your hips to the mat with the grip closed but not squeezed: their neck comes down with you, and your weight must not hang on it. Never try to hold a standing guillotine against a successful posture recovery—the transition to ground guillotine control preserves the attack.",
         "safety_critical": false,
         "answer_line": "Follow posture, then pull guard",
         "distractors": {
@@ -350,9 +350,9 @@
       },
       {
         "question": "What signs tell you the standing guillotine is set and the opponent is close to tapping?",
-        "answer": "Key indicators include: the opponent's face changing color (becoming red or purple), their grip fighting becoming weaker and less coordinated, their body weight starting to sag downward rather than actively resisting, audible gurgling or strained breathing sounds, and their hands transitioning from strategic grip fighting to desperate pawing at your arms. The most reliable indicator is the decrease in resistance quality—a properly set guillotine causes progressive debilitation that is visible in the opponent's movement patterns deteriorating over three to five seconds. If none of these signs appear within four seconds of full pressure, the grip likely needs adjustment or a transition to the ground.",
+        "answer": "Key indicators: no space is left around the neck, the opponent's face reddens, and their hands go from strategic grip fighting to desperate pawing at your arms. Hold there, add nothing and wait for the tap. If their hands weaken, their body weight sags, they gurgle or their face turns purple, let go at once and guide them down: they are passing out. If none of the first signs appears within four seconds of full pressure, do not squeeze harder: the grip likely needs adjustment or a transition to the ground.",
         "safety_critical": true,
-        "answer_line": "Color change, sagging, gurgling",
+        "answer_line": "Face reddens, hands paw at you",
         "distractors": {
           "plausible": [
             "Your biceps burn from squeezing",
@@ -365,7 +365,7 @@
       },
       {
         "question": "They tuck the chin so your forearm can't seat under the jaw — how do you adjust to finish?",
-        "answer": "Increase chest pressure on the crown of their head to drive their posture lower, which makes the chin tuck harder to maintain. Use short pumping motions with your choking arm, pushing deeper under the jaw with each pump rather than trying to force through in one motion. If the standard grip is blocked, transition to the high-elbow variation by raising the elbow of your choking arm above the opponent's shoulder line. This changes the angle of attack from directly under the chin to a diagonal line from above, bypassing the chin defense by compressing the neck from a steeper angle. The high-elbow position also makes the choke tighter even if there is slight space under the jaw.",
+        "answer": "Increase chest pressure on the crown of their head to drive their posture lower, which makes the chin tuck harder to maintain. Work the choking arm deeper under the jaw with small, slow movements rather than trying to force through in one motion. If the standard grip is blocked, transition to the high-elbow variation by raising the elbow of your choking arm above the opponent's shoulder line. This changes the angle of attack from directly under the chin to a diagonal line from above, bypassing the chin defense by compressing the neck from a steeper angle. The high-elbow position also makes the choke tighter even if there is slight space under the jaw.",
         "safety_critical": false,
         "answer_line": "Raise elbow high over their shoulder",
         "distractors": {
@@ -395,9 +395,9 @@
       },
       {
         "question": "Your standing guillotine stalls — how do you keep control while transitioning to the ground?",
-        "answer": "Maintain your guillotine grip at full tension throughout the entire transition—never loosen the grip to adjust your guard pull. Sit your hips directly to the mat while pulling the opponent down with you using the choking grip as an anchor. As you hit the ground, immediately close your legs around the opponent's waist in closed guard or insert butterfly hooks inside their thighs. The closed guard prevents them from posturing away, while butterfly hooks allow you to elevate their body to create additional choking pressure. Once on the ground, adjust to a high-elbow grip if not already there and use your guard to control their posture while you finish. The transition should feel like one continuous motion, not two separate actions.",
+        "answer": "Keep the grip closed throughout the entire transition, but do not squeeze. Sit your hips to the mat close to them and let them come down with you; do not drag them down by the neck. As you hit the ground, immediately close your legs around the opponent's waist in closed guard or insert butterfly hooks inside their thighs. The closed guard prevents them from posturing away, while butterfly hooks control their hips; do not lift them while their neck is held. Once on the ground, adjust to a high-elbow grip if not already there and use your guard to control their posture while you finish. The transition should feel like one continuous motion, not two separate actions.",
         "safety_critical": false,
-        "answer_line": "Sit hips down, keep grip tight",
+        "answer_line": "Sit down, grip closed, no squeeze",
         "distractors": {
           "plausible": [
             "Loosen grip to adjust base",
@@ -410,7 +410,7 @@
       },
       {
         "question": "Why is the standing guillotine riskier than ground versions, and what safety rules apply?",
-        "answer": "The standing position amplifies forces on the cervical spine because the opponent's body weight hangs from the neck without ground support distributing the load. Apply pressure slowly and progressively—never explosively crank or jerk the neck. Be especially careful about lateral twisting forces which can damage cervical discs. Release immediately upon any tap signal, including verbal taps that may be difficult to hear during the choke. If the opponent goes limp, release instantly and lower them safely to the ground. In training, give your partner time to tap before reaching maximum pressure, and avoid holding the choke at full force on unconscious partners. The standing guillotine's neck crank potential makes it one of the submissions requiring the most control and responsibility from the attacker.",
+        "answer": "The standing position amplifies forces on the cervical spine because the opponent's body weight hangs from the neck without ground support distributing the load. Apply pressure slowly and progressively—never explosively crank or jerk the neck. Be especially careful about lateral twisting forces which can damage cervical discs. Release immediately upon any tap signal, including verbal taps that may be difficult to hear during the choke. If the opponent goes limp, release instantly and lower them safely to the ground. Give your partner time to tap before you add anything, and never hold the choke once your partner is out. The standing guillotine's neck crank potential makes it one of the submissions requiring the most control and responsibility from the attacker.",
         "safety_critical": true,
         "answer_line": "Apply slowly, release on any tap",
         "distractors": {
@@ -425,22 +425,7 @@
       },
       {
         "question": "How does the arm-in standing guillotine differ mechanically from no-arm, and when use each?",
-        "answer": "This actually helps your finish significantly. When the opponent wraps your waist, they pull their own body tighter into the choke, eliminating the space they need to escape. Their arms around your waist also prevents them from hand-fighting your grip, which is the primary defensive tool against the guillotine. The body lock gives them the ability to drive forward or attempt a takedown, but if you maintain your base and hip position, their forward drive actually increases the pressure on their neck against your forearm. The correct attacker response is to widen your base slightly to absorb the drive, maintain the choking grip, and increase the finishing pressure. Their body lock commitment means they have abandoned their best defensive options.",
-        "safety_critical": false,
-        "answer_line": "Helps you, widen base and finish",
-        "distractors": {
-          "plausible": [
-            "Hurts you, they can lift you",
-            "Neutral, switch to a takedown"
-          ],
-          "trap": [
-            "Strip their lock, drop the choke"
-          ]
-        }
-      },
-      {
-        "question": "They body lock your waist during your standing guillotine — does that help or hurt the finish?",
-        "answer": "The arm-in variation traps the opponent's near arm inside the choke alongside their neck, which adds a compression element—the trapped arm presses against the carotid artery on one side while your forearm compresses the other side. This creates a tighter choke with less space for the opponent to breathe or create defensive angles. The no-arm version relies purely on bilateral carotid compression from your forearm and bicep and finishes faster when the grip is deep. Choose the arm-in variation when the opponent has an arm extended inside your chest space during the clinch or when they reach forward for a takedown—the arm is already in position to be trapped. Choose the standard no-arm version when you achieve clean access to the bare neck with no obstructing limbs, as it offers a cleaner and faster blood choke finish.",
+        "answer": "The arm-in variation traps the opponent's near arm inside the choke alongside their neck, which adds a compression element—the trapped arm presses against the carotid artery on one side while your forearm compresses the other side. This creates a tighter choke that leaves less room for defensive angles. The no-arm version relies purely on bilateral carotid compression from your forearm and bicep and finishes faster when the grip is deep. Choose the arm-in variation when the opponent has an arm extended inside your chest space during the clinch or when they reach forward for a takedown—the arm is already in position to be trapped. Choose the standard no-arm version when you achieve clean access to the bare neck with no obstructing limbs, as it offers a cleaner and faster blood choke finish.",
         "safety_critical": false,
         "answer_line": "Arm-in adds compression, tighter",
         "distractors": {
@@ -450,6 +435,21 @@
           ],
           "trap": [
             "Open the seal to feed their arm"
+          ]
+        }
+      },
+      {
+        "question": "They body lock your waist during your standing guillotine — does that help or hurt the finish?",
+        "answer": "This actually helps your finish significantly. When the opponent wraps your waist, they pull their own body tighter into the choke, eliminating the space they need to escape. Their arms around your waist also prevent them from hand-fighting your grip, which is the primary defensive tool against the guillotine. The body lock gives them the ability to drive forward or attempt a takedown, and their forward drive presses their own neck against your forearm: so ease the squeeze while they drive. Widen your base slightly to absorb the drive, keep the grip, and close the choke slowly once you both stand still. Their body lock commitment means they have abandoned their best defensive options.",
+        "safety_critical": false,
+        "answer_line": "Helps you: widen base, then finish",
+        "distractors": {
+          "plausible": [
+            "Hurts you, they can lift you",
+            "Neutral, switch to a takedown"
+          ],
+          "trap": [
+            "Strip their lock, drop the choke"
           ]
         }
       }
@@ -484,14 +484,14 @@
   },
   "defender": {
     "name": "Guillotine Choke from Clinch Defender",
-    "description": "Defend and escape the Guillotine Choke from Clinch in BJJ. Recognition cues, grip-stripping techniques, posture recovery, and counter-attacks to survive this standing choke.",
-    "overview": "Defending the standing guillotine from clinch requires immediate recognition and decisive action within a narrow time window. The standing position amplifies the urgency because the attacker can generate substantial force through body mechanics without needing guard control, and the defender's body weight contributes to the choking pressure when their head is trapped below the attacker's chest. Unlike ground-based guillotine defense where guard passing or posture recovery can methodically address the threat, the standing defender must act within seconds before unconsciousness sets in.\n\nThe defensive hierarchy follows three priorities in strict order: first, protect the airway and create breathing room by tucking the chin and fighting the choking grip; second, address the positional threat by either posturing up to break the choke or driving forward to change the dynamics; and third, counter-attack to establish your own dominant position. Many practitioners invert these priorities by immediately trying to escape or counter without first securing their breathing, which leads to panicked movement and faster submission. The key insight for effective defense is that surviving the first three seconds of a well-set guillotine creates exponential improvement in escape probability as the attacker's grip begins to fatigue in the demanding standing position.",
+    "description": "Caught standing in the Guillotine Choke from Clinch, tuck your chin and peel the choking wrist away. Drive forward into them instead of pulling back.",
+    "overview": "Defending the standing guillotine from clinch requires immediate recognition and decisive action within a narrow time window. The standing position amplifies the urgency because the attacker can generate substantial force through body mechanics without needing guard control, and the defender's body weight contributes to the choking pressure when their head is trapped below the attacker's chest. Unlike ground-based guillotine defense where guard passing or posture recovery can methodically address the threat, the standing defender must act within seconds before unconsciousness sets in.\n\nThe defensive hierarchy follows three priorities in strict order: first, protect the airway and create breathing room by tucking the chin and fighting the choking grip; second, address the positional threat by either posturing up to break the choke or driving forward to change the dynamics; and third, counter-attack to establish your own dominant position. Many practitioners invert these priorities by immediately trying to escape or counter without first securing their breathing, which leads to panicked movement and faster submission. The key insight for effective defense is to act in the first seconds, while the attacker is still seating the grip. Once it is closed and one escape does not open it, tap at once: do not wait for their grip to tire.",
     "key_principles": [
       "Tuck chin immediately upon feeling the arm wrap around your neck—this single action buys critical seconds by preventing the forearm from seating under the jaw",
       "Fight the choking hand with your near-side hand at the wrist, creating space between the forearm and your neck rather than trying to pull your head straight out",
       "Drive forward into the attacker rather than pulling backward, as forward pressure collapses their structure and neutralizes the hip fulcrum they need to finish",
       "Keep your posture as upright as possible—every degree your head drops below your shoulders increases the choking pressure exponentially",
-      "If the choke is locked and you cannot strip the grip, commit fully to driving forward to side control rather than staying in the danger zone",
+      "If the choke is locked and you cannot strip the grip, drive forward to side control once; if the pressure does not ease at once, tap",
       "Never stop moving in the standing guillotine—static defense guarantees the finish as the attacker adjusts and tightens"
     ],
     "recognition_cues": [
@@ -518,7 +518,7 @@
       },
       {
         "action": "Forward drive to side control: Drop your level, drive your shoulder into the attacker's hip, and bulldoze them backward while stepping past their hip to achieve side control",
-        "when_to_use": "When the guillotine grip is deep and locked, posture recovery has failed, and you need to change the dynamics before the choke finishes. Commit fully to the forward drive.",
+        "when_to_use": "When the guillotine grip is deep and locked, posture recovery has failed, and you need to change the dynamics before the choke finishes. Commit fully to the forward drive, once; if the pressure on your neck does not ease, tap.",
         "targets_outcome": "Side Control/Bottom",
         "if_successful": "You pass to side control where the guillotine becomes extremely difficult to maintain, and the attacker risks a Von Flue choke counter",
         "risk": "The forward drive temporarily tightens the choke as you move into it. If you stall mid-drive without completing the pass, you end up in a worse position with more choking pressure."
@@ -555,12 +555,12 @@
       {
         "error": "Panicking and making wild, explosive movements without protecting the airway first",
         "consequence": "Uncontrolled movement burns oxygen rapidly when breathing is already compromised, accelerates unconsciousness, and often exposes the neck further as the chin lifts during explosive escape attempts.",
-        "correction": "Tuck your chin first. Then fight the choking wrist with your near hand. Only after establishing these defensive priorities should you commit to an escape direction. Controlled, purposeful movement survives guillotines; panicked thrashing does not."
+        "correction": "Tuck your chin first. Then fight the choking wrist with your near hand. Only after establishing these defensive priorities should you commit to an escape direction. Controlled, purposeful movement survives guillotines; panicked thrashing does not. If the grip is locked and one try does not ease it, tap."
       },
       {
         "error": "Attempting a half-committed forward drive that stalls before passing to side control",
         "consequence": "A stalled forward drive puts your body weight directly into the choke without achieving the positional change needed to neutralize it. You end up in the worst possible position—compressed into the choke with no escape angle.",
-        "correction": "If you commit to the forward drive, commit fully. Drop your level, drive your shoulder into their hip, and step completely past to side control in one continuous motion. A half-hearted drive is worse than no drive at all."
+        "correction": "If you commit to the forward drive, commit fully. Drop your level, drive your shoulder into their hip, and step completely past to side control in one continuous motion. A half-hearted drive is worse than no drive at all. If it stalls or the choke does not ease, tap."
       },
       {
         "error": "Ignoring the choking arm and only pushing on the attacker's body with both hands",
@@ -586,7 +586,7 @@
       },
       {
         "question": "Why is driving forward better than pulling straight back to escape a standing guillotine?",
-        "answer": "Pulling backward moves your neck directly across the choking forearm, actually increasing pressure on the carotids and tightening the choke. It also shifts your weight behind your center of gravity, compromising your base. Driving forward collapses the attacker's structure, eliminates the hip fulcrum they need for finishing pressure, and moves you toward side control where the guillotine becomes nearly impossible to maintain. The forward drive changes the angle of force from perpendicular to the neck (choking) to parallel with the body (passing), fundamentally altering the submission mechanics in the defender's favor.",
+        "answer": "Pulling backward moves your neck directly across the choking forearm, actually increasing pressure on the carotids and tightening the choke. It also shifts your weight behind your center of gravity, compromising your base. Driving forward collapses the attacker's structure, eliminates the hip fulcrum they need for finishing pressure, and moves you toward side control where the guillotine becomes nearly impossible to maintain. The forward drive changes the angle of force from perpendicular to the neck (choking) to parallel with the body (passing), fundamentally altering the submission mechanics in the defender's favor. One drive: if the choke does not ease, tap.",
         "safety_critical": false,
         "answer_line": "Drive in, collapse their base",
         "distractors": {
@@ -601,7 +601,7 @@
       },
       {
         "question": "Their hands are locked and the standing guillotine is tightening — what is your first priority?",
-        "answer": "Your immediate priority is tucking your chin as tightly as possible to your chest to prevent the forearm from seating fully under the jawline. Simultaneously, use your near-side hand to fight the choking wrist, pulling it toward your chest to create even millimeters of space between the forearm and your neck. These defensive actions buy you critical seconds. Once you have basic airway protection, commit to a full forward drive to side control. Do not attempt to slowly work an escape—with a locked grip and tightening pressure, you have a narrow window of three to five seconds before the choke becomes inescapable.",
+        "answer": "Your immediate priority is tucking your chin as tightly as possible to your chest to prevent the forearm from seating fully under the jawline. Simultaneously, use your near-side hand to fight the choking wrist, pulling it toward your chest to create even millimeters of space between the forearm and your neck. These defensive actions buy you critical seconds. Once you have basic airway protection, commit to a full forward drive to side control. Do not attempt to slowly work an escape—with a locked grip and tightening pressure, you have one try. If the pressure does not ease at once, tap.",
         "safety_critical": true,
         "answer_line": "Tuck chin, fight wrist, drive in",
         "distractors": {
@@ -654,17 +654,17 @@
       {
         "phase": "Phase 2: Grips Defense",
         "focus": "Wrist control and grip stripping mechanics",
-        "description": "Partner establishes the guillotine grip at moderate pressure. Defender practices near-side wrist control, two-on-one grip stripping, and creating space between the forearm and neck. Partner holds grip at consistent pressure while defender works the strip techniques. Progress from slow deliberate stripping to faster execution under increasing pressure."
+        "description": "Partner establishes the guillotine grip without squeezing. Defender practices near-side wrist control, two-on-one grip stripping, and creating space between the forearm and neck. Partner keeps the grip closed but does not choke while defender works the strip techniques. Progress from slow deliberate stripping to faster execution against a firmer grip."
       },
       {
         "phase": "Phase 3: Forward Drive to Side Control",
         "focus": "Committing to the forward drive escape under pressure",
-        "description": "Partner locks a standing guillotine at realistic pressure. Defender practices the full forward drive—level drop, shoulder drive into hip, stepping past to side control. Partner provides progressive resistance. Emphasize completing the drive in one continuous motion without stalling. Include Von Flue choke positioning after passing to reinforce the counter-attack."
+        "description": "Partner closes a standing guillotine without squeezing: the drive itself tightens it. Defender practices the full forward drive—level drop, shoulder drive into hip, stepping past to side control. Partner provides progressive resistance. Emphasize completing the drive in one continuous motion without stalling. Include Von Flue choke positioning after passing to reinforce the counter-attack."
       },
       {
         "phase": "Phase 4: Live Defense Sparring",
         "focus": "Full-speed defense against committed guillotine attacks",
-        "description": "Positional sparring starting from clinch. Attacker attempts standing guillotine at full speed and resistance. Defender uses all defensive tools—chin tuck, grip fighting, posture recovery, forward drive—in combination based on the attacker's execution. Reset after each escape or submission. Track success rate to measure improvement."
+        "description": "Positional sparring starting from clinch. Attacker attempts standing guillotine at full speed and resistance, closing the choke slowly. Defender uses all defensive tools—chin tuck, grip fighting, posture recovery, forward drive—in combination based on the attacker's execution. Reset after each escape or submission. Track success rate to measure improvement."
       }
     ],
     "clips": [

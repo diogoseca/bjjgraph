@@ -177,7 +177,7 @@ The Kimura from Standing represents one of the most versatile shoulder lock appl
 
 - **Hip positioning and base** - Maintain wide, staggered stance with hips lower than opponent's to generate upward lifting pressure while staying balanced
 
-- **Controlled descent management** - Use Kimura control to guide opponent safely to ground, transitioning submission pressure throughout the takedown
+- **Controlled descent management** - Use Kimura control to guide opponent safely to ground, with the grip kept and the rotation off until you both land
 
 - **Progressive rotation application** - Apply shoulder rotation incrementally in 10-15 degree segments, monitoring resistance and tap signals constantly
 
@@ -265,7 +265,7 @@ The Kimura from Standing represents one of the most versatile shoulder lock appl
 
 - Strip wrist control using two-on-one grip break (both hands peel attacker's grip finger by finger) before figure-four is established, then retract elbow tight to ribs and circle away to reset standing position
 
-- Counter-rotate toward trapped arm side while lowering base, then explosively straighten the trapped arm downward to break the figure-four structure, following with immediate distance creation and stance reset
+- Counter-rotate toward trapped arm side while lowering base, then, before they begin to rotate, straighten the trapped arm steadily downward to break the figure-four structure, following with immediate distance creation and stance reset
 
 - Pull guard deliberately to closed guard by sitting and wrapping legs around attacker's waist, removing standing fall risk and transitioning defense to ground-based Kimura escape protocols where mat provides bracing
 
@@ -284,7 +284,7 @@ The Kimura from Standing represents one of the most versatile shoulder lock appl
 **Kimura from Failed Single Leg Defense**: When opponent shoots single leg and you defend with sprawl or whizzer, capitalize on their committed position by attacking exposed arm. As they maintain single leg grip, isolate their far arm (often posted on mat or reaching), secure wrist control, and construct Kimura figure-four. Their takedown commitment prevents effective defense. (When to use: Reactive counter-attack against single leg attempts. Particularly effective when opponent maintains failed single leg rather than abandoning and recovering. Creates submission-or-back-take finish opportunities.)
 
 
-**Standing Kimura to Back Take Transition**: When opponent defends standing Kimura by counter-rotating toward their trapped arm, follow their rotation while maintaining figure-four grip. As they turn, step behind them and establish seat belt control or harness position. Kimura grip transitions seamlessly to back control with submission threat maintained. (When to use: Use when opponent shows strong rotational defense or attempts to spin out of standing Kimura. High-level competitors often prefer this back take entry over forcing standing finish.)
+**Standing Kimura to Back Take Transition**: When opponent defends standing Kimura by counter-rotating toward their trapped arm, follow their rotation with the figure-four grip closed but without turning the arm. As they turn, step behind them and establish seat belt control or harness position. Kimura grip transitions seamlessly to back control with submission threat maintained. (When to use: Use when opponent shows strong rotational defense or attempts to spin out of standing Kimura. High-level competitors often prefer this back take entry over forcing standing finish.)
 
 
 **Sacrifice Throw Kimura (Tomoe Nage Integration)**: Establish standing Kimura control, then sit backward pulling opponent over you in sacrifice throw motion (similar to tomoe nage). Use Kimura grip to control arm throughout throw, landing in top position (often mount or side control) with submission already locked. Spectacular technique combining judo and submission grappling. (When to use: Effective against taller opponents or when opponent drives heavy forward pressure into your Kimura control. Creates dynamic finish with high positional reward even if submission doesn't immediately finish.)

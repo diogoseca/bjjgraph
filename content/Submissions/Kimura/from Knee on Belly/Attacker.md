@@ -51,7 +51,7 @@ description: "Your knee pressure sets up the Kimura from Knee on Belly. Thread y
     {
       "@type": "HowToStep",
       "name": "Apply controlled rotational pressure",
-      "text": "With the elbow pinned and figure-four secure, slowly rotate the opponent's wrist away from their body in an arc toward their feet. Keep the rotation in the plane of the shoulder joint. Apply pressure progressively, giving the opponent time to tap. The finish comes from rotating the forearm past the plane of the back.",
+      "text": "With the elbow pinned and figure-four secure, slowly rotate the opponent's wrist away from their body in an arc toward their feet. Keep the rotation in the plane of the shoulder joint. The finish comes from rotating the forearm toward the plane of the back. Apply pressure slowly, and at firm resistance hold there and wait for the tap.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "Your knee pressure sets up the Kimura from Knee on Belly. Thread y
       "name": "What anatomical structures does the Kimura from Knee on Belly primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation past the anatomical barrier creates torsional stress on these structures. Secondary stress affects the labrum and bicep tendon. The mechanism of injury is forced internal rotation beyond the shoulder's normal range of motion."
+        "text": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation loads these structures at the end of their range. Secondary stress affects the labrum and bicep tendon. The mechanism of injury is forced internal rotation beyond the shoulder's normal range of motion."
       }
     },
     {
@@ -87,7 +87,7 @@ description: "Your knee pressure sets up the Kimura from Knee on Belly. Thread y
       "name": "Your opponent grabs their own belt to anchor their arm against the Kimura — what are your options?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three primary responses exist. First, peel the grip by driving your knee across their forearm, using skeletal pressure to break their fingers' grip on the belt. Second, maintain the figure-four and step off to north-south where the angle change weakens their grip anchor. Third, redirect the attack to an Americana by reversing the rotational direction, which the belt grip does not defend against. The worst response is to fight the grip directly with arm strength."
+        "text": "Three primary responses exist. First, peel the grip by driving your knee across their forearm, with the figure-four still, and stop the moment their fingers leave the belt. Second, maintain the figure-four and step off to north-south where the angle change weakens their grip anchor. Third, redirect the attack to an Americana by reversing the rotational direction, which the belt grip does not defend against. The worst response is to fight the grip directly with arm strength."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "Your knee pressure sets up the Kimura from Knee on Belly. Thread y
       "name": "What is the breaking point indicator that tells you the Kimura is about to cause injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The critical indicator is when the opponent's forearm passes the plane of their back during rotation. Before this point, the shoulder has natural range of motion and the opponent can still resist. Once the forearm crosses the back plane, the rotator cuff is under maximum torsional load and injury becomes imminent. In training, apply pressure progressively and never rotate past this threshold without a tap. Additional indicators include visible grimacing and involuntary body tensing."
+        "text": "The critical indicator is when the opponent's forearm passes the plane of their back during rotation. Before this point, the shoulder has natural range of motion and the opponent can still resist. Once the forearm crosses the back plane, the rotator cuff is under maximum torsional load and injury becomes imminent. So do not wait for it: turn slowly, stop at the first firm resistance, hold and wait for the tap. Additional indicators include visible grimacing and involuntary body tensing."
       }
     },
     {
@@ -111,7 +111,7 @@ description: "Your knee pressure sets up the Kimura from Knee on Belly. Thread y
       "name": "Your opponent straightens their arm as you attempt to secure the figure-four — how do you adapt?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A straightened arm is an armbar opportunity, not a failed kimura. Immediately transition by swinging your far leg over their extended arm and sitting back for an armbar finish. If the armbar angle is not available, use your body weight to re-bend their arm by driving their wrist toward their ear while threading the figure-four. The opponent's defense to one submission should open another — straightening against the kimura exposes the armbar."
+        "text": "A straightened arm is an armbar opportunity, not a failed kimura. Immediately transition by swinging your far leg over their extended arm and sitting back for an armbar finish. If the armbar angle is not available, use your body weight to re-bend their arm by driving their wrist toward their hip while threading the figure-four. The opponent's defense to one submission should open another — straightening against the kimura exposes the armbar."
       }
     }
   ]
@@ -309,7 +309,7 @@ Attacking the Kimura from Knee on Belly requires understanding how to weaponize 
 3. **Secure the figure-four grip**: Thread your near hand under the opponent's captured arm and grip your own wrist to complete the figure-four lock. Your forearm should be positioned against the back of their wrist with their elbow bent at approximately ninety degrees. Squeeze your elbows tight to your body. (Timing: 1-2 seconds — fast grip completion prevents arm extraction)
 4. **Pin the elbow and consolidate control**: Drive the opponent's elbow toward their hip using downward pressure from your figure-four. Their upper arm must be pinned against their torso or the mat. Without elbow control, they can straighten their arm and escape the grip. Use your chest weight to assist the pin. (Timing: Simultaneous with grip completion)
 5. **Choose finishing position**: Evaluate whether to finish in place or step off to north-south. If the opponent is flat and immobilized, finish in place by rotating the wrist toward the mat. If they are bridging or creating space, step your knee off and rotate toward north-south to eliminate their bridging leverage. (Timing: Decision within 1-2 seconds of elbow pin)
-6. **Apply controlled rotational pressure**: With the elbow pinned and figure-four secure, slowly rotate the opponent's wrist away from their body in an arc toward their feet. Keep the rotation in the plane of the shoulder joint. Apply pressure progressively, giving the opponent time to tap. The finish comes from rotating the forearm past the plane of the back. (Timing: 3-5 seconds of progressive pressure — never jerk or spike)
+6. **Apply controlled rotational pressure**: With the elbow pinned and figure-four secure, slowly rotate the opponent's wrist away from their body in an arc toward their feet. Keep the rotation in the plane of the shoulder joint. The finish comes from rotating the forearm toward the plane of the back. Apply pressure slowly, and at firm resistance hold there and wait for the tap. (Timing: 3-5 seconds of progressive pressure — never jerk or spike)
 
 
 </section>
@@ -334,7 +334,7 @@ Attacking the Kimura from Knee on Belly requires understanding how to weaponize 
 <p class="section-subtitle">How might your opponent defend against Kimura from Knee on Belly?</p>
 
 - **Opponent grabs their own belt or pants to anchor the arm against rotation** (Effectiveness: High) - Your Response: Peel their grip by driving your knee across their forearm or transition to an Americana by reversing the rotational direction. Alternatively, step to north-south where the angle change weakens their grip anchor. → Leads to [[Positions/Knee on Belly]]
-- **Opponent straightens their arm to prevent the figure-four lock from closing** (Effectiveness: Medium) - Your Response: Transition to an armbar by swinging your leg over their straightened arm, or re-bend the arm by driving their wrist toward their ear using your body weight. A straight arm is an armbar opportunity. → Leads to [[Positions/Knee on Belly]]
+- **Opponent straightens their arm to prevent the figure-four lock from closing** (Effectiveness: Medium) - Your Response: Transition to an armbar by swinging your leg over their straightened arm, or re-bend the arm by driving their wrist toward their hip using your body weight. A straight arm is an armbar opportunity. → Leads to [[Positions/Knee on Belly]]
 - **Opponent bridges and rolls toward you to relieve pressure and pull you into guard** (Effectiveness: Medium) - Your Response: Post your base leg wide and sprawl your hips to prevent the roll. If they succeed in turning, maintain the figure-four grip and transition to a kimura from top position in their guard. → Leads to [[Positions/Closed Guard]]
 - **Opponent shrimps away and recovers knee shield or half guard** (Effectiveness: High) - Your Response: Follow their hip movement and re-establish heavy top pressure. If the kimura grip is still intact, finish from the new position. If the grip is lost, return to side control or KOB and reset the attack. → Leads to [[Positions/Knee on Belly]]
 

@@ -222,7 +222,7 @@ This attack works best as a counter-attack rather than a proactive offense. When
 
 - **Apply Controlled Rotational Force**: With grips secured and body properly aligned, begin applying rotational force to the heel by arching...
 
-- **Control the Finish and Monitor for Tap**: Maintain constant progressive pressure while monitoring for verbal or physical tap signals. If the o...
+- **Control the Finish and Monitor for Tap**: Once the slack is gone, add nothing: hold there and wait for a verbal or physical tap. If the oppone...
 
 - **Manage Post-Attempt Recovery**: If the counterattack fails or you abandon it, immediately protect your own heel and address the cont...
 
@@ -260,9 +260,9 @@ This attack works best as a counter-attack rather than a proactive offense. When
 
 - Grip fighting priority - break their initial heel contact before they establish the figure-four because the window for effective grip stripping closes rapidly
 
-- Capitalize on commitment - when opponent commits both hands to heel hook their frames disappear creating ideal conditions to advance to back control
+- Use the moment of the grip change - when their hands leave your hips to reach for the heel, their frames disappear and you can advance to back control; once a hand holds your heel, free it first
 
-- Rotational defense - if caught in finishing position rotate in the direction of the heel hook to relieve pressure on knee ligaments while working to free the heel
+- Rotational defense - as the grip closes, before the heel turns, rotate in the direction of the heel hook while working to free the heel; once the heel turns, tap
 
 - Frame disruption - prevent opponent from establishing the perpendicular body angle needed for effective finishing mechanics by driving pressure and collapsing their structure
 
@@ -290,7 +290,7 @@ This attack works best as a counter-attack rather than a proactive offense. When
 
 - Abandon the leg entanglement entirely by walking hips up the opponent's body and transitioning to back control while their hands are committed to the heel hook instead of framing
 
-- Counter-rotate in the direction of the heel hook to neutralize breaking force, strip the figure-four grip during the rotation, then re-engage with dominant top pressure
+- Before the heel turns, rotate in the direction of the heel hook, strip the figure-four grip during the rotation, then re-engage with dominant top pressure
 
 
 </section>

@@ -39,7 +39,7 @@ description: "Under Kuzure Kesa Gatame, the grip change is your cue against the 
     {
       "@type": "HowToStep",
       "name": "Hitchhiker escape - rotate thumb toward the floor and spin your body to follow the arm, removing the hyperextension angle",
-      "text": "Late phase - when belly down is established and grip defense is failing, as a last-resort escape before the arm fully extends If successful: Removes the hyperextension angle and allows you to spin through to a position where you can recover guard",
+      "text": "Late phase - belly down is established but your elbow is still bent; one try, and once the arm straightens, tap If successful: Removes the hyperextension angle and allows you to spin through to a position where you can recover guard",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Under Kuzure Kesa Gatame, the grip change is your cue against the 
       "name": "What defenses are available at each phase of the belly down armbar from kuzure kesa gatame?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In the early phase during grip transition, retract your trapped arm by bending the elbow sharply when armpit pressure decreases. In the mid phase during the step-over, turn aggressively into the attacker to prevent belly down establishment. In the late phase after belly down is reached, clasp hands in a Gable grip and work the hitchhiker escape by rotating your thumb toward the floor and spinning your body to follow. Each phase offers progressively fewer options, making early recognition and response essential."
+        "text": "In the early phase during grip transition, retract your trapped arm by bending the elbow sharply when armpit pressure decreases. In the mid phase during the step-over, turn aggressively into the attacker to prevent belly down establishment. In the late phase after belly down is reached, clasp hands in a Gable grip and work the hitchhiker escape by rotating your thumb toward the floor and spinning your body to follow. That last one works only while the elbow is still bent: once the arm straightens, tap. Each phase offers fewer options, so respond early."
       }
     },
     {
@@ -268,7 +268,7 @@ Defending the belly down armbar from Kuzure Kesa Gatame requires recognizing the
 
 ### 4. Hitchhiker escape - rotate thumb toward the floor and spin your body to follow the arm, removing the hyperextension angle
 
-- **When to use**: Late phase - when belly down is established and grip defense is failing, as a last-resort escape before the arm fully extends
+- **When to use**: Late phase - belly down is established but your elbow is still bent; one try, and once the arm straightens, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Removes the hyperextension angle and allows you to spin through to a position where you can recover guard
 - **Risk**: Requires precise timing and mobility - if the attacker has tight knee squeeze, the rotation may be blocked, leaving you in a worse position with an extended arm
@@ -285,7 +285,7 @@ Defending the belly down armbar from Kuzure Kesa Gatame requires recognizing the
 
 - Retract the trapped arm during the grip transition phase before the attacker establishes two-on-one wrist control, then work standard Kuzure Kesa Gatame escapes
 - Turn into the attacker during the step-over to prevent belly down establishment, scramble to turtle or recover closed guard
-- Hitchhiker escape by rotating the thumb toward the floor and spinning the body to follow the arm, removing the hyperextension angle and recovering guard
+- While your elbow is still bent, hitchhiker escape by rotating the thumb toward the floor and spinning the body to follow the arm, removing the hyperextension angle and recovering guard
 
 
 </section>
@@ -298,7 +298,7 @@ Defending the belly down armbar from Kuzure Kesa Gatame requires recognizing the
 
 ### → [[Positions/Closed Guard]]
 
-Execute the hitchhiker escape during the late transition phase by rotating your thumb toward the floor and spinning your entire body to follow the arm rotation. This removes the hyperextension angle and creates enough space to pull your arm free and recover closed guard as the attacker's position collapses.
+Execute the hitchhiker escape while your elbow is still bent by rotating your thumb toward the floor and spinning your entire body to follow the arm rotation. This removes the hyperextension angle and creates enough space to pull your arm free and recover closed guard as the attacker's position collapses.
 
 ### → [[Positions/Side Control/Kuzure Kesa Gatame]]
 
@@ -351,7 +351,7 @@ Partner slowly performs each phase of the transition from Kuzure Kesa Gatame to 
 Partner initiates the transition at 50% speed. Defender practices arm retraction during the grip switch and turn-in during the step-over. Reset after each successful defense. Gradually increase partner's speed and commitment until defensive reactions are automatic at realistic pace.
 
 **Phase 3: Late Phase Grip Defense and Escape** - Clasped-hand defense and hitchhiker escape
-Start with belly down already established. Practice Gable grip defense under progressive extension pressure, then work the hitchhiker escape with thumb rotation and body spin. Partner applies slow, controlled pressure. Focus on tap awareness - practice tapping at appropriate thresholds before attempting escape at higher resistance levels.
+Start with belly down already established. Practice Gable grip defense while the partner extends slowly, then the hitchhiker escape with thumb rotation and body spin, only while the elbow is bent. Partner stops the moment the arm is straight. Partner applies slow, controlled pressure. Focus on tap awareness - practice tapping at appropriate thresholds before attempting escape at higher resistance levels.
 
 **Phase 4: Full Sequence Live Defense** - Integrated defense against full-resistance attacks
 Start in Kuzure Kesa Gatame bottom against full-resistance attacks. Defender must read the cues and select appropriate defensive response for each phase. 3-minute rounds with reset on escape or submission. Track which phase the defense succeeds or fails at to identify training priorities.

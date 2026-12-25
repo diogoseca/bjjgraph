@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Weave Pass Defender | BJJ Defense Guide | BJJ Graph"
-description: "Leg Weave Pass (defender): The passer's arm connecting your legs is the relevant control, not a leg threaded across your hip. Maintain a useful knee angle and upper-body frame before the passer folds the legs together."
+description: "Defending the Leg Weave Pass begins when you feel an arm linking your legs. While it is still loose, move your hips and bring your knee back between you."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Leg Weave Pass (defender): The passer's arm connecting your legs i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Weave Pass Defender",
-  "description": "Leg Weave Pass (defender): The passer's arm connecting your legs is the relevant control, not a leg threaded across your hip. Maintain a useful knee angle and upper-body frame before the passer folds the legs together.",
+  "description": "Defending the Leg Weave Pass begins when you feel an arm linking your legs. While it is still loose, move your hips and bring your knee back between you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Wrestling Pressure Counter | BJJ Technique | BJJ Graph"
-description: "Counter a worm-wrestling attempt with controlled forward engagement in gi BJJ. Recognize the resulting Demi Guard, its lapel barrier and the remaining sweep threat."
+description: "The Worm Wrestling Pressure Counter keeps the passer on top. As the bottom player takes a foot off the wrap to come up, the passer steps in on a steady base."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Counter a worm-wrestling attempt with controlled forward engagemen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Wrestling Pressure Counter",
-  "description": "Counter a worm-wrestling attempt with controlled forward engagement in gi BJJ. Recognize the resulting Demi Guard, its lapel barrier and the remaining sweep threat.",
+  "description": "The Worm Wrestling Pressure Counter keeps the passer on top. As the bottom player takes a foot off the wrap to come up, the passer steps in on a steady base.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

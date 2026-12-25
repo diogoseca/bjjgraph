@@ -341,7 +341,7 @@
       },
       {
         "question": "They post a hand on the mat as they fall from your Deashi Harai. How do you adjust?",
-        "answer": "If the opponent posts their hand, your upper body grip work was insufficient. Increase the lifting and backward pull with your collar grip to elevate their posture and deny the posting hand access to the mat. If the post is already established, maintain your grips and immediately circle toward the posted arm side to collapse it, or transition to a second sweep attempt on their remaining base leg. The post indicates you need to emphasize the tsurikomi (lifting-pulling) action more aggressively in your grip work.",
+        "answer": "If the opponent posts their hand, your upper body grip work was insufficient. Increase the lifting and backward pull with your collar grip to elevate their posture and deny the posting hand access to the mat. If the hand already stands on the mat, do not press on over it: a straight arm under a fall can break. Keep your grips, hold them up a little and pull the sleeve of that arm, so that they come down on their side, or let them stand up and sweep again. The post indicates you need to emphasize the tsurikomi (lifting-pulling) action more aggressively in your grip work.",
         "answer_line": "Lift/pull collar more, deny post",
         "distractors": {
           "plausible": [
@@ -349,7 +349,7 @@
             "Switch to a different grip set"
           ],
           "trap": [
-            "Release collar and grab the wrist"
+            "Let go of both grips as they fall"
           ]
         }
       },

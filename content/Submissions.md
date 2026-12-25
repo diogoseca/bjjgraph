@@ -2155,7 +2155,7 @@ The Achilles Lock wedges your forearm or wrist bone across their Achilles tendon
 
 ### [[Submissions/Achilles Lock/from Inside Ashi-Garami|Achilles Lock from Inside Ashi-Garami]]
 
-The Achilles Lock from Inside Ashi-Garami lays the forearm edge across the tendon above their heel. Extending your hips compresses it until they tap.
+The Achilles Lock from Inside Ashi-Garami lays the forearm edge across the tendon above their heel. Extend your hips slowly to press the bone into it.
 
 ### [[Submissions/Americana|Americana]]
 
@@ -2231,7 +2231,7 @@ The Ankle Lock from X-Guard is a bottom attack on a standing foot. Wrap the ankl
 
 ### [[Submissions/Aoki Lock|Aoki Lock]]
 
-The Aoki Lock is a rotational foot lock that captures a turned-out foot against the upper body while controlling the leg and hip, potentially stressing both the ankle and knee.
+The Aoki Lock is a rotational foot lock. The attacker holds a turned-out foot beside the armpit and controls leg and hip, which can stress ankle and knee.
 
 ### [[Submissions/Aoki Lock/from Aoki Lock Control|Aoki Lock from Aoki Lock Control]]
 
@@ -2323,7 +2323,7 @@ The Armbar from Crucifix keeps the crucifix hold until the end. Isolate the targ
 
 ### [[Submissions/Armbar/from Dead Orchard Control|Armbar from Dead Orchard Control]]
 
-The short armbar from Dead Orchard uses the high triangle around both opposing arms to isolate a wrist and extend one elbow with controlled, immediately releasable pressure.
+The Armbar from Dead Orchard Control is a short arm lock from below. A high leg triangle holds both arms while one wrist is isolated and the elbow extended.
 
 ### [[Submissions/Armbar/from Guard|Armbar from Guard]]
 
@@ -2359,7 +2359,7 @@ The Armbar from Triangle Control keeps your triangle on while you straighten the
 
 ### [[Submissions/Banana Split|Banana Split]]
 
-The Banana Split pulls the legs apart from the truck or the lockdown. It stretches the groin and the hip adductors until the tap, so go slowly.
+The Banana Split pulls the legs apart from the truck or the lockdown. It stretches the groin and the hip adductors, so go slowly and hold once they resist.
 
 ### [[Submissions/Banana Split/from Truck|Banana Split from Truck]]
 
@@ -2371,7 +2371,7 @@ The Baratoplata, a shoulder lock of the omoplata family, weaves your arm through
 
 ### [[Submissions/Baratoplata/from Crackhead Control|Baratoplata from Crackhead Control]]
 
-A Baratoplata attempt from Crackhead Control requires a separate Duda-style arm isolation and shoulder enclosure after the high clinch; the starting clinch is not a finished lock.
+The Baratoplata from Crackhead Control is not finished by the high clinch alone. It still needs a separate arm isolation and an enclosure of the shoulder.
 
 ### [[Submissions/Baseball Bat Choke|Baseball Bat Choke]]
 
@@ -2447,7 +2447,7 @@ The Bicep Slicer drives a shin or forearm into the crook of a bent arm and squee
 
 ### [[Submissions/Bicep Slicer/from Crucifix|Bicep Slicer from Crucifix]]
 
-The Bicep Slicer from Crucifix uses your shin as the wedge behind a trapped elbow. Hold the wrist, close the angle, then add hip pressure bit by bit.
+The Bicep Slicer from Crucifix wedges your shin into the crook of a trapped elbow. Hold the wrist, close the angle, then add hip pressure bit by bit.
 
 ### [[Submissions/Boston Crab|Boston Crab]]
 
@@ -2511,7 +2511,7 @@ From Kuzure Kesa Gatame, the Breadcutter Choke benefits from their trapped arm. 
 
 ### [[Submissions/Breadcutter Choke/from Side Control|Breadcutter Choke from Side Control]]
 
-The Breadcutter Choke from Side Control uses the gi collar. One grip goes deep behind the neck, the other forearm crosses the throat as the hips sprawl.
+The Breadcutter Choke from Side Control uses the gi collar. One grip goes deep behind the neck, the other forearm goes under the chin as the hips sprawl.
 
 ### [[Submissions/Buggy Choke|Buggy Choke]]
 
@@ -2519,7 +2519,7 @@ With the Buggy Choke, a flattened Half Guard player attacks the passer. Hold the
 
 ### [[Submissions/Buggy Choke/from Buggy Choke|Buggy Choke from Buggy Choke]]
 
-The bottom player finishes from the established Buggy arm-and-leg loop beneath side control, using controlled choke pressure and releasing immediately at any signal.
+The Buggy Choke is finished from underneath side control. The bottom player loops an arm and a leg around the head and one arm, then adds pressure slowly.
 
 ### [[Submissions/Buggy Choke/from Half Guard|Buggy Choke from Half Guard]]
 
@@ -2527,7 +2527,7 @@ The Buggy Choke from Half Guard comes from underneath: turn into them, trap thei
 
 ### [[Submissions/Calf Slicer|Calf Slicer]]
 
-The Calf Slicer puts your shin behind their knee and folds the lower leg over it. The calf and Achilles are crushed against that wedge until they tap.
+The Calf Slicer puts your shin behind their knee and folds the lower leg over it. That wedge can tear the calf before it hurts, so fold the leg slowly.
 
 ### [[Submissions/Calf Slicer/from 50-50 Guard|Calf Slicer from 50-50 Guard]]
 
@@ -2579,11 +2579,11 @@ The Can Opener from Closed Guard pulls the head down with laced fingers until th
 
 ### [[Submissions/Carni Shoulder Lock|Carni Shoulder Lock]]
 
-Carni is a leg-assisted shoulder lock in which the bottom player retains the upper arm, controls the wrist, and adjusts the hip angle without forcing the knee or shoulder.
+The Carni Shoulder Lock uses the legs from the bottom. A leg clamp holds the upper arm close, the hands keep the wrist, and a small turn loads the shoulder.
 
 ### [[Submissions/Chin Strap Guillotine/from Front Headlock|Chin Strap Guillotine from Front Headlock]]
 
-The Chin Strap Guillotine from Front Headlock slips a forearm under their chin to your other biceps. Pull the chin in and drive your shoulder forward.
+The Chin Strap Guillotine from Front Headlock slips a forearm under their chin to your other biceps. Hold the chin in and close slowly with your shoulder.
 
 ### [[Submissions/Choke from Crucifix|Choke from Crucifix]]
 
@@ -2699,15 +2699,15 @@ The Ezekiel Choke uses your own gi sleeve as a fulcrum to squeeze the neck. It w
 
 ### [[Submissions/Ezekiel Choke/from Closed Guard|Ezekiel Choke from Closed Guard]]
 
-From Closed Guard top, the Ezekiel Choke attacks from inside their legs. Thread one hand into the other sleeve and slide your free forearm on the throat.
+From Closed Guard top, the Ezekiel Choke attacks from inside their legs. Thread one hand into the other sleeve and slide your free forearm under the chin.
 
 ### [[Submissions/Ezekiel Choke/from Mount|Ezekiel Choke from Mount]]
 
-The Ezekiel Choke from Mount threads a grip into your own sleeve, then drives the free forearm across their throat. Drop your head and body weight down.
+The Ezekiel Choke from Mount threads a grip into your own sleeve, then slides the free forearm under their chin. Let your weight settle slowly.
 
 ### [[Submissions/Ezekiel Choke/from Side Control|Ezekiel Choke from Side Control]]
 
-From Side Control, the Ezekiel Choke hides its sleeve grip inside your crossface. Keep your hips heavy, lay the free forearm on the throat and squeeze.
+From Side Control, the Ezekiel Choke hides its sleeve grip inside your crossface. Keep your hips heavy, slide the free forearm under the chin and squeeze.
 
 ### [[Submissions/Far Side Armbar|Far Side Armbar]]
 
@@ -2747,7 +2747,7 @@ The Guillotine Choke wraps your forearm under their chin to press on the neck an
 
 ### [[Submissions/Guillotine Choke/from Butterfly Guard|Guillotine Choke from Butterfly Guard]]
 
-From Butterfly Guard, the Guillotine Choke snaps their head down while you sit. Lock the grip, fall back and lift with your hooks to stretch their body.
+From Butterfly Guard, the Guillotine Choke snaps their head down while you sit. Lock the grip, sit back and carry their weight on your hooks.
 
 ### [[Submissions/Guillotine Choke/from Clinch|Guillotine Choke from Clinch]]
 
@@ -2831,11 +2831,11 @@ The high-elbow guillotine raises the supporting elbow over the shoulder. Changin
 
 ### [[Submissions/Hindulotine|Hindulotine]]
 
-The Hindulotine is a leg-in guillotine from Hindu Control, using an arm loop over the raised rubber-guard foot and around the shoulder to close a neck enclosure.
+The Hindulotine is a guillotine with the bottom player's own leg in the loop. An elbow goes over the raised foot and the hand wraps the opponent's shoulder.
 
 ### [[Submissions/Hindulotine/from Hindulotine|Hindulotine from Hindulotine]]
 
-Hindulotine from Hindu Control joins the hands after the arm loops over the raised foot. The bottom guard player closes a leg-in guillotine and releases on a tap.
+Hindu Control is the setup and the Hindulotine is the choke. The bottom player joins the hands, lifts the elbows a little and closes space around the neck.
 
 ### [[Submissions/Inside Heel Hook|Inside Heel Hook]]
 
@@ -2863,7 +2863,7 @@ The Inverted Triangle from Triangle Control answers a defended triangle. Swing y
 
 ### [[Submissions/Invisible Collar Choke|Invisible Collar Choke]]
 
-The bottom Invisible Collar holder applies the vascular choke from the established high-leg enclosure, using gradual pressure and immediate release without neck cranking.
+The Invisible Collar Choke is a blood choke by the bottom player. High legs close around the shoulder line and pressure builds without cranking the neck.
 
 ### [[Submissions/Japanese Necktie|Japanese Necktie]]
 
@@ -3035,7 +3035,7 @@ The Kneebar from Inside Sankaku is there when they hide their heel. Grip the ank
 
 ### [[Submissions/Kneebar/from Kneebar Control|Kneebar from Kneebar Control]]
 
-The Kneebar from Kneebar Control tightens the grip on their lower leg and closes your hips to the knee. Pull through the bent-knee defense, then arch back.
+The Kneebar from Kneebar Control tightens the grip on their lower leg and closes your hips to the knee. Open the bent leg first, then stretch it slowly.
 
 ### [[Submissions/Kneebar/from Leg Entanglement|Kneebar from Leg Entanglement]]
 
@@ -3059,7 +3059,7 @@ The Kneebar from Toe Hold Control follows their defense of the toe hold. Clamp t
 
 ### [[Submissions/Kneebar/from Top|Kneebar from Top]]
 
-The Kneebar from Top starts in Side Control, Mount or a similar pin. Hug one leg, step over their body, drop to the mat and pry open the bent knee.
+The Kneebar from Top starts in Side Control, Mount or a similar pin. Hug one leg, step over their body, drop to the mat and open the bent knee slowly.
 
 ### [[Submissions/Loop Choke|Loop Choke]]
 
@@ -3163,7 +3163,7 @@ The Omoplata from Butterfly Guard overhooks an arm and lifts them with the hook 
 
 ### [[Submissions/Omoplata/from Crackhead Control|Omoplata from Crackhead Control]]
 
-An omoplata from Crackhead Control requires releasing the reinforcing clinch, isolating one shoulder with the leg, and establishing finishing control before applying pressure.
+An Omoplata from Crackhead Control cannot start until the high clinch opens. The bottom player opens a leg, traps one shoulder and builds a finishing angle.
 
 ### [[Submissions/Omoplata/from De La Riva Guard|Omoplata from De La Riva Guard]]
 
@@ -3239,7 +3239,7 @@ The Paper Cutter Choke is a gi choke from Side Control and other top pins. You t
 
 ### [[Submissions/Paper Cutter Choke/from Kuzure Kesa Gatame|Paper Cutter Choke from Kuzure Kesa Gatame]]
 
-The Paper Cutter Choke from Kuzure Kesa Gatame passes the far lapel behind the neck into your near hand, then the bony forearm cuts down across the throat.
+The Paper Cutter Choke from Kuzure Kesa Gatame passes the far lapel behind the neck into your near hand, then your forearm closes the near side of it.
 
 ### [[Submissions/Peruvian Necktie|Peruvian Necktie]]
 
@@ -3247,7 +3247,7 @@ The Peruvian Necktie is a choke from Front Headlock, often on someone in Turtle.
 
 ### [[Submissions/Peruvian Necktie/from Front Headlock|Peruvian Necktie from Front Headlock]]
 
-The Peruvian Necktie from Front Headlock needs your forearm deep across the throat first. Pin the far arm, step a leg over their neck and sit to the side.
+The Peruvian Necktie from Front Headlock needs your forearm deep under the chin first. Pin the far arm, step a leg over their neck and sit to the side.
 
 ### [[Submissions/Rear Naked Choke|Rear Naked Choke]]
 
@@ -3347,7 +3347,7 @@ With the Short Choke from Body Triangle, your legs hold their torso while you fe
 
 ### [[Submissions/Short Choke/from Cross Body|Short Choke from Cross Body]]
 
-The Short Choke from Cross Body slides your far forearm under a turtled opponent's chin. Control their head first, lock your hands and drive your weight down.
+The Short Choke from Cross Body slides your far forearm under a turtled opponent's chin. Control their head first, lock your hands and let your weight settle.
 
 ### [[Submissions/Short Choke/from Gift Wrap|Short Choke from Gift Wrap]]
 
@@ -3363,7 +3363,7 @@ The Short Choke from Seat Belt Control Back uses their own lapel. Threaten the R
 
 ### [[Submissions/Spine Lock|Spine Lock]]
 
-The Spine Lock is a family of submissions from the Truck and Twister positions. It bends or twists the whole spine rather than one joint until they tap.
+The Spine Lock is a family of submissions from the Truck and Twister positions. It slowly bends or twists the whole spine rather than attacking one joint.
 
 ### [[Submissions/Spine Lock/from Truck|Spine Lock from Truck]]
 
@@ -3387,7 +3387,7 @@ The Straight Ankle Lock from Straight Ankle Lock Control sets your wrist bone on
 
 ### [[Submissions/Suloev Stretch/from Half Guard|Suloev Stretch from Half Guard]]
 
-The Suloev Stretch from a rear tripod captures the elevated opponent's ankle while retaining rear torso control, extending the leg with controlled hamstring tension.
+The Suloev Stretch attacks the hamstring from behind a raised tripod. The attacker holds the torso, catches an ankle and extends the leg in its natural line.
 
 ### [[Submissions/Tarikoplata|Tarikoplata]]
 
@@ -3487,7 +3487,7 @@ The Triangle Choke from Closed Guard traps their neck and one arm between your l
 
 ### [[Submissions/Triangle Choke/from Crackhead Control|Triangle Choke from Crackhead Control]]
 
-A triangle from Crackhead Control requires changing the two-leg high clinch into a head-and-one-arm enclosure, establishing the angle, and releasing immediately at a tap.
+The high legs of Crackhead Control are not yet a Triangle Choke. The bottom player moves one opposing arm out, then locks head and arm in a figure four.
 
 ### [[Submissions/Triangle Choke/from De La Riva|Triangle Choke from De La Riva]]
 
@@ -3531,7 +3531,7 @@ The Twister from Twister Side Control flattens the near shoulder while your leg 
 
 ### [[Submissions/Von Flue Choke/from Side Control|Von Flue Choke from Side Control]]
 
-The Von Flue Choke from Side Control answers a guillotine that is held too long. Drive your shoulder into the neck and walk your hips to the head.
+The Von Flue Choke from Side Control answers a guillotine that is held too long. Lay your shoulder on the side of the neck and walk your hips to the head.
 
 ### [[Submissions/Williams Shoulder Lock|Williams Shoulder Lock]]
 

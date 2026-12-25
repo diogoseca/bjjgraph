@@ -128,8 +128,8 @@
       },
       {
         "step_number": 5,
-        "action": "Apply breaking pressure",
-        "description": "Simultaneously arch your back strongly, extend your hips upward, and pull the heel toward your shoulder. The pressure comes from your entire body coordination, not arm strength alone. Dorsiflex the ankle by driving toes toward shin."
+        "action": "Straighten the foot slowly",
+        "description": "Slowly arch your back, extend your hips upward, and pull the heel toward your shoulder, all at the same time. The pressure comes from your entire body coordination, not arm strength alone. It brings the foot straight, toes away from their shin. Stop when the slack is gone: hold, wait for the tap, and let go at once."
       },
       {
         "step_number": 6,
@@ -139,7 +139,7 @@
     ],
     "common_counters": [
       {
-        "counter": "Boot defense - opponent flexes foot strongly and points toes to protect heel",
+        "counter": "Boot defense - opponent flexes foot strongly and pulls toes toward the shin to protect the ankle",
         "effectiveness": "High",
         "your_response": "Switch to Estima Lock grip or transition to heel hook if rules permit",
         "targets_outcome": "Ushiro Ashi-Garami/Top"
@@ -258,7 +258,7 @@
         }
       },
       {
-        "question": "Ankle Lock Finish, they flex the foot, toes pointed: how do you adapt?",
+        "question": "Ankle Lock Finish, they flex the foot, toes up: how do you adapt?",
         "answer": "When the opponent employs boot defense, switch to an Estima Lock grip where your hands clasp on top of their foot rather than the heel. Alternatively, if rules permit, transition to a heel hook attack since their flexed foot creates heel exposure from a different angle. The key is recognizing that continued pressure on the same configuration will be ineffective.",
         "answer_line": "Switch to an Estima lock grip",
         "distractors": {
@@ -274,7 +274,7 @@
       },
       {
         "question": "What breaking mechanics generate effective pressure for the finish?",
-        "answer": "The break comes from arching your back and extending your hips while pulling the heel tight to your chest — not from arm strength alone. Coordinate the full body: arch strongly as you pull the heel to your chest, extend your hips upward to drive downward pressure into the ankle, and dorsiflex the joint by driving their toes toward their shin. Hip extension and back arch working together produce the finishing force.",
+        "answer": "The break comes from arching your back and extending your hips while pulling the heel tight to your chest — not from arm strength alone. Coordinate the full body: arch slowly as you pull the heel to your chest and extend your hips upward, so that the foot is brought straight, toes away from their shin. Stop when the slack is gone. Hip extension and back arch working together produce the finishing force.",
         "distractors": {
           "plausible": [
             "Squeeze knees and hold still",
@@ -361,7 +361,7 @@
         "id": "d181957a"
       }
     ],
-    "safety_considerations": "The Ankle Lock Finish attacks the ankle joint and Achilles tendon, which can sustain serious injury if pressure is applied too quickly or without proper control. Always apply submission pressure gradually and tap immediately when caught - the ankle provides less warning before injury than larger joints. During training, stop at the first sign of discomfort from your partner and never 'crank' the finish. Be especially cautious with training partners who have previous ankle injuries. When drilling, practice the motion without pressure until mechanics are smooth, then add controlled pressure progressively. In competition, maintain awareness that the finishing pressure point arrives quickly - release immediately upon tap to prevent injury to your opponent.",
+    "safety_considerations": "The Ankle Lock Finish attacks the ankle joint and Achilles tendon, which can sustain serious injury if pressure is applied too quickly or without proper control. Always apply submission pressure gradually and tap immediately when caught - the ankle can be injured before pain gives a warning. During training, stop at the first sign of discomfort from your partner and never 'crank' the finish. Be especially cautious with training partners who have previous ankle injuries. When drilling, practice the motion without pressure until mechanics are smooth, then add controlled pressure progressively. In competition, maintain awareness that the finishing pressure point arrives quickly - release immediately upon tap to prevent injury to your opponent.",
     "clips": []
   },
   "defender": {

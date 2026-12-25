@@ -44,7 +44,7 @@
     "nogi": 55
   },
   "summary": "The Straight Footlock is the committed finishing sequence from Straight Ankle Lock Control that breaks the ankle by driving hip extension and a back arch through a forearm blade seated behind the Achilles while the trapped heel is pinned to the chest.",
-  "overview": "The Straight Footlock is the terminal finishing sequence applied from Straight Ankle Lock Control, converting positional dominance into a tap through forced dorsiflexion and Achilles tendon compression. Unlike the entry transitions that establish control, this technique represents the committed finishing mechanics where the attacker uses coordinated hip extension, back arch, and forearm pressure to generate breaking force on the ankle joint. The finish demands precise biomechanical alignment: the blade of the forearm must be seated directly behind the Achilles tendon, the heel must be trapped against the chest or armpit, and the legs must prevent all hip rotation before any extension begins.\n\nStrategically, committing to the Straight Footlock finish carries inherent risk. The attacker must fully extend their hips and arch backward, temporarily sacrificing the ability to transition to alternative attacks. If the finish fails, the attacker has expended significant energy and may have loosened their leg control during the extension attempt, opening escape windows for the defender. This creates a critical decision point: the attacker must accurately assess whether their control is sufficient to warrant committing to the finish, or whether maintaining positional control and threatening transitions to Inside Ashi-Garami or kneebar attacks offers higher expected value.\n\nThe technique is legal at all belt levels under IBJJF rules and represents the foundational leg lock finish that every practitioner must master. Its relatively lower injury risk compared to heel hooks makes it the appropriate introduction to finishing mechanics in leg entanglement systems, though the Achilles tendon remains vulnerable to serious damage from explosive or improperly applied pressure. Advanced practitioners chain the finishing threat with positional transitions, using the defender's reactions to the extension attempt as information that dictates the next attack in the sequence.",
+  "overview": "The Straight Footlock is the terminal finishing sequence applied from Straight Ankle Lock Control, converting positional dominance into a tap by hyperextending the ankle and compressing the Achilles tendon. Unlike the entry transitions that establish control, this technique represents the committed finishing mechanics where the attacker uses coordinated hip extension, back arch, and forearm pressure to generate breaking force on the ankle joint. The finish demands precise biomechanical alignment: the blade of the forearm must be seated directly behind the Achilles tendon, the heel must be trapped against the chest or armpit, and the legs must prevent all hip rotation before any extension begins.\n\nStrategically, committing to the Straight Footlock finish carries inherent risk. The attacker must fully extend their hips and arch backward, temporarily sacrificing the ability to transition to alternative attacks. If the finish fails, the attacker has expended significant energy and may have loosened their leg control during the extension attempt, opening escape windows for the defender. This creates a critical decision point: the attacker must accurately assess whether their control is sufficient to warrant committing to the finish, or whether maintaining positional control and threatening transitions to Inside Ashi-Garami or kneebar attacks offers higher expected value.\n\nThe technique is legal at all belt levels under IBJJF rules and represents the foundational leg lock finish that every practitioner must master. Its relatively lower injury risk compared to heel hooks makes it the appropriate introduction to finishing mechanics in leg entanglement systems, though the Achilles tendon remains vulnerable to serious damage from explosive or improperly applied pressure. Advanced practitioners chain the finishing threat with positional transitions, using the defender's reactions to the extension attempt as information that dictates the next attack in the sequence.",
   "related_content": [
     {
       "name": "Straight Ankle Lock Control",
@@ -98,7 +98,7 @@
   "attacker": {
     "name": "Straight Footlock Attacker",
     "description": "In the Straight Footlock your knees pinch and the hips do the finishing, not the arms. Stop their hips from turning first and keep watching for a tap.",
-    "overview": "The Straight Footlock is the terminal finishing sequence applied from Straight Ankle Lock Control, converting positional dominance into a tap through forced dorsiflexion and Achilles tendon compression. Unlike the entry transitions that establish control, this technique represents the committed finishing mechanics where the attacker uses coordinated hip extension, back arch, and forearm pressure to generate breaking force on the ankle joint. The finish demands precise biomechanical alignment: the blade of the forearm must be seated directly behind the Achilles tendon, the heel must be trapped against the chest or armpit, and the legs must prevent all hip rotation before any extension begins.\n\nStrategically, committing to the Straight Footlock finish carries inherent risk. The attacker must fully extend their hips and arch backward, temporarily sacrificing the ability to transition to alternative attacks. If the finish fails, the attacker has expended significant energy and may have loosened their leg control during the extension attempt, opening escape windows for the defender. This creates a critical decision point: the attacker must accurately assess whether their control is sufficient to warrant committing to the finish, or whether maintaining positional control and threatening transitions to Inside Ashi-Garami or kneebar attacks offers higher expected value.\n\nThe technique is legal at all belt levels under IBJJF rules and represents the foundational leg lock finish that every practitioner must master. Its relatively lower injury risk compared to heel hooks makes it the appropriate introduction to finishing mechanics in leg entanglement systems, though the Achilles tendon remains vulnerable to serious damage from explosive or improperly applied pressure. Advanced practitioners chain the finishing threat with positional transitions, using the defender's reactions to the extension attempt as information that dictates the next attack in the sequence.",
+    "overview": "The Straight Footlock is the terminal finishing sequence applied from Straight Ankle Lock Control, converting positional dominance into a tap by hyperextending the ankle and compressing the Achilles tendon. Unlike the entry transitions that establish control, this technique represents the committed finishing mechanics where the attacker uses coordinated hip extension, back arch, and forearm pressure to generate breaking force on the ankle joint. The finish demands precise biomechanical alignment: the blade of the forearm must be seated directly behind the Achilles tendon, the heel must be trapped against the chest or armpit, and the legs must prevent all hip rotation before any extension begins.\n\nStrategically, committing to the Straight Footlock finish carries inherent risk. The attacker must fully extend their hips and arch backward, temporarily sacrificing the ability to transition to alternative attacks. If the finish fails, the attacker has expended significant energy and may have loosened their leg control during the extension attempt, opening escape windows for the defender. This creates a critical decision point: the attacker must accurately assess whether their control is sufficient to warrant committing to the finish, or whether maintaining positional control and threatening transitions to Inside Ashi-Garami or kneebar attacks offers higher expected value.\n\nThe technique is legal at all belt levels under IBJJF rules and represents the foundational leg lock finish that every practitioner must master. Its relatively lower injury risk compared to heel hooks makes it the appropriate introduction to finishing mechanics in leg entanglement systems, though the Achilles tendon remains vulnerable to serious damage from explosive or improperly applied pressure. Advanced practitioners chain the finishing threat with positional transitions, using the defender's reactions to the extension attempt as information that dictates the next attack in the sequence.",
     "key_principles": [
       "Hip extension generates the primary finishing force, not arm pulling - the entire posterior chain drives the break",
       "The forearm blade must be seated directly behind the Achilles tendon before any extension begins to create a rigid fulcrum",
@@ -125,7 +125,7 @@
       {
         "step_number": 2,
         "action": "Tighten the compression pocket",
-        "description": "Pull the heel deeper into your armpit or sternum by squeezing your elbows tight to your body and drawing your forearms toward your centerline. This eliminates slack between your forearm and the defender's ankle, ensuring that hip extension translates directly into dorsiflexion pressure on the joint."
+        "description": "Pull the heel deeper into your armpit or sternum by squeezing your elbows tight to your body and drawing your forearms toward your centerline. This eliminates slack between your forearm and the defender's ankle, ensuring that hip extension translates directly into extension pressure on the ankle joint."
       },
       {
         "step_number": 3,
@@ -139,13 +139,13 @@
       },
       {
         "step_number": 5,
-        "action": "Apply dorsiflexion torque",
-        "description": "As your hips extend, the forearm blade pushes the Achilles tendon downward while your grip pulls the heel upward toward your chest, creating a scissoring dorsiflexion force on the ankle joint. Maintain constant compression with your arms while your hip extension amplifies the pressure through the mechanical advantage of the lever system."
+        "action": "Apply extension pressure to the ankle",
+        "description": "As your hips extend, the forearm blade pushes the Achilles tendon downward while your grip pulls the heel upward toward your chest, creating a scissoring force that hyperextends the ankle joint. Maintain constant compression with your arms while your hip extension amplifies the pressure through the mechanical advantage of the lever system."
       },
       {
         "step_number": 6,
         "action": "Arch back for maximum leverage",
-        "description": "Complete the finishing motion by arching your entire upper back while maintaining rigid arm compression and tight leg control. The arch creates the final degrees of dorsiflexion that exceed the ankle's structural tolerance. Your shoulder blades drive toward the mat as your chest lifts, maximizing the distance between your hips and the defender's ankle."
+        "description": "Complete the finishing motion by arching your entire upper back while maintaining rigid arm compression and tight leg control. The arch creates the final degrees of extension that exceed the ankle's structural tolerance. Your shoulder blades drive toward the mat as your chest lifts, maximizing the distance between your hips and the defender's ankle."
       },
       {
         "step_number": 7,
@@ -155,7 +155,7 @@
     ],
     "common_counters": [
       {
-        "counter": "External hip rotation escape where defender turns their hip outward to relieve dorsiflexion pressure and change the angle of force application, allowing their leg to begin slipping free from the entanglement",
+        "counter": "External hip rotation escape where defender turns their hip outward to relieve the extension pressure and change the angle of force application, allowing their leg to begin slipping free from the entanglement",
         "effectiveness": "High",
         "your_response": "Pinch knees together more aggressively to block rotation. If rotation begins before you can prevent it, follow the rotation and transition to Outside Ashi-Garami rather than fighting the movement. Alternatively, switch to belly-down finish which eliminates their rotation ability entirely",
         "targets_outcome": "Open Guard/Bottom"
@@ -167,9 +167,9 @@
         "targets_outcome": "Straight Ankle Lock Control/Bottom"
       },
       {
-        "counter": "Boot defense where defender curls their toes and rotates their knee inward to create a structural barrier that prevents the forearm from maintaining position behind the Achilles tendon",
+        "counter": "Boot defense where defender curls their toes toward their shin and rotates their knee inward to create a structural barrier that prevents the forearm from maintaining position behind the Achilles tendon",
         "effectiveness": "Medium",
-        "your_response": "Use your free hand to grip the toes and forcibly dorsiflex the foot to break the defensive structure. If the boot is established before you can counter, redirect to kneebar attack by shifting control above the knee joint, as the boot defense exposes the knee to attack",
+        "your_response": "Use your free hand to grip the forefoot and straighten the foot, toes away from their shin, to break the defensive structure. If the boot is established before you can counter, redirect to kneebar attack by shifting control above the knee joint, as the boot defense exposes the knee to attack",
         "targets_outcome": "Straight Ankle Lock Control/Bottom"
       },
       {
@@ -187,13 +187,13 @@
       },
       {
         "error": "Initiating the extension before confirming leg control prevents hip rotation",
-        "consequence": "Defender rotates their hip during the extension, instantly relieving all dorsiflexion pressure and potentially extracting their foot completely while the attacker is committed to the finish position",
+        "consequence": "Defender rotates their hip during the extension, instantly relieving all extension pressure and potentially extracting their foot completely while the attacker is committed to the finish position",
         "correction": "Always verify that knees are pinched and legs are clamped securely before beginning any hip extension. The leg control check is the final gate before committing to the finish"
       },
       {
         "error": "Positioning the forearm across the top of the foot or shin instead of behind the Achilles tendon",
-        "consequence": "No submission leverage exists because the fulcrum is not positioned to create dorsiflexion. The defender can easily retract their foot since the grip does not trap the heel against an opposing surface",
-        "correction": "Thread the forearm specifically behind the Achilles tendon with the wrist bone blade pressing into the tendon. The forearm must be posterior to the ankle joint to create the lever needed for dorsiflexion pressure"
+        "consequence": "No submission leverage exists because the fulcrum is not positioned to extend the ankle. The defender can easily retract their foot since the grip does not trap the heel against an opposing surface",
+        "correction": "Thread the forearm specifically behind the Achilles tendon with the wrist bone blade pressing into the tendon. The forearm must be posterior to the ankle joint to create the lever needed for extension pressure"
       },
       {
         "error": "Applying explosive jerking force rather than progressive pressure during the extension",
@@ -203,7 +203,7 @@
       {
         "error": "Allowing slack between the forearm and the Achilles tendon before extending",
         "consequence": "The initial degrees of hip extension are wasted taking up slack rather than applying pressure, giving the defender additional time to implement escape sequences before meaningful force reaches the joint",
-        "correction": "Eliminate all slack by pulling elbows tight to your body and drawing the heel deep into your armpit before initiating extension. Every degree of hip extension should translate directly into dorsiflexion pressure"
+        "correction": "Eliminate all slack by pulling elbows tight to your body and drawing the heel deep into your armpit before initiating extension. Every degree of hip extension should translate directly into extension pressure on the ankle"
       },
       {
         "error": "Persisting with the finish attempt for too long when the defender has established effective defensive frames",
@@ -278,7 +278,7 @@
       },
       {
         "question": "Why check leg control before hip extension in the footlock, and what check do you perform?",
-        "answer": "Leg control prevents the defender's hip rotation, which is the primary escape mechanism that instantly relieves all dorsiflexion pressure. Before extending, verify that your knees are pinched together creating a vice around the defender's thigh, your legs are wrapped securely in figure-four or dual shin configuration, and the defender cannot rotate when you apply light test pressure. Extending without this verification means any hip rotation during the finish immediately nullifies your effort.",
+        "answer": "Leg control prevents the defender's hip rotation, which is the primary escape mechanism that instantly relieves all extension pressure. Before extending, verify that your knees are pinched together creating a vice around the defender's thigh, your legs are wrapped securely in figure-four or dual shin configuration, and the defender cannot rotate when you apply light test pressure. Extending without this verification means any hip rotation during the finish immediately nullifies your effort.",
         "answer_line": "Confirm knees pinch, no rotation",
         "distractors": {
           "plausible": [
@@ -361,21 +361,22 @@
         }
       },
       {
-        "question": "Near max dorsiflexion with no tap: what signs show the break is near and how do you proceed?",
-        "answer": "Key indicators include: visible strain in the Achilles tendon area, opponent's resistance suddenly decreasing as pain threshold approaches, audible distress sounds or rapid breathing changes, and the foot approaching maximum dorsiflexion angle with toes being pulled toward their shin. At these indicators, maintain steady progressive pressure without increasing speed or force. Be prepared for the tap at any moment, monitoring all five tap signals continuously. Never spike pressure at this stage as the transition from discomfort to injury is extremely rapid.",
-        "answer_line": "Hold steady, don't spike pressure",
+        "question": "Near max ankle extension with no tap: what signs show the break is near and how do you proceed?",
+        "answer": "Key indicators include: visible strain in the Achilles tendon area, audible distress sounds or rapid breathing changes, and the foot approaching its maximum extension with the toes forced away from their shin. At these indicators, stop adding pressure and hold what you have; if the foot suddenly gives way, let go. Be prepared for the tap at any moment, monitoring all five tap signals continuously. Never spike pressure at this stage as the transition from discomfort to injury is extremely rapid.",
+        "answer_line": "Stop adding pressure, hold steady",
         "distractors": {
           "plausible": [
-            "Ease off and let them recover",
+            "Add a little more until they tap",
             "Switch to a different submission"
           ],
           "trap": [
             "Rip the ankle for a quick tap"
           ]
-        }
+        },
+        "id": "6c4ab588"
       }
     ],
-    "safety_considerations": "The Straight Footlock applies direct mechanical stress to the ankle joint, Achilles tendon, and surrounding ligamentous structures including the deltoid and lateral collateral ligaments. Achilles tendon rupture is the most serious potential injury and can occur rapidly with explosive application, requiring 4-6 months surgical recovery. Always apply finishing pressure progressively over 3-5 seconds minimum in training, never with explosive jerking or spiking. Partners should tap early and often, especially once the forearm is properly seated behind the Achilles, as the transition from discomfort to structural damage can be instantaneous. Practitioners with pre-existing ankle injuries, Achilles tendinitis, or limited dorsiflexion range of motion should communicate these limitations before training. Never apply the technique on cold or insufficiently warmed-up training partners. In competition, release immediately upon tap or referee stoppage. Limit repeated finishing applications on the same leg within a single training session to prevent cumulative stress on the tendon.",
+    "safety_considerations": "The Straight Footlock applies direct mechanical stress to the ankle joint, Achilles tendon, and surrounding ligamentous structures including the deltoid and lateral collateral ligaments. Achilles tendon rupture is the most serious potential injury and can occur rapidly with explosive application, requiring 4-6 months surgical recovery. Always apply finishing pressure progressively over 3-5 seconds minimum in training, never with explosive jerking or spiking. Partners should tap early and often, especially once the forearm is properly seated behind the Achilles, as the transition from discomfort to structural damage can be instantaneous. Practitioners with pre-existing ankle injuries, Achilles tendinitis, or limited ankle range of motion should communicate these limitations before training. Never apply the technique on cold or insufficiently warmed-up training partners. In competition, release immediately upon tap or referee stoppage. Limit repeated finishing applications on the same leg within a single training session to prevent cumulative stress on the tendon.",
     "clips": [
       {
         "id": "jb-N_bthNeo",
@@ -391,11 +392,11 @@
   "defender": {
     "name": "Straight Footlock Defender",
     "description": "Defending the Straight Footlock, turn your hip out if they are already extending. Earlier, curl your toes to your shin and turn your knee inward.",
-    "overview": "Defending the Straight Footlock requires understanding that the attacker has already committed to the finishing sequence from Straight Ankle Lock Control, meaning the window for escape is narrower than during the initial control phase. The defender's primary objective is to disrupt the biomechanical chain that generates dorsiflexion pressure: the attacker needs the forearm seated behind the Achilles, the heel trapped against their body, leg control preventing hip rotation, and hip extension driving the break. Disrupting any single element in this chain can neutralize the finish, but the defender must act quickly and decisively because the finishing sequence compresses into a 3-8 second window where pressure escalates rapidly toward structural failure.\n\nThe hierarchy of defensive responses follows a time-sensitivity gradient. Before extension begins, the defender has the most options: hip rotation, boot defense, grip stripping, and sit-up escapes are all viable. Once extension initiates, the defender's options narrow primarily to hip rotation and explosive sit-up counters that collapse the extension angle. Once significant dorsiflexion pressure is being applied, the defender must tap immediately if they cannot instantly relieve pressure, as the margin between discomfort and Achilles tendon rupture is dangerously small. Understanding this temporal hierarchy prevents the critical error of attempting complex escapes when the submission is already deep enough to cause injury.\n\nAdvanced defenders treat the Straight Footlock threat as an opportunity rather than purely a crisis. Every defensive reaction the defender makes carries information about positional openings. A successful sit-up counter can transition directly into a guard pass. Hip rotation that defeats the finish can advance the defender into a more neutral position. Grip stripping that breaks the compression pocket creates immediate foot extraction windows. By maintaining composure and executing trained defensive sequences, the defender transforms a submission defense into a positional transition that resets the engagement on more favorable terms.",
+    "overview": "Defending the Straight Footlock requires understanding that the attacker has already committed to the finishing sequence from Straight Ankle Lock Control, meaning the window for escape is narrower than during the initial control phase. The defender's primary objective is to disrupt the biomechanical chain that generates extension pressure: the attacker needs the forearm seated behind the Achilles, the heel trapped against their body, leg control preventing hip rotation, and hip extension driving the break. Disrupting any single element in this chain can neutralize the finish, but the defender must act quickly and decisively because the finishing sequence compresses into a 3-8 second window where pressure escalates rapidly toward structural failure.\n\nThe hierarchy of defensive responses follows a time-sensitivity gradient. Before extension begins, the defender has the most options: hip rotation, boot defense, grip stripping, and sit-up escapes are all viable. Once extension initiates, the defender's options narrow primarily to hip rotation and explosive sit-up counters that collapse the extension angle. Once significant extension pressure is being applied, the defender must tap immediately if they cannot instantly relieve pressure, as the margin between discomfort and Achilles tendon rupture is dangerously small. Understanding this temporal hierarchy prevents the critical error of attempting complex escapes when the submission is already deep enough to cause injury.\n\nAdvanced defenders treat the Straight Footlock threat as an opportunity rather than purely a crisis. Every defensive reaction the defender makes carries information about positional openings. A successful sit-up counter can transition directly into a guard pass. Hip rotation that defeats the finish can advance the defender into a more neutral position. Grip stripping that breaks the compression pocket creates immediate foot extraction windows. By maintaining composure and executing trained defensive sequences, the defender transforms a submission defense into a positional transition that resets the engagement on more favorable terms.",
     "key_principles": [
-      "Address the most time-critical threat first: if extension has begun, hip rotation to relieve dorsiflexion pressure takes absolute priority over grip fighting",
-      "The boot defense (curling toes and rotating knee inward) is the earliest preventive measure and should be established before the attacker initiates extension",
-      "Hip rotation is the single most effective escape mechanism because it changes the angle of force application and can completely neutralize dorsiflexion pressure regardless of grip quality",
+      "Address the most time-critical threat first: if extension has begun, hip rotation to relieve the extension pressure takes absolute priority over grip fighting",
+      "The boot defense (curling toes toward the shin and rotating knee inward) is the earliest preventive measure and should be established before the attacker initiates extension",
+      "Hip rotation is the single most effective escape mechanism because it changes the angle of force application and can completely neutralize extension pressure regardless of grip quality",
       "Never allow full leg extension - keep the knee bent and pulled toward your chest to maintain structural integrity and preserve rotational escape options",
       "Grip fighting targets the heel cup first because without the heel trapped against the attacker's body, the compression pocket collapses and the forearm alone cannot generate finishing pressure",
       "Tap early and without ego when the forearm is properly seated and extension is progressing - the transition from tolerable pressure to Achilles rupture occurs in fractions of a second"
@@ -404,19 +405,19 @@
       "Attacker's elbows squeeze tight to their body and forearms draw inward, eliminating slack between their forearm and your Achilles tendon - this tightening signals imminent extension",
       "Attacker's knees pinch together aggressively around your thigh and their leg wrap tightens, indicating they are locking down rotational control before committing to the finish",
       "Attacker's hips begin driving forward and their upper back starts arching away from you, initiating the hip extension that generates primary finishing force",
-      "You feel increasing dorsiflexion pressure on your ankle as the attacker's forearm blade presses into the back of your Achilles tendon while your heel is pulled toward their chest"
+      "You feel increasing extension pressure on your ankle as the attacker's forearm blade presses into the back of your Achilles tendon while your heel is pulled toward their chest"
     ],
     "defensive_options": [
       {
-        "action": "External hip rotation escape - turn your hip outward aggressively to change the angle of dorsiflexion force, relieving Achilles pressure and creating space to begin extracting your foot from the compression pocket",
+        "action": "External hip rotation escape - turn your hip outward aggressively to change the angle of the extension force, relieving Achilles pressure and creating space to begin extracting your foot from the compression pocket",
         "when_to_use": "As soon as you feel the attacker begin hip extension or ideally before they commit to the finish. Most effective when their leg control has any gap that permits rotational movement",
         "targets_outcome": "Open Guard/Bottom",
-        "if_successful": "Dorsiflexion pressure is immediately relieved as the force angle changes, allowing you to extract your foot and recover to open guard where you can re-establish distance and defensive frames",
+        "if_successful": "Extension pressure is immediately relieved as the force angle changes, allowing you to extract your foot and recover to open guard where you can re-establish distance and defensive frames",
         "risk": "If hip rotation is incomplete, it may transition the attacker into Outside Ashi-Garami where heel hook threats emerge, making a partial rotation worse than no rotation"
       },
       {
         "action": "Explosive sit-up and forward drive - sit up forcefully while driving your upper body into the attacker, collapsing the extension angle and preventing their hips from generating finishing pressure",
-        "when_to_use": "When the attacker begins extension but has not yet generated significant dorsiflexion pressure. Most effective in the first 1-2 seconds of the extension attempt before the arch deepens",
+        "when_to_use": "When the attacker begins extension but has not yet generated significant pressure on the ankle. Most effective in the first 1-2 seconds of the extension attempt before the arch deepens",
         "targets_outcome": "Straight Ankle Lock Control/Bottom",
         "if_successful": "The attacker's extension angle collapses, neutralizing finishing pressure and potentially allowing you to advance to a passing position over their legs or force them to abandon the finish and reset control",
         "risk": "Requires explosive energy expenditure and if the attacker posts with their outside leg to brace, the sit-up may fail while leaving you fatigued and still trapped in the control position"
@@ -425,7 +426,7 @@
         "action": "Boot defense - curl your toes aggressively toward your shin and rotate your knee inward to create a structural barrier that prevents the attacker's forearm from maintaining position behind the Achilles tendon",
         "when_to_use": "Preventively before the attacker initiates extension, ideally immediately upon recognizing ankle lock control is established. Less effective once extension has already begun generating pressure",
         "targets_outcome": "Straight Ankle Lock Control/Bottom",
-        "if_successful": "The structural barrier displaces the attacker's forearm from behind the Achilles, removing the fulcrum needed for dorsiflexion pressure and forcing them to either reposition or transition to a different attack",
+        "if_successful": "The structural barrier displaces the attacker's forearm from behind the Achilles, removing the fulcrum needed for extension pressure and forcing them to either reposition or transition to a different attack",
         "risk": "The boot defense exposes your knee to kneebar attacks because the inward knee rotation creates an angle the attacker can exploit by shifting control above the joint"
       },
       {
@@ -449,18 +450,18 @@
     "common_errors": [
       {
         "error": "Attempting to pull the foot straight out of the grip by extending the leg and pointing the toes without addressing the attacker's leg control or forearm position",
-        "consequence": "Full leg extension dramatically increases the attacker's finishing leverage because the straight leg provides a rigid lever for dorsiflexion. The pulling motion may actually seat the forearm deeper behind the Achilles, accelerating the submission rather than escaping it",
+        "consequence": "Full leg extension dramatically increases the attacker's finishing leverage because the straight leg provides a rigid lever for extending the ankle. The pulling motion may actually seat the forearm deeper behind the Achilles, accelerating the submission rather than escaping it",
         "correction": "Keep the knee bent and pulled toward your chest while addressing the grip and leg control through hip rotation or grip stripping. Foot extraction comes from changing the angle through rotation, not from pulling against the attacker's grip with raw force"
       },
       {
-        "error": "Panicking and making explosive uncontrolled movements when feeling dorsiflexion pressure begin",
+        "error": "Panicking and making explosive uncontrolled movements when feeling extension pressure begin",
         "consequence": "Uncontrolled explosive movement often tightens the attacker's control rather than loosening it, as wild rotation and thrashing can seat the forearm deeper or tighten the leg wrap. Energy depletion from panic movements leaves the defender exhausted with no positional improvement",
         "correction": "Maintain composure and execute a specific trained defensive sequence. If extension has begun, prioritize the single most effective defense for your current position - typically hip rotation - rather than attempting multiple defenses simultaneously. Controlled technical movement outperforms athletic scrambling"
       },
       {
         "error": "Ignoring the finishing attempt while focusing on offensive counter-attacks like entering the attacker's legs for counter ankle locks",
-        "consequence": "The Straight Footlock finish compresses into a 3-8 second window and attempting counter-offense while dorsiflexion pressure builds risks Achilles tendon injury. Counter-attacks from a compromised defensive position typically fail because the defender cannot generate effective offensive angles while their ankle is under submission threat",
-        "correction": "Address the immediate submission threat first by neutralizing the finish through rotation, boot defense, or grip stripping. Only transition to counter-offense after the dorsiflexion pressure is relieved and you have stabilized your defensive position"
+        "consequence": "The Straight Footlock finish compresses into a 3-8 second window and attempting counter-offense while extension pressure builds risks Achilles tendon injury. Counter-attacks from a compromised defensive position typically fail because the defender cannot generate effective offensive angles while their ankle is under submission threat",
+        "correction": "Address the immediate submission threat first by neutralizing the finish through rotation, boot defense, or grip stripping. Only transition to counter-offense after the extension pressure is relieved and you have stabilized your defensive position"
       },
       {
         "error": "Rotating the hip in the wrong direction, giving the attacker a pathway to Inside Ashi-Garami or Outside Ashi-Garami",
@@ -471,7 +472,7 @@
     "flashcards": [
       {
         "question": "Straight Footlock, they start extending: what is your first defense?",
-        "answer": "External hip rotation is the highest priority because it immediately changes the angle of dorsiflexion force, relieving Achilles pressure regardless of how strong the attacker's grip is. Rotate your hip outward aggressively while keeping your knee bent. If rotation is blocked by their leg control, explosively sit up to collapse their extension angle. Do not waste time on grip fighting once extension has begun, as the finishing window compresses to seconds.",
+        "answer": "External hip rotation is the highest priority because it immediately changes the angle of the extension force, relieving Achilles pressure regardless of how strong the attacker's grip is. Rotate your hip outward aggressively while keeping your knee bent. If rotation is blocked by their leg control, explosively sit up to collapse their extension angle. Do not waste time on grip fighting once extension has begun, as the finishing window compresses to seconds.",
         "answer_line": "Rotate hip externally, fast",
         "distractors": {
           "plausible": [
@@ -486,7 +487,7 @@
       },
       {
         "question": "Straight Footlock, defending: when do you set the boot defense?",
-        "answer": "The boot defense creates a structural barrier that prevents the forearm from seating behind the Achilles tendon. Once the forearm is already seated and extension begins, the boot becomes far less effective because the fulcrum is already established and dorsiflexion pressure is already being generated. Establishing the boot proactively forces the attacker to address it before they can initiate the finish, buying the defender time and creating opportunities for grip stripping or hip rotation escapes.",
+        "answer": "The boot defense creates a structural barrier that prevents the forearm from seating behind the Achilles tendon. Once the forearm is already seated and extension begins, the boot becomes far less effective because the fulcrum is already established and the ankle is already being stretched. Establishing the boot proactively forces the attacker to address it before they can initiate the finish, buying the defender time and creating opportunities for grip stripping or hip rotation escapes.",
         "answer_line": "Set the boot before extension",
         "distractors": {
           "plausible": [
@@ -516,7 +517,7 @@
       },
       {
         "question": "Straight Footlock defending: when do you tap?",
-        "answer": "Tap immediately when: the forearm is properly seated behind your Achilles, your hip rotation is fully blocked by their leg control, and you feel progressive dorsiflexion pressure increasing with no defensive sequence available to relieve it. The transition from uncomfortable pressure to Achilles tendon rupture occurs in fractions of a second, and no positional advantage in training is worth a 4-6 month surgical recovery. If you cannot identify a specific escape that will work within the next 1-2 seconds, tap.",
+        "answer": "Tap immediately when: the forearm is properly seated behind your Achilles, your hip rotation is fully blocked by their leg control, and you feel progressive extension pressure increasing with no defensive sequence available to relieve it. The transition from uncomfortable pressure to Achilles tendon rupture occurs in fractions of a second, and no positional advantage in training is worth a 4-6 month surgical recovery. If you cannot identify a specific escape that will work within the next 1-2 seconds, tap.",
         "answer_line": "Tap when trapped, no escape seen",
         "distractors": {
           "plausible": [
@@ -592,7 +593,7 @@
     },
     {
       "variant_name": "Gi Lapel Feed Ankle Lock Finish",
-      "description": "In gi competition, feed the opponent's lapel around their trapped ankle before establishing the forearm behind the Achilles. The lapel creates additional friction and a secondary control point that makes grip stripping nearly impossible. The lapel also pre-loads dorsiflexion pressure before you begin finishing mechanics, reducing the hip extension needed to achieve the tap.",
+      "description": "In gi competition, feed the opponent's lapel around their trapped ankle before establishing the forearm behind the Achilles. The lapel creates additional friction and a secondary control point that makes grip stripping nearly impossible. The lapel also pre-loads extension pressure before you begin finishing mechanics, reducing the hip extension needed to achieve the tap.",
       "when_to_use": "Gi-only competition when opponent has strong grip-stripping defense, when you have time to set up the lapel feed without losing control, or when you want to reduce the physical effort needed for the finish"
     }
   ],

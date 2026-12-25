@@ -51,13 +51,13 @@ description: "From the Crucifix, the Kimura meets little resistance. Your leg tr
     {
       "@type": "HowToStep",
       "name": "Apply progressive finishing pressure",
-      "text": "Continue the rotation arc behind the opponent's back while simultaneously lifting their elbow slightly away from their body. This combined rotational and lifting force attacks the shoulder's range of motion from multiple angles, creating the tap-inducing pressure on the rotator cuff.",
+      "text": "Continue the rotation arc behind the opponent's back while simultaneously lifting their elbow slightly away from their body. This combined rotational and lifting force attacks the shoulder's range of motion from multiple angles, putting pressure on the rotator cuff. Go no further than the first firm resistance in the shoulder, wherever their hand is by then: hold there and wait for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Complete finish and release safely",
-      "text": "If the opponent taps, immediately stop all rotational pressure and return the arm to neutral position by slowly reversing the rotation path. Release the figure-four grip completely. If they resist, maintain steady progressive pressure without jerking while monitoring for tap signals.",
+      "text": "If the opponent taps, immediately stop all rotational pressure and return the arm to neutral position by slowly reversing the rotation path. Release the figure-four grip completely. If no tap comes, do not turn any further: ask them, and let go in the same order if they do not answer.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "From the Crucifix, the Kimura meets little resistance. Your leg tr
       "name": "What anatomical structures does the Kimura from Crucifix primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura from Crucifix attacks the shoulder joint complex including the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, the glenoid labrum, and the ligaments connecting the humerus to the scapula. The rotational force moves the humerus beyond its normal range of internal rotation, placing maximal stress on these structures. Secondary strain affects the bicep tendon and the acromioclavicular joint."
+        "text": "The Kimura from Crucifix attacks the shoulder joint complex including the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, the glenoid labrum, and the ligaments connecting the humerus to the scapula. The rotational force moves the humerus to the end of its internal rotation, placing stress on these structures. Secondary strain affects the bicep tendon and the acromioclavicular joint."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "From the Crucifix, the Kimura meets little resistance. Your leg tr
       "name": "They straighten the arm as you go for the figure-four from crucifix — what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the opponent straightens their arm to prevent the figure-four grip, you have two options. First, use both hands to forcefully bend the arm at the elbow by pushing on the wrist while pulling on the elbow crook. Second, recognize that a straightened arm from crucifix is vulnerable to an armbar—transition your attack to an armbar by controlling the wrist and applying downward pressure on the extended arm using your body as the fulcrum. This creates a forced choice where either defense opens the other attack."
+        "text": "When the opponent straightens their arm to prevent the figure-four grip, you have two options. First, use both hands to forcefully bend the arm at the elbow by pushing on the wrist while pulling on the elbow crook. Second, recognize that a straightened arm from crucifix is vulnerable to an armbar—transition your attack to an armbar by controlling the wrist and pressing the arm down slowly over your body, until it is straight or gives no more before that, where you hold for the tap. This creates a forced choice where either defense opens the other attack."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "From the Crucifix, the Kimura meets little resistance. Your leg tr
       "name": "What are the key indicators that the Kimura is approaching the breaking point of the shoulder joint?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's hand reaching approximately the level of their opposite hip behind their back, visible rotation of the shoulder with the elbow beginning to lift despite your control, increasing vocal distress or rapid breathing changes, and muscle trembling as they resist at end range of motion. When you feel resistance change from muscular to structural (a harder, bony endpoint), you are at the anatomical limit. At this point, any additional force risks serious injury—wait for the tap rather than pushing through."
+        "text": "The sign to act on is the first firm resistance in the shoulder, wherever their hand is by then: stop there, hold and wait for the tap. Trembling muscles, faster breathing and an elbow that begins to lift mean the same. Do not go on until the hand reaches the opposite hip or the resistance turns hard and bony: that is the anatomical limit, and any additional force risks serious injury. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "From the Crucifix, the Kimura meets little resistance. Your leg tr
       "name": "How should you release the Kimura from Crucifix after your partner taps?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Upon feeling or hearing the tap, immediately stop all rotational pressure. Do not simply let go—return the arm toward neutral position by slowly externally rotating the wrist back to the starting position. Then release the figure-four grip completely and allow your partner to self-assess their shoulder mobility before continuing. Never release suddenly, as the arm springing back forcefully can cause secondary strain. Maintain a controlled, deliberate release that reverses the submission path safely."
+        "text": "Upon feeling or hearing the tap, immediately stop all rotational pressure. The pressure ends at once; then return the arm toward neutral position by slowly externally rotating the wrist back to the starting position. Then release the figure-four grip completely and allow your partner to self-assess their shoulder mobility before continuing. Never release suddenly, as the arm springing back forcefully can cause secondary strain. Maintain a controlled, deliberate release that reverses the submission path safely."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "From the Crucifix, the Kimura meets little resistance. Your leg tr
       "name": "Your opponent begins rolling toward the Kimura side—how do you adjust to maintain the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow the roll while maintaining both the leg triangle and the figure-four grip. As they turn, your hip position needs to adjust to stay perpendicular to their new body angle. The roll can work in your favor—use their rotational momentum to accelerate the Kimura rotation behind their back. If they complete a full roll, you may end in a mounted position with the Kimura still locked. The key is never releasing the leg triangle during the transition, as losing that control converts the scramble into their escape opportunity."
+        "text": "Follow the roll while maintaining both the leg triangle and the figure-four grip. As they turn, your hip position needs to adjust to stay perpendicular to their new body angle. Do not turn the arm while you both roll, because their own turn already loads the shoulder: hold the grip still and go on slowly once you have settled. If they complete a full roll, you may end in a mounted position with the Kimura still locked. The key is never releasing the leg triangle during the transition, as losing that control converts the scramble into their escape opportunity."
       }
     }
   ]
@@ -277,8 +277,8 @@ The Kimura from Crucifix exploits the defining advantage of crucifix position: c
 3. **Establish the figure-four grip**: Thread your hand under the opponent's wrist and forearm, reaching across to grip your own wrist in the classic Kimura figure-four configuration. Ensure the grip is deep with your palm controlling the back of their wrist for maximum rotational leverage. (Timing: 1-3 seconds)
 4. **Pin the elbow to your body**: Clamp the opponent's elbow tight against your ribcage using your arms and body pressure. This eliminates the hitchhiker escape and creates a fixed fulcrum point around which the rotational force will be applied to the shoulder joint. (Timing: 1-2 seconds)
 5. **Begin controlled rotation**: Start rotating the opponent's wrist behind their back using your figure-four grip while keeping the elbow pinned. Move slowly and progressively, painting their hand toward their opposite hip. Use your entire body to generate force rather than relying solely on arm strength. (Timing: 2-4 seconds)
-6. **Apply progressive finishing pressure**: Continue the rotation arc behind the opponent's back while simultaneously lifting their elbow slightly away from their body. This combined rotational and lifting force attacks the shoulder's range of motion from multiple angles, creating the tap-inducing pressure on the rotator cuff. (Timing: 1-3 seconds)
-7. **Complete finish and release safely**: If the opponent taps, immediately stop all rotational pressure and return the arm to neutral position by slowly reversing the rotation path. Release the figure-four grip completely. If they resist, maintain steady progressive pressure without jerking while monitoring for tap signals. (Timing: 1-2 seconds)
+6. **Apply progressive finishing pressure**: Continue the rotation arc behind the opponent's back while simultaneously lifting their elbow slightly away from their body. This combined rotational and lifting force attacks the shoulder's range of motion from multiple angles, putting pressure on the rotator cuff. Go no further than the first firm resistance in the shoulder, wherever their hand is by then: hold there and wait for the tap. (Timing: 1-3 seconds to firm resistance, then hold)
+7. **Complete finish and release safely**: If the opponent taps, immediately stop all rotational pressure and return the arm to neutral position by slowly reversing the rotation path. Release the figure-four grip completely. If no tap comes, do not turn any further: ask them, and let go in the same order if they do not answer. (Timing: 1-2 seconds)
 
 
 </section>
@@ -303,9 +303,9 @@ The Kimura from Crucifix exploits the defining advantage of crucifix position: c
 <p class="section-subtitle">How might your opponent defend against Kimura from Crucifix?</p>
 
 - **Straightening the arm forcefully to prevent figure-four grip establishment** (Effectiveness: Medium) - Your Response: Use both hands to bend the arm at the elbow by pushing on the wrist while pulling on the elbow crook, or transition to a straight armbar attack on the extended arm which becomes vulnerable when straightened from crucifix → Leads to [[Positions/Crucifix]]
-- **Rolling toward the Kimura side to relieve rotational pressure on the shoulder** (Effectiveness: High) - Your Response: Follow the roll maintaining leg triangle and figure-four grip, adjusting your hip position to stay perpendicular. Use their rotational momentum to accelerate the Kimura rotation—the roll often works in your favor if you maintain both grips → Leads to [[Positions/Crucifix]]
-- **Explosive bridge and hip escape to create space and disrupt crucifix control** (Effectiveness: Medium) - Your Response: Stay tight to their back and maintain the leg triangle squeeze. Use the bridge momentum to accelerate your Kimura rotation while they focus on movement rather than arm defense—their escape attempt becomes your finishing opportunity → Leads to [[Positions/Closed Guard]]
-- **Gripping own clothing, shorts, or belt to anchor the arm against rotation** (Effectiveness: Low) - Your Response: Strip the grip by peeling fingers individually or apply steady rotational pressure which overwhelms their hand strength through sustained mechanical advantage. The single-hand grip cannot withstand figure-four leverage → Leads to [[Positions/Crucifix]]
+- **Rolling toward the Kimura side to relieve rotational pressure on the shoulder** (Effectiveness: High) - Your Response: Follow the roll maintaining leg triangle and figure-four grip, adjusting your hip position to stay perpendicular. Do not turn the arm while you both roll: hold the grip still, and go on slowly only when you have settled → Leads to [[Positions/Crucifix]]
+- **Explosive bridge and hip escape to create space and disrupt crucifix control** (Effectiveness: Medium) - Your Response: Stay tight to their back and maintain the leg triangle squeeze. Do not turn the arm during the bridge: hold the grip still, and go on slowly once they are down again → Leads to [[Positions/Closed Guard]]
+- **Gripping own clothing, shorts, or belt to anchor the arm against rotation** (Effectiveness: Low) - Your Response: Strip the grip by peeling the fingers one at a time. Do not turn the arm against the grip: when it gives way, the arm shoots into the lock. A single hand cannot hold for long → Leads to [[Positions/Crucifix]]
 
 
 </section>
@@ -339,12 +339,12 @@ The Kimura from Crucifix exploits the defining advantage of crucifix position: c
 ### 5. Jerking or spiking the rotation instead of applying progressive pressure
 
 - **Consequence**: Serious risk of shoulder injury to training partner including rotator cuff tears or labral damage from sudden uncontrolled force application
-- **Correction**: Apply slow, steady rotational pressure giving your partner time to recognize the danger and tap. In competition, increase speed gradually rather than spiking force
+- **Correction**: Apply slow, steady rotational pressure giving your partner time to recognize the danger and tap. In competition too the turn stays slow and stops at the first firm resistance
 
-### 6. Abandoning the Kimura too quickly when initial resistance is felt
+### 6. Abandoning the Kimura as soon as they pull against it with their muscles
 
-- **Consequence**: Gives up a high-percentage attack unnecessarily—from crucifix the defender has severely limited defensive tools and resistance often breaks with patient sustained pressure
-- **Correction**: Maintain the grip and steadily increase pressure. Reassess your elbow pin and grip depth before abandoning. The crucifix advantage means patience consistently rewards the attacker
+- **Consequence**: Gives up a high-percentage attack unnecessarily—from crucifix the defender has severely limited defensive tools and tires while you only hold
+- **Correction**: Keep the grip and hold the arm where it is while they pull against you; turn on slowly only when they ease off. At the first firm resistance in the shoulder itself add nothing and wait for the tap. Reassess your elbow pin and grip depth before abandoning. The crucifix advantage means patience consistently rewards the attacker
 
 
 

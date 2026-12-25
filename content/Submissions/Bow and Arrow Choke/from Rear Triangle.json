@@ -183,7 +183,7 @@
       {
         "step_number": 6,
         "action": "Arch and complete the bow and arrow finish",
-        "description": "Arch your back to maximize the distance between the collar pull and the leg extension, creating the characteristic bow and arrow shape. Your choking forearm blade drives deeper into the carotid as the extension increases. Maintain the triangle squeeze throughout the extension to prevent the opponent from creating rotation or extracting their trapped arm. Hold steady progressive pressure until you receive a tap signal.",
+        "description": "Arch your back to maximize the distance between the collar pull and the leg extension, creating the characteristic bow and arrow shape. Your choking forearm blade drives deeper into the carotid as the extension increases. Maintain the triangle squeeze throughout the extension to prevent the opponent from creating rotation or extracting their trapped arm. Hold steady pressure until you receive a tap signal; if they go limp, let go at once.",
         "timing": "2-4 seconds"
       },
       {
@@ -209,7 +209,7 @@
       {
         "counter": "Rolling toward the collar grip side to relieve extension pressure and invert",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll by maintaining collar tension and adjusting your body angle. If they complete the roll, you may end up in a top position with the collar grip still intact. Use the pants grip to prevent full rotation and redirect the extension angle.",
+        "your_response": "Follow the roll with your body and let the collar go slack while they turn: the roll itself tightens it. If they complete the roll, you may end up in a top position with the collar grip still intact. Use the pants grip to prevent full rotation and redirect the extension angle.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -233,7 +233,7 @@
       {
         "error": "Extending explosively without progressive pressure application",
         "consequence": "Risk of neck injury to training partner and potential jaw or TMJ damage from rapid force application before the opponent can recognize and signal a tap",
-        "correction": "Apply the extension gradually over 3-5 seconds. Start with light tension and progressively increase until you feel the opponent tap or the choke is clearly engaged."
+        "correction": "Apply the extension gradually over 3-5 seconds. Start with light tension and progressively increase until both sides of the neck are closed; then hold there, add nothing and wait for the tap."
       },
       {
         "error": "Failing to secure the pants grip before beginning the extension",
@@ -291,9 +291,9 @@
       },
       {
         "question": "What physical indicators tell you the choke is properly applied and approaching the breaking point?",
-        "answer": "The opponent's defensive movements become less coordinated and their grip strength diminishes noticeably. You may feel their body relax incrementally as blood flow restriction takes effect. Their grip-fighting hands slow down or drop away from your collar grip. Skin color changes, particularly reddening of the face and ears, indicate carotid compression is effective. Any loss of resistance requires immediate release and consciousness check.",
+        "answer": "The collar lies tight on both sides of the neck with no slack left, and the face and ears redden. Hold there, add nothing and wait for the tap. If their grip weakens, their hands slow down or drop away, or their body relaxes, let go at once and check that they respond: they are passing out.",
         "safety_critical": true,
-        "answer_line": "Grip fades, face reddens",
+        "answer_line": "No slack left, face reddens",
         "distractors": {
           "plausible": [
             "Faster grip-fighting motions",
@@ -372,7 +372,7 @@
         "distractors": {
           "plausible": [
             "Check consciousness before applying",
-            "Ease pressure at five seconds"
+            "One second is enough if it is deep"
           ],
           "trap": [
             "Spike the choke for a quick finish"
@@ -381,9 +381,9 @@
       },
       {
         "question": "In competition, how does scoring affect finishing the bow and arrow from rear triangle?",
-        "answer": "In competition, the rear triangle position already scores 4 points for back control. With points secured, you can methodically work the bow and arrow setup without rushing. Take time to establish the deepest possible collar grip before committing to the extension. If the opponent defends the collar grip effectively, you maintain a dominant scoring position and can cycle to alternative submissions. Never sacrifice the position in a desperate attempt to finish the choke when the points advantage is already secured.",
+        "answer": "The rear triangle scores nothing by itself: under IBJJF rules back control earns its 4 points only with both hooks inside the thighs, held for three seconds. If you held the back that way first, those points are already yours. Either way the finish is what counts from here, so work the bow and arrow setup without rushing. Take time to establish the deepest possible collar grip before committing to the extension. If the opponent defends the collar grip effectively, you still hold a dominant position and can cycle to alternative submissions. Never sacrifice the position in a desperate attempt to finish the choke.",
         "safety_critical": false,
-        "answer_line": "Points secured, work methodically",
+        "answer_line": "Scores nothing, so finish patiently",
         "distractors": {
           "plausible": [
             "Rush finish before a reset",
@@ -411,7 +411,7 @@
       },
       {
         "question": "During the extension they roll toward your collar grip side — how do you adjust?",
-        "answer": "Follow the roll by maintaining collar tension and adjusting your body angle to stay behind them. Use the pants grip to resist their rotation and redirect the extension vector. If they complete a partial roll, you may end in a top finishing position with the collar grip intact, which can actually improve your leverage. If they fully invert, be prepared to transition to a modified finishing angle or release and re-establish the rear triangle before they can recover guard position.",
+        "answer": "Follow the roll with your body to stay behind them, and do not pull the collar while they turn: the roll itself tightens it. Stretch again only when both of you are still. If they complete a partial roll, you may end in a top finishing position with the collar grip intact, which can actually improve your leverage. If they fully invert, be prepared to transition to a modified finishing angle or release and re-establish the rear triangle before they can recover guard position.",
         "safety_critical": false,
         "answer_line": "Follow roll, stay angled behind",
         "distractors": {
@@ -455,7 +455,7 @@
       "Tuck your chin tightly to your chest and turn your face toward the non-choking side to create a structural barrier against the collar feed",
       "Control the attacker's choking wrist or sleeve with your free hand using a two-on-one grip to prevent the collar from threading deeper",
       "Create rotation toward the collar grip side to reduce the extension angle and prevent the attacker from achieving full bow and arrow leverage",
-      "Manage breathing and stay calm despite restricted airway - panicked explosive movements accelerate oxygen depletion and expose you to the finish",
+      "Breathe and stay calm while the grips are not both set yet - panicked explosive movements tire you and expose you to the finish",
       "Recognize that the pants grip establishment is the final defensive window - once both grips are set, tap immediately rather than risk unconsciousness"
     ],
     "recognition_cues": [
@@ -482,7 +482,7 @@
       },
       {
         "action": "Roll toward the collar grip side to reduce extension leverage and work toward guard recovery",
-        "when_to_use": "When the collar grip is already established and the attacker begins the extension finish - this is a last-resort escape when grip fighting has failed",
+        "when_to_use": "When the collar grip is already in but the leg is not held yet - a last-resort escape when grip fighting has failed; once both grips are set, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Reduces the choking pressure by shortening the extension distance and may allow you to invert and recover to closed guard or half guard",
         "risk": "If the roll is incomplete, the attacker follows and may finish from an even more dominant angle with the collar grip still intact"
@@ -490,13 +490,13 @@
     ],
     "escape_paths": [
       "Strip the collar grip with two-on-one defense and return to rear triangle survival position with active hand fighting to prevent re-establishment",
-      "Roll toward the collar grip side during the extension phase while controlling the attacker's wrist to prevent re-gripping, working to recover closed guard",
+      "Roll toward the collar grip side before the extension begins, while controlling the attacker's wrist to prevent re-gripping, working to recover closed guard",
       "Extract the trapped arm from the triangle structure to eliminate both the positional control and the collar choke threat simultaneously"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Roll toward the collar grip side during the extension phase to reduce leverage, continue the rotation to invert under the attacker, and use the momentum to recover closed guard with your legs around their waist"
+        "how": "Roll toward the collar grip side before the extension begins, to reduce leverage, continue the rotation to invert under the attacker, and use the momentum to recover closed guard with your legs around their waist"
       },
       {
         "outcome": "Rear Triangle/Top",
@@ -543,7 +543,7 @@
       },
       {
         "question": "When should you tap to the Bow and Arrow Choke from Rear Triangle and what signals should you use?",
-        "answer": "Tap immediately when you feel the collar grip is deep on your neck and the extension begins with both grips established. Use any available tap signal: verbal tap, physical hand tap on the attacker's body or the mat, or foot tap on the mat. Lightheadedness, vision changes or tingling mean you are already late: tap at once. In training, always err on the side of tapping early since this blood choke can produce unconsciousness in seconds.",
+        "answer": "Tap immediately when you feel the collar grip is deep on your neck and the extension begins with both grips established. Use any available tap signal: verbal tap, physical hand tap on the attacker's body or the mat, or foot tap on the mat. Lightheadedness, vision changes or tingling mean you are already late: tap at once. Always err on the side of tapping early since this blood choke can produce unconsciousness in seconds.",
         "safety_critical": true,
         "answer_line": "Tap as soon as the collar seats",
         "distractors": {
@@ -573,7 +573,7 @@
       },
       {
         "question": "What escape from a partial bow and arrow gives the best chance of reaching closed guard?",
-        "answer": "Roll toward the collar grip side while controlling the attacker's collar wrist with your free hand to prevent them from maintaining tension. Use the rolling momentum to invert under the attacker and work your legs around their waist to establish closed guard. This must be timed during the extension phase when the attacker is committing their weight backward, making it harder for them to follow your rotation forward.",
+        "answer": "Roll toward the collar grip side while controlling the attacker's collar wrist with your free hand to prevent them from maintaining tension. Use the rolling momentum to invert under the attacker and work your legs around their waist to establish closed guard. Do it before the extension, while they are still reaching for the leg. Once both grips are set and they stretch you, tap: rolling then pulls the collar tighter.",
         "safety_critical": false,
         "answer_line": "Roll toward grip, invert to guard",
         "distractors": {
@@ -611,7 +611,7 @@
       {
         "phase": "Phase 2: Escape Sequences Under Controlled Pressure",
         "focus": "Rolling escapes and guard recovery mechanics",
-        "description": "Partner applies the bow and arrow at 50-60% intensity with the collar grip established. Practice the rolling escape toward the collar grip side and guard recovery sequence. Focus on timing the roll during the extension phase and maintaining wrist control throughout. Partner allows the escape if technique is correct but maintains pressure if form breaks down."
+        "description": "Partner holds the collar grip without pulling it and has not taken the leg yet. Practice the rolling escape toward the collar grip side and guard recovery sequence. Roll before the extension begins and keep wrist control throughout. If the collar tightens on both sides of your neck, tap."
       },
       {
         "phase": "Phase 3: Live Positional Defense",

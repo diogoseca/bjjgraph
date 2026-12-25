@@ -1,4 +1,4 @@
-// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.427.0): a dot linked to the place you stand on that is out of sight stands
+// ONE LINE OF MARKS ALONG EVERY EDGE OF THE MAP (EDGE1, v1.428.0): a dot linked to the place you stand on that is out of sight stands
 // on the edge its line leaves by; dots that would touch are one number (edge-line.src.js, a file that comes after the first hand and hangs
 // itself on the app; `_edge` and `pin` in app.src.jsx are its places in a frame). The real wire through the real
 // ingest and the real `draw()`, on a recording context: what is held to the rule is what the frame DREW, at rest and in every frame of

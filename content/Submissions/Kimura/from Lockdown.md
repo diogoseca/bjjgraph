@@ -186,7 +186,7 @@ This technique fits naturally into the lockdown attacking system as a complement
 
 - **Coordinate lockdown extension with final rotation**: As you approach the finishing angle, extend the lockdown simultaneously with the final Kimura rotati...
 
-- **Complete the finish with progressive pressure**: Continue the wrist rotation toward their back until you feel the shoulder lock engage. Apply pressur...
+- **Complete the finish with progressive pressure**: Continue the wrist rotation toward their back until the shoulder first resists firmly, which can alr...
 
 
 ### Common Mistakes
@@ -252,7 +252,7 @@ This technique fits naturally into the lockdown attacking system as a complement
 
 - Drive forward with heavy shoulder pressure to flatten opponent completely, then work to strip the figure-four grip by straightening your arm and pulling the elbow free
 
-- Roll toward the Kimura side to relieve rotational pressure, then use the scramble to recover posture and disengage from both the lockdown and the grip
+- Before the arm is being turned, roll toward the Kimura side, then use the scramble to recover posture and disengage from both the lockdown and the grip; once the arm turns, tap
 
 
 </section>

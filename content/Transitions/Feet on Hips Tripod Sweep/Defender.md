@@ -4,7 +4,7 @@
 
 ---
 title: "Feet on Hips Tripod Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Feet on Hips Tripod Sweep with recognition cues, defensive responses, and counter-offense strategies. Complete guide to neutralizing this common open guard sweep."
+description: "Against the Feet on Hips Tripod Sweep, stand wide and low with bent knees. Step the hooked ankle back before they push, or strip the grip on the far one."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Feet on Hips Tripod Sweep with recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Feet on Hips Tripod Sweep Defender",
-  "description": "Defend against the Feet on Hips Tripod Sweep with recognition cues, defensive responses, and counter-offense strategies. Complete guide to neutralizing this common open guard sweep.",
+  "description": "Against the Feet on Hips Tripod Sweep, stand wide and low with bent knees. Step the hooked ankle back before they push, or strip the grip on the far one.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

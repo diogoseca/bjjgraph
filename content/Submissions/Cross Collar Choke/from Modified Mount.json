@@ -187,14 +187,14 @@
       {
         "step_number": 5,
         "action": "Close the scissor and apply bilateral compression",
-        "description": "With both grips established deep past the collarbones, begin the finishing squeeze by pulling your elbows toward each other and driving them toward the mat on either side of the opponent's neck. Your forearms should form an X across the front of their throat, with the bony edge of each wrist pressing into the respective carotid artery. The squeeze comes from adducting your elbows, not from gripping harder with your fingers.",
+        "description": "With both grips established deep past the collarbones, begin the finishing squeeze by pulling your elbows toward each other and driving them toward the mat on either side of the opponent's neck. Your forearms cross in front of their throat without pressing on it, with the bony edge of each wrist at the artery on its side. The squeeze comes from adducting your elbows, not from gripping harder with your fingers.",
         "timing": "2-3 seconds progressive squeeze"
       },
       {
         "step_number": 6,
         "action": "Expand chest and maintain until tap",
-        "description": "To maximize finishing pressure, expand your chest outward while keeping your elbows driving toward the mat. This creates opposing forces - chest expanding outward pulls the collar tighter while elbows driving inward compresses the arteries. Maintain your Modified Mount base throughout to prevent the defender from creating space. Keep steady increasing pressure rather than pulsing. The choke should produce a tap within 3-5 seconds of full application if grips are correctly placed.",
-        "timing": "3-5 seconds to finish"
+        "description": "Slowly expand your chest outward while keeping your elbows driving toward the mat. This creates opposing forces - chest expanding outward pulls the collar tighter while elbows driving inward compresses the arteries. Maintain your Modified Mount base throughout to prevent the defender from creating space. Keep steady pressure rather than pulsing. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp. If they are still fighting after a few seconds, the grips are not deep enough: open them and start again.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -325,7 +325,7 @@
       },
       {
         "question": "What shows your collar grip is deep enough for a blood choke rather than an airway choke?",
-        "answer": "A sufficiently deep grip has your fingers reaching behind the opponent's neck past the collarbone, and you can feel the collar fabric wrapping around the back of the neck like a scarf. When you pull your elbow toward the mat, pressure should be felt on the side of the neck, not the front of the throat. If the opponent complains of throat pressure or coughing rather than lightheadedness, the grip is too shallow and targeting the trachea. Proper depth produces a quiet, progressive squeeze where the opponent feels pressure on the sides of the neck and experiences visual darkening.",
+        "answer": "A sufficiently deep grip has your fingers reaching behind the opponent's neck past the collarbone, and you can feel the collar fabric wrapping around the back of the neck like a scarf. When you pull your elbow toward the mat, pressure should be felt on the side of the neck, not the front of the throat. If the opponent complains of throat pressure or coughs, the grip is too shallow and targeting the trachea. Proper depth produces a quiet, progressive squeeze where the opponent feels pressure on the sides of the neck. When their vision darkens, the tap is already late.",
         "safety_critical": true,
         "answer_line": "Fingers past collarbone, sides",
         "distractors": {
@@ -415,7 +415,7 @@
       },
       {
         "question": "How do you build a submission chain around the cross collar choke threat from modified mount?",
-        "answer": "The Cross Collar Choke serves as the centerpiece of a dilemma-based attack chain from Modified Mount. When you establish the first collar grip, defenders must choose between keeping arms tight (accepting choke pressure) or reaching up to strip the grip (exposing arms to armbar or americana). Threaten the choke to force arms up, then attack the extended arm. If they keep arms down, deepen the choke. If they bridge to escape, use the posted leg to maintain base and continue choke pressure. The choke threat makes every other attack from Modified Mount more dangerous because the defender cannot commit fully to any single defense.",
+        "answer": "The Cross Collar Choke serves as the centerpiece of a dilemma-based attack chain from Modified Mount. When you establish the first collar grip, defenders must choose between keeping arms tight (accepting choke pressure) or reaching up to strip the grip (exposing arms to armbar or americana). Threaten the choke to force arms up, then attack the extended arm. If they keep arms down, deepen the choke. If they bridge to escape, use the posted leg to maintain base and keep the grips closed without pulling until they are flat again. The choke threat makes every other attack from Modified Mount more dangerous because the defender cannot commit fully to any single defense.",
         "safety_critical": false,
         "answer_line": "Choke threat forces the arm up",
         "distractors": {

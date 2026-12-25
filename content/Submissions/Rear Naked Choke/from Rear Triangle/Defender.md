@@ -67,7 +67,7 @@ description: "Defending the Rear Naked Choke from Rear Triangle means stopping t
       "name": "When should you tap to the Rear Naked Choke from Rear Triangle to avoid injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the figure-four grip lock behind your head with the forearm properly seated under your chin across the carotid arteries. From this position with the triangle adding compression, you have approximately 3-5 seconds before loss of consciousness. Do not wait to feel dizzy or see spots—these are signs that unconsciousness is imminent. Tap early and often in training. There is no benefit to holding out once the choke is structurally complete."
+        "text": "Tap immediately when you feel the figure-four grip lock behind your head with the forearm properly seated under your chin across the carotid arteries. From this position with the triangle adding compression, you have approximately 3-5 seconds before loss of consciousness. Do not wait to feel dizzy or see spots—these are signs that unconsciousness is imminent. Tap early and often. There is no benefit to holding out once the choke is structurally complete."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defending the Rear Naked Choke from Rear Triangle means stopping t
       "name": "They squeeze the rear triangle harder while setting up the RNC — how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the triangle squeeze intensifies, immediately grip the opponent's top leg at the ankle or behind the knee with your free hand to resist further tightening. Turn your chin toward the non-choking side and press your trapped arm's elbow against the inner thigh of the bottom triangle leg to create a wedge. Use short controlled breaths through your nose to stay calm; breathing does not undo a blood choke. These combined actions prevent the triangle from finishing on its own and maintain enough defensive structure to fight the incoming RNC."
+        "text": "When the triangle squeeze intensifies, immediately grip the opponent's top leg at the ankle or behind the knee with your free hand to resist further tightening. Turn your chin toward the non-choking side and press your trapped arm's elbow against the inner thigh of the bottom triangle leg to create a wedge. Use short controlled breaths through your nose to stay calm; breathing does not undo a blood choke. These combined actions slow the triangle and leave you enough structure to fight the incoming RNC. If the legs press both sides of your neck, tap."
       }
     }
   ]
@@ -209,21 +209,21 @@ Defending the RNC from rear triangle is among the most challenging defensive sce
 - **When to use**: When you feel the opponent's hand approaching your neck and you cannot establish a grip on their wrist in time
 - **Targets**: [[Positions/Triangle Control/Rear Triangle]]
 - **If successful**: Prevents the choke from being set and forces the opponent to use swimming or jawline pressure to bypass your defense
-- **Risk**: A determined attacker can eventually work past the chin tuck, especially with the triangle adding compounding pressure
+- **Risk**: A determined attacker can eventually work past the chin tuck, especially with the triangle adding compounding pressure; if both sides of your neck are pressed, tap
 
 ### 3. Rotate body toward the non-choking arm side while fighting the triangle legs to disrupt the finishing angle
 
 - **When to use**: When the opponent has begun threading the choking arm but has not yet locked the figure-four grip
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Disrupts the RNC angle and may create enough space to begin escaping the rear triangle entirely
-- **Risk**: Rotation can expose your back further if not combined with active hand fighting, and the opponent may follow the rotation
+- **Risk**: Rotation can expose your back further if not combined with active hand fighting, and the opponent may follow the rotation; if the figure-four locks, tap
 
 ### 4. Extract the trapped arm from inside the triangle to restore full defensive capability
 
 - **When to use**: Whenever you can create any space in the triangle—ideally before the opponent begins the RNC attack but viable throughout
 - **Targets**: [[Positions/Triangle Control/Rear Triangle]]
 - **If successful**: Restores both hands for grip fighting and significantly reduces the choking pressure from the triangle legs
-- **Risk**: The extraction attempt may temporarily reduce your neck defense as you redirect focus to the arm
+- **Risk**: The extraction attempt may temporarily reduce your neck defense as you redirect focus to the arm; if both sides of your neck are pressed, tap
 
 
 
@@ -269,7 +269,7 @@ Prevent the RNC from being locked by maintaining chin tuck and grip fighting on 
 ### 1. Focusing entirely on fighting the choking arm while ignoring the triangle leg pressure compounding the choke
 
 - **Consequence**: Even if you successfully fight the RNC arm, the triangle legs continue compressing the carotid arteries, and you may lose consciousness from the leg choke alone
-- **Correction**: Address both threats simultaneously—fight the choking arm with your free hand while using your trapped arm and body positioning to relieve triangle leg pressure
+- **Correction**: Address both threats simultaneously—fight the choking arm with your free hand while using your trapped arm and body positioning to relieve triangle leg pressure. If the legs alone press both sides of your neck, tap
 
 ### 2. Pulling the choking arm away from the neck rather than pinning it close to prevent further threading
 
@@ -279,7 +279,7 @@ Prevent the RNC from being locked by maintaining chin tuck and grip fighting on 
 ### 3. Panicking and making explosive escape attempts that burn energy without technical purpose
 
 - **Consequence**: Rapid exhaustion under restricted blood flow leads to faster loss of consciousness and eliminates the window for a methodical escape
-- **Correction**: Stay calm, breathe through the nose, and execute small deliberate movements—each defensive action should have a specific technical goal
+- **Correction**: Stay calm, breathe through the nose, and execute small deliberate movements—each defensive action should have a specific technical goal. If the neck is closed, tap
 
 ### 4. Waiting too long to tap when the choke is fully locked and escape is no longer viable
 
@@ -303,10 +303,10 @@ Partner establishes rear triangle and cycles through RNC setup movements at slow
 Partner attempts to thread the choking arm at moderate speed while defender practices C-grip on the wrist, pinning the arm to the collarbone, and stripping grips. Partner resets and tries again from different angles. Focus on keeping the defensive hand close to the neck rather than reaching away.
 
 **Phase 3: Escape Integration** - Combining RNC defense with rear triangle escape sequences
-Partner applies RNC from rear triangle at 60-70% intensity. Defender must defend the choke while simultaneously working arm extraction and positional escape. Practice transitioning from grip defense to active escape without abandoning neck protection during the transition.
+Partner goes for the RNC from rear triangle at 60-70% speed and closes neither the arms nor the legs hard. Defender must defend the choke while simultaneously working arm extraction and positional escape. Practice transitioning from grip defense to active escape without abandoning neck protection during the transition.
 
 **Phase 4: Full Resistance Survival** - Defending and escaping under competition-level pressure
-Positional sparring starting in rear triangle bottom with partner attacking the RNC at full intensity. Defender earns points for preventing the choke for 60 seconds, additional points for escaping the position entirely. Build the composure and technical precision needed for real defensive scenarios.
+Positional sparring starting in rear triangle bottom with partner attacking the RNC at full speed up to the grip and closing it slowly. Defender earns a point for keeping the arm out from under the chin, and more for escaping the position entirely. Tap when the figure-four locks: that costs no points. Build the composure and technical precision needed for real defensive scenarios.
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Shrimp from S Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the Frame and Shrimp escape from S Mount top. Maintain dominant positional control, prevent hip movement, and capitalize on escape attempts to secure armbar submissions."
+description: "Against Frame and Shrimp from S Mount, sink your hips into their shoulder and scoot the way they shrimp. A hand that frames leaves the armbar open."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Counter the Frame and Shrimp escape from S Mount top. Maintain dom
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Shrimp from S Mount Defender",
-  "description": "Counter the Frame and Shrimp escape from S Mount top. Maintain dominant positional control, prevent hip movement, and capitalize on escape attempts to secure armbar submissions.",
+  "description": "Against Frame and Shrimp from S Mount, sink your hips into their shoulder and scoot the way they shrimp. A hand that frames leaves the armbar open.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

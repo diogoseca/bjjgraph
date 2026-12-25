@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Reverse Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent guard recovery from Reverse Half Guard as the top player in BJJ. Guide to maintaining the advantageous reverse half guard by denying rotation, threatening the back, and advancing past the half guard."
+description: "Against Guard Recovery from Reverse Half Guard, press on the back of their head to stop the turn. If they bridge through, free your leg or take a seatbelt."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Prevent guard recovery from Reverse Half Guard as the top player i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Reverse Half Guard Defender",
-  "description": "Prevent guard recovery from Reverse Half Guard as the top player in BJJ. Guide to maintaining the advantageous reverse half guard by denying rotation, threatening the back, and advancing past the half guard.",
+  "description": "Against Guard Recovery from Reverse Half Guard, press on the back of their head to stop the turn. If they bridge through, free your leg or take a seatbelt.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

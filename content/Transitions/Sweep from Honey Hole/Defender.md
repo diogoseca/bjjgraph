@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Honey Hole Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Sweep from Honey Hole in BJJ. Maintain dominant leg entanglement control by recognizing sweep setups, maintaining base, and countering reversal attempts."
+description: "The Sweep from Honey Hole needs space under your hips. Sink them on the trapped leg, squeeze the triangle, and keep a hand ready to post where they roll."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Sweep from Honey Hole in BJJ. Maintain dominant leg ent
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Honey Hole Defender",
-  "description": "Defend the Sweep from Honey Hole in BJJ. Maintain dominant leg entanglement control by recognizing sweep setups, maintaining base, and countering reversal attempts.",
+  "description": "The Sweep from Honey Hole needs space under your hips. Sink them on the trapped leg, squeeze the triangle, and keep a hand ready to post where they roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

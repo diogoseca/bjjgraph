@@ -45,13 +45,13 @@ description: "The Omoplata from Omoplata Control finishes with your leg across t
     {
       "@type": "HowToStep",
       "name": "Lean away to increase rotation",
-      "text": "Lean your upper body slightly away from the opponent while keeping your hips anchored near their shoulder. This creates a pulling force on their trapped arm through your leg position, increasing external rotation of the shoulder. The combination of sitting up and leaning away generates the primary finishing pressure through body mechanics.",
+      "text": "Lean your upper body slightly away from the opponent while keeping your hips anchored near their shoulder. This creates a pulling force on their trapped arm through your leg position, increasing internal rotation of the shoulder. The combination of sitting up and leaning away generates the primary finishing pressure through body mechanics.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Drive hips forward for final pressure",
-      "text": "Drive your hips forward toward the opponent's head while maintaining the lean-away angle. This final forward pressure pushes their face toward the mat while simultaneously pulling their shoulder into maximum external rotation. Apply this pressure slowly and progressively over 4-6 seconds, giving the opponent time to recognize the submission and tap safely.",
+      "text": "Drive your hips forward toward the opponent's head while maintaining the lean-away angle. This final forward pressure pushes their face toward the mat while turning their shoulder further inward. Apply this pressure slowly and progressively over 4-6 seconds, giving the opponent time to recognize the submission. The first firm resistance in the shoulder is the end, and it can come earlier, while you are still sitting up or leaning away: stop moving there, hold and wait for the tap. Then move your hips back to take the pressure off before you open your legs.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "The Omoplata from Omoplata Control finishes with your leg across t
       "name": "What anatomical structures does the omoplata primarily attack and what creates the tapping pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The omoplata primarily attacks the shoulder joint through forced external rotation. The rotational pressure targets the rotator cuff muscles and tendons, the shoulder capsule, the AC joint, and in extreme cases the labrum. The tapping pressure comes from the combination of the attacker's leg acting as a lever across the upper back while the hips serve as the fulcrum, progressively rotating the shoulder beyond its natural range of motion."
+        "text": "The omoplata primarily attacks the shoulder joint through forced internal rotation. The rotational pressure targets the rotator cuff muscles and tendons, the shoulder capsule, the AC joint, and in extreme cases the labrum. The tapping pressure comes from the combination of the attacker's leg acting as a lever across the upper back while the hips serve as the fulcrum, progressively turning the shoulder to the end of its range."
       }
     },
     {
@@ -87,7 +87,7 @@ description: "The Omoplata from Omoplata Control finishes with your leg across t
       "name": "Which signs show the shoulder has reached its limit and a tap is imminent in the omoplata?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Indicators include the opponent suddenly tensing their entire body and stopping all escape attempts, audible distress sounds or sharp inhalation, the trapped arm going limp or the hand opening from a fist, the opponent's free hand moving toward you or the mat to tap rather than continuing defensive posting, and visible elevation of the shoulder blade away from the ribcage indicating the joint is at maximum rotation. Any of these signals should prompt you to hold current pressure without increasing it."
+        "text": "Indicators include the opponent suddenly tensing their entire body and stopping all escape attempts, audible distress sounds or sharp inhalation, the trapped arm going limp or the hand opening from a fist, the opponent's free hand moving toward you or the mat to tap rather than continuing defensive posting, and visible elevation of the shoulder blade away from the ribcage indicating the joint is at maximum rotation. Do not wait for these signs, stop at the first firm resistance. A sound of distress or an arm that goes limp counts as a tap: let go at once. At the others hold the pressure without increasing it."
       }
     },
     {
@@ -289,7 +289,7 @@ Attacking the omoplata from established omoplata control is fundamentally differ
 <p class="section-subtitle">What do you need before attempting Omoplata from Omoplata Control?</p>
 
 - Omoplata control position established with leg threaded over opponent's shoulder and shin crossing upper back
-- Opponent's trapped arm isolated with shoulder in external rotation and limited defensive mobility
+- Opponent's trapped arm isolated with shoulder in internal rotation and limited defensive mobility
 - Hip connection tight to opponent's shoulder with proper perpendicular angle to their spine
 - Control grip established on opponent's belt, hip, or waistline to prevent forward roll escape
 - Free leg posted or hooking opponent's far hip to provide base and secondary control
@@ -309,8 +309,8 @@ Attacking the omoplata from established omoplata control is fundamentally differ
 2. **Adjust perpendicular hip angle**: Walk your hips to achieve a perpendicular angle relative to the opponent's spine. Your hip bone should be nearly touching their trapped shoulder blade. This angle maximizes the rotational leverage on the shoulder joint and prevents the opponent from relieving pressure by turning into you. (Timing: 2-3 seconds)
 3. **Increase shin pressure across back**: Drive your knee toward the mat while keeping your shin tight across the opponent's upper back. This downward pressure flattens them and prevents any posturing attempt. The shin acts as a crossbar that pins their torso to the mat and isolates the shoulder for the finishing rotation. (Timing: Continuous throughout finish)
 4. **Begin sitting up perpendicular**: Begin sitting up tall while maintaining your leg position and hip connection. Your torso should rise perpendicular to the opponent's body. As you sit up, your body weight shifts onto the fulcrum point at their shoulder, dramatically increasing the rotational pressure on the joint without requiring muscular effort. (Timing: 3-4 seconds progressive)
-5. **Lean away to increase rotation**: Lean your upper body slightly away from the opponent while keeping your hips anchored near their shoulder. This creates a pulling force on their trapped arm through your leg position, increasing external rotation of the shoulder. The combination of sitting up and leaning away generates the primary finishing pressure through body mechanics. (Timing: 2-3 seconds gradual increase)
-6. **Drive hips forward for final pressure**: Drive your hips forward toward the opponent's head while maintaining the lean-away angle. This final forward pressure pushes their face toward the mat while simultaneously pulling their shoulder into maximum external rotation. Apply this pressure slowly and progressively over 4-6 seconds, giving the opponent time to recognize the submission and tap safely. (Timing: 4-6 seconds minimum, slow progressive application)
+5. **Lean away to increase rotation**: Lean your upper body slightly away from the opponent while keeping your hips anchored near their shoulder. This creates a pulling force on their trapped arm through your leg position, increasing internal rotation of the shoulder. The combination of sitting up and leaning away generates the primary finishing pressure through body mechanics. (Timing: 2-3 seconds gradual increase)
+6. **Drive hips forward for final pressure**: Drive your hips forward toward the opponent's head while maintaining the lean-away angle. This final forward pressure pushes their face toward the mat while turning their shoulder further inward. Apply this pressure slowly and progressively over 4-6 seconds, giving the opponent time to recognize the submission. The first firm resistance in the shoulder is the end, and it can come earlier, while you are still sitting up or leaning away: stop moving there, hold and wait for the tap. Then move your hips back to take the pressure off before you open your legs. (Timing: 4-6 seconds minimum, slow progressive application)
 
 
 </section>
@@ -334,10 +334,10 @@ Attacking the omoplata from established omoplata control is fundamentally differ
 
 <p class="section-subtitle">How might your opponent defend against Omoplata from Omoplata Control?</p>
 
-- **Forward roll escape where opponent tucks chin and rolls through the omoplata to escape shoulder pressure** (Effectiveness: High) - Your Response: Maintain belt or hip grip to control roll speed. Follow the roll and transition to back control by inserting hooks as they complete the rotation. Alternatively, use the grip to completely block the roll before it initiates by anchoring their hips to the mat. → Leads to [[Positions/Omoplata Control]]
+- **Forward roll escape where opponent tucks chin and rolls through the omoplata to escape shoulder pressure** (Effectiveness: High) - Your Response: Maintain belt or hip grip to control roll speed. Follow the roll without leaning on the shoulder and transition to back control by inserting hooks as they complete the rotation. Alternatively, use the grip to completely block the roll before it initiates by anchoring their hips to the mat. → Leads to [[Positions/Omoplata Control]]
 - **Posturing up by straightening the back and driving weight backward to relieve shoulder rotation pressure** (Effectiveness: Medium) - Your Response: Increase shin pressure across upper back immediately and pull them back down with belt grip. If they achieve partial posture, transition to the omoplata sweep by driving forward with their upward momentum. Their elevated posture actually makes the sweep easier to execute. → Leads to [[Positions/Omoplata Control]]
 - **Arm extraction where opponent rotates their elbow inward and pulls the trapped arm free from the leg configuration** (Effectiveness: Medium) - Your Response: If extraction begins, increase knee pressure toward the mat to tighten the leg clamp on their arm. If the arm continues extracting, immediately transition to triangle choke since their head is already positioned between your legs, or switch to armbar by controlling their wrist and swinging your leg over their face. → Leads to [[Positions/Closed Guard]]
-- **Stacking defense where opponent drives forward and presses their weight into the attacker to relieve rotation and compress the guard** (Effectiveness: Low) - Your Response: Move hips laterally away from the opponent to redirect their forward pressure into shoulder rotation. Their stacking attempt actually increases the submission pressure when you angle away properly. Use your free leg to hook their far hip and pull yourself into a sharper finishing angle. → Leads to [[Positions/Omoplata Control]]
+- **Stacking defense where opponent drives forward and presses their weight into the attacker to relieve rotation and compress the guard** (Effectiveness: Low) - Your Response: Move hips laterally away from the opponent to redirect their forward pressure into shoulder rotation. Their stacking attempt already increases the submission pressure when you angle away, so move slowly and add nothing at firm resistance. Use your free leg to hook their far hip and pull yourself into a sharper finishing angle. → Leads to [[Positions/Omoplata Control]]
 
 
 </section>
@@ -398,7 +398,7 @@ Partner performs one specific escape attempt at 50% speed. Practice the correct 
 Partner defends with 75% intensity using any combination of escapes. Practice maintaining control, applying finishing pressure, and transitioning to alternative attacks when the finish is defended. 5-minute rounds with reset after each finish or escape.
 
 **Phase 4: Competition Simulation** - Finishing under time pressure and full resistance
-Full-resistance positional sparring starting from omoplata control. Attacker must finish or transition to a dominant position within 60 seconds. Defender uses full defensive arsenal. Track finish rate and analyze which defensive reactions cause the most difficulty.
+Full-resistance positional sparring starting from omoplata control. Attacker must finish or transition to a dominant position within 60 seconds; the finish itself stays slow and stops at the first firm resistance, whatever the clock says. Defender uses full defensive arsenal. Track finish rate and analyze which defensive reactions cause the most difficulty.
 
 
 

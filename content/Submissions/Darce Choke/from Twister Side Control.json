@@ -201,7 +201,7 @@
       {
         "step_number": 6,
         "action": "Apply progressive finishing pressure",
-        "description": "Squeeze your elbows together while driving your chest forward and down into the trapped shoulder. The pressure should come primarily from chest compression and elbow contraction rather than arm strength alone. Apply pressure progressively over 3-5 seconds, monitoring for tap signals throughout the entire finishing sequence.",
+        "description": "Squeeze your elbows together while driving your chest forward and down into the trapped shoulder. The pressure should come primarily from chest compression and elbow contraction rather than arm strength alone. Apply pressure progressively over 3-5 seconds, monitoring for tap signals throughout the entire finishing sequence. Once there is no space left at the trapped shoulder, let your chest rest there instead of driving on. Open your elbows at once when they tap, go limp or go quiet.",
         "timing": "3-5 seconds"
       }
     ],
@@ -215,7 +215,7 @@
       {
         "counter": "Turning away to expose back and relieve shoulder pressure",
         "effectiveness": "Medium",
-        "your_response": "Abandon the Darce and immediately pursue back control or re-engage the Twister submission, as the turn-away deepens the spinal rotation needed for the twister finish",
+        "your_response": "Abandon the Darce and go to back control or back to Twister Side Control. The turn-away twists their spine by itself: add nothing to it",
         "targets_outcome": "Twister Side Control/Top"
       },
       {
@@ -227,7 +227,7 @@
       {
         "counter": "Posting the far arm and bridging to create space inside the choke",
         "effectiveness": "Low",
-        "your_response": "Drive your weight into the bridge to flatten them back down, using the bridging motion to actually tighten the grip by following their shoulder as it rises and falls",
+        "your_response": "Ride the bridge with your weight until they settle back down, with the grip closed but not squeezed. Go on slowly once they lie still",
         "targets_outcome": "Twister Side Control/Top"
       }
     ],
@@ -473,7 +473,7 @@
         "when_to_use": "When the arm is partially threaded and you cannot prevent the Darce from locking, as a last resort to deny the choke even at the cost of back exposure",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Denies the Darce finish by removing the neck from the choke configuration, though may concede back control or turtle position which offers better survival chances than a locked Darce",
-        "risk": "Turning away deepens the Twister Side Control mechanics and may lead directly to back control or the Twister submission"
+        "risk": "Turning away deepens the Twister Side Control mechanics and may lead directly to back control or the Twister submission; if your spine begins to turn, tap"
       },
       {
         "action": "Frame on the threading arm bicep and hip escape to create distance",
@@ -538,7 +538,7 @@
       },
       {
         "question": "What is the safest way to tap when caught in the Darce Choke from Twister Side Control?",
-        "answer": "Tap immediately upon feeling arterial compression rather than waiting to see if you can escape. Use verbal tap by saying 'tap' or 'stop' clearly, as your hands may be trapped. If a hand is free, tap rapidly on the attacker's body. Foot tap the mat if upper body is immobilized. The Darce compresses carotid arteries and can cause unconsciousness within seconds once fully locked, so there is no safe window to attempt late escapes. Tap early and tap often in training.",
+        "answer": "Tap immediately upon feeling arterial compression rather than waiting to see if you can escape. Use verbal tap by saying 'tap' or 'stop' clearly, as your hands may be trapped. If a hand is free, tap rapidly on the attacker's body. Foot tap the mat if upper body is immobilized. The Darce compresses carotid arteries and can cause unconsciousness within seconds once fully locked, so there is no safe window to attempt late escapes. Tap early and tap often.",
         "safety_critical": true,
         "answer_line": "Tap early, verbal or physical",
         "distractors": {
@@ -606,12 +606,12 @@
       {
         "phase": "Phase 2: Mid-Stage Recovery",
         "focus": "Defending when the arm is partially threaded but the grip is not yet locked",
-        "description": "Partner threads the arm halfway at controlled speed. Defender practices pummeling the trapped arm free, pushing against the bicep, and other mid-stage defensive techniques. Build comfort operating in the danger zone between early defense and locked submission."
+        "description": "Partner threads the arm halfway at controlled speed. Defender practices pummeling the trapped arm free, pushing against the bicep, and other mid-stage defensive techniques. Learn where the danger zone ends: once both sides of your neck are pressed, tap."
       },
       {
         "phase": "Phase 3: Escape Integration",
         "focus": "Combining Darce defense with full positional escape from Twister Side Control",
-        "description": "Partner attempts the Darce at 60-70% intensity. Defender practices the full defensive sequence: block the thread, create upper body separation, extract legs, and recover to guard. Progressively increase partner resistance as success rate improves across sessions."
+        "description": "Partner threads the Darce at a moderate speed and closes it slowly. Defender practices the full defensive sequence: block the thread, create upper body separation, extract legs, and recover to guard. Progressively increase partner resistance as success rate improves across sessions."
       },
       {
         "phase": "Phase 4: Live Defense with Dilemma Management",

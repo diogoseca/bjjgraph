@@ -222,7 +222,7 @@ The finishing mechanics require threading your shin behind the opponent's knee c
 
 - **Increase compression while maintaining control**: As you fold the lower leg further, increase the compression by driving your hips forward slightly an...
 
-- **Complete submission or transition**: If the opponent does not tap, continue controlled compression until submission. If they begin succes...
+- **Complete submission or transition**: If the opponent does not tap, hold the compression without adding to it. If they begin successfully ...
 
 - **Execute controlled release**: Upon receiving any tap signal including verbal communication, immediately release foot grip and stop...
 
@@ -240,7 +240,7 @@ The finishing mechanics require threading your shin behind the opponent's knee c
 
 - **Applying the folding compression rapidly with sudden jerking or spiking movements**
   - Consequence: Serious risk of calf muscle tear, Achilles tendon rupture, or knee ligament damage to training partner with minimal warning before injury
-  - Correction: Always fold the leg gradually over five to seven seconds minimum, maintaining constant awareness of your partner's verbal and physical response
+  - Correction: Always fold the leg gradually over five to seven seconds minimum, in competition too, stop at the first firm resistance, and hold there for the tap
 
 
 </section>
@@ -260,7 +260,7 @@ The finishing mechanics require threading your shin behind the opponent's knee c
 
 - Work to extract your leg from the overall twister entanglement before the calf slicer position deepens
 
-- Maintain composure despite the discomfort of the twisted position to execute precise technical escapes
+- Stay calm in the twisted position, but do not sit out discomfort in the back or the calf: tap
 
 - Recognize when the calf slicer is fully locked and tap early to prevent serious muscle or tendon injury
 
@@ -288,7 +288,7 @@ The finishing mechanics require threading your shin behind the opponent's knee c
 
 - Extract the trapped leg from entanglement during the opponent's transition to calf slicer, recovering to half guard bottom
 
-- Roll toward the compression side to change the angle and reduce fulcrum effectiveness while creating a scramble opportunity
+- Before the shin is wedged behind your knee, turn toward the compression side to change the angle. Once it presses, never roll: tap
 
 
 </section>

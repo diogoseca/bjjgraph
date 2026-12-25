@@ -83,7 +83,7 @@ description: "Ushiro Kesa Gatame already holds your far arm under their armpit, 
       "name": "In Ushiro Kesa Gatame the grip is locked but not yet perpendicular—what escapes remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get your knees underneath you. Simultaneously frame against their hips with your free arm to prevent them from completing the walk-around to the perpendicular angle. If you can get to your knees facing the attacker, they cannot generate the chest compression needed to finish. Alternatively, bridge powerfully toward the trapped-arm side and pull them into your closed guard to disrupt the finishing angle and eliminate the chest-to-chest compression."
+        "text": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get your knees underneath you. Simultaneously frame against their hips with your free arm to prevent them from completing the walk-around to the perpendicular angle. If you can get to your knees facing the attacker, they cannot generate the chest compression needed to finish. Alternatively, bridge powerfully toward the trapped-arm side and pull them into your closed guard to disrupt the finishing angle and eliminate the chest-to-chest compression. If both sides of your neck are already pressed, tap instead."
       }
     },
     {
@@ -390,7 +390,7 @@ Partner performs the Ushiro Kesa Gatame to arm triangle sequence at 25% speed. P
 Partner attempts the arm drive from Ushiro Kesa Gatame at 50% speed. Practice keeping your far arm tight to your body and resisting the drive across your neck. Alternate between successful defenses and intentional failures where the partner locks the arm triangle to build recognition of both scenarios. Focus on the feeling of the arm being moved toward your neck as the trigger to fight. 3-minute rounds.
 
 **Phase 3: Escape from locked grip before seal** - Turning into the attacker and disrupting the walk-around angle when the grip is locked
-Start with the arm triangle grip locked but the attacker has not yet walked to the perpendicular angle. Partner walks to the angle at 50-70% speed. Practice turning into the attacker, framing against their hips, and working to recover guard or get to your knees. Build timing for when to bridge toward the trapped-arm side versus when to turn in. 3-minute rounds with reset on escape or full seal.
+Start with the arm triangle grip closed but not squeezed; the attacker has not yet walked to the perpendicular angle. Partner walks to the angle without squeezing the neck. Practice turning into the attacker, framing against their hips, and working to recover guard or get to your knees. Build timing for when to bridge toward the trapped-arm side versus when to turn in. 3-minute rounds with reset on escape or full seal.
 
 **Phase 4: Live defensive sparring from Ushiro Kesa Gatame** - Full-speed defense against all attacks from Ushiro Kesa Gatame including the arm triangle
 Partner starts in Ushiro Kesa Gatame top with full offensive options including arm triangle, Americana, Kimura, and positional transitions. Defend all threats with emphasis on far-arm awareness to prevent the arm triangle setup while still working standard escape sequences. Tap early when caught to build good safety habits. 5-minute rounds, reset on escape or submission.

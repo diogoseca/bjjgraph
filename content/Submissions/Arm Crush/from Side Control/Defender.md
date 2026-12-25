@@ -33,7 +33,7 @@ description: "Under an Arm Crush, the warning is an arm wedging beneath your elb
     {
       "@type": "HowToStep",
       "name": "Explosive bridge and roll toward the trapped arm side while gripping attacker's far elbow",
-      "text": "Late stage emergency - when grip is locked and pressure is building but not yet at maximum If successful: Disrupts attacker's base and may create enough space to extract the arm or recover guard",
+      "text": "As the grip closes, before the chest weight and the twist come on; once they do, do not bridge: tap If successful: Disrupts attacker's base and may create enough space to extract the arm or recover guard",
       "position": 3
     }
   ],
@@ -85,7 +85,7 @@ description: "Under an Arm Crush, the warning is an arm wedging beneath your elb
       "name": "Arm Crush, sharp shoulder pain in training: what should happen next?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Both partners should stop immediately. The injured person should remain still and avoid moving the shoulder through its range of motion until the initial pain subsides. Do not attempt to test the shoulder by rotating it forcefully. Apply ice if available. If pain persists, there is any clicking or grinding sensation, or range of motion is limited, seek medical evaluation before returning to training. The training partner should be reminded that the Arm Crush must always be applied with slow, progressive pressure in training regardless of circumstance. Report the incident to your instructor."
+        "text": "Both partners should stop immediately. The injured person should remain still and avoid moving the shoulder through its range of motion until the initial pain subsides. Do not attempt to test the shoulder by rotating it forcefully. Apply ice if available. If pain persists, there is any clicking or grinding sensation, or range of motion is limited, seek medical evaluation before returning to training. The training partner should be reminded that the Arm Crush must always be applied with slow, progressive pressure, regardless of circumstance. Report the incident to your instructor."
       }
     }
   ]
@@ -150,7 +150,7 @@ description: "Under an Arm Crush, the warning is an arm wedging beneath your elb
 
 <section id="overview" class="content-section">
 
-Defending the Arm Crush requires early recognition and immediate action because this submission develops overwhelming pressure once the figure-four grip is established and chest weight is committed. The defender is typically in side control bottom with their near arm trapped against their own ribcage - a position that initially feels like standard side control defense but becomes dangerous the moment the attacker wedges their arm underneath and begins locking the figure-four configuration. The key defensive principle is preventing the grip from being fully established rather than trying to escape after the crushing pressure is applied. Once the attacker's chest weight is driving into your shoulder with the grip locked, escape options narrow dramatically and the risk of injury increases with every second of resistance. Early-stage defense focuses on arm extraction and positional escape, while late-stage defense prioritizes protecting the shoulder joint through controlled movement toward the attacker to reduce rotational torque.
+Defending the Arm Crush requires early recognition and immediate action because this submission develops overwhelming pressure once the figure-four grip is established and chest weight is committed. The defender is typically in side control bottom with their near arm trapped against their own ribcage - a position that initially feels like standard side control defense but becomes dangerous the moment the attacker wedges their arm underneath and begins locking the figure-four configuration. The key defensive principle is preventing the grip from being fully established rather than trying to escape after the crushing pressure is applied. Once the attacker's chest weight is driving into your shoulder with the grip locked, escape options narrow dramatically and the risk of injury increases with every second of resistance. Early-stage defense focuses on arm extraction and positional escape. While the grip is being closed, turn toward the attacker. Once it is closed and the pressure is on your shoulder, tap at once.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
@@ -216,7 +216,7 @@ Defending the Arm Crush requires early recognition and immediate action because 
 
 ### 3. Explosive bridge and roll toward the trapped arm side while gripping attacker's far elbow
 
-- **When to use**: Late stage emergency - when grip is locked and pressure is building but not yet at maximum
+- **When to use**: As the grip closes, before the chest weight and the twist come on; once they do, do not bridge: tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Disrupts attacker's base and may create enough space to extract the arm or recover guard
 - **Risk**: High - if the bridge fails, you return to the mat with the attacker's grip still locked and they can immediately reapply maximum pressure

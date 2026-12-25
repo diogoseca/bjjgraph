@@ -103,7 +103,7 @@ description: "The Omoplata from Guard starts in Overhook Guard. Break the postur
 
 <section id="overview" class="content-section">
 
-Although it lives in the submission category, the Omoplata from Guard earns its place in a serious guard game as a positional hub rather than a pure finishing hold. By threading a leg over the opponent's shoulder and trapping the arm against your hip, you force a dilemma: defend the shoulder lock and concede a sweep, or roll and surrender the back. The finish itself comes from rotating the shoulder past its range through forward hip extension while the leg triangle and hip-to-back connection deny every escape lane.
+Although it lives in the submission category, the Omoplata from Guard earns its place in a serious guard game as a positional hub rather than a pure finishing hold. By threading a leg over the opponent's shoulder and trapping the arm against your hip, you force a dilemma: defend the shoulder lock and concede a sweep, or roll and surrender the back. The finish itself comes from turning the shoulder to the end of its range through slow forward hip extension while the leg triangle and hip-to-back connection deny every escape lane.
 
 What makes the Omoplata so valuable for the developing player is its connectivity. A well-defended Triangle flows into it, a posture-up defense opens the armbar, a forward roll becomes a sweep to mount, and a turn-away becomes a back take. This web of follow-ups means the position keeps paying dividends even when the tap never comes, which is why it remains a staple from blue belt through the black-belt competition scene. Mastery rewards hip mobility, precise angle creation, and the discipline to maintain offensive pressure from underneath rather than chasing a single outcome.
 
@@ -193,13 +193,13 @@ What makes the Omoplata so valuable for the developing player is its connectivit
 ### Execution Steps
 
 
-- **Establish initial control and break posture**: From closed guard or open guard, secure a same-side sleeve grip (right hand to opponent's right wris...
+- **Establish initial control and break posture**: From closed guard or open guard, secure a same-side sleeve grip (left hand to opponent's right wrist...
 
-- **Swim arm under for overhook control**: Release or adjust your gripping hand and swim your same-side arm underneath their controlled arm to ...
+- **Wrap arm over for overhook control**: Release or adjust your gripping hand and wrap your same-side arm over their controlled arm to establ...
 
 - **Create angle and swing leg over shoulder**: Shift your hips significantly to the side opposite the controlled arm (if controlling their right ar...
 
-- **Establish leg triangle and hip connection**: Bring your opposite leg (left leg for right-side Omoplata) up and triangle your legs by placing your...
+- **Establish leg triangle and hip connection**: Bring your opposite leg (right leg for their right arm) up and triangle your legs by placing your le...
 
 - **Adjust base and sit up for finishing position**: Post your far hand on the mat for base and sit up perpendicular to your opponent. Walk your hips clo...
 
@@ -259,7 +259,7 @@ What makes the Omoplata so valuable for the developing player is its connectivit
 
 - Opponent begins sitting up perpendicular to you while their legs squeeze your trapped arm against their hip - this signals they are establishing the finishing position and escape difficulty increases dramatically
 
-- Your shoulder begins experiencing rotational pressure as opponent extends their hips forward - you are now in the submission and must tap or execute emergency escape immediately
+- Your shoulder begins experiencing rotational pressure as opponent extends their hips forward - you are now in the submission and must tap immediately
 
 - Opponent releases their closed guard and creates a significant hip angle while maintaining overhook control on one of your arms - pre-entry warning sign
 
@@ -298,7 +298,7 @@ What makes the Omoplata so valuable for the developing player is its connectivit
 **Omoplata to Back Transition**: When opponent defends the finish by turning toward their trapped arm, release your leg triangle and immediately climb onto their back. Establish seat belt control and hooks as they give you their back trying to escape the shoulder pressure. (When to use: Use whenever opponent turns away from the Omoplata pressure. This is actually one of the primary goals of the Omoplata - forcing opponent to give their back. Often more effective than forcing the submission finish.)
 
 
-**Omoplata Sweep to Mount**: When opponent begins to roll forward to escape the shoulder pressure, maintain your leg triangle and ride their roll. As they complete the forward roll, you end up in mount position with excellent control. (When to use: Deploy when opponent attempts the forward roll defense, which is their most common escape. Instead of preventing the roll, encourage it and follow through to secure mount. This sweep is often higher percentage than the submission finish.)
+**Omoplata Sweep to Mount**: When opponent begins to roll forward to escape the shoulder pressure, keep your leg triangle closed, stop pushing your hips and ride their roll. As they complete the forward roll, you end up in mount position with excellent control. (When to use: Deploy when opponent attempts the forward roll defense, which is their most common escape. Instead of preventing the roll, encourage it and follow through to secure mount. This sweep is often higher percentage than the submission finish.)
 
 
 

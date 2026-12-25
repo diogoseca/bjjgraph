@@ -22,7 +22,7 @@
     "gi": 58,
     "nogi": 58
   },
-  "overview": "The Brabo Choke is a powerful blood choke from the front headlock position, closely related to the Darce and Anaconda chokes. The technique involves threading your arm under the opponent's near arm and across their neck, securing a grip on your own bicep to create a vice-like constriction of the carotid arteries. The name 'Brabo' is a Portuguese pronunciation variation of 'Darce,' though some practitioners distinguish between the two based on subtle grip and angle differences. This submission is particularly effective when the opponent is defending a front headlock by keeping their elbows tight, creating the necessary space for arm insertion. The Brabo Choke excels in scramble situations, turtle attacks, and failed takedown defense scenarios. Its effectiveness comes from the mechanical advantage created by using your entire body weight to compress the opponent's neck against their own shoulder, making it extremely difficult to defend once properly locked. The choke works in both gi and no-gi contexts, though grip variations differ slightly between formats. Modern competitors favor this submission for its high finishing rate and the control it provides throughout the execution process.",
+  "overview": "The Brabo Choke is a powerful blood choke from the front headlock position, closely related to the Darce and Anaconda chokes. The technique involves threading your arm under the opponent's near arm and across their neck, securing a grip on your own bicep to create a vice-like constriction of the carotid arteries. The name 'Brabo' is a Portuguese pronunciation variation of 'Darce,' though some practitioners distinguish between the two based on subtle grip and angle differences. This submission is particularly effective when the opponent is defending a front headlock by keeping their elbows tight, creating the necessary space for arm insertion. The Brabo Choke excels in scramble situations, turtle attacks, and failed takedown defense scenarios. Its effectiveness comes from the mechanical advantage created by closing the neck between your arm and their own shoulder, making it extremely difficult to defend once properly locked. The choke works in both gi and no-gi contexts, though grip variations differ slightly between formats. Modern competitors favor this submission for its high finishing rate and the control it provides throughout the execution process.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -170,7 +170,7 @@
   "attacker": {
     "name": "Brabo Choke Attacker",
     "description": "The Brabo Choke from Front Headlock is a cousin of the Darce and Anaconda. Turn your body across their spine, press the shoulder and widen your chest.",
-    "overview": "The Brabo Choke is a powerful blood choke from the front headlock position, closely related to the Darce and Anaconda chokes. The technique involves threading your arm under the opponent's near arm and across their neck, securing a grip on your own bicep to create a vice-like constriction of the carotid arteries. The name 'Brabo' is a Portuguese pronunciation variation of 'Darce,' though some practitioners distinguish between the two based on subtle grip and angle differences. This submission is particularly effective when the opponent is defending a front headlock by keeping their elbows tight, creating the necessary space for arm insertion. The Brabo Choke excels in scramble situations, turtle attacks, and failed takedown defense scenarios. Its effectiveness comes from the mechanical advantage created by using your entire body weight to compress the opponent's neck against their own shoulder, making it extremely difficult to defend once properly locked. The choke works in both gi and no-gi contexts, though grip variations differ slightly between formats. Modern competitors favor this submission for its high finishing rate and the control it provides throughout the execution process.",
+    "overview": "The Brabo Choke is a powerful blood choke from the front headlock position, closely related to the Darce and Anaconda chokes. The technique involves threading your arm under the opponent's near arm and across their neck, securing a grip on your own bicep to create a vice-like constriction of the carotid arteries. The name 'Brabo' is a Portuguese pronunciation variation of 'Darce,' though some practitioners distinguish between the two based on subtle grip and angle differences. This submission is particularly effective when the opponent is defending a front headlock by keeping their elbows tight, creating the necessary space for arm insertion. The Brabo Choke excels in scramble situations, turtle attacks, and failed takedown defense scenarios. Its effectiveness comes from the mechanical advantage created by closing the neck between your arm and their own shoulder, making it extremely difficult to defend once properly locked. The choke works in both gi and no-gi contexts, though grip variations differ slightly between formats. Modern competitors favor this submission for its high finishing rate and the control it provides throughout the execution process.",
     "key_principles": [
       "Head and arm control from front headlock establishes submission opportunity",
       "Deep arm insertion under near arm creates choking surface across carotid arteries",
@@ -217,14 +217,14 @@
       {
         "step_number": 5,
         "action": "Drive shoulder pressure while expanding chest",
-        "description": "With proper angle established, drive your shoulder into the side of opponent's neck while simultaneously expanding your chest. This creates a scissoring pressure: your forearm compresses one carotid while your shoulder and their own trapped shoulder compress the other. Pull your elbows together while keeping your grip tight. The pressure should be progressive and controlled, not sudden.",
-        "timing": "Progressive pressure increase over 3-5 seconds in training"
+        "description": "With proper angle established, bring your shoulder slowly against the side of opponent's neck while expanding your chest. This creates a scissoring pressure: your forearm compresses one carotid while your shoulder and their own trapped shoulder compress the other. Pull your elbows together while keeping your grip tight. The pressure should be progressive and controlled, not sudden.",
+        "timing": "Progressive pressure increase over 3-5 seconds"
       },
       {
         "step_number": 6,
         "action": "Maintain position and complete submission",
-        "description": "Hold the compressed position while monitoring opponent for tap signals. Keep your hips low and chest heavy to prevent escape attempts. If opponent attempts to roll, follow their movement while maintaining the choke. Do not loosen grip or pressure until clear tap signal is received. Expect tap within 3-7 seconds of proper compression. In training, maintain slow, controlled pressure and release immediately upon tap. Watch for loss of resistance indicating unconsciousness and release immediately if detected.",
-        "timing": "Hold until tap - typically 3-7 seconds from full compression"
+        "description": "Hold the compressed position while monitoring opponent for tap signals. Keep your hips low and chest heavy to prevent escape attempts. If opponent attempts to roll, follow their movement with the grip closed, without squeezing. Keep the grip until a clear tap signal, and let go at once if they stop resisting. Once both sides of the neck are closed, add nothing. Release immediately upon tap. Watch for loss of resistance indicating unconsciousness and release immediately if detected.",
+        "timing": "Typically 3-7 seconds from full compression to the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -243,13 +243,13 @@
       {
         "counter": "Rolling toward you to relieve pressure and escape",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll while maintaining grip and chest pressure. Land in modified mount or side control position with choke still locked. Use the momentum of their roll to tighten the choke further.",
+        "your_response": "Follow the roll while maintaining grip and chest pressure. Land in modified mount or side control position with choke still locked. Do not squeeze while you both roll: the roll itself tightens the choke. Go on slowly when you both lie still.",
         "targets_outcome": "Half Guard/Bottom"
       },
       {
         "counter": "Driving forward and standing to break position",
         "effectiveness": "Low",
-        "your_response": "Keep hips low and sprawl your legs back to maintain chest pressure. If they stand, use your weight to drag them back down or transition to guillotine variation. Standing actually can help finish if you maintain proper angle.",
+        "your_response": "Keep hips low and sprawl your legs back to maintain chest pressure. If they stand, ease the squeeze and stand up with them, or change to a guillotine. Do not hang your weight on their neck.",
         "targets_outcome": "Front Headlock/Top"
       },
       {
@@ -268,7 +268,7 @@
       {
         "error": "Applying sudden jerking pressure instead of progressive compression",
         "consequence": "Risk of neck injury, trachea damage, or causing panic in training partner",
-        "correction": "Build pressure gradually over 3-5 seconds in training. Smooth, progressive compression is both safer and more effective than explosive pressure."
+        "correction": "Build pressure gradually over 3-5 seconds. Smooth, progressive compression is both safer and more effective than explosive pressure."
       },
       {
         "error": "Poor angle - body positioned parallel to opponent instead of perpendicular",
@@ -288,7 +288,7 @@
       {
         "error": "Continuing pressure after tap signal or loss of resistance",
         "consequence": "Potential unconsciousness, serious injury, loss of training partner trust",
-        "correction": "Release immediately upon ANY tap signal or if opponent's body goes limp. Always err on side of early release in training."
+        "correction": "Release immediately upon ANY tap signal or if opponent's body goes limp. Always err on the side of early release."
       },
       {
         "error": "Raising hips too high during finish, allowing opponent to escape underneath",
@@ -321,7 +321,7 @@
     "flashcards": [
       {
         "question": "Why must the Brabo arm be threaded deep, and how does a blood choke differ from an air choke?",
-        "answer": "A blood choke (properly executed Brabo) compresses the carotid arteries causing rapid unconsciousness within 5-10 seconds, then releases safely with immediate recovery. An air choke compresses the trachea causing panic and pain but takes much longer to be effective, and can cause serious tracheal damage. Deep arm insertion ensures your forearm crosses the front of the neck at the correct angle to compress carotids rather than crush the trachea. Shallow insertion results in painful but less effective air choke that risks injury.",
+        "answer": "A blood choke (properly executed Brabo) compresses the carotid arteries, and your partner can be out within 5-10 seconds, so hold it still and let go at the tap, or at once if they go limp. An air choke compresses the trachea causing panic and pain but takes much longer to be effective, and can cause serious tracheal damage. Deep arm insertion ensures your forearm crosses the front of the neck at the correct angle to compress carotids rather than crush the trachea. Shallow insertion results in painful but less effective air choke that risks injury.",
         "safety_critical": true,
         "answer_line": "Deep arm hits carotids not trachea",
         "distractors": {
@@ -336,7 +336,7 @@
       },
       {
         "question": "Your partner goes limp while you apply the Brabo choke — what do you do?",
-        "answer": "Immediately release all pressure by opening your grip and removing your arm from their neck smoothly. Your partner has lost consciousness and continuing pressure is extremely dangerous. Allow them to recover in a safe position, monitor their breathing, and give them several minutes before resuming training. If they don't regain consciousness within 10-15 seconds, seek medical help immediately. This scenario emphasizes why progressive pressure and attention to tap signals is critical in training.",
+        "answer": "Immediately release all pressure by opening your grip and removing your arm from their neck smoothly. Your partner has lost consciousness and continuing pressure is extremely dangerous. Allow them to recover in a safe position, monitor their breathing, and give them several minutes before resuming training. If they don't regain consciousness within 10-15 seconds, seek medical help immediately. This scenario emphasizes why progressive pressure and attention to tap signals is critical.",
         "safety_critical": true,
         "answer_line": "Release the choke immediately",
         "distractors": {
@@ -396,9 +396,9 @@
       },
       {
         "question": "Your opponent rolls toward you during the Brabo — how do you adjust and why does it help?",
-        "answer": "If opponent rolls toward you during Brabo application, follow the roll while maintaining your grip and chest pressure on their back. The rolling motion often actually tightens the choke because it prevents them from posturing up or creating space. Follow through the roll and you'll land in a modified mount or side control position with the choke still locked, often in a better finishing position. The key is not to resist the roll but to use it - maintain your grip circuit and keep your chest connected to their back throughout the movement. This adjustment transforms their escape attempt into a submission completion.",
+        "answer": "If opponent rolls toward you during Brabo application, follow the roll with your grip closed and your chest on their back, and do not squeeze on the way: the rolling motion tightens the choke by itself. Follow through the roll and you'll land in a modified mount or side control position with the choke still locked, often in a better finishing position. The key is not to resist the roll but to use it - maintain your grip circuit and keep your chest connected to their back throughout the movement. Close the choke slowly only when you both lie still.",
         "safety_critical": false,
-        "answer_line": "Follow the roll, keep grip tight",
+        "answer_line": "Follow the roll, do not squeeze",
         "distractors": {
           "plausible": [
             "Resist the roll to stay square",
@@ -411,7 +411,7 @@
       },
       {
         "question": "How fast should you apply the Brabo choke in training, and why?",
-        "answer": "In training, build pressure progressively over 3-5 seconds minimum. This slow application allows your partner time to recognize they're caught, assess their escape options, and tap before reaching a dangerous compression level. Blood chokes work very quickly once properly applied - full compression causes unconsciousness in 5-10 seconds - so building pressure slowly provides crucial safety buffer. Competition speed application has no place in training, as it prevents partner from safely tapping and significantly increases injury risk. The controlled application also allows you to refine technique rather than rely on explosive pressure.",
+        "answer": "Build pressure progressively over 3-5 seconds minimum. This slow application allows your partner time to recognize they're caught, assess their escape options, and tap before reaching a dangerous compression level. Blood chokes work very quickly once properly applied - full compression causes unconsciousness in 5-10 seconds - so building pressure slowly provides crucial safety buffer. In competition it closes no faster: a choke that snaps shut leaves no time to tap and significantly increases injury risk. The controlled application also allows you to refine technique rather than rely on explosive pressure.",
         "safety_critical": true,
         "answer_line": "Build pressure over 3-5 seconds",
         "distractors": {
@@ -456,9 +456,9 @@
       },
       {
         "question": "What tells you the Brabo will finish rather than needing to transition to another attack?",
-        "answer": "Signs the choke will finish include: opponent stops actively defending and focuses on survival breathing, their face changes color (indicating blood restriction), their body goes rigid then suddenly relaxes, or you feel no space in your grip circuit when you squeeze your elbows together. Signs to transition include: opponent creates significant space by turning their chin toward your armpit, they successfully extract their trapped arm, they stand up and break your angle, or they roll to a position where you cannot maintain chest-to-back connection. In competition, give a properly locked choke 5-8 seconds before considering transition - if not working by then, chain to Anaconda or guillotine.",
+        "answer": "Signs the choke will finish: you feel no space in your grip circuit when you bring your elbows together, their arm stays trapped, and their face changes color (indicating blood restriction). Hold there and wait for the tap. If they stop defending, or their body goes rigid and then relaxes, let go at once: they are passing out. Signs to transition include: opponent creates significant space by turning their chin toward your armpit, they successfully extract their trapped arm, they stand up and break your angle, or they roll to a position where you cannot maintain chest-to-back connection. If no tap comes within a few seconds and they still fight, the choke is not set: chain to Anaconda or guillotine instead of squeezing harder.",
         "safety_critical": false,
-        "answer_line": "Stops defending, rigid then limp",
+        "answer_line": "No space left, arm stays trapped",
         "distractors": {
           "plausible": [
             "Any tension means it's working",
@@ -471,7 +471,7 @@
       },
       {
         "question": "Where should your hips be to finish the Brabo, and why does it matter?",
-        "answer": "Hip positioning is critical for generating finishing power in the Brabo. The optimal placement is with your hips low and angled perpendicular to the opponent's body, positioned slightly past their near shoulder toward their far side. This allows you to drive your body weight through your shoulder into their neck while using your hips as an anchor point. If hips are too high, opponents can slip underneath and escape. If hips are too square (parallel to opponent), you lose the angular pressure that makes the choke effective. Walking your hips in a circular motion to find the 'sweet spot' where pressure maximizes is a key finishing detail.",
+        "answer": "Hip positioning is critical for generating finishing power in the Brabo. The optimal placement is with your hips low and angled perpendicular to the opponent's body, positioned slightly past their near shoulder toward their far side. This allows you to bring your shoulder slowly against their neck while your hips are the anchor point. If hips are too high, opponents can slip underneath and escape. If hips are too square (parallel to opponent), you lose the angular pressure that makes the choke effective. Walking your hips in a circular motion to find the 'sweet spot' where pressure maximizes is a key finishing detail.",
         "safety_critical": false,
         "answer_line": "Low hips, perpendicular angle",
         "distractors": {
@@ -578,10 +578,10 @@
       },
       {
         "action": "Roll through toward the choking arm side, inverting your body to disrupt the attacker's chest-to-back connection and land in guard",
-        "when_to_use": "When the choke is partially locked but the attacker's hips are high - use their forward commitment against them by rolling underneath",
+        "when_to_use": "Before the bicep grip is locked, when the attacker's hips are high - use their forward commitment against them by rolling underneath",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "You end up in guard or half guard with the choke disrupted due to loss of perpendicular angle and chest connection",
-        "risk": "If attacker follows the roll well, you may end up in a tighter choke in a worse position"
+        "risk": "If attacker follows the roll well, you may end up in a tighter choke in a worse position; if both sides of your neck are pressed, tap"
       }
     ],
     "escape_paths": [
@@ -608,7 +608,7 @@
       {
         "error": "Flattening to the mat and going still when you feel the choke tightening",
         "consequence": "Removes all escape options and gives attacker a stable platform to finish. Static defense in Brabo choke is submission acceptance.",
-        "correction": "Stay mobile on your knees with hips elevated. Even under heavy pressure, maintain the ability to circle, sit through, or posture up. Movement is survival."
+        "correction": "Stay mobile on your knees with hips elevated. While the choke is still open, circle, sit through, or posture up. Once both sides of your neck are pressed, tap. Movement is survival."
       },
       {
         "error": "Circling toward the choking arm side instead of away from it",
@@ -689,7 +689,7 @@
       },
       {
         "question": "How does your trapped arm affect the Brabo, and what should you do with it?",
-        "answer": "Your trapped arm is being used as part of the choking mechanism - the attacker's forearm presses your own shoulder into your far-side carotid artery. Pulling your trapped arm away from the attacker actually worsens the choke because it tightens the loop. Instead, swim your trapped arm toward the attacker's body and try to extract it by circling it forward and underneath their control. If you can free the trapped arm, the choke loses its primary compression surface and becomes significantly less effective. The arm extraction combined with circling away from the choke side is the highest-percentage late-stage escape.",
+        "answer": "Your trapped arm is being used as part of the choking mechanism - the attacker's forearm presses your own shoulder into your far-side carotid artery. Pulling your trapped arm away from the attacker actually worsens the choke because it tightens the loop. Instead, swim your trapped arm toward the attacker's body and try to extract it by circling it forward and underneath their control. If you can free the trapped arm, the choke loses its primary compression surface and becomes significantly less effective. The arm extraction combined with circling away from the choke side is the best escape while the grip is still loose. If both sides of your neck are pressed, tap.",
         "safety_critical": false,
         "answer_line": "Swim it forward, don't pull back",
         "distractors": {
@@ -717,12 +717,12 @@
       {
         "phase": "Phase 3: Escape Under Moderate Pressure",
         "focus": "Executing defenses with progressive resistance and time pressure",
-        "description": "Partner applies the Brabo at 50-60% intensity with graduated resistance on your escape attempts. Practice recognizing which escape is available based on the attacker's angle, grip depth, and weight distribution. Develop the habit of tapping early when escape fails rather than enduring pressure. Chain defensive options when first escape is blocked."
+        "description": "Partner closes the Brabo slowly, with graduated resistance on your escape attempts. Practice recognizing which escape is available based on the attacker's angle, grip depth, and weight distribution. Develop the habit of tapping early when escape fails rather than enduring pressure. Chain defensive options when first escape is blocked."
       },
       {
         "phase": "Phase 4: Live Positional Defense Sparring",
         "focus": "Full-speed defense integration from front headlock and turtle positions",
-        "description": "Positional sparring starting from front headlock or turtle where partner actively hunts the Brabo. Defend with full technique while partner applies at 70-80% intensity. Develop automatic recognition and response patterns. Practice both prevention and escape equally. Reinforce early tapping as a trained response rather than a last resort."
+        "description": "Positional sparring starting from front headlock or turtle where partner actively hunts the Brabo. Defend with full technique while partner closes the choke slowly. Develop automatic recognition and response patterns. Practice both prevention and escape equally. Reinforce early tapping as a trained response rather than a last resort."
       }
     ],
     "clips": [
@@ -763,7 +763,7 @@
     },
     {
       "variation_name": "Rolling Brabo from Failed Shot",
-      "description": "After failed takedown attempt when you're stuck in front headlock, thread the Brabo and use opponent's forward pressure to roll them over you, landing in top position with choke locked.",
+      "description": "After failed takedown attempt when you're stuck in front headlock, thread the Brabo and use opponent's forward pressure to roll them over you with the grip closed but not squeezed. Close the choke slowly only when you lie still on top.",
       "when_to_use": "Your takedown is defended and opponent has strong sprawl pressure"
     },
     {

@@ -51,7 +51,7 @@ description: "Step-by-step guide to finishing the Americana shoulder lock from U
     {
       "@type": "HowToStep",
       "name": "Apply Slow Rotational Pressure",
-      "text": "Paint the defender's knuckles toward the mat in an arc away from their body, using your entire torso to generate the rotation rather than just arm strength. Move slowly and steadily with a minimum of three to five seconds from initial pressure to expected tap. The shoulder joint will reach its rotational limit and the defender will signal submission.",
+      "text": "Paint the defender's knuckles toward the mat in an arc away from their body, using your entire torso to generate the rotation rather than just arm strength. Move slowly and steadily with a minimum of three to five seconds from initial pressure to expected tap. At firm resistance in the shoulder, hold there and wait for the tap.",
       "position": 6
     },
     {
@@ -77,7 +77,7 @@ description: "Step-by-step guide to finishing the Americana shoulder lock from U
       "name": "What anatomical structure does the Americana from Ushiro Kesa Gatame primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Americana primarily attacks the glenohumeral joint of the shoulder, specifically targeting the rotator cuff complex including the supraspinatus, infraspinatus, subscapularis, and teres minor muscles. The figure-four grip creates external rotation and abduction of the humerus beyond its natural range of motion, placing extreme stress on the shoulder capsule and surrounding ligaments. Secondary stress affects the AC joint."
+        "text": "The Americana primarily attacks the glenohumeral joint of the shoulder, specifically targeting the rotator cuff complex including the supraspinatus, infraspinatus, subscapularis, and teres minor muscles. The figure-four grip creates external rotation and abduction of the humerus to the end of its range of motion, placing extreme stress on the shoulder capsule and surrounding ligaments. Secondary stress affects the AC joint."
       }
     },
     {
@@ -277,7 +277,7 @@ Attacking with the Americana from Ushiro Kesa Gatame leverages the natural arm i
 3. **Pin the Wrist to the Mat**: Drive the defender's wrist down to the mat beside their head, keeping their elbow bent at approximately ninety degrees. Use your body weight angled over the arm to maintain the pin rather than relying solely on grip strength. The wrist must be firmly controlled against the mat surface before establishing the figure-four configuration. (Timing: 2-3 seconds to establish pin)
 4. **Establish the Figure-Four Grip**: Thread your far-side hand under the defender's upper arm from the outside and grip your own wrist, creating the figure-four lock configuration. Your palm should face down as you grip your wrist, creating maximum mechanical advantage for the rotation. Maintain chest pressure throughout this transition to prevent the defender from exploiting the grip change. (Timing: 2-3 seconds for grip establishment)
 5. **Tighten the Lock Configuration**: Before applying any rotational pressure, eliminate all slack from the figure-four by drawing your elbows toward your own body. The defender's arm should feel completely locked within the grip with zero room for shoulder rotation or elbow straightening. Verify that your chest remains heavy on their shoulder throughout this tightening phase. (Timing: 1-2 seconds to remove slack)
-6. **Apply Slow Rotational Pressure**: Paint the defender's knuckles toward the mat in an arc away from their body, using your entire torso to generate the rotation rather than just arm strength. Move slowly and steadily with a minimum of three to five seconds from initial pressure to expected tap. The shoulder joint will reach its rotational limit and the defender will signal submission. (Timing: 3-5 seconds of progressive pressure)
+6. **Apply Slow Rotational Pressure**: Paint the defender's knuckles toward the mat in an arc away from their body, using your entire torso to generate the rotation rather than just arm strength. Move slowly and steadily with a minimum of three to five seconds from initial pressure to expected tap. At firm resistance in the shoulder, hold there and wait for the tap. (Timing: 3-5 seconds of progressive pressure)
 7. **Monitor for Tap and Release Safely**: Watch for all tap signals throughout the application including verbal signals, hand taps, and foot taps. Maintain your chest pressure to prevent last-second escape attempts. The moment you receive any tap signal, immediately cease all rotational pressure and carefully return the defender's arm to a neutral position without dropping it suddenly. (Timing: Immediate release upon tap)
 
 
@@ -303,9 +303,9 @@ Attacking with the Americana from Ushiro Kesa Gatame leverages the natural arm i
 <p class="section-subtitle">How might your opponent defend against Americana from Ushiro Kesa Gatame?</p>
 
 - **Straightening the arm to prevent figure-four establishment** (Effectiveness: High) - Your Response: Transition immediately to a kimura attack by maintaining wrist control and switching to a kimura grip on the straightened arm. The arm extension actually improves your kimura angle from this position. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
-- **Gripping own belt, lapel, or far hip to anchor the arm against isolation** (Effectiveness: Medium) - Your Response: Increase chest pressure to create discomfort and use your body weight to gradually peel their defensive grip. Alternatively, switch to an arm triangle attack if they commit both hands to anchoring their far arm. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
+- **Gripping own belt, lapel, or far hip to anchor the arm against isolation** (Effectiveness: Medium) - Your Response: Keep your chest weight on them, hold the lock still and peel their defensive grip finger by finger; stop the moment it opens. Alternatively, switch to an arm triangle attack if they commit both hands to anchoring their far arm. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
 - **Explosive bridge and hip escape to disrupt base and create space** (Effectiveness: Medium) - Your Response: Widen your base immediately and ride the bridge by staying connected rather than tensing against it. If they create significant space, transition to mount or knee-on-belly rather than losing position chasing the submission. → Leads to [[Positions/Closed Guard]]
-- **Turning into the attacker to close distance and prevent rotational leverage** (Effectiveness: Low) - Your Response: Maintain arm control and follow their rotation. If they turn in, their back becomes exposed for a back take, or switch to an arm triangle as their arm naturally crosses their own neck during the turn. → Leads to [[Positions/Closed Guard]]
+- **Turning into the attacker to close distance and prevent rotational leverage** (Effectiveness: Low) - Your Response: Maintain arm control without turning the arm, and follow their rotation. If they turn in, their back becomes exposed for a back take, or switch to an arm triangle as their arm naturally crosses their own neck during the turn. → Leads to [[Positions/Closed Guard]]
 
 
 </section>

@@ -54,7 +54,7 @@
   ],
   "top": {
     "name": "Mounted Crucifix Top",
-    "description": "Dominate with mounted crucifix top position in BJJ. Complete guide covering arm isolation, submission attacks, back takes, and maintaining this devastating control position.",
+    "description": "Mounted Crucifix Top starts from a stable mount. Thread your legs over their arms with hip movement, not force, and keep your knees tight so none slips out.",
     "tags": [
       "Position",
       "Offensive",
@@ -501,7 +501,7 @@
   },
   "bottom": {
     "name": "Mounted Crucifix Bottom",
-    "description": "Escape the mounted crucifix position in BJJ. Comprehensive guide covering arm extraction, explosive escapes, damage mitigation, and survival strategies from this dangerous bottom position.",
+    "description": "In Mounted Crucifix Bottom their legs trap one or both of your arms. Protect your neck, wait for them to move and free an arm before you try to escape.",
     "tags": [
       "Position",
       "Defensive",
@@ -965,7 +965,7 @@
     },
     {
       "question": "How does the mounted crucifix differ from the traditional crucifix and from a gift wrap?",
-      "answer": "The traditional crucifix traps the arms while controlling the opponent from the back or side, whereas the mounted crucifix keeps the top player squarely in mount facing the opponent, adding mount's forward pressure and point value to the arm-trap. The gift wrap uses the hands and one of the opponent's own arms wrapped across their face to isolate a limb, relying on grip rather than leg entanglement. The mounted crucifix instead uses the legs as the trapping mechanism, freeing the top player's hands entirely for attacks. This distinction in trapping tool defines each position's control dynamics and transition options.",
+      "answer": "The traditional crucifix traps the arms while controlling the opponent from the back or side, whereas the mounted crucifix keeps the top player squarely in mount facing the opponent, adding mount's forward pressure to the arm-trap. The gift wrap uses the hands and one of the opponent's own arms wrapped across their face to isolate a limb, relying on grip rather than leg entanglement. The mounted crucifix instead uses the legs as the trapping mechanism, freeing the top player's hands entirely for attacks. This distinction in trapping tool defines each position's control dynamics and transition options.",
       "answer_line": "Legs trap arms, hands stay free",
       "distractors": {
         "plausible": [

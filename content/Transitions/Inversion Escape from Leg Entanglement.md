@@ -148,11 +148,11 @@ Modern leg lock defense integrates the inversion escape as one option within a c
 
 - **Attempting the inversion after the opponent has already secured a deep heel grip with figure-four configuration**
   - Consequence: The rotational force of the inversion amplifies the mechanical stress on the knee ligaments, dramatically increasing injury risk and converting a survivable position into an immediate tap situation
-  - Correction: Always verify that the heel is not controlled before initiating the inversion. If a deep heel grip exists, address the grip through two-on-one fighting or switch to a non-rotational escape method
+  - Correction: Always verify that the heel is not controlled before initiating the inversion. If a hand holds the heel, strip the grip two-on-one with one try before it turns; if it stays closed, tap
 
 - **Half-committing to the inversion and stopping midway through the roll with back exposed**
   - Consequence: You end up in a worse position than you started, often with your back exposed and the opponent still controlling the leg, now with better angles for advancing to saddle or finishing
-  - Correction: Once the inversion is initiated, commit fully to completing the roll to seated position. The technique has no safe midpoint - either complete it or do not start it
+  - Correction: Once the inversion is initiated, commit fully to completing the roll to seated position. The technique has no safe midpoint - either complete it or do not start it. The one exception: if a grip closes on the heel, stop and tap
 
 - **Rolling over the wrong shoulder, inverting away from the trapped leg instead of over the trapped side**
   - Consequence: The rotation tightens the entanglement rather than loosening it, pulling the knee deeper into the opponent's control structure and potentially creating additional joint stress

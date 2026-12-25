@@ -50,8 +50,8 @@ description: "The Kneebar from Backside 50-50 pins their hip first. Lock your le
     },
     {
       "@type": "HowToStep",
-      "name": "Apply breaking pressure",
-      "text": "Drive your hips forward while pulling their ankle toward your chest with both hands gripping their foot or lower shin. The extension should come primarily from hip movement, not arm pulling. Control the speed - slow, steady pressure allows opponent time to tap safely.",
+      "name": "Straighten the leg slowly",
+      "text": "Bring your hips forward slowly while pulling their ankle toward your chest with both hands gripping their foot or lower shin. The extension should come primarily from hip movement, not arm pulling. Stop when the leg is straight or gives no more, hold there, wait for the tap and let go at once.",
       "position": 6
     }
   ],
@@ -103,7 +103,7 @@ description: "The Kneebar from Backside 50-50 pins their hip first. Lock your le
       "name": "What is the critical mechanical difference between finishing with arms versus finishing with hips?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hip extension generates significantly more force than arm pulling while consuming less energy. Your hip extensors (glutes, hamstrings) are among the strongest muscles in your body, while your arm flexors fatigue quickly under load. The arms should grip the ankle to prevent escape, but breaking pressure comes from driving your hips forward and arching your back. This hip-dominant finish is sustainable and powerful enough to overcome defensive resistance."
+        "text": "Hip extension generates significantly more force than arm pulling while consuming less energy. Your hip extensors (glutes, hamstrings) are among the strongest muscles in your body, while your arm flexors fatigue quickly under load. The arms should grip the ankle to prevent escape, but the leg is straightened by your hips coming forward slowly. This hip-dominant finish is sustainable, and easier to stop in time when the leg is straight."
       }
     },
     {
@@ -176,9 +176,9 @@ description: "The Kneebar from Backside 50-50 pins their hip first. Lock your le
 
 <section id="overview" class="content-section">
 
-The Kneebar is a powerful leg lock attack that hyperextends the knee joint by trapping the opponent's leg between your hips and applying breaking pressure against the natural bend of the knee. From Backside 50-50 Top, the kneebar becomes particularly effective because your knee-line control and positional dominance limit your opponent's defensive options while their extended leg presents an obvious target.
+The Kneebar is a powerful leg lock attack that hyperextends the knee joint by trapping the opponent's leg between your hips and straightening it slowly against the natural bend of the knee. From Backside 50-50 Top, the kneebar becomes particularly effective because your knee-line control and positional dominance limit your opponent's defensive options while their extended leg presents an obvious target.
 
-This submission capitalizes on the inherent vulnerability of the knee joint when isolated and controlled. The attacking practitioner secures the opponent's leg across their hip line, creates a fulcrum point at or just above the knee cap, and applies controlled extension force by arching their hips forward while pulling the ankle toward their chest. The mechanical advantage is substantial when executed correctly, requiring minimal strength to generate significant breaking pressure.
+This submission capitalizes on the inherent vulnerability of the knee joint when isolated and controlled. The attacking practitioner secures the opponent's leg across their hip line, creates a fulcrum point at or just above the knee cap, and applies controlled extension force by arching their hips forward while pulling the ankle toward their chest. The mechanical advantage is substantial when executed correctly, requiring minimal strength; go slowly and stop when the leg is straight or gives no more.
 
 The kneebar from Backside 50-50 integrates seamlessly into modern leg lock systems as a complementary attack to heel hooks and toe holds. When opponents defend heel hooks effectively by hiding their heel or rotating their knee outward, they often inadvertently straighten their leg, creating the exact configuration needed for kneebar entry. This makes the kneebar an essential tool for creating dilemmas within leg entanglement exchanges, forcing opponents to choose between exposing their heel or extending their leg.
 
@@ -234,7 +234,7 @@ The kneebar from Backside 50-50 integrates seamlessly into modern leg lock syste
 3. **Rotate perpendicular**: Swing your body to position yourself perpendicular to opponent's target leg, bringing their leg across your hip line. Your belly button should point toward their hip. Maintain leg entanglement control during this transition to prevent them from pulling free.
 4. **Establish leg triangle**: Triangle your legs around opponent's upper thigh, crossing your ankles if possible. This creates a secondary control point that prevents leg extraction even if they strip your grip on their ankle. Your inside leg goes under their thigh, outside leg over.
 5. **Position fulcrum**: Pull opponent's ankle toward your chest while positioning your hip bone or lower abdomen at or slightly above their kneecap. The knee must be positioned against your hip, not your thigh or stomach. Squeeze your knees together to secure the leg tightly.
-6. **Apply breaking pressure**: Drive your hips forward while pulling their ankle toward your chest with both hands gripping their foot or lower shin. The extension should come primarily from hip movement, not arm pulling. Control the speed - slow, steady pressure allows opponent time to tap safely.
+6. **Straighten the leg slowly**: Bring your hips forward slowly while pulling their ankle toward your chest with both hands gripping their foot or lower shin. The extension should come primarily from hip movement, not arm pulling. Stop when the leg is straight or gives no more, hold there, wait for the tap and let go at once.
 
 
 </section>
@@ -260,8 +260,8 @@ The kneebar from Backside 50-50 integrates seamlessly into modern leg lock syste
 
 - **Knee bend and rotation - opponent bends their knee sharply and rotates their hip toward you, preventing hyperextension and creating space to extract their leg** (Effectiveness: High) - Your Response: Increase hip control pressure and follow their rotation, maintaining perpendicular alignment. If they successfully bend, transition back to heel hook or toe hold on the now-accessible foot → Leads to [[Positions/Ashi Garami/Backside 50-50]]
 - **Boot and push escape - opponent straightens their free leg and pushes against your hip or shoulder to create distance and extract their trapped leg** (Effectiveness: Medium) - Your Response: Squeeze your triangle lock tighter around their thigh and maintain forward hip pressure. Their push creates an opportunity to transition to the other leg or advance to back control if they over-rotate → Leads to [[Positions/Ashi Garami/Backside 50-50]]
-- **Roll toward the attack - opponent rolls their body toward you, relieving pressure on the knee by aligning their leg with your extension force** (Effectiveness: Medium) - Your Response: Follow the roll and maintain your finishing position. Their roll often exposes their back, creating back control opportunity. Alternatively, ride the roll and finish belly-down kneebar → Leads to [[Positions/Ashi Garami/50-50 Guard]]
-- **Grip fighting on ankle - opponent grabs their own ankle or your hands to prevent you from controlling their foot for the finish** (Effectiveness: Low) - Your Response: Your hip-to-knee connection creates the hyperextension, not ankle control. Continue driving hips forward. Strip their grip systematically or accept the slightly reduced leverage and finish → Leads to [[Positions/Kneebar Control]]
+- **Roll toward the attack - opponent rolls their body toward you, relieving pressure on the knee by aligning their leg with your extension force** (Effectiveness: Medium) - Your Response: Follow the roll with the leg trapped and no pressure from your hips. Their roll often exposes their back, creating back control opportunity. Alternatively, ride the roll and extend slowly from belly-down once both of you are still → Leads to [[Positions/Ashi Garami/50-50 Guard]]
+- **Grip fighting on ankle - opponent grabs their own ankle or your hands to prevent you from controlling their foot for the finish** (Effectiveness: Low) - Your Response: Your hip-to-knee connection straightens the leg, not ankle control. Strip their grip systematically or accept the slightly reduced leverage, and continue slowly until the leg is straight or gives no more → Leads to [[Positions/Kneebar Control]]
 
 
 </section>
@@ -290,17 +290,17 @@ The kneebar from Backside 50-50 integrates seamlessly into modern leg lock syste
 ### 4. Pulling with arms instead of driving hips forward for the finish
 
 - **Consequence**: Arms fatigue quickly and generate less force than hip extension. Opponent survives the submission attempt, and you waste energy on inefficient mechanics
-- **Correction**: Grip their ankle to prevent escape, but generate breaking force by driving your hips forward and arching your back. Think of pushing your pelvis toward the ceiling while keeping their ankle pinned to your chest
+- **Correction**: Grip their ankle to prevent escape, but straighten the leg slowly by bringing your hips forward. Think of lifting your pelvis while keeping their ankle pinned to your chest
 
 ### 5. Neglecting to squeeze knees together around opponent's leg
 
 - **Consequence**: Opponent can pull their leg free during the finishing sequence, escaping the submission and potentially passing to dominant position
 - **Correction**: Actively squeeze your knees together throughout the attack. This creates a secondary control mechanism that keeps their leg trapped even if they strip your ankle grip
 
-### 6. Applying breaking pressure too rapidly without control
+### 6. Straightening the leg too rapidly without control
 
 - **Consequence**: Serious knee injury risk to training partner. Fast, jerky applications do not allow time for tap and can damage ligaments before opponent can submit
-- **Correction**: Apply steady, controlled pressure. Your training partner's safety depends on your control. In competition, controlled pressure is still effective - the submission works through accumulated hyperextension pressure, not explosive force
+- **Correction**: Apply steady, controlled pressure. Your training partner's safety depends on your control. In competition, controlled pressure is still effective - the leg only has to be straight, and explosive force adds nothing but injury
 
 
 
@@ -336,7 +336,7 @@ Apply kneebar attempts in positional sparring starting from leg entanglement pos
 
 <p class="section-subtitle">What are the safety concerns for Kneebar?</p>
 
-The kneebar attacks the knee joint's structural integrity and can cause serious ligament damage (ACL, PCL, MCL, LCL) if applied without control. Always apply pressure gradually, never explosively. Training partners must tap early when they feel the hyperextension beginning - there is no fighting through a properly applied kneebar. Practitioners with existing knee injuries should communicate limitations before drilling. When finishing, maintain control even after your partner taps - releasing suddenly while they are resisting can cause injury. In training, prioritize your partner's safety over finishing the submission. Stop immediately if your partner says stop rather than tapping, as verbal submission is equally valid. Avoid training kneebars with brand new partners until you understand their pain tolerance and tapping habits.
+The kneebar attacks the knee joint's structural integrity and can cause serious ligament damage (ACL, PCL, MCL, LCL) if applied without control. Always apply pressure gradually, never explosively. Training partners must tap early when they feel the hyperextension beginning - there is no fighting through a properly applied kneebar. Practitioners with existing knee injuries should communicate limitations before drilling. At the tap take all pressure off at once, then lower the leg with control - dropping it suddenly while they are resisting can cause injury. In training, prioritize your partner's safety over finishing the submission. Stop immediately if your partner says stop rather than tapping, as verbal submission is equally valid. Avoid training kneebars with brand new partners until you have agreed on early taps and seen that they tap early.
 
 </section>
 

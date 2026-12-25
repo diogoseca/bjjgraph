@@ -306,7 +306,7 @@ Partner establishes Gift Wrap and slowly initiates choke entries at 30% speed. D
 Partner attempts to thread the forearm at 50% resistance. Defender practices wrist gripping, forearm stripping, and two-on-one defense while maintaining chin tuck. Develop the timing to strip the forearm during entry transitions rather than after it is seated.
 
 **Phase 3: Escape Integration Under Full Resistance** - Combining choke defense with hip escape and guard recovery against realistic attacks
-Full resistance positional sparring starting from Gift Wrap bottom. Defender must survive choke attempts and work toward guard recovery or arm recovery. Develop the ability to chain defensive actions - block the choke, create angle, escape position - under competition-level pressure.
+Full resistance positional sparring starting from Gift Wrap bottom. Defender works against the choke attempts and toward guard recovery or arm recovery, and taps as soon as both sides of the neck are pressed. Develop the ability to chain defensive actions - block the choke, create angle, escape position - under competition-level pressure.
 
 
 

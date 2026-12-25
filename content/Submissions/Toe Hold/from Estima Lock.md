@@ -216,9 +216,9 @@ This submission is particularly effective in no-gi grappling where the smooth su
 
 - Recognize the grip transition from Estima Lock to toe hold immediately—the moment between grips is your best and often only viable escape window
 
-- Counter-rotate your foot against the direction of the toe hold pressure to reduce strain on ankle ligaments and buy time for escape
+- Before the foot turns, turn your knee and body in the direction of the toe hold, never the foot against it; once it turns, tap
 
-- Keep your toes pointed together and foot actively flexed to present a compact surface that is difficult to cup with the figure-four grip
+- Keep your toes together and pulled up toward your shin to present a compact surface that is difficult to cup with the figure-four grip
 
 - Use your free leg actively to push the attacker's hips and create the distance needed for leg extraction before the grip solidifies
 
@@ -244,7 +244,7 @@ This submission is particularly effective in no-gi grappling where the smooth su
 ### Escape Paths
 
 
-- Foot retraction through coordinated hip movement and counter-rotation during the grip transition window before the figure-four is consolidated
+- Foot retraction through coordinated hip movement during the grip transition window before the figure-four is consolidated
 
 - Guard recovery by establishing frames on the attacker's hips, pushing to create distance with both hands and free leg, then threading legs to closed guard
 

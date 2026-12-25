@@ -76,7 +76,7 @@ description: "From Side Control, the Arm Crush pins their near arm against their
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Arm Crush from Side Control",
-  "description": "The Arm Crush from Side Control is a shoulder-lock submission that pins the opponent's near arm against their own ribcage, then drives chest weight through a figure-four grip to compress and rotate the shoulder joint until they tap.",
+  "description": "The Arm Crush from Side Control is a shoulder-lock submission that pins the opponent's near arm against their own ribcage, then drives chest weight through a figure-four grip to compress and rotate the shoulder joint to firm resistance, held there for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "From Side Control, the Arm Crush pins their near arm against their
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Arm Crush from Side Control is a shoulder-lock submission that pins the opponent's near arm against their own ribcage, then drives chest weight through a figure-four grip to compress and rotate the shoulder joint until they tap.**
+**The Arm Crush from Side Control is a shoulder-lock submission that pins the opponent's near arm against their own ribcage, then drives chest weight through a figure-four grip to compress and rotate the shoulder joint to firm resistance, held there for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>

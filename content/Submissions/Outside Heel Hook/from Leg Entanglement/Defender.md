@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Leg Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the outside heel hook from leg entanglement. Recognition cues, escape techniques, and safety-first defensive strategies for all BJJ practitioners."
+description: "Against the Outside Heel Hook from Leg Entanglement, curl your toes and turn the foot inward. Hip escape until your knee is free, and tap if it twists."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Defend against the outside heel hook from leg entanglement. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Leg Entanglement Defender",
-  "description": "Defend against the outside heel hook from leg entanglement. Recognition cues, escape techniques, and safety-first defensive strategies for all BJJ practitioners.",
+  "description": "Against the Outside Heel Hook from Leg Entanglement, curl your toes and turn the foot inward. Hip escape until your knee is free, and tap if it twists.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -327,7 +327,7 @@ Clear the knee line by pushing the opponent's hips above your knee joint using h
 ### 2. Turning away from the opponent to escape, exposing the back
 
 - **Consequence**: Turning away increases the rotational angle available to the attacker for the outside heel hook and also exposes your back for a potential back take if they release the leg attack
-- **Correction**: Turn toward the opponent to reduce the available angle for outside rotation. If you must rotate, roll with the direction of the heel hook rotation, not away from the attacker.
+- **Correction**: Turn toward the opponent to reduce the available angle for outside rotation. If you must rotate, turn with the direction of the heel hook, not away from the attacker, and only before the heel turns. Once it turns, tap at once.
 
 ### 3. Waiting too long to tap when rotational pressure is being applied to the knee
 

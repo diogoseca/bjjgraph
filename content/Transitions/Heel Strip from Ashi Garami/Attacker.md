@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Strip from Ashi Garami Attacker | BJJ Technique Guide | BJJ Graph"
-description: "In Heel Strip from Ashi Garami, you find the hand that holds your heel, point your toes to hide it and peel that hand off before you pull your leg out."
+description: "In Heel Strip from Ashi Garami, you find the hand that holds your heel, take it with both of yours and peel it down past the ankle before you pull your leg out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "In Heel Strip from Ashi Garami, you find the hand that holds your 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Strip from Ashi Garami Attacker",
-  "description": "In Heel Strip from Ashi Garami, you find the hand that holds your heel, point your toes to hide it and peel that hand off before you pull your leg out.",
+  "description": "In Heel Strip from Ashi Garami, you find the hand that holds your heel, take it with both of yours and peel it down past the ankle before you pull your leg out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

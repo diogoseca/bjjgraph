@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock | BJJ Submission Family | BJJ Graph"
-description: "The Aoki Lock is a rotational foot lock that captures a turned-out foot against the upper body while controlling the leg and hip, potentially stressing both the ankle and knee."
+description: "The Aoki Lock is a rotational foot lock. The attacker holds a turned-out foot beside the armpit and controls leg and hip, which can stress ankle and knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Aoki Lock is a rotational foot lock that captures a turned-out
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Aoki Lock",
-  "description": "The Aoki Lock is a rotational foot lock that captures a turned-out foot against the upper body while controlling the leg and hip, potentially stressing both the ankle and knee.",
+  "description": "The Aoki Lock is a rotational foot lock. The attacker holds a turned-out foot beside the armpit and controls leg and hip, which can stress ankle and knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>

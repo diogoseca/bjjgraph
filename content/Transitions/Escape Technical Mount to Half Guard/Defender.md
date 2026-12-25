@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Technical Mount to Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Technical Mount to Half Guard escape in BJJ. Learn to maintain position, recognize escape attempts, and capitalize with submissions or back takes."
+description: "Escape Technical Mount to Half Guard needs room to bridge. Keep your hips heavy and their arm tight; as they shrimp, sit back for the armbar or take the back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Technical Mount to Half Guard escape in BJJ. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Technical Mount to Half Guard Defender",
-  "description": "Defend against the Technical Mount to Half Guard escape in BJJ. Learn to maintain position, recognize escape attempts, and capitalize with submissions or back takes.",
+  "description": "Escape Technical Mount to Half Guard needs room to bridge. Keep your hips heavy and their arm tight; as they shrimp, sit back for the armbar or take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

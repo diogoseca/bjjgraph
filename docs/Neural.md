@@ -373,8 +373,8 @@ calmly. Only an in-roll opponent catch enables the vignette and defensive questi
 `optionsFor` deals **every legal move** — origin-filtered (or a `deal_here` listing, wire `alsoFrom`) and role-filtered, uncapped — ranked by
 EDGE, then sorted ONCE by Win chance (§4). The order is otherwise **frozen at deal time**: `ord` and `ordOdds` are stamped once, and `_cmpDealt`
 compares only stamped values (EDGE desc → odds desc → attempt% desc → name asc, unvalued last and
-never as 0). A study grade must move the printed numbers and must never re-sort a tray the
-player is already reaching into.
+never as 0). A grade moves the numbers, never the order of a tray in reach. A ruleset switched in Settings
+deals the hand again; a place it lacks: a new roll on close.
 
 Choice cards show a direct title, approved video, immediate chance and Win chance; the shortcut
 sits inside the same category shape used on the map. A threat card's colour is your win chance.
@@ -494,15 +494,15 @@ seats, gi/no-gi, move counter, momentum, sharpness, question penalty, belt verdi
 value through ONE module (`knowledge-profile.src.js`), so a correct answer moves the numbers.
 
 - **Card**: equal score columns under **Move % / Works % / Submit % / Escape %** and
-  **Win %**, whole numbers, no percent sign. Certified intervals and honest
+  **Win %**, whole numbers, no percent sign. Certified intervals and
   endpoint qualifiers stay. A stale value reads “52…” and is announced “…, updating”. A
-  submission entry prints **Works**, the follow-up finish chance, never the certain step's
+  submission entry prints **Works**, the follow-up finish chance, never the step's
   100%. The best card is **Suggested** (certified) or **Recommended** (exact).
-  The tooltip keeps the engine's decomposition
+  The tooltip keeps the decomposition
   `P(lands)·[win | lands] + P(misses)·[win | misses]`; a non-reconciling split is dropped.
-- **Order**: dealt by EDGE, **sorted once** by Win chance when every card has one unless touched
-  (`_handTouched`; not the word or Retry), never again; ties keep dealt order. No press plays
-  for 0.5 s after (`_handTakes`). Then
+- **Order**: dealt by EDGE, **sorted once** by Win chance when all have one unless touched
+  (`_handTouched`; not the word or Retry), never again; ties keep dealt order. They slide
+  0.25 s (`_slideCards`); no press plays for 0.5 s (`_handTakes`). Then
   "Sorted by win chance", or that sort offered.
 - **Threat cards**: YOUR win chance if the opponent tries that move now (threat probes,
   `threatIds`; on your submission, their escapes), most dangerous first. Defending: V(s).
@@ -599,7 +599,7 @@ Merged = one orb (`kLOD=0`); mitosis = separation (`0<kLOD<1`); split = two (`kL
 **Strength/coverage register.** Recompute:
 `npm run regenerate:neural && node tests/artifacts/mastery_gold_survey.mjs`.
 v1.225.2 exceptions: **empty**. All 2,896 halves / 1,448 sites have strength and decks;
-no unresolved/duplicate keys. The survey names missing halves/keys.
+no unresolved/duplicate keys (see the survey).
 
 | Category | With deck | Without | Cards |
 |---|---:|---:|---:|
@@ -609,15 +609,8 @@ no unresolved/duplicate keys. The survey names missing halves/keys.
 | Total | 2,896 | 0 | 21,761 |
 
 The survey's visible position/transition/submission halves: gi 242/2,050/580, no-gi 220/1,872/510.
-All have decks and shared knowledge. Resolved heuristic entries:
-
-| Former attacker entry | Former defender entry |
-|---|---|
-| Fireman's Carry — Attacker | Fireman's Carry — Defender |
-| Counter Entry to Opponent's Leg — Attacker | Counter Entry to Opponent's Leg — Defender |
-| 100% Sweep — Attacker | 100% Sweep — Defender |
-
-All now use strength; no application allowlist.
+All have decks and shared knowledge. Resolved heuristic entries (both halves):
+Fireman's Carry, Counter Entry to Opponent's Leg, 100% Sweep. All use strength; no allowlist.
 
 **Mastery gold (switch retired v1.280.0).** **Turn what you know gold** left Settings; the key
 `masteryGold` stays stored and synced and nothing reads it for paint. Knowledge shows as the marks
@@ -641,7 +634,11 @@ qualified lower roles join the subtitle stack. `richLabel` retains name/qualifie
 in on its ways in, more where likelier; after 45 s untouched or under reduced motion, still
 arrowheads. None on other lines or while a move travels.
 
-**Out of sight** (`edge-line.src.js`), linked dots stand where lines leave the map; touching ones, a number.
+**What is lit (v1.427.1).** The moves a place's hand deals, by share against the likeliest;
+others listed stay faint. One filter, `_dealt`, for hand and map (`_plays`).
+
+**Out of sight** (`edge-line.src.js`), linked dots stand where lines leave the map; touching, a number
+(full: dealt).
 
 ---
 
@@ -655,16 +652,18 @@ landing's rows mount it frames into the band they will leave.
 The camera has velocity (v1.219.0, `_camStep`): a new destination is an eased flight (zooming
 out for a long pan), tracking is a damped spring, and a row that mounts unannounced is cleared
 within 0.35 s, never in one frame.
-Horizontally it parks the node at ~44% of the width on desktop, because a name runs left-to-right
-*from* its node; on a phone it centres the **orb + label block**, with `NG_LABEL_LEFT_MIN` as a floor
+Horizontally it parks the node at ~44% of the width on desktop, as a name runs right
+of its node; on a phone it centres the **orb + label block**, with `NG_LABEL_LEFT_MIN` as a floor
 on the drawn silhouette.
 
-**Until the app can draw, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots as in its first
+**Until the app draws, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots as in the first
 frame; words: only reduced motion, high contrast.
+**A covered map is not drawn** (`_mapCovered`: a box over the page, no open panel); all else runs.
 **The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one zoom, 2.4 s from the
 pick, landing at rest. **The first opening turns about its place** ("/" and a place's own page): the whole
-map glides once, unlit, until the place stands where it ends (0.9 s), lights with its name, and only the
-distance changes. **Its board comes once**: hand, film and article fade in together, placed by the reader; an article later than 0.8 s leaves its room empty, wordless; reduced motion: no flight.
+map glides once, unlit, till its place stands where it ends (0.9 s), then lights, named; only the
+distance changes. **Its board comes once**: hand, film and article together, placed
+by the reader; an article later than 0.8 s leaves its room empty; reduced motion: no flight.
 **A restart** breathes out while the old board fades, its article held; the named node holds until the reader section
 mounts, then rises into the band in 0.8 s; **the name is one text**
 (`_arriveName`) carried from the heading's place to the orbs; reduced motion snaps twice. The board's state is on the

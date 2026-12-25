@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from DLR Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Knee Slice from De La Riva Guard. Recognition cues, DLR hook retention, berimbolo counters, and guard recovery strategies for the bottom player."
+description: "Stopping the Knee Slice from DLR means keeping your De La Riva hook and ankle grip. If the hook is cleared, hook again or bring your top knee across their body."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Knee Slice from De La Riva Guard. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from DLR Defender",
-  "description": "Defend against the Knee Slice from De La Riva Guard. Recognition cues, DLR hook retention, berimbolo counters, and guard recovery strategies for the bottom player.",
+  "description": "Stopping the Knee Slice from DLR means keeping your De La Riva hook and ankle grip. If the hook is cleared, hook again or bring your top knee across their body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

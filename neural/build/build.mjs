@@ -468,7 +468,7 @@ await build({
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/belt-art.js"), logLevel: "info",
   define: { NG_BELT_CSS_BUILD: JSON.stringify(beltCSS) },
 });
-// The marks for the linked dots out of sight (EDGE1, v1.427.0): fetched with the belt's drawing (`_ensureBeltArt`), never on boot.
+// The marks for the linked dots out of sight (EDGE1, v1.428.0): fetched with the belt's drawing (`_ensureBeltArt`), never on boot.
 await build({
   entryPoints: [R("src/edge-line.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/edge-line.js"), logLevel: "info",

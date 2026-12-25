@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount Armbar Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape timing, arm protection strategies, and recovery techniques when opponent transitions from S Mount to armbar control."
+description: "Against the S Mount Armbar Setup, never let the trapped arm go straight. Grip your own collar, frame on their hips and bridge toward their legs as they fall."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount Armbar Setup Defender",
-  "description": "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape timing, arm protection strategies, and recovery techniques when opponent transitions from S Mount to armbar control.",
+  "description": "Against the S Mount Armbar Setup, never let the trapped arm go straight. Grip your own collar, frame on their hips and bridge toward their legs as they fall.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -283,7 +283,7 @@ Defending the S Mount Armbar Setup requires recognizing the transition from posi
 - **When to use**: The moment the attacker begins leaning backward and their weight shifts off your torso
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: You create enough space to extract your arm and recover to half guard or open guard position
-- **Risk**: If poorly timed, the bridge may extend your arm and accelerate the armbar finish
+- **Risk**: If poorly timed, the bridge may extend your arm and accelerate the armbar finish; bridge only while the elbow is bent
 
 ### 3. Frame against attacker's hips with free arm to prevent them from falling back fully
 
@@ -330,7 +330,7 @@ Establish and maintain a collar grip on the trapped arm that the attacker cannot
 ### 1. Straightening the trapped arm in an attempt to pull it free during the setup
 
 - **Consequence**: Creates the exact arm position the attacker needs for the armbar - full extension is indefensible against proper control
-- **Correction**: Keep elbow bent at 90 degrees or greater with hand gripping own collar, never straighten the arm under any circumstances
+- **Correction**: Keep elbow bent at a right angle or tighter with hand gripping own collar, never straighten the arm under any circumstances
 
 ### 2. Waiting passively until the attacker has completed the full transition to armbar control
 

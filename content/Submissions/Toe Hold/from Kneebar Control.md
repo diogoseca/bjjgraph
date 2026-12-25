@@ -205,7 +205,7 @@ What makes this combination particularly effective is the dilemma it creates for
 
 - **Apply rotational pressure**: Twist the foot inward toward the opponent's centerline while pulling the toes toward your chest. Use...
 
-- **Complete the finish or transition back**: Continue gradual rotational pressure while maintaining hip connection and leg entanglement. If the o...
+- **Complete the finish or transition back**: Hold the foot at that point, adding nothing, while maintaining hip connection and leg entanglement. ...
 
 
 ### Common Mistakes
@@ -243,7 +243,7 @@ What makes this combination particularly effective is the dilemma it creates for
 
 - Straightening the leg strips the toe hold but re-exposes the kneebar - this trade must be deliberate, not reflexive
 
-- Hip rotation toward the attacker relieves rotational pressure on the ankle and creates space to begin leg extraction
+- Hip rotation toward the attacker creates space to begin leg extraction, as long as the foot does not turn yet; once it turns, tap
 
 - Tap early when caught - toe holds cause sudden ligament failure with minimal warning
 

@@ -57,7 +57,7 @@ description: "For the Heel Hook from 50-50 Guard, you first win inside position 
     {
       "@type": "HowToStep",
       "name": "Complete the finish with progressive pressure",
-      "text": "Continue the controlled hip rotation while maintaining the heel tight against your chest. The finish occurs when the rotational torque transmitted through the ankle exceeds the structural tolerance of the knee ligaments. In training, stop at the first sign of resistance or tap. In competition, maintain steady progressive pressure until the opponent taps or the referee intervenes.",
+      "text": "Continue the controlled hip rotation while maintaining the heel tight against your chest. The tap must come long before the torque reaches the limit of the knee ligaments. In training, stop at the first sign of resistance or tap. In competition, stop when the slack is gone and hold there without adding until the opponent taps or the referee intervenes.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "For the Heel Hook from 50-50 Guard, you first win inside position 
       "name": "What are the indicators that the heel hook is approaching the breaking point?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The breaking point approaches when the opponent's foot begins externally rotating relative to their knee with the rotational force building progressively. Visual indicators include the toes pointing outward beyond their natural range while the knee remains relatively fixed. Tactile indicators include feeling the ankle joint reaching maximum rotation and the ligament tension transmitting through your grip. In training, you must stop well before this point since knee ligament damage occurs without warning pain signals."
+        "text": "The breaking point approaches when the opponent's foot begins externally rotating relative to their knee with the rotational force building progressively. Visual indicators include the toes pointing outward while the knee remains relatively fixed. Tactile indicators include feeling the ligament tension through your grip. Stop well before this point, in competition too: when the slack is gone, hold and wait for the tap, because knee ligaments are hurt without warning pain."
       }
     },
     {
@@ -278,7 +278,7 @@ Attacking the heel hook from 50-50 Guard requires winning the inside position ba
 4. **Establish two-handed heel cup grip**: Once the heel is exposed, secure a deep two-handed grip with one hand cupping the heel bone itself and the other hand wrapping around the ankle or Achilles tendon area. Pull the heel tight against your chest or sternum to create a solid connection point. The depth of this grip directly determines your finishing power and control. (Timing: Secure within 1-2 seconds of heel exposure)
 5. **Clear remaining defensive grips**: Before initiating the finish, ensure the defender cannot strip your heel grip by clearing any remaining hand control they have on your wrists or forearms. Use shoulder pressure or brief grip adjustments to strip their defensive grips. This step prevents the common failure pattern where the defender breaks your grip mid-rotation. (Timing: 1-3 seconds, do not rush this step)
 6. **Apply controlled rotational pressure**: Turn your entire body including hips and shoulders in the direction of the heel hook rotation while keeping the heel pinned against your chest. The rotational force should come from your hip turn, not from arm strength alone. Apply pressure progressively over 5-7 seconds in training, allowing the defender adequate time to recognize the submission and tap. (Timing: Minimum 5-7 seconds from initial rotation to full pressure in training)
-7. **Complete the finish with progressive pressure**: Continue the controlled hip rotation while maintaining the heel tight against your chest. The finish occurs when the rotational torque transmitted through the ankle exceeds the structural tolerance of the knee ligaments. In training, stop at the first sign of resistance or tap. In competition, maintain steady progressive pressure until the opponent taps or the referee intervenes. (Timing: Immediate release upon any tap signal)
+7. **Complete the finish with progressive pressure**: Continue the controlled hip rotation while maintaining the heel tight against your chest. The tap must come long before the torque reaches the limit of the knee ligaments. In training, stop at the first sign of resistance or tap. In competition, stop when the slack is gone and hold there without adding until the opponent taps or the referee intervenes. (Timing: Immediate release upon any tap signal)
 
 
 </section>

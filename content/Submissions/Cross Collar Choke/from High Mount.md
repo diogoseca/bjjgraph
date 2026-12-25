@@ -226,7 +226,7 @@ The finishing mechanics rely on proper wrist alignment against the carotid arter
 
 - Bridge toward the side of the attacker's posting hand to exploit the momentary base weakness during grip work
 
-- If both grips are established deep, tuck your chin to the side and insert both hands between their forearms and your neck to create a barrier
+- If the second grip is just going in, tuck your chin to the side and insert both hands between their forearms and your neck to create a barrier; if both sides of your neck are pressed, tap
 
 
 ### Recognition Cues

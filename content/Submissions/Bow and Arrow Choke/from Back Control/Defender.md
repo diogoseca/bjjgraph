@@ -67,7 +67,7 @@ description: "With someone on your back, strip the collar grip of the Bow and Ar
       "name": "Bow and Arrow Choke: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when the choke is locked from the perpendicular position and you feel it tighten on both sides of your neck. Do not wait to see if you can escape, and do not wait for dimming vision or lightheadedness. Use clear signals: tap your hand on the attacker's body or the mat repeatedly, tap your foot on the mat, or verbally say tap. In training, err on the side of tapping early to prevent loss of consciousness."
+        "text": "Tap immediately when the choke is locked from the perpendicular position and you feel it tighten on both sides of your neck. Do not wait to see if you can escape, and do not wait for dimming vision or lightheadedness. Use clear signals: tap your hand on the attacker's body or the mat repeatedly, tap your foot on the mat, or verbally say tap. Err on the side of tapping early to prevent loss of consciousness."
       }
     },
     {
@@ -366,7 +366,7 @@ Partner establishes back control and attempts collar grip repeatedly. Defender p
 Partner goes through the full bow and arrow sequence at moderate speed. Defender specifically practices timing the turn-in escape during the hook release phase. Focus on recognizing the exact moment lower body control decreases and committing to the rotation immediately.
 
 **Phase 4: Full Defense Sparring** - Live defense against committed bow and arrow attempts
-Specific sparring starting from back control where the attacker's primary goal is the bow and arrow choke. Defender works the full defensive sequence: grip prevention, grip stripping, turn-in escape, and survival if caught deep. Track successful escapes over 10 rounds.
+Specific sparring starting from back control where the attacker's primary goal is the bow and arrow choke. Defender works the full defensive sequence: grip prevention, grip stripping, turn-in escape, and the tap if caught deep. Track successful escapes over 10 rounds.
 
 
 

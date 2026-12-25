@@ -178,7 +178,7 @@ The mechanical foundation relies on pivoting your body perpendicular to the oppo
 
 - **Secure arm position**: Pull their wrist to your chest with their thumb pointing up toward the ceiling. Their elbow should r...
 
-- **Apply breaking pressure**: Elevate your hips while pulling their wrist toward your chest and driving heels downward. The extens...
+- **Straighten the arm slowly**: Elevate your hips while pulling their wrist toward your chest and driving heels downward. Extend slo...
 
 
 ### Common Mistakes
@@ -226,7 +226,7 @@ The mechanical foundation relies on pivoting your body perpendicular to the oppo
 
 - Attacker shifts from maintaining equal chest pressure to focusing control on one of your arms with a distinct wrist grip and elbow underhook—this two-on-one grip change is the primary indicator
 
-- Attacker's hips begin rotating toward one side rather than maintaining the standard perpendicular North-South alignment, often accompanied by their far leg swinging upward
+- Attacker's hips begin rotating toward one side rather than maintaining the standard in-line North-South alignment, often accompanied by their far leg swinging upward
 
 - Attacker's weight shifts from distributed chest pressure across your torso to concentrated pressure along your shoulder line on the attacked arm side
 

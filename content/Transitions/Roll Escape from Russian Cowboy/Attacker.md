@@ -4,7 +4,7 @@
 
 ---
 title: "Roll Escape from Russian Cowboy Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Roll Escape from Russian Cowboy in BJJ. Step-by-step guide covering rolling mechanics, timing windows, directional awareness, and turtle recovery techniques."
+description: "In the Roll Escape from Russian Cowboy you roll away from the hook, never into it. Tuck your chin, load your hips toward the free leg and go all the way over."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Roll Escape from Russian Cowboy in BJJ. Step-by-step g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll Escape from Russian Cowboy Attacker",
-  "description": "Execute the Roll Escape from Russian Cowboy in BJJ. Step-by-step guide covering rolling mechanics, timing windows, directional awareness, and turtle recovery techniques.",
+  "description": "In the Roll Escape from Russian Cowboy you roll away from the hook, never into it. Tuck your chin, load your hips toward the free leg and go all the way over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -4,7 +4,7 @@
 
 ---
 title: "Russian Cowboy to Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Attacking guide for converting Russian Cowboy single-hook control into full back control. Learn hook threading mechanics, timing windows, and diversion tactics for establishing both hooks."
+description: "Russian Cowboy to Back Control adds the hook you lack. Keep the seatbelt tight, draw your free leg close and slide it over their hip, deep inside the far thigh."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Attacking guide for converting Russian Cowboy single-hook control 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Russian Cowboy to Back Control Attacker",
-  "description": "Attacking guide for converting Russian Cowboy single-hook control into full back control. Learn hook threading mechanics, timing windows, and diversion tactics for establishing both hooks.",
+  "description": "Russian Cowboy to Back Control adds the hook you lack. Keep the seatbelt tight, draw your free leg close and slide it over their hip, deep inside the far thigh.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

@@ -13,6 +13,10 @@ import { journey } from "../dsl";
  * 400 or 600 ms back. A runner cannot press at 0.4 s to the tenth, and a wait would test the runner. That the app starts the clock at
  * the sort is asked first ("the hold began with the sort"), and the edges, 450 and 550 ms, are tests/press_hold.test.mjs's.
  *
+ * THE DICE. The opponent's strength and the length of the round are drawn when a roll starts, and the win chances hang on both. They
+ * are fixed here, as in the other journeys. Left free, 10 of 200 hands sorted only cards out of view (a weak opponent, a short round):
+ * each place in view kept its card, and no press can be aimed at one card and meet another.
+ *
  * MUTANTS (each in the served bundle, 24 Dec 2026):
  *   a hold of 0 ms                               → the mouse, the digit, Enter and the tap: another card is played
  *   a pointer asked where it is let go           → "however late the button comes up": Ankle Pick is played
@@ -47,6 +51,7 @@ const sortedAgo = (page: Page, type: "pointerdown" | "keydown", ms: number) => p
 
 /** a hand read by a player, its win chances not there yet; `land()` lets them in */
 async function hand(page: Page, at: string) {
+  await page.addInitScript(() => { (window as W).__NEURAL_RIG = { "ai-skill": [0.5], "max-moves": [0.5] }; });   // the roll's two dice (header)
   let free!: () => void;
   const held = new Promise<void>((r) => (free = r));
   await page.route(/\/app\/game-values\.js(?:\?|$)/, async (route) => { await held; await route.continue(); });
@@ -68,6 +73,8 @@ async function sorts(page: Page, h: { before: { t: string; n: number; x: number;
   expect(clock.at, "the sort began a hold").not.toBeNull();
   expect(clock.at, "the hold began with the sort").toBeGreaterThan(t0);
   expect(clock.at, "the hold began with the sort").toBeLessThanOrEqual(clock.now);
+  // the cards travel to their places for a quarter second (v1.425.2, `_slideCards`): where they lie is read once they lie there
+  await page.waitForFunction(() => (window as W).__neural._optionCards.every((c: W) => ["none", "0px"].includes(getComputedStyle(c.card).translate)), null, { timeout: 10_000 });
   const now = await inView(page);
   const moved = h.before.flatMap((b) => { const c = now.find((c) => Math.abs(c.x - b.x) < 2 && Math.abs(c.y - b.y) < 2); return c && c.t !== b.t ? [{ x: b.x, y: b.y, n: b.n, was: b.t, is: c.t }] : []; });
   expect(moved.length, "premise: a place in view holds another card than before").toBeGreaterThan(0);

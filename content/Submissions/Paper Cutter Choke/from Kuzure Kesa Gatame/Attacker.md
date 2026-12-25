@@ -38,8 +38,8 @@ description: "Step-by-step guide to finishing the paper cutter choke from kuzure
     },
     {
       "@type": "HowToStep",
-      "name": "Position your forearm blade across the throat",
-      "text": "Rotate your forearm so the bony ulnar edge faces the opponent's neck. Slide this forearm across the front of their throat, positioning it perpendicular to the neck so the blade sits directly over the near-side carotid artery. Your elbow should point toward their far hip to create the correct cutting angle.",
+      "name": "Position your forearm blade at the side of the neck",
+      "text": "Rotate your forearm so the bony ulnar edge faces the opponent's neck. Slide this forearm to the near side of their neck, perpendicular to it, so that the blade sits over the near-side carotid artery and not on the windpipe. Your elbow should point toward their far hip to create the correct cutting angle.",
       "position": 4
     },
     {
@@ -51,13 +51,13 @@ description: "Step-by-step guide to finishing the paper cutter choke from kuzure
     {
       "@type": "HowToStep",
       "name": "Finish with shoulder drive and rotation",
-      "text": "Drop your shoulder weight forward and rotate your torso slightly toward the opponent's head. This drives the forearm blade deeper into the near-side carotid while the lapel tension compresses the far-side carotid. The finish comes from structural body weight and angular pressure, not arm squeezing. Maintain hip pressure to prevent escape.",
+      "text": "Lower your shoulder slowly forward and rotate your torso slightly toward the opponent's head. This presses the forearm on the near side of the neck while the lapel closes the far side. The finish comes from structural body weight and angular pressure, not arm squeezing. Maintain hip pressure to prevent escape.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Monitor for tap and release immediately",
-      "text": "Watch and feel for tap signals throughout the finishing sequence. Blood chokes can produce unconsciousness within 8-10 seconds of full bilateral compression. The moment you feel or hear a tap, release the lapel grip and remove your forearm from the neck completely. Check your partner's responsiveness before resetting.",
+      "text": "Watch and feel for tap signals throughout the finishing sequence. Blood chokes can produce unconsciousness within 8-10 seconds of full bilateral compression. Once both sides of the neck are closed, hold and add nothing. The moment you feel or hear a tap, or if they go limp, release the lapel grip and remove your forearm from the neck completely. Check your partner's responsiveness before resetting.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "Step-by-step guide to finishing the paper cutter choke from kuzure
       "name": "Which indicators show the paper cutter choke is fully locked and must force a tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The choke is fully locked when the forearm blade is seated flush against the near-side neck with no gap, and the lapel behind the neck has zero slack. You will feel the opponent's pulse against your forearm weaken or disappear. Their defensive hand fighting becomes weaker and less coordinated. From full lock, unconsciousness can occur within 8-10 seconds of sustained bilateral compression."
+        "text": "The choke is fully locked when the forearm blade is seated flush against the near-side neck with no gap, and the lapel behind the neck has zero slack. Hold there, add nothing and wait for the tap. If their hand fighting becomes weak and uncoordinated, let go at once: they are passing out. From full lock, unconsciousness can occur within 8-10 seconds of sustained bilateral compression."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Step-by-step guide to finishing the paper cutter choke from kuzure
       "name": "What are the key safety considerations when applying this choke in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply the choke slowly and progressively over 3-5 seconds minimum in training. Watch constantly for tap signals including verbal taps, hand taps, foot taps, and distress sounds. Release the grip immediately upon any tap signal. Blood chokes can cause unconsciousness in 8-10 seconds from full lock. If your partner goes limp or stops fighting, release immediately and check responsiveness. Never apply sudden jerking force to the neck."
+        "text": "Apply the choke slowly and progressively over 3-5 seconds minimum. Watch constantly for tap signals including verbal taps, hand taps, foot taps, and distress sounds. Release the grip immediately upon any tap signal. Blood chokes can cause unconsciousness in 8-10 seconds from full lock. If your partner goes limp or stops fighting, release immediately and check responsiveness. Never apply sudden jerking force to the neck."
       }
     },
     {
@@ -302,7 +302,7 @@ Attacking with the paper cutter choke from kuzure kesa-gatame requires precise s
 - Disguise the grip change as a positional adjustment to prevent early defensive reaction
 - Keep the trapped arm controlled even while setting up the choke to maintain the submission dilemma
 - Finish with shoulder drive and body rotation rather than arm strength alone
-- Progressive tightening allows your partner time to tap safely in training
+- Progressive tightening allows your partner time to tap safely
 
 
 </section>
@@ -333,10 +333,10 @@ Attacking with the paper cutter choke from kuzure kesa-gatame requires precise s
 1. **Secure the position and confirm arm isolation**: Before initiating the choke, verify your kuzure kesa-gatame is tight. Your hip drives into the opponent's lower ribs, their near arm is clamped between your armpit and torso, and your base leg is posted wide. Settle your weight and confirm the opponent cannot create frames with their free hand. (Timing: 5-10 seconds to consolidate)
 2. **Feed the far-side lapel behind the neck**: With your free hand, reach across and grip the opponent's far-side lapel at collar level. Pull it up and thread it behind their neck, feeding as deep as possible so the fabric sits against the back of the neck rather than on top of the shoulder. This depth determines choke tightness and distinguishes a finish from a crank. (Timing: 3-5 seconds)
 3. **Transfer the lapel grip to your choking hand**: Pass the fed lapel to your near-side hand. Grip the lapel with four fingers inside at the deepest point you can reach behind the neck. This grip transfer must be smooth and unhurried to prevent the opponent from sensing the threat and initiating defensive grip fighting on your wrist. (Timing: 2-3 seconds)
-4. **Position your forearm blade across the throat**: Rotate your forearm so the bony ulnar edge faces the opponent's neck. Slide this forearm across the front of their throat, positioning it perpendicular to the neck so the blade sits directly over the near-side carotid artery. Your elbow should point toward their far hip to create the correct cutting angle. (Timing: 2-3 seconds)
+4. **Position your forearm blade at the side of the neck**: Rotate your forearm so the bony ulnar edge faces the opponent's neck. Slide this forearm to the near side of their neck, perpendicular to it, so that the blade sits over the near-side carotid artery and not on the windpipe. Your elbow should point toward their far hip to create the correct cutting angle. (Timing: 2-3 seconds)
 5. **Lock the choking structure and remove slack**: Tighten your lapel grip by pulling the fabric toward your own hip while simultaneously pressing your forearm blade into the neck. Remove all slack from the lapel behind the neck so the fabric acts as a rigid choking surface on the far-side carotid. Both carotid arteries are now under simultaneous threat from forearm and lapel. (Timing: 2-3 seconds)
-6. **Finish with shoulder drive and rotation**: Drop your shoulder weight forward and rotate your torso slightly toward the opponent's head. This drives the forearm blade deeper into the near-side carotid while the lapel tension compresses the far-side carotid. The finish comes from structural body weight and angular pressure, not arm squeezing. Maintain hip pressure to prevent escape. (Timing: 3-5 seconds to tap)
-7. **Monitor for tap and release immediately**: Watch and feel for tap signals throughout the finishing sequence. Blood chokes can produce unconsciousness within 8-10 seconds of full bilateral compression. The moment you feel or hear a tap, release the lapel grip and remove your forearm from the neck completely. Check your partner's responsiveness before resetting. (Timing: Ongoing throughout finish)
+6. **Finish with shoulder drive and rotation**: Lower your shoulder slowly forward and rotate your torso slightly toward the opponent's head. This presses the forearm on the near side of the neck while the lapel closes the far side. The finish comes from structural body weight and angular pressure, not arm squeezing. Maintain hip pressure to prevent escape. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
+7. **Monitor for tap and release immediately**: Watch and feel for tap signals throughout the finishing sequence. Blood chokes can produce unconsciousness within 8-10 seconds of full bilateral compression. Once both sides of the neck are closed, hold and add nothing. The moment you feel or hear a tap, or if they go limp, release the lapel grip and remove your forearm from the neck completely. Check your partner's responsiveness before resetting. (Timing: Ongoing throughout finish)
 
 
 </section>
@@ -386,13 +386,13 @@ Attacking with the paper cutter choke from kuzure kesa-gatame requires precise s
 
 ### 3. Trying to finish the choke by squeezing the forearm into the neck with arm strength
 
-- **Consequence**: Rapid forearm fatigue and inability to sustain the choke for the 8-10 seconds needed, allowing the opponent to outlast the squeeze and escape
+- **Consequence**: Rapid forearm fatigue before the choke is closed, allowing the opponent to outlast the squeeze and escape
 - **Correction**: Finish with shoulder drive and body rotation, using structural weight rather than muscular effort. Your torso rotation and forward pressure create the compression.
 
 ### 4. Placing the forearm parallel to the neck instead of perpendicular across it
 
 - **Consequence**: The forearm blade cannot compress the carotid artery effectively, and the choke becomes a push against the jaw or windpipe crush rather than a blood choke
-- **Correction**: Angle your forearm so the ulnar bone edge cuts perpendicular across the front of the neck, with your elbow pointing toward the opponent's far hip.
+- **Correction**: Angle your forearm so that the ulnar bone edge lies perpendicular on the near side of the neck, not on the windpipe, with your elbow pointing toward the opponent's far hip.
 
 ### 5. Rushing the grip transfer and alerting the opponent to the choke before it is locked
 
@@ -424,7 +424,7 @@ Partner maintains position and offers light defensive reactions: tucking chin, h
 Partner defends at 50-70% resistance. When they defend the choke, transition to arm attacks on the trapped arm. When they defend the arm, return to the choke. Build the reflexive ability to switch between threats based on defensive reactions.
 
 **Phase 4: Full Resistance Positional Sparring** - Completing the choke against fully resisting opponent
-Start in kuzure kesa-gatame with full resistance. Attempt the paper cutter choke within a 60-second window. Track success rate across multiple rounds. Identify which defensive patterns give you the most trouble and develop targeted responses.
+Start in kuzure kesa-gatame with full resistance. Look for the grips of the paper cutter choke within a 60-second window, and close it slowly. Track success rate across multiple rounds. Identify which defensive patterns give you the most trouble and develop targeted responses.
 
 
 

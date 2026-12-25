@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Counter via Roll Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Kimura Counter via Roll from bottom. Step-by-step rolling technique to convert a failing Kimura Trap into closed guard, preserving offensive guard position."
+description: "Kimura Counter via Roll uses the pull of their escaping arm as fuel. Stay hip to hip, turn the grip sideways instead of up, bridge and lock your ankles."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Kimura Counter via Roll from bottom. Step-by-step roll
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Counter via Roll Attacker",
-  "description": "Execute the Kimura Counter via Roll from bottom. Step-by-step rolling technique to convert a failing Kimura Trap into closed guard, preserving offensive guard position.",
+  "description": "Kimura Counter via Roll uses the pull of their escaping arm as fuel. Stay hip to hip, turn the grip sideways instead of up, bridge and lock your ankles.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",

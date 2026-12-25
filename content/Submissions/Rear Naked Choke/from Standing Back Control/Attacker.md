@@ -45,13 +45,13 @@ description: "Your Rear Naked Choke from Standing Back Control needs chest on ba
     {
       "@type": "HowToStep",
       "name": "Apply progressive structural squeeze",
-      "text": "Expand your chest and squeeze your elbows together using your back muscles rather than pulling with arm strength. The compression comes from the structural closing of the figure-four. Keep your hips tight against the opponent to prevent them from creating downward space to escape.",
+      "text": "Expand your chest and squeeze your elbows together using your back muscles rather than pulling with arm strength. The compression comes from the structural closing of the figure-four. Keep your hips tight against the opponent to prevent them from creating downward space to escape. Once both sides of the neck are closed, add nothing and wait for the tap; open your arms at once when it comes, and also if they go limp or quiet, and hold their body so that they do not fall.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Manage the descent and finish",
-      "text": "If the opponent drops their weight or the finish is not immediate, follow them to the ground while maintaining the choking grip. Establish hooks during the descent and continue the squeeze from grounded back control. The transition often tightens the choke as the opponent's defensive options decrease with the mat behind them.",
+      "text": "If the opponent drops their weight or the finish is not immediate, ease the squeeze and follow them to the ground with the grip closed. The fall tightens the choke by itself, so squeeze again only from grounded back control with your hooks in, and slowly. If their whole weight suddenly hangs in your arms, they may have passed out: open the choke at once, just as you do at the tap, and lower them to the mat.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "Your Rear Naked Choke from Standing Back Control needs chest on ba
       "name": "How does finishing the RNC standing differ from following your opponent to the ground?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Standing finishes rely on dynamic balance management and exploiting brief defensive windows while the opponent's hands are occupied with balance. Ground finishes provide stability through mat friction and hooks, allowing a more patient squeeze. The standing position gives less time but more defensive overload opportunities. Most high-level finishes occur during the transition — the descent splits the opponent's attention between fall protection and choke defense, creating the best window to complete the lock."
+        "text": "Standing finishes rely on dynamic balance management and exploiting brief defensive windows while the opponent's hands are occupied with balance. Ground finishes provide stability through mat friction and hooks, allowing a more patient squeeze. The standing position gives less time but more defensive overload opportunities. The descent splits the opponent's attention between fall protection and choke defense, which opens the neck. But never squeeze on the way down: the fall would land on their neck. Close the choke once you both are on the mat."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "Your Rear Naked Choke from Standing Back Control needs chest on ba
       "name": "What tells you the standing RNC is on the carotids rather than the trachea?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A properly positioned blood choke produces steady bilateral pressure without significant pain complaints from the training partner. The opponent will feel lightheaded and their vision may narrow before feeling unable to breathe. If the opponent reports sharp pain in the throat, coughs, or gags, the forearm is likely on the trachea. The elbow should be centered on the sternum with the forearm blade sitting in the soft tissue lateral to the windpipe on the choking side."
+        "text": "A properly positioned blood choke produces steady bilateral pressure without significant pain complaints from the training partner. Do not wait for them to feel lightheaded: that comes late, just before they pass out. If the opponent reports sharp pain in the throat, coughs, or gags, the forearm is likely on the trachea. The elbow should be centered on the sternum with the forearm blade sitting in the soft tissue lateral to the windpipe on the choking side."
       }
     },
     {
@@ -238,7 +238,7 @@ Attacking the rear naked choke from standing back control requires coordinating 
 - Thread the choking arm blade-first across the carotid arteries, never against the trachea
 - Time the choke entry to moments when the opponent's hands leave their neck — level changes, grip breaks, and balance corrections all create windows
 - Lock the figure-four behind the head, not behind the neck — head position creates the structural compression that finishes the choke
-- Be prepared to finish during the transition to ground — the descent often creates the best finishing window
+- Be prepared to go to the ground — keep the grip without squeezing on the way down, and finish there
 
 
 </section>
@@ -269,8 +269,8 @@ Attacking the rear naked choke from standing back control requires coordinating 
 2. **Clear the defending hands**: Use the control arm (underhook side) to strip or redirect the opponent's nearest defending hand away from their neck. Drag their wrist across their body or pin it to their chest using two-on-one control momentarily. This creates the gap your choking arm needs to thread. (Timing: 1-2 seconds)
 3. **Thread the choking arm under the chin**: Slide the choking arm (overhook side) under the opponent's chin with the blade of your forearm crossing both carotid arteries. The forearm should sit in the groove between the chin and the collarbone. Keep your elbow centered on their sternum, not off to one side. (Timing: 1-2 seconds)
 4. **Secure the figure-four lock behind the head**: Place your choking hand on the bicep of your free arm. Bring your free hand behind the opponent's head and press it forward into the choking forearm. The lock should feel structural — your arms form a closed triangle around the neck with the head acting as a wedge. (Timing: 1-2 seconds)
-5. **Apply progressive structural squeeze**: Expand your chest and squeeze your elbows together using your back muscles rather than pulling with arm strength. The compression comes from the structural closing of the figure-four. Keep your hips tight against the opponent to prevent them from creating downward space to escape. (Timing: 2-4 seconds progressive)
-6. **Manage the descent and finish**: If the opponent drops their weight or the finish is not immediate, follow them to the ground while maintaining the choking grip. Establish hooks during the descent and continue the squeeze from grounded back control. The transition often tightens the choke as the opponent's defensive options decrease with the mat behind them. (Timing: 1-3 seconds)
+5. **Apply progressive structural squeeze**: Expand your chest and squeeze your elbows together using your back muscles rather than pulling with arm strength. The compression comes from the structural closing of the figure-four. Keep your hips tight against the opponent to prevent them from creating downward space to escape. Once both sides of the neck are closed, add nothing and wait for the tap; open your arms at once when it comes, and also if they go limp or quiet, and hold their body so that they do not fall. (Timing: 2-4 seconds progressive)
+6. **Manage the descent and finish**: If the opponent drops their weight or the finish is not immediate, ease the squeeze and follow them to the ground with the grip closed. The fall tightens the choke by itself, so squeeze again only from grounded back control with your hooks in, and slowly. If their whole weight suddenly hangs in your arms, they may have passed out: open the choke at once, just as you do at the tap, and lower them to the mat. (Timing: 1-3 seconds)
 
 
 </section>
@@ -297,7 +297,7 @@ Attacking the rear naked choke from standing back control requires coordinating 
 - **Two-on-one grip strip on choking arm** (Effectiveness: High) - Your Response: Switch to the opposite side or use the control arm to re-clear their hands. If they commit both hands to grip fighting, threaten a takedown to force them to post, then re-attack the neck when their hands leave. → Leads to [[Positions/Back Control/Standing Back Control]]
 - **Chin tuck and shoulder shrug shell defense** (Effectiveness: Medium) - Your Response: Attack the jawline by threading the forearm along the mandible rather than fighting to go under the chin directly. Apply pressure to the jaw which forces the chin up, or use the knuckle of the index finger as a wedge along the jawline to create the gap. → Leads to [[Positions/Back Control/Standing Back Control]]
 - **Hip turn and facing attempt to recover clinch** (Effectiveness: Medium) - Your Response: Follow the rotation by circling with the opponent while tightening harness control. If they complete a partial turn, switch to front headlock or arm triangle threat rather than fighting against their momentum to maintain back position. → Leads to [[Positions/Closed Guard]]
-- **Drop to knees and turtle defense** (Effectiveness: Low) - Your Response: Follow them to the ground maintaining the choking grip. The descent typically creates a tighter squeeze as the opponent compresses downward. Establish hooks immediately and finish from grounded back control where their escape options are reduced. → Leads to [[game-over]]
+- **Drop to knees and turtle defense** (Effectiveness: Low) - Your Response: Follow them to the ground with the grip closed but not squeezed: the descent tightens it by itself. Establish hooks first, then finish slowly from grounded back control where their escape options are reduced. → Leads to [[game-over]]
 
 
 </section>
@@ -336,7 +336,7 @@ Attacking the rear naked choke from standing back control requires coordinating 
 ### 6. Fighting to keep the opponent standing when they actively drop their weight
 
 - **Consequence**: You fight against gravity while the opponent uses the descent to create separation, often ending with lost back control or an uncontrolled scramble
-- **Correction**: Follow the descent and maintain your grips. The transition to ground typically tightens the choke. Fighting to keep them standing wastes energy and risks losing the position entirely.
+- **Correction**: Follow the descent with your grips closed but not squeezed: the way down tightens the choke by itself. Fighting to keep them standing wastes energy and risks losing the position entirely.
 
 
 
@@ -358,7 +358,7 @@ Partner defends with both hands on their neck in shell position. Practice cleari
 Partner moves and shifts weight as in a live scramble. Practice timing the choke entry to moments when the opponent's hands leave the neck — during level changes, direction shifts, and grip adjustments. Partner at 50% resistance. 10 repetitions with increasing movement speed.
 
 **Phase 4: Standing to Ground Transition** - Finishing during the descent
-Partner actively resists standing and drops to ground. Practice maintaining the choking grip during the transition, establishing hooks on landing, and completing the finish from grounded back control. Full resistance flow drilling. 5-minute rounds alternating partners.
+Partner actively resists standing and drops to ground. Practice keeping the grip closed without squeezing during the transition, establishing hooks on landing, and only then finishing slowly from grounded back control. Full resistance flow drilling. 5-minute rounds alternating partners.
 
 **Phase 5: Live Positional Sparring** - Full application under resistance
 Start from established standing back control with harness grip. Attacker works to finish the RNC, defender works full-resistance escapes. 2-minute rounds, reset on submission or complete escape. Focus on recognizing and exploiting real-time defensive windows.

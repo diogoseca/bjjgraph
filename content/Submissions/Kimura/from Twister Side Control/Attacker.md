@@ -57,7 +57,7 @@ description: "Your Twister Side Control Kimura strikes when they frame or post. 
     {
       "@type": "HowToStep",
       "name": "Complete the finish or transition",
-      "text": "Continue controlled rotation until you feel the tap or until their shoulder reaches the mechanical limit. If they defend by gripping their own leg or shorts, maintain the figure-four position and work to break the defensive grip before reapplying rotation. Be prepared to transition to other attacks if the Kimura is fully defended.",
+      "text": "Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap: never go to the mechanical limit of the shoulder. If they defend by gripping their own leg or shorts, maintain the figure-four position and work to break the defensive grip before reapplying rotation. Be prepared to transition to other attacks if the Kimura is fully defended.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Your Twister Side Control Kimura strikes when they frame or post. 
       "name": "What anatomical structures does the Kimura from Twister Side Control primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura primarily attacks the shoulder joint through forced internal rotation beyond its normal range. Specific structures at risk include the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, the glenoid labrum, and the shoulder capsule. Secondary stress is placed on the bicep tendon and the acromioclavicular joint. The lateral angle from Twister Side Control concentrates force on the posterior capsule and infraspinatus more than traditional Kimura applications."
+        "text": "The Kimura primarily attacks the shoulder joint through internal rotation to the end of its range. Specific structures at risk include the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, the glenoid labrum, and the shoulder capsule. Secondary stress is placed on the bicep tendon and the acromioclavicular joint. The lateral angle from Twister Side Control concentrates force on the posterior capsule and infraspinatus more than traditional Kimura applications."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "Your Twister Side Control Kimura strikes when they frame or post. 
       "name": "They grab their own shorts against your Kimura from twister side control. What are your options?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You have several options when the defender grips their shorts or leg. First, attempt to pry their grip open one finger at a time while maintaining figure-four pressure. Second, use a pulsing motion with your figure-four to fatigue their grip over time. Third, transition to a straight armbar by extending their arm and swinging your leg over their head while keeping wrist control. Fourth, maintain the Kimura position and threaten other submissions to force them to release the grip defensively. The leg entanglement keeps them pinned during any of these transitions."
+        "text": "You have several options when the defender grips their shorts or leg. First, attempt to pry their grip open one finger at a time with the figure-four still. Second, hold the figure-four still and let their grip tire; never pulse, because the arm flies through when the hand comes off. Third, transition to a straight armbar by extending their arm and swinging your leg over their head while keeping wrist control. Fourth, maintain the Kimura position and threaten other submissions to force them to release the grip defensively. The leg entanglement keeps them pinned during any of these transitions."
       }
     },
     {
@@ -278,7 +278,7 @@ Attacking the Kimura from Twister Side Control requires recognizing the moment t
 4. **Pin the elbow to their body**: Drive their elbow tight against their ribcage using your figure-four structure. This eliminates the space they need to straighten the arm or grip their own body for defense. Maintain your chest on their shoulder to prevent any turning movement. (Timing: 1-2 seconds - consolidation phase)
 5. **Adjust hip position for optimal rotation angle**: Shift your hips slightly toward their head to create a perpendicular angle between your body and their trapped arm. This adjustment maximizes the rotational torque you can apply to the shoulder while your leg hook continues to restrict their hip movement. (Timing: 1-2 seconds - subtle adjustment)
 6. **Apply controlled rotational pressure**: Slowly rotate their wrist toward their lower back while simultaneously lifting their elbow away from the mat using your figure-four grip as a lever. The rotation should be smooth and progressive, never jerking or spiking. The leg entanglement prevents them from rolling to relieve pressure. (Timing: 3-5 seconds minimum - slow controlled finish)
-7. **Complete the finish or transition**: Continue controlled rotation until you feel the tap or until their shoulder reaches the mechanical limit. If they defend by gripping their own leg or shorts, maintain the figure-four position and work to break the defensive grip before reapplying rotation. Be prepared to transition to other attacks if the Kimura is fully defended. (Timing: Variable - maintain patience and control throughout)
+7. **Complete the finish or transition**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap: never go to the mechanical limit of the shoulder. If they defend by gripping their own leg or shorts, maintain the figure-four position and work to break the defensive grip before reapplying rotation. Be prepared to transition to other attacks if the Kimura is fully defended. (Timing: Variable - maintain patience and control throughout)
 
 
 </section>
@@ -304,7 +304,7 @@ Attacking the Kimura from Twister Side Control requires recognizing the moment t
 
 - **Defender grips own shorts, belt, or far leg to prevent arm rotation** (Effectiveness: High) - Your Response: Maintain the figure-four position and use prying motions to break their grip one finger at a time. Alternatively, switch to a straight armbar by extending their arm while maintaining the figure-four control. The leg entanglement keeps them pinned during this transition. → Leads to [[Positions/Twister Control/Twister Side Control]]
 - **Defender straightens the arm and drives elbow toward your hip to break the figure-four angle** (Effectiveness: Medium) - Your Response: If they straighten the arm, immediately transition to an armbar by swinging your leg over their face while maintaining wrist control. The straight arm is actually more vulnerable to the armbar than the bent arm was to the Kimura. Keep your leg hook active throughout. → Leads to [[Positions/Twister Control/Twister Side Control]]
-- **Defender bridges explosively and attempts to roll through the Kimura to reverse position** (Effectiveness: Low) - Your Response: The leg entanglement makes a full roll-through nearly impossible. Post your free leg wide to absorb the bridge force and maintain the figure-four grip. Their bridge actually tightens the Kimura if you maintain your position. Wait for the bridge to exhaust their energy, then reapply rotational pressure. → Leads to [[Positions/Closed Guard]]
+- **Defender bridges explosively and attempts to roll through the Kimura to reverse position** (Effectiveness: Low) - Your Response: The leg entanglement makes a full roll-through nearly impossible. Post your free leg wide to absorb the bridge force and hold the figure-four grip without turning the arm: their bridge tightens the Kimura by itself. Go on slowly once they lie flat again. → Leads to [[Positions/Closed Guard]]
 - **Defender turns into you aggressively to reduce rotational leverage and close distance** (Effectiveness: Medium) - Your Response: If they turn toward you, their neck becomes exposed for the darce choke. Release the Kimura grip and immediately transition to the darce or anaconda attack. Their turning motion feeds their arm across their body, which is the exact setup these chokes require. → Leads to [[Positions/Twister Control/Twister Side Control]]
 
 
@@ -334,7 +334,7 @@ Attacking the Kimura from Twister Side Control requires recognizing the moment t
 ### 4. Applying rotational force too quickly or jerking the arm
 
 - **Consequence**: Risk of serious shoulder injury to training partner, and in competition, rushed application often results in losing the grip before the submission is complete
-- **Correction**: Apply rotation smoothly over 3-5 seconds minimum in training. The positional control means there is no need to rush. Controlled application is both safer and more mechanically effective than explosive force
+- **Correction**: Apply rotation smoothly over 3-5 seconds minimum. The positional control means there is no need to rush. Controlled application is both safer and more mechanically effective than explosive force
 
 ### 5. Setting a loose figure-four grip with space between forearm and opponent's elbow
 

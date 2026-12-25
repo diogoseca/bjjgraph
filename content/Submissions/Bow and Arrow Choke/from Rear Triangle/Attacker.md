@@ -51,7 +51,7 @@ description: "Legs first in the Bow and Arrow Choke from Rear Triangle: pull the
     {
       "@type": "HowToStep",
       "name": "Arch and complete the bow and arrow finish",
-      "text": "Arch your back to maximize the distance between the collar pull and the leg extension, creating the characteristic bow and arrow shape. Your choking forearm blade drives deeper into the carotid as the extension increases. Maintain the triangle squeeze throughout the extension to prevent the opponent from creating rotation or extracting their trapped arm. Hold steady progressive pressure until you receive a tap signal.",
+      "text": "Arch your back to maximize the distance between the collar pull and the leg extension, creating the characteristic bow and arrow shape. Your choking forearm blade drives deeper into the carotid as the extension increases. Maintain the triangle squeeze throughout the extension to prevent the opponent from creating rotation or extracting their trapped arm. Hold steady pressure until you receive a tap signal; if they go limp, let go at once.",
       "position": 6
     },
     {
@@ -85,7 +85,7 @@ description: "Legs first in the Bow and Arrow Choke from Rear Triangle: pull the
       "name": "What physical indicators tell you the choke is properly applied and approaching the breaking point?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The opponent's defensive movements become less coordinated and their grip strength diminishes noticeably. You may feel their body relax incrementally as blood flow restriction takes effect. Their grip-fighting hands slow down or drop away from your collar grip. Skin color changes, particularly reddening of the face and ears, indicate carotid compression is effective. Any loss of resistance requires immediate release and consciousness check."
+        "text": "The collar lies tight on both sides of the neck with no slack left, and the face and ears redden. Hold there, add nothing and wait for the tap. If their grip weakens, their hands slow down or drop away, or their body relaxes, let go at once and check that they respond: they are passing out."
       }
     },
     {
@@ -296,7 +296,7 @@ Executing the Bow and Arrow Choke from Rear Triangle requires maintaining your t
 3. **Feed the cross-collar grip deep behind the neck**: Reach your choking hand across the opponent's neck to their far lapel. Thread your four fingers inside the collar as deep as possible so the blade of your wrist sits directly against the side of their neck over the carotid artery. A shallow grip that catches the jaw will produce pain but not an effective blood choke, so prioritize depth over speed. (Timing: 2-4 seconds)
 4. **Secure the pants grip at the knee**: With your free hand, reach down and grip the opponent's pants at the knee on the same side as your collar grip. This grip creates the lever arm needed for the extension finish. Grab the pants material firmly at or just below the knee crease where the fabric bunches, providing a secure handle that will not slip during the extension phase. (Timing: 1-2 seconds)
 5. **Begin body extension with controlled pressure**: Start extending your legs to push the opponent's body away from you while simultaneously pulling the collar grip toward your chest and the pants grip in the opposite direction. The triangle legs provide a fulcrum point at the neck. Extend progressively rather than explosively, allowing your training partner time to recognize the choke and tap safely. (Timing: 2-3 seconds)
-6. **Arch and complete the bow and arrow finish**: Arch your back to maximize the distance between the collar pull and the leg extension, creating the characteristic bow and arrow shape. Your choking forearm blade drives deeper into the carotid as the extension increases. Maintain the triangle squeeze throughout the extension to prevent the opponent from creating rotation or extracting their trapped arm. Hold steady progressive pressure until you receive a tap signal. (Timing: 2-4 seconds)
+6. **Arch and complete the bow and arrow finish**: Arch your back to maximize the distance between the collar pull and the leg extension, creating the characteristic bow and arrow shape. Your choking forearm blade drives deeper into the carotid as the extension increases. Maintain the triangle squeeze throughout the extension to prevent the opponent from creating rotation or extracting their trapped arm. Hold steady pressure until you receive a tap signal; if they go limp, let go at once. (Timing: 2-4 seconds)
 7. **Monitor for tap and execute release protocol**: Throughout the extension, stay attentive for verbal or physical tap signals. The blood choke can render an opponent unconscious in 4-8 seconds under full compression, so maintain awareness of their responsiveness. Upon any tap signal or loss of resistance, immediately release the collar grip, unlock the triangle, and allow your partner to recover to a neutral position before checking their status. (Timing: Continuous monitoring)
 
 
@@ -323,7 +323,7 @@ Executing the Bow and Arrow Choke from Rear Triangle requires maintaining your t
 
 - **Two-on-one grip fighting on the collar hand before depth is established** (Effectiveness: High) - Your Response: Use your free hand to strip their grip on your wrist while maintaining triangle compression. If they successfully prevent the collar feed, cycle to rear naked choke or armbar on the trapped arm instead of forcing the bow and arrow. → Leads to [[Positions/Triangle Control/Rear Triangle]]
 - **Tucking chin and turning face into the choking forearm to block collar depth** (Effectiveness: Medium) - Your Response: Walk your fingers deeper into the collar incrementally rather than forcing past the chin. Alternatively, use your free hand to cross-face and turn their head away from the choking arm, then immediately re-feed the collar grip to the exposed side of the neck. → Leads to [[Positions/Triangle Control/Rear Triangle]]
-- **Rolling toward the collar grip side to relieve extension pressure and invert** (Effectiveness: Medium) - Your Response: Follow the roll by maintaining collar tension and adjusting your body angle. If they complete the roll, you may end up in a top position with the collar grip still intact. Use the pants grip to prevent full rotation and redirect the extension angle. → Leads to [[Positions/Closed Guard]]
+- **Rolling toward the collar grip side to relieve extension pressure and invert** (Effectiveness: Medium) - Your Response: Follow the roll with your body and let the collar go slack while they turn: the roll itself tightens it. If they complete the roll, you may end up in a top position with the collar grip still intact. Use the pants grip to prevent full rotation and redirect the extension angle. → Leads to [[Positions/Closed Guard]]
 - **Extracting the trapped arm from the triangle during the collar feed transition** (Effectiveness: High) - Your Response: If you feel the arm slipping, immediately re-squeeze the triangle and abandon the collar attempt temporarily. Re-establish full triangle control before attempting the grip again. Consider switching to rear naked choke if the arm comes partially free. → Leads to [[Positions/Triangle Control/Rear Triangle]]
 
 
@@ -348,7 +348,7 @@ Executing the Bow and Arrow Choke from Rear Triangle requires maintaining your t
 ### 3. Extending explosively without progressive pressure application
 
 - **Consequence**: Risk of neck injury to training partner and potential jaw or TMJ damage from rapid force application before the opponent can recognize and signal a tap
-- **Correction**: Apply the extension gradually over 3-5 seconds. Start with light tension and progressively increase until you feel the opponent tap or the choke is clearly engaged.
+- **Correction**: Apply the extension gradually over 3-5 seconds. Start with light tension and progressively increase until both sides of the neck are closed; then hold there, add nothing and wait for the tap.
 
 ### 4. Failing to secure the pants grip before beginning the extension
 

@@ -641,7 +641,7 @@
   },
   "bottom": {
     "name": "Headquarters Position Bottom",
-    "description": "Defend Headquarters Position from the bottom in BJJ. Guard recovery, sweeps, inversion, and shin-to-shin escapes for the player being passed before the passer consolidates.",
+    "description": "Headquarters Position Bottom has one of your legs trapped between the passer's knees. Turn to your free leg's side and frame on the near hip and shoulder.",
     "tags": [
       "bjj",
       "position",

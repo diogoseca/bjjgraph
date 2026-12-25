@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from S Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues, arm protection strategies, escape timing, and survival techniques against this high-percentage submission."
+description: "The Armbar from S Mount finds your arm already isolated. Keep it bent, grip your own collar, then bridge and turn to face them or hip escape to their legs."
 ---
 
 
@@ -27,7 +27,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
     {
       "@type": "HowToStep",
       "name": "Bridge explosively toward attacker and turn to face them while maintaining arm protection",
-      "text": "When attacker begins leaning back for the finish or shifts weight during grip transition If successful: Disrupts attacker's base and collapses S Mount back to standard mount where more escapes are available",
+      "text": "When attacker begins leaning back for the finish or shifts weight during grip transition, while your arm is still bent. Once it is straight, do not bridge: tap If successful: Disrupts attacker's base and collapses S Mount back to standard mount where more escapes are available",
       "position": 2
     },
     {
@@ -59,7 +59,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
       "name": "S Mount, you feel the armbar being set up: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately grip your own collar or lapel with the trapped hand, keeping the elbow bent at 90 degrees or greater. This bent-arm position is structurally resistant to extension and buys time for secondary defensive actions. The grip must be established before the attacker secures full wrist control—once they have two-on-one on your wrist with the arm extended, the submission is effectively complete."
+        "text": "Immediately grip your own collar or lapel with the trapped hand, keeping the elbow bent at a right angle or tighter. This bent-arm position is structurally resistant to extension and buys time for secondary defensive actions. The grip must be established before the attacker secures full wrist control—once they have two-on-one on your wrist with the arm extended, the submission is effectively complete."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
       "name": "S Mount, they hold tight without attacking: how do you make escapes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the attacker holds position without transitioning, use micro-movements to test their base—small hip bumps and shoulder adjustments that force weight shifts. You can bait the armbar attempt by slightly extending the arm, then capitalize on their weight shift as they commit to the lean-back by bridging toward them and collapsing their perpendicular angle. The key principle is forcing them to move so you can time your escape during their transition rather than against their settled control."
+        "text": "When the attacker holds position without transitioning, use micro-movements to test their base—small hip bumps and shoulder adjustments that force weight shifts. Keep the hand on your collar and the arm bent while you do it, then capitalize on their weight shift as they commit to the lean-back by bridging toward them and collapsing their perpendicular angle. The key principle is forcing them to move so you can time your escape during their transition rather than against their settled control."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
       "name": "S Mount armbar, defending: how do you bridge, and when is it best?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The bridge escape involves explosive hip elevation directed toward the attacker while simultaneously turning toward the trapped arm. This disrupts their perpendicular base and can collapse S Mount back to standard mount. The escape is most effective during the attacker's lean-back phase, when their weight shifts backward and their base becomes momentarily compromised. The bridge must be timed precisely—bridging against a settled attacker wastes energy, while bridging during their transition exploits the weight shift for maximum effectiveness."
+        "text": "The bridge escape involves explosive hip elevation directed toward the attacker while simultaneously turning toward the trapped arm. This disrupts their perpendicular base and can collapse S Mount back to standard mount. The escape is most effective during the attacker's lean-back phase, when their weight shifts backward and their base becomes momentarily compromised. The bridge must be timed precisely—bridging against a settled attacker wastes energy, while bridging during their transition exploits the weight shift for maximum effectiveness. It works only while your arm is still bent; once it is straight, tap."
       }
     },
     {
@@ -99,7 +99,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
       "name": "S Mount, arm extended, hips not engaged yet: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately turn your body toward the extended arm and try to curl it back by pulling your elbow toward your hip. Simultaneously bridge toward the attacker to reduce the angle they need for the finish. If you can get your elbow past the centerline of their hips, you can begin extracting the arm. If the arm is fully extended but hips are not yet engaged, you have a 1-2 second window—this is your last opportunity before the submission becomes mechanically complete and you must tap."
+        "text": "Immediately turn your body toward the extended arm and try to curl it back by pulling your elbow toward your hip. Simultaneously bridge toward the attacker to reduce the angle they need for the finish. If you can get your elbow past the centerline of their hips, you can begin extracting the arm. With the hips not yet engaged you have a 1-2 second window, so one try. If the arm does not bend again at once, tap; do not wait for the hips to press."
       }
     }
   ]
@@ -112,7 +112,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from S Mount Defender",
-  "description": "Defend and escape the Armbar from S Mount in BJJ. Recognition cues, arm protection strategies, escape timing, and survival techniques against this high-percentage submission.",
+  "description": "The Armbar from S Mount finds your arm already isolated. Keep it bent, grip your own collar, then bridge and turn to face them or hip escape to their legs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -210,7 +210,7 @@ description: "Defend and escape the Armbar from S Mount in BJJ. Recognition cues
 
 Defending the armbar from S Mount is one of the most challenging defensive scenarios in Brazilian Jiu-Jitsu, as the attacker has already established the dominant position and arm isolation that precedes the finish. The defender's priority hierarchy is strict: protect the trapped arm first by keeping it bent and gripped to the body, control the attacker's near leg to prevent full step-over completion, and create escape opportunities through precisely timed hip movement during the attacker's transitions.
 
-The critical defensive principle is that a bent arm cannot be armbarred. As long as the defender maintains their elbow at 90 degrees or greater with the hand gripping their own collar, lapel, or opposite shoulder, the attacker cannot complete the hyperextension. Every defensive action—framing, escaping, grip fighting—must be performed while maintaining this bent-arm protection. The moment the arm straightens under the attacker's control, the submission is functionally complete and the tap becomes inevitable. Understanding this timing distinction between defensible and finished is the foundation of armbar survival from S Mount.
+The critical defensive principle is that a bent arm cannot be armbarred. As long as the defender keeps their elbow bent at a right angle or tighter with the hand gripping their own collar, lapel, or opposite shoulder, the attacker cannot complete the hyperextension. Every defensive action—framing, escaping, grip fighting—must be performed while maintaining this bent-arm protection. The moment the arm straightens under the attacker's control, the submission is functionally complete and the tap becomes inevitable. Understanding this timing distinction between defensible and finished is the foundation of armbar survival from S Mount.
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
 
@@ -276,7 +276,7 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 
 <p class="section-subtitle">What are the key principles for defending Armbar from S Mount?</p>
 
-- Keep the trapped arm bent at 90 degrees or greater at all times—a straight arm is an armbar
+- Keep the trapped arm bent at a right angle or tighter at all times—a straight arm is an armbar
 - Grip your own collar or lapel with the trapped hand to create a structural connection that resists extension
 - Use your free hand to control the attacker's near leg, preventing full step-over and armbar completion
 - Time escape attempts during the attacker's grip transitions or weight shifts, not during settled control
@@ -304,10 +304,10 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 
 ### 2. Bridge explosively toward attacker and turn to face them while maintaining arm protection
 
-- **When to use**: When attacker begins leaning back for the finish or shifts weight during grip transition
+- **When to use**: When attacker begins leaning back for the finish or shifts weight during grip transition, while your arm is still bent. Once it is straight, do not bridge: tap
 - **Targets**: [[Positions/Mount]]
 - **If successful**: Disrupts attacker's base and collapses S Mount back to standard mount where more escapes are available
-- **Risk**: Failed bridge wastes energy and may extend the trapped arm during explosive movement
+- **Risk**: Failed bridge wastes energy and may extend the trapped arm. If the arm is already pulled straight, do not bridge: tap
 
 ### 3. Hip escape toward attacker's legs while extracting trapped arm during their adjustment
 
@@ -407,10 +407,10 @@ Partner transitions from mount to S Mount repeatedly while you practice recogniz
 Partner establishes S Mount and works to break your collar grip using progressive resistance. Practice maintaining the bent-arm position against figure-four breaks, stacking, and wrist manipulation. Build grip endurance and learn which grip variations are strongest against different breaking methods.
 
 **Phase 3: Escape Timing** - Capitalizing on transition windows
-Partner attacks armbar from S Mount at 70% intensity. Practice timing bridges during lean-back phase and hip escapes during grip transitions. Develop sensitivity to weight shifts that signal escape windows. Track successful escapes to identify which timing patterns yield highest success rates.
+Partner attacks armbar from S Mount at 70% intensity and stops the moment the arm is straight; then tap. Practice timing bridges during lean-back phase and hip escapes during grip transitions. Develop sensitivity to weight shifts that signal escape windows. Track successful escapes to identify which timing patterns yield highest success rates.
 
-**Phase 4: Live Defense** - Full resistance survival and escape
-Start in S Mount bottom against full-resistance armbar attacks. Goal is either escape or survival for specified time period. Partner attacks with competition intensity while you apply all defensive skills. Build mental toughness and automatic defensive responses under maximum pressure.
+**Phase 4: Live Defense** - Full resistance defense and escape
+Start in S Mount bottom against full-resistance armbar attacks. Goal is to escape before the arm is straight; once it is, tap at once and begin again. Partner attacks with competition intensity while you apply all defensive skills. Build automatic defensive responses; holding out in a closed armbar is not part of the drill.
 
 
 
