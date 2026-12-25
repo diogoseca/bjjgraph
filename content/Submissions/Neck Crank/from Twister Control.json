@@ -55,7 +55,7 @@
     ],
     "training_restrictions": [
       "Prohibited for white and blue belts in most academies; purple belt and above with instructor supervision recommended",
-      "Never apply full force in training—use controlled progressive pressure at 50-70% intensity maximum",
+      "Never apply full force, neither in training nor in competition: press slowly and stop at the first resistance of the neck",
       "Do not drill on partners with pre-existing cervical spine injuries, neck surgery history, or active neck pain"
     ]
   },
@@ -214,7 +214,7 @@
       {
         "counter": "Explosive roll or scramble sacrificing position to escape rotation",
         "effectiveness": "Medium",
-        "your_response": "If the opponent rolls through, follow the roll maintaining your hooks and body connection. Be prepared to transition to back control or guillotine control if they expose their neck during the scramble. Prioritize maintaining leg control over finishing the crank.",
+        "your_response": "If the opponent rolls through, let go of the head at once and follow the roll with your hooks and body connection only. Be prepared to transition to back control or guillotine control if they expose their neck during the scramble. Prioritize maintaining leg control over finishing the crank.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -259,8 +259,8 @@
       },
       {
         "phase": "Phase 2: Progressive Pressure",
-        "focus": "Learning to apply finishing force gradually and read the opponent's tolerance threshold",
-        "description": "From established Twister Control with grip secured, practice applying slowly increasing pressure while partner communicates comfort level in real time. Learn to feel the difference between muscle resistance and structural failure approaching. Partner taps at 50% of their actual threshold to build the habit of controlled progressive application."
+        "focus": "Learning to move slowly and to stop at the first resistance of the neck",
+        "description": "From established Twister Control with grip secured, practice moving the head slowly until the neck first resists. Stop there, hold, and let go at the tap. Learn to feel that first resistance, and nothing beyond it. Partner taps as soon as the head begins to move, to build the habit on both sides."
       },
       {
         "phase": "Phase 3: Grip Transition Flow",
@@ -270,7 +270,7 @@
       {
         "phase": "Phase 4: Live Situational Sparring",
         "focus": "Applying the complete neck crank system under resistance from established Twister Control",
-        "description": "Begin rounds from established Twister Control with partner defending at increasing intensity. Attacker must choose the correct grip variation, maintain body control, and finish with progressive pressure. Partner provides full defensive resistance including scramble attempts. Reset after each submission or escape. Strict safety protocols enforced by instructor supervision."
+        "description": "Begin rounds from established Twister Control with partner defending at increasing intensity. Attacker must choose the correct grip variation, maintain body control, move slowly and stop at the first resistance of the neck. Partner provides full defensive resistance, and attacker lets go of the head whenever they scramble. Reset after each submission or escape. Strict safety protocols enforced by instructor supervision."
       }
     ],
     "flashcards": [
@@ -338,7 +338,7 @@
         "question": "At what point does the neck crank become functionally inescapable for the defender?",
         "answer": "The neck crank approaches the point of no return when the grip is fully locked with a deep figure-four or gable grip, the body rotation is maintained through secure leg control, and the attacker has begun applying progressive pressure. Once the grip is locked and chest pressure is maintained, the only safe option for the defender is to tap: an explosive scramble would twist their own neck. You stop at the first resistance, hold and wait for that tap.",
         "safety_critical": false,
-        "answer_line": "Grip locked, rotation maxed",
+        "answer_line": "Grip, legs and chest all locked",
         "distractors": {
           "plausible": [
             "First contact on the jaw",
@@ -576,14 +576,14 @@
   "defender": {
     "name": "from Twister Control Defender",
     "description": "Defending the Neck Crank from Twister Control is about denying the grip on your head. Fight their hands, press your chin to your chest and free the trapped leg.",
-    "overview": "Defending the neck crank from Twister Control requires understanding that you are already in a compromised position—your spine is rotated, one leg is trapped, and your core muscles cannot generate their normal defensive force output. The primary defensive strategy is prevention: stopping the attacker's grip on your head before it is established. Once the grip is locked and pressure begins, your defensive options narrow rapidly toward a binary choice between a difficult scramble attempt and a timely tap. There is no shame in tapping early to a neck crank; the cervical spine provides inadequate warning before serious injury, and the positional disadvantage of Twister Control means you are fighting against compounded mechanical forces. Your defensive training should emphasize early recognition, aggressive hand fighting to deny the grip, and the discipline to tap when escape is no longer viable rather than risking cervical injury.",
+    "overview": "Defending the neck crank from Twister Control requires understanding that you are already in a compromised position—your spine is rotated, one leg is trapped, and your core muscles cannot generate their normal defensive force output. The primary defensive strategy is prevention: stopping the attacker's grip on your head before it is established. Once the grip is locked and pressure begins, there is only one choice left: tap. There is no shame in tapping early to a neck crank; the cervical spine provides inadequate warning before serious injury, and the positional disadvantage of Twister Control means you are fighting against compounded mechanical forces. Your defensive training should emphasize early recognition, aggressive hand fighting to deny the grip, and the discipline to tap as soon as the grip on your head is locked.",
     "key_principles": [
       "Prevention is the primary defense—deny the head grip before it locks, because escape becomes exponentially harder after",
       "Protect your neck as the highest priority; positional recovery is secondary to cervical spine safety",
       "Address the leg control first when possible, as freeing the trapped leg reduces the overall rotational force on your spine",
       "Hand fight continuously to prevent the attacker from establishing a clean grip path to your head",
       "Tap early and without hesitation as soon as the grip is locked; do not wait for the pressure—the cervical spine fails without adequate warning",
-      "Stay composed despite the extreme discomfort of the twisted position; panic breathing accelerates fatigue and worsens your situation"
+      "Stay composed and keep breathing, but do not sit out discomfort in the spine: tap. Panic breathing only tires you"
     ],
     "recognition_cues": [
       "The attacker's free hand begins reaching toward your chin, jaw, or the back of your head instead of maintaining body control grips",
@@ -643,7 +643,7 @@
       {
         "error": "Panicking and burning energy with unfocused movement instead of systematic defense",
         "consequence": "Rapid fatigue from restricted breathing in the twisted position, making both defense and escape progressively less likely while the attacker calmly works toward the finish",
-        "correction": "Maintain controlled breathing and work through a systematic defensive sequence: hand fight the grip, work the trapped leg, assess scramble viability, and tap if escape is not achievable"
+        "correction": "Maintain controlled breathing and work through a systematic defensive sequence: hand fight the grip, work the trapped leg, and tap as soon as the grip on your head is locked"
       }
     ],
     "flashcards": [
@@ -769,7 +769,7 @@
       },
       {
         "question": "Why must you tap early to a neck crank rather than trying to ride it out?",
-        "answer": "The cervical spine gives minimal warning before catastrophic failure, so a late tap risks permanent injury; if escape is gone, tap early—verbally if your hands are trapped.",
+        "answer": "The cervical spine gives minimal warning before catastrophic failure, so a late tap risks permanent injury; tap as soon as the grip on your head is locked, by voice if your hands are trapped.",
         "safety_critical": true,
         "answer_line": "Little warning before damage",
         "distractors": {
@@ -802,7 +802,7 @@
       {
         "phase": "Phase 1: Recognition and Tap Timing",
         "focus": "Learning to identify neck crank setups early and developing proper tap timing habits",
-        "description": "Partner establishes Twister Control and slowly progresses through the neck crank setup. Practice identifying each recognition cue verbally as it occurs. Partner applies very light finishing pressure (30% maximum) to develop understanding of when to tap. Emphasis on tapping early and clearly. 10 repetitions per side with verbal debrief after each."
+        "description": "Partner establishes Twister Control and slowly progresses through the neck crank setup. Practice identifying each recognition cue verbally as it occurs. Partner stops as soon as the grip is locked and presses nothing. That is the moment to tap. Emphasis on tapping early and clearly. 10 repetitions per side with verbal debrief after each."
       },
       {
         "phase": "Phase 2: Hand Fighting and Grip Denial",
@@ -812,7 +812,7 @@
       {
         "phase": "Phase 3: Scramble and Escape Integration",
         "focus": "Combining grip denial with positional escape attempts under increasing resistance",
-        "description": "Partner works the complete neck crank attack sequence while you defend the grip and simultaneously work leg extraction and scramble escapes. Practice reading when the attacker's leg control loosens during grip attempts and exploiting that window. Full defensive rounds from Twister Control bottom with reset after each submission or escape. Instructor supervision required for safety."
+        "description": "Partner works the complete neck crank attack sequence while you defend the grip and simultaneously work leg extraction and scramble escapes. Practice reading when the attacker's leg control loosens during grip attempts and exploiting that window. Full defensive rounds from Twister Control bottom with reset after each tap or escape. Once the grip on your head is locked, no more scrambling: tap. Instructor supervision required for safety."
       }
     ],
     "clips": [

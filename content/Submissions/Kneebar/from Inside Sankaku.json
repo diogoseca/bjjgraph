@@ -47,7 +47,7 @@
         "recovery_time": "3-6 months, may require surgery"
       }
     ],
-    "application_speed": "SLOW and progressive - minimum 3-5 seconds from initial pressure to finish in training",
+    "application_speed": "SLOW and progressive - minimum 3-5 seconds from initial pressure until the leg is straight or gives no more",
     "tap_signals": [
       "Verbal tap or verbal signal",
       "Physical hand tap on opponent or mat",
@@ -146,7 +146,7 @@
     },
     {
       "variation_name": "Toe Hold to Kneebar Chain",
-      "description": "Begin with a toe hold attempt that forces the opponent to address rotational foot pressure. When they defend by pulling their foot back, redirect to the kneebar by switching from rotational grip to ankle control and hip extension against the newly exposed knee angle.",
+      "description": "Begin with a toe hold, turned slowly and never past the first resistance, that makes the opponent address the foot. When they defend by pulling their foot back, redirect to the kneebar by switching from rotational grip to ankle control and hip extension against the newly exposed knee angle.",
       "when_to_use": "When the opponent reacts predictably to toe hold threats, creating the kneebar opening through their defensive movement"
     }
   ],
@@ -159,7 +159,7 @@
       "Secure the opponent's ankle deeply under your armpit before initiating any hip extension pressure against the knee",
       "Align your hips just above the opponent's kneecap to create the optimal fulcrum for hyperextension force",
       "Squeeze knees together around the opponent's thigh above the knee to prevent bending and leg extraction",
-      "Apply progressive hip extension rather than explosive jerking to allow safe tapping in training",
+      "Apply progressive hip extension rather than explosive jerking to allow safe tapping, in competition too",
       "Use the kneebar threat to force heel exposure, creating a submission dilemma that increases overall finishing rate"
     ],
     "setup_requirements": [
@@ -198,11 +198,11 @@
         "step_number": 5,
         "action": "Begin controlled hip extension",
         "description": "Drive your hips forward progressively into the front of the leg, just above the kneecap, while pulling the trapped ankle toward your chest with your armpit grip. Apply pressure slowly and steadily, using hip extension as the primary finishing force rather than arm pulling which is weaker and less controlled.",
-        "timing": "3-5 seconds minimum progressive pressure in training"
+        "timing": "3-5 seconds minimum progressive pressure, in competition too"
       },
       {
         "step_number": 6,
-        "action": "Complete the finish with full extension",
+        "action": "Finish slowly and stop when the leg is straight",
         "description": "Extend the hips slowly until the leg is straight or gives no more before that, then hold with a tight thigh squeeze and deep ankle control and wait for the tap. Keep the foot positioned so toes point toward the ceiling to maximize pressure on the PCL and MCL. Release all hip pressure immediately upon receiving any tap signal and allow controlled extraction.",
         "timing": "Immediate release upon tap"
       }
@@ -217,7 +217,7 @@
       {
         "counter": "Belly-down rotation - opponent turns face-down to align their knee with the pressure direction, reducing the hyperextension angle",
         "effectiveness": "Medium",
-        "your_response": "Follow their rotation by adjusting your hip angle to stay just above the kneecap. A full belly-down turn often strengthens your kneebar because their body weight now works against their own knee. Maintain ankle control and adjust extension direction to match the new knee orientation.",
+        "your_response": "Follow their rotation by adjusting your hip angle to stay just above the kneecap. Do not push your hips while they turn: in a belly-down turn their own body weight already works against their knee. Maintain ankle control, and go on slowly only once they lie still.",
         "targets_outcome": "Inside Sankaku/Top"
       },
       {
@@ -251,7 +251,7 @@
       {
         "error": "Jerking or spiking the kneebar submission in training rather than applying progressive pressure",
         "consequence": "Serious knee injury to training partner including PCL tears, MCL damage, and potential meniscus injury that may require surgery and months of rehabilitation",
-        "correction": "Always apply smooth progressive pressure over 3-5 seconds minimum in training. Treat every kneebar attempt as potentially career-ending if applied with sudden force."
+        "correction": "Always apply smooth progressive pressure over 3-5 seconds minimum, in competition too, and hold when the leg is straight. Treat every kneebar attempt as potentially career-ending if applied with sudden force."
       },
       {
         "error": "Rushing to the kneebar without verifying all three control points are established",
@@ -278,7 +278,7 @@
       {
         "phase": "Phase 4: Live Positional Sparring",
         "focus": "Full application under progressive resistance",
-        "description": "Begin from established Inside Sankaku position with progressive resistance building to full intensity. Top player works heel hook to kneebar transitions and finishes while bottom player defends freely. Reset when position is lost or submission is achieved. Build live timing and pressure application."
+        "description": "Begin from established Inside Sankaku position with progressive resistance building to full intensity. Top player works heel hook to kneebar transitions and finishes while bottom player defends freely. Reset when position is lost or submission is achieved. Build live timing and pressure application. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -344,7 +344,7 @@
       },
       {
         "question": "Your opponent turns belly-down during your kneebar from Inside Sankaku: how do you keep the finish?",
-        "answer": "Follow their rotation by adjusting your hip angle to stay just above the kneecap. As they turn, the knee orientation changes but the hyperextension principle remains identical. A full belly-down commitment often strengthens your kneebar because their body weight now works against their own knee joint. Maintain ankle control throughout and continue the extension with hips adjusted to match the new angle created by their rotation.",
+        "answer": "Follow their rotation by adjusting your hip angle to stay just above the kneecap. As they turn, the knee orientation changes but the hyperextension principle remains identical. Do not push your hips while they turn: in a belly-down turn their own body weight already works against their knee joint. Maintain ankle control throughout, and go on slowly only once they lie still, with hips adjusted to the new angle.",
         "safety_critical": false,
         "answer_line": "Follow, hips stay above kneecap",
         "distractors": {
@@ -374,7 +374,7 @@
       },
       {
         "question": "What is the proper application speed for the kneebar from Inside Sankaku in training?",
-        "answer": "Apply minimum 3-5 seconds of progressive pressure from initial hip contact to full extension in training. Never spike or jerk the kneebar at any speed. The knee gives little feedback under this load: your partner may not feel the submission until structural damage has already begun. Always communicate with your partner about their comfort level and release immediately upon any tap signal including verbal taps, physical taps, or distress vocalizations.",
+        "answer": "Apply minimum 3-5 seconds of progressive pressure from initial hip contact until the leg is straight, in competition too, and hold there for the tap. Never spike or jerk the kneebar at any speed. The knee gives little feedback under this load: your partner may not feel the submission until structural damage has already begun. Always communicate with your partner about their comfort level and release immediately upon any tap signal including verbal taps, physical taps, or distress vocalizations.",
         "safety_critical": true,
         "answer_line": "3-5 sec progressive, never spike",
         "distractors": {
@@ -592,12 +592,12 @@
       {
         "phase": "Phase 3: Progressive Resistance Defense",
         "focus": "Applying correct defenses against increasing pressure",
-        "description": "Partner increases resistance from light to moderate while you practice selecting and executing the appropriate defense based on timing and position. Learn to assess which defense is available at each phase of the kneebar development and when to tap instead of escape."
+        "description": "Partner increases resistance from light to moderate while you practice selecting and executing the appropriate defense based on timing and position. Partner stops at each phase without pressing. Learn which defense is available there: once the ankle is trapped and you cannot bend the knee again at once, tap."
       },
       {
         "phase": "Phase 4: Live Positional Defense",
         "focus": "Full defensive application under realistic conditions",
-        "description": "Start in Inside Sankaku bottom with partner free to attack heel hooks and kneebars at full intensity. Practice recognizing which attack is developing, selecting the correct defensive response, and executing under pressure. Includes tap awareness training and energy management."
+        "description": "Start in Inside Sankaku bottom with partner free to attack heel hooks and kneebars at full intensity. Practice recognizing which attack is developing, selecting the correct defensive response, and executing under pressure. Includes tap awareness training and energy management. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses."
       }
     ],
     "clips": [

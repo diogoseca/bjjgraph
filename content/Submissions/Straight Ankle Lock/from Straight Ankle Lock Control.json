@@ -46,7 +46,7 @@
         "recovery_time": "6-12 weeks"
       }
     ],
-    "application_speed": "SLOW and progressive - 3-5 seconds minimum in training, allowing partner to recognize depth and tap safely",
+    "application_speed": "SLOW and progressive - 3-5 seconds minimum, allowing partner to recognize depth and tap safely",
     "tap_signals": [
       "Verbal tap - clearly audible 'tap' or 'stop'",
       "Physical hand tap on opponent or mat - minimum 2 taps",
@@ -142,22 +142,22 @@
     },
     {
       "variation_name": "Belly-Down Ankle Lock Finish",
-      "description": "After establishing the standard grip, roll to your stomach while maintaining the ankle grip and leg control. The prone position allows gravity-assisted pressure and prevents the defender from sitting up to fight grips. Finish by extending the hips into the mat while pulling the heel toward your chest.",
+      "description": "After establishing the standard grip, roll to your stomach while maintaining the ankle grip and leg control. Take the pressure off while you roll, because the foot turns with you. The prone position keeps the defender from sitting up to fight grips and adds your weight, so press even more slowly. Finish by extending the hips into the mat while keeping the heel at your chest, and stop at the first firm resistance.",
       "when_to_use": "When the defender is actively grip fighting and sitting up, making the standard supine finish difficult to complete"
     },
     {
       "variation_name": "Shoulder Clamp Variation",
-      "description": "Instead of the figure-four grip, clamp the foot between your shoulder and ear while wrapping both arms around the lower leg. This traps the foot higher on your body and creates a different angle of pressure that attacks the ankle ligaments through lateral rotation rather than pure hyperextension.",
+      "description": "Instead of the figure-four grip, clamp the foot between your shoulder and ear while wrapping both arms around the lower leg. This traps the foot higher on your body and gives you a second place to clamp it. Pull straight and do not let the foot turn: a turn added to this lock can break the lower leg.",
       "when_to_use": "When the defender has partially freed their heel from the standard armpit pocket and you need to re-establish control at a higher contact point"
     }
   ],
   "attacker": {
     "name": "from Straight Ankle Lock Control Attacker",
     "description": "The Straight Ankle Lock from Straight Ankle Lock Control wraps their leg with yours. Set your hips square, hug the foot with tight elbows and arch back.",
-    "overview": "Finishing the straight ankle lock from established control requires mastering the coordination between grip placement, hip extension, and back arch that generates breaking pressure on the Achilles tendon and ankle joint. From ankle lock control, the attacker must balance immediate finishing pressure with awareness of the defender's escape attempts, using the submission threat to maintain offensive initiative while remaining ready to transition when the finish is unavailable. The key distinction between novice ankle lock attempts and expert-level finishing is the integration of leg control throughout the entire sequence—your legs actively prevent the hip rotation that would relieve pressure rather than passively holding position. Every element of the finish works as an interconnected system where grip security, leg wrapping, hip alignment, and breaking mechanics must function together to produce the tap.",
+    "overview": "Finishing the straight ankle lock from established control requires mastering the coordination between grip placement, hip extension, and back arch that generates pressure on the Achilles tendon and ankle joint. From ankle lock control, the attacker must balance immediate finishing pressure with awareness of the defender's escape attempts, using the submission threat to maintain offensive initiative while remaining ready to transition when the finish is unavailable. The key distinction between novice ankle lock attempts and expert-level finishing is the integration of leg control throughout the entire sequence—your legs actively prevent the hip rotation that would relieve pressure rather than passively holding position. Every element of the finish works as an interconnected system where grip security, leg wrapping, hip alignment, and breaking mechanics must function together to produce the tap.",
     "key_principles": [
       "Secure perpendicular hip alignment before initiating any finishing pressure to maximize mechanical advantage against the ankle joint",
-      "Generate breaking force through posterior chain activation—hip extension and back arch working together—rather than arm strength alone",
+      "Generate the pressure through posterior chain activation—hip extension and back arch working together—rather than arm strength alone",
       "Seat the blade of your wrist bone directly against the Achilles tendon to create the sharpest and most effective fulcrum point",
       "Maintain active leg control throughout the finish to prevent the hip rotation that relieves submission pressure on the ankle",
       "Trap the opponent's foot deep in the armpit pocket before bridging to eliminate the space needed for boot defense",
@@ -258,7 +258,7 @@
       },
       {
         "error": "Positioning the grip too high on the shin or calf instead of directly against the Achilles tendon",
-        "consequence": "Breaking pressure distributes across the larger calf muscle rather than concentrating on the vulnerable Achilles tendon, making the submission feel like uncomfortable pressure rather than a mechanical break",
+        "consequence": "The pressure spreads across the larger calf muscle rather than concentrating on the vulnerable Achilles tendon, making the submission feel like uncomfortable pressure rather than a lock",
         "correction": "Slide the forearm down until the wrist bone contacts the narrow gap between the calf muscle belly and the heel bone. This is the anatomically correct position where minimal force produces maximum submission pressure."
       },
       {
@@ -291,7 +291,7 @@
       {
         "phase": "Live Application Phase",
         "focus": "Finishing under realistic resistance with time pressure awareness",
-        "description": "Positional sparring starting from straight ankle lock control with full resistance. Practice committing to the finish when available and transitioning when the window closes. Track finishing percentage and average time to finish or transition to develop internal clock awareness."
+        "description": "Positional sparring starting from straight ankle lock control with full resistance. Practice committing to the finish when available and transitioning when the window closes. Track finishing percentage and average time to finish or transition to develop internal clock awareness. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -418,7 +418,7 @@
       },
       {
         "question": "What is the minimum time to apply finishing pressure on an Achilles lock in training?",
-        "answer": "The absolute minimum is 3-5 seconds of progressive pressure from initial tension to firm resistance, where you hold. This gives your training partner adequate time to recognize the submission and tap safely before any damage occurs to the Achilles tendon or ankle ligaments. In training, you should prioritize safety over speed and apply pressure even more slowly when working with newer partners.",
+        "answer": "The absolute minimum is 3-5 seconds of progressive pressure from initial tension to firm resistance, where you hold. This gives your training partner adequate time to recognize the submission and tap safely before any damage occurs to the Achilles tendon or ankle ligaments. Safety comes before speed, and with newer partners apply pressure even more slowly.",
         "safety_critical": true,
         "answer_line": "3-5 seconds of progressive pressure",
         "distractors": {
@@ -493,7 +493,7 @@
       },
       {
         "question": "What should you do immediately after your training partner taps to an Achilles Lock?",
-        "answer": "Immediately release hip extension and return your hips to the mat to remove all breaking pressure. Maintain leg control but eliminate pressure from the ankle. Then slowly open your guard and release the leg in a controlled manner - never drop it suddenly. Verbally check with your partner before resuming training to ensure they're okay. This controlled release protocol prevents additional injury and maintains a safe training environment.",
+        "answer": "Immediately release hip extension and return your hips to the mat to remove all pressure. Maintain leg control but eliminate pressure from the ankle. Then slowly open your guard and release the leg in a controlled manner - never drop it suddenly. Verbally check with your partner before resuming training to ensure they're okay. This controlled release protocol prevents additional injury and maintains a safe training environment.",
         "safety_critical": true,
         "answer_line": "Kill pressure, then release slow",
         "distractors": {
@@ -538,7 +538,7 @@
       },
       {
         "question": "When has the opponent passed the point of no escape in the Achilles lock finish?",
-        "answer": "The point of no escape occurs when three conditions are met simultaneously: (1) Your hips are fully extended with your body creating the bow-and-arrow shape, (2) The heel is trapped deep in your armpit with the fulcrum positioned correctly on the Achilles tendon, and (3) Your knees are squeezed tightly together preventing leg extraction. Once all three conditions exist and you begin applying progressive pressure, the opponent's only option is to tap. Attempting escape at this stage risks serious injury.",
+        "answer": "The point of no escape occurs when three conditions are met simultaneously: (1) Your hips are fully extended with your body creating the bow-and-arrow shape, (2) The heel is trapped deep in your armpit with the fulcrum positioned correctly on the Achilles tendon, and (3) Your knees are squeezed tightly together preventing leg extraction. Once all three conditions exist, press slowly and hold at the first firm resistance: the opponent's only option is to tap. Attempting escape at this stage risks serious injury.",
         "safety_critical": true,
         "answer_line": "All three locks set, then press",
         "distractors": {
@@ -847,7 +847,7 @@
       {
         "phase": "Integrated Defense Phase",
         "focus": "Combining defensive tools into complete escape sequences under full resistance",
-        "description": "Positional sparring starting from established straight ankle lock control with full resistance. Practice chaining boot defense into grip fighting into hip rotation escape as a continuous sequence. Track escape success rate and average time to escape to measure improvement and identify which defensive stage needs the most development."
+        "description": "Positional sparring starting from established straight ankle lock control with full resistance. Practice chaining boot defense into grip fighting into hip rotation escape as a continuous sequence. Track escape success rate and average time to escape to measure improvement and identify which defensive stage needs the most development. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses."
       }
     ],
     "clips": [

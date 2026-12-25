@@ -52,7 +52,7 @@
         "recovery_time": "3-6 weeks with potential for chronic instability"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure in training",
+    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure",
     "tap_signals": [
       "Verbal tap (preferred for leg locks)",
       "Multiple rapid hand taps on opponent or mat",
@@ -236,8 +236,8 @@
       {
         "step_number": 6,
         "action": "Apply progressive hip extension to finish the kneebar",
-        "description": "Slowly and progressively extend your hips upward by engaging your glutes and driving your hips toward the ceiling while pulling their heel down toward your chest. The fulcrum point just above your hip bones presses against the space directly above their kneecap, creating controlled hyperextension of the knee joint. Do NOT arch your back - the motion is a controlled hip thrust with engaged core. In training, apply pressure over minimum 5-7 seconds, with no sudden spike, until the leg is straight (if it already is, do not push at all) or gives no more before that. Then keep your hips still, wait for the tap, and let go immediately when it comes.",
-        "timing": "5-7 seconds minimum in training - progressive and controlled"
+        "description": "Slowly and progressively extend your hips upward by engaging your glutes and driving your hips toward the ceiling while pulling their heel down toward your chest. The fulcrum point just above your hip bones presses against the space directly above their kneecap, creating controlled hyperextension of the knee joint. Do NOT arch your back - the motion is a controlled hip thrust with engaged core. Apply pressure over minimum 5-7 seconds, with no sudden spike, until the leg is straight (if it already is, do not push at all) or gives no more before that. Then keep your hips still, wait for the tap, and let go immediately when it comes.",
+        "timing": "5-7 seconds minimum - progressive and controlled"
       },
       {
         "step_number": 7,
@@ -268,7 +268,7 @@
       {
         "counter": "Rolling toward the kneebar direction to relieve hyperextension pressure",
         "effectiveness": "Medium",
-        "your_response": "Maintain heel control and follow their roll, adjusting your figure-four leg triangle and hip position as they rotate. Rolling toward the kneebar often ends in an even stronger finishing position for you because your hips settle deeper above their kneecap. Be prepared to re-establish your frame leg on the opposite side after the roll completes.",
+        "your_response": "Take your hips off the knee and go with their roll, keeping heel control and the figure-four closed. Press nothing while they turn: the roll loads the knee by itself, and your hips settle deeper above their kneecap. Go on slowly only once they lie still. Be prepared to re-establish your frame leg on the opposite side after the roll completes.",
         "targets_outcome": "Leg Entanglement/Top"
       },
       {
@@ -297,7 +297,7 @@
       {
         "error": "Jerking or spiking the kneebar with sudden explosive pressure",
         "consequence": "IMMEDIATE SEVERE KNEE INJURY to training partner including PCL tear, MCL rupture, or meniscus damage requiring surgery and 6-12 months recovery",
-        "correction": "ALWAYS apply progressive pressure over minimum 5-7 seconds in training. The submission must feel like slowly increasing tension, never a sudden spike. Your partner needs time to recognize the danger and tap before injury threshold is reached."
+        "correction": "ALWAYS apply progressive pressure over minimum 5-7 seconds. The submission must feel like slowly increasing tension, never a sudden spike. Your partner needs time to recognize the danger and tap before injury threshold is reached."
       },
       {
         "error": "Releasing entanglement hooks before establishing kneebar-specific figure-four leg control",
@@ -329,7 +329,7 @@
       {
         "phase": "Phase 3: Finishing Mechanics and Submission Chains",
         "focus": "Progressive pressure application with transitions to alternative attacks on defense",
-        "description": "Begin applying slow finishing pressure with verbal communication. Partner signals pressure levels on a 1-10 scale and taps at their comfort threshold. Drill transitioning between kneebar, heel hook, toe hold, and ankle lock when partner successfully defends each attack. Introduce common counters at 50% resistance and practice flowing between submissions within the entanglement. Emphasize safety protocols throughout every repetition."
+        "description": "Begin applying slow finishing pressure with verbal communication. Partner taps as soon as the leg is straight, before anything is felt in the knee. Drill transitioning between kneebar, heel hook, toe hold, and ankle lock when partner successfully defends each attack. Introduce common counters at 50% resistance and practice flowing between submissions within the entanglement. Emphasize safety protocols throughout every repetition."
       },
       {
         "phase": "Phase 4: Live Positional Sparring from Entanglement",
@@ -430,7 +430,7 @@
       },
       {
         "question": "At what point during the kneebar from leg entanglement is there no escape for your opponent?",
-        "answer": "No escape exists once perpendicular hips, a locked figure-four triangle, and a tight heel-to-chest prayer grip are all secured together. The three simultaneous conditions are: perpendicular hip positioning with your fulcrum directly above their kneecap, a locked figure-four leg triangle preventing thigh extraction, and a tight heel-to-chest prayer grip eliminating all space. Once these three elements are secured and hip extension begins, the mechanical advantage is overwhelming and escape becomes nearly impossible without significant injury risk. Prior to achieving all three conditions, various escapes remain available, including bending the knee, grip fighting on the heel, sitting up to close distance, or using the free leg to establish defensive hooks. From leg entanglement, this point can be reached faster than from other entries because the initial leg isolation is already established.",
+        "answer": "No escape exists once perpendicular hips, a locked figure-four triangle, and a tight heel-to-chest prayer grip are all secured together. The three simultaneous conditions are: perpendicular hip positioning with your fulcrum directly above their kneecap, a locked figure-four leg triangle preventing thigh extraction, and a tight heel-to-chest prayer grip eliminating all space. Once these three elements are secured and hip extension begins, there is no way out any more, so extend slowly and hold as soon as the leg is straight or gives no more. Prior to achieving all three conditions, various escapes remain available, including bending the knee, grip fighting on the heel, sitting up to close distance, or using the free leg to establish defensive hooks. From leg entanglement, this point can be reached faster than from other entries because the initial leg isolation is already established.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -702,17 +702,17 @@
       {
         "phase": "Phase 2: Grip Defense and Escape Execution",
         "focus": "Maintaining defensive grips and working complete escape sequences",
-        "description": "Partner achieves kneebar positioning at 50% speed and you practice the complete defensive sequence: two-handed grip on shin, sitting up toward attacker, grip fighting to strip heel control, and free leg step-over hook. Partner gradually increases resistance from 40% to 70% over multiple sessions. Include specific drills for breaking two-on-one grip attacks against your defensive grip."
+        "description": "Partner achieves kneebar positioning at 50% speed and you practice the complete defensive sequence: two-handed grip on shin, sitting up toward attacker, grip fighting to strip heel control, and free leg step-over hook. Partner gradually increases resistance from 40% to 70% over multiple sessions. Include two-on-one grip attacks against your defensive grip, with the hands only: partner keeps the hips still, so that nothing presses when the grip opens."
       },
       {
         "phase": "Phase 3: Tap Discipline and Safety Awareness",
         "focus": "Recognizing the point of no return and developing clean tap habits",
-        "description": "Partner achieves full kneebar control including figure-four and heel grip, then applies VERY slow progressive finishing pressure. Practice identifying the moment when escape is no longer viable and tapping cleanly and early. Develop the discipline to tap before pain rather than fighting through dangerous positions. Discuss safety protocols after each repetition. This phase builds the critical safety awareness that prevents training injuries from late escape attempts."
+        "description": "Partner achieves full kneebar control including figure-four and heel grip, with your knee still bent, then straightens the leg VERY slowly. Tap as soon as you cannot bend the knee again at once. Develop the discipline to tap before pain rather than fighting through dangerous positions. Discuss safety protocols after each repetition. This phase builds the critical safety awareness that prevents training injuries from late escape attempts."
       },
       {
         "phase": "Phase 4: Live Defensive Integration",
         "focus": "Defending kneebar within live leg entanglement exchanges",
-        "description": "Positional sparring rounds starting in leg entanglement where partner attacks with full leg lock chains including heel hooks, ankle locks, and kneebars. Integrate recognition, early defense, grip fighting, and escape sequences into live rolling at progressive intensity. Track which defensive responses work at each stage of the kneebar transition and develop your personal defensive hierarchy based on your body type, flexibility, and grip strength."
+        "description": "Positional sparring rounds starting in leg entanglement where partner attacks with full leg lock chains including heel hooks, ankle locks, and kneebars. Integrate recognition, early defense, grip fighting, and escape sequences into live rolling at progressive intensity. Track which defensive responses work at each stage of the kneebar transition and develop your personal defensive hierarchy based on your body type, flexibility, and grip strength. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses."
       }
     ],
     "clips": [

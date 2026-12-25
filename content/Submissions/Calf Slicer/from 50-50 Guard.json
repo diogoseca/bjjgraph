@@ -46,7 +46,7 @@
         "recovery_time": "2-4 weeks, rare cases require emergency surgery"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum in training, never spike or jerk",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum, never spike or jerk",
     "tap_signals": [
       "Verbal tap (encouraged due to leg entanglement limiting hand access)",
       "Physical hand tap on partner or mat",
@@ -230,7 +230,7 @@
       {
         "counter": "Counter-attacking your exposed legs with a toe hold or ankle lock during your setup",
         "effectiveness": "Low",
-        "your_response": "Maintain inside position control throughout the calf slicer setup. If the opponent reaches for your foot, accelerate your figure-four consolidation since their grip change means they are no longer defending the compression.",
+        "your_response": "Maintain inside position control throughout the calf slicer setup. If the opponent reaches for your foot, free the foot first, and go on with the figure-four only when nobody holds it.",
         "targets_outcome": "50-50 Guard/Top"
       }
     ],
@@ -253,7 +253,7 @@
       {
         "error": "Jerking or spiking the hip extension to force a quick finish",
         "consequence": "Rapid application can cause catastrophic calf tears or Achilles ruptures before the opponent can tap, resulting in serious injury to your training partner",
-        "correction": "Apply hip extension over a minimum of five to seven seconds in training. Build pressure steadily and give your partner clear opportunity to tap before maximum force is reached"
+        "correction": "Apply hip extension over a minimum of five to seven seconds, in competition too. Build pressure steadily, stop when the calf is fully compressed, hold there and wait for the tap"
       },
       {
         "error": "Failing to secure the figure-four or triangle lock before applying hip extension",
@@ -346,7 +346,7 @@
       },
       {
         "question": "What is the minimum application speed for the hip extension finish in training, and why?",
-        "answer": "Hip extension must be applied over a minimum of five to seven seconds in training and should never be jerked or spiked. This slow application is critical because the calf slicer can cause muscle tears and Achilles tendon ruptures faster than the opponent can process the pain signal and execute a tap. The gradual pressure buildup gives the defender adequate time to recognize the danger and tap before structural damage occurs. In competition too the squeeze stays this slow.",
+        "answer": "Hip extension must be applied over a minimum of five to seven seconds and should never be jerked or spiked. This slow application is critical because the calf slicer can cause muscle tears and Achilles tendon ruptures faster than the opponent can process the pain signal and execute a tap. The gradual pressure buildup gives the defender adequate time to recognize the danger and tap before structural damage occurs. In competition too the squeeze stays this slow.",
         "safety_critical": true,
         "answer_line": "5 to 7 seconds, never spike",
         "distractors": {
@@ -407,7 +407,7 @@
       },
       {
         "question": "What sensations or reactions tell you the calf slicer compression is reaching its breaking point?",
-        "answer": "The clearest indicators are the opponent's calf muscle going taut and balling up against your shin as the slack disappears, the knee joint reaching the end of its range with no further give, and a sharp escalation in their defensive urgency such as frantic grip fighting or attempts to verbalize. Once you feel the muscle become rigid with no remaining give and the opponent stops generating counter-pressure, the structure is at its mechanical limit and you must pause to give them the moment to tap rather than adding more force.",
+        "answer": "The clearest indicators are the opponent's calf muscle going taut and balling up against your shin as the slack disappears, the knee joint reaching the end of its range with no further give, and a sharp escalation in their defensive urgency such as frantic grip fighting or attempts to verbalize. Once you feel the muscle become rigid with no remaining give and the opponent stops generating counter-pressure, the structure is at its mechanical limit and you stop, hold there and wait for the tap; you add no more force.",
         "safety_critical": true,
         "answer_line": "Calf balls up, no more give",
         "distractors": {
@@ -465,7 +465,7 @@
       "Straighten the trapped leg immediately to remove the bent-knee angle required for effective compression",
       "Fight the figure-four lock before it consolidates, as escaping after the lock is set requires far more energy and carries higher injury risk",
       "Maintain grip fighting on your own foot to prevent the attacker from securing the ankle control needed to finish",
-      "Tap early when the compression is locked in and escape attempts have failed, as calf and Achilles injuries have rapid onset and long recovery times"
+      "Tap as soon as the lock is closed and you cannot loosen it at once, as calf and Achilles injuries have rapid onset and long recovery times"
     ],
     "recognition_cues": [
       "Attacker abandons heel hook grip and repositions their hands toward your foot or ankle rather than your heel",
@@ -490,7 +490,7 @@
       },
       {
         "action": "Extract legs from the entanglement entirely by pushing off the attacker's hips and pulling your leg free",
-        "when_to_use": "When the calf slicer setup is too advanced for in-position defense and you need to disengage completely from the leg entanglement",
+        "when_to_use": "Before the figure-four is closed, when straightening the leg alone does not work. Once it is closed and your foot is held, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Full escape from the leg entanglement, allowing you to re-establish a guard position from a safer configuration",
         "risk": "Extraction requires significant energy and may fail if the figure-four is already consolidated, wasting effort and delaying the tap"
@@ -520,12 +520,12 @@
       {
         "error": "Attempting to escape by pulling the leg straight back without addressing the figure-four lock first",
         "consequence": "Pulling against a consolidated figure-four lock is ineffective and wastes critical energy that could be used for viable escape techniques",
-        "correction": "If the figure-four is already set, attack the lock itself by pushing the attacker's hooking foot off their own knee to disassemble the structure before attempting leg extraction"
+        "correction": "If the figure-four is already set, attack the lock itself by pushing the attacker's hooking foot off their own knee to open the lock before attempting leg extraction. Try it once, at once; if the lock stays closed, tap"
       },
       {
         "error": "Waiting too long to tap when the compression is fully locked and escape attempts have failed",
         "consequence": "Calf muscle tears and Achilles tendon damage can occur rapidly once full compression is applied, potentially requiring months of recovery or surgery",
-        "correction": "If the figure-four is consolidated, hip extension is generating increasing pressure, and your escape attempts are not creating progress, tap immediately. The risk-reward calculation overwhelmingly favors early tapping in training"
+        "correction": "If the figure-four is closed and you cannot loosen it at once, tap immediately, before the pressure builds, in competition too"
       },
       {
         "error": "Ignoring the calf slicer threat while exclusively defending the heel hook",
@@ -551,7 +551,7 @@
       },
       {
         "question": "What is the safest way to tap to the calf slicer from 50-50 Guard?",
-        "answer": "Verbal tap is the safest and most reliable signal because the leg entanglement often restricts hand access to the opponent's body or the mat. Clearly say tap or verbalize distress loudly enough for your partner to hear. If you can reach with a hand, tap rapidly and repeatedly on your partner or the mat. Tap early when you feel increasing compression and your escape attempts are not creating progress, because calf and Achilles injuries have rapid onset once the lock is fully engaged.",
+        "answer": "Verbal tap is the safest and most reliable signal because the leg entanglement often restricts hand access to the opponent's body or the mat. Clearly say tap or verbalize distress loudly enough for your partner to hear. If you can reach with a hand, tap rapidly and repeatedly on your partner or the mat. Tap as soon as the lock is closed and you cannot loosen it at once, because calf and Achilles injuries have rapid onset once the lock is fully engaged.",
         "safety_critical": true,
         "answer_line": "Verbal tap, loud and clear",
         "distractors": {
@@ -619,12 +619,12 @@
       {
         "phase": "Phase 2: Escape Mechanics",
         "focus": "Leg straightening, grip fighting, and leg extraction techniques",
-        "description": "Partner holds static calf slicer positions at progressive stages of completion. Practice straightening the leg against the early setup, stripping grips during mid-stage consolidation, and rolling escapes against the late-stage lock. Partner provides 30-50% resistance to allow technique development."
+        "description": "Partner holds static calf slicer positions at progressive stages of completion. Practice straightening the leg against the early setup, stripping grips during mid-stage consolidation, and tapping at once against the late-stage lock: do not roll out of it. Partner holds each stage without pressing."
       },
       {
         "phase": "Phase 3: Live Defensive Sparring",
         "focus": "Full resistance defense against calf slicer and heel hook chains",
-        "description": "Start in 50-50 bottom with partner attacking freely using heel hook to calf slicer chains. Defend with all available techniques under full resistance. Emphasize tapping early when escapes fail rather than absorbing damage. Reset after tap, successful escape, or 60-second time limit."
+        "description": "Start in 50-50 bottom with partner attacking freely using heel hook to calf slicer chains. Defend with all available techniques under full resistance. Tap as soon as the lock is closed and you cannot loosen it at once. Reset after tap, successful escape, or 60-second time limit."
       }
     ],
     "clips": [

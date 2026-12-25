@@ -47,7 +47,7 @@
         "recovery_time": "3-6 months, may require surgery"
       }
     ],
-    "application_speed": "SLOW and progressive - minimum 3-5 seconds from initial pressure to finish in training",
+    "application_speed": "SLOW and progressive - minimum 3-5 seconds from initial pressure until the leg is straight or gives no more",
     "tap_signals": [
       "Verbal tap or verbal signal",
       "Physical hand tap on opponent or mat",
@@ -145,7 +145,7 @@
     },
     {
       "variation_name": "Rolling Kneebar from Honey Hole",
-      "description": "Used when the opponent begins rotating away from you to escape. You follow their rotation by rolling over their trapped leg, ending belly-down with superior kneebar control and finishing leverage.",
+      "description": "Used when the opponent begins rotating away from you to escape. You follow their rotation by rolling over their trapped leg, ending belly-down with superior kneebar control. Keep your hips off the knee during the roll, and press slowly only once they lie still.",
       "when_to_use": "When opponent commits to rotation escape and you cannot maintain standard Honey Hole alignment"
     }
   ],
@@ -159,7 +159,7 @@
       "Trap the leg tight against your chest and hip before initiating extension pressure",
       "Maintain the inside leg triangle throughout the transition to prevent escape during the switch",
       "Control the ankle and foot to prevent the opponent from rotating their knee out of alignment",
-      "Apply pressure gradually in training - the knee joint can be damaged before pain signals register"
+      "Apply pressure gradually, in competition too, and hold when the leg is straight - the knee joint can be damaged before pain signals register"
     ],
     "setup_requirements": [
       "Established Honey Hole or Inside Sankaku position with inside leg triangle properly secured around opponent's thigh",
@@ -202,12 +202,12 @@
       {
         "step_number": 6,
         "action": "Initiate progressive hip extension",
-        "description": "Drive your hips forward slowly and progressively, with the fulcrum of your hip pressing just above the opponent's kneecap. The extension force should come from your glutes and hip flexors, not from pulling with your arms. Your arms maintain the leg position while your hips generate the breaking pressure. In training, apply over 3-5 seconds minimum.",
-        "timing": "3-5 seconds minimum in training, progressive pressure"
+        "description": "Drive your hips forward slowly and progressively, with the fulcrum of your hip pressing just above the opponent's kneecap. The extension force should come from your glutes and hip flexors, not from pulling with your arms. Your arms maintain the leg position while your hips generate the pressure. Apply over 3-5 seconds minimum, in competition too.",
+        "timing": "3-5 seconds minimum, in competition too, progressive pressure"
       },
       {
         "step_number": 7,
-        "action": "Complete the finish with controlled full extension",
+        "action": "Finish slowly and stop when the leg is straight",
         "description": "Continue hip extension while maintaining the tight arm clamp and ankle control. When the leg is straight or gives no more before that, hold there and wait for the tap: further pressure threatens the PCL and the joint capsule. Be prepared to release instantly upon tap signal - do not apply additional pressure once the tap is received.",
         "timing": "Immediate release upon tap"
       }
@@ -216,13 +216,13 @@
       {
         "counter": "Bend the knee and curl the leg to prevent extension",
         "effectiveness": "High",
-        "your_response": "Maintain arm clamp pressure and wait for their hamstring to fatigue, or walk your grip toward their ankle for a longer lever, with your hips still just above the kneecap. If they maintain the bend, consider transitioning back to heel hook as their heel may become exposed during the curl.",
+        "your_response": "Maintain the arm clamp with your hips still until their hamstring tires, or walk your grip toward their ankle for a longer lever, with your hips still just above the kneecap. If they maintain the bend, consider transitioning back to heel hook as their heel may become exposed during the curl.",
         "targets_outcome": "Honey Hole/Top"
       },
       {
         "counter": "Explosive hip rotation to break alignment and scramble free",
         "effectiveness": "Medium",
-        "your_response": "Follow their rotation with your hips while tightening the inside leg triangle. If they rotate toward you, transition to belly-down kneebar. If they rotate away, your triangle should prevent completion of the rotation. Use your free leg to post and maintain base.",
+        "your_response": "Follow their rotation with your hips while tightening the inside leg triangle. If they rotate toward you, take your hips off the knee and go with them to a belly-down kneebar; press again only once they lie still. If they rotate away, your triangle should prevent completion of the rotation. Use your free leg to post and maintain base.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -234,7 +234,7 @@
       {
         "counter": "Grip fight to break the arm clamp around the thigh",
         "effectiveness": "Low",
-        "your_response": "Maintain gable grip integrity by squeezing elbows together and pulling the leg tighter against your chest. Their grip fighting from this angle is mechanically weak because they must reach around their own leg. Continue progressive hip extension during their grip fighting attempts.",
+        "your_response": "Maintain gable grip integrity by squeezing elbows together and pulling the leg tighter against your chest. Their grip fighting from this angle is mechanically weak because they must reach around their own leg. Hold your hips still while they fight the grip, and go on slowly afterwards.",
         "targets_outcome": "Honey Hole/Top"
       }
     ],
@@ -262,7 +262,7 @@
       {
         "error": "Jerking or spiking the hip extension instead of applying progressive pressure",
         "consequence": "Causes injury to training partners by applying force faster than they can tap, as knee ligaments can tear before the partner perceives pain, especially the PCL",
-        "correction": "Always apply hip extension slowly and progressively in training, taking 3-5 seconds minimum from initial pressure to full extension. In competition too: slowly, hold when the leg is straight, never spike."
+        "correction": "Always apply hip extension slowly and progressively, taking 3-5 seconds minimum until the leg is straight or gives no more. In competition too: slowly, hold when the leg is straight, never spike."
       },
       {
         "error": "Chasing the kneebar after losing the triangle entanglement",
@@ -284,17 +284,17 @@
       {
         "phase": "Phase 3: Progressive Resistance",
         "focus": "Finishing against active defense",
-        "description": "Partner defends the kneebar with increasing resistance at 30%, 50%, then 70%. Practice maintaining arm clamp against knee bend defense, following rotational escapes, and controlling the free leg. Identify where your technique breaks down at each resistance level and address those gaps."
+        "description": "Partner defends the kneebar with increasing resistance at 30%, 50%, then 70%. Practice maintaining arm clamp against knee bend defense, with your hips still, following rotational escapes, and controlling the free leg. Identify where your technique breaks down at each resistance level and address those gaps."
       },
       {
         "phase": "Phase 4: Positional Sparring",
         "focus": "Live application from Honey Hole",
-        "description": "Start in Honey Hole with full resistance. Partner can defend heel hook and kneebar using any technique. Your goal is to finish one of the two submissions within 60 seconds. Track success rate and identify patterns in opponent defense that inform your attack selection."
+        "description": "Start in Honey Hole with full resistance. Partner can defend heel hook and kneebar using any technique. Your goal is to reach one of the two finishing grips within 60 seconds. The finish itself has no time limit: turn or stretch slowly, stop at the first firm resistance, and let go at the tap. Track success rate and identify patterns in opponent defense that inform your attack selection."
       },
       {
         "phase": "Phase 5: Competition Simulation",
         "focus": "Chain attacks under fatigue",
-        "description": "Full-speed positional rounds starting from guard with the goal of entering Honey Hole and finishing via heel hook or kneebar chain. Include cardio fatigue by starting rounds after conditioning drills. Builds the complete attack sequence from entry through finish under realistic conditions."
+        "description": "Positional rounds starting from guard with full-speed entries into Honey Hole, and heel hooks and kneebars pressed as slowly as in every other round. When you are tired, stop at the finishing grip and do not press at all: a tired partner taps late, and a tired attacker lets go late. Builds the complete attack sequence from entry through finish under realistic conditions."
       }
     ],
     "flashcards": [
@@ -345,7 +345,7 @@
       },
       {
         "question": "They curl their leg against your kneebar extension: what adjustment stops them holding the bend?",
-        "answer": "Walk your grip further toward their ankle to lengthen the lever, which multiplies the force your hip extension generates against their hamstring curl. Your hips stay just above the kneecap. Simultaneously squeeze your elbows tighter together to prevent any slack in the arm clamp. If they maintain the curl despite these adjustments, their hamstring will fatigue within 15-30 seconds of sustained effort. You can also apply micro-pulses of pressure during their grip adjustments when their curl momentarily weakens.",
+        "answer": "Walk your grip further toward their ankle to lengthen the lever, which multiplies the force your hip extension generates against their hamstring curl. Your hips stay just above the kneecap. Simultaneously squeeze your elbows tighter together to prevent any slack in the arm clamp. If they maintain the curl, hold and do not press harder: a tired hamstring gives all at once, and the leg would snap straight. Never pulse your hips. When the leg opens, follow it slowly and stop when it is straight.",
         "safety_critical": false,
         "answer_line": "Walk your grip toward their ankle",
         "distractors": {
@@ -499,14 +499,14 @@
       },
       {
         "action": "Explosive hip rotation toward the attacker to break extension alignment",
-        "when_to_use": "When you feel the attacker beginning to position hips for extension but before full pressure is applied",
+        "when_to_use": "While your knee is still bent, as the attacker begins to position the hips and before they press; once the leg is straight, do not turn: tap",
         "targets_outcome": "Honey Hole/Top",
         "if_successful": "Disrupts the attacker's hip alignment and may create scramble opportunity to escape the entanglement entirely",
         "risk": "If the inside leg triangle is tight, rotation may be limited and you expend energy without escaping"
       },
       {
         "action": "Push attacker's hips away with free leg while bridging to create space",
-        "when_to_use": "When you still have free leg mobility and the attacker has not controlled both legs",
+        "when_to_use": "While the knee is still bent, when you still have free leg mobility and the attacker has not controlled both legs",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Creates enough space to extract the trapped leg from the entanglement and transition to guard or standing",
         "risk": "If the attacker hooks your free leg, you lose your last defensive tool and the kneebar becomes very difficult to escape"
@@ -520,7 +520,7 @@
       }
     ],
     "escape_paths": [
-      "Bend knee forcefully and rotate toward attacker to break extension alignment, then use free leg to push their hips away and extract trapped leg",
+      "Before their hips press, bend knee forcefully and rotate toward attacker to break extension alignment, then use free leg to push their hips away and extract trapped leg",
       "While the knee is still bent, an explosive hip escape combined with pushing attacker's hips with free leg to create space for leg extraction and transition to guard",
       "Counter-entangle into 50-50 guard by rotating hips and threading your free leg around attacker's leg to neutralize positional advantage"
     ],
@@ -548,7 +548,7 @@
       {
         "error": "Hesitating to tap when hip extension pressure begins",
         "consequence": "Knee hyperextension damages the PCL and joint capsule faster than pain signals register, and waiting even 1-2 seconds after pressure starts risks ligament tears requiring surgical repair and 6-12 months recovery",
-        "correction": "Tap immediately at the first sign of extension pressure that you cannot resist. If your knee bend defense is failing and you feel the leg straightening against your will, tap before full extension. Training longevity outweighs any single roll."
+        "correction": "Tap immediately at the first sign of extension pressure that you cannot resist. If you cannot bend the knee again at once, tap before full extension. Training longevity outweighs any single roll."
       },
       {
         "error": "Allowing the free leg to be controlled by the attacker",
@@ -647,12 +647,12 @@
       {
         "phase": "Phase 3: Escape Integration",
         "focus": "Combining defense with escape",
-        "description": "Partner applies kneebar at 50-70% resistance. Practice combining knee bend with free leg push and rotational escape. Focus on creating enough disruption to extract the trapped leg and transition to guard. Track escape success rate and adjust technique based on failures."
+        "description": "Partner sets the kneebar and holds it with the knee still bent. Practice combining knee bend with free leg push and rotational escape from there. When the partner begins to straighten the leg, slowly, tap as soon as you cannot bend it again at once. Focus on creating enough disruption to extract the trapped leg and transition to guard. Track escape success rate and adjust technique based on failures."
       },
       {
         "phase": "Phase 4: Full Positional Sparring",
         "focus": "Live defense under pressure",
-        "description": "Start in Honey Hole bottom with partner at full resistance. Defend both heel hook and kneebar threats while actively pursuing escape. Practice tap timing when escape fails and tap early then analyze what went wrong. Goal is building realistic defensive instincts and safe tap habits."
+        "description": "Start in Honey Hole bottom with partner at full resistance. Defend both heel hook and kneebar threats while actively pursuing escape. Tap as soon as the heel turns or the knee cannot bend again, then analyze what went wrong. Goal is building realistic defensive instincts and safe tap habits."
       }
     ],
     "clips": [
