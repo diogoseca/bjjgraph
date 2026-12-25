@@ -151,7 +151,7 @@
     "overview": "Attacking with the Ezekiel Choke from side control exploits the perpendicular body positioning that naturally places your crossface arm adjacent to the opponent's neck. Unlike the mount-based Ezekiel where gravity assists the finish, the side control variant relies on precise lateral pressure mechanics and the element of surprise from an unexpected choking angle. Your crossface arm doubles as both a positional control tool and the sleeve grip anchor, meaning the setup can be completely disguised within normal side control maintenance adjustments. The critical advantage of this variant is its low-risk profile: a failed Ezekiel from side control leaves you in the same dominant position with no loss of control, allowing multiple attempts or seamless transitions to alternative attacks. The perpendicular angle requires committed weight distribution through the choking structure and proper forearm alignment to generate sufficient bilateral carotid compression, making body mechanics rather than arm strength the primary finishing force.",
     "key_principles": [
       "Disguise the sleeve grip entry within normal crossface adjustments so the setup appears identical to routine side control pressure changes",
-      "Commit chest weight forward through the choking structure rather than relying on arm squeeze alone to generate the bilateral carotid compression needed for a clean finish",
+      "Let your chest weight settle slowly through the choking structure rather than relying on arm squeeze alone to generate the bilateral carotid compression needed for a clean finish",
       "Maintain heavy hip pressure on the opponent throughout the attack to prevent hip escapes and guard recovery during your momentary grip transition",
       "Use the crossface underhook position as the anchor point for the sleeve grip, threading fingers deep into the opposite cuff past the inner seam for a strip-resistant grip",
       "Develop the tactical patience to wait for the opponent's hands to be committed to framing or defending other attacks before initiating the sleeve grip entry",
@@ -254,7 +254,7 @@
       {
         "error": "Lifting hips off the opponent during the choke attempt to generate more upper body pressure",
         "consequence": "Removing hip pressure creates immediate space for hip escapes and guard recovery, which is the opponent's primary counter-strategy against all side control submissions including the Ezekiel",
-        "correction": "Maintain hip-to-hip contact throughout the entire attack sequence. Generate finishing pressure by shifting weight through the chest and shoulders into the choke while keeping hips anchored heavy against the opponent's hips. Think of your hips as the foundation that the upper body choke is built upon."
+        "correction": "Maintain hip-to-hip contact throughout the entire attack sequence. Generate finishing pressure by letting the weight of chest and shoulders settle slowly into the choke while keeping hips anchored heavy against the opponent's hips. Think of your hips as the foundation that the upper body choke is built upon."
       },
       {
         "error": "Rushing the blade forearm placement before securing a deep, stable sleeve grip",
@@ -313,9 +313,9 @@
       },
       {
         "question": "Ezekiel from side control, they turn away: how do you save the choke?",
-        "answer": "When the opponent turns away, follow their movement by walking your knees toward their head side while maintaining hip pressure. The turning motion can actually assist the choke by exposing more of the near-side carotid to the blade forearm. Drive the blade forearm deeper as they turn and use your chest weight to prevent them from completing the turn to turtle. If they create enough angle to threaten a full turn, abandon the choke and re-establish crossface to prevent giving up the back.",
+        "answer": "When the opponent turns away, follow their movement by walking your knees toward their head side while maintaining hip pressure. Do not press while they turn: the turn can bring their windpipe onto your forearm. Use your chest weight on their body to stop the turn to turtle, put the forearm back at the side of the neck, and close slowly only when they lie still. If they create enough angle to threaten a full turn, abandon the choke and re-establish crossface to prevent giving up the back.",
         "safety_critical": false,
-        "answer_line": "Follow the turn, blade deeper",
+        "answer_line": "Follow the turn, press only after",
         "distractors": {
           "plausible": [
             "Release the grip and reset",
@@ -377,7 +377,7 @@
       },
       {
         "question": "Ezekiel from side control, sweaty sleeve grip slips: what fixes it?",
-        "answer": "When the sleeve grip slips, deepen the grip by threading more of your fingers and palm through the cuff opening rather than gripping tighter with fingertips. Curl your fingers around the inner seam of the cuff to create a hook grip that resists slipping. If the cuff is too saturated, you can grip the sleeve material higher up the forearm where there is more fabric to bunch. As an immediate alternative, commit fully to the finish before the grip deteriorates further since the choke may already have sufficient closing force to produce a tap.",
+        "answer": "When the sleeve grip slips, deepen the grip by threading more of your fingers and palm through the cuff opening rather than gripping tighter with fingertips. Curl your fingers around the inner seam of the cuff to create a hook grip that resists slipping. If the cuff is too saturated, you can grip the sleeve material higher up the forearm where there is more fabric to bunch. Do not hurry the finish because the grip is going: if it does not hold, let go and set it again.",
         "safety_critical": false,
         "answer_line": "Deepen grip, hook the cuff seam",
         "distractors": {
@@ -443,7 +443,7 @@
         "question": "Ezekiel Choke in training, they tap: how do you release safely?",
         "answer": "Upon any tap signal, immediately release the sleeve grip and withdraw the blade forearm from the neck in a smooth, controlled motion. Do not release abruptly and scramble to another position. Maintain your side control position briefly to allow your partner to recover orientation and confirm consciousness. Make eye contact and verify verbally that they are responsive and feel okay before resuming training or resetting positions. If there is any doubt about consciousness or the partner seems disoriented, call for instructor assistance immediately and place them in the recovery position.",
         "safety_critical": true,
-        "answer_line": "Slow release, then check on them",
+        "answer_line": "Release at once, then check on them",
         "distractors": {
           "plausible": [
             "Yank the arm out and sit up",
@@ -530,7 +530,7 @@
       {
         "error": "Attempting to push the blade forearm away with only one hand after the choke is partially established",
         "consequence": "One arm lacks sufficient strength to overcome the combined sleeve grip tension and body weight pressure behind the forearm, wasting energy while the choke tightens progressively toward unconsciousness",
-        "correction": "Always use both hands in a two-on-one configuration to address the blade forearm. Push with both palms against the forearm while simultaneously turning your head away from the pressure side to create space between the forearm and your carotid artery. Coordinate the push with a hip escape to address both the choke and the positional control simultaneously."
+        "correction": "Always use both hands in a two-on-one configuration to address the blade forearm. Push with both palms against the forearm while simultaneously turning your head away from the pressure side to create space between the forearm and your carotid artery. Coordinate the push with a hip escape. If that does not open it at once, tap."
       },
       {
         "error": "Extending arms fully to push the attacker away, creating distance",
@@ -562,7 +562,7 @@
       },
       {
         "question": "Ezekiel Choke, defending: when should you stop fighting and tap?",
-        "answer": "Tap immediately if the blade forearm has crossed your throat, both of the attacker's arms are locked in the closed choking structure with their head wedged beside yours, and your attempts to push the forearm away with both hands are failing to create space. Blood chokes can cause unconsciousness in as little as four to six seconds once both carotid arteries are fully compressed. In training, there is no benefit to fighting a fully locked Ezekiel. Tap early, analyze how you missed the setup, and focus on earlier recognition next time.",
+        "answer": "Tap immediately if the blade forearm has crossed your throat, both of the attacker's arms are locked in the closed choking structure with their head wedged beside yours, and your attempts to push the forearm away with both hands are failing to create space. Blood chokes can cause unconsciousness in as little as four to six seconds once both carotid arteries are fully compressed. There is no benefit to fighting a fully locked Ezekiel. Tap early, analyze how you missed the setup, and focus on earlier recognition next time.",
         "safety_critical": true,
         "answer_line": "Arms locked, forearm won't budge",
         "distractors": {
@@ -639,7 +639,7 @@
       {
         "phase": "Phase 3: Counter-Offense Integration",
         "focus": "Combining Ezekiel defense with side control escape sequences",
-        "description": "Combine defensive recognition with immediate escape transitions. After blocking the blade forearm, immediately chain into hip escape to half guard recovery. Partner attempts the Ezekiel at increasing speed and intensity while you defend and transition. Progress from isolated drilling to positional sparring rounds starting in side control with the Ezekiel as the attacker's primary goal."
+        "description": "Combine defensive recognition with immediate escape transitions. After blocking the blade forearm, immediately chain into hip escape to half guard recovery. Partner attempts the Ezekiel at increasing speed up to the grip and closes it slowly, while you defend and transition. Progress from isolated drilling to positional sparring rounds starting in side control with the Ezekiel as the attacker's primary goal. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

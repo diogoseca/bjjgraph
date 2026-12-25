@@ -230,7 +230,7 @@
       {
         "counter": "Turning to side and initiating elbow-knee escape while arms are occupied",
         "effectiveness": "Medium",
-        "your_response": "The defender turning to the side actually assists the Ezekiel by exposing the near-side carotid more directly to the blade forearm. Follow their turn with your hips and continue the choke. If they create enough angle to begin inserting a knee before the choke finishes, consider transitioning to technical mount and pursuing the choke from the new angle, or abandon to take the back as their turn exposes it.",
+        "your_response": "When the defender turns to the side, their windpipe can turn into your forearm. Ease off and follow their turn with your hips. Go on slowly only when they lie still and the forearm is back at the side of the neck. If they create enough angle to begin inserting a knee before the choke finishes, consider transitioning to technical mount and pursuing the choke from the new angle, or abandon to take the back as their turn exposes it.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -437,7 +437,7 @@
         "question": "Ezekiel from mount, they tap: how do you release?",
         "answer": "Upon any tap signal, immediately release the sleeve grip and withdraw the blade forearm from the neck in a smooth, controlled motion. Do not release abruptly and scramble to another position. Maintain your mount position briefly to allow your partner to recover orientation and confirm consciousness. Make eye contact and confirm verbally that they are okay before resuming training or resetting positions. If there is any doubt about their level of consciousness or they appear disoriented, place them in the recovery position and call for assistance from the instructor immediately rather than attempting to continue.",
         "safety_critical": true,
-        "answer_line": "Ease grip out, check partner is ok",
+        "answer_line": "Let go at once, check on partner",
         "distractors": {
           "plausible": [
             "Jump straight to the next drill",
@@ -501,14 +501,14 @@
         "when_to_use": "When the attacker commits both arms to the Ezekiel and you feel their weight shift forward with no hands available to post for balance",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Reverses position completely, sweeping the attacker from mount into your closed guard where you gain the offensive advantage",
-        "risk": "If the attacker has a sufficiently wide knee base, the bridge may fail and you expend energy without addressing the choke directly"
+        "risk": "If the attacker has a sufficiently wide knee base, the bridge may fail and you expend energy without addressing the choke directly; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Elbow-knee escape exploiting the attacker's hands being occupied with the choke rather than blocking hip movement",
         "when_to_use": "When the attacker's arms are committed to the sleeve grip and blade forearm and cannot block your hip escape or re-center their mount",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Creates enough space to insert knee shield and recover to half guard or full guard while the attacker's arms are trapped in the choke position",
-        "risk": "If the choke is nearly locked, the hip escape motion may not create enough space before the forearm compresses the carotids"
+        "risk": "If the choke is nearly locked, the hip escape motion may not create enough space before the forearm compresses the carotids; then tap"
       }
     ],
     "escape_paths": [
@@ -534,7 +534,7 @@
       {
         "error": "Attempting to push the choking forearm away with only one hand after the loop is partially closed",
         "consequence": "One arm lacks sufficient strength to overcome the combined sleeve grip tension, forearm pressure, and body weight that the mount position provides. The single arm fatigues quickly while the choke continues tightening progressively.",
-        "correction": "Always commit both hands in a two-on-one configuration against the choking forearm. Push with both palms while simultaneously tucking your chin hard and bridging to create space between the forearm and your carotid arteries. One hand addresses the choke while the other reinforces it."
+        "correction": "Always commit both hands in a two-on-one configuration against the choking forearm. Push with both palms while simultaneously tucking your chin hard and bridging to create space between the forearm and your carotid arteries. If that does not open it at once, tap."
       },
       {
         "error": "Extending arms fully to push the attacker's chest or shoulders away creating distance",
@@ -565,7 +565,7 @@
       },
       {
         "question": "Ezekiel from Mount: when do you stop defending and tap?",
-        "answer": "Tap immediately if the blade forearm has fully crossed your throat, both of the attacker's arms are locked in the closed choking loop, and your attempts to push the forearm away with both hands are failing to create space against the attacker's body weight. Blood chokes from mount are especially dangerous because gravity amplifies the compression. Once the structure is locked with body weight committed, unconsciousness can occur within four to six seconds. In training, tap early, analyze how you missed the setup cues, and focus on earlier recognition next time.",
+        "answer": "Tap immediately if the blade forearm has fully crossed your throat, both of the attacker's arms are locked in the closed choking loop, and your attempts to push the forearm away with both hands are failing to create space against the attacker's body weight. Blood chokes from mount are especially dangerous because gravity amplifies the compression. Once the structure is locked with body weight committed, unconsciousness can occur within four to six seconds. Tap early, analyze how you missed the setup cues, and focus on earlier recognition next time.",
         "safety_critical": true,
         "answer_line": "Forearm locked, can't push off",
         "distractors": {
@@ -637,12 +637,12 @@
       {
         "phase": "Phase 2: Defensive Mechanics",
         "focus": "Chin defense, two-on-one control, and bridge timing from mount bottom",
-        "description": "Practice the chin tuck and two-on-one forearm block against the blade forearm at 30-50% speed and pressure. Separately drill the upa bridge timing for when both attacker arms are committed. Focus on triggering the defense at the sleeve grip stage rather than waiting for the forearm to reach the throat. Develop the physical habit of chin tucking whenever the attacker's weight shifts forward in mount."
+        "description": "Practice the chin tuck and two-on-one forearm block against the blade forearm at 30-50% speed, without pressure on the neck. Separately drill the upa bridge timing for when both attacker arms are committed. Focus on triggering the defense at the sleeve grip stage rather than waiting for the forearm to reach the throat. Develop the physical habit of chin tucking whenever the attacker's weight shifts forward in mount."
       },
       {
         "phase": "Phase 3: Counter-Offense Integration",
         "focus": "Combining defense with bridge sweeps and escape sequences from mount",
-        "description": "Combine defensive recognition with counter-attacks, primarily the upa bridge when the attacker's arms commit and the elbow-knee escape when their hands leave the mat. Partner attempts the Ezekiel at increasing speed and intensity while you defend and immediately transition to counter-offense. Progress from isolated drilling to positional sparring rounds starting in mount with the Ezekiel as the attacker's primary goal."
+        "description": "Combine defensive recognition with counter-attacks, primarily the upa bridge when the attacker's arms commit and the elbow-knee escape when their hands leave the mat. Partner attempts the Ezekiel at increasing speed up to the grip and closes it slowly, while you defend and immediately transition to counter-offense. Progress from isolated drilling to positional sparring rounds starting in mount with the Ezekiel as the attacker's primary goal. Tap as soon as both sides of your neck are pressed."
       }
     ],
     "clips": [

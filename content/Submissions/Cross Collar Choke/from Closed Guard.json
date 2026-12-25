@@ -214,7 +214,7 @@
       {
         "counter": "Opponent tucks chin and turns head to block forearm access to the carotid arteries",
         "effectiveness": "Medium",
-        "your_response": "Angle your hips to create an off-axis line of pressure that bypasses the chin defense. Alternatively, pull their head to the opposite side using your collar grips, or transition the attack to a loop choke angle where the chin tuck actually assists the choke.",
+        "your_response": "Angle your hips to create an off-axis line of pressure that bypasses the chin defense. Alternatively, transition the attack to a loop choke angle where the chin tuck actually assists the choke.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -226,7 +226,7 @@
       {
         "counter": "Opponent stands up and attempts to open your guard to disengage from the choke entirely",
         "effectiveness": "Medium",
-        "your_response": "If the first grip is deep, maintain it and follow their posture upward with your hips, using a high guard to keep them within choking range. If they fully stand, transition to pendulum sweep or armbar from the elevated angle rather than abandoning the choke for a weaker position.",
+        "your_response": "If the first grip is deep, keep it closed without hanging on it, and stay with them on your legs in a high guard. If they fully stand, let go of the collar and transition to pendulum sweep or armbar: your weight must not hang on their neck.",
         "targets_outcome": "Closed Guard/Top"
       }
     ],
@@ -276,7 +276,7 @@
       {
         "phase": "Finishing Mechanics with Progressive Pressure",
         "focus": "Applying choking pressure correctly using body mechanics rather than arm strength",
-        "description": "With both grips established, practice the finishing sequence with slowly increasing pressure. Focus on chest expansion, elbow retraction, and shoulder blade squeeze. Partner taps at the first sign of carotid compression. Drill 10 slow finishes followed by 10 at moderate speed. Partner provides feedback on whether pressure is arterial or tracheal."
+        "description": "With both grips established, practice the finishing sequence with slowly increasing pressure. Focus on chest expansion, elbow retraction, and shoulder blade squeeze. Partner taps at the first sign of carotid compression. Drill 20 finishes, all of them slow. Partner provides feedback on whether pressure is arterial or tracheal."
       },
       {
         "phase": "Counter-Defense Chain Drilling",
@@ -523,13 +523,13 @@
         "when_to_use": "Emergency defense when both grips are already established and stripping is not possible; buys time but is not a complete defense",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Prevents the choke from being effective by blocking forearm-to-artery contact; creates a window to begin grip stripping or posture recovery",
-        "risk": "Skilled attackers adjust angle to bypass chin tuck; this is a temporary stalling defense, not a solution"
+        "risk": "Skilled attackers adjust angle to bypass chin tuck; this is a temporary stalling defense, not a solution; if both sides of your neck are pressed, tap"
       }
     ],
     "escape_paths": [
       "Strip the first collar grip with both hands before the second grip is established, then immediately posture up with hands on the opponent's hips to create distance",
       "Stand up in base while controlling the opponent's hips to break guard and disengage from collar choke range entirely",
-      "Drive one arm across the opponent's throat or jaw line to create a frame that prevents them from pulling your head down, then use the frame to posture up and initiate guard passing"
+      "Drive one arm across the opponent's collarbones to create a frame that prevents them from pulling your head down, then use the frame to posture up and initiate guard passing"
     ],
     "favorable_outcomes": [
       {
@@ -560,7 +560,7 @@
       {
         "error": "Dropping both hands to the mat in panic when the choke is applied instead of addressing the grips",
         "consequence": "Hands on the mat provide zero collar defense and allow the attacker to finish freely. Additionally, both hands on the mat makes you vulnerable to sweeps as you have no posting ability.",
-        "correction": "When the choke is applied, immediately bring at least one hand to the collar grip area and begin stripping while the other hand maintains a frame. Address the choke directly rather than posting defensively."
+        "correction": "When the choke is applied, immediately bring at least one hand to the collar grip area and begin stripping while the other hand maintains a frame. Address the choke directly rather than posting defensively. If one pull does not open it and both sides of your neck are pressed, tap."
       }
     ],
     "flashcards": [
@@ -598,7 +598,7 @@
       },
       {
         "question": "Cross Collar Choke in Closed Guard: what is your best defense?",
-        "answer": "Before the first grip is established, maintain strong upright posture with hands controlling the opponent's biceps or hips to prevent collar access entirely. Once the first grip enters, strip it immediately with both hands before the second is attempted, as this is the highest-percentage defensive window. If both grips are set, tuck your chin and turn your head to block carotid access while working to strip the more recently established grip. Standing up in base is effective at any early stage, as it opens the guard and removes you from choking range completely. The later you defend, the lower your success probability.",
+        "answer": "Before the first grip is established, maintain strong upright posture with hands controlling the opponent's biceps or hips to prevent collar access entirely. Once the first grip enters, strip it immediately with both hands before the second is attempted, as this is the highest-percentage defensive window. If both grips are set, tuck your chin and turn your head to block carotid access while making one try to strip the more recently established grip; if both sides of your neck are pressed, tap. Standing up in base is effective at any early stage, as it opens the guard and removes you from choking range completely. The later you defend, the lower your success probability.",
         "safety_critical": false,
         "answer_line": "Strip first grip before second",
         "distractors": {
@@ -664,7 +664,7 @@
       {
         "phase": "Live Positional Sparring from Closed Guard Top",
         "focus": "Full-resistance defense against all closed guard attacks including the cross collar choke",
-        "description": "Full-speed positional sparring starting in closed guard top against a partner who actively attacks with the cross collar choke and its chain attacks. Three-minute rounds with the goal of opening guard and passing without being submitted. Track which phase of defense fails most frequently and address specific weaknesses in subsequent drilling sessions."
+        "description": "Full-speed positional sparring starting in closed guard top against a partner who actively attacks with the cross collar choke and its chain attacks, and closes every choke slowly. Three-minute rounds with the goal of opening guard and passing; tap as soon as both sides of your neck are pressed. Track which phase of defense fails most frequently and address specific weaknesses in subsequent drilling sessions."
       }
     ],
     "clips": [
