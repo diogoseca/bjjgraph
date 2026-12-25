@@ -563,12 +563,12 @@
       },
       {
         "question": "Omoplata, the sweep can't be stopped: what do you do?",
-        "answer": "If the sweep is fully committed and cannot be stopped, immediately focus on damage mitigation rather than sweep prevention. As you are being rolled, work to extract your trapped arm during the transition when leg control momentarily loosens. If possible, step your far leg over the attacker's head mid-roll to reverse the position. If neither option works, prepare for mount defense by getting your elbows tight to your body, establishing frames at the hip line, and beginning hip escape mechanics immediately upon landing to prevent the attacker from settling into a consolidated mount.",
+        "answer": "If the sweep is fully committed and cannot be stopped, immediately focus on damage mitigation rather than sweep prevention. As you are being rolled, work to extract your trapped arm during the transition when leg control momentarily loosens. If the shoulder begins to turn and you cannot stop it at once, tap. If possible, step your far leg over the attacker's head mid-roll to reverse the position. If neither option works, prepare for mount defense by getting your elbows tight to your body, establishing frames at the hip line, and beginning hip escape mechanics immediately upon landing to prevent the attacker from settling into a consolidated mount.",
         "answer_line": "Extract arm, frame, prep escape",
         "distractors": {
           "plausible": [
             "Fight the roll with all strength",
-            "Tap immediately to reset"
+            "Push up on the trapped arm"
           ],
           "trap": [
             "Go limp and accept mount"

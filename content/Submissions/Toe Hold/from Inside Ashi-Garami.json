@@ -436,13 +436,13 @@
       },
       {
         "question": "Toe Hold, they tap: how do you release it?",
-        "answer": "Immediately stop all rotational pressure the instant you detect any tap signal - verbal, physical hand tap, or foot tap. Slowly reverse the rotation by allowing the foot to return toward neutral rather than releasing the grip abruptly. Maintain light hand contact on the foot during the release to prevent any sudden movement. Release the figure-four configuration completely, then release the ashi-garami leg control. Check with your training partner before resuming. An abrupt release can actually cause additional injury if the foot snaps back to neutral under the stored elastic tension.",
+        "answer": "Immediately stop all rotational pressure the instant you detect any tap signal - verbal, physical hand tap, or foot tap. Slowly reverse the rotation by allowing the foot to return toward neutral rather than releasing the grip abruptly. Maintain light hand contact on the foot during the release to prevent any sudden movement. Release the figure-four configuration completely, then release the ashi-garami leg control. Check with your training partner before resuming. The turning ends at once; only the way back is slow.",
         "safety_critical": true,
         "answer_line": "Stop, ease rotation, then release",
         "distractors": {
           "plausible": [
-            "Release grip instantly",
-            "Keep leg control, drop hands fast"
+            "Ask if it hurts, then stop turning",
+            "Wait for a second tap, then ease off"
           ],
           "trap": [
             "Snap foot back to neutral fast"
@@ -487,7 +487,7 @@
         "answer_line": "Follow roll, keep grip tight",
         "distractors": {
           "plausible": [
-            "Release grip to avoid injury",
+            "Turn the foot faster than they roll",
             "Reverse rotation direction"
           ],
           "trap": [

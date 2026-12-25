@@ -358,8 +358,8 @@
         "answer_line": "Stop pressure, ease off slowly",
         "distractors": {
           "plausible": [
-            "Let go and step away at once",
-            "Release grip fast, no easing"
+            "Turn them over first, then let go",
+            "Wait for a second tap, then ease off"
           ],
           "trap": [
             "Keep light pressure after tap"
@@ -437,7 +437,7 @@
             "Roll only if grip is broken"
           ],
           "trap": [
-            "Release grip mid-roll for safety"
+            "Turn the arm further as you roll"
           ]
         }
       },

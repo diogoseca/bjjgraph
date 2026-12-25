@@ -356,7 +356,7 @@
       },
       {
         "question": "What is the correct release protocol if your opponent taps during the extension phase?",
-        "answer": "Immediately stop hip extension and rotation, lower your hips away from their elbow joint to remove breaking pressure, release leg pressure on their head and shoulder, return their arm to a neutral position before releasing your grip, and allow them to extract their arm at their own pace without rushing. Never release grip before lowering hips, as this can cause the arm to snap back under tension. The release must be as controlled as the application.",
+        "answer": "Immediately stop hip extension and rotation, lower your hips away from their elbow joint to remove breaking pressure, release leg pressure on their head and shoulder, return their arm to a neutral position before releasing your grip, and allow them to extract their arm at their own pace without rushing. The pressure ends at once: the hips go down first because they are what presses on the elbow. Only the rest of the release is calm.",
         "safety_critical": true,
         "answer_line": "Lower hips before releasing grip",
         "distractors": {
@@ -365,7 +365,7 @@
             "Return their arm, then drop hips"
           ],
           "trap": [
-            "Let go of the grip on the tap"
+            "Hold the arm straight a moment more"
           ]
         }
       },

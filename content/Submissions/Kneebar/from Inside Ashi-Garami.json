@@ -401,7 +401,7 @@
       },
       {
         "question": "How should you release the kneebar immediately after receiving a tap signal?",
-        "answer": "Stop all hip extension immediately upon any tap signal - verbal, physical hand tap, foot tap, or distress vocalization. Drop your hips away from the opponent's leg to relieve hyperextension pressure, but maintain your leg position around their thigh to prevent sudden jerky movement. Do not simply let go of everything at once as the sudden release can cause the knee to snap back dangerously. Allow the opponent to extract their own leg at their own pace, and verbally confirm they are okay before resuming any activity.",
+        "answer": "Stop all hip extension immediately upon any tap signal - verbal, physical hand tap, foot tap, or distress vocalization. Drop your hips away from the opponent's leg to relieve hyperextension pressure, but maintain your leg position around their thigh to prevent sudden jerky movement. The pressure ends at once; only the untangling of the legs is calm. Allow the opponent to extract their own leg at their own pace, and verbally confirm they are okay before resuming any activity.",
         "safety_critical": true,
         "answer_line": "Stop, ease off, let them extract",
         "distractors": {
@@ -410,7 +410,7 @@
             "Maintain clamp until they nod"
           ],
           "trap": [
-            "Let go of everything at once"
+            "Press on until they tap twice"
           ]
         }
       },

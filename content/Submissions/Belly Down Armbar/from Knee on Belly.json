@@ -369,12 +369,12 @@
       },
       {
         "question": "Belly Down Armbar, they tap: in what order do you release it?",
-        "answer": "Release in a specific sequence to prevent injury: first lower the wrist to remove extension pressure from the elbow joint, then open your knees to release the compression on their upper arm, and finally disengage your hips and move away from their arm completely. Do not release everything simultaneously in a sudden motion, as the arm may rebound into an awkward position. After release, check your training partner's arm mobility and ask about any pain before continuing.",
+        "answer": "Release in a specific sequence to prevent injury: first lower the wrist to remove extension pressure from the elbow joint, then open your knees to release the compression on their upper arm, and finally disengage your hips and move away from their arm completely. All of this takes a second: the pressure ends at once, and the order never makes you hold on longer. After release, check your training partner's arm mobility and ask about any pain before continuing.",
         "safety_critical": true,
         "answer_line": "Lower wrist, then open knees",
         "distractors": {
           "plausible": [
-            "Release everything at once",
+            "Ask them first, then lower the wrist",
             "Open knees before wrist"
           ],
           "trap": [

@@ -368,12 +368,12 @@
       },
       {
         "question": "Belly Down Armbar, they bridge hard as you rotate: what do you do?",
-        "answer": "Absorb the bridge momentum by following the opponent's hip movement rather than fighting against it. Tighten your wrist grip and use their upward energy to assist your rotation. As they bridge, their arm extends slightly which actually helps your finishing position. Once they return to the mat, immediately pinch knees and establish the prone control. Their bridge energy is wasted against the rotational transition.",
+        "answer": "Absorb the bridge momentum by following the opponent's hip movement rather than fighting against it. Tighten your wrist grip and use their upward energy to assist your rotation. As they bridge, their arm extends slightly: do not pull on it while you both move. Once they return to the mat, immediately pinch knees and establish the prone control. Their bridge energy is wasted against the rotational transition.",
         "safety_critical": false,
         "answer_line": "Follow the bridge, keep grip tight",
         "distractors": {
           "plausible": [
-            "Stop rotating until bridge ends",
+            "Pull the arm straight as they bridge",
             "Drive down to stop the bridge"
           ],
           "trap": [

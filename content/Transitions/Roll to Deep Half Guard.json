@@ -322,7 +322,7 @@
         "distractors": {
           "plausible": [
             "Yes, abort and reset to guard",
-            "Yes, tap to avoid the choke"
+            "Yes, back control cannot be escaped"
           ],
           "trap": [
             "Stop rolling to fight the hooks"
