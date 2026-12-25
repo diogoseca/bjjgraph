@@ -173,13 +173,13 @@
       {
         "step_number": 6,
         "action": "Extend hips to finish",
-        "description": "With knees compressed and posture broken, extend your hips away from the opponent in a controlled, progressive manner. This hip extension drives the shin blade deeper into the neck while the knee compression maintains the seal. Apply pressure gradually and monitor the opponent for tap signals continuously throughout.",
+        "description": "With knees compressed and posture broken, extend your hips away from the opponent in a controlled, progressive manner. This hip extension drives the shin blade deeper into the neck while the knee compression maintains the seal. Apply pressure gradually and monitor the opponent for tap signals continuously throughout. Once the neck is sealed between your shin and their own shoulder, stop extending and hold.",
         "timing": "3-5 seconds"
       },
       {
         "step_number": 7,
         "action": "Monitor and micro-adjust",
-        "description": "If the initial squeeze does not produce a tap, maintain pressure and make micro-adjustments. Walk your hips slightly to optimize the shin angle, re-squeeze knees if space has opened, and ensure the opponent's posture remains broken. Cycle between tightening adjustments rather than releasing and re-applying.",
+        "description": "If they are still fighting and space has opened, make micro-adjustments: walk your hips slightly to optimize the shin angle, bring your knees together again, and ensure the opponent's posture remains broken. If there is no space and still no tap, do not tighten further: open the triangle and check that they respond. At the tap, or if they go limp or quiet, open it at once.",
         "timing": "Ongoing until tap or transition"
       }
     ],
@@ -286,7 +286,7 @@
       },
       {
         "question": "Which signs show your opponent is approaching unconsciousness in the rear triangle choke?",
-        "answer": "Key indicators include the opponent's defensive movements becoming slower or less coordinated, grip strength weakening noticeably on your legs, facial color changing to deep red or purple, eyes becoming glassy or unfocused, body stiffening followed by sudden relaxation, unusual vocalizations or gurgling sounds, and cessation of all voluntary movement. Any of these signals requires immediate attention. If the opponent stops moving entirely, release the choke instantly—they may already be unconscious.",
+        "answer": "Key indicators include the opponent's defensive movements becoming slower or less coordinated, grip strength weakening noticeably on your legs, facial color changing to deep red or purple, eyes becoming glassy or unfocused, body stiffening followed by sudden relaxation, unusual vocalizations or gurgling sounds, and cessation of all voluntary movement. At any of these signs release the choke instantly, without waiting for a tap. An opponent who has stopped moving entirely is already unconscious.",
         "safety_critical": true,
         "answer_line": "Slowed defense, glassy eyes",
         "distractors": {
@@ -484,14 +484,14 @@
       },
       {
         "action": "Turn and roll toward the non-choking leg side to disrupt the attacker's angle and create a positional scramble",
-        "when_to_use": "When the attacker extends their hips for the finish and creates momentary space between their chest and your back",
+        "when_to_use": "As the legs close, before the triangle is sealed and while there is space between their chest and your back: one try. Once it is sealed, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "The rotation breaks chest-to-back connection and can collapse the triangle, allowing escape to guard or neutral position",
         "risk": "If the rotation is incomplete, it can expose the neck at a worse angle and accelerate the choke. Commit fully to the turn or do not attempt it"
       },
       {
         "action": "Insert free hand between attacker's knees to wedge open the compression and create space in the triangle structure",
-        "when_to_use": "When knee compression is the primary source of choking pressure and you need to buy time for arm extraction",
+        "when_to_use": "As the knees begin to close, before the choke is sealed. Once both sides of your neck are pressed, tap",
         "targets_outcome": "Rear Triangle/Top",
         "if_successful": "Creates enough space in the triangle to relieve carotid pressure and allow the trapped arm to begin its extraction path",
         "risk": "Committing the free hand between the knees sacrifices your ability to grip fight or control the attacker's legs simultaneously"
@@ -500,7 +500,7 @@
     "escape_paths": [
       "Extract trapped arm from the triangle, then shrimp hips away and work to turtle position before recovering guard",
       "Break the figure-four by peeling the locking ankle, then fight back to standard back defense positioning",
-      "Roll toward the non-choking leg side during the attacker's hip extension to collapse the triangle and scramble to guard"
+      "Roll toward the non-choking leg side before the attacker's hips extend, to collapse the triangle and scramble to guard"
     ],
     "favorable_outcomes": [
       {
@@ -509,7 +509,7 @@
       },
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Execute a committed roll toward the non-choking leg side during the finishing attempt, collapsing the triangle structure and recovering to a guard position"
+        "how": "Execute a committed roll toward the non-choking leg side before the triangle is sealed, collapsing the triangle structure and recovering to a guard position"
       }
     ],
     "common_errors": [

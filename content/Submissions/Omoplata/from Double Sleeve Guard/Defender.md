@@ -39,7 +39,7 @@ description: "Defend and escape the omoplata from double sleeve guard. Recogniti
     {
       "@type": "HowToStep",
       "name": "Step over the attacker's head to relieve shoulder rotation",
-      "text": "Late phase — when you are caught in the omoplata but the attacker's finishing pressure is not yet maximal and you have space to step If successful: Relieves shoulder pressure and creates a scramble where you can disengage or establish a passing position",
+      "text": "Late phase — when you are caught in the omoplata but no finishing pressure has begun and you have space to step; once your shoulder is loaded, tap If successful: Relieves shoulder pressure and creates a scramble where you can disengage or establish a passing position",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend and escape the omoplata from double sleeve guard. Recogniti
       "name": "What defensive options are available when caught in the omoplata from double sleeve guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary options in order of priority are: forward roll escape (most effective but only before waist control is established), arm extraction through elbow rotation toward the attacker's hip (works during the clamping phase), stacking the attacker flat by driving weight forward (effective when attacker stays flat), and stepping over the attacker's head to relieve shoulder rotation (last resort requiring flexibility). The correct choice depends on which phase of the omoplata the attacker has reached."
+        "text": "The primary options in order of priority are: forward roll escape (most effective but only before waist control is established), arm extraction through elbow rotation toward the attacker's hip (works during the clamping phase), stacking the attacker flat by driving weight forward (effective when attacker stays flat), and stepping over the attacker's head to relieve shoulder rotation (last resort requiring flexibility). All of them belong before your shoulder is loaded; then tap. The correct choice depends on which phase of the omoplata the attacker has reached."
       }
     },
     {
@@ -307,7 +307,7 @@ Defending the omoplata from double sleeve guard requires recognizing the attack 
 
 ### 4. Step over the attacker's head to relieve shoulder rotation
 
-- **When to use**: Late phase — when you are caught in the omoplata but the attacker's finishing pressure is not yet maximal and you have space to step
+- **When to use**: Late phase — when you are caught in the omoplata but no finishing pressure has begun and you have space to step; once your shoulder is loaded, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Relieves shoulder pressure and creates a scramble where you can disengage or establish a passing position
 - **Risk**: Requires significant flexibility and timing; if the attacker blocks the step with their free hand, it can worsen your position

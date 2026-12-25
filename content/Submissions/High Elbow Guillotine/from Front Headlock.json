@@ -204,7 +204,7 @@
       {
         "counter": "Posture recovery and head extraction—opponent drives their head upward and back to create space and pull their chin free",
         "effectiveness": "High",
-        "your_response": "Tighten your legs immediately and pull opponent's posture back down while raising your hips to follow their upward movement. If they begin to posture, the high elbow makes the choke tighter as they extend—squeeze harder during their posture attempt rather than chasing with your body.",
+        "your_response": "Tighten your legs immediately and pull opponent's posture back down while raising your hips to follow their upward movement. If they begin to posture, the high elbow makes the choke tighter as they extend—so hold it as it is during their posture attempt and squeeze no harder.",
         "targets_outcome": "Front Headlock/Top"
       },
       {
@@ -358,9 +358,9 @@
       },
       {
         "question": "They posture up during your elbow elevation — what adjustment prevents the escape?",
-        "answer": "Tighten your legs immediately to pull their hips back toward you, breaking their posture base. Simultaneously, accelerate the elbow elevation because the high elbow position actually becomes tighter as the opponent extends upward—their posture attempt drives their neck into the elevated forearm blade. Pull your elbow toward your opposite hip while your legs pull their hips forward, creating opposing forces that prevent the posture recovery.",
+        "answer": "Tighten your legs immediately to pull their hips back toward you, breaking their posture base. Simultaneously, keep your elbow where it is: the high elbow position becomes tighter by itself as the opponent extends upward, because their posture attempt drives their neck into the elevated forearm blade. Do not speed up or squeeze harder while they rise. When their posture is broken again, raise the elbow on slowly.",
         "safety_critical": false,
-        "answer_line": "Tighten legs, accelerate elbow",
+        "answer_line": "Tighten legs, hold the elbow still",
         "distractors": {
           "plausible": [
             "Loosen grip and reset the angle",
@@ -504,7 +504,7 @@
       }
     ],
     "escape_paths": [
-      "Posture up forcefully and extract your head while opponent's grip fatigues from holding the elevated position",
+      "Posture up forcefully and extract your head before the elbow is fully raised and the grip is set",
       "Drive Von Flue shoulder pressure to force the grip release and achieve top position",
       "Pass guard laterally to side control, changing the angle to relieve the choking pressure",
       "Frame with near-side arm to break the seal, then work head extraction while controlling opponent's hips"
@@ -528,7 +528,7 @@
       {
         "error": "Panicking and using explosive jerking movements to escape",
         "consequence": "Accelerates oxygen depletion and cardiovascular stress, reducing your time to defend. Explosive movements also risk neck injury against the locked rotational pressure.",
-        "correction": "Stay calm and work systematic defense. Methodical posture recovery and controlled frame establishment are far more effective than explosive escapes against a locked high elbow guillotine."
+        "correction": "Stay calm and work systematic defense. Methodical posture recovery and controlled frame establishment are far more effective than explosive escapes while the elbow is still rising. Once it is locked, tap."
       },
       {
         "error": "Defending only the grip while ignoring the opponent's hip angle and leg control",

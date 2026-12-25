@@ -39,7 +39,7 @@ description: "Defend against the Estima Lock from Honey Hole. Recognition cues, 
     {
       "@type": "HowToStep",
       "name": "Plantar flexion resistance — actively push foot away from shin",
-      "text": "When forearm is positioned but full pressure has not been applied yet — buys time for grip fighting If successful: Delays the finish long enough to strip grips or create an escape window",
+      "text": "Before the forearm sits across the ankle — buys time for grip fighting. Once pressure begins, tap If successful: Delays the finish long enough to strip grips or create an escape window",
       "position": 4
     }
   ],
@@ -228,7 +228,7 @@ Defending the Estima Lock from Honey Hole demands awareness of an attack vector 
 
 ### 4. Plantar flexion resistance — actively push foot away from shin
 
-- **When to use**: When forearm is positioned but full pressure has not been applied yet — buys time for grip fighting
+- **When to use**: Before the forearm sits across the ankle — buys time for grip fighting. Once pressure begins, tap
 - **Targets**: [[Positions/Ashi Garami/Honey Hole]]
 - **If successful**: Delays the finish long enough to strip grips or create an escape window
 - **Risk**: Only delays the submission temporarily — attacker can overcome plantar flexion with hip extension and body weight

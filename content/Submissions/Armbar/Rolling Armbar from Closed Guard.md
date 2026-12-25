@@ -65,7 +65,7 @@ description: "The Rolling Armbar from Closed Guard breaks the posture, then roll
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Rolling Armbar from Closed Guard",
-  "description": "The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, and somersaults backward over a shoulder to finish a hyperextending armbar mid-rotation.",
+  "description": "The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, somersaults backward over a shoulder and finishes the armbar slowly once the roll is over.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -75,7 +75,7 @@ description: "The Rolling Armbar from Closed Guard breaks the posture, then roll
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, and somersaults backward over a shoulder to finish a hyperextending armbar mid-rotation.**
+**The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, somersaults backward over a shoulder and finishes the armbar slowly once the roll is over.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Arm Lock</span>
@@ -154,7 +154,7 @@ The Rolling Armbar represents one of the most dynamic and technically sophistica
 
 - Maintain unbreakable arm control throughout the entire rolling sequence
 
-- Use rotational momentum to create submission leverage rather than forcing the position
+- Use rotational momentum to reach the position, never to load the elbow: the lift comes after the roll
 
 - Keep hips connected to the controlled arm to prevent escape during the roll
 

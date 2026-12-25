@@ -182,13 +182,13 @@
       {
         "step_number": 6,
         "action": "Drive through the neck to complete the choke",
-        "description": "Continue the sprawl while pulling the collar grip toward you and expanding your chest outward. The forearm blade drives through the neck in a diagonal cutting motion. Maintain steady progressive pressure until the opponent taps. Never jerk or spike the finish. If the opponent goes limp, release immediately.",
+        "description": "Continue the sprawl while pulling the collar grip toward you and expanding your chest outward. The forearm blade drives through the neck in a diagonal cutting motion. Build the pressure steadily until both sides of the neck are closed, then hold it, add nothing and wait for the tap. Never jerk or spike the finish. If the opponent goes limp, release immediately.",
         "timing": "3-5 seconds"
       },
       {
         "step_number": 7,
         "action": "Manage the finish and release protocol",
-        "description": "Upon receiving a tap signal, immediately release the collar grip and remove forearm pressure from the neck. Shift your body weight off the opponent and allow them to turn to a safe position. Verify they are conscious and breathing normally before continuing. In competition, maintain control until the referee stops the match.",
+        "description": "Upon receiving a tap signal, immediately release the collar grip and remove forearm pressure from the neck. Shift your body weight off the opponent and allow them to turn to a safe position. Verify they are conscious and breathing normally before continuing. In competition, keep the position until the referee stops the match, but not the choke.",
         "timing": "Immediate upon tap"
       }
     ],
@@ -214,7 +214,7 @@
       {
         "counter": "Opponent tucks chin aggressively to block the forearm from reaching the carotid arteries",
         "effectiveness": "Low",
-        "your_response": "The chin tuck is uncomfortable but does not stop a properly set deep collar grip; increase sprawl pressure and the forearm will work past the chin, or use the free hand to redirect the chin",
+        "your_response": "The chin tuck is uncomfortable but does not stop a properly set deep collar grip; set the grip deeper or redirect the chin with the free hand, and never force the forearm past it",
         "targets_outcome": "Kuzure Kesa Gatame/Top"
       }
     ],
@@ -275,7 +275,7 @@
     "flashcards": [
       {
         "question": "What does the breadcutter choke compress, and how does forearm position target it?",
-        "answer": "The Breadcutter Choke primarily attacks both carotid arteries by positioning the blade (radius bone edge) of the forearm diagonally across the lateral neck. The collar material behind the neck acts as a fulcrum while the forearm drives into the carotid arteries from the front. This bilateral compression restricts blood flow to the brain, producing unconsciousness within seconds when properly applied.",
+        "answer": "The Breadcutter Choke primarily attacks both carotid arteries by positioning the blade (radius bone edge) of the forearm diagonally across the lateral neck. The collar material behind the neck acts as a fulcrum while the forearm drives into the carotid arteries from the front. This bilateral compression restricts blood flow to the brain, so the opponent has only a few seconds to tap.",
         "safety_critical": false,
         "answer_line": "Forearm blade on both carotids",
         "distractors": {
@@ -290,9 +290,9 @@
       },
       {
         "question": "What physical indicators tell you the choke is properly set and approaching the finish?",
-        "answer": "The opponent's face begins to change color, typically reddening from venous congestion. Their defensive movements become less coordinated and more panicked. You feel a distinct decrease in resistance through the collar grip as their neck muscles fatigue. The forearm feels firmly seated against yielding tissue rather than bone, indicating proper carotid targeting rather than tracheal compression. The opponent may begin making involuntary sounds.",
+        "answer": "The opponent's face begins to change color, typically reddening from venous congestion. Their defensive movements become more panicked. The forearm feels firmly seated against yielding tissue rather than bone, indicating proper carotid targeting rather than tracheal compression. Hold there and wait for the tap. If they make involuntary sounds, their movements lose coordination or their resistance drops, let go at once: they are passing out.",
         "safety_critical": true,
-        "answer_line": "Face reddens, resistance drops",
+        "answer_line": "Face reddens, forearm seated",
         "distractors": {
           "plausible": [
             "Blade feels hard against bone",
@@ -410,9 +410,9 @@
       },
       {
         "question": "How does the finishing strategy differ when applying this choke in competition versus training?",
-        "answer": "In competition, you apply the choke with full body commitment and faster sprawl mechanics once the grip is set deep, since the opponent is fighting at maximum resistance and may attempt to endure discomfort. Maintain the choke until the referee intervenes. In training, apply slowly and progressively over several seconds, giving your partner ample opportunity to tap. Never use competition intensity in training. The grip setup should be identical in both contexts, but the finishing pressure ramp differs significantly.",
+        "answer": "In competition you may set the grip faster and commit your whole weight, but the squeeze is the same: build it steadily, hold once both sides of the neck are closed, and let go at the tap, at the word of the referee, or when they go limp. In training, apply slowly and progressively over several seconds, giving your partner ample opportunity to tap. Never use competition intensity in training. The grip is the same in both.",
         "safety_critical": true,
-        "answer_line": "Faster finish, hold till referee",
+        "answer_line": "Set it faster, same steady squeeze",
         "distractors": {
           "plausible": [
             "Grip is looser in competition",

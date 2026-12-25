@@ -250,7 +250,7 @@ From a strategic perspective, this finish serves as a high-percentage completion
 
 - Turn into the attacker during the step-over to prevent belly down establishment, scramble to turtle or recover closed guard
 
-- Hitchhiker escape by rotating the thumb toward the floor and spinning the body to follow the arm, removing the hyperextension angle and recovering guard
+- While your elbow is still bent, hitchhiker escape by rotating the thumb toward the floor and spinning the body to follow the arm, removing the hyperextension angle and recovering guard
 
 
 </section>

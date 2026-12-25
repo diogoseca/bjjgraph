@@ -33,7 +33,7 @@ description: "The Heel Hook from Ushiro Ashi meets you halfway through an invers
     {
       "@type": "HowToStep",
       "name": "Complete inversion rotation to turtle position, clearing the leg entanglement entirely",
-      "text": "When attacker's leg control is shallow enough to clear through continued rotation, or when grip defense alone is insufficient to prevent the finish If successful: Complete escape from ushiro ashi-garami, arriving in turtle where you can recover to guard or standing",
+      "text": "When attacker's leg control is shallow enough to clear through continued rotation and your heel is still hidden; once the heel is held, do not roll against it If successful: Complete escape from ushiro ashi-garami, arriving in turtle where you can recover to guard or standing",
       "position": 3
     },
     {
@@ -287,7 +287,7 @@ Defending the heel hook from ushiro ashi-garami requires immediate recognition o
 
 ### 3. Complete inversion rotation to turtle position, clearing the leg entanglement entirely
 
-- **When to use**: When attacker's leg control is shallow enough to clear through continued rotation, or when grip defense alone is insufficient to prevent the finish
+- **When to use**: When attacker's leg control is shallow enough to clear through continued rotation and your heel is still hidden; once the heel is held, do not roll against it
 - **Targets**: [[Positions/Open Guard]]
 - **If successful**: Complete escape from ushiro ashi-garami, arriving in turtle where you can recover to guard or standing
 - **Risk**: Medium-high risk as rotation can momentarily expose heel if not combined with dorsiflexion protection

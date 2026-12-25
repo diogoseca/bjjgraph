@@ -33,13 +33,13 @@ description: "Stop the Armbar from Guard at the earliest step: keep your back up
     {
       "@type": "HowToStep",
       "name": "Hitchhiker escape by rotating thumb down and walking toward opponent's head",
-      "text": "Late stage—when armbar is nearly locked and you cannot stack or extract your arm, but opponent has not yet achieved full hip extension If successful: Rotate your arm out of the hyperextension plane and extract it by walking your body toward opponent's head, returning to top position",
+      "text": "Late stage—when you cannot stack or extract your arm but the elbow is still bent; once the arm is straight, do not turn: tap If successful: Rotate your arm out of the hyperextension plane and extract it by walking your body toward opponent's head, returning to top position",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Grip defense with hand clasp and forward pressure",
-      "text": "Emergency defense—when arm is fully extended between opponent's legs and finishing pressure is imminent, buying time to set up a proper escape If successful: Prevent immediate finish and create window to stack, hitchhike, or extract the arm while opponent works to break your grip",
+      "text": "Emergency defense—when your arm is between opponent's legs but the elbow is still bent, buying time to set up a proper escape; once the arm is straight, tap If successful: Prevent immediate finish and create window to stack, hitchhike, or extract the arm while opponent works to break your grip",
       "position": 4
     }
   ],
@@ -281,14 +281,14 @@ Defending the armbar from guard requires understanding the attacker's sequential
 
 ### 3. Hitchhiker escape by rotating thumb down and walking toward opponent's head
 
-- **When to use**: Late stage—when armbar is nearly locked and you cannot stack or extract your arm, but opponent has not yet achieved full hip extension
+- **When to use**: Late stage—when you cannot stack or extract your arm but the elbow is still bent; once the arm is straight, do not turn: tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Rotate your arm out of the hyperextension plane and extract it by walking your body toward opponent's head, returning to top position
 - **Risk**: Medium-high risk—requires precise timing and if the attacker squeezes knees or transitions to belly-down armbar, escape becomes much harder
 
 ### 4. Grip defense with hand clasp and forward pressure
 
-- **When to use**: Emergency defense—when arm is fully extended between opponent's legs and finishing pressure is imminent, buying time to set up a proper escape
+- **When to use**: Emergency defense—when your arm is between opponent's legs but the elbow is still bent, buying time to set up a proper escape; once the arm is straight, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Prevent immediate finish and create window to stack, hitchhike, or extract the arm while opponent works to break your grip
 - **Risk**: High risk—this is a temporary measure only. Sustained hip pressure will eventually break any grip, and you are burning energy while the attacker conserves theirs
@@ -304,7 +304,7 @@ Defending the armbar from guard requires understanding the attacker's sequential
 <p class="section-subtitle">How do you escape Armbar from Guard?</p>
 
 - Stack and pass: drive forward pressure to compress attacker's hips, walk around their guard to pass to side control as the armbar position collapses
-- Hitchhiker escape: rotate the trapped arm so thumb points toward the mat, then walk your body in a circle toward the attacker's head, extracting the arm from the hyperextension plane
+- Hitchhiker escape, while the elbow is still bent: rotate the trapped arm so thumb points toward the mat, then walk your body in a circle toward the attacker's head, extracting the arm from the hyperextension plane
 - Posture recovery: before the armbar is established, drive hips back and chest up to restore structural posture, strip the controlling grip, and return to neutral guard top
 
 
@@ -352,7 +352,7 @@ Execute a successful stack defense that compresses the attacker's guard structur
 ### 4. Panicking and thrashing when caught in the armbar rather than defending systematically
 
 - **Consequence**: Frantic movement burns energy rapidly, often actually helps the attacker achieve tighter position, and prevents you from executing proper escape technique. Panic responses rarely succeed against trained attackers
-- **Correction**: When caught, immediately clasp hands together to buy time. Take one breath. Assess whether you can stack (hips not locked), hitchhike (can rotate arm), or need to grip-fight while creating a plan. Systematic defense beats panicked reactions
+- **Correction**: While your arm is still bent, immediately clasp hands together. Once it is straight, tap. Assess at once whether you can stack (hips not locked), hitchhike (can rotate arm), or need to grip-fight while creating a plan. Systematic defense beats panicked reactions
 
 ### 5. Attempting to stand up without addressing the leg over your head first
 

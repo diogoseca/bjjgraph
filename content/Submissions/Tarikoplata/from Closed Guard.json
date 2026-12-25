@@ -218,7 +218,7 @@
         "step_number": 6,
         "action": "Final Pressure",
         "description": "Extend the hips slowly while maintaining wrist rotation; as soon as the shoulder resists, hold there and wait for the tap. The finish requires coordination of both pressures - wrist rotation prevents the roll escape while hip drive loads the shoulder joint. Apply pressure progressively, never explosively. Be prepared for immediate tap as shoulder locks can damage quickly.",
-        "timing": "2-3 seconds to tap"
+        "timing": "3-5 seconds, slowly, then hold"
       },
       {
         "step_number": 7,
@@ -231,7 +231,7 @@
       {
         "counter": "Rolling forward to escape omoplata pressure",
         "effectiveness": "Low",
-        "your_response": "The wrist control specifically prevents this escape. Maintain wrist torque while following their roll attempt with your hips. The wrist grip makes rolling extremely dangerous for them and typically forces immediate tap.",
+        "your_response": "The wrist control makes this roll dangerous for them: their own weight twists the shoulder, and the damage can come before the tap. As soon as they start to roll, take the rotation off the wrist and follow with your hips. Go on slowly once you both lie still.",
         "targets_outcome": "game-over"
       },
       {
@@ -243,13 +243,13 @@
       {
         "counter": "Straightening trapped arm to remove shoulder pressure",
         "effectiveness": "Low",
-        "your_response": "Wrist rotation makes arm straightening extremely difficult. Increase wrist torque slightly while maintaining hip pressure. The compound lock prevents effective arm extension.",
+        "your_response": "Wrist rotation makes arm straightening extremely difficult. Keep the wrist where it is, without adding torque while they pull, and keep your hips close. The compound lock prevents effective arm extension.",
         "targets_outcome": "game-over"
       },
       {
         "counter": "Sitting back to create space and extract shoulder",
         "effectiveness": "Medium",
-        "your_response": "Follow their backward movement with your hips, maintaining perpendicular angle. Use your bottom leg to prevent them from creating distance. Increase wrist rotation as they attempt to sit back - this often accelerates the tap.",
+        "your_response": "Follow their backward movement with your hips, maintaining perpendicular angle. Use your bottom leg to prevent them from creating distance. Do not add to the wrist rotation while they sit back - their movement loads the shoulder by itself.",
         "targets_outcome": "Standing Position/Bottom"
       }
     ],
@@ -355,7 +355,7 @@
       },
       {
         "question": "How does tarikoplata wrist control stop the forward roll escape that beats a normal omoplata?",
-        "answer": "The wrist control prevents rolling escape by creating rotational torque on the shoulder joint that makes rolling forward extremely dangerous and painful. When the wrist is gripped and rotated, any attempt to roll forward amplifies the rotational stress on the shoulder dramatically, typically forcing an immediate tap. Additionally, the wrist grip allows you to follow and control the opponent's movement if they attempt to roll, maintaining the submission throughout the escape attempt. This transforms what would be an effective escape into a path of increased danger for the opponent.",
+        "answer": "The wrist control prevents rolling escape by creating rotational torque on the shoulder joint that makes rolling forward extremely dangerous and painful. When the wrist is gripped and rotated, any attempt to roll forward amplifies the rotational stress on the shoulder dramatically, and the damage can come before the tap. So take the rotation off the wrist as soon as they start to roll, and follow and control their movement with the grip alone. This transforms what would be an effective escape into a path of increased danger for the opponent.",
         "safety_critical": false,
         "answer_line": "Rolling amplifies shoulder torque",
         "distractors": {
@@ -430,9 +430,9 @@
       },
       {
         "question": "They grip their own hand to block your tarikoplata wrist isolation: how do you break it?",
-        "answer": "When facing a hand-grip defense in competition, use a systematic grip-breaking approach. First, drive your hips forward to increase shoulder pressure, which often forces them to release the grip to post and prevent the sweep. If they maintain the grip, use your free hand to attack their gripping hand by peeling fingers or inserting your hand between theirs to create separation. You can also increase hip pressure while simultaneously pulling their wrist toward you, using your leg and body weight as leverage against their grip strength. If the grip cannot be broken, transition to an omoplata sweep since their defensive grip commits both hands, leaving them unable to post during the reversal.",
+        "answer": "When facing a hand-grip defense in competition, use a systematic grip-breaking approach. Do not press the grip open: when it gives way under pressure, the arm shoots into the lock. Keep your hips close without driving, and use your free hand to attack their gripping hand by peeling fingers or inserting your hand between theirs to create separation. The moment it opens, stop, then go on slowly. If the grip cannot be broken, transition to an omoplata sweep since their defensive grip commits both hands, leaving them unable to post during the reversal.",
         "safety_critical": false,
-        "answer_line": "Drive hips, peel their grip apart",
+        "answer_line": "Hips close, peel their grip apart",
         "distractors": {
           "plausible": [
             "Pull straight back on the wrist",
@@ -460,9 +460,9 @@
       },
       {
         "question": "How do you adjust the tarikoplata finish when your opponent has exceptionally flexible shoulders?",
-        "answer": "Against flexible opponents, the standard finish may not generate sufficient pressure due to their extended range of motion. Increase effectiveness by: maximizing wrist rotation before adding hip drive, as this pre-loads stress regardless of shoulder flexibility; positioning your hips closer to their shoulder to reduce the lever arm and increase pressure at the joint; using your free hand to control their far hip or belt, preventing them from turning into you; and applying a slight upward lift with your leg while extending hips, creating vertical compression in addition to rotational stress. If flexibility still prevents the finish, transition to omoplata sweep since their flexibility becomes a liability when inverted.",
+        "answer": "Do not press harder. A flexible shoulder reaches its first resistance later, so turn the wrist slowly to its own first resistance before you add hip drive; position your hips closer to their shoulder; use your free hand to control their far hip or belt, preventing them from turning into you; and extend your hips slowly. Where the shoulder first resists, stop, hold and wait for the tap, as with everybody else. If flexibility still prevents the finish, transition to omoplata sweep since their flexibility becomes a liability when inverted.",
         "safety_critical": false,
-        "answer_line": "Max wrist rotation, hips in close",
+        "answer_line": "Slow wrist turn, hips in close",
         "distractors": {
           "plausible": [
             "Extend hips further away",

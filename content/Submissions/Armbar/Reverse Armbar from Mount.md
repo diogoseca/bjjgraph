@@ -212,7 +212,7 @@ The Reverse Armbar is an advanced elbow hyperextension technique distinguished b
 ### Key Principles
 
 
-- Bend the trapped arm immediately and grip your own lapel or opposite bicep to resist extension at all costs
+- Bend the trapped arm immediately and grip your own lapel or opposite bicep to resist extension while it is still bent; once it is straight, tap
 
 - Disrupt the rotation early by rolling your body in the same direction as the attacker before they complete the 180-degree turn
 
@@ -262,7 +262,7 @@ The Reverse Armbar is an advanced elbow hyperextension technique distinguished b
 **Reverse Armbar from Failed Standard Armbar**: When opponent defends traditional armbar by turning thumb down or grabbing their gi, immediately rotate into reverse armbar as counter. This is the highest-percentage entry as opponent is already committed to defending standard mechanics. (When to use: When standard armbar is defended but you still have arm control)
 
 
-**Reverse Armbar from Mount Scramble**: During mount escapes when opponent turns to their side, trap their bottom arm and use their escape momentum to facilitate your rotation into reverse armbar. The scramble motion disguises your setup. (When to use: When opponent is actively escaping mount and creates arm isolation)
+**Reverse Armbar from Mount Scramble**: During mount escapes when opponent turns to their side, trap their bottom arm and go with their turn into the reverse armbar, without pulling on the arm while you both move. The scramble motion disguises your setup. (When to use: When opponent is actively escaping mount and creates arm isolation)
 
 
 **Spinning Reverse Armbar from Guard**: From closed guard with arm control, open guard and use leg posts on hips to create space for full 360-degree spin directly into reverse armbar position. This dynamic entry bypasses traditional setup phases. (When to use: Against opponents who defend standard guard armbars effectively)

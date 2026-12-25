@@ -33,7 +33,7 @@ description: "Escaping a Kneebar from 50-50, keep your foot out of their armpit 
     {
       "@type": "HowToStep",
       "name": "Counter-attack opponent's exposed leg with your own kneebar or heel hook threat",
-      "text": "When opponent has committed to their kneebar attack and their own leg becomes accessible—the 50-50 symmetry means both legs are vulnerable simultaneously If successful: Opponent must abandon their attack to defend their own leg, or a mutual submission exchange occurs where the faster or better-positioned practitioner wins",
+      "text": "When opponent has committed to their kneebar attack and their own leg becomes accessible—the 50-50 symmetry means both legs are vulnerable simultaneously If successful: Opponent must abandon their attack to defend their own leg, but if your own knee is already under pressure, tap instead of racing",
       "position": 3
     },
     {
@@ -252,7 +252,7 @@ Successful defense depends on early recognition and proactive response. Once the
 
 - Prevent foot capture: Your foot must never be secured in opponent's armpit—constant foot movement and retraction is your first line of defense
 - Deny hip alignment: If opponent captures your foot, immediately work to prevent their hip from positioning across your knee joint by creating angles
-- Rotate your knee: Turning your knee inward or outward changes the plane of pressure and can relieve or prevent hyperextension
+- Rotate your knee while it is still bent: Turning it inward or outward changes the plane of pressure; once the leg is straight, do not twist, tap
 - Sit up and face opponent: Establishing upper body engagement and facing the attacker neutralizes the kneebar angle and creates escape opportunities
 - Counter-attack their exposed leg: The 50-50 position gives you access to their legs—threatening their knee or heel forces them to address your offense
 - Tap early in training: If the attacker establishes full control with hip across your knee and foot locked, tap immediately rather than risking ligament damage
@@ -286,7 +286,7 @@ Successful defense depends on early recognition and proactive response. Once the
 
 - **When to use**: When opponent has committed to their kneebar attack and their own leg becomes accessible—the 50-50 symmetry means both legs are vulnerable simultaneously
 - **Targets**: [[Positions/Ashi Garami/Inside Ashi-Garami]]
-- **If successful**: Opponent must abandon their attack to defend their own leg, or a mutual submission exchange occurs where the faster or better-positioned practitioner wins
+- **If successful**: Opponent must abandon their attack to defend their own leg, but if your own knee is already under pressure, tap instead of racing
 - **Risk**: Counter-attacking while being attacked creates a race condition—if your technique is slower, you may be submitted before your counter takes effect
 
 ### 4. Bridge and roll to invert the position, using hip elevation to disrupt opponent's hip alignment

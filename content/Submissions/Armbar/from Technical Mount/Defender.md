@@ -274,7 +274,7 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 - Turn your body toward the trapped arm rather than pulling away to prevent full extension and improve escape angles
 - Use your free hand to control the attacker's swinging leg to prevent completion of the step-over
 - Maintain defensive composure under pressure — panic creates arm extension which accelerates the submission
-- If the arm reaches full extension with hips engaged, tap immediately to prevent serious elbow injury
+- If your arm is pulled straight and you cannot bend it again at once, tap immediately; do not wait for the hips to press
 
 
 </section>
@@ -326,7 +326,7 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 <p class="section-subtitle">How do you escape Armbar from Technical Mount?</p>
 
 - Stack defense: follow the attacker as they sit back by bridging forward with hips, driving into them to compress the space and create opportunity to extract the arm and recover guard
-- Hitchhiker escape: rotate toward the trapped arm's direction, rolling to your belly to relieve hyperextension pressure and extract the elbow past the attacker's hip fulcrum
+- Hitchhiker escape, while the elbow is still bent: rotate toward the trapped arm's direction, rolling to your belly to relieve hyperextension pressure and extract the elbow past the attacker's hip fulcrum
 - Bridge during swing-over: time an explosive bridge during the leg transition to displace the attacker's base and recover to closed guard before the armbar is secured
 - Arm extraction and guard recovery: turn the thumb down and pull the elbow tight to your ribs during a momentary grip release, then immediately shrimp to recover half guard or full guard
 
@@ -341,7 +341,7 @@ The critical defensive principle is that a bent arm cannot be armbarred. As long
 
 ### → [[Positions/Closed Guard]]
 
-Time an explosive bridge during the attacker's swing-over phase or sit-back, following their momentum to stack them and recover to closed guard position before the armbar is secured
+Time an explosive bridge during the attacker's swing-over phase, following their momentum to stack them and recover to closed guard position before the armbar is secured
 
 
 

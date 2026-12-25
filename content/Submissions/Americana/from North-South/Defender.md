@@ -27,19 +27,19 @@ description: "Defend against the Americana shoulder lock from North-South. Recog
     {
       "@type": "HowToStep",
       "name": "Connect hands or grip own clothing to resist shoulder rotation",
-      "text": "Mid-stage after figure-four is partially secured but before full rotational pressure is applied If successful: Stalls the submission and forces attacker to work grip breaks, buying time for escape or position change",
+      "text": "Mid-stage after figure-four is partially secured but before the arm begins to turn; if it still turns, tap If successful: Stalls the submission and forces attacker to work grip breaks, buying time for escape or position change",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Explosive hip escape to change body angle and recover guard",
-      "text": "At any stage but most effective before the figure-four is fully locked, timed during attacker's weight shift If successful: Changes the in-line alignment and allows knee insertion for half guard recovery",
+      "text": "Before the figure-four is locked, timed during attacker's weight shift; once it is locked, no explosive move If successful: Changes the in-line alignment and allows knee insertion for half guard recovery",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Bridge toward the attacked arm to disrupt attacker's base",
-      "text": "When the attacker commits weight to the figure-four and their base becomes compromised on one side If successful: Disrupts the attacker's base and weight distribution, potentially allowing arm retraction during their recovery",
+      "text": "Before the arm turns, when the attacker commits weight to the figure-four and their base becomes compromised on one side If successful: Disrupts the attacker's base and weight distribution, potentially allowing arm retraction during their recovery",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend against the Americana shoulder lock from North-South. Recog
       "name": "What defensive options are available against the Americana at different stages of the attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In the early stage before the grip is secured, straighten your arm to deny the figure-four configuration or perform a hip escape to change your body angle. In the mid-stage after partial grip, connect your hands or grab your own clothing to resist the rotation. In the late stage with full rotation, your only option is tapping because fighting a locked Americana risks serious shoulder injury. The earlier you defend, the higher your success rate."
+        "text": "In the early stage before the grip is secured, straighten your arm to deny the figure-four configuration or perform a hip escape to change your body angle. In the mid-stage after partial grip, connect your hands or grab your own clothing to resist the rotation. In the late stage, once the arm turns and you cannot stop it at once, your only option is tapping because fighting a locked Americana risks serious shoulder injury. The earlier you defend, the higher your success rate."
       }
     },
     {
@@ -273,21 +273,21 @@ Defending the Americana from North-South requires early recognition and immediat
 
 ### 2. Connect hands or grip own clothing to resist shoulder rotation
 
-- **When to use**: Mid-stage after figure-four is partially secured but before full rotational pressure is applied
+- **When to use**: Mid-stage after figure-four is partially secured but before the arm begins to turn; if it still turns, tap
 - **Targets**: [[Positions/North-South]]
 - **If successful**: Stalls the submission and forces attacker to work grip breaks, buying time for escape or position change
 - **Risk**: Consumes energy in a grip fight from a disadvantageous position and is not a long-term solution
 
 ### 3. Explosive hip escape to change body angle and recover guard
 
-- **When to use**: At any stage but most effective before the figure-four is fully locked, timed during attacker's weight shift
+- **When to use**: Before the figure-four is locked, timed during attacker's weight shift; once it is locked, no explosive move
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Changes the in-line alignment and allows knee insertion for half guard recovery
 - **Risk**: Requires significant energy expenditure and may expose the far arm if the hip escape is incomplete
 
 ### 4. Bridge toward the attacked arm to disrupt attacker's base
 
-- **When to use**: When the attacker commits weight to the figure-four and their base becomes compromised on one side
+- **When to use**: Before the arm turns, when the attacker commits weight to the figure-four and their base becomes compromised on one side
 - **Targets**: [[Positions/North-South]]
 - **If successful**: Disrupts the attacker's base and weight distribution, potentially allowing arm retraction during their recovery
 - **Risk**: Bridge must be powerful enough to disturb balance or it wastes energy without creating any escape opportunity
@@ -303,7 +303,7 @@ Defending the Americana from North-South requires early recognition and immediat
 <p class="section-subtitle">How do you escape Americana from North-South?</p>
 
 - Hip escape to half guard by inserting knee between bodies during the attacker's grip transition when their weight shifts off center
-- Bridge and turn to turtle position when the attacker commits weight to the figure-four grip and creates a momentary balance vulnerability
+- Before the arm turns, bridge and turn to turtle position when the attacker commits weight to the figure-four grip and creates a momentary balance vulnerability
 - Straighten the arm and pull elbow tight to body before the figure-four completes, denying the grip configuration entirely
 
 

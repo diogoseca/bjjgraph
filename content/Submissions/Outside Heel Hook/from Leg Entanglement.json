@@ -259,7 +259,7 @@
       {
         "counter": "Counter leg entanglement - opponent grabs your exposed foot and initiates their own heel hook or ankle lock attack",
         "effectiveness": "Medium",
-        "your_response": "If you have positional superiority (deeper entanglement, better heel access), accelerate your finish before their counter develops. If in neutral position, disengage your endangered leg by pulling your knee to your chest and circling free, then re-enter with dominant angle.",
+        "your_response": "Do not turn the heel faster to beat their counter. Disengage your endangered leg by pulling your knee to your chest and circling free, then re-enter with dominant angle.",
         "targets_outcome": "Leg Entanglement/Top"
       }
     ],
@@ -450,13 +450,13 @@
       },
       {
         "question": "They grab your exposed foot while you hold the heel cup; what is your priority?",
-        "answer": "Your response depends on your positional advantage. If you have a clearly superior entanglement - deeper hooks, better heel access, and body positioned below the knee line while their counter is still developing - accelerate your finish by immediately applying controlled rotation before their counter becomes dangerous. If you are in a neutral or uncertain position, disengage your endangered leg first by pulling your knee to your chest and circling it free from their grip, then re-enter with a dominant angle. The worst response is to accept a bilateral 50-50 exchange from a previously superior position, because this trades a near-finish for a neutral reset. Recognize the counter early and commit to either finishing fast or disengaging cleanly.",
+        "answer": "Your own leg comes first. Disengage your endangered foot by pulling your knee to your chest and circling it free from their grip, then re-enter with a dominant angle. If you have a clearly superior entanglement and their counter is still developing, you may keep the heel in your grip while you free your foot, but do not turn it, and never turn it faster to beat their counter: that injures them before they can tap. Do not accept a bilateral 50-50 exchange from a previously superior position either, because this trades a near-finish for a neutral reset. Recognize the counter early and disengage cleanly.",
         "safety_critical": false,
-        "answer_line": "Finish fast if clearly ahead",
+        "answer_line": "Free your own foot first",
         "distractors": {
           "plausible": [
             "Always accept the 50-50",
-            "Slow down, reassess position"
+            "Turn the heel before they turn yours"
           ],
           "trap": [
             "Force a 50-50 despite your lead"
@@ -568,7 +568,7 @@
       {
         "error": "Turning away from the opponent to escape, exposing the back",
         "consequence": "Turning away increases the rotational angle available to the attacker for the outside heel hook and also exposes your back for a potential back take if they release the leg attack",
-        "correction": "Turn toward the opponent to reduce the available angle for outside rotation. If you must rotate, roll with the direction of the heel hook rotation, not away from the attacker."
+        "correction": "Turn toward the opponent to reduce the available angle for outside rotation. If you must rotate, turn with the direction of the heel hook, not away from the attacker, and only before the heel turns. Once it turns, tap at once."
       },
       {
         "error": "Waiting too long to tap when rotational pressure is being applied to the knee",

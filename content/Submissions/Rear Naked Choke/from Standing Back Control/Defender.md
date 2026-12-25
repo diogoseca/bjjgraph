@@ -39,7 +39,7 @@ description: "Defending the Rear Naked Choke from Standing Back Control means ho
     {
       "@type": "HowToStep",
       "name": "Controlled drop to turtle position",
-      "text": "When standing defense is failing and the choke is partially locked — change the angle to buy time If successful: Changes the angle of attack, provides the mat as a defensive surface, and opens turtle escape sequences",
+      "text": "When standing defense is failing and the figure-four is not locked yet — change the angle. Once the choke is sealed, tap where you stand If successful: Changes the angle of attack, provides the mat as a defensive surface, and opens turtle escape sequences",
       "position": 4
     }
   ],
@@ -276,7 +276,7 @@ Defending the rear naked choke from standing back control is one of the most urg
 
 ### 4. Controlled drop to turtle position
 
-- **When to use**: When standing defense is failing and the choke is partially locked — change the angle to buy time
+- **When to use**: When standing defense is failing and the figure-four is not locked yet — change the angle. Once the choke is sealed, tap where you stand
 - **Targets**: [[Positions/Back Control/Standing Back Control]]
 - **If successful**: Changes the angle of attack, provides the mat as a defensive surface, and opens turtle escape sequences
 - **Risk**: Opponent may follow to grounded back control with stronger finishing position

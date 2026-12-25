@@ -212,7 +212,7 @@ The danger level escalates significantly with this transition. A kneebar can alr
 ### Execution Steps
 
 
-- **Maintain kneebar pressure**: Continue applying genuine kneebar pressure to force the opponent into a deep bent-knee defensive pos...
+- **Maintain kneebar pressure**: Continue applying genuine kneebar pressure, slowly and never past the first resistance of the knee, ...
 
 - **Identify heel exposure**: As the opponent bends their knee to defend, observe which direction their foot is pointing and which...
 
@@ -224,7 +224,7 @@ The danger level escalates significantly with this transition. A kneebar can alr
 
 - **Clamp and begin rotation**: Squeeze your elbows together, pull the heel tight to your chest, and begin applying slow rotational ...
 
-- **Finish with controlled torque**: Complete the submission by continuing the slow rotational pressure while maintaining your leg entang...
+- **Hold and wait for the tap**: Keep the heel where it is while maintaining your leg entanglement. Keep your legs controlling the op...
 
 
 ### Common Mistakes
@@ -260,7 +260,7 @@ The danger level escalates significantly with this transition. A kneebar can alr
 
 - Protect the heel actively by tucking your foot behind the attacker's body or between their legs where hands cannot reach
 
-- Control your own hip rotation — if a heel hook grip is established, rotate your hips in the direction of torque to relieve pressure
+- Control your own hip rotation — while the heel hook grip is not locked yet, turn your hips the same way as the twist, never against it
 
 - Tap early and without hesitation if the heel hook grip locks and rotation begins — ligament damage occurs before pain
 
@@ -284,9 +284,9 @@ The danger level escalates significantly with this transition. A kneebar can alr
 ### Escape Paths
 
 
-- Straighten leg forcefully during grip transition to prevent heel capture, then work to clear the leg entanglement entirely
+- Straighten the leg without a jerk during the grip transition to prevent heel capture, stopping before the knee is locked, then work to clear the leg entanglement entirely
 
-- Rotate hips in the direction of heel hook torque to relieve pressure, then extract leg while attacker adjusts angle
+- Before the grip is locked, rotate your hips the way they will turn the heel, never against it, and pull the leg out; once the heel turns, tap at once
 
 - Strip attacker's hands from heel before the figure-four grip locks, using both hands to pry and peel their fingers
 

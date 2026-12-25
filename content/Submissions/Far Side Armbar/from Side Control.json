@@ -227,7 +227,7 @@
       {
         "step_number": 7,
         "action": "Apply finishing pressure",
-        "description": "Drive your hips forward and upward toward the ceiling while pulling the wrist toward your chest. The breaking pressure comes from hip extension, not arm strength. The opponent's elbow hyperextends as your hips create a fulcrum point. Apply pressure slowly and progressively over 3-5 seconds, stopping immediately upon tap.",
+        "description": "Drive your hips forward and upward toward the ceiling while pulling the wrist toward your chest. The breaking pressure comes from hip extension, not arm strength. Your hips are the fulcrum, so a small lift is enough. Apply pressure slowly over 3-5 seconds; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap.",
         "timing": "3-5 seconds"
       }
     ],
@@ -259,7 +259,7 @@
       {
         "counter": "Grabbing your gi or leg to create frames",
         "effectiveness": "Low",
-        "your_response": "These grips typically don't prevent the finish if your position is sound; continue applying pressure and their grips will break as the armbar tightens",
+        "your_response": "These grips typically don't prevent the finish if your position is sound; peel the grip open first instead of pressing through it: when it breaks under pressure, the arm shoots straight",
         "targets_outcome": "Side Control/Top"
       }
     ],
@@ -325,13 +325,13 @@
     "flashcards": [
       {
         "question": "Far Side Armbar: what minimum time do you take to finish in training?",
-        "answer": "You should apply finishing pressure progressively over a minimum of 3-5 seconds in training. This slow, controlled application allows your training partner adequate time to recognize the danger and tap safely, preventing sudden hyperextension injuries to the elbow joint. Competition timing may be faster, but training should always prioritize partner safety.",
+        "answer": "You should apply finishing pressure progressively over a minimum of 3-5 seconds in training. This slow, controlled application allows your training partner adequate time to recognize the danger and tap safely, preventing sudden hyperextension injuries to the elbow joint. In competition too the last stretch stays slow and stops when the arm is straight.",
         "safety_critical": true,
         "answer_line": "3-5 seconds minimum",
         "distractors": {
           "plausible": [
             "1-2 seconds is enough",
-            "Speed matches competition"
+            "No minimum with a good partner"
           ],
           "trap": [
             "Snap it on instantly"
@@ -373,7 +373,7 @@
       },
       {
         "question": "Far Side Armbar, they clasp hands in prayer: how do you break it?",
-        "answer": "When opponent clasps hands in prayer defense, you have several options: systematically peel their fingers apart by isolating and breaking individual grips; use your legs and body torque to stress their grip until it breaks; transition to attacking their near arm with kimura or americana; or transition to mount/other positions. Never use sudden explosive force to break the grip as this can cause finger or wrist injuries.",
+        "answer": "When opponent clasps hands in prayer defense, you have several options: systematically peel their fingers apart by isolating and breaking individual grips; use your legs and body torque to stress their grip until it breaks; transition to attacking their near arm with kimura or americana; or transition to mount/other positions. Never use sudden explosive force to break the grip as this can cause finger or wrist injuries, and stop the moment it opens, so that the arm does not shoot straight.",
         "safety_critical": true,
         "answer_line": "Peel fingers, use body torque",
         "distractors": {
@@ -572,7 +572,7 @@
       },
       {
         "action": "Hitchhiker escape by rotating your thumb toward your head and spinning your body",
-        "when_to_use": "When the armbar is nearly locked and you cannot prevent arm extension, as a last-resort escape",
+        "when_to_use": "When the armbar is nearly locked but your elbow is still bent, as a last resort; once the arm is straight, do not spin: tap",
         "targets_outcome": "Side Control/Top",
         "if_successful": "Relieves hyperextension pressure and allows you to spin to your knees, recovering to turtle or top position",
         "risk": "High risk of injury if performed too late or against an opponent with excellent thumb-direction control; only effective when thumb is not properly controlled toward your feet"
@@ -580,7 +580,7 @@
     ],
     "escape_paths": [
       "Clasp hands and turn into attacker to collapse the perpendicular angle, then work back to side control bottom and recover guard",
-      "Hitchhiker escape by rotating thumb toward head and spinning body to relieve pressure, recovering to turtle or top position",
+      "Hitchhiker escape while the elbow is still bent, by rotating thumb toward head and spinning body to relieve pressure, recovering to turtle or top position",
       "Bridge and roll over the trapped arm side during the attacker's transition phase to reverse into their guard",
       "Stack the attacker by driving forward if they sit back, collapsing their leg control and recovering top pressure"
     ],

@@ -173,9 +173,9 @@
       },
       {
         "step_number": 6,
-        "action": "Increase pressure to finish",
-        "description": "Maintain the lateral or forward drive while simultaneously sinking your hips lower to add body weight into the crank. The combination of hand pressure directing the head and hip weight pinning the torso creates a shearing force on the cervical vertebrae that produces the tap. Hold steady pressure rather than pulsing. Release immediately upon any tap signal.",
-        "timing": "2-4 seconds to tap"
+        "action": "Stop at the first resistance",
+        "description": "Maintain the lateral or forward drive while slowly sinking your hips lower to keep their chest pinned. The combination of hand pressure directing the head and hip weight pinning the torso bends the neck, and a neck gives almost no warning: at the first resistance stop, hold there and wait for the tap. If none comes, let go. Release immediately upon any tap signal.",
+        "timing": "Slowly, then hold; let go at once at the tap"
       }
     ],
     "common_counters": [
@@ -200,7 +200,7 @@
       {
         "counter": "Head rotation to align spine with direction of force, neutralizing the crank angle",
         "effectiveness": "Low",
-        "your_response": "Switch the direction of your crank to the opposite side, or transition to forward compression by curling the chin toward the chest. The opponent cannot rotate their head faster than you can redirect grip pressure.",
+        "your_response": "Take the pressure off the neck first. Then change slowly to the opposite side, or to forward compression by curling the chin toward the chest. Never pull against a head that is turning.",
         "targets_outcome": "Mounted Crucifix/Top"
       }
     ],
@@ -261,7 +261,7 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the neck crank from mounted crucifix primarily attack?",
-        "answer": "The cervical spine—specifically the intervertebral discs and facet joints between C1-C7 vertebrae. The crank applies lateral flexion or rotational force that compresses disc material on one side while stretching ligaments on the opposite side, creating pain through mechanical deformation of spinal structures. Secondary targets include the surrounding neck musculature (sternocleidomastoid, scalenes, trapezius) which are forced beyond their normal range of motion.",
+        "answer": "The cervical spine—specifically the intervertebral discs and facet joints between C1-C7 vertebrae. The crank applies lateral flexion or rotational force that compresses disc material on one side while stretching ligaments on the opposite side, creating pain through mechanical deformation of spinal structures. Secondary targets include the surrounding neck musculature (sternocleidomastoid, scalenes, trapezius) which are stretched with it.",
         "safety_critical": false,
         "answer_line": "Cervical spine discs & joints",
         "distractors": {
@@ -351,7 +351,7 @@
       },
       {
         "question": "Your opponent bridges explosively as you lock the head grip in mounted crucifix—what do you do?",
-        "answer": "Post one hand briefly on the mat to ride the bridge while dropping your hips heavier onto their torso. Because their arms are trapped, the bridge lacks the structural support of a normal mount escape—they cannot post or frame. Wait for the bridge to peak and collapse, then re-secure your gable grip as they settle. The failed explosive effort actually fatigues them and creates a brief window of reduced resistance immediately after, which is the ideal moment to re-apply the crank.",
+        "answer": "Post one hand briefly on the mat to ride the bridge while dropping your hips heavier onto their torso. Because their arms are trapped, the bridge lacks the structural support of a normal mount escape—they cannot post or frame. Wait for the bridge to peak and collapse, then re-secure your gable grip as they settle. The failed explosive effort actually fatigues them and creates a brief window of reduced resistance immediately after, which is the ideal moment to take up the crank again, slowly.",
         "safety_critical": false,
         "answer_line": "Post hand, ride bridge, drop hips",
         "distractors": {
@@ -405,7 +405,7 @@
             "To save energy over the choke"
           ],
           "trap": [
-            "Never, chokes are always safer"
+            "When you want a faster finish"
           ]
         }
       }
@@ -457,7 +457,7 @@
       },
       {
         "action": "Explosive bridge timed with attacker's grip transition to disrupt balance and loosen arm traps",
-        "when_to_use": "When attacker shifts weight forward to reach for your head, momentarily compromising their base",
+        "when_to_use": "When attacker shifts weight forward to reach for your head, momentarily compromising their base; once your head is held and pressed, do not bridge, tap",
         "targets_outcome": "Mounted Crucifix/Top",
         "if_successful": "Disrupts the grip attempt and may create enough space to begin arm extraction from loosened leg control",
         "risk": "Failed bridge expends significant energy and may result in deeper control if attacker rides the movement"
@@ -472,7 +472,7 @@
     ],
     "escape_paths": [
       "Extract one arm through hip movement, use it to frame against attacker's head grip, then shrimp to recover half guard or closed guard",
-      "Explosive bridge to create space, turn to turtle position with arms freed during the scramble, then rebuild guard from turtle"
+      "While no grip holds your head: explosive bridge to create space, turn to turtle position with arms freed during the scramble, then rebuild guard from turtle"
     ],
     "favorable_outcomes": [
       {

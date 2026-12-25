@@ -204,14 +204,14 @@
       {
         "step_number": 6,
         "action": "Squeeze knees and clamp the arm",
-        "description": "Clamp both knees tightly together to prevent any arm extraction attempt. The opponent's arm should be sandwiched between your thighs with the elbow crease facing your hips. Any gap between your knees creates an escape route the defender will exploit immediately. Pull the wrist tight to your chest below your chin, securing the arm's position for the finishing pressure application.",
+        "description": "Clamp both knees tightly together to prevent any arm extraction attempt. The opponent's arm should be sandwiched between your thighs with the back of the elbow against your hips. Any gap between your knees creates an escape route the defender will exploit immediately. Pull the wrist tight to your chest below your chin, securing the arm's position for the finishing pressure application.",
         "timing": "1-2 seconds for knee clamp"
       },
       {
         "step_number": 7,
         "action": "Elevate hips for controlled finishing pressure",
-        "description": "With the arm fully controlled between your legs and the wrist anchored to your chest, lift your hips toward the ceiling in a slow, progressive bridge. The breaking pressure comes entirely from hip elevation against the back of the elbow — this generates far more force than arm pulling alone. Apply pressure gradually and steadily, giving your training partner adequate time to recognize the submission and tap before damage occurs.",
-        "timing": "2-4 seconds, slow and progressive"
+        "description": "With the arm fully controlled between your legs and the wrist anchored to your chest, lift your hips toward the ceiling in a slow, progressive bridge. The breaking pressure comes entirely from hip elevation against the back of the elbow — this generates far more force than arm pulling alone. Apply pressure gradually and steadily, giving your training partner adequate time to recognize the submission. Stop lifting when the arm is straight (if it already is, do not lift at all), or earlier if the elbow gives no more, stay at that height and wait for the tap. Then lower your hips before you let the wrist go.",
+        "timing": "2-4 seconds, slow and progressive, then hold"
       }
     ],
     "common_counters": [
@@ -224,7 +224,7 @@
       {
         "counter": "Opponent bridges explosively and follows your swing-over momentum to stack you",
         "effectiveness": "Medium",
-        "your_response": "Ride the bridge by staying heavy on your legs and maintaining hip proximity to their shoulder. Use their upward momentum to accelerate your sit-back. If stacking continues, angle your body away and hook your near leg behind their head to prevent posturing. In worst case, abandon the armbar and recover mount position.",
+        "your_response": "Ride the bridge by staying heavy on your legs and maintaining hip proximity to their shoulder. Do not sit back while they are bridging; when they come down, go on as slowly as before. If stacking continues, angle your body away and hook your near leg behind their head to prevent posturing. In worst case, abandon the armbar and recover mount position.",
         "targets_outcome": "Closed Guard/Top"
       },
       {
@@ -259,7 +259,7 @@
       {
         "error": "Applying extension force by pulling with arms rather than elevating hips upward",
         "consequence": "Inefficient finish that relies on upper body strength, tires the attacker rapidly, and gives the opponent time to establish defensive grips or create escape angles",
-        "correction": "Drive hips upward into the elbow joint while controlling the wrist at chest level — the hip bridge generates far more force than arm pulling and makes the finish mechanically inevitable"
+        "correction": "Raise your hips slowly under the elbow while controlling the wrist at chest level — the hip bridge generates far more force than arm pulling, so a small lift is enough"
       },
       {
         "error": "Sitting back too explosively or throwing yourself backward during the descent",
@@ -307,7 +307,7 @@
     "flashcards": [
       {
         "question": "What does the armbar from technical mount attack, and what forces produce the tap?",
-        "answer": "The armbar targets the elbow joint through controlled hyperextension. The hips drive upward against the posterior aspect of the elbow (the olecranon process of the ulna) while the wrist is anchored to the chest, creating a lever that forces the joint beyond its natural range of extension. The primary structures at risk are the ulnar collateral ligament, the radial collateral ligament, and the annular ligament. Secondary stress affects the shoulder girdle when the defender resists by internally rotating the arm. The breaking mechanism is a first-class lever where the hip fulcrum generates force against a single joint.",
+        "answer": "The armbar targets the elbow joint through controlled hyperextension. The hips drive upward against the posterior aspect of the elbow (the olecranon process of the ulna) while the wrist is anchored to the chest, creating a lever that straightens the arm; past straight the joint is hyperextended. The primary structures at risk are the ulnar collateral ligament, the radial collateral ligament, and the annular ligament. Secondary stress affects the shoulder girdle when the defender resists by internally rotating the arm. The breaking mechanism is a first-class lever where the hip fulcrum generates force against a single joint.",
         "safety_critical": true,
         "answer_line": "Hips lever elbow into hyperextension",
         "distractors": {
@@ -351,7 +351,7 @@
       },
       {
         "question": "After the technical mount swing-over, what indicators confirm the armbar is now inescapable?",
-        "answer": "The armbar becomes mechanically inescapable when the arm is fully extended across your hips with the thumb pointing toward the ceiling, both your knees are pinched tightly together around the upper arm controlling rotation, your hips are positioned directly beneath the elbow joint as the fulcrum, and your leg over the opponent's head prevents them from sitting up or stacking. Once your hips begin driving upward from this configuration, the mechanical advantage is overwhelming — no amount of bicep strength can overcome the leverage of the entire hip structure against a single joint. Specific indicators include the arm becoming rigid and trembling with resistance, the opponent's body beginning to lift as they follow the pressure, and any further hip elevation forcing the joint past its natural range.",
+        "answer": "The armbar becomes mechanically inescapable when the arm is fully extended across your hips with the thumb pointing toward the ceiling, both your knees are pinched tightly together around the upper arm controlling rotation, your hips are positioned directly beneath the elbow joint as the fulcrum, and your leg over the opponent's head prevents them from sitting up or stacking. From this configuration the mechanical advantage is overwhelming — no amount of bicep strength can overcome the leverage of the entire hip structure against a single joint. Specific indicators include the arm becoming rigid and trembling with resistance, the opponent's body beginning to lift as they follow the pressure, and an elbow with no give left. Lift no further then: hold and wait for the tap.",
         "answer_line": "Thumb up, hips under the elbow",
         "distractors": {
           "plausible": [
@@ -490,7 +490,7 @@
       "Turn your body toward the trapped arm rather than pulling away to prevent full extension and improve escape angles",
       "Use your free hand to control the attacker's swinging leg to prevent completion of the step-over",
       "Maintain defensive composure under pressure — panic creates arm extension which accelerates the submission",
-      "If the arm reaches full extension with hips engaged, tap immediately to prevent serious elbow injury"
+      "If your arm is pulled straight and you cannot bend it again at once, tap immediately; do not wait for the hips to press"
     ],
     "recognition_cues": [
       "Attacker shifts weight toward your head from Technical Mount and adjusts their posted leg position closer to your face",
@@ -531,14 +531,14 @@
     ],
     "escape_paths": [
       "Stack defense: follow the attacker as they sit back by bridging forward with hips, driving into them to compress the space and create opportunity to extract the arm and recover guard",
-      "Hitchhiker escape: rotate toward the trapped arm's direction, rolling to your belly to relieve hyperextension pressure and extract the elbow past the attacker's hip fulcrum",
+      "Hitchhiker escape, while the elbow is still bent: rotate toward the trapped arm's direction, rolling to your belly to relieve hyperextension pressure and extract the elbow past the attacker's hip fulcrum",
       "Bridge during swing-over: time an explosive bridge during the leg transition to displace the attacker's base and recover to closed guard before the armbar is secured",
       "Arm extraction and guard recovery: turn the thumb down and pull the elbow tight to your ribs during a momentary grip release, then immediately shrimp to recover half guard or full guard"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Top",
-        "how": "Time an explosive bridge during the attacker's swing-over phase or sit-back, following their momentum to stack them and recover to closed guard position before the armbar is secured"
+        "how": "Time an explosive bridge during the attacker's swing-over phase, following their momentum to stack them and recover to closed guard position before the armbar is secured"
       }
     ],
     "common_errors": [

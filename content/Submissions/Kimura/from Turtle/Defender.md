@@ -67,7 +67,7 @@ description: "In Turtle, hold your own wrist, lapel or belt to block the Kimura.
       "name": "The figure-four is locked from turtle and rotation is starting. What is your first priority and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your immediate priority must be clamping the trapped arm's elbow as tightly as possible to your own body while simultaneously grabbing your own wrist, lapel, or belt with your trapped hand. This creates a structural defense that prevents the attacker from generating the rotational torque needed to damage the shoulder. The reason this takes priority over positional escape is safety - if you try to roll or move before neutralizing the rotational pressure, you risk the attacker finishing the submission during your movement. Stabilize the shoulder first, then work your positional escape. If the pressure is already causing pain, tap immediately rather than attempting a late escape."
+        "text": "Your immediate priority must be clamping the trapped arm's elbow as tightly as possible to your own body while simultaneously grabbing your own wrist, lapel, or belt with your trapped hand. This creates a structural defense that prevents the attacker from generating the rotational torque needed to damage the shoulder. The reason this takes priority over positional escape is safety - if you try to roll or move before neutralizing the rotational pressure, you risk the attacker finishing the submission during your movement. Stabilize the shoulder first, then work your positional escape. If the clamp does not stop the rotation at once, tap immediately: do not wait for pain."
       }
     },
     {
@@ -178,7 +178,7 @@ description: "In Turtle, hold your own wrist, lapel or belt to block the Kimura.
 
 <section id="overview" class="content-section">
 
-Defending the Kimura from turtle requires immediate recognition and decisive action before the attacker can consolidate their figure-four grip and establish chest-to-shoulder control. The turtle position inherently exposes the arms, making Kimura defense a critical skill for anyone who uses turtle as a transitional or recovery position. The defender's primary objective is to prevent the figure-four grip from being established, and if it is established, to deny the attacker the body angle and chest connection needed to generate finishing torque on the shoulder. Unlike defending the Kimura from other positions, turtle defense has the unique challenge that your base is already compromised and you cannot rely on guard retention as a fallback. Instead, the defender must use a combination of arm retraction, grip fighting, rolling mechanics, and positional transitions to either neutralize the attack entirely or convert the situation into a guard recovery. The most dangerous moment is when the attacker secures the figure-four and seals their chest against your shoulder blade, as escape probability drops dramatically once both control elements are in place. Early recognition and prevention are always superior to late-stage escape attempts.
+Defending the Kimura from turtle requires immediate recognition and decisive action before the attacker can consolidate their figure-four grip and establish chest-to-shoulder control. The turtle position inherently exposes the arms, making Kimura defense a critical skill for anyone who uses turtle as a transitional or recovery position. The defender's primary objective is to prevent the figure-four grip from being established, and if it is established, to deny the attacker the body angle and chest connection needed to generate finishing torque on the shoulder. Unlike defending the Kimura from other positions, turtle defense has the unique challenge that your base is already compromised and you cannot rely on guard retention as a fallback. Instead, the defender must use a combination of arm retraction, grip fighting, rolling mechanics, and positional transitions to either neutralize the attack entirely or convert the situation into a guard recovery. The most dangerous moment is when the attacker secures the figure-four and seals their chest against your shoulder blade, as escape probability drops dramatically once both control elements are in place. Early recognition and prevention are always better than a late escape: once the rotation has begun and you cannot stop it, tap.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
@@ -288,7 +288,7 @@ Defending the Kimura from turtle requires immediate recognition and decisive act
 - Roll toward the trapped arm side to invert the position, pulling the attacker over and recovering guard or half guard beneath them while their Kimura angle is disrupted
 - Sit back into the attacker while turning to face them, inserting butterfly hooks or recovering closed guard to neutralize the shoulder lock angle
 - Explosively stand while clamping the elbow tight, using the elevation change to break the attacker's chest connection and transition to a standing grappling position
-- Granby roll away from the trapped arm, using the rotation to extract the arm and recover a defensive guard position
+- Granby roll toward the trapped arm side, chin tucked, before the arm turns, and recover a defensive guard position
 
 
 </section>
@@ -325,7 +325,7 @@ Roll toward the trapped arm side or sit back into the attacker to transition fro
 ### 2. Staying flat and static in turtle after the figure-four grip is established
 
 - **Consequence**: Allows the attacker unlimited time to perfect their angle, seal chest-to-shoulder contact, break your base, and apply the submission with maximum control
-- **Correction**: React immediately to the grip with explosive movement - either roll toward the trapped arm, sit back to guard, or stand up. Every second spent static with the figure-four locked dramatically reduces escape probability.
+- **Correction**: React immediately to the grip, before the figure-four is locked, with one committed movement - either roll toward the trapped arm, sit back to guard, or stand up. Every second spent static with the figure-four locked dramatically reduces escape probability.
 
 ### 3. Rolling away from the trapped arm side (toward the attacker's body)
 

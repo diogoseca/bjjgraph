@@ -51,13 +51,13 @@ description: "The Straight Ankle Lock from Straight Ankle Lock Control wraps the
     {
       "@type": "HowToStep",
       "name": "Arch and Complete the Finish",
-      "text": "Complete the submission by fully arching your back while maintaining the grip clamp on the foot. The combination of hip extension and back arch creates opposing forces that hyperextend the ankle joint and compress the Achilles tendon against your wrist bone. Apply pressure progressively and stop immediately upon receiving any tap signal from your training partner.",
+      "text": "Complete the submission by slowly arching your back while maintaining the grip clamp on the foot. The combination of hip extension and back arch creates opposing forces that hyperextend the ankle joint and compress the Achilles tendon against your wrist bone. Apply pressure slowly; when the ankle gives firm resistance, stop arching, hold there and wait for the tap. Let go immediately at any tap signal from your training partner.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Adjust for Resistance or Transition",
-      "text": "If the initial pressure does not produce a tap and the defender begins turning their foot, re-seat your wrist deeper against the tendon and pull the heel tighter to your armpit before re-initiating the bridge. If the defender has substantially freed their ankle through boot defense, abandon the direct finish and transition to an alternative attack based on their specific defensive movement pattern.",
+      "text": "If the defender begins turning their foot before the ankle gives firm resistance, take the pressure off, re-seat your wrist deeper against the tendon and pull the heel tighter to your armpit before re-initiating the bridge. If the defender has substantially freed their ankle through boot defense, abandon the direct finish and transition to an alternative attack based on their specific defensive movement pattern.",
       "position": 7
     }
   ],
@@ -277,8 +277,8 @@ Finishing the straight ankle lock from established control requires mastering th
 3. **Secure the Grip Configuration**: Clasp your hands together using either a figure-four grip with the free hand grabbing your own wrist, or a Gable grip with palms pressed together. Pull the heel tight into your armpit pocket so no space remains between the foot and your body. The grip locks the foot in position and prevents boot defense rotation. (Timing: 1-2 seconds)
 4. **Clamp Foot to Chest**: Squeeze your elbows tight against your ribs and pull the opponent's foot firmly against your sternum. This eliminates the gap that allows them to rotate their ankle free. Your upper arms create a vise around their lower leg while the forearm stays firmly pressed into the Achilles tendon to maintain the submission fulcrum. (Timing: Immediate)
 5. **Initiate Hip Extension**: Drive your hips forward and upward in a controlled bridging motion while simultaneously arching your upper back away from the opponent. The hip extension creates the primary force vector against the ankle joint. Focus on pushing your belt line toward the ceiling rather than pulling with your arms—the posterior chain generates far more force than grip strength alone. (Timing: 2-3 seconds progressive)
-6. **Arch and Complete the Finish**: Complete the submission by fully arching your back while maintaining the grip clamp on the foot. The combination of hip extension and back arch creates opposing forces that hyperextend the ankle joint and compress the Achilles tendon against your wrist bone. Apply pressure progressively and stop immediately upon receiving any tap signal from your training partner. (Timing: 1-3 seconds progressive)
-7. **Adjust for Resistance or Transition**: If the initial pressure does not produce a tap and the defender begins turning their foot, re-seat your wrist deeper against the tendon and pull the heel tighter to your armpit before re-initiating the bridge. If the defender has substantially freed their ankle through boot defense, abandon the direct finish and transition to an alternative attack based on their specific defensive movement pattern. (Timing: Ongoing assessment)
+6. **Arch and Complete the Finish**: Complete the submission by slowly arching your back while maintaining the grip clamp on the foot. The combination of hip extension and back arch creates opposing forces that hyperextend the ankle joint and compress the Achilles tendon against your wrist bone. Apply pressure slowly; when the ankle gives firm resistance, stop arching, hold there and wait for the tap. Let go immediately at any tap signal from your training partner. (Timing: 3-5 seconds, slowly, then hold)
+7. **Adjust for Resistance or Transition**: If the defender begins turning their foot before the ankle gives firm resistance, take the pressure off, re-seat your wrist deeper against the tendon and pull the heel tighter to your armpit before re-initiating the bridge. If the defender has substantially freed their ankle through boot defense, abandon the direct finish and transition to an alternative attack based on their specific defensive movement pattern. (Timing: Ongoing assessment)
 
 
 </section>

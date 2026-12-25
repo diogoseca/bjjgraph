@@ -177,7 +177,7 @@
       {
         "step_number": 6,
         "action": "Finish with body mechanics",
-        "description": "Complete the choke by expanding your chest against their back while simultaneously squeezing your arms together. Arch slightly backward to increase the pressure on both carotid arteries. The finish should feel like you are trying to touch your own elbows together behind their neck. Maintain hook control throughout to prevent any last-moment escape attempts.",
+        "description": "Complete the choke by expanding your chest against their back while simultaneously squeezing your arms together. Arch slightly backward to increase the pressure on both carotid arteries. The finish should feel like you are trying to touch your own elbows together behind their neck. Maintain hook control throughout to prevent any last-moment escape attempts. When the forearm and the sleeve have closed both sides of the neck, stay at that pressure, however much closer your elbows could still come. Let go of the sleeve at once at the tap, or if they go limp or quiet.",
         "timing": "3-5 seconds (slow and controlled in training)"
       }
     ],
@@ -294,16 +294,16 @@
       },
       {
         "question": "What are the key indicators that the choke is properly set and the opponent is close to tapping?",
-        "answer": "The opponent's hand fighting becomes weaker or more frantic, their breathing changes to rapid gasping, and their body may begin to stiffen or go slack. The forearm should feel locked against the neck with no gaps between the radius bone and the carotid. When you squeeze, you should feel bilateral pressure through both the forearm and sleeve connection. If the opponent's face changes color or they stop resisting entirely, be prepared for an immediate tap or loss of consciousness and apply pressure slowly.",
+        "answer": "The opponent's hand fighting becomes frantic and their face may change color. The forearm should feel locked against the neck with no gaps between the radius bone and the carotid. When you squeeze, you should feel bilateral pressure through both the forearm and sleeve connection. Hold that pressure, add nothing and wait for the tap. If their hands weaken, their body goes slack or they stop resisting, let go at once: they are passing out.",
         "safety_critical": true,
-        "answer_line": "Weak grip fight, gasping breath",
+        "answer_line": "No gap left, hands turn frantic",
         "distractors": {
           "plausible": [
             "They start posturing up",
             "Opponent bridges and shrimps"
           ],
           "trap": [
-            "Release, assuming they tapped"
+            "They go quiet, so squeeze on"
           ]
         }
       },
@@ -559,7 +559,7 @@
       },
       {
         "question": "What defensive options are available against the Short Choke at different stages of completion?",
-        "answer": "Before the forearm crosses the neck: maintain two-on-one grip control on the choking arm and keep chin tucked to physically block threading. After the forearm crosses but before the sleeve grip: strip the forearm with both hands while turning toward the underhook side to escape. After the sleeve grip is established: target the sleeve connection itself with both hands to break the anchor before addressing the forearm. Once fully locked and tightening: tuck chin, make one attempt to peel the sleeve grip, and if pressure increases, tap immediately.",
+        "answer": "Before the forearm crosses the neck: maintain two-on-one grip control on the choking arm and keep chin tucked to physically block threading. After the forearm crosses but before the sleeve grip: strip the forearm with both hands while turning toward the underhook side to escape. After the sleeve grip is established: target the sleeve connection itself with both hands to break the anchor before addressing the forearm. Once fully locked and tightening: tuck chin, make one attempt to peel the sleeve grip, and if it does not open at once, tap immediately.",
         "safety_critical": false,
         "answer_line": "Strip forearm before sleeve locks",
         "distractors": {

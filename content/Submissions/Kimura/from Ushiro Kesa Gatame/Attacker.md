@@ -45,13 +45,13 @@ description: "From Ushiro Kesa Gatame, your Kimura needs little grip fighting. S
     {
       "@type": "HowToStep",
       "name": "Apply progressive rotational pressure",
-      "text": "Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotation rather than arm strength alone. Drive through your hips and core to generate torque while maintaining the elbow-hip fulcrum. The shoulder joint approaches its anatomical limit of internal rotation gradually—maintain steady pressure and monitor for the tap signal.",
+      "text": "Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotation rather than arm strength alone. Drive through your hips and core to generate torque while maintaining the elbow-hip fulcrum. The shoulder comes to its end gradually: at the first firm resistance stop turning, hold there and wait for the tap.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish and release on tap",
-      "text": "Drive the opponent's forearm past the plane of their back while maintaining the elbow pinned securely against your hip. The combined internal rotation and fixed elbow position creates the breaking mechanism against the rotator cuff complex. Hold steady finishing pressure until the tap is received, then immediately stop rotation and release the grip following proper release protocol.",
+      "text": "If the arm still turns freely, bring the opponent's forearm a little further behind their back, slowly, with the elbow pinned securely against your hip, and stop where the shoulder first resists firmly. The combined internal rotation and fixed elbow position loads the rotator cuff complex, so little force is needed. Hold there without adding to it until the tap is received, then immediately take the pressure off and release the grip following proper release protocol.",
       "position": 6
     }
   ],
@@ -79,7 +79,7 @@ description: "From Ushiro Kesa Gatame, your Kimura needs little grip fighting. S
       "name": "Rotating the arm in this Kimura, what sensation signals the shoulder's limit, and what then?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As you rotate the forearm toward the mat you will feel the opponent's elbow and shoulder hit a hard stop where the joint stops yielding and the arm refuses to rotate any further—this is the anatomical limit of internal rotation, and tissue damage begins immediately past it. At that instant apply no additional force: hold steady pressure, watch and feel for the tap, and release the moment it comes. Crossing that limit explosively is what causes rotator cuff tears and dislocations."
+        "text": "As you rotate the forearm toward the mat you will feel the opponent's elbow and shoulder resist firmly, and soon after the arm refuses to rotate any further—that hard stop is the anatomical limit of internal rotation, and tissue damage begins immediately past it. At the first firm resistance apply no additional force: hold steady pressure, watch and feel for the tap, and release the moment it comes. Crossing that limit explosively is what causes rotator cuff tears and dislocations."
       }
     },
     {
@@ -270,8 +270,8 @@ Attacking the Kimura from Ushiro Kesa Gatame leverages your dominant chest press
 2. **Thread figure-four grip under tricep**: Slide your far hand underneath the opponent's tricep from the outside, reaching through to grip your own wrist in a figure-four configuration. Keep your elbows squeezed tight against your ribs during the threading motion to prevent the opponent from inserting their free hand between your arms and their trapped limb. (Timing: 2-3 seconds)
 3. **Pin elbow to near-side hip**: Drive the opponent's elbow down firmly against your near-side hip, establishing the critical fulcrum point for the shoulder lock. Their forearm should angle upward with their hand pointing toward the ceiling. This elbow-hip connection is the mechanical foundation—without it, rotational force dissipates through the entire arm rather than isolating the shoulder. (Timing: 1-2 seconds)
 4. **Adjust body angle for optimal leverage**: Rotate your torso slightly toward the opponent's head to optimize the leverage angle on their shoulder joint. This adjustment ensures the rotational force travels directly through the shoulder's weakest plane of internal rotation resistance. Your chest remains connected to their upper torso throughout, preventing bridging or space creation. (Timing: 1 second)
-5. **Apply progressive rotational pressure**: Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotation rather than arm strength alone. Drive through your hips and core to generate torque while maintaining the elbow-hip fulcrum. The shoulder joint approaches its anatomical limit of internal rotation gradually—maintain steady pressure and monitor for the tap signal. (Timing: 3-5 seconds in training)
-6. **Complete the finish and release on tap**: Drive the opponent's forearm past the plane of their back while maintaining the elbow pinned securely against your hip. The combined internal rotation and fixed elbow position creates the breaking mechanism against the rotator cuff complex. Hold steady finishing pressure until the tap is received, then immediately stop rotation and release the grip following proper release protocol. (Timing: Immediate release on tap)
+5. **Apply progressive rotational pressure**: Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotation rather than arm strength alone. Drive through your hips and core to generate torque while maintaining the elbow-hip fulcrum. The shoulder comes to its end gradually: at the first firm resistance stop turning, hold there and wait for the tap. (Timing: 3-5 seconds in training)
+6. **Complete the finish and release on tap**: If the arm still turns freely, bring the opponent's forearm a little further behind their back, slowly, with the elbow pinned securely against your hip, and stop where the shoulder first resists firmly. The combined internal rotation and fixed elbow position loads the rotator cuff complex, so little force is needed. Hold there without adding to it until the tap is received, then immediately take the pressure off and release the grip following proper release protocol. (Timing: Immediate release on tap)
 
 
 </section>

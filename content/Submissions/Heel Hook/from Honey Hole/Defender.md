@@ -39,7 +39,7 @@ description: "Defend against the heel hook from Honey Hole with early recognitio
     {
       "@type": "HowToStep",
       "name": "Inversion escape — roll away from opponent while threading free leg to disrupt the triangle",
-      "text": "When the opponent's triangle is slightly loose during a grip adjustment or transition — requires a momentary window of reduced control If successful: Extracts your leg from the entanglement and allows you to recover to open guard or half guard",
+      "text": "When the opponent's triangle is slightly loose during a grip adjustment or transition — requires a momentary window of reduced control, and only while no hand holds your heel If successful: Extracts your leg from the entanglement and allows you to recover to open guard or half guard",
       "position": 4
     }
   ],
@@ -83,7 +83,7 @@ description: "Defend against the heel hook from Honey Hole with early recognitio
       "name": "How should you position your free leg while trapped in the Honey Hole?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Keep your free leg actively mobile — use it to post on the mat for escape leverage, push against the opponent's hip to create space, or hook their legs to initiate counter-entanglement into 50-50 guard. Never let the opponent control both legs simultaneously, as this eliminates all escape options. If the opponent reaches for your free leg, that divided attention creates a window to explosively escape with your trapped leg."
+        "text": "Keep your free leg actively mobile — use it to post on the mat for escape leverage, push against the opponent's hip to create space, or hook their legs to initiate counter-entanglement into 50-50 guard. Never let the opponent control both legs simultaneously, as this eliminates all escape options. If the opponent reaches for your free leg, that divided attention creates a window to pull your trapped leg out, as long as nobody holds the heel."
       }
     },
     {
@@ -230,7 +230,7 @@ Defending the heel hook from Honey Hole is one of the most urgent defensive chal
 
 - React immediately when you feel the inside leg triangle forming — every second of delay exponentially reduces your escape probability
 - Prevent heel exposure at all costs by tucking your foot and curling your toes toward your own body, denying the attacker access to the cup grip
-- Commit fully to escape attempts with explosive force — half-committed escapes fail and burn critical energy while the attacker tightens control
+- Commit fully to escape attempts before the heel is held — half-committed escapes fail and burn critical energy while the attacker tightens control; once the heel turns, an explosive move injures the knee: tap
 - Recognize when escape is no longer viable and tap immediately — the knee provides no pain warning before structural failure occurs
 - Keep your free leg mobile and actively posting to maintain at least one point of leverage for escape attempts
 - Align your knee with your toes at all times — if your knee and foot point different directions, you are in maximum danger of ligament damage
@@ -270,7 +270,7 @@ Defending the heel hook from Honey Hole is one of the most urgent defensive chal
 
 ### 4. Inversion escape — roll away from opponent while threading free leg to disrupt the triangle
 
-- **When to use**: When the opponent's triangle is slightly loose during a grip adjustment or transition — requires a momentary window of reduced control
+- **When to use**: When the opponent's triangle is slightly loose during a grip adjustment or transition — requires a momentary window of reduced control, and only while no hand holds your heel
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Extracts your leg from the entanglement and allows you to recover to open guard or half guard
 - **Risk**: Failed inversion can worsen your position by giving the opponent a deeper entanglement and better angle for the finish
@@ -285,8 +285,8 @@ Defending the heel hook from Honey Hole is one of the most urgent defensive chal
 
 <p class="section-subtitle">How do you escape Heel Hook from Honey Hole?</p>
 
-- Explosive hip rotation into 50-50 guard — rotate your entire body toward opponent's legs to establish symmetrical entanglement and neutralize their inside position
-- Inversion escape to turtle or open guard — roll away from the opponent while threading your free leg to disrupt the triangle configuration
+- Explosive hip rotation into 50-50 guard before the heel is held — rotate your entire body toward opponent's legs to establish symmetrical entanglement and neutralize their inside position
+- Inversion escape to turtle or open guard, only before the heel is held — roll away from the opponent while threading your free leg to disrupt the triangle configuration
 - Grip strip to standing — clear the heel grip with two-on-one fighting, extract your leg during the brief window, and stand up to disengage completely
 
 
@@ -330,7 +330,7 @@ Execute explosive hip rotation into 50-50 guard before the opponent secures the 
 ### 4. Half-committed escape attempts using partial rotation or weak hip movement
 
 - **Consequence**: Partial rotation fails to break the triangle and burns energy while the opponent adjusts and tightens control. Subsequent escape attempts become less likely to succeed with each failure.
-- **Correction**: Commit 100% to your chosen escape direction with maximum explosive force. A fully committed escape in the first 2 seconds has far higher success than multiple half-hearted attempts spread over 10 seconds.
+- **Correction**: Before the heel is held, commit 100% to your chosen escape direction. Once it is held, no explosive move: tap when it turns. A fully committed escape in the first 2 seconds has far higher success than multiple half-hearted attempts spread over 10 seconds.
 
 ### 5. Allowing the opponent to control both legs by neglecting free leg positioning
 

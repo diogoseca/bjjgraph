@@ -39,7 +39,7 @@ description: "Defending the Omoplata from Guard depends on how far it has gone. 
     {
       "@type": "HowToStep",
       "name": "Turn palm up and hitchhiker escape to reduce shoulder rotation",
-      "text": "When Omoplata is nearly locked and other escapes have failed - this is a last-resort technique that reduces immediate injury risk while you work to create an escape angle If successful: Reduce shoulder pressure enough to create time for forward roll or arm extraction",
+      "text": "When the omoplata is nearly locked - one last try to create an escape angle; if the pressure stays, tap If successful: Reduce shoulder pressure enough to create time for forward roll or arm extraction",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defending the Omoplata from Guard depends on how far it has gone. 
       "name": "How does turning your palm up ease omoplata pressure, and why is it not an escape by itself?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Turning the palm up (supination) externally rotates the forearm and partially counteracts the internal rotation being forced on the shoulder by the Omoplata pressure. This changes the angle of force on the rotator cuff and glenohumeral joint, reducing the acute rotational stress and buying additional time before the tap threshold. However, it is insufficient as a standalone escape because it does not address the leg triangle trapping the arm or the hip connection driving the pressure. The attacker can adjust by tightening their leg squeeze and walking their hips closer, eventually overcoming the supination defense. It must be combined with a forward roll, stack, or arm extraction to actually escape."
+        "text": "Turning the palm up (supination) externally rotates the forearm and partially counteracts the internal rotation being forced on the shoulder by the Omoplata pressure. This changes the angle of force on the rotator cuff and glenohumeral joint, reducing the acute rotational stress and buying a moment, no more: if the pressure stays, tap. However, it is insufficient as a standalone escape because it does not address the leg triangle trapping the arm or the hip connection driving the pressure. The attacker can adjust by tightening their leg squeeze and walking their hips closer, eventually overcoming the supination defense. It must be combined with a forward roll, stack, or arm extraction to actually escape."
       }
     },
     {
@@ -99,7 +99,7 @@ description: "Defending the Omoplata from Guard depends on how far it has gone. 
       "name": "Which signals mean you should tap to a locked omoplata instead of continuing to escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when: you feel pressure on the shoulder joint that you cannot relieve through any movement; your trapped arm has been fully rotated with elbow past your hip line and you cannot create any movement; the attacker has full hip connection with their weight driving forward and your far arm is controlled preventing any escape; you have already failed an escape attempt and are now flattened with pressure increasing. Additionally, if you feel any popping, clicking, or sudden change in shoulder joint tension, tap instantly as these indicate structural failure beginning. Do not wait for sharp pain - shoulder injuries in the Omoplata position escalate rapidly once tissue limits are reached."
+        "text": "Tap immediately when: you feel pressure on the shoulder joint that you cannot relieve at once; your trapped arm has been fully rotated with elbow past your hip line and you cannot create any movement; the attacker has full hip connection with their weight driving forward and your far arm is controlled preventing any escape; you have already failed an escape attempt and are now flattened with pressure increasing. Additionally, if you feel any popping, clicking, or sudden change in shoulder joint tension, tap instantly as these indicate structural failure beginning. Do not wait for sharp pain - shoulder injuries in the Omoplata position escalate rapidly once tissue limits are reached."
       }
     }
   ]
@@ -278,7 +278,7 @@ Defending the Omoplata from Guard requires early recognition, immediate posture 
 
 ### 4. Turn palm up and hitchhiker escape to reduce shoulder rotation
 
-- **When to use**: When Omoplata is nearly locked and other escapes have failed - this is a last-resort technique that reduces immediate injury risk while you work to create an escape angle
+- **When to use**: When the omoplata is nearly locked - one last try to create an escape angle; if the pressure stays, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Reduce shoulder pressure enough to create time for forward roll or arm extraction
 - **Risk**: Does not escape the position on its own - only buys time. If opponent recognizes and adjusts grip, they can re-establish full pressure. Must be combined with another escape.

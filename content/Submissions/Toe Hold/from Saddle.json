@@ -195,14 +195,14 @@
       {
         "step_number": 6,
         "action": "Apply Controlled Rotational Pressure",
-        "description": "Use your entire upper body to apply gradual twisting pressure on the foot. Drive the rotation with your chest and shoulders, not just your arms. Maintain hip pressure through the saddle throughout to prevent the opponent from rolling or straightening their leg to relieve the stress.",
+        "description": "Use your entire upper body to twist the foot gradually, only until the slack is gone from the ankle. Drive the rotation with your chest and shoulders, not just your arms. Maintain hip pressure through the saddle throughout to prevent the opponent from rolling or straightening their leg to relieve the stress.",
         "timing": "5-7 seconds minimum from start of pressure to finish"
       },
       {
         "step_number": 7,
         "action": "Complete the Finish",
-        "description": "Continue controlled rotational pressure while adding slight hip extension to increase mechanical advantage on the ankle ligaments. Monitor the opponent closely for tap signals. Release immediately upon any verbal or physical tap, maintaining light contact until your partner confirms they are okay.",
-        "timing": "Continue until tap or release"
+        "description": "When the slack is gone, add nothing, neither rotation nor hip extension: hold there, watch the opponent closely and wait for the tap. Release immediately upon any verbal or physical tap, maintaining light contact until your partner confirms they are okay.",
+        "timing": "Hold at the first resistance until the tap, or let go"
       }
     ],
     "common_counters": [
@@ -227,7 +227,7 @@
       {
         "counter": "Rolling in the direction of the twist to relieve rotational pressure on the ankle joint",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll with your body weight while maintaining grip tension. The roll can actually tighten your saddle control if you ride it correctly, and you can reapply rotational pressure once the roll stalls.",
+        "your_response": "Follow the roll with your body weight and keep the grip without turning the foot. The roll can actually tighten your saddle control if you ride it correctly, and you can go on slowly once the roll stalls.",
         "targets_outcome": "Saddle/Top"
       }
     ],
@@ -470,7 +470,7 @@
     "escape_paths": [
       "Strip the toe hold grip using two-on-one hand fighting on the figure-four, then address the underlying saddle position through standard leg entanglement escapes",
       "Frame on opponent's hips during the grip transition to create space for leg extraction, recovering to closed guard or open guard",
-      "Roll in the direction of rotational pressure to temporarily relieve ankle stress, then pummel legs to escape the saddle entanglement"
+      "Before the foot turns, roll in the direction of rotational pressure to relieve ankle stress, then pummel legs to escape the saddle entanglement"
     ],
     "favorable_outcomes": [
       {

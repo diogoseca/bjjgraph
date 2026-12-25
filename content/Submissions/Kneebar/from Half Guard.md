@@ -87,7 +87,7 @@ description: "The Kneebar from Half Guard begins underneath with a deep underhoo
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kneebar from Half Guard",
-  "description": "The Kneebar from Half Guard is a leg-lock submission where the bottom player isolates the opponent's trapped leg and arches the hips against the front of the knee to hyperextend the joint until they tap.",
+  "description": "The Kneebar from Half Guard is a leg-lock submission where the bottom player isolates the opponent's trapped leg and arches the hips just above the kneecap until the knee gives no more, then holds for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -97,7 +97,7 @@ description: "The Kneebar from Half Guard begins underneath with a deep underhoo
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Kneebar from Half Guard is a leg-lock submission where the bottom player isolates the opponent's trapped leg and arches the hips against the front of the knee to hyperextend the joint until they tap.**
+**The Kneebar from Half Guard is a leg-lock submission where the bottom player isolates the opponent's trapped leg and arches the hips just above the kneecap until the knee gives no more, then holds for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Leg Lock</span>

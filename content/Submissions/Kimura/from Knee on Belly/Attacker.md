@@ -95,7 +95,7 @@ description: "Your knee pressure sets up the Kimura from Knee on Belly. Thread y
       "name": "What is the breaking point indicator that tells you the Kimura is about to cause injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The critical indicator is when the opponent's forearm passes the plane of their back during rotation. Before this point, the shoulder has natural range of motion and the opponent can still resist. Once the forearm crosses the back plane, the rotator cuff is under maximum torsional load and injury becomes imminent. In training, apply pressure progressively and never rotate past this threshold without a tap. Additional indicators include visible grimacing and involuntary body tensing."
+        "text": "The critical indicator is when the opponent's forearm passes the plane of their back during rotation. Before this point, the shoulder has natural range of motion and the opponent can still resist. Once the forearm crosses the back plane, the rotator cuff is under maximum torsional load and injury becomes imminent. So do not wait for it: turn slowly, stop at the first firm resistance, hold and wait for the tap. Additional indicators include visible grimacing and involuntary body tensing."
       }
     },
     {

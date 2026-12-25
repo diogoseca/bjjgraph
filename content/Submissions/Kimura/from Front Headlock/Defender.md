@@ -75,7 +75,7 @@ description: "The Kimura from Front Headlock begins when their grip moves from y
       "name": "The front headlock Kimura figure-four is already locked on you — what defenses remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the figure-four is locked, your primary defense is clasping your hands together using a gable grip or grabbing your own thigh to prevent rotation. Simultaneously, turn your body toward the opponent to reduce the effective lever arm on your shoulder. You can also try driving forward and sitting through to reverse position, though this carries risk if timed poorly. If none of these options work and rotation begins, roll toward the Kimura side to temporarily relieve pressure while working to extract the arm. Tap immediately if these layered defenses fail."
+        "text": "Once the figure-four is locked, your primary defense is clasping your hands together using a gable grip or grabbing your own thigh to prevent rotation. Simultaneously, turn your body toward the opponent to reduce the effective lever arm on your shoulder. You can also try driving forward and sitting through to reverse position, though this carries risk if timed poorly. If rotation begins, roll toward the Kimura side at once: one try, and if your arm still turns, tap."
       }
     },
     {

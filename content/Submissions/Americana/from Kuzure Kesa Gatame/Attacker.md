@@ -57,7 +57,7 @@ description: "Your Kuzure Kesa Gatame has isolated the arm, so the Americana nee
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure and monitor for tap",
-      "text": "Continue the arc progressively while maintaining constant hip pressure to prevent bridging escapes. Monitor your opponent's body language, breathing, and limbs for any tap signal including verbal taps, hand taps, foot taps, or distress vocalizations. Never jerk or spike the pressure. Release immediately upon any tap signal and carefully return the arm to neutral.",
+      "text": "Continue the arc progressively while maintaining constant hip pressure to prevent bridging escapes. Leave their hand where the shoulder first gives firm resistance, even if it is not near the hip yet, hold it there and wait for the tap. Monitor your opponent's body language, breathing, and limbs for any tap signal including verbal taps, hand taps, foot taps, or distress vocalizations. Never jerk or spike the pressure. At any tap signal stop the pressure at once, then open the figure-four and carefully return the arm to neutral.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "Your Kuzure Kesa Gatame has isolated the arm, so the Americana nee
       "name": "They straighten the trapped arm as you thread the figure-four — what is your adjustment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Abandon the americana and immediately transition to the armbar. Their straightened arm is the exact setup for an armbar finish. Maintain your wrist grip, pivot your hips over their extended arm, and apply downward pressure on the elbow joint. The arm extension that defeats the americana creates a higher-percentage armbar opportunity. This americana-to-armbar chain is the fundamental attacking dilemma from this position."
+        "text": "Abandon the americana and immediately transition to the armbar. Their straightened arm is the exact setup for an armbar finish. Maintain your wrist grip, pivot your hips over their extended arm, and press down on the elbow slowly, until the arm is straight or gives no more before that, where you hold for the tap. The arm extension that defeats the americana creates a higher-percentage armbar opportunity. This americana-to-armbar chain is the fundamental attacking dilemma from this position."
       }
     },
     {
@@ -315,7 +315,7 @@ Attacking with the Americana from Kuzure Kesa Gatame leverages the position's in
 4. **Thread the figure-four grip**: Slide your far-side arm underneath their elbow, threading from the outside inward until you can clasp your own wrist in a figure-four configuration. Keep the wrist pinned with constant downward pressure from your near hand throughout the entire threading process to prevent arm recovery or hitchhiker escape. (Timing: 2-3 seconds for careful threading without losing wrist control)
 5. **Adjust hip angle for optimal leverage**: Shift your hip pressure vector slightly so it drives through their shoulder at approximately 45 degrees toward the mat surface. This angular adjustment maximizes the rotational force you can generate on the glenohumeral joint during the paint and prevents them from absorbing pressure by flattening their shoulder blade. (Timing: 1 second for subtle angle adjustment)
 6. **Paint the arm toward the hip**: Begin sliding their hand along the mat in a controlled arc toward their hip while simultaneously applying upward pressure on their elbow through your figure-four grip. This coordinated dual motion creates external rotation at the shoulder joint that attacks the rotator cuff and capsular ligaments. Move slowly and progressively over three to five seconds. (Timing: 3-5 seconds of progressive pressure)
-7. **Apply finishing pressure and monitor for tap**: Continue the arc progressively while maintaining constant hip pressure to prevent bridging escapes. Monitor your opponent's body language, breathing, and limbs for any tap signal including verbal taps, hand taps, foot taps, or distress vocalizations. Never jerk or spike the pressure. Release immediately upon any tap signal and carefully return the arm to neutral. (Timing: Ongoing until tap - maintain controlled pressure throughout)
+7. **Apply finishing pressure and monitor for tap**: Continue the arc progressively while maintaining constant hip pressure to prevent bridging escapes. Leave their hand where the shoulder first gives firm resistance, even if it is not near the hip yet, hold it there and wait for the tap. Monitor your opponent's body language, breathing, and limbs for any tap signal including verbal taps, hand taps, foot taps, or distress vocalizations. Never jerk or spike the pressure. At any tap signal stop the pressure at once, then open the figure-four and carefully return the arm to neutral. (Timing: Slowly to firm resistance, then hold without adding pressure until the tap)
 
 
 </section>

@@ -75,7 +75,7 @@ description: "Under Ushiro Kesa Gatame, the Kimura goes for your far arm, so kee
       "name": "What defensive options exist once the figure-four grip is fully locked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the figure-four is locked, immediately grab your own thigh or shorts to anchor the arm and prevent rotation. Alternatively, before they begin to rotate, straighten your arm steadily to break the grip configuration. Your best option is an explosive bridge toward the Kimura side combined with a hip escape to disrupt the attacker's base. If rotation has already begun and you feel significant pressure on your shoulder, tap immediately rather than risking injury."
+        "text": "Once the figure-four is locked, immediately grab your own thigh or shorts to anchor the arm and prevent rotation. Alternatively, before they begin to rotate, straighten your arm steadily to break the grip configuration. Your best option is an explosive bridge toward the Kimura side combined with a hip escape to disrupt the attacker's base. Both only before they begin to rotate: once the arm turns, do not bridge, tap immediately."
       }
     },
     {

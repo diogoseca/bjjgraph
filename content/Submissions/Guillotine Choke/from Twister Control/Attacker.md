@@ -57,7 +57,7 @@ description: "A Guillotine Choke from Twister Control is timed to the turn. Drop
     {
       "@type": "HowToStep",
       "name": "Complete the finish",
-      "text": "Continue tightening by shrinking the space between your elbows and your body. If the opponent attempts to posture, use your legs to break their posture back down. Maintain steady pressure until the tap, verbal submission, or referee stoppage; if they go limp, let go at once. Release immediately upon any submission signal.",
+      "text": "Tighten by shrinking the space between your elbows and your body until both sides of the neck are closed, and no further. If the opponent attempts to posture, use your legs to break their posture back down. Maintain steady pressure until the tap, verbal submission, or referee stoppage; if they go limp, let go at once. Release immediately upon any submission signal.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "A Guillotine Choke from Twister Control is timed to the turn. Drop
       "name": "What anatomical structures does the guillotine choke from Twister Control primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The guillotine primarily compresses the bilateral carotid arteries to restrict blood flow to the brain, causing unconsciousness. Secondary pressure may affect the trachea and windpipe. The high-elbow variation targets the carotids more precisely by angling the blade of the wrist into the arterial groove on the side of the neck, reducing trachea contact."
+        "text": "The guillotine primarily compresses the bilateral carotid arteries to restrict blood flow to the brain, so the opponent has only a few seconds to tap. Secondary pressure may affect the trachea and windpipe. The high-elbow variation targets the carotids more precisely by angling the blade of the wrist into the arterial groove on the side of the neck, reducing trachea contact."
       }
     },
     {
@@ -278,7 +278,7 @@ Attacking with the guillotine from Twister Control requires reading the opponent
 4. **Secure the guillotine grip**: Clasp your hands together in a high-elbow guillotine grip, with the blade of your choking wrist pressed firmly against the carotid artery. Your non-choking hand grabs your choking wrist or clasps in a gable grip. Pull the grip tight against the neck before the opponent can posture. (Timing: 1 second to lock the grip)
 5. **Adjust hip position and angle**: Shift your hips slightly to the choking arm side to create the optimal angle for arterial compression. If your leg entanglement is loosening, consider pulling guard by hooking your legs around the opponent's waist to establish a stable finishing platform. (Timing: 1-2 seconds for adjustment)
 6. **Apply progressive choking pressure**: Curl your torso forward and pull your elbows toward your ribcage, using your entire upper body to compress the carotid arteries. Arch your back slightly to drive the blade of your wrist deeper into the neck. Apply pressure progressively over three to five seconds. (Timing: 3-5 seconds progressive application)
-7. **Complete the finish**: Continue tightening by shrinking the space between your elbows and your body. If the opponent attempts to posture, use your legs to break their posture back down. Maintain steady pressure until the tap, verbal submission, or referee stoppage; if they go limp, let go at once. Release immediately upon any submission signal. (Timing: Until tap or stoppage)
+7. **Complete the finish**: Tighten by shrinking the space between your elbows and your body until both sides of the neck are closed, and no further. If the opponent attempts to posture, use your legs to break their posture back down. Maintain steady pressure until the tap, verbal submission, or referee stoppage; if they go limp, let go at once. Release immediately upon any submission signal. (Timing: Until tap or stoppage)
 
 
 </section>
@@ -305,7 +305,7 @@ Attacking with the guillotine from Twister Control requires reading the opponent
 - **Opponent tucks chin before guillotine grip is established, blocking forearm access to the throat** (Effectiveness: High) - Your Response: Use your free hand to pry the chin up or switch to a chin strap grip that works over the chin. If the chin tuck is too deep, abandon the guillotine and return to Twister Control pressure. → Leads to [[Positions/Twister Control]]
 - **Opponent postures aggressively and uses both hands to strip the guillotine grip from the wrist** (Effectiveness: Medium) - Your Response: Pull guard immediately to use your legs to break their posture. If your legs are still entangled, use the entanglement to pull them back down. Regrip quickly if stripped and re-establish before they create distance. → Leads to [[Positions/Twister Control]]
 - **Opponent spins through the guillotine toward the choking arm side to relieve neck pressure and scramble to top** (Effectiveness: Medium) - Your Response: Follow the spin with your hips and maintain the grip. If they complete the pass, switch to a seated guillotine finish or transition to a front headlock position to retain head control. → Leads to [[Positions/Closed Guard]]
-- **Opponent drives forward explosively to stack and compress the attacker, reducing choking leverage** (Effectiveness: Low) - Your Response: Use the stacking pressure to tighten the guillotine by curling into a ball. Their forward drive actually compresses the choke further if your grip angle is correct. Angle your hips away from the stack to maintain finishing leverage. → Leads to [[game-over]]
+- **Opponent drives forward explosively to stack and compress the attacker, reducing choking leverage** (Effectiveness: Low) - Your Response: Curl into a ball and keep the grip as it is: their forward drive closes the choke by itself, so do not squeeze on top of it. Angle your hips away from the stack to maintain finishing leverage. → Leads to [[game-over]]
 
 
 </section>

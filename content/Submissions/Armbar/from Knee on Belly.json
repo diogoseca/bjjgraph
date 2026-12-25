@@ -180,15 +180,15 @@
       {
         "step_number": 6,
         "action": "Finish with controlled hip elevation",
-        "description": "With the arm secured and knees tight, finish the armbar by elevating your hips upward into the opponent's elbow joint while keeping their wrist pinned to your chest. The extension should be slow and progressive, applying gradually increasing pressure to the elbow. Your hips are the engine of the finish — push upward through your heels while arching slightly. Control the arm with your chest and hands, not by pulling down with arm strength.",
-        "timing": "Slow and progressive — give opponent time to tap before reaching full extension"
+        "description": "With the arm secured and knees tight, finish the armbar by elevating your hips upward into the opponent's elbow joint while keeping their wrist pinned to your chest. The extension should be slow and progressive, applying gradually increasing pressure to the elbow. Your hips are the engine of the finish — push upward through your heels while arching slightly. Control the arm with your chest and hands, not by pulling down with arm strength. When the arm is straight, or the elbow gives no more before that, keep your hips at that height and wait for the tap. Then bring your hips down first and open your knees after.",
+        "timing": "Slow and progressive, to a straight arm or the first firm resistance, then hold"
       }
     ],
     "common_counters": [
       {
         "counter": "Opponent clasps hands together forming a defensive grip to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Attack the grip by prying with your near hand on their wrist while wedging your forearm under their clasped hands. Alternatively, switch to a belly-down armbar rotation by turning face-down, which dramatically increases breaking power against clasped hands.",
+        "your_response": "Attack the grip by prying with your near hand on their wrist while wedging your forearm under their clasped hands. Alternatively, switch to a belly-down armbar rotation by turning face-down, which opens clasped hands with your body weight. Stop the moment they come apart, then straighten the arm slowly.",
         "targets_outcome": "Knee on Belly/Top"
       },
       {
@@ -307,7 +307,7 @@
       },
       {
         "question": "They clasp their hands against your knee-on-belly armbar — what are your two main responses?",
-        "answer": "The first response is a grip attack: wedge your forearm under their clasped hands while controlling the wrist, then pry the hands apart using your entire body rather than just finger strength. The second and often more effective response is transitioning to a belly-down armbar by rotating face-down while maintaining the arm. The belly-down position dramatically increases your breaking leverage against clasped hands because your entire body weight rotates into the grip break. Choose belly-down when the standard grip attack fails after two attempts.",
+        "answer": "The first response is a grip attack: wedge your forearm under their clasped hands while controlling the wrist, then pry the hands apart using your entire body rather than just finger strength. The second and often more effective response is transitioning to a belly-down armbar by rotating face-down while maintaining the arm. The belly-down position dramatically increases your breaking leverage against clasped hands because your entire body weight rotates into the grip break. The moment the hands come apart, stop: the arm must not shoot straight under your weight. Choose belly-down when the standard grip attack fails after two attempts.",
         "safety_critical": false,
         "answer_line": "Pry the grip, or go belly-down",
         "distractors": {
@@ -475,7 +475,7 @@
       },
       {
         "action": "Clasp hands together in a defensive grip and turn your body toward the attacker to prevent arm extension",
-        "when_to_use": "When the attacker has completed the leg swing and is sitting back — clasping prevents the finish and turning reduces the extension angle",
+        "when_to_use": "When the attacker has completed the leg swing and is sitting back, while your elbow is still bent — clasping prevents the finish and turning reduces the extension angle",
         "targets_outcome": "Knee on Belly/Top",
         "if_successful": "You stall the submission and create time to work an escape by turning and extracting your elbow past their hip line",
         "risk": "Medium — the attacker can break the grip or transition to belly-down armbar, so this is a temporary defense"
@@ -500,7 +500,7 @@
       },
       {
         "outcome": "Closed Guard/Top",
-        "how": "Successfully stack the attacker during the finishing phase, collapsing their armbar structure and recovering to a neutral guard position"
+        "how": "Stack the attacker as they sit back, while there is still a gap between their hips and your shoulder, collapsing their armbar structure and recovering to a neutral guard position"
       }
     ],
     "common_errors": [
@@ -576,7 +576,7 @@
       },
       {
         "question": "Armbar from Knee on Belly: when is bridging toward them safe?",
-        "answer": "Bridging toward the attacker is safe when there is visible space between the attacker's hips and your shoulder — this gap means they have not fully secured the lever position and your bridge can collapse their structure. Bridging is dangerous when the attacker's hips are tight against your shoulder with knees squeezed and your arm nearly extended, because the bridge drives your shoulder into their hips and can actually accelerate the extension. The decision point is simple: if you can see or feel space at the hip-to-shoulder junction, bridge immediately. If their hips are sealed against you, clasp and turn instead.",
+        "answer": "Bridging toward the attacker is safe when there is visible space between the attacker's hips and your shoulder — this gap means they have not fully secured the lever position and your bridge can collapse their structure. Bridging is dangerous when the attacker's hips are tight against your shoulder with knees squeezed and your arm nearly extended, because the bridge drives your shoulder into their hips and can actually accelerate the extension. The decision point is simple: if you can see or feel space at the hip-to-shoulder junction, bridge immediately. If their hips are sealed against you, clasp and turn instead; if your arm is already straight, tap.",
         "safety_critical": true,
         "answer_line": "Bridge only if there's a hip gap",
         "distractors": {

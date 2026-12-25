@@ -39,7 +39,7 @@ description: "When you turn in against a leg drag, the Darce Choke from Leg Drag
     {
       "@type": "HowToStep",
       "name": "Extract the trapped arm from inside the choke to convert it to a loose headlock",
-      "text": "When the grip is partially or fully locked but you still have some mobility in your trapped arm. Pull your elbow toward your hip to slide the arm free. If successful: Removes the counter-pressure element that makes the Darce effective, reducing it to a weak headlock that you can escape",
+      "text": "Before the choke is sealed, while your trapped arm still moves. Pull your elbow toward your hip to slide the arm free. If successful: Removes the counter-pressure element that makes the Darce effective, reducing it to a weak headlock that you can escape",
       "position": 4
     }
   ],
@@ -170,7 +170,7 @@ description: "When you turn in against a leg drag, the Darce Choke from Leg Drag
 
 <section id="overview" class="content-section">
 
-Defending the Darce choke from leg drag requires understanding that your defensive reaction to the leg drag itself is what creates the submission opportunity. When you turn toward the passer to prevent the back take or recover guard, you inadvertently expose the neck-armpit channel that the Darce exploits. Effective defense starts with awareness of this trap and making calculated decisions about when and how to turn during leg drag escape attempts. The hierarchy of defense is clear: prevention before the arm threads is far easier than escaping after the grip locks. Once the figure-four is secured and hips are sprawled, escape becomes extremely difficult and energy-intensive. Your defensive strategy must prioritize keeping the chin tucked, maintaining frames against the threading arm, and controlling the distance between your shoulder and your neck to close the choking channel. If the choke locks, your best options involve creating space through body positioning and extracting the trapped arm, but these become progressively harder as the attacker adjusts their angle and increases pressure.
+Defending the Darce choke from leg drag requires understanding that your defensive reaction to the leg drag itself is what creates the submission opportunity. When you turn toward the passer to prevent the back take or recover guard, you inadvertently expose the neck-armpit channel that the Darce exploits. Effective defense starts with awareness of this trap and making calculated decisions about when and how to turn during leg drag escape attempts. The hierarchy of defense is clear: prevention before the arm threads is far easier than escaping after the grip locks. Once the figure-four is secured and hips are sprawled, escape becomes extremely difficult and energy-intensive. Your defensive strategy must prioritize keeping the chin tucked, maintaining frames against the threading arm, and controlling the distance between your shoulder and your neck to close the choking channel. If the choke locks, make one try at once, creating space through body positioning and extracting the trapped arm. If the pressure on both sides of your neck does not ease, tap.
 
 **Opponent's Starting Position**: [[Positions/Leg Drag Control]] (Top)
 
@@ -261,7 +261,7 @@ Defending the Darce choke from leg drag requires understanding that your defensi
 
 ### 4. Extract the trapped arm from inside the choke to convert it to a loose headlock
 
-- **When to use**: When the grip is partially or fully locked but you still have some mobility in your trapped arm. Pull your elbow toward your hip to slide the arm free.
+- **When to use**: Before the choke is sealed, while your trapped arm still moves. Pull your elbow toward your hip to slide the arm free.
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Removes the counter-pressure element that makes the Darce effective, reducing it to a weak headlock that you can escape
 - **Risk**: Medium—the extraction attempt is energy-intensive and may be impossible if the grip is fully locked with hip pressure applied
@@ -315,7 +315,7 @@ Use the space created during a failed Darce attempt to recover guard. As the opp
 ### 2. Panicking and attempting to power out of a fully locked Darce instead of using technique
 
 - **Consequence**: Rapid energy expenditure accelerates oxygen consumption and reduces the time before unconsciousness. The choke becomes tighter as you fatigue.
-- **Correction**: Stay calm, control your breathing, and focus on the specific technical escape—extract the trapped arm or create angle through body positioning. One calculated escape attempt is worth more than five desperate ones.
+- **Correction**: Stay calm, control your breathing, and focus on the specific technical escape—extract the trapped arm or create angle through body positioning. Make one calculated escape attempt; if it does not open the choke at once, tap.
 
 ### 3. Reaching with the far arm to push the opponent away instead of protecting the near-side neck
 

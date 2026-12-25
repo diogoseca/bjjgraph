@@ -33,7 +33,7 @@ description: "Escaping the Darce Choke from Darce Control is urgent. Turn into t
     {
       "@type": "HowToStep",
       "name": "Granby roll to guard—invert toward the choking arm and roll through to establish closed or half guard",
-      "text": "When opponent has committed to the finish and arm extraction has failed. This is a late-stage emergency escape that requires flexibility and timing. If successful: Established in closed guard with the Darce grip broken or significantly weakened by the position change",
+      "text": "As soon as the arm is through, before the choke is sealed: one try, which needs flexibility and timing. Once both sides of your neck are pressed, tap. If successful: Established in closed guard with the Darce grip broken or significantly weakened by the position change",
       "position": 3
     },
     {
@@ -291,7 +291,7 @@ Defending the Darce Choke from established Darce Control is one of the most urge
 
 ### 3. Granby roll to guard—invert toward the choking arm and roll through to establish closed or half guard
 
-- **When to use**: When opponent has committed to the finish and arm extraction has failed. This is a late-stage emergency escape that requires flexibility and timing.
+- **When to use**: As soon as the arm is through, before the choke is sealed: one try, which needs flexibility and timing. Once both sides of your neck are pressed, tap.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Established in closed guard with the Darce grip broken or significantly weakened by the position change
 - **Risk**: A failed granby can accelerate the choke if opponent maintains grip through the roll and ends up in a stronger finishing position
@@ -314,7 +314,7 @@ Defending the Darce Choke from established Darce Control is one of the most urge
 <p class="section-subtitle">How do you escape Darce Choke from Darce Control?</p>
 
 - Arm extraction to turtle recovery—free the trapped arm and re-establish turtle or seated guard
-- Granby roll to closed guard—invert through the choke to break the grip angle and pull opponent into your guard
+- Granby roll to closed guard—before the choke is sealed, invert toward the choking arm to break the grip angle and pull opponent into your guard
 - Step over to scramble—clear your leg over opponent's head to create a reversal or guard recovery opportunity
 
 
@@ -328,7 +328,7 @@ Defending the Darce Choke from established Darce Control is one of the most urge
 
 ### → [[Positions/Closed Guard]]
 
-Execute a granby roll toward the choking arm, inverting through the position. As you roll, the grip angle changes dramatically and often breaks the figure-four. Pull opponent into your closed guard as you complete the inversion and immediately control their posture to prevent re-establishing the grip.
+Before the choke is sealed, execute a granby roll toward the choking arm, inverting through the position. As you roll, the grip angle changes dramatically and often breaks the figure-four. Pull opponent into your closed guard as you complete the inversion and immediately control their posture to prevent re-establishing the grip.
 
 ### → [[Positions/Darce Control]]
 

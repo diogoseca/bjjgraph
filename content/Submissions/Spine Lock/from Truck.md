@@ -144,7 +144,7 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 
 - **Increase spinal curvature**: As you maintain hip pressure, use your upper body positioning to increase the spinal curvature. You ...
 
-- **Maintain compression until tap**: Hold steady, sustained pressure without sudden increases. Do not wait for discomfort: as soon as the...
+- **Hold still and wait for the tap**: Hold steady, sustained pressure without sudden increases. Do not wait for discomfort: as soon as the...
 
 
 ### Common Mistakes
@@ -182,7 +182,7 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 
 - Create lateral movement to shift attacker's hip alignment off the lumbar spine centerline
 
-- Tap early when escape is no longer viable - spinal injuries do not provide adequate warning before permanent damage
+- Tap before the pressure comes, as soon as you cannot shift them at once - spinal injuries do not provide adequate warning before permanent damage
 
 - Use frames against the attacker's hips to prevent them from settling weight onto the lower back
 
@@ -208,7 +208,7 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 
 - Lateral hip shift to displace attacker's compression alignment followed by standard Truck bottom escape sequences (granby roll, leg extraction, hip escape to guard)
 
-- Forward roll through the compression to collapse the Truck structure and recover to turtle or half guard position
+- Before the pressure is on your back: forward roll to collapse the Truck structure and recover to turtle or half guard position
 
 - Aggressive leg extraction to remove the anchor of the Truck, then immediate transition to guard recovery before attacker can re-establish control
 

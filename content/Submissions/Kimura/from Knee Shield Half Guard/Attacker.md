@@ -51,7 +51,7 @@ description: "Your Kimura from Knee Shield Half Guard starts with their posting 
     {
       "@type": "HowToStep",
       "name": "Apply the rotational finish",
-      "text": "With the elbow pinned and perpendicular angle established, drive the opponent's wrist in a smooth arc toward the mat behind their back. Apply pressure progressively over three to five seconds in training—never jerk or spike the rotation. The movement attacks the shoulder joint through forced internal rotation past its natural range of motion. Maintain tight control and watch for tap signals throughout the finish.",
+      "text": "With the elbow pinned and perpendicular angle established, drive the opponent's wrist in a smooth arc toward the mat behind their back. Apply pressure progressively over three to five seconds in training—never jerk or spike the rotation. The movement turns the shoulder inward. At its first firm resistance stop the wrist, wherever it is by then, hold it there with the elbow still pinned and wait for the tap. When it comes, ease the turn back before you open the grip.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "Your Kimura from Knee Shield Half Guard starts with their posting 
       "name": "When should you stop applying Kimura rotation in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stop immediately upon any tap signal—verbal, hand tap, or foot tap. In training, also monitor for the shoulder approaching maximum internal rotation (visible resistance in the joint), visible discomfort or tension in the trapped arm, and any verbal distress. Shoulder locks cause gradual damage before acute pain, so apply pressure slowly enough that your partner has adequate time to recognize danger and tap before structural damage occurs."
+        "text": "Stop immediately upon any tap signal—verbal, hand tap, or foot tap. Before any tap, stop turning and hold at the first firm resistance in the joint or when the trapped arm tenses; at any sound of distress let go as at a tap. Shoulder locks cause gradual damage before acute pain, so apply pressure slowly enough that your partner has adequate time to recognize danger and tap before structural damage occurs."
       }
     },
     {
@@ -328,7 +328,7 @@ Attacking the Kimura from Knee Shield Half Guard requires patience in grip estab
 3. **Establish the figure-four grip**: Thread your far arm underneath the opponent's tricep from the outside, reaching through to connect your hands in a figure-four configuration. Your threading hand grips your own wrist that holds the opponent's wrist. Squeeze your elbows tight to your body immediately upon connection to prevent any slack in the grip that would allow arm extraction. (Timing: 1-2 seconds after wrist capture)
 4. **Create the finishing angle with hip escape**: Hip escape away from the opponent to create a perpendicular angle to their body, aiming for approximately 90 degrees. Your knee shield assists by blocking the opponent from following your hip movement or driving forward to stack. The angle is critical—attempting to finish while parallel to the opponent allows them to use their top position weight advantage to defend and stack. (Timing: 1-3 seconds, may require multiple hip escape cycles)
 5. **Pin the elbow and consolidate control**: Draw the opponent's captured elbow tight against your ribcage, eliminating any gap between their upper arm and your torso. Use your knee shield to prevent them from posturing up or driving forward to create space. Their upper arm should be pressed firmly against your body with absolutely no space available for straightening the arm or pulling it free. (Timing: 1-2 seconds to consolidate)
-6. **Apply the rotational finish**: With the elbow pinned and perpendicular angle established, drive the opponent's wrist in a smooth arc toward the mat behind their back. Apply pressure progressively over three to five seconds in training—never jerk or spike the rotation. The movement attacks the shoulder joint through forced internal rotation past its natural range of motion. Maintain tight control and watch for tap signals throughout the finish. (Timing: 3-5 seconds progressive application in training)
+6. **Apply the rotational finish**: With the elbow pinned and perpendicular angle established, drive the opponent's wrist in a smooth arc toward the mat behind their back. Apply pressure progressively over three to five seconds in training—never jerk or spike the rotation. The movement turns the shoulder inward. At its first firm resistance stop the wrist, wherever it is by then, hold it there with the elbow still pinned and wait for the tap. When it comes, ease the turn back before you open the grip. (Timing: 3-5 seconds progressive application in training)
 
 
 </section>

@@ -33,7 +33,7 @@ description: "The Banana Split from Truck stretches your groin. Square your hips
     {
       "@type": "HowToStep",
       "name": "Forward roll or granby over the attacker to escape the truck entanglement",
-      "text": "When the split is partially loaded and you cannot free your legs through direct extraction. This is a late-stage escape that uses momentum to clear the leg entanglement. If successful: You clear the truck entanglement entirely and recover a guard, conceding a degraded position but escaping the submission. If the split is already deep, tap instead.",
+      "text": "As soon as you cannot free your legs directly, and before the split stretches them. Once they are stretched, do not roll: tap. If successful: You clear the truck entanglement entirely and recover a guard, conceding a degraded position but escaping the submission. If the split is already deep, tap instead.",
       "position": 3
     }
   ],
@@ -247,7 +247,7 @@ Defending the Banana Split from the truck requires early recognition and immedia
 - Keep knees together and the free leg posted wide to prevent the splitting mechanics from engaging
 - Tap early and without hesitation - there is no structural limit warning before muscle tissue tears
 - Recognize the setup before the split is loaded, when defense is still high-percentage
-- Use a forward roll or granby to escape the truck entanglement when trapped late
+- Use a forward roll or granby to escape the truck entanglement early, before your legs are stretched; once they are, do not roll: tap
 
 
 </section>
@@ -276,7 +276,7 @@ Defending the Banana Split from the truck requires early recognition and immedia
 
 ### 3. Forward roll or granby over the attacker to escape the truck entanglement
 
-- **When to use**: When the split is partially loaded and you cannot free your legs through direct extraction. This is a late-stage escape that uses momentum to clear the leg entanglement.
+- **When to use**: As soon as you cannot free your legs directly, and before the split stretches them. Once they are stretched, do not roll: tap.
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: You clear the truck entanglement entirely and recover a guard, conceding a degraded position but escaping the submission. If the split is already deep, tap instead.
 - **Risk**: Attacker may follow your roll and re-establish the truck or take the back. The roll itself can cause injury if the split is already deep and you roll against the stretching direction.
@@ -292,7 +292,7 @@ Defending the Banana Split from the truck requires early recognition and immedia
 <p class="section-subtitle">How do you escape Banana Split from Truck?</p>
 
 - Strip the twister hook by prying their hooking foot off your shin, then extract your near leg and post your free leg wide to neutralize the split while they hold the truck
-- Forward roll or granby over the attacker's body to clear the truck entanglement and recover a guard, accepting a degraded position rather than groin injury
+- Before the split stretches your legs: forward roll or granby over the attacker's body to clear the truck entanglement and recover a guard, accepting a degraded position rather than groin injury
 - Walk your hips toward the attacker to close the splitting angle, then use your far leg to post and establish base before they can readjust their wedge position
 
 
@@ -310,7 +310,7 @@ Strip the twister hook by pulling your knee to your chest and prying their hooki
 
 ### → [[Positions/Half Guard]]
 
-Use a forward roll or granby over the attacker to escape the truck entanglement and recover a guard. While this concedes a degraded bottom position, it eliminates the groin stretch immediately. Re-guard and rebuild from there.
+Before the split stretches your legs, use a forward roll or granby over the attacker to escape the truck entanglement and recover a guard. While this concedes a degraded bottom position, it keeps the groin out of the stretch. Re-guard and rebuild from there.
 
 
 

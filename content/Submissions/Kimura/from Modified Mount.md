@@ -76,7 +76,7 @@ description: "The Kimura from Modified Mount leaves your posted leg to hold bala
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kimura from Modified Mount",
-  "description": "The Kimura from Modified Mount is a figure-four shoulder lock applied from the asymmetric top-mount variation, using the posted leg's bridge-resistant base to isolate the near-side arm and force internal shoulder rotation until the opponent taps.",
+  "description": "The Kimura from Modified Mount is a figure-four shoulder lock applied from the asymmetric top-mount variation, using the posted leg's bridge-resistant base to isolate the near-side arm and turn the shoulder inward to firm resistance, held there for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "The Kimura from Modified Mount leaves your posted leg to hold bala
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Kimura from Modified Mount is a figure-four shoulder lock applied from the asymmetric top-mount variation, using the posted leg's bridge-resistant base to isolate the near-side arm and force internal shoulder rotation until the opponent taps.**
+**The Kimura from Modified Mount is a figure-four shoulder lock applied from the asymmetric top-mount variation, using the posted leg's bridge-resistant base to isolate the near-side arm and turn the shoulder inward to firm resistance, held there for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>

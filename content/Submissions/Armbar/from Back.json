@@ -208,7 +208,7 @@
       {
         "step_number": 6,
         "action": "Complete the finish with hip extension",
-        "description": "Pinch your knees together to prevent opponent from pulling their arm out. Keep your feet crossed or ankles locked for maximum control. Lift your hips upward in a controlled manner, creating extension at opponent's elbow joint. The pressure should be perpendicular to their arm, not pulling toward your head. Your lower back should arch upward while keeping the arm pinned to your chest. Apply pressure slowly; when the arm is straight, hold there and wait for the tap.",
+        "description": "Pinch your knees together to prevent opponent from pulling their arm out. Keep your feet crossed or ankles locked for maximum control. Lift your hips upward in a controlled manner, creating extension at opponent's elbow joint. The pressure should be perpendicular to their arm, not pulling toward your head. Your lower back should arch upward while keeping the arm pinned to your chest. Apply pressure slowly; when the arm is straight or gives no more before that, hold there and wait for the tap.",
         "timing": "3-5 seconds minimum for safe application"
       }
     ],
@@ -411,7 +411,7 @@
       },
       {
         "question": "Which joint does the armbar from back target, and what shows the breaking point is near?",
-        "answer": "The armbar targets the elbow joint, specifically hyperextending the humeroulnar joint where the ulna articulates with the humerus. The breaking point is indicated when the arm is fully straightened with no bend remaining at the elbow, opponent's resistance suddenly decreases as they can no longer muscularly defend, and you feel the arm beginning to hyperextend beyond its natural range of motion. At this point, any additional hip lift creates immediate injury risk.",
+        "answer": "The armbar targets the elbow joint, specifically hyperextending the humeroulnar joint where the ulna articulates with the humerus. The breaking point is reached when the arm is fully straight with no bend remaining at the elbow: lift no further, hold and wait for the tap. If the resistance suddenly goes or the arm bends past straight, it is already too far: let go at once.",
         "safety_critical": true,
         "answer_line": "Elbow joint, fully straight",
         "distractors": {
@@ -557,7 +557,7 @@
       },
       {
         "action": "Bridge explosively and roll toward the trapped arm to invert the position",
-        "when_to_use": "When the attacker has committed to the armbar finish with both legs over and hips beginning to extend, as a last-resort emergency escape",
+        "when_to_use": "When both legs are over but your elbow is still clearly bent; once the hips press and the arm straightens, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You roll over the attacker and end up in their guard or scramble to top position, completely escaping the armbar",
         "risk": "High risk if arm is already near full extension - the rolling motion can accelerate the hyperextension. Only viable when you still have significant bend in the elbow."
@@ -641,7 +641,7 @@
       },
       {
         "question": "Armbar from back, arm isolated, leg over your head: how do you escape?",
-        "answer": "First, maximize your elbow bend by pulling your fist toward your own chest with everything you have. Second, immediately turn your shoulders toward the trapped arm side and drive forward to stack the attacker's hips. Third, if you can create enough angle, thread your elbow toward the attacker's hip to begin extracting the arm between their legs. Fourth, if stacking fails, bridge explosively toward the trapped arm side to attempt an inversion. Throughout all of this, never let the arm straighten. If you feel the arm approaching full extension, tap immediately rather than risk injury.",
+        "answer": "First, maximize your elbow bend by pulling your fist toward your own chest with everything you have. Second, immediately turn your shoulders toward the trapped arm side and drive forward to stack the attacker's hips. Third, if you can create enough angle, thread your elbow toward the attacker's hip to begin extracting the arm between their legs. Fourth, if stacking fails and the elbow is still clearly bent, bridge toward the trapped arm side to attempt an inversion. Throughout all of this, never let the arm straighten. If you feel the arm approaching full extension, tap immediately rather than risk injury.",
         "safety_critical": true,
         "answer_line": "Bend elbow, turn in, stack them",
         "distractors": {

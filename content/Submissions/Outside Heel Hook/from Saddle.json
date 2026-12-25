@@ -204,7 +204,7 @@
       {
         "step_number": 6,
         "action": "Execute Lateral Heel Rotation",
-        "description": "With the figure-four locked and extension established, rotate the heel outward using a slow, controlled twisting motion that targets the lateral collateral ligament and lateral knee structures. The rotation comes from your entire upper body turning rather than isolated wrist movement. Apply pressure progressively over several seconds, giving your training partner adequate time to recognize the submission and tap.",
+        "description": "With the figure-four locked and extension established, rotate the heel outward using a slow, controlled twisting motion that targets the lateral collateral ligament and lateral knee structures. The rotation comes from your entire upper body turning rather than isolated wrist movement. Turn slowly over several seconds, and only until the slack is gone, giving your training partner adequate time to recognize the submission and tap.",
         "timing": "3-5 seconds slow progressive rotation"
       },
       {
@@ -224,7 +224,7 @@
       {
         "counter": "Counter-rotation—opponent rotates their entire body in the direction of your heel hook to relieve rotational stress on the knee",
         "effectiveness": "High",
-        "your_response": "Ride the rotation with your body while increasing hip pressure. If they rotate far enough, you may need to switch back to the inside heel hook direction since their rotation has now re-exposed the medial heel. Use their momentum to accelerate your grip transition.",
+        "your_response": "Go with the rotation without turning the heel any further: their own movement already twists the knee. If they rotate far enough, you may need to switch back to the inside heel hook direction since their rotation has now re-exposed the medial heel. Let the turn go first, then change the grip.",
         "targets_outcome": "Saddle/Top"
       },
       {
@@ -337,7 +337,7 @@
       },
       {
         "question": "In the saddle, they rotate with your outside heel hook to relieve knee stress: what adjustment?",
-        "answer": "Ride the rotation with your own body while maintaining hip pressure. If they rotate sufficiently, their movement actually re-exposes the medial side of the heel, allowing you to switch back to the inside heel hook direction. Use their rotational momentum to accelerate your grip transition to the inside attack. This inside-outside switching based on their defensive rotation is the core dilemma that makes the saddle position so dominant for heel hook attacks.",
+        "answer": "Go with the rotation while keeping your hip pressure, without turning the heel any further: their own movement already twists the knee. If they rotate sufficiently, their movement actually re-exposes the medial side of the heel, allowing you to switch back to the inside heel hook direction. Let the turn go first, then change the grip to the inside attack. This inside-outside switching based on their defensive rotation is the core dilemma that makes the saddle position so dominant for heel hook attacks.",
         "safety_critical": false,
         "answer_line": "Ride rotation, switch to inside",
         "distractors": {
@@ -367,7 +367,7 @@
       },
       {
         "question": "What are the key safety considerations when applying the outside heel hook in training?",
-        "answer": "Apply rotational force over a minimum of 5-7 seconds with progressive pressure, never using sudden or explosive rotation. Pause at each increment of pressure to monitor your partner's response. Release immediately upon any tap signal, verbal distress, or frantic movement. Never practice at competition speed during training. Only train with experienced partners who understand leg lock mechanics and communicate clearly. Recognize that knee ligament damage occurs before the defender feels significant pain, making controlled application critical.",
+        "answer": "Apply rotational force over a minimum of 5-7 seconds with progressive pressure, never using sudden or explosive rotation. When the slack is gone, stop and hold. Pause at each increment of pressure to monitor your partner's response. Release immediately upon any tap signal, verbal distress, or frantic movement. Never practice at competition speed during training. Only train with experienced partners who understand leg lock mechanics and communicate clearly. Recognize that knee ligament damage occurs before the defender feels significant pain, making controlled application critical.",
         "safety_critical": true,
         "answer_line": "Progressive pressure over 5-7 sec",
         "distractors": {
@@ -486,11 +486,12 @@
         "risk": "Committing both hands to grip fighting removes your ability to post and frame, potentially allowing attacker to tighten positional control"
       },
       {
-        "action": "Counter-rotate your body in the opposite direction of the attacker's rotational force to neutralize torque on the knee",
-        "when_to_use": "When the figure-four is connected and you feel initial rotational pressure beginning to load your knee",
+        "id": "891d98b8",
+        "action": "Turn your body the same way the heel is turned, never against it, to take the twist off the knee",
+        "when_to_use": "As soon as the figure-four closes, before the heel turns: one try. Once it turns, tap at once",
         "targets_outcome": "Saddle/Top",
         "if_successful": "Reduces rotational stress on knee ligaments and may create enough movement to begin working grip breaks",
-        "risk": "If counter-rotation is insufficient, you remain in the submission with reduced defensive options and must tap immediately"
+        "risk": "There is no second try: once the heel turns, tap immediately"
       },
       {
         "action": "Full leg extraction through hip escape and systematic clearing of attacker's leg configuration",
@@ -502,8 +503,8 @@
     ],
     "escape_paths": [
       "Strip attacker's heel cup grip, clear their hip pressure with free leg frame, then extract trapped leg through systematic hip escape to recover closed guard or half guard",
-      "Counter-rotate your body to relieve rotational stress, fight grips to free the heel, then use free leg to push attacker's hips and create space for leg extraction to open guard",
-      "Tap immediately and reset when the outside heel hook mechanics are fully engaged and rotational force is loading the knee beyond your ability to defend"
+      "Before the heel turns, turn your body with the rotation and fight the grips to free the heel, then use free leg to push attacker's hips and create space for leg extraction to open guard",
+      "Tap immediately and reset when the outside heel hook grip is locked and rotational force begins to load the knee"
     ],
     "favorable_outcomes": [
       {
@@ -524,7 +525,7 @@
       {
         "error": "Waiting too long to tap when the outside heel hook rotation is engaged",
         "consequence": "Severe knee ligament tears requiring surgical reconstruction and 6-12 months recovery. Heel hook damage typically occurs before significant pain is felt, making delayed tapping extremely dangerous.",
-        "correction": "Tap immediately when you feel rotational force loading the knee joint and your defensive grip fight has been overcome. Training partners and future mat time are worth far more than surviving one submission attempt."
+        "correction": "Tap immediately when you feel rotational force loading the knee joint, also when your hands are still fighting the grip. Training partners and future mat time are worth far more than surviving one submission attempt."
       },
       {
         "error": "Defending only the outside heel hook without accounting for the attacker's ability to switch to inside heel hook",
@@ -570,7 +571,7 @@
       },
       {
         "question": "What defenses are available at each stage of an outside heel hook from the saddle?",
-        "answer": "Before the grip is established: rotate your knee outward to hide the lateral heel and fight the attacker's hand positioning. During grip transition: use two-on-one grip fighting to strip the heel cup before the figure-four connects. After figure-four is locked: counter-rotate your body to reduce rotational stress while working grip breaks. Once rotation is actively loading the knee: tap immediately, as escape is no longer safely possible at this stage.",
+        "answer": "Before the grip is established: rotate your knee outward to hide the lateral heel and fight the attacker's hand positioning. During grip transition: use two-on-one grip fighting to strip the heel cup before the figure-four connects. After figure-four is locked but before the heel turns: one try, turn your body with the rotation while you break the grip. Once rotation is actively loading the knee: tap immediately, as escape is no longer safely possible at this stage.",
         "safety_critical": true,
         "answer_line": "Grip fight early, tap once loaded",
         "distractors": {

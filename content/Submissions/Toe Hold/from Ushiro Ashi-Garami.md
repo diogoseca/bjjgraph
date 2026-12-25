@@ -203,9 +203,9 @@ Strategically, the toe hold from ushiro serves as a critical secondary attack wh
 
 - **Compress elbows and begin rotation**: Draw both elbows tight against your ribs and begin slowly rotating the opponent's foot toward their ...
 
-- **Engage hip extension for the finish**: As the rotation reaches the point where the opponent's foot begins resisting further movement, add c...
+- **Engage hip extension for the finish**: While there is still slack, lean your torso slowly backward and maintain the rotational angle, so th...
 
-- **Monitor and control the finish**: Watch and feel for the tap signal while maintaining steady, incremental pressure. Do not jerk or pul...
+- **Monitor and control the finish**: Watch and feel for the tap signal while holding the foot where it resists, without adding to it. Do ...
 
 
 ### Common Mistakes
@@ -271,7 +271,7 @@ Strategically, the toe hold from ushiro serves as a critical secondary attack wh
 
 - Counter-entangle the attacker's free leg during their grip transition to reverse the positional advantage and create your own attacking position
 
-- Complete the inversion to turtle position by committing to full rotation, clearing the entanglement while the attacker is focused on the toe hold grip
+- Complete the inversion to turtle position before the figure-four is locked on your foot, clearing the entanglement while the attacker still reaches for the grip
 
 
 </section>

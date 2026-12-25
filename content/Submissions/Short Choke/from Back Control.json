@@ -197,7 +197,7 @@
       {
         "step_number": 7,
         "action": "Monitor and adjust",
-        "description": "If the choke is not producing a tap, micro-adjust by walking your dominant grip slightly deeper or shifting your chest angle to change the pressure vector. Avoid releasing grips to re-set unless the position has degraded significantly. Listen and feel for tap signals throughout the application.",
+        "description": "If they are still fighting and the choke is not closed, micro-adjust by walking your dominant grip slightly deeper or shifting your chest angle to change the pressure vector. Avoid releasing grips to re-set unless the position has degraded significantly. Once it is closed, hold it and add nothing. Listen and feel for tap signals throughout the application, and let go at once if they go limp or quiet.",
         "timing": "Ongoing until tap or position change"
       }
     ],
@@ -374,9 +374,9 @@
       },
       {
         "question": "Which sign tells you the Short Choke from the back is past the defender's point of escape?",
-        "answer": "Once both collar grips are past the neck centerline, your elbows are pinned to your ribs, and the opponent's hands have stopped fighting your wrists and gone passive or started slapping, the choke is effectively locked. At that stage the carotids are already occluded and the defender cannot create the space needed to insert fingers or strip a grip. Maintain steady chest expansion rather than re-gripping, and stay alert for the tap, which usually arrives within one to three seconds of full compression.",
+        "answer": "Once both collar grips are past the neck centerline and your elbows are pinned to your ribs, the choke is effectively locked. At that stage the carotids are already occluded and the defender cannot create the space needed to insert fingers or strip a grip. Hold there, add nothing and wait for the tap, which usually arrives within one to three seconds of full compression; a slapping hand is a tap. If the opponent's hands stop fighting your wrists and go passive, let go at once: they are passing out.",
         "safety_critical": false,
-        "answer_line": "Hands go limp and stop fighting",
+        "answer_line": "Grips past center, elbows pinned",
         "distractors": {
           "plausible": [
             "Opponent's face flushes red",

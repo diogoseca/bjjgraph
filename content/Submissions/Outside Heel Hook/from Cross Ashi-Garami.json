@@ -1,6 +1,6 @@
 {
   "name": "Outside Heel Hook from Cross Ashi-Garami",
-  "summary": "The outside heel hook from cross ashi-garami is a rotational knee submission in which the attacker traps the leg in a crossed figure-four, cups the exposed heel with both hands, and applies external rotation to torque the knee ligaments until the tap.",
+  "summary": "The outside heel hook from cross ashi-garami is a rotational knee submission in which the attacker traps the leg in a crossed figure-four, cups the exposed heel with both hands, and applies external rotation until the slack is gone, then holds for the tap.",
   "description": "The Outside Heel Hook from Cross Ashi-Garami cups the heel from underneath with your bottom hand, layers the top hand over it and rotates it outward.",
   "tags": [
     "bjj",
@@ -197,14 +197,14 @@
       {
         "step_number": 5,
         "action": "Initiate controlled external rotation",
-        "description": "Begin the finish by rotating the heel away from the opponent's body (external rotation relative to their knee). Generate this rotation through your entire body—turn your shoulders, bridge your hips upward, and twist your torso rather than relying on arm strength alone. The rotation should be slow and progressive in training, increasing pressure gradually. You will feel the ligaments load before the tap comes.",
-        "timing": "3-5 seconds (training pace)"
+        "description": "Begin the finish by rotating the heel away from the opponent's body (external rotation relative to their knee). Generate this rotation through your entire body—turn your shoulders, bridge your hips upward, and twist your torso rather than relying on arm strength alone. The rotation should be slow and progressive in training, increasing pressure gradually. Once the slack is gone the knee ligaments are loaded: do not turn any further.",
+        "timing": "5-7 seconds"
       },
       {
         "step_number": 6,
         "action": "Complete the finish with hip extension",
-        "description": "As the opponent's resistance increases, add hip extension by bridging upward while maintaining rotational pressure. This dual-vector force—rotation plus extension—is what separates a controlling heel hook from a finishing one. Keep your elbows glued to your ribs throughout. The moment you feel the tap or hear a verbal signal, immediately release all rotational pressure and allow the leg to return to a neutral position. Never continue applying force after the tap.",
-        "timing": "1-3 seconds to finish"
+        "description": "If there is still slack, take it up by bridging your hips upward slowly while keeping the rotation where it is. When it is gone, hold there and wait for the tap. Rotation and extension together load the knee much faster than either alone: never add one when the other is already at its end. Keep your elbows glued to your ribs throughout. The moment you feel the tap or hear a verbal signal, immediately release all rotational pressure and allow the leg to return to a neutral position. Never continue applying force after the tap.",
+        "timing": "Slowly until the slack is gone, then hold"
       }
     ],
     "common_counters": [
@@ -223,13 +223,13 @@
       {
         "counter": "Turning into the entanglement—opponent rotates their body toward you to relieve rotational pressure",
         "effectiveness": "Medium",
-        "your_response": "Follow their rotation by scooting your hips and adjusting your cross. Their inward turn often exposes the transition to saddle or inside ashi-garami, giving you a more dominant position. Alternatively, maintain heel grip and continue rotation as their body catches up.",
+        "your_response": "Follow their rotation by scooting your hips and adjusting your cross. Their inward turn often exposes the transition to saddle or inside ashi-garami, giving you a more dominant position. Alternatively, keep the heel grip without turning further until their body has caught up.",
         "targets_outcome": "Cross Ashi-Garami/Top"
       },
       {
         "counter": "Counter leg entanglement—opponent threads their free leg to enter their own ashi garami",
         "effectiveness": "Medium",
-        "your_response": "Prioritize finishing your heel hook before they complete the counter-entangle. If their control becomes established, release the heel hook attempt and focus on winning the positional exchange by securing deeper inside hook or transitioning to saddle.",
+        "your_response": "Block the counter-entangle with your legs first; do not turn the heel faster to beat it. If their control becomes established, release the heel hook attempt and focus on winning the positional exchange by securing deeper inside hook or transitioning to saddle.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -262,7 +262,7 @@
       {
         "error": "Applying sudden explosive rotation in training",
         "consequence": "Causes serious knee ligament damage to your training partner—ACL and MCL tears can require surgery and 9-12 months recovery",
-        "correction": "Always apply rotation progressively over 5-7 seconds in training. Competition finishing speed should never be replicated in the gym."
+        "correction": "Always apply rotation progressively over 5-7 seconds in training. In competition too, turn slowly until the slack is gone and hold there."
       }
     ],
     "training_progressions": [

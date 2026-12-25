@@ -127,7 +127,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Standing Kimura from Lasso Guard",
-      "description": "When the top player stands to address the lasso, the guard player's extended non-lasso arm becomes more vulnerable. The standing player drops their weight onto the exposed arm and locks the figure-four from a standing base, using gravity to assist the rotational finish.",
+      "description": "When the top player stands to address the lasso, the guard player's extended non-lasso arm becomes more vulnerable. The standing player controls the exposed arm, locks the figure-four from a standing base, comes down without falling onto the arm, and only then turns slowly.",
       "when_to_use": "When you stand to pass and notice the opponent's non-lasso arm extended and unprotected"
     },
     {
@@ -189,7 +189,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled finishing pressure",
-        "description": "Continue the rotational pressure smoothly and progressively until you feel the shoulder reaching its anatomical limit. Monitor the opponent's verbal and physical responses for tap signals throughout the entire finishing phase. The finish comes from steady incremental rotation combined with constant chest pressure that prevents any defensive hip escape or bridge attempt.",
+        "description": "Continue the rotation smoothly and slowly to the first firm resistance in the shoulder: stop there, hold and wait for the tap, verbal or physical. Constant chest pressure prevents any defensive hip escape or bridge attempt while you wait.",
         "timing": "3-5 seconds minimum, never rush"
       }
     ],
@@ -203,7 +203,7 @@
       {
         "counter": "Bridging and rolling toward the Kimura side to relieve rotational pressure and create a scramble",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll while maintaining the figure-four grip, transitioning to a mounted or side control Kimura position where the submission often becomes tighter due to the loss of ground support for the defender's shoulder",
+        "your_response": "Follow the roll while maintaining the figure-four grip, without turning the arm, transitioning to a mounted or side control Kimura position where the submission often becomes tighter due to the loss of ground support for the defender's shoulder",
         "targets_outcome": "Lasso Guard/Top"
       },
       {
@@ -351,7 +351,7 @@
       },
       {
         "question": "Lasso guard top Kimura: they bridge and roll toward the Kimura side—how do you respond?",
-        "answer": "Follow the roll while maintaining the figure-four grip, allowing the momentum to carry you into a mounted or side control Kimura position. Keep your grip locked and elbows tight as you transition through the roll. The opponent's bridge actually improves your finishing position by removing the ground as a brace for their shoulder, often making the submission tighter after the position change.",
+        "answer": "Follow the roll while maintaining the figure-four grip, allowing the momentum to carry you into a mounted or side control Kimura position. Keep your grip locked and elbows tight as you transition through the roll. Do not turn the arm while they roll: the roll loads the shoulder by itself. The lock is often tighter after the roll, so go on slowly.",
         "safety_critical": false,
         "answer_line": "Follow the roll, keep grip",
         "distractors": {
@@ -473,7 +473,7 @@
       },
       {
         "action": "Release lasso grips entirely and use both hands to fight the figure-four grip while hip escaping",
-        "when_to_use": "When the Kimura is locked and rotational pressure is building beyond what single-hand defense can manage",
+        "when_to_use": "At once when the Kimura is locked and one hand cannot hold it; if the arm turns against both hands, tap",
         "targets_outcome": "Lasso Guard/Top",
         "if_successful": "You break the grip configuration and can work to re-establish a guard position, though the lasso must be rebuilt",
         "risk": "Abandoning the lasso means losing your primary guard structure and potentially facing immediate passing pressure if the grip strip fails"
@@ -498,7 +498,7 @@
       },
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Bridge toward the Kimura side and hip escape during the early rotation phase, pulling your arm free and immediately closing your guard around the attacker's waist before they can transition to passing"
+        "how": "Bridge toward the Kimura side and hip escape before the arm turns, pulling your arm free and immediately closing your guard around the attacker's waist before they can transition to passing"
       }
     ],
     "common_errors": [

@@ -39,7 +39,7 @@ description: "Caught in Technical Mount, stop the Americana at the wrist grip. P
     {
       "@type": "HowToStep",
       "name": "Hip escape toward the posted leg side during the attacker's rotational pressure phase to recover guard",
-      "text": "When the attacker lifts their hips slightly to apply finishing pressure, creating a momentary gap between their weight and your body If successful: Complete escape with guard recovery, removing the immediate submission threat entirely",
+      "text": "When the attacker lifts their hips slightly before the arm turns, creating a momentary gap between their weight and your body; once it turns and you cannot stop it, tap If successful: Complete escape with guard recovery, removing the immediate submission threat entirely",
       "position": 4
     }
   ],
@@ -288,7 +288,7 @@ Defending the Americana from Technical Mount requires immediate recognition of t
 
 ### 4. Hip escape toward the posted leg side during the attacker's rotational pressure phase to recover guard
 
-- **When to use**: When the attacker lifts their hips slightly to apply finishing pressure, creating a momentary gap between their weight and your body
+- **When to use**: When the attacker lifts their hips slightly before the arm turns, creating a momentary gap between their weight and your body; once it turns and you cannot stop it, tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Complete escape with guard recovery, removing the immediate submission threat entirely
 - **Risk**: Requires precise timing and the attacker may follow the hip escape to maintain position
@@ -304,7 +304,7 @@ Defending the Americana from Technical Mount requires immediate recognition of t
 <p class="section-subtitle">How do you escape Americana from Technical Mount?</p>
 
 - Straighten the trapped arm before the figure-four locks to deny the grip, then immediately retract the elbow tight to the body and use the free arm to frame against the attacker's hip to prevent re-isolation
-- Bridge explosively toward the posted leg side during the attacker's weight shift for the finish, creating space to turn to the side and insert a knee shield for half guard recovery
+- Bridge explosively toward the posted leg side during the attacker's weight shift, before the arm turns, creating space to turn to the side and insert a knee shield for half guard recovery
 - Grip fight the figure-four by inserting the free hand between the attacker's wrist connection and peeling it apart before the lock tightens, then immediately protect the arm against the body
 
 

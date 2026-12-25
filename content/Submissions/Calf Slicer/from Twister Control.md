@@ -288,7 +288,7 @@ The finishing mechanics require threading your shin behind the opponent's knee c
 
 - Extract the trapped leg from entanglement during the opponent's transition to calf slicer, recovering to half guard bottom
 
-- Roll toward the compression side to change the angle and reduce fulcrum effectiveness while creating a scramble opportunity
+- Before the shin is wedged behind your knee, turn toward the compression side to change the angle. Once it presses, never roll: tap
 
 
 </section>

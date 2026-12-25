@@ -316,8 +316,8 @@ Attacking the outside heel hook from outside ashi-garami requires establishing p
 <p class="section-subtitle">How might your opponent defend against Outside Heel Hook from Outside Ashi-Garami?</p>
 
 - **Boot defense - opponent hides heel by tucking foot behind opposite knee or turning toes inward** (Effectiveness: High) - Your Response: Use your outside hand to strip their defensive grip or peel their foot free, angle your hips to create heel exposure, or transition to a straight ankle lock which does not require heel access → Leads to [[Positions/Ashi Garami/Outside Ashi-Garami]]
-- **Leg straightening and extraction - opponent fights to straighten their leg and pull it free from the figure-four** (Effectiveness: Medium) - Your Response: Maintain constant clamp pressure with your legs, use hip extension to prevent full straightening, and accelerate your finishing sequence before extraction completes → Leads to [[Positions/Ashi Garami/Outside Ashi-Garami]]
-- **Rolling with the rotation - opponent rolls their entire body in the direction of the heel hook rotation to relieve pressure** (Effectiveness: Medium) - Your Response: Follow their roll while maintaining grip and leg configuration, the rotation still creates ligament stress even when they roll, or transition to inside ashi as their roll exposes the far leg → Leads to [[Positions/Ashi Garami/Outside Ashi-Garami]]
+- **Leg straightening and extraction - opponent fights to straighten their leg and pull it free from the figure-four** (Effectiveness: Medium) - Your Response: Maintain constant clamp pressure with your legs, use hip extension to prevent full straightening, and let the heel go if the leg still slips out: never turn faster to beat the extraction → Leads to [[Positions/Ashi Garami/Outside Ashi-Garami]]
+- **Rolling with the rotation - opponent rolls their entire body in the direction of the heel hook rotation to relieve pressure** (Effectiveness: Medium) - Your Response: Follow their roll while maintaining grip and leg configuration, without turning the heel any further: their own roll already loads the knee. Or transition to inside ashi as their roll exposes the far leg → Leads to [[Positions/Ashi Garami/Outside Ashi-Garami]]
 - **Standing posture escape - opponent posts on free leg and drives upward to create height advantage and extraction angle** (Effectiveness: High) - Your Response: If they begin standing before you have heel access, immediately tighten legs and sweep their posting leg or transition to a kneebar on the trapped leg before they achieve full standing → Leads to [[Positions/Closed Guard]]
 
 
@@ -342,7 +342,7 @@ Attacking the outside heel hook from outside ashi-garami requires establishing p
 ### 3. Explosive rotation instead of progressive pressure
 
 - **Consequence**: Serious risk of knee injury to training partner due to the speed at which heel hooks cause damage, and the explosive motion telegraphs the finish allowing experienced opponents to defend
-- **Correction**: Apply slow steady rotation over a minimum of 5-7 seconds in training, feel for resistance gradually increasing, and stop immediately upon any tap signal
+- **Correction**: Apply slow steady rotation over a minimum of 5-7 seconds in training, stop turning at the first firm resistance and hold there, and let go immediately upon any tap signal
 
 ### 4. Gripping too high on the foot instead of cupping the heel bone
 

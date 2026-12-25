@@ -214,7 +214,7 @@
       {
         "step_number": 7,
         "action": "Apply progressive bilateral squeeze",
-        "description": "Expand your chest outward while simultaneously pulling both elbows back toward your own body. This creates bilateral compression on both carotid arteries without relying on arm strength. Maintain steady progressive pressure rather than pulsing or jerking. The opponent should feel mounting pressure that builds over 2-3 seconds, allowing them time to recognize the choke and tap. If they do not tap, maintain pressure until they signal, then release immediately.",
+        "description": "Expand your chest outward while simultaneously pulling both elbows back toward your own body. This creates bilateral compression on both carotid arteries without relying on arm strength. Maintain steady progressive pressure rather than pulsing or jerking. The opponent should feel mounting pressure that builds over 2-3 seconds, allowing them time to recognize the choke and tap. When it has built up, hold it there without adding more. Release immediately when they tap, and just as fast when they go limp or quiet: someone who has passed out gives no signal.",
         "timing": "2-5 seconds to finish"
       }
     ],
@@ -248,7 +248,7 @@
       {
         "error": "Squeezing the choke with arm muscles instead of chest expansion and elbow retraction",
         "consequence": "Rapid forearm and bicep fatigue within 10-15 seconds, resulting in failed finish and exhausted grips that compromise seat belt re-establishment and subsequent control",
-        "correction": "Generate pressure by expanding the ribcage and pulling elbows back toward your own body using back muscles. The arms maintain position while the torso generates force, allowing sustained squeeze for 30+ seconds without grip fatigue."
+        "correction": "Generate pressure by expanding the ribcage and pulling elbows back toward your own body using back muscles. The arms maintain position while the torso generates force, so a small, steady squeeze is enough and your grips stay fresh."
       },
       {
         "error": "Placing the forearm across the trachea instead of the carotid arteries",
@@ -331,7 +331,7 @@
       },
       {
         "question": "What tells you the RNC sits on the carotids rather than dangerously on the trachea?",
-        "answer": "A properly positioned choke sits in the soft tissue grooves on either side of the trachea — you should feel soft muscle tissue under the forearm blade rather than the hard midline cartilage ridge of the windpipe. The opponent will feel mounting head pressure and visual changes (tunnel vision) rather than pain or coughing. If you feel the hard tracheal ridge under your forearm, or if the opponent is coughing, gagging, or making strained breathing sounds rather than quietly fading, the choke is mispositioned and must be adjusted laterally immediately.",
+        "answer": "A properly positioned choke sits in the soft tissue grooves on either side of the trachea — you should feel soft muscle tissue under the forearm blade rather than the hard midline cartilage ridge of the windpipe. The opponent feels even pressure on both sides of the neck, without pain or coughing. If you feel the hard tracheal ridge under your forearm, or if the opponent is coughing, gagging, or making strained breathing sounds, the choke is mispositioned and must be adjusted laterally immediately. If they fade quietly, let go at once: they are passing out.",
         "safety_critical": true,
         "answer_line": "Soft tissue, not hard trachea",
         "distractors": {
@@ -391,7 +391,7 @@
       },
       {
         "question": "Your RNC grip is burning out mid-squeeze; what adjustment finishes without arm strength?",
-        "answer": "Shift the compression mechanics entirely to your torso. Arch your back to expand the ribcage, driving the chest forward into the opponent's back while pulling both elbows back toward your own hips using your latissimus dorsi and rhomboid muscles. Think of inflating your chest against their back rather than squeezing with the arms. If grip fatigue is severe, ensure the figure-four is locked tightly so the arm structure holds position passively while the torso generates all compression force. You can also use your hooks to extend the opponent's body slightly, stretching them out and reducing the neck circumference your arms need to compress.",
+        "answer": "If no tap came within a few seconds, let go first and check that they respond. Then shift the compression mechanics entirely to your torso. Arch your back to expand the ribcage, driving the chest forward into the opponent's back while pulling both elbows back toward your own hips using your latissimus dorsi and rhomboid muscles. Think of inflating your chest against their back rather than squeezing with the arms. If grip fatigue is severe, ensure the figure-four is locked tightly so the arm structure holds position passively while the torso generates all compression force. You can also use your hooks to extend the opponent's body slightly, stretching them out and reducing the neck circumference your arms need to compress.",
         "safety_critical": false,
         "answer_line": "Arch back, drive chest, pull elbows",
         "distractors": {

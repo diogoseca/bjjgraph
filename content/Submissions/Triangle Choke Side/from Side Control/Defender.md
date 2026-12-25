@@ -33,7 +33,7 @@ description: "Defending the Triangle Choke Side from Side Control starts early: 
     {
       "@type": "HowToStep",
       "name": "Bridge explosively and turn your body toward the attacker to disrupt the perpendicular angle, stack their hips, and work to pass over their legs to escape the triangle entirely",
-      "text": "When the triangle is locked and you need to address the angle component - particularly effective if the attacker's base is compromised or they are focused on controlling your free arm If successful: Disrupts the choking angle and may allow you to pass over the attacker's legs, recovering to half guard or a neutral scramble position",
+      "text": "As the legs lock, before the choke is sealed: one try. Once both sides of your neck are pressed, tap. It is particularly effective if the attacker's base is compromised or they are focused on controlling your free arm If successful: Disrupts the choking angle and may allow you to pass over the attacker's legs, recovering to half guard or a neutral scramble position",
       "position": 3
     },
     {
@@ -67,7 +67,7 @@ description: "Defending the Triangle Choke Side from Side Control starts early: 
       "name": "Side Triangle locked and you feel lightheaded: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If you feel lightheadedness, this indicates the blood choke is compressing your carotid arteries and you have only seconds before potential unconsciousness. You must tap immediately - do not attempt a heroic last-second escape when blood flow to your brain is already compromised. Tap clearly with your free hand on the attacker's body or the mat, or tap with your feet, or verbally signal. There is no submission worth risking unconsciousness in training. Lightheadedness means the choke is working and your window for safe escape has likely closed. Continuing to fight after lightheadedness begins creates serious risk of going unconscious without warning."
+        "text": "If you feel lightheadedness, this indicates the blood choke is compressing your carotid arteries and you have only seconds before potential unconsciousness. You must tap immediately, and next time earlier: when both sides of your neck are pressed and one try does not open it. Do not attempt a heroic last-second escape when blood flow to your brain is already compromised. Tap clearly with your free hand on the attacker's body or the mat, or tap with your feet, or verbally signal. There is no submission worth risking unconsciousness in training. Lightheadedness means the choke is working and your window for safe escape has likely closed. Continuing to fight after lightheadedness begins creates serious risk of going unconscious without warning."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defending the Triangle Choke Side from Side Control starts early: 
       "name": "Side Triangle locked, your free arm is loose: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With the triangle locked but your free arm available, immediately insert your free hand palm-first into the space between your neck and the attacker's inner thigh on the choking side. This wedge prevents full carotid compression and buys you critical time. Next, use that wedged hand to push against their thigh while simultaneously turning your body toward the attacker to disrupt their perpendicular angle. As space opens, begin working your head toward the triangle opening by ducking your chin and pulling your head through. Throughout this sequence, never extend your free arm where the attacker can grab your wrist - keep it working inside the triangle space where it serves as both wedge and escape tool."
+        "text": "With the triangle locked but your free arm available, immediately insert your free hand palm-first into the space between your neck and the attacker's inner thigh on the choking side. This wedge can prevent full carotid compression. If the pressure does not ease at once, tap. If it does, use that wedged hand to push against their thigh while simultaneously turning your body toward the attacker to disrupt their perpendicular angle. As space opens, begin working your head toward the triangle opening by ducking your chin and pulling your head through. Throughout this sequence, never extend your free arm where the attacker can grab your wrist - keep it working inside the triangle space where it serves as both wedge and escape tool."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defending the Triangle Choke Side from Side Control starts early: 
       "name": "Side Triangle on you: how do you angle your body to weaken it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The side triangle requires the attacker to maintain a perpendicular (90-degree) body angle relative to your torso for optimal bilateral compression. When you turn your body toward the attacker, you reduce this angle toward parallel, which distributes the choking pressure less effectively across your neck. Conversely, turning away can actually increase the perpendicular alignment and help the attacker. Therefore, your defensive body movement should always be toward the attacker - bridging into them, turning your chest toward their hips, and stacking their position. This angular disruption weakens the choke even if you cannot fully escape, buying time for systematic escape work."
+        "text": "The side triangle requires the attacker to maintain a perpendicular (90-degree) body angle relative to your torso for optimal bilateral compression. When you turn your body toward the attacker, you reduce this angle toward parallel, which distributes the choking pressure less effectively across your neck. Conversely, turning away can actually increase the perpendicular alignment and help the attacker. Therefore, your defensive body movement should always be toward the attacker - bridging into them, turning your chest toward their hips, and stacking their position. This angular disruption weakens the choke even if you cannot fully escape. If both sides of your neck stay pressed after one try, tap."
       }
     },
     {
@@ -194,9 +194,9 @@ Successful defense combines proactive arm management with reactive escape mechan
 - Arm position awareness - never allow your arm to cross your own centerline toward your neck while under side control, as this creates the primary choking mechanism for the attacker
 - Early intervention priority - the best defense occurs before the triangle locks; once the figure-four is established, escape difficulty increases exponentially with each second
 - Create space inside the triangle - if locked, immediately work to insert your free hand between your neck and the attacker's thigh to relieve carotid compression and buy time
-- Address the perpendicular angle - turn your body toward or away from the attacker to disrupt their 90-degree alignment, which weakens the choking pressure significantly
+- Address the perpendicular angle - turn your body toward the attacker, never away, to disrupt their 90-degree alignment, which weakens the choking pressure significantly
 - Protect the free arm at all costs - your free hand is your primary escape tool; if both arms are controlled, escape options become extremely limited and submission is imminent
-- Stay calm under pressure - blood chokes create urgency but panic burns oxygen faster; controlled breathing and systematic escape attempts are more effective than explosive scrambling
+- Stay calm under pressure - blood chokes create urgency but panic burns oxygen faster; controlled breathing and systematic escape attempts are more effective than explosive scrambling, as long as the choke is not closed; then tap
 
 
 </section>
@@ -225,7 +225,7 @@ Successful defense combines proactive arm management with reactive escape mechan
 
 ### 3. Bridge explosively and turn your body toward the attacker to disrupt the perpendicular angle, stack their hips, and work to pass over their legs to escape the triangle entirely
 
-- **When to use**: When the triangle is locked and you need to address the angle component - particularly effective if the attacker's base is compromised or they are focused on controlling your free arm
+- **When to use**: As the legs lock, before the choke is sealed: one try. Once both sides of your neck are pressed, tap. It is particularly effective if the attacker's base is compromised or they are focused on controlling your free arm
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Disrupts the choking angle and may allow you to pass over the attacker's legs, recovering to half guard or a neutral scramble position
 - **Risk**: High risk - a failed bridge attempt expends significant energy and can actually tighten the triangle if the attacker maintains their perpendicular position
@@ -286,7 +286,7 @@ Bridge and turn into the attacker to disrupt their perpendicular angle, then use
 ### 2. Panicking and using explosive full-body movements once the triangle is locked
 
 - **Consequence**: Burns energy rapidly without creating structured escape opportunity, accelerates oxygen depletion under blood choke compression, and often tightens the triangle by giving the attacker momentum to adjust their angle.
-- **Correction**: Remain calm and immediately address the most vulnerable control point: insert your free hand as a wedge, address the angle by turning your body, or work the trapped arm. Systematic, measured movements are far more effective than explosive scrambling under a locked blood choke.
+- **Correction**: Remain calm and immediately address the most vulnerable control point: insert your free hand as a wedge, address the angle by turning your body, or work the trapped arm. Systematic, measured movements are far more effective than explosive scrambling. Make one try; if the pressure on both sides of your neck does not ease at once, tap.
 
 ### 3. Neglecting to protect the free arm, allowing attacker to control both arms
 

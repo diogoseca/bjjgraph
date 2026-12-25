@@ -33,13 +33,13 @@ description: "Crucifix takes most of your tools before the armbar starts. Grab y
     {
       "@type": "HowToStep",
       "name": "Rotate your attacked arm's thumb downward toward the mat (hitchhiker escape) while simultaneously turning your body toward the arm being attacked to relieve elbow pressure",
-      "text": "When the armbar is nearly locked and your arm is being extended past the point where grip defense is viable - this is your last-resort escape before the submission is complete If successful: Converts the elbow attack into a shoulder rotation that relieves hyperextension pressure, potentially creating enough space to retract the arm or force your opponent to readjust their grip",
+      "text": "When your grip is lost but the elbow is still bent: one try. Once the arm is straight, do not turn: tap If successful: Converts the elbow attack into a shoulder rotation that relieves hyperextension pressure, potentially creating enough space to retract the arm or force your opponent to readjust their grip",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Bridge explosively while turning your body toward the trapped arm side, using the momentum to disrupt your opponent's hip positioning and create space for arm extraction",
-      "text": "When your opponent has committed to the armbar but has not yet fully secured the finishing position - particularly effective when their weight is shifted toward the armbar side, making them vulnerable to being rolled If successful: Disrupts the armbar positioning and may reverse the crucifix entirely, returning to a scramble or back control situation where defensive options improve significantly",
+      "text": "When your opponent has committed to the armbar but your elbow is still bent - particularly effective when their weight is shifted toward the armbar side; once the arm is straight, do not bridge: tap If successful: Disrupts the armbar positioning and may reverse the crucifix entirely, returning to a scramble or back control situation where defensive options improve significantly",
       "position": 4
     }
   ],
@@ -83,7 +83,7 @@ description: "Crucifix takes most of your tools before the armbar starts. Grab y
       "name": "Your crucifix armbar defensive grip is failing as the arm extends — what is the correct sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the defensive grip fails and the arm begins extending: (1) Immediately initiate the hitchhiker rotation by turning your thumb toward the mat and rotating your body toward the attacked arm to relieve elbow pressure, (2) Simultaneously attempt an explosive bridge toward the side of the trapped arm to disrupt your opponent's hip positioning, (3) If the arm is straight, or these combined actions do not relieve the elbow pressure at once, TAP IMMEDIATELY - do not wait for pain or popping sounds. Your elbow can sustain permanent damage in less than a second once past the extension threshold. Ego has no place in this decision - a tap preserves your training longevity."
+        "text": "When the defensive grip fails and the arm begins extending: (1) While the elbow is still bent, immediately initiate the hitchhiker rotation by turning your thumb toward the mat and rotating your body toward the attacked arm to relieve elbow pressure, (2) Bridge with it, without a jerk, toward the side of the trapped arm to disrupt your opponent's hip positioning, (3) If the arm is straight, or these combined actions do not relieve the elbow pressure at once, TAP IMMEDIATELY - do not wait for pain or popping sounds. Your elbow can sustain permanent damage in less than a second once past the extension threshold. Ego has no place in this decision - a tap preserves your training longevity."
       }
     },
     {
@@ -271,14 +271,14 @@ Defending the armbar from crucifix is one of the most technically demanding defe
 
 ### 3. Rotate your attacked arm's thumb downward toward the mat (hitchhiker escape) while simultaneously turning your body toward the arm being attacked to relieve elbow pressure
 
-- **When to use**: When the armbar is nearly locked and your arm is being extended past the point where grip defense is viable - this is your last-resort escape before the submission is complete
+- **When to use**: When your grip is lost but the elbow is still bent: one try. Once the arm is straight, do not turn: tap
 - **Targets**: [[Positions/Crucifix]]
 - **If successful**: Converts the elbow attack into a shoulder rotation that relieves hyperextension pressure, potentially creating enough space to retract the arm or force your opponent to readjust their grip
 - **Risk**: The hitchhiker rotation transfers stress to the shoulder joint, which can result in shoulder injury if your opponent continues applying force. Once the arm is straight or your shoulder is under pressure, tap
 
 ### 4. Bridge explosively while turning your body toward the trapped arm side, using the momentum to disrupt your opponent's hip positioning and create space for arm extraction
 
-- **When to use**: When your opponent has committed to the armbar but has not yet fully secured the finishing position - particularly effective when their weight is shifted toward the armbar side, making them vulnerable to being rolled
+- **When to use**: When your opponent has committed to the armbar but your elbow is still bent - particularly effective when their weight is shifted toward the armbar side; once the arm is straight, do not bridge: tap
 - **Targets**: [[Positions/Back Control]]
 - **If successful**: Disrupts the armbar positioning and may reverse the crucifix entirely, returning to a scramble or back control situation where defensive options improve significantly
 - **Risk**: Failed bridges waste significant energy and can result in your opponent tightening their leg control. If your opponent anticipates the bridge, they may use your momentum to accelerate the armbar finish
@@ -294,7 +294,7 @@ Defending the armbar from crucifix is one of the most technically demanding defe
 <p class="section-subtitle">How do you escape Armbar from Crucifix?</p>
 
 - Extract the trapped arm during the leg repositioning window by hip escaping toward the trapped arm side, then immediately establish defensive hand fighting to prevent the armbar from being re-established, working to turn into your opponent for guard recovery
-- Use the hitchhiker escape by rotating the attacked arm's thumb downward and turning your body toward the arm, relieving elbow pressure and creating space to pull the arm free, then immediately turtle and work to re-establish guard position
+- While the elbow is still bent, use the hitchhiker escape by rotating the attacked arm's thumb downward and turning your body toward the arm, relieving elbow pressure and creating space to pull the arm free, then immediately turtle and work to re-establish guard position
 - Time an explosive bridge during the transition from crucifix to armbar positioning, disrupting your opponent's hip placement and leg threading, using the momentum to extract one or both arms and revert to back control or scramble to turtle
 
 

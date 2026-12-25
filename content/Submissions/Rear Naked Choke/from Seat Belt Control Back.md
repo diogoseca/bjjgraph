@@ -234,7 +234,7 @@ Finishing mechanics require precise bilateral compression of both carotid arteri
 
 - **Squeezing the choke with arm muscles instead of chest expansion and elbow retraction**
   - Consequence: Rapid forearm and bicep fatigue within 10-15 seconds, resulting in failed finish and exhausted grips that compromise seat belt re-establishment and subsequent control
-  - Correction: Generate pressure by expanding the ribcage and pulling elbows back toward your own body using back muscles. The arms maintain position while the torso generates force, allowing sustained squeeze for 30+ seconds without grip fatigue.
+  - Correction: Generate pressure by expanding the ribcage and pulling elbows back toward your own body using back muscles. The arms maintain position while the torso generates force, so a small, steady squeeze is enough and your grips stay fresh.
 
 - **Placing the forearm across the trachea instead of the carotid arteries**
   - Consequence: Creates a painful windpipe crush rather than a blood choke, causing unnecessary injury risk and giving the opponent significantly more time to defend since air chokes take longer than blood chokes to produce unconsciousness

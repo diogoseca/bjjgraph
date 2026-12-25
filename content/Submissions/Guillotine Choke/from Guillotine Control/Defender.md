@@ -351,7 +351,7 @@ Pass the guard while the opponent maintains the guillotine from bottom, forcing 
 ### 3. Panicking and thrashing randomly instead of executing systematic defense
 
 - **Consequence**: Rapid energy depletion without defensive progress, potential neck injury from uncontrolled movement, and accelerated blood flow restriction from increased heart rate
-- **Correction**: Stay calm and execute defensive steps in sequence: chin tuck first, assess grip tightness, choose appropriate escape based on position, and work systematically. Controlled breathing reduces the choke's effectiveness.
+- **Correction**: Stay calm and execute defensive steps in sequence: chin tuck first, assess grip tightness, choose appropriate escape based on position, and work systematically. Controlled breathing keeps you calm, but it does not loosen a blood choke: if you cannot loosen the grip at once, tap.
 
 ### 4. Failing to recognize the point of no return and not tapping in time
 

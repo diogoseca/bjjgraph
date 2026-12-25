@@ -205,7 +205,7 @@ Strategically, this submission functions as the centerpiece of the Shoulder of J
 
 - **Adjust hip angle to maximize rotational force**: As you paint the hand toward the mat, shift your hips slightly toward the opponent's legs to increas...
 
-- **Complete the finish with progressive pressure**: Drive the opponent's hand to the mat in a controlled, progressive arc. The submission pressure comes...
+- **Complete the finish with progressive pressure**: Bring the opponent's hand toward the mat in a controlled, progressive arc. The submission pressure c...
 
 
 ### Common Mistakes
@@ -271,7 +271,7 @@ Strategically, this submission functions as the centerpiece of the Shoulder of J
 
 - Shrimp away from opponent when their hips lighten during the grip transition phase to recover half guard or full guard
 
-- Grip your own wrist or clothing to stall the paint motion and wait for your opponent to abandon the americana for a different attack, then escape during the transition
+- Grip your own wrist or clothing to stall the paint motion and wait for your opponent to abandon the americana for a different attack, then escape during the transition; if your grip opens and the hand moves on, tap
 
 
 </section>

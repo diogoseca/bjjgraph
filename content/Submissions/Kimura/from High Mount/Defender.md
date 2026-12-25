@@ -33,7 +33,7 @@ description: "Defend the Kimura from High Mount with early recognition cues, gri
     {
       "@type": "HowToStep",
       "name": "Bridge explosively toward the Kimura side while the attacker commits weight to the finish",
-      "text": "When the attacker begins rotating your shoulder and shifts their weight laterally to angle for the finish If successful: Rolls the attacker over and allows you to recover closed guard or escape to a neutral position",
+      "text": "When the attacker shifts their weight laterally to angle for the finish, before the arm turns; once it turns, do not bridge: tap If successful: Rolls the attacker over and allows you to recover closed guard or escape to a neutral position",
       "position": 3
     },
     {
@@ -83,7 +83,7 @@ description: "Defend the Kimura from High Mount with early recognition cues, gri
       "name": "Why is bridge timing critical when defending the Kimura from High Mount?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The bridge must be timed to coincide with the attacker's lateral weight shift during the Kimura finish attempt. When centered in high mount, the attacker has strong base in all directions, making bridges ineffective. However, when they angle their body toward the trapped arm side to generate finishing leverage, their base becomes compromised on the opposite side. This moment of lateral commitment is the optimal window for an explosive bridge toward the Kimura side, using their own weight shift against them."
+        "text": "The bridge must be timed to coincide with the attacker's lateral weight shift during the Kimura finish attempt. When centered in high mount, the attacker has strong base in all directions, making bridges ineffective. However, when they angle their body toward the trapped arm side to generate finishing leverage, their base becomes compromised on the opposite side. This moment of lateral commitment is the optimal window for an explosive bridge toward the Kimura side, using their own weight shift against them. Once the arm turns, do not bridge: tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend the Kimura from High Mount with early recognition cues, gri
       "name": "Defending a Kimura from high mount, what should you prioritize preventing?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Prioritize preventing the elbow from being pinned to the mat, as this is the critical fulcrum point that makes the Kimura mechanically sound. Without a fixed fulcrum, the attacker can move your arm through space but cannot generate the rotational force needed to stress the shoulder joint. Keep your elbow mobile and away from the mat by maintaining bent-arm frames and actively resisting downward elbow pressure. If the elbow reaches the mat with the figure-four locked, your remaining defensive options are limited to tapping or a perfectly timed bridge."
+        "text": "Prioritize preventing the elbow from being pinned to the mat, as this is the critical fulcrum point that makes the Kimura mechanically sound. Without a fixed fulcrum, the attacker can move your arm through space but cannot generate the rotational force needed to stress the shoulder joint. Keep your elbow mobile and away from the mat by maintaining bent-arm frames and actively resisting downward elbow pressure. If the elbow reaches the mat with the figure-four locked, little is left: one bridge before the arm turns, and the tap once it does."
       }
     }
   ]
@@ -223,7 +223,7 @@ Timing is critical because the top-down angle makes late-stage Kimura defense fa
 
 ### 3. Bridge explosively toward the Kimura side while the attacker commits weight to the finish
 
-- **When to use**: When the attacker begins rotating your shoulder and shifts their weight laterally to angle for the finish
+- **When to use**: When the attacker shifts their weight laterally to angle for the finish, before the arm turns; once it turns, do not bridge: tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Rolls the attacker over and allows you to recover closed guard or escape to a neutral position
 - **Risk**: If the bridge is weak, the attacker maintains mount and the Kimura grip, leaving you in a worse position
@@ -245,7 +245,7 @@ Timing is critical because the top-down angle makes late-stage Kimura defense fa
 
 <p class="section-subtitle">How do you escape Kimura from High Mount?</p>
 
-- Bridge and roll toward the Kimura side when the attacker shifts weight laterally for the finish, using their commitment against them to escape mount
+- Bridge and roll toward the Kimura side when the attacker shifts weight laterally for the finish but before the arm turns, using their commitment against them to escape mount
 - Hip escape when the attacker's knee lifts away from your armpit during the Kimura setup, inserting your knee to recover half guard before the figure-four is completed
 
 
@@ -259,7 +259,7 @@ Timing is critical because the top-down angle makes late-stage Kimura defense fa
 
 ### → [[Positions/Closed Guard]]
 
-Execute a well-timed bridge toward the Kimura side when the attacker commits their weight laterally to finish the rotation, using their off-balance position to roll them into your closed guard
+Execute a well-timed bridge toward the Kimura side when the attacker shifts their weight laterally, before the arm turns, using their off-balance position to roll them into your closed guard
 
 
 

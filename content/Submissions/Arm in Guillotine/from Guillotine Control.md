@@ -186,7 +186,7 @@ Strategically, this submission creates a particularly difficult defensive puzzle
 
 - **Apply finishing squeeze with controlled arch**: Lift your choking forearm upward toward the ceiling while simultaneously pulling the opponent's head...
 
-- **Maintain and monitor for tap**: Hold the finishing pressure steady without jerking or pulsing. Monitor your opponent constantly for ...
+- **Maintain and monitor for tap**: Hold the finishing pressure steady without jerking, pulsing or adding to it. Monitor your opponent c...
 
 
 ### Common Mistakes
@@ -198,7 +198,7 @@ Strategically, this submission creates a particularly difficult defensive puzzle
 
 - **Gripping too shallow with forearm across chin or face rather than deep against the neck**
   - Consequence: No vascular compression occurs, opponent experiences pain but not submission threat, extended stalling while opponent works escape
-  - Correction: Ensure blade of forearm crosses directly over the trachea and near-side carotid. Re-enter the grip deeper if needed by momentarily adjusting hand position and sliding the wrist bone into the throat notch.
+  - Correction: Bring the blade of the forearm past the windpipe onto the side of the neck, over the near-side carotid. Re-enter the grip deeper if needed by momentarily adjusting hand position and sliding the wrist past the throat, never with the bone on the windpipe.
 
 - **Pulling straight backward on the head instead of using angular compression**
   - Consequence: Opponent can resist with neck strength alone, pulling motion lifts you off base making sweeps possible, energy-intensive with low finish rate

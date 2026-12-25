@@ -67,7 +67,7 @@ description: "Against the Omoplata from Rubber Guard, act before their leg clear
       "name": "What is the safest approach to tapping when caught in the omoplata from Rubber Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap early and clearly using your free hand on the opponent's body or the mat as soon as you feel significant shoulder rotation pressure. If your free hand is controlled, use an immediate verbal tap. The shoulder joint reaches its breaking point rapidly once the attacker applies forward lean pressure—do not wait to test your escape options once the submission is fully locked with waist control."
+        "text": "Tap early and clearly using your free hand on the opponent's body or the mat as soon as you feel shoulder rotation pressure that you cannot stop at once. If your free hand is controlled, use an immediate verbal tap. The shoulder joint reaches its breaking point rapidly once the attacker applies forward lean pressure—do not wait to test your escape options once the submission is fully locked with waist control."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Against the Omoplata from Rubber Guard, act before their leg clear
       "name": "What defensive options remain once the omoplata is fully established with waist control secured?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once waist control is secured, options are extremely limited. The forward roll requires first breaking the waist grip which is difficult under finishing pressure. Posturing becomes nearly impossible with the leg across your shoulder and perpendicular hip alignment. The most viable remaining option is a limp arm defense—relaxing the trapped shoulder while circling your body toward the opponent—but this has a low success rate, making early recognition and intervention essential."
+        "text": "Once waist control is secured, options are extremely limited. The forward roll requires first breaking the waist grip which is difficult under finishing pressure. Posturing becomes nearly impossible with the leg across your shoulder and perpendicular hip alignment. The most viable remaining option is a limp arm defense—relaxing the trapped shoulder while circling your body toward the opponent—but this has a low success rate: try it once, before the pressure comes, and tap as soon as your shoulder is turned. Early recognition and intervention are essential."
       }
     }
   ]

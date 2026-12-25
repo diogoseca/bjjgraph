@@ -180,7 +180,7 @@
       "Maintain tight connection throughout rotation - gap between your hip and opponent's knee destroys finishing leverage",
       "Hip positioning determines effectiveness - your hip must be just above opponent's kneecap at the moment of extension",
       "Rotation must be complete before finishing - attempting to finish mid-rotation causes injury and escape opportunities",
-      "Progressive pressure application - even in competition, ramp pressure over 2-3 seconds to allow tap response time"
+      "Progressive pressure application - slowly, in competition too, and hold when the leg is straight or gives no more, so that there is time to tap"
     ],
     "setup_requirements": [
       "Opponent standing upright or in low wrestling stance with weight distributed between both legs",
@@ -232,7 +232,7 @@
       {
         "step_number": 7,
         "action": "Finishing Extension (Training Speed)",
-        "description": "Apply progressive extension by arching your back and driving your hip upward into the front of the opponent's leg, just above the kneecap. The extension comes from hip elevation and spinal arch, NOT from pulling the ankle - the ankle pull only maintains zero slack in the system. Apply pressure gradually over 3-5 seconds minimum in training, watching for tap signals continuously. The knee hyperextension should be felt immediately by the opponent. In training, stop at the FIRST sign of discomfort and wait for verbal confirmation before adding pressure. Never jerk or spike the finish. The submission is achieved when the knee is forced into slight hyperextension against the hip fulcrum point. Release immediately upon tap signal.",
+        "description": "Apply progressive extension by arching your back and driving your hip upward into the front of the opponent's leg, just above the kneecap. The extension comes from hip elevation and spinal arch, NOT from pulling the ankle - the ankle pull only maintains zero slack in the system. Apply pressure gradually over 3-5 seconds minimum in training, watching for tap signals continuously. When the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap, in competition too. A sound of distress is a tap: let go at once. Never jerk or spike the finish. Release immediately upon tap signal.",
         "timing": "5.0-10.0 seconds (training), 2.0-4.0 seconds (competition)"
       }
     ],
@@ -308,7 +308,7 @@
       {
         "error": "Jerking or spiking the finish with sudden explosive pressure",
         "consequence": "Catastrophic knee injury (PCL/MCL tear), permanent damage, and training partner lost",
-        "correction": "Even in competition, ramp pressure progressively over 2-3 seconds. In training, 5-7 second minimum ramp time. Think 'squeeze and extend' not 'rip and tear'."
+        "correction": "Ramp the pressure over 5-7 seconds at least, in competition too, and hold when the leg is straight. Think 'squeeze and extend' not 'rip and tear'."
       },
       {
         "error": "Practicing at full speed/resistance before mastering controlled entries",
@@ -461,7 +461,7 @@
       },
       {
         "question": "In the flying kneebar, what marks the point of no escape and signals the finish is imminent?",
-        "answer": "The point of no escape occurs when three conditions are met simultaneously: (1) your hip is wedged firmly just above their kneecap with no gap, (2) their ankle is pinned against your chest with plantarflexion, and (3) your legs have squeezed together to prevent any rotational escape. Indicators of imminent finish include: opponent's leg becoming completely straight with visible extension, cessation of defensive movement as they recognize the position is locked, verbal sounds of distress or discomfort, and any attempt to tap. At this point, maintain steady pressure rather than adding more - the submission is complete.",
+        "answer": "The point of no escape occurs when three conditions are met simultaneously: (1) your hip is wedged firmly just above their kneecap with no gap, (2) their ankle is pinned against your chest with plantarflexion, and (3) your legs have squeezed together to prevent any rotational escape. Indicators of imminent finish include: opponent's leg becoming completely straight with visible extension, cessation of defensive movement as they recognize the position is locked, verbal sounds of distress or discomfort, and any attempt to tap. At this point add nothing, hold and wait for the tap - the submission is complete. A sound of distress is a tap: let go at once.",
         "safety_critical": false,
         "answer_line": "Hip, ankle, legs all locked in",
         "distractors": {
@@ -506,9 +506,9 @@
       },
       {
         "question": "They grip their own leg to block your kneebar extension — how do you break that defense?",
-        "answer": "Rather than fighting their grip strength directly, attack the structural weakness of their defense. First, increase hip pressure just above their kneecap while maintaining ankle control - this forces them to focus on preventing hyperextension rather than maintaining their grip. Second, use small hip circles or pulses to create micro-extensions that fatigue their grip. Third, if they're grabbing around their own knee, transition threat to toe hold by adjusting your far hand to their toes and rotating - this creates a dilemma where they must release the grip to defend the new attack. The key is making their defensive grip unsustainable rather than trying to overpower it.",
+        "answer": "Do not press the grip open: when it gives way under pressure, the leg shoots straight. First, keep your hip just above their kneecap and the ankle on your chest, without pushing, so that nothing gets looser. Second, peel their hands, one finger at a time. Third, if they're grabbing around their own knee, threaten a toe hold by moving your far hand to their toes - this creates a dilemma where they must release the grip to defend the new attack. The moment the grip opens, stop, then extend slowly.",
         "safety_critical": false,
-        "answer_line": "Pulse hip, threaten toe hold",
+        "answer_line": "Peel the grip, threaten a toe hold",
         "distractors": {
           "plausible": [
             "Pull the ankle with both arms",
@@ -574,7 +574,7 @@
       },
       {
         "action": "Grab the attacker's outside leg (over your torso) with both hands and push it toward your feet while simultaneously sitting up and rotating",
-        "when_to_use": "When the attacker has established position but you can still move your upper body - effective when their leg configuration is imperfect with loose outside leg control",
+        "when_to_use": "When the attacker has established position but your knee is still bent and you can move your upper body - effective when their leg configuration is imperfect with loose outside leg control",
         "targets_outcome": "Standing Guard/Top",
         "if_successful": "Removing their outside leg eliminates half their control structure, allowing you to step over their body and extract your trapped leg to recover standing or top position",
         "risk": "Medium - requires releasing any defensive grips on your own knee, briefly exposing you to the finish if the leg removal fails"
@@ -614,7 +614,7 @@
       {
         "error": "Delaying the tap when the kneebar is fully locked with proper hip alignment and ankle control established",
         "consequence": "The flying kneebar's momentum can create sudden pressure spikes that damage PCL, MCL, and LCL simultaneously. There is no gradual warning - ligament damage occurs rapidly and irreversibly once hyperextension begins",
-        "correction": "Tap immediately when you feel your knee approaching full extension and your escape attempts have failed. No competition result is worth a 6-12 month knee reconstruction. If you cannot bend the knee again at once, tap."
+        "correction": "Tap immediately when you feel your knee approaching full extension. No competition result is worth a 6-12 month knee reconstruction. If you cannot bend the knee again at once, tap."
       }
     ],
     "flashcards": [

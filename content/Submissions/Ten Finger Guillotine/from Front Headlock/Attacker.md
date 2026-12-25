@@ -21,7 +21,7 @@ description: "The Ten Finger Guillotine from Front Headlock chokes a bent over o
     {
       "@type": "HowToStep",
       "name": "Verify choking arm depth",
-      "text": "Before transitioning to the ten finger grip, confirm your choking arm is positioned deep around the opponent's neck with the blade of your forearm crossing the trachea and carotid arteries. Your armpit should be tight over the crown of their head. If the arm is shallow, use hip movement and shoulder pressure to walk it deeper before proceeding.",
+      "text": "Before transitioning to the ten finger grip, confirm your choking arm is positioned deep around the opponent's neck with your forearm closing on the two sides of the neck, not on the windpipe. Your armpit should be tight over the crown of their head. If the arm is shallow, use hip movement and shoulder pressure to walk it deeper before proceeding.",
       "position": 1
     },
     {
@@ -51,13 +51,13 @@ description: "The Ten Finger Guillotine from Front Headlock chokes a bent over o
     {
       "@type": "HowToStep",
       "name": "Arch back and expand chest",
-      "text": "Add final compression by arching your upper back and expanding your chest outward. This increases the distance between your shoulders and your interlocked hands, further tightening the noose. From guard, simultaneously elevate your hips and pull with your legs to create a two-directional compression. Maintain the squeeze progressively—do not jerk or spike—giving your partner time to tap.",
+      "text": "Add final compression by arching your upper back and expanding your chest outward. This increases the distance between your shoulders and your interlocked hands, further tightening the noose. From guard, simultaneously elevate your hips and pull with your legs to create a two-directional compression. Build the squeeze progressively, never with a jerk or a spike, and once both sides of the neck are closed hold it there and wait for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Follow opponent's movement and maintain pressure",
-      "text": "As the opponent begins to react to the choke—attempting to posture, turn, or hand fight—follow their movement with your hips and adjust your angle to maintain optimal compression. If they turn to one side, angle your body to keep the forearm centered. If they attempt to stand, close guard or hook a leg to prevent them from creating upward distance. Persistent, patient pressure is more effective than explosive squeezing.",
+      "text": "As the opponent begins to react to the choke—attempting to posture, turn, or hand fight—follow their movement with your hips and adjust your angle to maintain optimal compression. If they turn to one side, angle your body to keep the forearm centered. If they attempt to stand, close guard or hook a leg to prevent them from creating upward distance. Do not squeeze harder: hold until the tap, and let go at once when they tap or go limp.",
       "position": 7
     }
   ],
@@ -117,7 +117,7 @@ description: "The Ten Finger Guillotine from Front Headlock chokes a bent over o
       "name": "Ten Finger Guillotine: what should mainly power your squeeze?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The latissimus dorsi muscles and shoulder structure should generate primary choking force through a shrug-and-pull motion, not the biceps and forearms. The lats are much larger muscles with greater endurance capacity, allowing sustained compression over 30+ seconds without fatigue. Bicep-driven squeezing fatigues within 10-15 seconds, causing grip failure. The correct motion is shrugging shoulders toward ears while pulling elbows down and back toward your hips."
+        "text": "The latissimus dorsi muscles and shoulder structure should generate primary choking force through a shrug-and-pull motion, not the biceps and forearms. The lats are much larger muscles with greater endurance capacity, so the squeeze stays even. A closed choke needs only a few seconds: if it takes longer, it is not closed. The correct motion is shrugging shoulders toward ears while pulling elbows down and back toward your hips."
       }
     }
   ]
@@ -272,13 +272,13 @@ Attacking with the Ten Finger Guillotine from Front Headlock requires converting
 
 <p class="section-subtitle">How do you execute Ten Finger Guillotine from Front Headlock step by step?</p>
 
-1. **Verify choking arm depth**: Before transitioning to the ten finger grip, confirm your choking arm is positioned deep around the opponent's neck with the blade of your forearm crossing the trachea and carotid arteries. Your armpit should be tight over the crown of their head. If the arm is shallow, use hip movement and shoulder pressure to walk it deeper before proceeding. (Timing: 2-3 seconds)
+1. **Verify choking arm depth**: Before transitioning to the ten finger grip, confirm your choking arm is positioned deep around the opponent's neck with your forearm closing on the two sides of the neck, not on the windpipe. Your armpit should be tight over the crown of their head. If the arm is shallow, use hip movement and shoulder pressure to walk it deeper before proceeding. (Timing: 2-3 seconds)
 2. **Break opponent's posture completely**: Pull the opponent's head down toward your chest using the existing front headlock grip while simultaneously closing any remaining space with your hips. From top position, sprawl your hips forward and drive your chest weight onto their upper back. From guard, elevate your hips and pull their head into your sternum. Their forehead should be pressed against your chest. (Timing: 1-2 seconds)
 3. **Thread non-choking hand to meet choking hand**: Reach your non-choking hand underneath the opponent's torso to meet your choking hand. Route the hand along the path of least resistance—typically underneath their far armpit or along their chest. Maintain constant downward pressure with your choking arm throughout this transition to prevent any posture recovery during the grip change. (Timing: 1-2 seconds)
 4. **Interlace all ten fingers**: Weave all ten fingers together in a palm-to-palm prayer-style configuration with maximum finger engagement. The fingers should be tightly interlaced with no gaps between them. Position the locked grip so your choking forearm remains centered on the throat structures, not displaced to either side. This grip is significantly stronger than gable or S-grip alternatives and resists peeling attempts. (Timing: 1 second)
 5. **Engage lats and shrug shoulders**: Initiate the choking squeeze by shrugging your shoulders upward toward your ears while simultaneously pulling your elbows down and back toward your own hips. This creates a powerful constriction that closes the ring around the opponent's neck. The primary force should come from your latissimus dorsi muscles, not your biceps. Think of trying to touch your elbows together behind your back while the hands stay stationary. (Timing: 2-3 seconds progressive squeeze)
-6. **Arch back and expand chest**: Add final compression by arching your upper back and expanding your chest outward. This increases the distance between your shoulders and your interlocked hands, further tightening the noose. From guard, simultaneously elevate your hips and pull with your legs to create a two-directional compression. Maintain the squeeze progressively—do not jerk or spike—giving your partner time to tap. (Timing: 2-4 seconds until tap)
-7. **Follow opponent's movement and maintain pressure**: As the opponent begins to react to the choke—attempting to posture, turn, or hand fight—follow their movement with your hips and adjust your angle to maintain optimal compression. If they turn to one side, angle your body to keep the forearm centered. If they attempt to stand, close guard or hook a leg to prevent them from creating upward distance. Persistent, patient pressure is more effective than explosive squeezing. (Timing: Continuous until finish or transition)
+6. **Arch back and expand chest**: Add final compression by arching your upper back and expanding your chest outward. This increases the distance between your shoulders and your interlocked hands, further tightening the noose. From guard, simultaneously elevate your hips and pull with your legs to create a two-directional compression. Build the squeeze progressively, never with a jerk or a spike, and once both sides of the neck are closed hold it there and wait for the tap. (Timing: 2-4 seconds until tap)
+7. **Follow opponent's movement and maintain pressure**: As the opponent begins to react to the choke—attempting to posture, turn, or hand fight—follow their movement with your hips and adjust your angle to maintain optimal compression. If they turn to one side, angle your body to keep the forearm centered. If they attempt to stand, close guard or hook a leg to prevent them from creating upward distance. Do not squeeze harder: hold until the tap, and let go at once when they tap or go limp. (Timing: Until the tap; let go at once if they go limp)
 
 
 </section>
@@ -304,7 +304,7 @@ Attacking with the Ten Finger Guillotine from Front Headlock requires converting
 
 - **Opponent postures up forcefully and hand fights to peel interlocked fingers** (Effectiveness: High) - Your Response: Immediately close guard or drive hips forward to collapse their posture before the grip breaks. If fingers begin separating, transition to gable grip guillotine rather than fighting to maintain the interlace. → Leads to [[Positions/Front Headlock]]
 - **Opponent tucks chin tightly and turns head to relieve direct throat pressure** (Effectiveness: Medium) - Your Response: Redirect choking pressure behind the jaw line by driving your wrist deeper and angling the squeeze toward the back of the neck. The ten finger grip allows you to adjust angle without losing compression. Alternatively transition to high elbow guillotine which attacks behind the chin. → Leads to [[Positions/Front Headlock]]
-- **Opponent drives forward aggressively to stack and pass guard while ignoring choke** (Effectiveness: Medium) - Your Response: Use their forward momentum for a hip bump sweep to mount while maintaining the choke grip. Alternatively, sprawl your hips back and redirect their drive to one side using your legs, keeping them off-balance and unable to establish passing pressure. → Leads to [[Positions/Closed Guard]]
+- **Opponent drives forward aggressively to stack and pass guard while ignoring choke** (Effectiveness: Medium) - Your Response: Use their forward momentum for a hip bump sweep to mount while maintaining the choke grip, without squeezing while you both turn. Alternatively, sprawl your hips back and redirect their drive to one side using your legs, keeping them off-balance and unable to establish passing pressure. → Leads to [[Positions/Closed Guard]]
 - **Opponent traps their arm inside the guillotine to create a frame and reduce pressure** (Effectiveness: Low) - Your Response: The trapped arm actually increases your compression surface. Maintain the ten finger grip and squeeze across both the arm and neck—the arm-in configuration still attacks the carotid effectively. Alternatively, use the arm as a lever by driving their elbow across their own face to increase neck pressure. → Leads to [[Positions/Front Headlock]]
 
 

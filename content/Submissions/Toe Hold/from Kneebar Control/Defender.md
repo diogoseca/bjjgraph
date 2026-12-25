@@ -33,7 +33,7 @@ description: "The Toe Hold from Kneebar Control leaves a gap while their hands c
     {
       "@type": "HowToStep",
       "name": "Rotate hips toward the attacker and sit up to relieve ankle pressure while working to disentangle legs and recover guard",
-      "text": "When the figure-four grip is fully established and you cannot strip it - hip rotation reduces rotational stress on the ankle and creates escape angles If successful: You escape the leg entanglement entirely and recover to closed guard, neutralizing both the toe hold and kneebar threats",
+      "text": "When the figure-four grip is established but the foot does not turn yet - hip rotation creates escape angles; once it turns, tap If successful: You escape the leg entanglement entirely and recover to closed guard, neutralizing both the toe hold and kneebar threats",
       "position": 3
     }
   ],
@@ -255,7 +255,7 @@ Defending the toe hold from kneebar control demands early recognition of the gri
 
 ### 3. Rotate hips toward the attacker and sit up to relieve ankle pressure while working to disentangle legs and recover guard
 
-- **When to use**: When the figure-four grip is fully established and you cannot strip it - hip rotation reduces rotational stress on the ankle and creates escape angles
+- **When to use**: When the figure-four grip is established but the foot does not turn yet - hip rotation creates escape angles; once it turns, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You escape the leg entanglement entirely and recover to closed guard, neutralizing both the toe hold and kneebar threats
 - **Risk**: Sitting up reduces your base and if the disentangle fails, you may be in a worse position with the toe hold still applied

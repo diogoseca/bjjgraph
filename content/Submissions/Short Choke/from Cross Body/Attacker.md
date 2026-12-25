@@ -57,7 +57,7 @@ description: "The Short Choke from Cross Body begins from a ride across their ba
     {
       "@type": "HowToStep",
       "name": "Monitor Response and Complete the Finish",
-      "text": "Maintain steady increasing pressure while monitoring the opponent for tap signals including hand taps, verbal taps, foot taps, or any distress vocalization. If the opponent goes limp or stops responding, release immediately and alert training partners or officials. Never maintain the choke after any tap signal regardless of competition context or perceived advantage.",
+      "text": "Once both sides of the neck are closed, hold the pressure as it is, adding nothing, while monitoring the opponent for tap signals including hand taps, verbal taps, foot taps, or any distress vocalization. If the opponent goes limp or stops responding, release immediately and alert training partners or officials. Never maintain the choke after any tap signal regardless of competition context or perceived advantage.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "The Short Choke from Cross Body begins from a ride across their ba
       "name": "What indicators confirm that the choke is properly locked and approaching the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's grip fighting becoming weaker and less coordinated, their body beginning to relax involuntarily, and a noticeable change in their breathing pattern becoming more labored or shallow. You should also feel the forearm seated deeply against the neck with no space between your wrist blade and their carotid arteries, and your grip should feel secure without requiring excessive muscular effort to maintain."
+        "text": "The key indicator is the structure. You should feel the forearm seated deeply against the neck with no space between your wrist blade and their carotid arteries, and your grip should feel secure without requiring excessive muscular effort to maintain. Hold there and wait for the tap. If the opponent's grip fighting becomes weak, their body relaxes or their breathing becomes labored or shallow, let go at once: they are passing out."
       }
     },
     {
@@ -239,7 +239,7 @@ Executing the Short Choke from Cross Body requires precise arm threading under t
 4. **Secure the Grip Configuration**: Lock your hands together using a palm-to-palm grip, gable grip, or grab your own bicep to create a secure connection that prevents the opponent from stripping the choking arm. The grip should be tight against the back of the opponent's neck with zero slack in the choking arm, eliminating any space that would reduce compression effectiveness on the carotid arteries. (Timing: 1-3 seconds to lock grip once arm is threaded)
 5. **Eliminate Remaining Defensive Space**: Tighten your entire body around the opponent by driving your chest deeper into their back and pulling your choking elbow toward your own chest. Remove all remaining space between your forearm and their neck by sinking your hips slightly and adjusting your perpendicular angle to optimize compression on both carotid arteries simultaneously. (Timing: 2-4 seconds of progressive tightening)
 6. **Apply Progressive Choking Pressure**: Drive your body weight downward through the cross body connection while simultaneously squeezing your choking arm toward your own chest. The pressure should build progressively rather than explosively, using your entire body weight through the perpendicular angle to amplify the forearm compression against the neck. Allow gravity and skeletal structure to generate force rather than muscular effort alone. (Timing: 3-8 seconds of steady pressure until the tap; if limp, let go)
-7. **Monitor Response and Complete the Finish**: Maintain steady increasing pressure while monitoring the opponent for tap signals including hand taps, verbal taps, foot taps, or any distress vocalization. If the opponent goes limp or stops responding, release immediately and alert training partners or officials. Never maintain the choke after any tap signal regardless of competition context or perceived advantage. (Timing: Continuous monitoring throughout application until tap or release)
+7. **Monitor Response and Complete the Finish**: Once both sides of the neck are closed, hold the pressure as it is, adding nothing, while monitoring the opponent for tap signals including hand taps, verbal taps, foot taps, or any distress vocalization. If the opponent goes limp or stops responding, release immediately and alert training partners or officials. Never maintain the choke after any tap signal regardless of competition context or perceived advantage. (Timing: Continuous monitoring throughout application until tap or release)
 
 
 </section>

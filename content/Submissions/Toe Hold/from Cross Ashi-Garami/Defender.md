@@ -277,7 +277,7 @@ Defending the toe hold from cross ashi-garami demands early recognition and imme
 
 - Strip the figure-four grip at the wrist connection with both hands, then retract your foot and work a hip escape to recover closed guard or half guard
 - Use the attacker's grip transition moment to extract your leg from the entanglement by hip escaping away and threading your foot free while their leg control is reduced
-- Roll with the direction of rotational pressure to relieve ankle stress while simultaneously working your foot free from the loosened grip
+- Before the foot turns, roll once with the direction of rotational pressure to relieve ankle stress while simultaneously working your foot free from the loosened grip
 
 
 </section>

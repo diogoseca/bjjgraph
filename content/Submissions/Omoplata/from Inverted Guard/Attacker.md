@@ -101,7 +101,7 @@ description: "The Omoplata from Inverted Guard catches the arm they reach in wit
       "name": "What are the key safety considerations when applying the omoplata from inverted guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply finishing pressure slowly over 4-6 seconds minimum with progressive loading. Never jerk or spike the shoulder rotation. Always maintain awareness of tap signals including verbal taps, physical taps on your body or the mat, and any distress sounds. If the opponent attempts to roll forward, release immediately as continuing pressure during a roll creates severe shoulder injury risk. In training, never apply competition-level speed or intensity on the finish."
+        "text": "Apply finishing pressure slowly over 4-6 seconds minimum with progressive loading. Never jerk or spike the shoulder rotation. Always maintain awareness of tap signals including verbal taps, physical taps on your body or the mat, and any distress sounds. If the opponent attempts to roll forward, release immediately as continuing pressure during a roll creates severe shoulder injury risk. In competition too the finish stays this slow."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "The Omoplata from Inverted Guard catches the arm they reach in wit
       "name": "What grip adjustment should you make if the standard finish angle is not producing a tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Walk your hips further toward the opponent's head to increase the rotational angle on the shoulder joint. Additionally, pinch your knees tighter together and use your top thigh to lift the opponent's trapped elbow upward, amplifying the lever effect. You can also shift your lean angle from directly forward to slightly diagonal toward the opponent's head, which changes the torque vector on the shoulder. Ensure hip control remains solid throughout any adjustment."
+        "text": "Only if the shoulder gives no resistance yet: walk your hips slowly further toward the opponent's head to increase the rotational angle on the shoulder joint. Additionally, pinch your knees tighter together and use your top thigh to lift the opponent's trapped elbow upward, amplifying the lever effect. You can also shift your lean angle from directly forward to slightly diagonal toward the opponent's head, which changes the torque vector on the shoulder. Ensure hip control remains solid throughout any adjustment. If the shoulder resists and no tap comes, add nothing: hold and wait."
       }
     }
   ]
@@ -322,7 +322,7 @@ Attacking the omoplata from inverted guard requires threading your leg over the 
 <p class="section-subtitle">How might your opponent defend against Omoplata from Inverted Guard?</p>
 
 - **Opponent postures up and stacks during leg thread** (Effectiveness: High) - Your Response: Accelerate the rotation and pull the wrist tight to your chest, using the stacking momentum to assist your swing to perpendicular. If they posture before you thread the leg, abandon and re-establish inverted guard. → Leads to [[Positions/Inverted Guard]]
-- **Opponent rolls forward over trapped shoulder before hip control** (Effectiveness: Medium) - Your Response: Maintain wrist control and follow the roll, transitioning to a mounted omoplata or riding the roll to top position for a sweep. The forward roll only succeeds when hip control is absent, so prioritize that grip. → Leads to [[Positions/Inverted Guard]]
+- **Opponent rolls forward over trapped shoulder before hip control** (Effectiveness: Medium) - Your Response: Take the pressure off the shoulder at once, keep the wrist and follow the roll, transitioning to a mounted omoplata or riding the roll to top position for a sweep. The forward roll only succeeds when hip control is absent, so prioritize that grip. → Leads to [[Positions/Inverted Guard]]
 - **Opponent strips wrist control and retracts arm** (Effectiveness: High) - Your Response: Switch to a triangle or armbar entry using the same leg positioning, or recover inverted guard and look for the next opportunity. Chain the omoplata threat with other attacks so arm retraction opens different submissions. → Leads to [[Positions/Inverted Guard]]
 - **Opponent drives forward aggressively to stack and pass** (Effectiveness: Medium) - Your Response: Use the forward drive momentum to accelerate your rotation. If they flatten you before you can rotate, switch to a sweep attempt using the trapped arm as a lever, or recover guard through a granby roll. → Leads to [[Positions/Side Control]]
 

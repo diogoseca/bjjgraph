@@ -51,7 +51,7 @@ description: "The Americana from Mount waits for a hand on your chest or hip. Ta
     {
       "@type": "HowToStep",
       "name": "Apply Rotational Pressure",
-      "text": "Keeping their shoulder pinned, slowly slide their wrist toward their hip (external rotation of the shoulder) while maintaining the 90-degree elbow angle. The pressure should come from your entire upper body rotating as a unit, not just your arms. Move in a slow, controlled arc until they tap.",
+      "text": "Keeping their shoulder pinned, slowly slide their wrist toward their hip (external rotation of the shoulder) while maintaining the 90-degree elbow angle. The pressure should come from your entire upper body rotating as a unit, not just your arms. Stop where the shoulder first gives firm resistance, however far the wrist still is from the hip. Hold it there and wait for the tap. The moment it comes, take the pressure off, then open the grip.",
       "position": 6
     }
   ],
@@ -95,7 +95,7 @@ description: "The Americana from Mount waits for a hand on your chest or hip. Ta
       "name": "Americana from mount, they straighten the arm: what follows?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the opponent straightens their arm completely to defend the americana, the highest-percentage follow-up attack is the mounted armbar. You should maintain your grip on their wrist throughout the transition, swing your leg over their face, and fall back for the armbar while keeping control of the arm. The straight arm defense actually places them in perfect position for this transition. This demonstrates the principle of submission chains - one defensive movement against a submission should expose them to a different attack."
+        "text": "If the opponent straightens their arm completely to defend the americana, the highest-percentage follow-up attack is the mounted armbar. You should maintain your grip on their wrist throughout the transition, swing your leg over their face, and sit back slowly for the armbar, without lifting: the arm is straight already. The straight arm defense actually places them in perfect position for this transition. This demonstrates the principle of submission chains - one defensive movement against a submission should expose them to a different attack."
       }
     },
     {
@@ -209,7 +209,7 @@ description: "The Americana from Mount waits for a hand on your chest or hip. Ta
 
 <section id="overview" class="content-section">
 
-The Americana from Mount is a fundamental shoulder lock that targets the rotator cuff by isolating the opponent's arm and applying a figure-four grip to force external rotation beyond the joint's natural range. This submission is one of the highest-percentage attacks from the mount position due to the superior control and weight distribution available from top position.
+The Americana from Mount is a fundamental shoulder lock that targets the rotator cuff by isolating the opponent's arm and applying a figure-four grip to rotate it outward, slowly, to the end of its range. This submission is one of the highest-percentage attacks from the mount position due to the superior control and weight distribution available from top position.
 
 The technique's effectiveness stems from the combination of positional dominance and mechanical advantage. When executed properly from mount, the practitioner uses their body weight to pin the opponent's shoulder to the mat while simultaneously controlling the wrist and applying rotational pressure through the elbow. This creates a powerful lever system that attacks multiple points of the shoulder complex simultaneously.
 
@@ -296,7 +296,7 @@ The Americana from Mount serves as a cornerstone technique in any top game arsen
 3. **Walk the Arm to Position**: Using your grip on their wrist, walk their arm across their body and toward the mat beside their head, creating a 90-degree angle at the elbow. Their palm should be facing up or toward their head. Post your opposite foot out wide for base if needed to maintain balance during this transition. (Timing: 1-2 seconds with controlled movement)
 4. **Establish Figure-Four Grip**: Thread your free hand under their elbow and grasp your own wrist, creating a figure-four configuration. Your forearm should be positioned across the back of their upper arm, just above the elbow. Ensure your grip is tight and your elbows are pulled toward your centerline for maximum control. (Timing: 1-2 seconds to secure proper grip)
 5. **Create Base and Alignment**: Adjust your body position so that your chest is over their shoulder and your weight is distributed through their shoulder complex to the mat. Your hips should be heavy on their torso, and you may need to post your opposite leg out for balance. Ensure their elbow remains at or below shoulder level. (Timing: 1 second positional adjustment)
-6. **Apply Rotational Pressure**: Keeping their shoulder pinned, slowly slide their wrist toward their hip (external rotation of the shoulder) while maintaining the 90-degree elbow angle. The pressure should come from your entire upper body rotating as a unit, not just your arms. Move in a slow, controlled arc until they tap. (Timing: 3-5 seconds from initial pressure to tap)
+6. **Apply Rotational Pressure**: Keeping their shoulder pinned, slowly slide their wrist toward their hip (external rotation of the shoulder) while maintaining the 90-degree elbow angle. The pressure should come from your entire upper body rotating as a unit, not just your arms. Stop where the shoulder first gives firm resistance, however far the wrist still is from the hip. Hold it there and wait for the tap. The moment it comes, take the pressure off, then open the grip. (Timing: 3-5 seconds from first pressure to firm resistance, then hold)
 
 
 </section>
@@ -321,7 +321,7 @@ The Americana from Mount serves as a cornerstone technique in any top game arsen
 <p class="section-subtitle">How might your opponent defend against Americana from Mount?</p>
 
 - **Opponent keeps elbows tight to body and refuses to extend arms** (Effectiveness: High) - Your Response: Use collar control or gift wraps to isolate an arm, or transition to other mount attacks like cross-collar chokes or armbars to force defensive reactions that expose the arm → Leads to [[Positions/Mount]]
-- **Opponent attempts to roll or bridge explosively when arm is captured** (Effectiveness: Medium) - Your Response: Widen your base immediately upon capturing the wrist, post your opposite leg out, and drive your weight forward and down to flatten them. If the roll is committed, follow them over and establish side control or maintain the americana grip during the transition → Leads to [[Positions/Closed Guard]]
+- **Opponent attempts to roll or bridge explosively when arm is captured** (Effectiveness: Medium) - Your Response: Widen your base immediately upon capturing the wrist, post your opposite leg out, and drive your weight forward and down to flatten them. If the roll is committed, follow them over and establish side control; keep the americana grip only without turning it, and let go if the roll pulls the arm along → Leads to [[Positions/Closed Guard]]
 - **Opponent grabs their own belt, pants, or gi to create a defensive grip** (Effectiveness: Medium) - Your Response: Use your free hand to break the grip by attacking the weakest point (typically the thumb), or transition your weight to trap their defensive hand against their body, then peel it away with controlled pressure → Leads to [[Positions/Mount]]
 - **Opponent straightens their arm completely to prevent the 90-degree angle** (Effectiveness: Low) - Your Response: This defensive attempt actually exposes them to an armbar. Maintain wrist control, swing your leg over their face, and transition to mounted armbar while keeping your grip on their wrist throughout → Leads to [[Positions/Mount]]
 - **Opponent uses their free arm to push your head or create frames** (Effectiveness: Low) - Your Response: Use your head position and shoulder pressure to pin their free arm, or capture it for a mounted crucifix position. Your body weight should make their frames ineffective if your base is proper → Leads to [[Positions/Mount]]

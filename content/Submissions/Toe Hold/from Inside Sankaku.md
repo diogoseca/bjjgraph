@@ -205,7 +205,7 @@ Strategically, the toe hold from Inside Sankaku functions as part of a dilemma s
 
 - **Apply rotational pressure**: Slowly twist the foot toward the opponent's opposite hip using your entire body rotation rather than...
 
-- **Increase pressure incrementally**: Gradually increase rotational pressure over five to seven seconds minimum, allowing the opponent cle...
+- **Take up the slack, then hold**: Gradually increase rotational pressure over five to seven seconds minimum, only until the slack is g...
 
 
 ### Common Mistakes
@@ -267,7 +267,7 @@ Strategically, the toe hold from Inside Sankaku functions as part of a dilemma s
 
 - Strip the figure-four grip early using both hands, then immediately work Inside Sankaku escape protocols before opponent reattacks
 
-- Rotate body with the toe hold pressure to neutralize force, then use the momentum to create space and extract the trapped leg
+- Before the foot turns, rotate your body with the hold to take the force away, then create space and extract the trapped leg
 
 - Push opponent's hips away with free leg to break Inside Sankaku connection, then retract trapped leg once entanglement loosens
 

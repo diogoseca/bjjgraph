@@ -205,7 +205,7 @@
       {
         "step_number": 6,
         "action": "Apply progressive finishing pressure",
-        "description": "Maintain steady, increasing compression by continuing to fold the foot while driving hips forward. The finish comes from the combined pressure of the shin fulcrum compressing the calf muscle while the bent knee stretches the gastrocnemius and loads the Achilles tendon. Apply pressure slowly and be ready for an immediate tap, as tissue damage onset is sudden.",
+        "description": "Go on folding the foot slowly while driving your hips forward; at firm resistance add nothing, hold there and wait for the tap. The finish comes from the combined pressure of the shin fulcrum compressing the calf muscle while the bent knee stretches the gastrocnemius and loads the Achilles tendon. Let go immediately at the tap, as tissue damage onset is sudden.",
         "timing": "5-7 seconds minimum in training, never rush"
       }
     ],
@@ -213,7 +213,7 @@
       {
         "counter": "Explosive leg straightening before fold is complete",
         "effectiveness": "High",
-        "your_response": "Anticipate the straightening by securing the foot fold early and tight against your torso before driving hips. If they begin straightening, pull the foot harder toward their buttock while simultaneously tightening the triangle to maintain the bent-knee position.",
+        "your_response": "Anticipate the straightening by securing the foot fold early and tight against your torso before driving hips. If they begin straightening, hold the foot where it is, without folding it further, while you tighten the triangle to maintain the bent-knee position.",
         "targets_outcome": "Honey Hole/Top"
       },
       {
@@ -352,13 +352,13 @@
       },
       {
         "question": "Your opponent starts straightening their leg during the fold - what adjustment prevents escape?",
-        "answer": "Pull their foot harder toward their buttock while simultaneously squeezing your inside leg triangle tighter to resist the straightening force. Shift your near-side arm to hook deeper under their ankle, using your entire forearm as a lever against their foot. If the straightening is powerful, drive your hips forward steadily to keep the shin seated behind the knee. If they successfully straighten past the fold point, abandon the calf slicer and return to heel hook attacks since their straightened leg may now expose the heel.",
+        "answer": "Hold their foot where it is, without folding it further, while you squeeze your inside leg triangle tighter to resist the straightening force. Shift your near-side arm to hook deeper under their ankle, using your entire forearm as a lever against their foot. If the straightening is powerful, drive your hips forward steadily to keep the shin seated behind the knee. If they successfully straighten past the fold point, abandon the calf slicer and return to heel hook attacks since their straightened leg may now expose the heel.",
         "safety_critical": false,
-        "answer_line": "Pull foot in, tighten triangle",
+        "answer_line": "Hold the foot, tighten triangle",
         "distractors": {
           "plausible": [
             "Chase the heel hook instead",
-            "Hold still and wait them out"
+            "Pull the foot in harder"
           ],
           "trap": [
             "Open triangle to re-grip"
@@ -449,7 +449,7 @@
       "Maintain maximum knee extension to prevent the fold that creates the compression fulcrum",
       "Tap immediately if the fold progresses past halfway with hip drive engaged, as tissue damage is imminent",
       "Use your free leg to push against the attacker's hip and create space for leg extraction",
-      "Never fight through significant compression pain, as calf tears occur before peak pain is reached"
+      "Never wait for pain: the calf tears before the pain peaks"
     ],
     "recognition_cues": [
       "Attacker releases heel hook grip and shifts both hands toward the top of your foot or ankle",
@@ -509,7 +509,7 @@
       {
         "error": "Resisting through significant compression pain rather than tapping",
         "consequence": "Calf muscle tears and Achilles tendon damage occur before maximum pain is reached. Continuing to fight through moderate compression pain frequently results in injury requiring weeks to months of recovery",
-        "correction": "Tap early when you feel building compression pressure that you cannot relieve through defensive movement. The calf slicer's pain curve is deceptive. Preserving your training ability is worth more than avoiding any single tap."
+        "correction": "Tap early: as soon as you feel compression building and cannot relieve it at once. The calf slicer's pain curve is deceptive. Preserving your training ability is worth more than avoiding any single tap."
       },
       {
         "error": "Pulling trapped leg straight back against the inside leg triangle",
@@ -535,7 +535,7 @@
       },
       {
         "question": "What is the safest way to tap to the calf slicer from Honey Hole?",
-        "answer": "Verbal tap is the safest and fastest signal because the inside leg triangle entanglement often limits hand mobility. Call out a clear verbal tap the moment you feel compression building that you cannot escape through defensive movement. If verbal tap is not possible, tap the mat or your partner's body repeatedly with your free hand. Do not wait for maximum pain to develop, because significant calf tissue damage can occur before peak pain is perceived. Tap early and often when caught in this submission.",
+        "answer": "Verbal tap is the safest and fastest signal because the inside leg triangle entanglement often limits hand mobility. Call out a clear verbal tap the moment you feel compression building that you cannot relieve at once. If verbal tap is not possible, tap the mat or your partner's body repeatedly with your free hand. Do not wait for maximum pain to develop, because significant calf tissue damage can occur before peak pain is perceived. Tap early and often when caught in this submission.",
         "safety_critical": true,
         "answer_line": "Verbal tap immediately",
         "distractors": {
@@ -565,7 +565,7 @@
       },
       {
         "question": "They fold your foot toward your buttock and calf pressure builds — what is your response?",
-        "answer": "Straighten your leg with steady force from your quadriceps, not with a jerk: the shin is already behind your knee. Simultaneously push against the attacker's hip with your free leg to create separation. If straightening fails to break the fold within the first second, assess whether the compression is progressing. If the attacker has hip drive engaged and the fold is deepening, tap immediately rather than continuing to fight. The window between manageable compression and tissue damage is extremely narrow with this submission.",
+        "answer": "Straighten your leg with steady force from your quadriceps, not with a jerk: the shin is already behind your knee. Simultaneously push against the attacker's hip with your free leg to create separation. If straightening does not open the fold within the first second, tap immediately rather than continuing to fight. The window between manageable compression and tissue damage is extremely narrow with this submission.",
         "safety_critical": true,
         "answer_line": "Straighten steadily, push hip",
         "distractors": {

@@ -45,7 +45,7 @@ description: "For the Hindulotine, turn onto your hip and keep the knee close. L
     {
       "@type": "HowToStep",
       "name": "Remove slack gradually",
-      "text": "Lift the connected elbows only enough to close space; stop immediately if the pressure becomes a neck twist.",
+      "text": "Lift the connected elbows only enough to close space; stop immediately if the pressure becomes a neck twist. When the space is closed, keep the elbows at that height and wait for the tap.",
       "position": 5
     },
     {
@@ -334,7 +334,7 @@ This neck enclosure can load the sides of the neck as a vascular choke, and misp
 2. **Loop over the foot**: Bring the elbow above the raised foot and the hand around the shoulder into the head-control space.
 3. **Establish Hindu Control**: Retain the leg-and-arm enclosure without adding neck pressure while locating the second hand.
 4. **Connect the finishing grip**: Use the demonstrated S-grip or the earlier reverse-gable variation without wrenching the wrist or knee.
-5. **Remove slack gradually**: Lift the connected elbows only enough to close space; stop immediately if the pressure becomes a neck twist.
+5. **Remove slack gradually**: Lift the connected elbows only enough to close space; stop immediately if the pressure becomes a neck twist. When the space is closed, keep the elbows at that height and wait for the tap.
 6. **Open hands and leg**: Release the whole enclosure at the first tap or change in responsiveness, including if the opponent has passed the lower leg.
 
 

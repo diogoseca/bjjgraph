@@ -187,7 +187,7 @@
       {
         "step_number": 7,
         "action": "Bridge progressively to finish",
-        "description": "Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds in training, and when the leg is straight, hold there and wait for the tap.",
+        "description": "Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds in training, and when the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap.",
         "timing": "3-5 seconds progressive pressure in training"
       }
     ],
@@ -279,7 +279,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the kneebar from toe hold control primarily attack?",
-        "answer": "The kneebar attacks the posterior cruciate ligament, medial collateral ligament, and joint capsule of the knee through hyperextension pressure. The hips drive into the front of the leg, just above the kneecap, while the hands pull the shin in the opposite direction, creating a fulcrum that forces the knee beyond its natural extension range. Secondary stress is placed on the menisci and surrounding connective tissue.",
+        "answer": "The kneebar attacks the posterior cruciate ligament, medial collateral ligament, and joint capsule of the knee through hyperextension pressure. The hips drive into the front of the leg, just above the kneecap, while the hands pull the shin in the opposite direction, creating a fulcrum that straightens the knee; past straight it is hyperextended. Secondary stress is placed on the menisci and surrounding connective tissue.",
         "safety_critical": false,
         "answer_line": "PCL, MCL, joint capsule",
         "distractors": {
@@ -491,7 +491,7 @@
       },
       {
         "action": "Roll toward trapped leg — roll in the direction of your trapped leg to relieve hyperextension angle and create a scramble",
-        "when_to_use": "When the kneebar is partially locked and knee curl alone is insufficient to prevent hyperextension pressure from building",
+        "when_to_use": "When the kneebar is partially locked and your knee is still bent; once the leg straightens, do not roll: tap",
         "targets_outcome": "Toe Hold Control/Top",
         "if_successful": "The roll disrupts the attacker's hip positioning and may allow you to extract your leg or reach a neutral position during the scramble",
         "risk": "If the attacker follows the roll and maintains hip contact, you may end up in a worse position with the kneebar still applied from a different angle"
@@ -522,7 +522,7 @@
       {
         "error": "Waiting too long to tap when hyperextension pressure builds progressively",
         "consequence": "Knee ligament damage including PCL and MCL tears that require surgery and 6-12 months recovery, potentially ending competitive careers",
-        "correction": "Tap immediately when you feel hyperextension pressure building and your defensive options are exhausted. No training round is worth a knee reconstruction. Develop the habit of early tapping for all hyperextension attacks"
+        "correction": "Tap as soon as the leg begins to straighten against your curl, before anything hurts. No training round is worth a knee reconstruction. Develop the habit of early tapping for all hyperextension attacks"
       },
       {
         "error": "Focusing entirely on defending the kneebar while ignoring the toe hold threat that may return",
@@ -548,9 +548,9 @@
       },
       {
         "question": "When should you tap to a kneebar rather than continuing to fight the submission?",
-        "answer": "Tap immediately when you feel progressive hyperextension pressure building and your defensive options are exhausted — meaning your knee curl is being overcome, grip fighting has failed, and you cannot create distance with your free leg. Knee ligaments can tear within fractions of a second once the breaking threshold is reached, and the injury timeline is far shorter than your brain's ability to evaluate options. No training round justifies risking knee reconstruction surgery.",
+        "answer": "Tap as soon as your knee curl is being overcome and the leg begins to straighten. Do not try every other option first: grip fighting and pushing with the free leg belong before that. Knee ligaments can tear within fractions of a second once the breaking threshold is reached, and the injury timeline is far shorter than your brain's ability to evaluate options. No training round justifies risking knee reconstruction surgery.",
         "safety_critical": true,
-        "answer_line": "Tap when options run out",
+        "answer_line": "Tap once the knee curl gives way",
         "distractors": {
           "plausible": [
             "Tap only at sharp pain",

@@ -57,7 +57,7 @@ description: "The Triangle Choke from Mounted Triangle starts with a leg over th
     {
       "@type": "HowToStep",
       "name": "Monitor Response and Maintain or Transition",
-      "text": "Hold the fully locked position while monitoring for tap signals, including verbal taps, hand taps on your body or the mat, foot taps, or any loss of resistance. If the opponent defends successfully by creating space, assess whether to re-tighten, transition to armbar by controlling their trapped arm, or take the back if they turn. Never maintain a fully cranked choke if the opponent appears unconscious.",
+      "text": "Hold the fully locked position while monitoring for tap signals, including verbal taps, hand taps on your body or the mat, foot taps, or any loss of resistance. If the opponent defends successfully by creating space, assess whether to re-tighten, transition to armbar by controlling their trapped arm, or take the back if they turn. Add nothing while you hold. If they go limp, quiet or weak, let go at once, without waiting for a tap.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "The Triangle Choke from Mounted Triangle starts with a leg over th
       "name": "What are the indicators that the choke is properly applied and approaching the breaking point?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include: the defender's face changing color (reddening or darkening) from blood flow restriction, their defensive movements becoming weaker or less coordinated, involuntary body tension or trembling in their limbs, and their breathing becoming labored or audible. You should also feel a solid seal with no air gaps between your thigh, their neck, and the trapped shoulder. If the defender's resistance suddenly drops or they go limp, release immediately — unconsciousness from blood chokes occurs rapidly, typically within 4-10 seconds of full bilateral compression."
+        "text": "Key indicators: a solid seal with no air gaps between your thigh, their neck, and the trapped shoulder, and a face that reddens from blood flow restriction. Hold there, add nothing and wait for the tap. If the defender's movements become weaker or less coordinated, their limbs tremble, their breathing becomes labored or they go limp, release immediately — unconsciousness from blood chokes occurs rapidly, typically within 4-10 seconds of full bilateral compression."
       }
     },
     {
@@ -316,7 +316,7 @@ Finishing the triangle choke from mounted triangle demands precise angle control
 4. **Manage the Trapped Arm**: Ensure the opponent's trapped arm is driven across your centerline so their shoulder acts as a compression point against the opposite carotid. If their arm drifts outward, use your free hand to re-pin it or transition to a wrist control that keeps the shoulder wedged into position. The trapped arm is half your choking mechanism — its placement is critical. (Timing: 1-2 seconds)
 5. **Settle Weight and Apply Progressive Squeeze**: Lower your hips toward the mat while maintaining the triangle lock, using your body weight to drive downward pressure through the choking configuration. Begin squeezing your knees together progressively. The combination of gravity, adductor squeeze, and proper angle should create bilateral carotid compression. Increase pressure gradually over three to five seconds. (Timing: 3-5 seconds)
 6. **Tighten and Grab Shin for Maximum Pressure**: Reach down with your free hand and grab your own shin on the choking leg, pulling it toward you to close any remaining slack in the triangle. Simultaneously curl your heels toward your glutes and squeeze your thighs together. This final tightening creates maximum compression. Monitor your partner's tap signals throughout — release immediately upon any indication of submission. (Timing: 2-4 seconds)
-7. **Monitor Response and Maintain or Transition**: Hold the fully locked position while monitoring for tap signals, including verbal taps, hand taps on your body or the mat, foot taps, or any loss of resistance. If the opponent defends successfully by creating space, assess whether to re-tighten, transition to armbar by controlling their trapped arm, or take the back if they turn. Never maintain a fully cranked choke if the opponent appears unconscious. (Timing: Ongoing until tap or transition)
+7. **Monitor Response and Maintain or Transition**: Hold the fully locked position while monitoring for tap signals, including verbal taps, hand taps on your body or the mat, foot taps, or any loss of resistance. If the opponent defends successfully by creating space, assess whether to re-tighten, transition to armbar by controlling their trapped arm, or take the back if they turn. Add nothing while you hold. If they go limp, quiet or weak, let go at once, without waiting for a tap. (Timing: Ongoing until tap or transition)
 
 
 </section>

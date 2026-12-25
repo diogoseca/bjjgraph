@@ -179,13 +179,13 @@
       {
         "step_number": 5,
         "action": "Set Finishing Angle",
-        "description": "Pull your elbows tight together while expanding your chest forward into the opponent's back. Angle your hips slightly to create a twisting pressure that enhances the carotid compression. The triangle legs should simultaneously squeeze tighter to compound the choking effect from the leg pressure with the arm pressure.",
+        "description": "Pull your elbows tight together while expanding your chest forward into the opponent's back. Angle your hips slightly so that forearm and biceps lie evenly on both sides, without twisting the neck. The triangle legs should simultaneously squeeze tighter to compound the choking effect from the leg pressure with the arm pressure.",
         "timing": "1-2 seconds"
       },
       {
         "step_number": 6,
         "action": "Apply Progressive Pressure",
-        "description": "Finish the choke by driving your chest into their back while pulling elbows toward each other. Breathe out and expand your torso to increase pressure. Simultaneously tighten the triangle squeeze. The dual compression from arms and legs creates overwhelming pressure on both carotid arteries. Apply slowly in training and wait for the tap.",
+        "description": "Finish the choke by driving your chest into their back while pulling elbows toward each other. Breathe out and expand your torso to increase pressure. Simultaneously tighten the triangle squeeze. The dual compression from arms and legs creates overwhelming pressure on both carotid arteries. Apply slowly in training. Because the arms and the legs press together, the neck closes early: from then on tighten neither, and wait for the tap. Open your arms and then your legs at once when it comes, or if they go limp or quiet.",
         "timing": "3-5 seconds"
       }
     ],
@@ -219,7 +219,7 @@
       {
         "error": "Releasing triangle leg pressure when transitioning to the arm choke",
         "consequence": "Opponent extracts the trapped arm and recovers two-on-one grip defense, neutralizing the primary advantage of the rear triangle RNC",
-        "correction": "Maintain or increase triangle squeeze throughout the entire RNC finishing sequence—the legs handle control so the arms can attack"
+        "correction": "Keep the triangle closed throughout the entire RNC finishing sequence, but tighten it no further once the neck is closed—the legs handle control so the arms can attack"
       },
       {
         "error": "Attempting to close the figure-four grip before threading the choking arm deep enough under the chin",
@@ -377,7 +377,7 @@
       },
       {
         "question": "What are the key indicators that the choke is properly set and will produce a finish?",
-        "answer": "The forearm blade sits laterally across one carotid with the bicep pressing the other, the elbow is centered under the chin, and the figure-four is locked behind the head. The opponent's defensive movements weaken or become erratic, and you feel their body relax slightly. In training, a properly set blood choke produces a tap within 3-8 seconds of full application. If you have been squeezing for more than 10 seconds without a tap, the placement is likely off—release, adjust, and re-apply rather than adding more force.",
+        "answer": "The forearm blade sits laterally across one carotid with the bicep pressing the other, the elbow is centered under the chin, and the figure-four is locked behind the head. If the opponent's defensive movements weaken or become erratic, or you feel their body relax, let go at once: they are passing out. In training, a properly set blood choke produces a tap within 3-8 seconds of full application. If no tap comes within a few seconds of full pressure, the placement is likely off—release, check that they respond, adjust, and re-apply rather than adding more force.",
         "safety_critical": true,
         "answer_line": "Blade on carotid, figure-four locked",
         "distractors": {

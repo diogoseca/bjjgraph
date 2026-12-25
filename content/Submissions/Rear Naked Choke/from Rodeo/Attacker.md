@@ -51,13 +51,13 @@ description: "The Rear Naked Choke from Rodeo keeps your lopsided ride while you
     {
       "@type": "HowToStep",
       "name": "Apply Progressive Squeeze",
-      "text": "Finish the choke by expanding your chest against the opponent's back while simultaneously drawing your elbows together and toward your own centerline. Generate pressure through controlled chest expansion and elbow retraction rather than arm squeezing alone. This produces sustainable mechanical pressure that increases progressively without burning out your arms or creating jerking force.",
+      "text": "Finish the choke by expanding your chest against the opponent's back while simultaneously drawing your elbows together and toward your own centerline. Generate pressure through controlled chest expansion and elbow retraction rather than arm squeezing alone. This produces sustainable mechanical pressure that increases progressively without burning out your arms or creating jerking force. When the arms are tight on both sides of the neck, keep your chest at that depth, even if you could squeeze further.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Maintain Control Through Finish",
-      "text": "Keep hip pressure and chest connection throughout the entire finishing sequence to prevent the opponent from creating space or initiating escape movements. If the opponent moves or adjusts during the squeeze, follow their movement while maintaining choke pressure. Do not release positional control to chase a tighter grip—the position enables the finish, not the other way around.",
+      "text": "Keep hip pressure and chest connection throughout the entire finishing sequence to prevent the opponent from creating space or initiating escape movements. If the opponent moves or adjusts during the squeeze, follow their movement with the same choke pressure, not more. Open the choking arm at once at the tap, and also if they go limp or quiet under you. Do not release positional control to chase a tighter grip—the position enables the finish, not the other way around.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "The Rear Naked Choke from Rodeo keeps your lopsided ride while you
       "name": "What tells you the choke is on the arteries rather than the windpipe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the choke is properly positioned on the carotid arteries, the opponent's face will flush red or purple quickly, they may go limp relatively fast, and the pressure feels like a squeeze around the sides of the neck rather than a crushing force on the front. If the opponent is coughing, gagging, or making choking sounds, the forearm is likely on the trachea rather than the arteries. The correction is to adjust by centering the elbow crook on the trachea so the fleshy forearm and bicep contact the lateral neck where the carotids run."
+        "text": "When the choke is properly positioned on the carotid arteries, the opponent's face will flush red or purple quickly, and the pressure feels like a squeeze around the sides of the neck rather than a crushing force on the front. If the opponent is coughing, gagging, or making choking sounds, the forearm is likely on the trachea rather than the arteries. The correction is to adjust by centering the elbow crook on the trachea so the fleshy forearm and bicep contact the lateral neck where the carotids run."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "The Rear Naked Choke from Rodeo keeps your lopsided ride while you
       "name": "In the RNC, why does chest expansion beat arm squeezing mechanically?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Arm squeezing relies on the relatively small muscles of the forearms and biceps, which fatigue rapidly under sustained isometric contraction. Chest expansion uses the much larger muscles of the back and chest to drive your torso into the opponent's back while the arms maintain structural grip position. This produces greater sustained force with less energy expenditure. Practically, arm-squeeze finishes tend to burn out within 10-15 seconds if the opponent survives the initial attempt, while chest expansion finishes can be maintained indefinitely because the larger muscle groups resist fatigue far longer."
+        "text": "Arm squeezing relies on the relatively small muscles of the forearms and biceps, which fatigue rapidly under sustained isometric contraction. Chest expansion uses the much larger muscles of the back and chest to drive your torso into the opponent's back while the arms maintain structural grip position. This produces greater sustained force with less energy expenditure. Practically, an arm squeeze tires and begins to jerk, while the larger muscle groups keep the same even pressure without strain. That is no reason to hold on for long: if no tap comes within a few seconds, let go and check that they respond."
       }
     },
     {
@@ -278,8 +278,8 @@ Executing the Rear Naked Choke from Rodeo Ride requires integrating positional c
 3. **Thread the Choking Arm**: Slide your choking arm from the over-shoulder position under the opponent's chin, targeting the throat line where your forearm will compress the carotid arteries bilaterally. Enter from above the shoulder, curving the forearm around the neck so your bicep contacts one side and your forearm bone contacts the other side. The crook of your elbow should center on the opponent's trachea to avoid windpipe compression. (Timing: 2-4 seconds—speed matters here to beat the opponent's chin defense)
 4. **Establish Figure-Four Lock**: Bring your supporting hand behind the opponent's head and connect it to the choking arm's bicep, forming the classic rear naked choke figure-four configuration. Your supporting hand grips your own bicep while the choking hand reaches behind the opponent's head or onto your own shoulder to create a closed mechanical loop that distributes force evenly around the neck circumference. (Timing: 1-3 seconds to complete the grip connection)
 5. **Set Finishing Angle**: Adjust your hip position and chest angle to maximize the choking pressure vector. Drive your hips forward into the opponent's lower back while your chest presses against their upper back. This angle prevents them from tucking forward to relieve pressure and creates the structural alignment needed for the squeeze to compress both carotid arteries simultaneously rather than sliding off to one side. (Timing: 1-2 seconds for final positional adjustment)
-6. **Apply Progressive Squeeze**: Finish the choke by expanding your chest against the opponent's back while simultaneously drawing your elbows together and toward your own centerline. Generate pressure through controlled chest expansion and elbow retraction rather than arm squeezing alone. This produces sustainable mechanical pressure that increases progressively without burning out your arms or creating jerking force. (Timing: 3-8 seconds of steady pressure until the tap; if limp, let go)
-7. **Maintain Control Through Finish**: Keep hip pressure and chest connection throughout the entire finishing sequence to prevent the opponent from creating space or initiating escape movements. If the opponent moves or adjusts during the squeeze, follow their movement while maintaining choke pressure. Do not release positional control to chase a tighter grip—the position enables the finish, not the other way around. (Timing: Continuous throughout squeeze until submission is achieved)
+6. **Apply Progressive Squeeze**: Finish the choke by expanding your chest against the opponent's back while simultaneously drawing your elbows together and toward your own centerline. Generate pressure through controlled chest expansion and elbow retraction rather than arm squeezing alone. This produces sustainable mechanical pressure that increases progressively without burning out your arms or creating jerking force. When the arms are tight on both sides of the neck, keep your chest at that depth, even if you could squeeze further. (Timing: 3-8 seconds of steady pressure until the tap; if limp, let go)
+7. **Maintain Control Through Finish**: Keep hip pressure and chest connection throughout the entire finishing sequence to prevent the opponent from creating space or initiating escape movements. If the opponent moves or adjusts during the squeeze, follow their movement with the same choke pressure, not more. Open the choking arm at once at the tap, and also if they go limp or quiet under you. Do not release positional control to chase a tighter grip—the position enables the finish, not the other way around. (Timing: For as long as the squeeze is held)
 
 
 </section>

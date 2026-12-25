@@ -77,6 +77,8 @@ const subs = (a) => [...new Map(a.nodes.filter((n) => n.ty === "submissions").ma
 const KEPT = [
   ["Toe Hold from Honey Hole", "Curl toes and maximally plantar flex foot", "Pull the foot up toward your shin, toes curled"],   // v1.426.0: pointing the toes helps the lock
   ["Toe Hold from Kneebar Control", "Straighten leg explosively", "Straighten the leg briefly, then bend it again"],   // v1.426.0: no burst out of a lock that is closing
+  ["Estima Lock from Estima Lock Control", "Counter-rotate ankle", "Establish frames on attacker's hips"],   // v1.427.3: the frames, not the ankle turned against the lock
+  ["Outside Heel Hook from Saddle", "Counter-rotate your body in the opposite direction of the…", "Turn your body the same way the heel is turned"],   // v1.427.3: the turn goes with the twist, never against it
 ];
 
 test("every escape's key: each escape the app deals from the real wire files under \"e\" + its label's hash, but for the ones that keep an old key", () => {

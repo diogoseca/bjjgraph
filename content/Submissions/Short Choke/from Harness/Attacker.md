@@ -51,7 +51,7 @@ description: "The Short Choke from Harness works around a tucked chin. Slide you
     {
       "@type": "HowToStep",
       "name": "Finish with body mechanics",
-      "text": "Complete the choke by expanding your chest against their back while simultaneously squeezing your arms together. Arch slightly backward to increase the pressure on both carotid arteries. The finish should feel like you are trying to touch your own elbows together behind their neck. Maintain hook control throughout to prevent any last-moment escape attempts.",
+      "text": "Complete the choke by expanding your chest against their back while simultaneously squeezing your arms together. Arch slightly backward to increase the pressure on both carotid arteries. The finish should feel like you are trying to touch your own elbows together behind their neck. Maintain hook control throughout to prevent any last-moment escape attempts. When the forearm and the sleeve have closed both sides of the neck, stay at that pressure, however much closer your elbows could still come. Let go of the sleeve at once at the tap, or if they go limp or quiet.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "The Short Choke from Harness works around a tucked chin. Slide you
       "name": "What are the key indicators that the choke is properly set and the opponent is close to tapping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The opponent's hand fighting becomes weaker or more frantic, their breathing changes to rapid gasping, and their body may begin to stiffen or go slack. The forearm should feel locked against the neck with no gaps between the radius bone and the carotid. When you squeeze, you should feel bilateral pressure through both the forearm and sleeve connection. If the opponent's face changes color or they stop resisting entirely, be prepared for an immediate tap or loss of consciousness and apply pressure slowly."
+        "text": "The opponent's hand fighting becomes frantic and their face may change color. The forearm should feel locked against the neck with no gaps between the radius bone and the carotid. When you squeeze, you should feel bilateral pressure through both the forearm and sleeve connection. Hold that pressure, add nothing and wait for the tap. If their hands weaken, their body goes slack or they stop resisting, let go at once: they are passing out."
       }
     },
     {
@@ -309,7 +309,7 @@ Attacking with the Short Choke from Harness requires precise grip threading and 
 3. **Thread the choking arm across the neck**: With the defensive hand controlled, slide your forearm blade across the opponent's throat, positioning the radius bone directly against the near-side carotid artery. Keep your elbow tight to your body and do not flare it outward, as this creates space for the opponent to insert their chin or hand to block the advance. (Timing: 1-2 seconds)
 4. **Feed hand into opposite sleeve**: Once the forearm is across the neck, insert your choking hand into the opening of your opposite gi sleeve near the wrist or mid-forearm area. Grip the inside of the sleeve fabric firmly with your fingers. This creates the short anchor that prevents the opponent from stripping the choking arm and locks the forearm in position across the neck. (Timing: 1-2 seconds)
 5. **Secure the connection and close gaps**: Pull your sleeve-gripping hand slightly back while driving the choking forearm forward into the neck. Your under-arm should come up to support the back of the opponent's head or grip your own bicep to create additional structural reinforcement. Squeeze your elbows together to tighten the loop around the neck and eliminate any remaining gaps. (Timing: 1-2 seconds)
-6. **Finish with body mechanics**: Complete the choke by expanding your chest against their back while simultaneously squeezing your arms together. Arch slightly backward to increase the pressure on both carotid arteries. The finish should feel like you are trying to touch your own elbows together behind their neck. Maintain hook control throughout to prevent any last-moment escape attempts. (Timing: 3-5 seconds (slow and controlled in training))
+6. **Finish with body mechanics**: Complete the choke by expanding your chest against their back while simultaneously squeezing your arms together. Arch slightly backward to increase the pressure on both carotid arteries. The finish should feel like you are trying to touch your own elbows together behind their neck. Maintain hook control throughout to prevent any last-moment escape attempts. When the forearm and the sleeve have closed both sides of the neck, stay at that pressure, however much closer your elbows could still come. Let go of the sleeve at once at the tap, or if they go limp or quiet. (Timing: 3-5 seconds (slow and controlled in training))
 
 
 </section>

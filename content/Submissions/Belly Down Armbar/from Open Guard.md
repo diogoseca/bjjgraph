@@ -265,7 +265,7 @@ This submission demands precise timing during the transition from guard retentio
 ### Escape Paths
 
 
-- Hitchhiker escape — straighten the trapped arm and rotate your thumb toward the mat, turning your body in the same direction to slip the elbow past the attacker's hip line before the belly-down rotation completes
+- Hitchhiker escape — keep the elbow bent and rotate your thumb toward the mat, turning your body in the same direction to slip the elbow past the attacker's hip line before the belly-down rotation completes
 
 - Stack and retract — drive your weight forward onto the guard player while bending the trapped elbow and pulling it toward your centerline, collapsing the space needed for the leg to clear your head
 

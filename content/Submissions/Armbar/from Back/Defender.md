@@ -39,7 +39,7 @@ description: "Armbar from Back Control hits when you are already in a bad spot. 
     {
       "@type": "HowToStep",
       "name": "Bridge explosively and roll toward the trapped arm to invert the position",
-      "text": "When the attacker has committed to the armbar finish with both legs over and hips beginning to extend, as a last-resort emergency escape If successful: You roll over the attacker and end up in their guard or scramble to top position, completely escaping the armbar",
+      "text": "When both legs are over but your elbow is still clearly bent; once the hips press and the arm straightens, tap If successful: You roll over the attacker and end up in their guard or scramble to top position, completely escaping the armbar",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Armbar from Back Control hits when you are already in a bad spot. 
       "name": "Armbar from back, arm isolated, leg over your head: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First, maximize your elbow bend by pulling your fist toward your own chest with everything you have. Second, immediately turn your shoulders toward the trapped arm side and drive forward to stack the attacker's hips. Third, if you can create enough angle, thread your elbow toward the attacker's hip to begin extracting the arm between their legs. Fourth, if stacking fails, bridge explosively toward the trapped arm side to attempt an inversion. Throughout all of this, never let the arm straighten. If you feel the arm approaching full extension, tap immediately rather than risk injury."
+        "text": "First, maximize your elbow bend by pulling your fist toward your own chest with everything you have. Second, immediately turn your shoulders toward the trapped arm side and drive forward to stack the attacker's hips. Third, if you can create enough angle, thread your elbow toward the attacker's hip to begin extracting the arm between their legs. Fourth, if stacking fails and the elbow is still clearly bent, bridge toward the trapped arm side to attempt an inversion. Throughout all of this, never let the arm straighten. If you feel the arm approaching full extension, tap immediately rather than risk injury."
       }
     },
     {
@@ -308,7 +308,7 @@ Defending the armbar from back control is one of the most challenging defensive 
 
 ### 4. Bridge explosively and roll toward the trapped arm to invert the position
 
-- **When to use**: When the attacker has committed to the armbar finish with both legs over and hips beginning to extend, as a last-resort emergency escape
+- **When to use**: When both legs are over but your elbow is still clearly bent; once the hips press and the arm straightens, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You roll over the attacker and end up in their guard or scramble to top position, completely escaping the armbar
 - **Risk**: High risk if arm is already near full extension - the rolling motion can accelerate the hyperextension. Only viable when you still have significant bend in the elbow.

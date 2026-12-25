@@ -254,7 +254,7 @@ This submission appears frequently in both gi and no-gi competition at all level
 
 - Clasp hands and turn into attacker to collapse the perpendicular angle, then work back to side control bottom and recover guard
 
-- Hitchhiker escape by rotating thumb toward head and spinning body to relieve pressure, recovering to turtle or top position
+- Hitchhiker escape while the elbow is still bent, by rotating thumb toward head and spinning body to relieve pressure, recovering to turtle or top position
 
 - Bridge and roll over the trapped arm side during the attacker's transition phase to reverse into their guard
 

@@ -234,7 +234,7 @@ Competition-level application demands patience and precise timing. The toe hold 
 
 - **Applying explosive rotational force instead of gradual progressive pressure**
   - Consequence: Causes sudden ligament tears before the opponent can tap, creating serious injury risk especially to the Lisfranc joint and lateral ankle ligaments
-  - Correction: Build rotational pressure over 5-7 seconds minimum, using torso rotation rather than arm jerking, and pause at each increment to allow tap opportunity
+  - Correction: Build rotational pressure over 5-7 seconds minimum, using torso rotation rather than arm jerking, pause at each increment to allow tap opportunity, and stop when the slack is gone
 
 - **Neglecting knee line control before applying rotational pressure to the foot**
   - Consequence: Opponent straightens their leg and strips the grip easily, or the rotational force dissipates through the extended knee instead of concentrating on the ankle
@@ -288,7 +288,7 @@ Competition-level application demands patience and precise timing. The toe hold 
 
 - Straighten the trapped leg with a hip escape to deny the bent-knee mechanics required for the toe hold finish
 
-- Roll toward the attacker to neutralize the rotational angle and create space for grip disengagement
+- Before the foot turns, roll toward the attacker to neutralize the rotational angle and create space for grip disengagement
 
 
 </section>

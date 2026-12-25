@@ -33,7 +33,7 @@ description: "Under an Arm Crush, the warning is an arm wedging beneath your elb
     {
       "@type": "HowToStep",
       "name": "Explosive bridge and roll toward the trapped arm side while gripping attacker's far elbow",
-      "text": "Late stage emergency - when grip is locked and pressure is building but not yet at maximum If successful: Disrupts attacker's base and may create enough space to extract the arm or recover guard",
+      "text": "As the grip closes, before the chest weight and the twist come on; once they do, do not bridge: tap If successful: Disrupts attacker's base and may create enough space to extract the arm or recover guard",
       "position": 3
     }
   ],
@@ -216,7 +216,7 @@ Defending the Arm Crush requires early recognition and immediate action because 
 
 ### 3. Explosive bridge and roll toward the trapped arm side while gripping attacker's far elbow
 
-- **When to use**: Late stage emergency - when grip is locked and pressure is building but not yet at maximum
+- **When to use**: As the grip closes, before the chest weight and the twist come on; once they do, do not bridge: tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Disrupts attacker's base and may create enough space to extract the arm or recover guard
 - **Risk**: High - if the bridge fails, you return to the mat with the attacker's grip still locked and they can immediately reapply maximum pressure

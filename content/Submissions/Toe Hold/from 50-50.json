@@ -213,21 +213,21 @@
       {
         "step_number": 6,
         "action": "Apply Controlled Rotation",
-        "description": "Keeping the foot pinned to your chest, rotate your entire upper body inward (toward your opponent's midline) while maintaining the figure-four grip. The rotation should be smooth and progressive, not sudden. Your outside elbow drives down and inward while your inside arm pulls the heel toward you. The pressure builds gradually on the lateral ankle ligaments and talocrural joint.",
+        "description": "Keeping the foot pinned to your chest, rotate your entire upper body inward (toward your opponent's midline) while maintaining the figure-four grip. The rotation should be smooth and progressive, not sudden. Your outside elbow drives down and inward while your inside arm pulls the heel toward you. The pressure builds gradually on the lateral ankle ligaments and talocrural joint: when the slack is gone, hold there and wait for the tap.",
         "timing": "3-5 seconds minimum for safe application"
       },
       {
         "step_number": 7,
         "action": "Finish with Hip Extension",
-        "description": "If needed to complete the submission, extend your hips slightly while maintaining the rotational pressure and chest-to-foot connection. This hip extension adds final torque to the ankle joint. However, this step should rarely be necessary in training if proper setup and rotation were achieved. Always apply this incrementally and be prepared for immediate tap.",
-        "timing": "1-2 seconds if necessary"
+        "description": "Only if there is still slack in the ankle, extend your hips slightly while keeping the chest-to-foot connection. This adds torque to the ankle joint, and with proper setup and rotation it is rarely necessary. Stop at the first resistance, hold there and wait for the tap.",
+        "timing": "1-2 seconds, only if needed, then hold"
       }
     ],
     "common_counters": [
       {
         "counter": "Foot yanking and explosive withdrawal attempt",
         "effectiveness": "Medium",
-        "your_response": "Anticipate this by establishing the figure-four grip before they recognize the threat. Once figure-four is secured, their pulling actually assists your finish. Maintain chest-to-foot connection and follow their movement rather than resisting it.",
+        "your_response": "Anticipate this by establishing the figure-four grip before they recognize the threat. Once the figure-four is secured, their pulling already loads the ankle: hold the foot and add nothing while they pull. Maintain chest-to-foot connection and follow their movement rather than resisting it.",
         "targets_outcome": "50-50 Guard/Top"
       },
       {
@@ -239,7 +239,7 @@
       {
         "counter": "Attacking your trapped leg with their own toe hold or straight ankle lock",
         "effectiveness": "Medium",
-        "your_response": "Ensure your 50-50 structure is sound before committing fully to your attack. If they begin their attack first, you may need to abandon your finish and defend, or race to finish first if your control is superior. This is the primary risk in 50-50 exchanges.",
+        "your_response": "Ensure your 50-50 structure is sound before committing fully to your attack. If they begin their attack first, let your toe hold go and defend your own foot; never turn faster to win the race. This is the primary risk in 50-50 exchanges.",
         "targets_outcome": "game-over"
       },
       {
@@ -397,7 +397,7 @@
       },
       {
         "question": "Why apply toe hold pressure over 3-5 seconds in training, and what happens if you rush it?",
-        "answer": "Progressive pressure application is critical because ankle ligaments and joint structures can be severely damaged very quickly—often in under one second of maximum pressure. Applying pressure slowly gives your training partner adequate time to recognize the danger, feel the pressure building, and tap safely before any damage occurs. Sudden or spiked application can cause immediate ligament tears (particularly the anterior talofibular and calcaneofibular ligaments), joint capsule rupture, or even joint dislocation before the partner can physically respond with a tap. In training, there is never a need for competition-speed application. The goal is technical mastery and safe repetition, not proving toughness or catching partners off-guard.",
+        "answer": "Progressive pressure application is critical because ankle ligaments and joint structures can be severely damaged very quickly—often in under one second of maximum pressure. Applying pressure slowly gives your training partner adequate time to recognize the danger, feel the pressure building, and tap safely before any damage occurs. Sudden or spiked application can cause immediate ligament tears (particularly the anterior talofibular and calcaneofibular ligaments), joint capsule rupture, or even joint dislocation before the partner can physically respond with a tap. There is no need for speed, in competition either. The goal is technical mastery and safe repetition, not proving toughness or catching partners off-guard.",
         "safety_critical": true,
         "answer_line": "Slow build gives time to tap",
         "distractors": {
@@ -427,7 +427,7 @@
       },
       {
         "question": "They rotate with your 50-50 toe hold to shed the torque: what adjustment keeps the finish?",
-        "answer": "First, use your leg hooks to prevent their full rotation by driving your inside leg deeper behind their knee and maintaining hip pressure with your outside leg. If they begin to succeed in rotating, you have two options: (1) Follow their rotation while maintaining the toe hold configuration, which may actually tighten the submission as you roll with them, or (2) Recognize the defense is working and immediately transition to an inside heel hook since their rotation exposes the heel, or switch to attacking the opposite leg. The key is to not fight the rotation with brute force—this wastes energy and often results in losing the position. Instead, use their movement to transition to an even better attacking position.",
+        "answer": "First, use your leg hooks to prevent their full rotation by driving your inside leg deeper behind their knee and maintaining hip pressure with your outside leg. If they begin to succeed in rotating, you have two options: (1) Follow their rotation with the grip as it is, without turning the foot any further, because their roll already loads the ankle, or (2) Recognize the defense is working and immediately transition to an inside heel hook since their rotation exposes the heel, or switch to attacking the opposite leg. The key is to not fight the rotation with brute force—this wastes energy and often results in losing the position. Instead, use their movement to transition to an even better attacking position.",
         "safety_critical": false,
         "answer_line": "Block rotation or switch heel hook",
         "distractors": {
@@ -457,7 +457,7 @@
       },
       {
         "question": "How do you recognize that the ankle is nearing its breaking point in a toe hold?",
-        "answer": "Several indicators signal the breaking point is near: (1) You feel a significant increase in resistance as the ligaments reach maximum stretch, (2) The opponent's foot begins to make slight popping or crackling sounds from joint capsule stress, (3) The opponent's defensive movements become frantic or panicked, (4) You notice involuntary muscle tension throughout their leg. In training, you should NEVER reach this point—these are competition indicators only. In training, apply pressure slowly, stop when the slack is gone, hold, and wait for the tap: the ankle can be damaged before it hurts. If you feel any of these indicators in training, you have applied pressure too fast.",
+        "answer": "Several indicators signal the breaking point is near: (1) You feel a significant increase in resistance as the ligaments reach maximum stretch, (2) The opponent's foot begins to make slight popping or crackling sounds from joint capsule stress, (3) The opponent's defensive movements become frantic or panicked, (4) You notice involuntary muscle tension throughout their leg. You should NEVER reach this point, in competition either. Apply pressure slowly, stop when the slack is gone, hold, and wait for the tap: the ankle can be damaged before it hurts. If you feel any of these indicators, let go at once: you have gone too fast or too far.",
         "safety_critical": true,
         "answer_line": "Sharp spike in resistance",
         "distractors": {
@@ -547,7 +547,7 @@
       },
       {
         "question": "They spin to relieve the toe hold torque in 50-50: what adjustment stops the escape?",
-        "answer": "Tighten your leg entanglement by squeezing your legs together to anchor their knee in place, preventing further rotation. Follow their rotational movement with your own hips to maintain the angle of torque. If they continue spinning despite your leg control, consider transitioning to a heel hook on the heel that becomes exposed as they rotate away from the toe hold.",
+        "answer": "Tighten your leg entanglement by squeezing your legs together to anchor their knee in place, preventing further rotation. Follow their rotational movement with your own hips, without turning the foot any further. If they continue spinning despite your leg control, consider transitioning to a heel hook on the heel that becomes exposed as they rotate away from the toe hold.",
         "safety_critical": false,
         "answer_line": "Squeeze legs, follow rotation",
         "distractors": {
@@ -562,7 +562,7 @@
       },
       {
         "question": "What is the minimum time to reach full rotation when finishing a toe hold in training?",
-        "answer": "A minimum of 5-7 seconds from initial grip engagement to full rotational pressure. The toe hold attacks multiple small joints and ligaments simultaneously, and structural damage can occur before the defender feels adequate pain to recognize the danger. Gradual application over several seconds gives the opponent time to assess the threat and tap before injury occurs. In training, err on the side of even slower application.",
+        "answer": "A minimum of 5-7 seconds from initial grip engagement to the first firm resistance, where you stop and hold. The toe hold attacks multiple small joints and ligaments simultaneously, and structural damage can occur before the defender feels adequate pain to recognize the danger. Gradual application over several seconds gives the opponent time to assess the threat and tap before injury occurs. In training, err on the side of even slower application.",
         "safety_critical": true,
         "answer_line": "5-7 seconds minimum, go slower",
         "distractors": {
@@ -592,9 +592,9 @@
       },
       {
         "question": "What are the key indicators that the toe hold is close to the breaking point?",
-        "answer": "Indicators include the opponent's foot beginning to rotate inward (medially) beyond its natural range, visible tension in the Achilles tendon and ankle structures, the opponent's body stiffening or bridging involuntarily, and audible distress or sharp intake of breath. At the first sign of any of these indicators in training, pause pressure and allow the opponent to tap rather than continuing to increase torque. The gap between discomfort and structural failure is very small with toe holds.",
+        "answer": "Indicators include the opponent's foot beginning to rotate inward (medially) beyond its natural range, visible tension in the Achilles tendon and ankle structures, the opponent's body stiffening or bridging involuntarily, and audible distress or sharp intake of breath. Do not wait for any of these indicators: stop when the slack is gone, hold, and wait for the tap. A sound of distress is a tap: let go at once. The gap between discomfort and structural failure is very small with toe holds.",
         "safety_critical": true,
-        "answer_line": "Foot rotates past its normal range",
+        "answer_line": "Body stiffens, ankle goes tight",
         "distractors": {
           "plausible": [
             "Opponent stops moving entirely",
@@ -647,7 +647,7 @@
     "key_principles": [
       "Deny the figure-four grip before it locks—this is the single most important defensive window, as the submission becomes exponentially harder to escape once the closed grip system is established",
       "Use active foot retraction and ankle flexion to prevent perpendicular foot alignment—pull your toes up toward your shin rather than allowing them to position your foot sideways",
-      "Rotate with the pressure rather than against it when the toe hold is partially locked—fighting the rotation increases torque and injury risk while following it relieves pressure",
+      "Rotate with the pressure rather than against it as soon as the toe hold closes: one try, before the foot turns. Once it turns, tap at once",
       "Maintain your own offensive threats throughout the defense—threatening counter toe holds or heel hooks forces the attacker to compromise their setup to defend",
       "Tap early and decisively when the three-point control is established—ankle ligament damage occurs rapidly and permanent injury can happen in under one second of excessive force",
       "Use your free leg actively to create frames, block hip movement, and establish counter-entanglement rather than leaving it passive"
@@ -668,14 +668,14 @@
       },
       {
         "action": "Rotate your entire body in the direction of the toe hold pressure to alleviate torque while maintaining leg hooks",
-        "when_to_use": "When the figure-four grip is already established and you feel rotational pressure beginning—this is the primary escape once the grip is locked",
+        "when_to_use": "As soon as the grip closes, before the foot turns: one try. Once it turns, tap at once",
         "targets_outcome": "Inside Ashi-Garami/Bottom",
         "if_successful": "Alleviates ankle pressure and can lead to position scramble; your rotation may expose opponent's heel for your counter-attack or disentangle legs entirely",
         "risk": "If opponent follows your rotation effectively with their leg hooks, the toe hold may tighten rather than release; must commit fully to the rotation"
       },
       {
-        "action": "Immediately counter-attack opponent's trapped leg with your own toe hold or straight ankle lock to force a mutual release or race to finish",
-        "when_to_use": "When you have solid access to opponent's foot and they are committed to their own toe hold attempt—best when your positional structure is strong",
+        "action": "Counter-attack opponent's trapped leg with your own toe hold or straight ankle lock while your own foot is still free",
+        "when_to_use": "Only while your own foot is still free. Once their figure-four is locked, never race: tap when the foot turns",
         "targets_outcome": "game-over",
         "if_successful": "Forces opponent to choose between finishing their submission and defending yours; often leads to mutual release and position reset at high levels",
         "risk": "Creates a double-submission scenario where both practitioners are in danger; if opponent's control is superior, you may tap before they do"
@@ -689,9 +689,9 @@
       }
     ],
     "escape_paths": [
-      "Full body rotation in the direction of the toe hold pressure combined with hip escape to disentangle legs and recover to neutral position or establish your own leg entanglement",
-      "Aggressive grip stripping of the figure-four followed by immediate foot retraction and transition to counter toe hold or heel hook on opponent's exposed leg",
-      "Boot the opponent away by straightening your trapped leg explosively while breaking their chest-to-foot connection, then immediately retract your foot and establish defensive 50-50 structure"
+      "Before the foot turns: full body rotation in the direction of the toe hold pressure combined with hip escape to disentangle legs and recover to neutral position or establish your own leg entanglement",
+      "Before the foot turns: strip the figure-four with both hands, then retract the foot at once; attack their leg only when your own foot is free",
+      "Before the figure-four is locked, boot the opponent away by straightening your trapped leg explosively while breaking their chest-to-foot connection, then immediately retract your foot and establish defensive 50-50 structure"
     ],
     "favorable_outcomes": [
       {
@@ -700,7 +700,7 @@
       },
       {
         "outcome": "Inside Ashi-Garami/Bottom",
-        "how": "Rotate with the toe hold pressure to alleviate torque, then use the rotational momentum to disentangle from 50-50 and establish inside ashi-garami on opponent's leg, converting their attack into your own dominant leg entanglement position"
+        "how": "Before the foot turns, rotate with the hold to take the torque away, then use the rotational momentum to disentangle from 50-50 and establish inside ashi-garami on opponent's leg, converting their attack into your own dominant leg entanglement position"
       }
     ],
     "common_errors": [
@@ -717,7 +717,7 @@
       {
         "error": "Fighting the rotational pressure by resisting in the opposite direction rather than rotating with it",
         "consequence": "Dramatically increases torque on your ankle ligaments and joint capsule, accelerating ligament damage and making the submission tighter rather than looser",
-        "correction": "Always rotate your body in the same direction as the applied pressure. Your entire body should follow the rotation of your foot to alleviate torque. This is counterintuitive but biomechanically essential for ankle safety."
+        "correction": "Always rotate your body in the same direction as the applied pressure. Your entire body should follow the rotation of your foot to alleviate torque. That is one try, before the foot turns. Once it turns, tap at once."
       },
       {
         "error": "Tapping too late or trying to be tough through ankle pressure in training",
@@ -748,7 +748,7 @@
       },
       {
         "question": "Why rotate with 50-50 toe hold pressure instead of against it, and what does that achieve?",
-        "answer": "Rotating with the pressure reduces the relative rotation between your foot and your lower leg, which is the mechanism that damages lateral ankle ligaments. When you resist the rotation, your body stays fixed while your foot rotates, creating maximum torque on the talocrural joint. By rotating your entire body in the same direction as the applied force, you reduce the differential rotation to near zero, buying time to escape or counter. This is biomechanically identical to the principle of 'going with the throw' in judo—absorbing force rather than opposing it reduces damage and creates escape opportunities.",
+        "answer": "Rotating with the pressure reduces the relative rotation between your foot and your lower leg, which is the mechanism that damages lateral ankle ligaments. When you resist the rotation, your body stays fixed while your foot rotates, creating maximum torque on the talocrural joint. By rotating your entire body in the same direction as the applied force, you reduce the differential rotation. That is one try as the grip closes; once the foot turns, tap. This is biomechanically identical to the principle of 'going with the throw' in judo—absorbing force rather than opposing it reduces damage and creates escape opportunities.",
         "safety_critical": true,
         "answer_line": "Match rotation, reduce torque",
         "distractors": {
@@ -763,9 +763,9 @@
       },
       {
         "question": "Defending a 50-50 toe hold: how do you choose between grip fighting and counter-attacking?",
-        "answer": "The decision depends on two factors: (1) how far along the opponent's toe hold progression is, and (2) the relative quality of your access to their legs. If the opponent is still in early grip establishment phase, grip fighting is highest percentage because you can deny the submission entirely. If the figure-four is already locked and you have solid access to their foot, counter-attacking creates a mutual threat that often forces a release. However, if their toe hold is locked and your access to their legs is poor, you must prioritize rotation escape and tapping rather than gambling on a counter-attack you may not finish in time.",
+        "answer": "The decision depends on two factors: (1) how far along the opponent's toe hold progression is, and (2) the relative quality of your access to their legs. If the opponent is still in early grip establishment phase, grip fighting is highest percentage because you can deny the submission entirely. Counter-attack only while your own foot is still free. Once the figure-four is locked, do not race them: turn with them once, before the foot turns; once it turns, tap rather than gambling on a counter-attack you may not finish in time.",
         "safety_critical": true,
-        "answer_line": "Early grip fight; locked, counter",
+        "answer_line": "Grip fight first; locked, never race",
         "distractors": {
           "plausible": [
             "Base up and stall it out",
@@ -823,7 +823,7 @@
       },
       {
         "question": "Why is it critical to tap earlier to a toe hold than to many other submissions?",
-        "answer": "The toe hold simultaneously attacks multiple small joints and ligaments in the foot, ankle, and midfoot. Unlike submissions that primarily create a single point of intense pain (such as the armbar at the elbow), the toe hold distributes force across many structures. This means ligament tears and joint damage can occur before pain provides adequate warning. Tap at the first sign of significant rotational pressure rather than waiting for sharp pain.",
+        "answer": "The toe hold simultaneously attacks multiple small joints and ligaments in the foot, ankle, and midfoot. Unlike submissions that primarily create a single point of intense pain (such as the armbar at the elbow), the toe hold distributes force across many structures. This means ligament tears and joint damage can occur before pain provides adequate warning. Tap at the first sign of any rotational pressure rather than waiting for sharp pain.",
         "safety_critical": true,
         "answer_line": "Many joints, damage before pain",
         "distractors": {
@@ -838,7 +838,7 @@
       },
       {
         "question": "What defensive options are available when the figure-four grip is already locked?",
-        "answer": "Once the figure-four is locked, your options narrow significantly. Rotate your knee and body in the direction the attacker is twisting to reduce effective torque on the ankle. Use two-on-one grip fighting to strip the cupping hand from your toes. If you cannot break the grip and pressure is increasing, tap immediately rather than attempting a desperate escape that could cause injury. Counter-attacking is risky at this stage but forcing a scramble may create an opening.",
+        "answer": "Once the figure-four is locked, your options narrow significantly. Before the foot turns, rotate your knee and body in the direction the attacker will twist, and use two-on-one grip fighting to strip the cupping hand from your toes. Once the foot turns, tap immediately rather than attempting a desperate escape that could cause injury. Do not counter-attack at this stage: you would be racing with your foot already caught.",
         "safety_critical": true,
         "answer_line": "Rotate with the twist, strip grip",
         "distractors": {
@@ -941,7 +941,7 @@
     },
     {
       "variation_name": "Toe Hold from Top 50-50",
-      "description": "When in top position of 50-50, the mechanics remain similar but your chest pressure is directed downward into their foot rather than pulling it toward you. Your body weight adds additional finishing pressure.",
+      "description": "When in top position of 50-50, the mechanics remain similar but your chest pressure is directed downward into their foot rather than pulling it toward you. Your body weight adds pressure by itself, so lean in slowly and stop at the first resistance.",
       "when_to_use": "Natural when you achieve top position in 50-50. The downward pressure can make the submission feel tighter, but be extremely cautious as the added body weight increases injury risk if applied carelessly."
     }
   ]

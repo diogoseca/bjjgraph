@@ -165,7 +165,7 @@
       "Shoulder drives perpendicular to spine: pressure vector should push opponent's head toward the mat, not along their spine",
       "Elbows stay pinched: any gap between your elbows allows the opponent to create space for arm extraction or head escape",
       "Extension finishes the choke: after the hip drop, straighten your body to elongate the choking structure and maximize carotid compression",
-      "Continuous micro-adjustments: small positional changes in response to defensive movement keep tightening the choke rather than maintaining static pressure"
+      "Micro-adjustments only while there is still space: small positional changes answer their defensive movement, and once both sides of the neck are closed you hold still"
     ],
     "setup_requirements": [
       "Darce grip established with choking arm threaded under opponent's near armpit and hand reaching past the far side of their neck",
@@ -208,13 +208,13 @@
       {
         "step_number": 6,
         "action": "Extend body to finish",
-        "description": "Straighten your body by extending your legs away from opponent while maintaining the grip and shoulder pressure. This extension elongates the choking structure, tightening the loop around the neck without requiring additional arm strength. Apply pressure progressively over 3-5 seconds to allow tap recognition.",
+        "description": "Straighten your body by extending your legs away from opponent while maintaining the grip and shoulder pressure. This extension elongates the choking structure, tightening the loop around the neck without requiring additional arm strength. Apply pressure progressively over 3-5 seconds to allow tap recognition. When the loop is tight on both sides of the neck, leave your legs where they are: extending further only adds force.",
         "timing": "3-5 seconds"
       },
       {
         "step_number": 7,
         "action": "Monitor and release",
-        "description": "Watch for tap signals including hand tap, foot tap, verbal tap, or body going limp. Release immediately upon any signal by unclamping hands and removing shoulder pressure first. If opponent does not tap within 8-10 seconds of full extension with correct mechanics, reassess grip depth and angle before re-applying.",
+        "description": "Watch for tap signals including hand tap, foot tap, verbal tap, or the body going limp or quiet. Release immediately upon any signal by unclamping hands and removing shoulder pressure first. If the opponent does not tap but is still fighting, the choke is not closed: let go and reassess grip depth and angle before re-applying. If they have stopped fighting, let go and check that they respond.",
         "timing": "Ongoing until tap or reassessment"
       }
     ],
@@ -397,7 +397,7 @@
       },
       {
         "question": "Darce Choke: what tells you the finish is locked and can't be escaped?",
-        "answer": "The point of no escape occurs when the hip drop is complete, elbows are pinched, and body extension begins. At this stage, the structural compression is self-reinforcing—any defensive movement by the opponent tightens the choke further. You recognize the secured finish by feeling opponent's body relax slightly as their defensive frames collapse, their breathing becomes labored or stops, and their attempts to extract the trapped arm weaken noticeably. The choke is mechanically locked when you can feel both carotid pulses diminishing through your forearm contact.",
+        "answer": "The point of no escape occurs when the hip drop is complete, elbows are pinched, and body extension begins. At this stage, the structural compression is self-reinforcing—any defensive movement by the opponent tightens the choke further. You recognize the secured finish by the structure: no space on either side of the neck, and a trapped arm they cannot pull out. If their body relaxes, their breathing stops or their attempts weaken, let go at once: they are passing out.",
         "safety_critical": false,
         "answer_line": "Hip drop done, elbows pinched",
         "distractors": {
@@ -413,9 +413,9 @@
       },
       {
         "question": "Darce, competition, hard defense: how do you finish without stalling?",
-        "answer": "In competition, commit to a decisive 15-second finishing window. Start by verifying grip depth, then execute the hip walk and hip drop as one explosive sequence rather than incrementally. If the choke is not producing defensive panic within 8 seconds of the hip drop, immediately transition to mount (step over) or back control (follow their escape direction) to score points and create new submission opportunities. Stalling in a stalled Darce burns clock and energy with no return. The threat of positional advancement often breaks the defensive shell more effectively than prolonged squeezing.",
+        "answer": "In competition, commit to one decisive attempt. Start by verifying grip depth, then execute the hip walk and hip drop as one smooth sequence rather than incrementally. If they are still fighting a few seconds after the hip drop, the choke is not closed: transition to mount (step over) or back control (follow their escape direction) to score points and create new submission opportunities. Stalling in a stalled Darce burns clock and energy with no return. The threat of positional advancement often breaks the defensive shell more effectively than prolonged squeezing. If they stop fighting, let go at once.",
         "safety_critical": false,
-        "answer_line": "8s window, then advance position",
+        "answer_line": "Still fighting? Advance position",
         "distractors": {
           "plausible": [
             "Squeeze longer for the tap",
@@ -475,7 +475,7 @@
       },
       {
         "action": "Granby roll to guard—invert toward the choking arm and roll through to establish closed or half guard",
-        "when_to_use": "When opponent has committed to the finish and arm extraction has failed. This is a late-stage emergency escape that requires flexibility and timing.",
+        "when_to_use": "As soon as the arm is through, before the choke is sealed: one try, which needs flexibility and timing. Once both sides of your neck are pressed, tap.",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Established in closed guard with the Darce grip broken or significantly weakened by the position change",
         "risk": "A failed granby can accelerate the choke if opponent maintains grip through the roll and ends up in a stronger finishing position"
@@ -490,13 +490,13 @@
     ],
     "escape_paths": [
       "Arm extraction to turtle recovery—free the trapped arm and re-establish turtle or seated guard",
-      "Granby roll to closed guard—invert through the choke to break the grip angle and pull opponent into your guard",
+      "Granby roll to closed guard—before the choke is sealed, invert toward the choking arm to break the grip angle and pull opponent into your guard",
       "Step over to scramble—clear your leg over opponent's head to create a reversal or guard recovery opportunity"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Execute a granby roll toward the choking arm, inverting through the position. As you roll, the grip angle changes dramatically and often breaks the figure-four. Pull opponent into your closed guard as you complete the inversion and immediately control their posture to prevent re-establishing the grip."
+        "how": "Before the choke is sealed, execute a granby roll toward the choking arm, inverting through the position. As you roll, the grip angle changes dramatically and often breaks the figure-four. Pull opponent into your closed guard as you complete the inversion and immediately control their posture to prevent re-establishing the grip."
       },
       {
         "outcome": "Darce Control/Top",

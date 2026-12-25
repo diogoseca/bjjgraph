@@ -51,7 +51,7 @@ description: "Rodeo Ride puts you across a turtled opponent. For the Bow and Arr
     {
       "@type": "HowToStep",
       "name": "Complete the stretch and finish",
-      "text": "Drive your hips backward and arch slightly to create maximum extension between collar grip and leg control. Squeeze elbows together to tighten the collar across both carotid arteries. Apply pressure progressively over three to five seconds, allowing your training partner adequate time to recognize and signal the tap. The choking pressure comes from stretching force, not grip squeezing.",
+      "text": "Drive your hips backward and arch slightly to create maximum extension between collar grip and leg control. Squeeze elbows together to tighten the collar across both carotid arteries. Apply pressure progressively over three to five seconds, allowing your training partner adequate time to recognize and signal the tap. Once both sides of the neck are closed, hold and add nothing; at the tap, or if they go limp, let go at once. The choking pressure comes from stretching force, not grip squeezing.",
       "position": 6
     }
   ],
@@ -79,7 +79,7 @@ description: "Rodeo Ride puts you across a turtled opponent. For the Bow and Arr
       "name": "What signs indicate the choke is working and your opponent is close to tapping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include: the opponent's defensive grip fighting becomes weaker and less coordinated, their body begins to go limp or stops resisting the stretch, their breathing becomes audible or labored, and their face changes color visibly. If you feel the opponent stop actively defending and their muscle tension drops, the choke is effective and you should maintain steady pressure while watching for tap signals rather than increasing force."
+        "text": "Key indicators: no slack is left in the collar, the pressure sits on both sides of the neck, and their face changes color visibly. Hold there, add nothing and wait for the tap. If their grip fighting becomes weak, their breathing becomes labored, their body goes limp or they stop defending, let go at once, without waiting for a tap: they are passing out."
       }
     },
     {
@@ -270,7 +270,7 @@ Executing the Bow and Arrow Choke from Rodeo Ride requires converting your perpe
 3. **Transition hips to finishing side**: Shift your hips from the perpendicular Rodeo Ride position toward the side where your collar grip is pulling. This hip transition creates the angle needed to extend your body for the finishing stretch. Maintain collar grip tension throughout and keep your posted leg active for base as your body moves from beside the opponent to behind them. (Timing: 1-2 seconds)
 4. **Secure far leg control**: With your free hand, reach across and hook the opponent's far-side leg at the knee crease or pant leg. This leg grip serves as the anchor point for the bow and arrow stretch and prevents the opponent from rotating their hips to relieve choking pressure. Grip the pants firmly—losing this grip eliminates the extending force needed to finish. (Timing: 1-2 seconds)
 5. **Begin body extension**: Start extending your body away from the opponent while maintaining both grips—collar across the neck and far leg hooked. Pull the collar grip toward your hip while pushing the leg grip away. Your body begins to straighten as you create opposing forces: collar pulling the head one direction, leg control preventing the hips from following. (Timing: 2-3 seconds progressive application)
-6. **Complete the stretch and finish**: Drive your hips backward and arch slightly to create maximum extension between collar grip and leg control. Squeeze elbows together to tighten the collar across both carotid arteries. Apply pressure progressively over three to five seconds, allowing your training partner adequate time to recognize and signal the tap. The choking pressure comes from stretching force, not grip squeezing. (Timing: 3-5 seconds slow progressive finish)
+6. **Complete the stretch and finish**: Drive your hips backward and arch slightly to create maximum extension between collar grip and leg control. Squeeze elbows together to tighten the collar across both carotid arteries. Apply pressure progressively over three to five seconds, allowing your training partner adequate time to recognize and signal the tap. Once both sides of the neck are closed, hold and add nothing; at the tap, or if they go limp, let go at once. The choking pressure comes from stretching force, not grip squeezing. (Timing: 3-5 seconds slow progressive finish)
 
 
 </section>

@@ -61,7 +61,7 @@ description: "Defending the Calf Slicer from Honey Hole starts when their hands 
       "name": "What is the safest way to tap to the calf slicer from Honey Hole?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Verbal tap is the safest and fastest signal because the inside leg triangle entanglement often limits hand mobility. Call out a clear verbal tap the moment you feel compression building that you cannot escape through defensive movement. If verbal tap is not possible, tap the mat or your partner's body repeatedly with your free hand. Do not wait for maximum pain to develop, because significant calf tissue damage can occur before peak pain is perceived. Tap early and often when caught in this submission."
+        "text": "Verbal tap is the safest and fastest signal because the inside leg triangle entanglement often limits hand mobility. Call out a clear verbal tap the moment you feel compression building that you cannot relieve at once. If verbal tap is not possible, tap the mat or your partner's body repeatedly with your free hand. Do not wait for maximum pain to develop, because significant calf tissue damage can occur before peak pain is perceived. Tap early and often when caught in this submission."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Defending the Calf Slicer from Honey Hole starts when their hands 
       "name": "They fold your foot toward your buttock and calf pressure builds — what is your response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Straighten your leg with steady force from your quadriceps, not with a jerk: the shin is already behind your knee. Simultaneously push against the attacker's hip with your free leg to create separation. If straightening fails to break the fold within the first second, assess whether the compression is progressing. If the attacker has hip drive engaged and the fold is deepening, tap immediately rather than continuing to fight. The window between manageable compression and tissue damage is extremely narrow with this submission."
+        "text": "Straighten your leg with steady force from your quadriceps, not with a jerk: the shin is already behind your knee. Simultaneously push against the attacker's hip with your free leg to create separation. If straightening does not open the fold within the first second, tap immediately rather than continuing to fight. The window between manageable compression and tissue damage is extremely narrow with this submission."
       }
     },
     {
@@ -227,7 +227,7 @@ Defending the calf slicer from Honey Hole requires immediate recognition of the 
 - Maintain maximum knee extension to prevent the fold that creates the compression fulcrum
 - Tap immediately if the fold progresses past halfway with hip drive engaged, as tissue damage is imminent
 - Use your free leg to push against the attacker's hip and create space for leg extraction
-- Never fight through significant compression pain, as calf tears occur before peak pain is reached
+- Never wait for pain: the calf tears before the pain peaks
 
 
 </section>
@@ -314,7 +314,7 @@ Extract your trapped leg during the attacker's grip transition window and immedi
 ### 3. Resisting through significant compression pain rather than tapping
 
 - **Consequence**: Calf muscle tears and Achilles tendon damage occur before maximum pain is reached. Continuing to fight through moderate compression pain frequently results in injury requiring weeks to months of recovery
-- **Correction**: Tap early when you feel building compression pressure that you cannot relieve through defensive movement. The calf slicer's pain curve is deceptive. Preserving your training ability is worth more than avoiding any single tap.
+- **Correction**: Tap early: as soon as you feel compression building and cannot relieve it at once. The calf slicer's pain curve is deceptive. Preserving your training ability is worth more than avoiding any single tap.
 
 ### 4. Pulling trapped leg straight back against the inside leg triangle
 

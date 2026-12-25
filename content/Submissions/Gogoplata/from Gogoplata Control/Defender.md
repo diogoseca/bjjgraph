@@ -27,7 +27,7 @@ description: "When a Gogoplata from Gogoplata Control threatens, get your postur
     {
       "@type": "HowToStep",
       "name": "Turn head and chin toward attacker's knee to reduce tracheal pressure",
-      "text": "When the shin is already partially across your throat and full posture recovery is not immediately possible - this buys time for escape If successful: Redirects the shin pressure from the vulnerable trachea to the more resilient side of the neck, preventing the air choke while you work to extract yourself from the position",
+      "text": "As the shin comes across, before it presses on your throat: one try. Once it presses, tap at once If successful: Redirects the shin pressure from the vulnerable trachea to the more resilient side of the neck, preventing the air choke while you work to extract yourself from the position",
       "position": 2
     },
     {
@@ -39,7 +39,7 @@ description: "When a Gogoplata from Gogoplata Control threatens, get your postur
     {
       "@type": "HowToStep",
       "name": "Strip head control grips with both hands before addressing the shin",
-      "text": "When the attacker has established strong two-hand head control pulling your face into the shin - the grips must be broken before any other escape is viable If successful: Removes the pulling force that drives your throat into the shin, immediately reducing choking pressure and creating the opportunity to posture up or turn your head",
+      "text": "When the attacker has established strong two-hand head control pulling your face into the shin - one try to break the grips, before any other escape; if that gives no space at once, tap If successful: Removes the pulling force that drives your throat into the shin, immediately reducing choking pressure and creating the opportunity to posture up or turn your head",
       "position": 4
     }
   ],
@@ -91,7 +91,7 @@ description: "When a Gogoplata from Gogoplata Control threatens, get your postur
       "name": "Gogoplata defense: how does the stacking defense work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The stacking defense involves driving your weight forward and upward into the attacker, collapsing their hip elevation and compressing their guard structure. This works because the gogoplata requires the attacker to maintain elevated hips and extended legs - if you can fold them onto their shoulders, the mechanical leverage for the choke disappears. To execute, keep your chin tucked tightly, drive off your toes, and walk your hips forward while maintaining shoulder pressure. The limitation is that stacking against a skilled rubber guard player can feed into omoplata entries if they redirect your forward momentum into a shoulder rotation. Also, if the shin is already deeply across your throat, stacking can temporarily increase tracheal pressure before the structure collapses."
+        "text": "The stacking defense involves driving your weight forward and upward into the attacker, collapsing their hip elevation and compressing their guard structure. This works because the gogoplata requires the attacker to maintain elevated hips and extended legs - if you can fold them onto their shoulders, the mechanical leverage for the choke disappears. To execute, keep your chin tucked tightly, drive off your toes, and walk your hips forward while maintaining shoulder pressure. The limitation is that stacking against a skilled rubber guard player can feed into omoplata entries if they redirect your forward momentum into a shoulder rotation. And never stack when the shin is already deep across your throat: it presses the windpipe harder. Then tap at once."
       }
     }
   ]
@@ -258,7 +258,7 @@ The most effective gogoplata defense operates on a timeline: early recognition w
 
 ### 2. Turn head and chin toward attacker's knee to reduce tracheal pressure
 
-- **When to use**: When the shin is already partially across your throat and full posture recovery is not immediately possible - this buys time for escape
+- **When to use**: As the shin comes across, before it presses on your throat: one try. Once it presses, tap at once
 - **Targets**: [[Positions/Gogoplata Control]]
 - **If successful**: Redirects the shin pressure from the vulnerable trachea to the more resilient side of the neck, preventing the air choke while you work to extract yourself from the position
 - **Risk**: Head turning alone does not escape the position and the attacker may follow your chin rotation with grip adjustments. Must be combined with other defensive actions
@@ -272,7 +272,7 @@ The most effective gogoplata defense operates on a timeline: early recognition w
 
 ### 4. Strip head control grips with both hands before addressing the shin
 
-- **When to use**: When the attacker has established strong two-hand head control pulling your face into the shin - the grips must be broken before any other escape is viable
+- **When to use**: When the attacker has established strong two-hand head control pulling your face into the shin - one try to break the grips, before any other escape; if that gives no space at once, tap
 - **Targets**: [[Positions/Gogoplata Control]]
 - **If successful**: Removes the pulling force that drives your throat into the shin, immediately reducing choking pressure and creating the opportunity to posture up or turn your head
 - **Risk**: Committing both hands to grip fighting temporarily removes your ability to post or create frames, making you vulnerable to sweeps if the attacker transitions
@@ -336,7 +336,7 @@ Stack the attacker by driving weight forward while keeping chin tucked to protec
 ### 4. Staying flat and passive, hoping the attacker cannot generate sufficient pressure to finish
 
 - **Consequence**: The gogoplata generates increasing pressure over time as the attacker adjusts and pulls harder. Passive defense only delays the inevitable tap while allowing the attacker to optimize their position for maximum choking efficiency
-- **Correction**: Mount an immediate and active defense the moment you recognize the submission attempt. Every second of passivity allows the attacker to deepen control. Active resistance through posture recovery, grip fighting, and distance creation is the only viable defensive strategy
+- **Correction**: Mount an immediate and active defense the moment you recognize the submission attempt. Every second of passivity allows the attacker to deepen control. Active resistance through posture recovery, grip fighting, and distance creation is the only viable defense, until the shin is locked across your throat: then tap at once
 
 ### 5. Refusing to tap when the choke is fully locked and escape is not viable
 

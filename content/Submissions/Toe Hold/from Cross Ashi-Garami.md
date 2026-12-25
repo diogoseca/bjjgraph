@@ -184,7 +184,7 @@ From a competition perspective, the toe hold from cross ashi-garami serves as bo
 
 - **Begin controlled rotational pressure**: Initiate the finish by rotating your entire upper body away from the opponent while curling their to...
 
-- **Complete the finish with hip reinforcement**: As the opponent's ankle approaches its breaking threshold, reinforce the rotational pressure by exte...
+- **Complete the finish with hip reinforcement**: Your hips are only for slack that is still left: extend them slightly forward while keeping the tors...
 
 
 ### Common Mistakes
@@ -248,7 +248,7 @@ From a competition perspective, the toe hold from cross ashi-garami serves as bo
 
 - Use the attacker's grip transition moment to extract your leg from the entanglement by hip escaping away and threading your foot free while their leg control is reduced
 
-- Roll with the direction of rotational pressure to relieve ankle stress while simultaneously working your foot free from the loosened grip
+- Before the foot turns, roll once with the direction of rotational pressure to relieve ankle stress while simultaneously working your foot free from the loosened grip
 
 
 </section>

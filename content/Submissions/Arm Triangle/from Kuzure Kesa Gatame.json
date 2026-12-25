@@ -208,7 +208,7 @@
       {
         "step_number": 7,
         "action": "Apply progressive chest compression",
-        "description": "Expand your chest while pulling your elbows together toward your centerline. The opponent's own trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure over 3-5 seconds rather than explosive squeezing. Wait for the tap signal before releasing.",
+        "description": "Expand your chest while pulling your elbows together toward your centerline. The opponent's own trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure over 3-5 seconds rather than explosive squeezing. After that hold what you have, without squeezing further, and wait for the tap. Release at once when it comes, and do not wait for it if they go limp or quiet.",
         "timing": "3-8 seconds to finish"
       }
     ],
@@ -375,9 +375,9 @@
       },
       {
         "question": "What shows the Kuzure Kesa arm triangle is locked and they're near the point of no return?",
-        "answer": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face will begin changing color as blood flow restricts. Their defensive movements become weaker and less coordinated. If they cannot create any frame with their free hand, cannot bridge effectively, and cannot turn their head away from the choking pressure, they have passed the point where escape becomes extremely unlikely.",
+        "answer": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face will begin changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out. If they cannot create any frame with their free hand, cannot bridge effectively, and cannot turn their head away from the choking pressure, they have passed the point where escape becomes extremely unlikely.",
         "safety_critical": false,
-        "answer_line": "No space, color change, weak defense",
+        "answer_line": "No space, color change, no frame",
         "distractors": {
           "plausible": [
             "Their breathing gets loud",

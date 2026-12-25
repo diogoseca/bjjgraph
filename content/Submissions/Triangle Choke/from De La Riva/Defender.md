@@ -75,7 +75,7 @@ description: "Defending the Triangle Choke from De La Riva begins before the leg
       "name": "What should you do if you feel yourself losing consciousness while caught in a triangle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately using any available method - hand tap, foot tap, or verbal signal. Never attempt to tough out a blood choke, as unconsciousness can occur within 8-12 seconds of full arterial compression and there is no reliable way to predict when you will lose consciousness. If you feel lightheaded, experience visual changes, or sense cognitive impairment, tap instantly. Your training partner's safety and your own depend on early recognition and honest tapping behavior."
+        "text": "Tap immediately using any available method - hand tap, foot tap, or verbal signal. Never attempt to tough out a blood choke, as unconsciousness can occur within 8-12 seconds of full arterial compression and there is no reliable way to predict when you will lose consciousness. The right moment was earlier: when both sides of your neck are pressed and one try does not open it. If you feel lightheaded or your sight changes, you are already late, so tap instantly. Your training partner's safety and your own depend on early recognition and honest tapping behavior."
       }
     },
     {
@@ -233,7 +233,7 @@ Defending the Triangle from De La Riva requires understanding the attack's progr
 - Recognize the leg swim early and immediately posture up or stack before the triangle configuration can lock
 - Once caught, posture is your primary weapon - standing tall prevents the attacker from creating the perpendicular angle needed to finish
 - Address the trapped arm immediately by pulling it free or tucking it tight to your body to deny the cross-neck pressure
-- Use explosive posture recovery in combination with arm extraction rather than attempting one without the other
+- Recover posture and pull the arm out together, before the angle is cut; once both sides of your neck are pressed, tap
 - When stacking, drive forward and to the side to create a passing angle rather than pushing straight into the attacker
 
 
@@ -304,7 +304,7 @@ Maintain strong posture throughout the exchange, strip the DLR hook early, and p
 
 ### → [[Positions/Open Guard]]
 
-If caught in the triangle, use explosive standing combined with stacking pressure to break the attacker's angle and pass their guard during the escape sequence
+If the triangle is on but the angle is not cut yet, stand up under control and stack to break the attacker's angle and pass their guard during the escape sequence
 
 
 
@@ -339,7 +339,7 @@ If caught in the triangle, use explosive standing combined with stacking pressur
 ### 5. Staying on knees instead of standing when caught in the triangle
 
 - **Consequence**: Remaining on knees gives the attacker maximum leverage to control your posture and create the perpendicular angle, limiting your defensive options to arm-only defenses
-- **Correction**: Stand up explosively when caught in a triangle. Standing gives you structural advantage through gravity and height, making it much harder for the attacker to maintain the perpendicular angle needed to finish.
+- **Correction**: Stand up early and under control, before the angle is cut, never with a jerk: the partner hangs on you and can fall on their neck. Standing gives you structural advantage through gravity and height, making it much harder for the attacker to maintain the perpendicular angle needed to finish. Once both sides of your neck are pressed, tap.
 
 
 

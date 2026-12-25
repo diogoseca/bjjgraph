@@ -51,13 +51,13 @@ description: "The Rear Triangle Choke from Rear Triangle starts by checking the 
     {
       "@type": "HowToStep",
       "name": "Extend hips to finish",
-      "text": "With knees compressed and posture broken, extend your hips away from the opponent in a controlled, progressive manner. This hip extension drives the shin blade deeper into the neck while the knee compression maintains the seal. Apply pressure gradually and monitor the opponent for tap signals continuously throughout.",
+      "text": "With knees compressed and posture broken, extend your hips away from the opponent in a controlled, progressive manner. This hip extension drives the shin blade deeper into the neck while the knee compression maintains the seal. Apply pressure gradually and monitor the opponent for tap signals continuously throughout. Once the neck is sealed between your shin and their own shoulder, stop extending and hold.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Monitor and micro-adjust",
-      "text": "If the initial squeeze does not produce a tap, maintain pressure and make micro-adjustments. Walk your hips slightly to optimize the shin angle, re-squeeze knees if space has opened, and ensure the opponent's posture remains broken. Cycle between tightening adjustments rather than releasing and re-applying.",
+      "text": "If they are still fighting and space has opened, make micro-adjustments: walk your hips slightly to optimize the shin angle, bring your knees together again, and ensure the opponent's posture remains broken. If there is no space and still no tap, do not tighten further: open the triangle and check that they respond. At the tap, or if they go limp or quiet, open it at once.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "The Rear Triangle Choke from Rear Triangle starts by checking the 
       "name": "Which signs show your opponent is approaching unconsciousness in the rear triangle choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's defensive movements becoming slower or less coordinated, grip strength weakening noticeably on your legs, facial color changing to deep red or purple, eyes becoming glassy or unfocused, body stiffening followed by sudden relaxation, unusual vocalizations or gurgling sounds, and cessation of all voluntary movement. Any of these signals requires immediate attention. If the opponent stops moving entirely, release the choke instantly—they may already be unconscious."
+        "text": "Key indicators include the opponent's defensive movements becoming slower or less coordinated, grip strength weakening noticeably on your legs, facial color changing to deep red or purple, eyes becoming glassy or unfocused, body stiffening followed by sudden relaxation, unusual vocalizations or gurgling sounds, and cessation of all voluntary movement. At any of these signs release the choke instantly, without waiting for a tap. An opponent who has stopped moving entirely is already unconscious."
       }
     },
     {
@@ -315,8 +315,8 @@ Attacking with the rear triangle choke from the rear triangle position centers o
 3. **Angle hips toward trapped arm**: Rotate your hips and torso so they face the trapped arm side at approximately 45 degrees. This hip angle creates the cutting line that drives your shin blade directly across the carotid artery on one side while the opponent's own trapped shoulder compresses the artery on the other side. (Timing: 1-2 seconds)
 4. **Squeeze knees together**: Before extending your hips, actively squeeze your knees together to eliminate all remaining space within the triangle structure. This compression traps the opponent's neck and shoulder tightly between your legs, ensuring there is no gap for them to relieve pressure or extract the trapped arm. (Timing: 1-2 seconds)
 5. **Break posture forward**: Use your leg pressure to curl the opponent's head forward toward their own chest. Pull with your hamstrings to drive their chin down, which straightens the neck and exposes the carotid arteries to maximum compression. This posture break also removes their ability to create defensive space by extending. (Timing: 2-3 seconds)
-6. **Extend hips to finish**: With knees compressed and posture broken, extend your hips away from the opponent in a controlled, progressive manner. This hip extension drives the shin blade deeper into the neck while the knee compression maintains the seal. Apply pressure gradually and monitor the opponent for tap signals continuously throughout. (Timing: 3-5 seconds)
-7. **Monitor and micro-adjust**: If the initial squeeze does not produce a tap, maintain pressure and make micro-adjustments. Walk your hips slightly to optimize the shin angle, re-squeeze knees if space has opened, and ensure the opponent's posture remains broken. Cycle between tightening adjustments rather than releasing and re-applying. (Timing: Ongoing until tap or transition)
+6. **Extend hips to finish**: With knees compressed and posture broken, extend your hips away from the opponent in a controlled, progressive manner. This hip extension drives the shin blade deeper into the neck while the knee compression maintains the seal. Apply pressure gradually and monitor the opponent for tap signals continuously throughout. Once the neck is sealed between your shin and their own shoulder, stop extending and hold. (Timing: 3-5 seconds)
+7. **Monitor and micro-adjust**: If they are still fighting and space has opened, make micro-adjustments: walk your hips slightly to optimize the shin angle, bring your knees together again, and ensure the opponent's posture remains broken. If there is no space and still no tap, do not tighten further: open the triangle and check that they respond. At the tap, or if they go limp or quiet, open it at once. (Timing: Ongoing until tap or transition)
 
 
 </section>

@@ -1,6 +1,6 @@
 {
   "name": "Omoplata from Omoplata Control",
-  "summary": "Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to drive the isolated shoulder into internal rotation until the opponent taps.",
+  "summary": "Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to turn the isolated shoulder inward to firm resistance and hold it there for the tap.",
   "description": "The Omoplata from Omoplata Control is the finish once their shoulder is caught. Hold the far hip, angle out, sit up, lean away and drive your hips forward.",
   "tags": [
     "bjj",
@@ -184,7 +184,7 @@
       {
         "step_number": 6,
         "action": "Drive hips forward for final pressure",
-        "description": "Drive your hips forward toward the opponent's head while maintaining the lean-away angle. This final forward pressure pushes their face toward the mat while simultaneously pulling their shoulder into maximum internal rotation. Apply this pressure slowly and progressively over 4-6 seconds, giving the opponent time to recognize the submission and tap safely.",
+        "description": "Drive your hips forward toward the opponent's head while maintaining the lean-away angle. This final forward pressure pushes their face toward the mat while turning their shoulder further inward. Apply this pressure slowly and progressively over 4-6 seconds, giving the opponent time to recognize the submission. The first firm resistance in the shoulder is the end, and it can come earlier, while you are still sitting up or leaning away: stop moving there, hold and wait for the tap. Then move your hips back to take the pressure off before you open your legs.",
         "timing": "4-6 seconds minimum, slow progressive application"
       }
     ],
@@ -210,7 +210,7 @@
       {
         "counter": "Stacking defense where opponent drives forward and presses their weight into the attacker to relieve rotation and compress the guard",
         "effectiveness": "Low",
-        "your_response": "Move hips laterally away from the opponent to redirect their forward pressure into shoulder rotation. Their stacking attempt actually increases the submission pressure when you angle away properly. Use your free leg to hook their far hip and pull yourself into a sharper finishing angle.",
+        "your_response": "Move hips laterally away from the opponent to redirect their forward pressure into shoulder rotation. Their stacking attempt already increases the submission pressure when you angle away, so move slowly and add nothing at firm resistance. Use your free leg to hook their far hip and pull yourself into a sharper finishing angle.",
         "targets_outcome": "Omoplata Control/Top"
       }
     ],
@@ -271,7 +271,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the omoplata primarily attack and what creates the tapping pressure?",
-        "answer": "The omoplata primarily attacks the shoulder joint through forced internal rotation. The rotational pressure targets the rotator cuff muscles and tendons, the shoulder capsule, the AC joint, and in extreme cases the labrum. The tapping pressure comes from the combination of the attacker's leg acting as a lever across the upper back while the hips serve as the fulcrum, progressively rotating the shoulder beyond its natural range of motion.",
+        "answer": "The omoplata primarily attacks the shoulder joint through forced internal rotation. The rotational pressure targets the rotator cuff muscles and tendons, the shoulder capsule, the AC joint, and in extreme cases the labrum. The tapping pressure comes from the combination of the attacker's leg acting as a lever across the upper back while the hips serve as the fulcrum, progressively turning the shoulder to the end of its range.",
         "safety_critical": false,
         "answer_line": "Leg levers shoulder, hips fulcrum",
         "distractors": {
@@ -301,7 +301,7 @@
       },
       {
         "question": "Which signs show the shoulder has reached its limit and a tap is imminent in the omoplata?",
-        "answer": "Indicators include the opponent suddenly tensing their entire body and stopping all escape attempts, audible distress sounds or sharp inhalation, the trapped arm going limp or the hand opening from a fist, the opponent's free hand moving toward you or the mat to tap rather than continuing defensive posting, and visible elevation of the shoulder blade away from the ribcage indicating the joint is at maximum rotation. Any of these signals should prompt you to hold current pressure without increasing it.",
+        "answer": "Indicators include the opponent suddenly tensing their entire body and stopping all escape attempts, audible distress sounds or sharp inhalation, the trapped arm going limp or the hand opening from a fist, the opponent's free hand moving toward you or the mat to tap rather than continuing defensive posting, and visible elevation of the shoulder blade away from the ribcage indicating the joint is at maximum rotation. Do not wait for these signs, stop at the first firm resistance. A sound of distress or an arm that goes limp counts as a tap: let go at once. At the others hold the pressure without increasing it.",
         "safety_critical": true,
         "answer_line": "Body tenses, arm goes limp",
         "distractors": {
@@ -391,7 +391,7 @@
       },
       {
         "question": "With 30 seconds left, how do you speed up the omoplata finish while staying safe?",
-        "answer": "Accelerate the finish by perfecting your control rather than increasing force speed. Immediately secure the deepest possible belt grip and flatten the opponent with maximum shin pressure. Sit up explosively to a tall perpendicular position and lean away to load the shoulder quickly. Drive hips forward with steady progressive pressure. The acceleration comes from eliminating the setup time between control and finish, not from applying force faster. You can compress a 15-second finishing sequence into 6-8 seconds by being more decisive in your positioning while still maintaining safe progressive pressure on the joint.",
+        "answer": "Accelerate the finish by perfecting your control rather than increasing force speed. Immediately secure the deepest possible belt grip and flatten the opponent with maximum shin pressure. Sit up to a tall perpendicular position without delay, but smoothly, because sitting up already loads the shoulder. Then lean away and move your hips forward slowly, to the first firm resistance. The acceleration comes from eliminating the setup time between control and finish, not from applying force faster. You can compress a 15-second finishing sequence into 6-8 seconds by being more decisive in your positioning while still maintaining safe progressive pressure on the joint.",
         "safety_critical": false,
         "answer_line": "Tighten control fast, not force",
         "distractors": {
@@ -514,7 +514,7 @@
       {
         "error": "Attempting a half-hearted forward roll without committing fully to the movement",
         "consequence": "You end up flattened on the mat with your shoulder exposed and the attacker still in full control, having wasted energy without improving your position",
-        "correction": "Commit completely to the roll by tucking your chin, loading your weight onto your free posting hand, and driving through the roll with explosive hip extension. A committed roll either works or gives you a scramble."
+        "correction": "Commit completely to the roll by tucking your chin, loading your weight onto your free posting hand, and driving through the roll in one movement. Only before the shoulder is loaded: once it is tight, tap. A committed roll either works or gives you a scramble."
       },
       {
         "error": "Pulling the trapped arm straight back rather than rotating the elbow inward during extraction attempts",
@@ -578,7 +578,7 @@
       },
       {
         "question": "Omoplata Control, roll and posture failed: what options remain?",
-        "answer": "When the primary escapes have failed, your remaining options are arm extraction through elbow rotation and lateral hip movement to reduce the finishing angle. Focus on turning your elbow inward while pushing against their controlling leg with your free hand. If extraction fails, move your hips laterally away from the attacker to reduce the shoulder rotation angle and buy time. If all escape options are exhausted and you feel increasing shoulder pressure, tap immediately rather than risk injury by attempting to endure the submission.",
+        "answer": "One try is left, and only while the shoulder is not yet tight: turn your elbow inward, push against their controlling leg with your free hand and move your hips sideways away from them, all at the same time, to reduce the finishing angle. If the pressure on your shoulder does not ease at once, tap. Do not go through one escape after another while it grows.",
         "safety_critical": true,
         "answer_line": "Rotate elbow, shift hips laterally",
         "distractors": {

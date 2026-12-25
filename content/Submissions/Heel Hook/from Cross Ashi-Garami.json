@@ -203,7 +203,7 @@
       {
         "step_number": 7,
         "action": "Complete the finish with progressive pressure",
-        "description": "Continue the rotational pressure progressively, never jerking or accelerating suddenly. In training, apply force over 5-7 seconds minimum, pausing at each increment to allow your partner to tap. In competition, maintain steady increasing pressure while keeping your entanglement tight. Release immediately upon any tap signal and carefully unwrap the leg configuration.",
+        "description": "Continue the rotational pressure progressively, never jerking or accelerating suddenly. In training, apply force over 5-7 seconds minimum, pausing at each increment to allow your partner to tap. When the slack is gone, hold there and wait for the tap, in competition too, while keeping your entanglement tight. Release immediately upon any tap signal and carefully unwrap the leg configuration.",
         "timing": "5-7 seconds minimum in training"
       }
     ],
@@ -223,19 +223,19 @@
       {
         "counter": "Clearing the cross - defender kicks or pushes your outside leg off to break the crossed configuration",
         "effectiveness": "Medium",
-        "your_response": "If you have the heel grip, their leg clearing attempt actually helps your finish by removing the structural support around their knee. If grip is not yet secured, immediately re-cross or transition to standard Ashi-Garami to maintain control.",
+        "your_response": "If you have the heel grip, their leg clearing attempt takes away the support around their own knee: hold the heel and turn no further until the leg has come to rest. If grip is not yet secured, immediately re-cross or transition to standard Ashi-Garami to maintain control.",
         "targets_outcome": "Cross Ashi-Garami/Top"
       },
       {
         "counter": "Sitting up with aggressive frames - defender posts up and pushes on your body to create separation",
         "effectiveness": "Medium",
-        "your_response": "Drive your inside hook deeper behind their hip and pull their heel tighter to your chest. Their upward movement often exposes the heel more clearly. Attack immediately with the heel hook to punish the sit-up attempt and force them back down.",
+        "your_response": "Drive your inside hook deeper behind their hip and pull their heel tighter to your chest. Their upward movement often exposes the heel more clearly. Take the heel grip then, but turn slowly and only once your legs are tight, never in time with their movement.",
         "targets_outcome": "Cross Ashi-Garami/Top"
       },
       {
         "counter": "Counter leg entanglement - defender threads their free leg to enter their own ashi garami",
         "effectiveness": "High",
-        "your_response": "Maintain offensive pressure and prioritize finishing your heel hook before they can consolidate their counter-position. If their counter-entanglement is established, assess whether you have the superior finishing position and either race to finish or disengage to reset.",
+        "your_response": "Stop their counter-entanglement with your legs first; the heel hook keeps its slow pace. If their counter-entanglement is established, do not race them to the finish: disengage and reset.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -321,12 +321,12 @@
       },
       {
         "question": "What physical indicators tell you the heel hook is approaching the submission threshold?",
-        "answer": "Key indicators include the opponent's heel beginning to rotate beyond its natural range, visible tension in the Achilles tendon area, the opponent's body stiffening or becoming rigid as ligament strain increases, and verbal or physical distress signals. In training, you should feel progressive resistance through the grip that suddenly decreases as structures begin to yield. Stop well before this point and allow your partner to tap during the progressive loading phase.",
+        "answer": "Key indicators include the opponent's heel giving no more when you turn it, visible tension in the Achilles tendon area, the opponent's body stiffening or becoming rigid as ligament strain increases, and verbal or physical distress signals. Do not go looking for these signs: stop when the slack is gone, hold there and wait for the tap. When the resistance suddenly drops, structures are already tearing. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
-        "answer_line": "Heel rotates past natural range",
+        "answer_line": "Slack gone, their body stiffens",
         "distractors": {
           "plausible": [
-            "Resistance steadily increases",
+            "They reach for your other foot",
             "Achilles area feels slack"
           ],
           "trap": [
@@ -526,7 +526,7 @@
       },
       {
         "action": "Spinning escape - rotate your entire body in the direction of the heel hook to relieve rotational pressure and extract your leg",
-        "when_to_use": "When the attacker's cross configuration loosens or you feel their outside leg slide during a grip adjustment",
+        "when_to_use": "When the attacker's cross configuration loosens or you feel their outside leg slide during a grip adjustment, and only before your heel turns. Once it turns, do not spin: tap at once",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Extracts your leg from the entanglement and allows recovery to guard position",
         "risk": "If timed poorly with the attacker's cross still tight, your spin feeds rotational force directly into the heel hook"
@@ -535,7 +535,7 @@
     "escape_paths": [
       "Leg extraction through systematic clearing of the cross when attacker loosens control during grip changes or positional adjustments",
       "Counter-entanglement entry to Inside Ashi-Garami or 50-50 Guard by threading your free leg when the attacker's inside leg becomes exposed",
-      "Spinning escape when the cross configuration is compromised, rotating in the direction of the heel hook to relieve torque and recover guard"
+      "Spinning escape when the cross configuration is compromised and your heel does not turn yet, rotating in the direction of the heel hook to relieve torque and recover guard"
     ],
     "favorable_outcomes": [
       {

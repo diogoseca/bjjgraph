@@ -75,7 +75,7 @@ description: "Defending the Short Choke from Harness is urgent before their hand
       "name": "What defensive options are available against the Short Choke at different stages of completion?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the forearm crosses the neck: maintain two-on-one grip control on the choking arm and keep chin tucked to physically block threading. After the forearm crosses but before the sleeve grip: strip the forearm with both hands while turning toward the underhook side to escape. After the sleeve grip is established: target the sleeve connection itself with both hands to break the anchor before addressing the forearm. Once fully locked and tightening: tuck chin, make one attempt to peel the sleeve grip, and if pressure increases, tap immediately."
+        "text": "Before the forearm crosses the neck: maintain two-on-one grip control on the choking arm and keep chin tucked to physically block threading. After the forearm crosses but before the sleeve grip: strip the forearm with both hands while turning toward the underhook side to escape. After the sleeve grip is established: target the sleeve connection itself with both hands to break the anchor before addressing the forearm. Once fully locked and tightening: tuck chin, make one attempt to peel the sleeve grip, and if it does not open at once, tap immediately."
       }
     },
     {

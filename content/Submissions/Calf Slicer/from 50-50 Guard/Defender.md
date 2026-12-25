@@ -69,7 +69,7 @@ description: "Defend against the calf slicer from 50-50 Guard with recognition c
       "name": "What defensive options are available against the calf slicer from 50-50 Guard at different stages?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Early stage before the figure-four is set: straighten the trapped leg forcefully to eliminate the bent-knee angle. Middle stage during lock consolidation: use two-on-one grip fighting to strip foot control and push off attacker's hips to extract your leg. Late stage with the lock fully consolidated: attempt to roll toward the attacking leg to stack the attacker and reduce hip extension leverage. If no technique creates progress against a fully locked submission, tap immediately to prevent injury."
+        "text": "Early stage before the figure-four is set: straighten the trapped leg forcefully to eliminate the bent-knee angle. Middle stage during lock consolidation: use two-on-one grip fighting to strip foot control and push off attacker's hips to extract your leg. Late stage with the lock fully consolidated: do not roll, because a turn on the folded knee can tear it; tap immediately."
       }
     },
     {
@@ -290,7 +290,7 @@ Defending the calf slicer from 50-50 Guard requires recognizing the transition f
 
 - Straighten the trapped leg and rotate the knee outward to remove the compression angle, then fight grips to return to neutral 50-50 position
 - Use two-on-one grip fighting to strip foot control, then push off the attacker's hips and extract the trapped leg entirely from the entanglement
-- Roll toward the attacking leg to stack the attacker and reduce hip extension leverage, then use the scramble to disengage legs
+- Before the lock closes, roll toward the attacking leg to stack the attacker and reduce hip extension leverage, then use the scramble to disengage legs
 
 
 </section>

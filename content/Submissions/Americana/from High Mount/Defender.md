@@ -39,7 +39,7 @@ description: "When the Americana comes from High Mount, clasp your hands or grab
     {
       "@type": "HowToStep",
       "name": "Turn your body toward the attacked arm to reduce external rotation range and relieve shoulder pressure",
-      "text": "When the figure-four is already locked and the paint stroke has begun—this is a late-stage survival defense If successful: Reduces the available rotational range enough to survive the current attempt, potentially forcing the attacker to reset or transition",
+      "text": "At once when the figure-four is locked and the paint stroke begins: one try, and if the pressure does not go, tap If successful: Reduces the available rotational range enough to survive the current attempt, potentially forcing the attacker to reset or transition",
       "position": 4
     }
   ],
@@ -288,7 +288,7 @@ Defending the Americana from high mount requires early recognition and immediate
 
 ### 4. Turn your body toward the attacked arm to reduce external rotation range and relieve shoulder pressure
 
-- **When to use**: When the figure-four is already locked and the paint stroke has begun—this is a late-stage survival defense
+- **When to use**: At once when the figure-four is locked and the paint stroke begins: one try, and if the pressure does not go, tap
 - **Targets**: [[Positions/Mount/High Mount]]
 - **If successful**: Reduces the available rotational range enough to survive the current attempt, potentially forcing the attacker to reset or transition
 - **Risk**: Turning exposes your back and may allow the attacker to transition to technical mount or take the back

@@ -39,7 +39,7 @@ description: "On top in Backside 50-50, you stop the Heel Hook by hiding your he
     {
       "@type": "HowToStep",
       "name": "Counter-rotate your entire body in the direction of the heel hook to neutralize rotational force on the knee while working to free the heel",
-      "text": "When opponent has established a locked figure-four grip and is beginning to apply finishing force with no time for grip stripping or positional advancement If successful: Rotational pressure on the knee is relieved and you buy time to strip grips or reposition while the breaking mechanism is neutralized",
+      "text": "As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once If successful: Rotational pressure on the knee is relieved and you buy time to strip grips or reposition while the breaking mechanism is neutralized",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "On top in Backside 50-50, you stop the Heel Hook by hiding your he
       "name": "They have a figure-four locked on your heel and start rotating—what is your response sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First, counter-rotate your entire body in the direction of the heel hook rotation to relieve pressure on the knee joint immediately. Second, while rotating, use your free hand to attack their grip by peeling at the wrist-to-wrist connection. Third, if grip stripping fails, continue the rotation and work to extract your heel from the elbow crook by pulling your toes toward your shin. Fourth, if extraction fails, tap rather than risk catastrophic knee injury. The tap threshold should be lower in training than in competition. Never try to tough out a locked heel hook with finishing mechanics applied."
+        "text": "Tap at once: the figure-four is locked, the heel already turns, and the knee gives before it hurts. The defenses belong before that. As the grip closes, turn your whole body in the direction they will turn the heel, never against it, peel at the wrist-to-wrist connection with your free hand, and pull your heel out of the elbow crook. Once the heel turns, none of them is worth your knee, in competition either."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "On top in Backside 50-50, you stop the Heel Hook by hiding your he
       "name": "When is it appropriate to tap to a heel hook from Backside 50-50 rather than continue defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately if you feel the rotational mechanism lock in with proper body angle and grip configuration. Heel hooks provide minimal warning pain before causing structural knee damage to the MCL, LCL, and meniscus. In training, tap when the grip is locked and body angle is configured for finishing even before full force is applied. In competition, tap when you feel the breaking pressure engage and your counter-rotation is insufficient to relieve it. There is no benefit to defending a fully locked heel hook past the point where the mechanism has engaged. Protecting your knee for long-term training is more valuable than any single round or match outcome."
+        "text": "Tap immediately if you feel the rotational mechanism lock in with proper body angle and grip configuration. Heel hooks provide minimal warning pain before causing structural knee damage to the MCL, LCL, and meniscus. In training, tap when the grip is locked and body angle is configured for finishing even before full force is applied. In competition too: once the heel turns, tap at once. There is no benefit to defending a fully locked heel hook past the point where the mechanism has engaged. Protecting your knee for long-term training is more valuable than any single round or match outcome."
       }
     },
     {
@@ -229,7 +229,7 @@ Defending the heel hook from Backside 50-50 top requires recognizing the attack 
 
 ### 4. Counter-rotate your entire body in the direction of the heel hook to neutralize rotational force on the knee while working to free the heel
 
-- **When to use**: When opponent has established a locked figure-four grip and is beginning to apply finishing force with no time for grip stripping or positional advancement
+- **When to use**: As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once
 - **Targets**: [[Positions/Ashi Garami/Backside 50-50]]
 - **If successful**: Rotational pressure on the knee is relieved and you buy time to strip grips or reposition while the breaking mechanism is neutralized
 - **Risk**: Rotation may improve opponent's body angle or create new entanglement configurations that offer different submission opportunities
@@ -246,7 +246,7 @@ Defending the heel hook from Backside 50-50 top requires recognizing the attack 
 
 - Boot the heel proactively and strip any initial grip contact before figure-four is established, then re-establish dominant knee-line and hip control to maintain top control in Backside 50-50
 - Abandon the leg entanglement entirely by walking hips up the opponent's body and transitioning to back control while their hands are committed to the heel hook instead of framing
-- Counter-rotate in the direction of the heel hook to neutralize breaking force, strip the figure-four grip during the rotation, then re-engage with dominant top pressure
+- Before the heel turns, rotate in the direction of the heel hook, strip the figure-four grip during the rotation, then re-engage with dominant top pressure
 
 
 </section>
@@ -283,7 +283,7 @@ Defend the heel hook through early recognition, proactive heel booting, and aggr
 ### 2. Panicking and pulling the caught leg straight backward when a heel hook grip is established
 
 - **Consequence**: Pulling straight back actually increases the rotational force on the knee by straightening the leg and removing slack. This is the worst possible defensive instinct because it accelerates the very mechanism you need to neutralize and can cause immediate injury.
-- **Correction**: Counter-rotate your body in the direction of the heel hook rotation. This relieves pressure on the knee by turning with the force rather than against it. Simultaneously work to strip grips or extract your heel. Never straighten or pull the leg when caught in a heel hook. The correct movement is rotational, not linear.
+- **Correction**: As the grip closes, before the heel turns, rotate your body in the direction of the heel hook, with the force rather than against it. Once the heel turns, tap. Simultaneously work to strip grips or extract your heel. Never straighten or pull the leg when caught in a heel hook. The correct movement is rotational, not linear.
 
 ### 3. Failing to capitalize on opponent's frame abandonment when they commit to the heel hook
 

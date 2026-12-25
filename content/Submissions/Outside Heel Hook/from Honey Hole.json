@@ -219,13 +219,13 @@
       {
         "step_number": 6,
         "action": "Apply Progressive Rotational Finish",
-        "description": "Drive the heel laterally away from the opponent's centerline by rotating your entire torso with elbows pinched to your chest. Simultaneously extend your hips into their trapped leg to prevent space creation. Apply rotation progressively over at least 5-7 seconds in training, monitoring for tap signals throughout.",
+        "description": "Drive the heel laterally away from the opponent's centerline by rotating your entire torso with elbows pinched to your chest. Simultaneously extend your hips into their trapped leg to prevent space creation. Turn slowly over at least 5-7 seconds in training, only until the slack is gone, watching for tap signals throughout.",
         "timing": "5-7 seconds minimum progressive pressure in training"
       },
       {
         "step_number": 7,
         "action": "Complete Submission and Release",
-        "description": "Maintain steady progressive rotational pressure while monitoring your opponent for any tap signal including verbal, physical, or distress indicators. Upon receiving a tap, immediately release all rotational pressure first, then release the figure-four grip, and finally remove hip pressure to allow your partner to straighten their leg safely.",
+        "description": "Once the slack is gone, add nothing: hold there and wait for any tap signal, verbal, physical, or a sound of distress. Upon receiving a tap, immediately release all rotational pressure first, then release the figure-four grip, and finally remove hip pressure to allow your partner to straighten their leg safely.",
         "timing": "Immediate release upon tap"
       }
     ],
@@ -407,7 +407,7 @@
       },
       {
         "question": "What safety protocols must you follow when applying the outside heel hook during training?",
-        "answer": "Apply rotation at minimum 5-7 seconds progressive pressure, never with sudden force. Monitor continuously for tap signals including verbal tap, physical tap on body or mat, foot tap, vocal distress, or panicked movement. Release immediately upon any indication of discomfort. Never apply at competition speed in training. Only train with partners who understand leg lock mechanics and have established clear communication protocols beforehand.",
+        "answer": "Apply rotation at minimum 5-7 seconds progressive pressure, never with sudden force. Monitor continuously for tap signals including verbal tap, physical tap on body or mat, foot tap, vocal distress, or panicked movement. Release immediately upon any indication of discomfort. In competition too, turn slowly until the slack is gone and hold there. Only train with partners who understand leg lock mechanics and have established clear communication protocols beforehand.",
         "safety_critical": true,
         "answer_line": "Slow pressure, watch for taps",
         "distractors": {
@@ -452,7 +452,7 @@
       },
       {
         "question": "You have the outside grip but they scoot away; how do you keep finishing position?",
-        "answer": "Follow their movement by hip-walking with them while maintaining the grip and leg triangle tension. Use your triangle to prevent them from creating sufficient distance to extract their leg. Drive your hips into their trapped leg to close any gap they create. If they continue creating space, maintain your finishing rotation at progressive pressure. Never chase by extending your arms away from your body as this weakens the grip and reduces torque.",
+        "answer": "Follow their movement by hip-walking with them while maintaining the grip and leg triangle tension. Use your triangle to prevent them from creating sufficient distance to extract their leg. Drive your hips into their trapped leg to close any gap they create. While they move, hold the heel without turning it; go on slowly when your hips are close again. Never chase by extending your arms away from your body as this weakens the grip and reduces torque.",
         "safety_critical": false,
         "answer_line": "Hip-walk with them, keep triangle",
         "distractors": {
@@ -486,7 +486,7 @@
       "Never rotate your knee inward when you suspect the outside heel hook setup, as this exposes the lateral angle the attack targets",
       "Fight grips before the heel cup is established - two-on-one grip fighting is more effective than attempting to escape after the lock",
       "Tap immediately when rotational pressure begins on the lateral side of your knee - LCL damage occurs faster than you can perceive it",
-      "Maintain free leg mobility at all costs because your free leg is your primary tool for creating space and initiating counter-rotation",
+      "Maintain free leg mobility at all costs because your free leg is your primary tool for creating space and for turning your body with the hold, never against it",
       "When in doubt, tap early - the outside heel hook attacks structures with minimal pain warning before catastrophic failure occurs"
     ],
     "recognition_cues": [

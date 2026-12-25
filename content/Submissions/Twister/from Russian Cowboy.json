@@ -1,6 +1,6 @@
 {
   "name": "Twister from Russian Cowboy",
-  "summary": "Twister from Russian Cowboy is an advanced spinal-lock finish that converts the position's single-leg ride into a figure-four entanglement, then rotates the trapped opponent's shoulders against their anchored hips to compress the thoracic spine until they tap.",
+  "summary": "Twister from Russian Cowboy is an advanced spinal-lock finish that converts the position's single-leg ride into a figure-four entanglement, then rotates the trapped opponent's shoulders against their anchored hips until the trunk resists, and holds there for the tap.",
   "description": "The Twister from Russian Cowboy builds on a single hook. Swing your free leg over for a figure four, anchor the hips and then pull the head and far shoulder.",
   "tags": [
     "bjj",
@@ -157,7 +157,7 @@
       "Create opposed rotational forces by anchoring hips with leg control while rotating the upper body with arm controls",
       "Apply finishing pressure progressively over a minimum of five to seven seconds to allow safe tap recognition",
       "Control the far shoulder and head as a single unit rather than isolating the neck to avoid creating a dangerous neck crank",
-      "Monitor opponent's spinal flexibility limits through gradual pressure escalation and constant verbal communication",
+      "Turn slowly and stop where the trunk first resists; keep talking with your partner, and never go looking for the limit of their spine",
       "Commit fully to the finish only after the figure-four leg lock is completely secured and upper body control is established"
     ],
     "setup_requirements": [
@@ -202,13 +202,13 @@
       {
         "step_number": 6,
         "action": "Refine angle and increase rotational pressure",
-        "description": "Adjust your body position to optimize the twisting angle by driving your chest slightly toward their head while maintaining the leg lock. Pull their far shoulder deeper across their body with your top arm while your bottom arm controls the head rotation. Small hip adjustments forward dramatically increase rotational pressure without requiring additional arm strength. The opponent's spine should compress between the opposing forces of their locked hips and rotating shoulders.",
+        "description": "Adjust your body position to optimize the twisting angle by driving your chest slightly toward their head while maintaining the leg lock. Pull their far shoulder deeper across their body with your top arm while your bottom arm controls the head rotation. Small hip adjustments forward dramatically increase rotational pressure without requiring additional arm strength. If the trunk already resists here, hold and wait for the tap instead of going on to the next step.",
         "timing": "2-3 seconds of angle adjustment"
       },
       {
         "step_number": 7,
         "action": "Apply finishing pressure with extreme control",
-        "description": "With all control points verified, apply the final finishing pressure in a smooth continuous motion over a minimum of five to seven seconds. Your entire body rotates against the anchored hips rather than jerking with your arms. The opponent should feel distributed pressure across their thoracic spine and shoulder girdle. At the first sign of tap, verbal distress, or body rigidity, immediately release the head and shoulder control first, then unwrap the figure-four legs. Allow the opponent to return to neutral position slowly and check their condition.",
+        "description": "With all control points verified, apply the final finishing pressure in a smooth continuous motion over a minimum of five to seven seconds. Your entire body rotates against the anchored hips rather than jerking with your arms. The opponent should feel distributed pressure across their thoracic spine and shoulder girdle. As soon as their trunk resists, hold there and wait for a verbal or physical tap. At the first sign of tap, verbal distress, or body rigidity, immediately release the head and shoulder control first, then unwrap the figure-four legs. Allow the opponent to return to neutral position slowly and check their condition.",
         "timing": "5-7 seconds minimum for finishing pressure"
       }
     ],
@@ -228,7 +228,7 @@
       {
         "counter": "Opponent straightens their body explosively to create distance and relieve the rotational pressure on their spine",
         "effectiveness": "Medium",
-        "your_response": "Tighten the figure-four by driving your top leg down and pulling your bottom leg up while collapsing your chest into their back to eliminate space. If they achieve significant extension, consider resetting the position before reattempting the finish.",
+        "your_response": "Tighten the figure-four by driving your top leg down and pulling your bottom leg up while collapsing your chest into their back to eliminate space. Do not turn the shoulders further while they push against it. If they achieve significant extension, consider resetting the position before reattempting the finish.",
         "targets_outcome": "Russian Cowboy/Top"
       },
       {
@@ -295,7 +295,7 @@
     "flashcards": [
       {
         "question": "What does the twister primarily attack, and how do the opposed forces create the submission?",
-        "answer": "The Twister primarily attacks the thoracic spine and secondarily the cervical spine through opposed rotational forces. The figure-four leg lock anchors the opponent's hips facing one direction while the arm controls rotate the shoulders and head in the opposite direction. This creates a corkscrew compression across the thoracic vertebrae, compressing the intervertebral discs and stretching the spinal ligaments. The thoracic spine has limited rotational range compared to the cervical spine, so the distributed torque across multiple vertebral segments creates submission pressure before any single structure reaches failure. The chest acts as the fulcrum point where the opposing forces converge.",
+        "answer": "The Twister primarily attacks the thoracic spine and secondarily the cervical spine through opposed rotational forces. The figure-four leg lock anchors the opponent's hips facing one direction while the arm controls rotate the shoulders and head in the opposite direction. This creates a corkscrew compression across the thoracic vertebrae, compressing the intervertebral discs and stretching the spinal ligaments. The thoracic spine has limited rotational range compared to the cervical spine, so it reaches its end early: stop at the first resistance of the trunk, because past it discs and ligaments are injured. The chest acts as the fulcrum point where the opposing forces converge.",
         "safety_critical": false,
         "answer_line": "Corkscrew rotation on thoracic spine",
         "distractors": {
@@ -385,7 +385,7 @@
       },
       {
         "question": "How do you tell a proper twister from an accidental neck crank during the finish?",
-        "answer": "A proper Twister creates rotational compression distributed across the thoracic spine by opposing locked hips against rotating shoulders. The far shoulder must be pulled dramatically across the opponent's body while the head control arm steers the rotation. Your partner should feel pressure in their ribs and thoracic spine. A neck crank isolates pressure on the cervical vertebrae by cranking the head without adequate hip control or by focusing force on the neck alone. If the opponent reports only neck pain without torso compression, you are cranking rather than twisting. Verify by ensuring your leg figure-four is the anchor and the shoulder is the primary force vector.",
+        "answer": "A proper Twister creates rotational compression distributed across the thoracic spine by opposing locked hips against rotating shoulders. The far shoulder must be pulled dramatically across the opponent's body while the head control arm steers the rotation. Your partner should feel pressure in their ribs and thoracic spine. A neck crank isolates pressure on the cervical vertebrae by cranking the head without adequate hip control or by focusing force on the neck alone. If the opponent feels it in the neck, you are cranking rather than twisting: let go at once. Verify by ensuring your leg figure-four is the anchor and the shoulder is the primary force vector.",
         "safety_critical": true,
         "answer_line": "Feel ribs and thoracic pressure",
         "distractors": {
@@ -430,12 +430,12 @@
       },
       {
         "question": "In the twister finish, which way does each arm pull, and how does that oppose the hip anchor?",
-        "answer": "Your bottom arm under the head pulls the opponent's head toward their far hip in a curling motion, while your top arm pulls their far shoulder across their body toward your chest. These combined forces create a clockwise or counterclockwise rotation of the upper body depending on which side you are attacking from. This rotational force opposes the figure-four leg lock which anchors the opponent's hips facing the opposite direction. The resulting corkscrew effect compresses the thoracic vertebrae between these two opposing rotational forces. Your chest acts as the fulcrum point where the forces converge.",
+        "answer": "Your top arm pulls their far shoulder across their body toward your chest and does the work. Your bottom arm under the head only brings the head along with the shoulder; it never pulls the head alone. These combined forces create a clockwise or counterclockwise rotation of the upper body depending on which side you are attacking from. This rotational force opposes the figure-four leg lock which anchors the opponent's hips facing the opposite direction. The resulting corkscrew effect compresses the thoracic vertebrae between these two opposing rotational forces. Your chest acts as the fulcrum point where the forces converge.",
         "safety_critical": false,
-        "answer_line": "Pull head and shoulder opposite ways",
+        "answer_line": "Both turn the trunk, hips stay fixed",
         "distractors": {
           "plausible": [
-            "Pull head and shoulder same way",
+            "Pull the head, leave the shoulder",
             "Push shoulders down, ignore head"
           ],
           "trap": [
@@ -524,7 +524,7 @@
       },
       {
         "action": "Tuck both arms tight to your body and deny the attacker's top arm access to your far wrist or shoulder, preventing the cross-body pull needed for spinal rotation",
-        "when_to_use": "When the figure-four is locked and the attacker releases the seatbelt to establish head and shoulder control for the finish",
+        "when_to_use": "When the figure-four is locked and the attacker releases the seatbelt to establish head and shoulder control for the finish. Once they have your head or your far arm and your trunk begins to turn, tap",
         "targets_outcome": "Russian Cowboy/Top",
         "if_successful": "The attacker cannot create the opposed rotational force needed for the Twister without controlling your far shoulder, stalling the submission and forcing them to hand fight or transition to alternative attacks",
         "risk": "Arm tucking alone does not address the hip anchor and the attacker can maintain the figure-four indefinitely while working to pry your arms open"
@@ -532,7 +532,7 @@
     ],
     "escape_paths": [
       "Turn into the attacker before the figure-four completes to recover half guard or closed guard",
-      "Break the figure-four leg lock through explosive body extension and leg extraction to recover half guard or turtle"
+      "Before head and shoulder are held, break the figure-four leg lock by extending the body and pulling the leg out to recover half guard or turtle"
     ],
     "favorable_outcomes": [
       {
@@ -584,7 +584,7 @@
       },
       {
         "question": "They locked the figure-four but have no head control — what is your best defensive sequence?",
-        "answer": "With the figure-four locked but head control absent, immediately tuck both arms tight to your body to deny access to your far wrist and shoulder. Simultaneously, work to break the figure-four by straightening your body explosively and pushing the hooking leg away with both hands. If the figure-four loosens, immediately extract your trapped leg and turn to face the attacker to recover half guard. If the figure-four holds despite your efforts, maintain arm tuck discipline and force the attacker to hand fight, buying time while you continue working leg extraction. The worst option is reaching away from your body, which exposes your far arm to the cross-body pull.",
+        "answer": "With the figure-four locked but head control absent, immediately tuck both arms tight to your body to deny access to your far wrist and shoulder. Simultaneously, work to break the figure-four by straightening your body and pushing the hooking leg away with both hands. If the figure-four loosens, immediately extract your trapped leg and turn to face the attacker to recover half guard. If the figure-four holds despite your efforts, keep your arms tucked and go on freeing the leg only while your trunk still turns freely. As soon as they have your head or your far arm as well, tap. The worst option is reaching away from your body, which exposes your far arm to the cross-body pull.",
         "safety_critical": false,
         "answer_line": "Tuck arms, straighten to break lock",
         "distractors": {

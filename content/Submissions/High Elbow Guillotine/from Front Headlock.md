@@ -267,7 +267,7 @@ The submission's effectiveness at high levels stems from its two-phase attack st
 ### Escape Paths
 
 
-- Posture up forcefully and extract your head while opponent's grip fatigues from holding the elevated position
+- Posture up forcefully and extract your head before the elbow is fully raised and the grip is set
 
 - Drive Von Flue shoulder pressure to force the grip release and achieve top position
 

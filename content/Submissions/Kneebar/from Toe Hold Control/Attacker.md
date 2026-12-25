@@ -57,7 +57,7 @@ description: "The Kneebar from Toe Hold Control opens when they straighten or tu
     {
       "@type": "HowToStep",
       "name": "Bridge progressively to finish",
-      "text": "Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds in training, and when the leg is straight, hold there and wait for the tap.",
+      "text": "Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds in training, and when the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "The Kneebar from Toe Hold Control opens when they straighten or tu
       "name": "What anatomical structures does the kneebar from toe hold control primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The kneebar attacks the posterior cruciate ligament, medial collateral ligament, and joint capsule of the knee through hyperextension pressure. The hips drive into the front of the leg, just above the kneecap, while the hands pull the shin in the opposite direction, creating a fulcrum that forces the knee beyond its natural extension range. Secondary stress is placed on the menisci and surrounding connective tissue."
+        "text": "The kneebar attacks the posterior cruciate ligament, medial collateral ligament, and joint capsule of the knee through hyperextension pressure. The hips drive into the front of the leg, just above the kneecap, while the hands pull the shin in the opposite direction, creating a fulcrum that straightens the knee; past straight it is hyperextended. Secondary stress is placed on the menisci and surrounding connective tissue."
       }
     },
     {
@@ -296,7 +296,7 @@ Executing the kneebar from toe hold control requires reading your opponent's def
 4. **Drive hips in just above the kneecap**: Thrust your hips forward until your hip bones press firmly just above the opponent's kneecap with zero gap. The closer your hips sit to the joint line, the greater your mechanical advantage for hyperextension. Angle your body so the pressure drives straight through the knee's axis of resistance rather than sliding off laterally. (Timing: Immediate after grip redirect, 1 second)
 5. **Secure finishing grip on the lower leg**: Clasp both hands over the opponent's shin with a gable grip or figure-four configuration, pulling their foot and lower leg tight against your chest. Alternatively, hook their foot deep into your armpit. The grip must create a closed system where the shin acts as the long lever arm against the fixed fulcrum of your hips on the knee. (Timing: 1-2 seconds to establish secure grip)
 6. **Consolidate control before finishing**: Verify all control points are locked: knees pinching the thigh, hips flush just above the kneecap, hands secured on the shin, and opponent's free leg neutralized. Tighten any gaps by pulling your elbows in and squeezing your knees together. This consolidation phase ensures the finish is inescapable before applying pressure. (Timing: 1-2 seconds for final adjustments)
-7. **Bridge progressively to finish**: Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds in training, and when the leg is straight, hold there and wait for the tap. (Timing: 3-5 seconds progressive pressure in training)
+7. **Bridge progressively to finish**: Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds in training, and when the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap. (Timing: 3-5 seconds progressive pressure in training)
 
 
 </section>

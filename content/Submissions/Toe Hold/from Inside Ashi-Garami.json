@@ -208,14 +208,14 @@
       {
         "step_number": 6,
         "action": "Apply Gradual Rotational Pressure",
-        "description": "Pull the opponent's toes toward your chest while simultaneously driving your elbow down against the outside of their ankle. The rotation should be medial, turning the foot inward toward their other leg. Extend your hips slightly to amplify the rotational force through your entire body rather than relying on arm strength. Apply pressure slowly and progressively, pausing at any sign of resistance or distress.",
+        "description": "Pull the opponent's toes toward your chest while simultaneously driving your elbow down against the outside of their ankle. The rotation should be medial, turning the foot inward toward their other leg. Extend your hips slightly to amplify the rotational force through your entire body rather than relying on arm strength. Apply pressure slowly and stop at the first resistance. A sound of distress is a tap: let go at once.",
         "timing": "3-5 seconds of gradual increasing pressure - never rush this phase"
       },
       {
         "step_number": 7,
         "action": "Finish with Hip Extension and Controlled Torque",
-        "description": "For the final finishing pressure, extend your hips away from the opponent while maintaining the rotational grip. This amplifies the torque on the ankle through whole-body mechanics. Keep your legs clamped to prevent any last-moment escape. The opponent should tap from the combined rotational and extension pressure. Release immediately upon any tap signal, reversing the rotation slowly before releasing the grip entirely.",
-        "timing": "2-3 seconds for final pressure application - stop instantly on tap"
+        "description": "Only if there is still slack in the ankle, extend your hips slowly away from the opponent while keeping the grip. This amplifies the torque through whole-body mechanics, so a small movement is enough. Keep your legs clamped to prevent any last-moment escape. As soon as the ankle resists, add nothing, hold there and wait for the tap. Release immediately upon any tap signal, reversing the rotation slowly before releasing the grip entirely.",
+        "timing": "2-3 seconds to the first resistance, then hold - let go instantly on tap"
       }
     ],
     "common_counters": [
@@ -376,7 +376,7 @@
       },
       {
         "question": "They start rolling away from your toe hold rotation—what adjustment stops the escape?",
-        "answer": "Follow their roll by scooting your hips in the direction they are rolling while tightening your ashi-garami leg clamp. Keep your chest connected to their leg and maintain the figure-four grip orientation relative to their foot, not relative to your body position. If they roll toward you, the rotation naturally increases so you must be ready to reduce pressure to avoid injury. If they roll away, follow them and re-angle your body to maintain the medial rotational vector on their ankle.",
+        "answer": "Follow their roll by scooting your hips in the direction they are rolling while tightening your ashi-garami leg clamp. Keep your chest connected to their leg and maintain the figure-four grip orientation relative to their foot, not relative to your body position. If they roll toward you, the rotation increases by itself, so take pressure off at once to avoid injury. If they roll away, follow them without turning the foot any further.",
         "safety_critical": false,
         "answer_line": "Follow roll, keep hips connected",
         "distractors": {
@@ -421,7 +421,7 @@
       },
       {
         "question": "In a competition setting, how do you maximize the toe hold finish rate from Inside Ashi-Garami?",
-        "answer": "In competition, chain the toe hold with the straight ankle lock to create a two-attack sequence that forces defensive dilemmas. Threaten the ankle lock to force the opponent to rotate their knee inward, then immediately switch to the toe hold when their foot becomes exposed. Apply the figure-four grip decisively and set the rotational vector quickly before they can grip-fight. If they defend the toe hold by curling toes, switch back to the ankle lock or advance to the heel hook if legal under the ruleset. The constant threat rotation prevents them from settling on any single defense.",
+        "answer": "In competition, chain the toe hold with the straight ankle lock to create a two-attack sequence that forces defensive dilemmas. Threaten the ankle lock to force the opponent to rotate their knee inward, then immediately switch to the toe hold when their foot becomes exposed. Close the figure-four grip quickly, before they can grip-fight, and turn the foot as slowly as in training. If they defend the toe hold by curling toes, switch back to the ankle lock or advance to the heel hook if legal under the ruleset. The constant threat rotation prevents them from settling on any single defense.",
         "safety_critical": false,
         "answer_line": "Chain ankle lock into toe hold",
         "distractors": {
@@ -482,7 +482,7 @@
       },
       {
         "question": "They roll toward the direction of your toe hold twist—what grip adjustment keeps the finish?",
-        "answer": "When opponent rolls toward the toe hold direction, follow their roll by maintaining your hip connection and keeping the figure-four grip locked tight to your chest. As they roll, keep pulling the heel toward your centerline while continuing the inward (medial) rotation toward their centerline. Often their rolling momentum actually accelerates the rotational pressure on their ankle and MCL. The key is not to fight the roll but to flow with it while maintaining your gripping structure - let physics work for you as their body rotation adds to your rotational pressure.",
+        "answer": "When opponent rolls toward the toe hold direction, follow their roll by maintaining your hip connection and keeping the figure-four grip locked tight to your chest. As they roll, do not turn the foot any further, because their own turn already loads the ankle and the MCL. The key is not to fight the roll but to flow with it while maintaining your gripping structure, and to go on slowly once you have both settled.",
         "safety_critical": false,
         "answer_line": "Follow roll, keep grip tight",
         "distractors": {
@@ -572,7 +572,7 @@
       },
       {
         "question": "In competition, what adjustment speeds up the toe hold finish without losing control?",
-        "answer": "In competition, accelerate the finish by establishing all control points simultaneously rather than sequentially. Enter with hip connection already tight, begin grip fighting while your legs are still securing position, and start the heel pull immediately upon establishing the figure-four. The rotation can be faster (2-3 seconds rather than 5-7) but must still be smooth - never jerky. The key acceleration comes from eliminating dead time between steps, not from applying pressure faster. Maintain constant forward hip drive throughout to prevent any space from developing. Your posture should remain high so you can drive body weight through the submission if needed.",
+        "answer": "In competition, accelerate the finish by establishing all control points simultaneously rather than sequentially. Enter with hip connection already tight, begin grip fighting while your legs are still securing position, and start the heel pull immediately upon establishing the figure-four. The rotation itself stays as slow as in training, smooth and never jerky. The key acceleration comes from eliminating dead time between steps, not from applying pressure faster. Maintain constant forward hip drive throughout to prevent any space from developing. In competition too, stop at the first resistance, hold and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Establish all controls at once",
         "distractors": {
@@ -587,7 +587,7 @@
       },
       {
         "question": "They grip their own foot with both hands—how do you break that while keeping the toe hold?",
-        "answer": "Do not release your figure-four to fight both their grips directly - this abandons your submission position. Instead, use circular stripping motions with your secondary hand to peel one grip at a time while maintaining the primary hand on their foot. Alternatively, threaten a heel hook by shifting your grip toward their heel - this forces them to release their foot grip to defend the more dangerous attack, at which point you immediately return to the toe hold. A third option is to continue applying slow rotational pressure through their grip - many defensive grips cannot sustain the torsional force and will break under sustained pressure without you needing to hand fight at all.",
+        "answer": "Do not release your figure-four to fight both their grips directly - this abandons your submission position. Instead, use circular stripping motions with your secondary hand to peel one grip at a time while maintaining the primary hand on their foot. Alternatively, threaten a heel hook by shifting your grip toward their heel - this forces them to release their foot grip to defend the more dangerous attack, at which point you immediately return to the toe hold. Do not turn the foot against their grip: when the hands give way, the ankle shoots into the lock.",
         "safety_critical": false,
         "answer_line": "Strip grip or threaten heel hook",
         "distractors": {
@@ -602,7 +602,7 @@
       },
       {
         "question": "Which signs tell you the toe hold is near the breaking point and they should tap?",
-        "answer": "Several indicators suggest imminent submission: (1) the opponent's foot begins rotating past its natural range of motion and you feel ligament resistance as a 'firm endpoint', (2) their knee begins elevating or twisting as the body tries to relieve MCL pressure, (3) you feel a sudden change in resistance as structures reach their elastic limit, (4) opponent's breathing changes dramatically or they begin vocalizing distress, (5) their body stiffens globally as they brace against the pain. In training, you must recognize these signs and hold pressure steady to allow the tap - never push through these indicators. In competition, controlled pressure through these signs typically produces immediate tap.",
+        "answer": "Several indicators suggest imminent submission: (1) the opponent's foot begins rotating past its natural range of motion and you feel ligament resistance as a 'firm endpoint', (2) their knee begins elevating or twisting as the body tries to relieve MCL pressure, (3) you feel a sudden change in resistance as structures reach their elastic limit, (4) opponent's breathing changes dramatically or they begin vocalizing distress, (5) their body stiffens globally as they brace against the pain. Do not wait for these signs: stop at the first resistance, hold and wait for the tap, in competition too. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Firm endpoint, knee twists, tension",
         "distractors": {
@@ -685,7 +685,7 @@
       },
       {
         "action": "Roll with the rotation and kick free leg through to escape entanglement",
-        "when_to_use": "When the figure-four is fully locked and rotational pressure has begun - rather than fighting the rotation, use it to create scramble opportunities",
+        "when_to_use": "As soon as the figure-four closes, before the foot turns: one try, in the direction they will turn it, never against it. Once it turns, tap at once",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You escape the leg entanglement entirely by using the rotational momentum to extract your leg and recover to guard position",
         "risk": "Mistiming the roll can amplify the rotational force on your ankle if you roll against the direction of the toe hold pressure"
@@ -700,13 +700,13 @@
     ],
     "escape_paths": [
       "Strip the figure-four grip with both hands before rotation begins, then immediately address the ashi-garami leg entanglement by kicking through or rotating hips to extract the trapped leg",
-      "Roll in the direction of the toe hold rotation to relieve pressure, then use the momentum to kick the free leg through and extract the trapped leg from the entanglement to recover guard",
+      "Before the foot turns, roll in the direction of the toe hold rotation to relieve pressure, then use the momentum to kick the free leg through and extract the trapped leg from the entanglement to recover guard",
       "Push the attacker's body away using the free leg against their hip while simultaneously curling toes and retracting the foot, creating enough distance to pull the leg free from the ashi-garami"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Successfully strip the toe hold grip or roll with the rotation to escape the ashi-garami leg entanglement entirely, then immediately recover to closed guard by pulling the attacker into your guard before they can re-establish the leg attack position"
+        "how": "Successfully strip the toe hold grip or, before the foot turns, roll with the rotation to escape the ashi-garami leg entanglement entirely, then immediately recover to closed guard by pulling the attacker into your guard before they can re-establish the leg attack position"
       },
       {
         "outcome": "Inside Ashi-Garami/Top",
@@ -727,7 +727,7 @@
       {
         "error": "Rolling against the direction of the toe hold rotation",
         "consequence": "Rolling against the rotation amplifies the torque on your ankle rather than relieving it, dramatically increasing the risk of ligament damage",
-        "correction": "If you choose to roll as an escape, always roll in the same direction as the rotational pressure to relieve tension on the ankle. Feel which way your foot is being twisted and roll that direction."
+        "correction": "If you choose to roll as an escape, roll before the foot turns, and always in the direction they will turn it. Once it turns, tap."
       },
       {
         "error": "Focusing only on the toe hold grip while ignoring the ashi-garami leg entanglement",
@@ -770,7 +770,7 @@
       },
       {
         "question": "Toe Hold from Inside Ashi-Garami: what defensive options do you have?",
-        "answer": "The primary defense is immediate toe curling and foot flexion to prevent the figure-four grip from being established. If the grip is partially completed, use both hands to strip the figure-four before the attacker squeezes their elbows together. If the grip is locked, roll in the direction of the rotation to relieve pressure while kicking the free leg through to escape the entanglement. Pushing the attacker's hips away with the free leg can also create space for leg extraction. The best defense addresses the ashi-garami position itself rather than just the submission grip.",
+        "answer": "The primary defense is immediate toe curling and foot flexion to prevent the figure-four grip from being established. If the grip is partially completed, use both hands to strip the figure-four before the attacker squeezes their elbows together. If the grip is locked but the foot does not turn yet, you have one try: roll in the direction of the rotation while kicking the free leg through. Once the foot turns, tap. Pushing the attacker's hips away with the free leg can also create space for leg extraction. The best defense addresses the ashi-garami position itself rather than just the submission grip.",
         "safety_critical": false,
         "answer_line": "Curl toes, strip grip, roll with it",
         "distractors": {
@@ -786,7 +786,7 @@
       },
       {
         "question": "Toe Hold escape: which way do you roll relative to the rotation?",
-        "answer": "The toe hold applies medial rotation to the foot, twisting it inward toward your other leg. Rolling in the same direction as the rotation (the direction your foot is being twisted) relieves the rotational pressure on your ankle ligaments. Rolling in the opposite direction amplifies the torque and can cause immediate ligament damage. Before attempting a rolling escape, you must identify the direction of the rotational force and ensure you roll with it, not against it.",
+        "answer": "The toe hold applies medial rotation to the foot, twisting it inward toward your other leg. Rolling in the same direction as the rotation (the direction your foot is being twisted) relieves the rotational pressure on your ankle ligaments. Rolling in the opposite direction amplifies the torque and can cause immediate ligament damage. Before attempting a rolling escape, you must identify the direction of the rotational force and ensure you roll with it, not against it. You have one try, before the foot turns; once it turns, tap.",
         "safety_critical": true,
         "answer_line": "Roll with the rotation, not against",
         "distractors": {
@@ -818,7 +818,7 @@
       },
       {
         "question": "Toe Hold, defending: when do you tap?",
-        "answer": "The toe hold's rotational mechanism attacks the MCL and ankle ligaments through torsion rather than linear hyperextension. Rotational ligament damage can occur with minimal pain warning because the spiraling force loads multiple structures simultaneously, and ligaments under rotational stress can fail catastrophically without the gradual pain progression seen in straight joint locks. This means defenders must tap at the first sign of significant rotational pressure rather than waiting for sharp pain, because by the time sharp pain arrives, structural damage may already be occurring. Training partners should establish a conservative tapping threshold well below their actual structural limits.",
+        "answer": "The toe hold's rotational mechanism attacks the MCL and ankle ligaments through torsion rather than linear hyperextension. Rotational ligament damage can occur with minimal pain warning because the spiraling force loads multiple structures simultaneously, and ligaments under rotational stress can fail catastrophically without the gradual pain progression seen in straight joint locks. This means defenders must tap at the first sign of any rotational pressure rather than waiting for sharp pain, because by the time sharp pain arrives, structural damage may already be occurring. Training partners should establish a conservative tapping threshold well below their actual structural limits.",
         "safety_critical": true,
         "answer_line": "Tap before sharp pain arrives",
         "distractors": {
@@ -850,7 +850,7 @@
       },
       {
         "question": "Toe Hold, figure-four locked, heel pulled: is a fast roll safe?",
-        "answer": "No, explosive movement is extremely dangerous once the figure-four is locked and heel pull has begun. An explosive roll under these conditions can actually accelerate the rotational force on your ankle and MCL because your body rotation adds to the attacker's rotational vector. Instead, move slowly and deliberately: first attempt to strip the figure-four grip using your hands, then create distance with your free leg posting on their hip. If the attacker has begun medial (inward) rotation of your toe toward your centerline in addition to the heel pull, the safest option is to tap immediately rather than attempting any dynamic escape. The narrow margin between discomfort and structural damage makes controlled, methodical defense essential.",
+        "answer": "No, explosive movement is extremely dangerous once the figure-four is locked and heel pull has begun. An explosive roll under these conditions can actually accelerate the rotational force on your ankle and MCL because your body rotation adds to the attacker's rotational vector. While the foot does not turn yet, you have one try: strip the figure-four grip with your hands, without a jerk. Once the attacker begins to turn the foot, tap immediately. The narrow margin between discomfort and structural damage makes controlled, methodical defense essential.",
         "safety_critical": true,
         "answer_line": "No—strip the grip or tap",
         "distractors": {

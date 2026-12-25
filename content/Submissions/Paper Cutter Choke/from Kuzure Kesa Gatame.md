@@ -260,7 +260,7 @@ Strategically, this choke pairs exceptionally well with the americana and armbar
   - Correction: Maintain hip pressure throughout the entire sequence. Use one hand at a time for lapel work while your body position and trapped arm control maintain the pin.
 
 - **Trying to finish the choke by squeezing the forearm into the neck with arm strength**
-  - Consequence: Rapid forearm fatigue and inability to sustain the choke for the 8-10 seconds needed, allowing the opponent to outlast the squeeze and escape
+  - Consequence: Rapid forearm fatigue before the choke is closed, allowing the opponent to outlast the squeeze and escape
   - Correction: Finish with shoulder drive and body rotation, using structural weight rather than muscular effort. Your torso rotation and forward pressure create the compression.
 
 

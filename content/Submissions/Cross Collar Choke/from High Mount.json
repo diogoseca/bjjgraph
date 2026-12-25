@@ -202,7 +202,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure",
-        "description": "Pull both elbows down and outward toward your hips while expanding your chest forward and upward. This creates a spreading force that tightens the collar across both carotid arteries simultaneously. Maintain steady, progressive pressure rather than jerking. The choke compresses blood flow bilaterally—monitor your opponent's responses and be prepared for a tap or unconsciousness within 5-8 seconds of proper application.",
+        "description": "Pull both elbows down and outward toward your hips while expanding your chest forward and upward. This creates a spreading force that tightens the collar across both carotid arteries simultaneously. Maintain steady, progressive pressure rather than jerking. The choke compresses blood flow bilaterally—hold it there and wait for the tap, which comes within 5-8 seconds of proper application. If they go limp or quiet before it, let go at once.",
         "timing": "3-8 seconds to finish"
       },
       {
@@ -315,7 +315,7 @@
       },
       {
         "question": "How do you recognize when the cross collar choke turns into real carotid compression?",
-        "answer": "The breaking point occurs when both wrist blades are properly aligned against the carotid arteries and the elbows begin pulling down toward the hips. You feel a distinct tightening as the collar material cinches around the neck. The opponent's resistance typically changes—they may begin tapping immediately, their face may flush or become pale, and their defensive movements become less coordinated. The transition from pressure to effective choke happens quickly once both grips are deep and the finishing angle is correct.",
+        "answer": "The breaking point occurs when both wrist blades are properly aligned against the carotid arteries and the elbows begin pulling down toward the hips. You feel a distinct tightening as the collar material cinches around the neck. They may begin tapping immediately, and their face may flush. If they become pale or their movements lose coordination, let go at once: they are passing out. The transition from pressure to effective choke happens quickly once both grips are deep and the finishing angle is correct.",
         "safety_critical": true,
         "answer_line": "Wrist blades set, elbows pull down",
         "distractors": {
@@ -539,7 +539,7 @@
       {
         "error": "Panicking and bridging wildly when both grips are already deep",
         "consequence": "Explosive movement with established grips often tightens the choke by pulling your neck into the grips. Energy is wasted on ineffective escape",
-        "correction": "If both grips are deep, focus on inserting hands as a barrier between their forearms and your neck first. Only bridge after disrupting the choking angle"
+        "correction": "If both grips are deep, focus on inserting hands as a barrier between their forearms and your neck first. Only bridge after disrupting the choking angle. If your hands do not open it at once, tap"
       },
       {
         "error": "Turning the head away from the choke to expose the side of the neck",

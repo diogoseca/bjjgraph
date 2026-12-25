@@ -45,7 +45,7 @@ description: "Execute the Kimura from Butterfly Guard with precise grip mechanic
     {
       "@type": "HowToStep",
       "name": "Break defensive grip",
-      "text": "If the opponent grabs their own shorts, belt, or opposite hand to defend, use a combination of wrist peeling, hip bumps with the hooks, and angle changes to separate their hands. Pull their elbow tight to your body and use short, sharp hip movements to break the connection.",
+      "text": "If the opponent grabs their own shorts, belt, or opposite hand to defend, use a combination of wrist peeling, hip bumps with the hooks, and angle changes to separate their hands. Pull their elbow tight to your body and use short hip movements to open the connection. Stop the moment the hands come apart, so that the arm does not shoot into the lock.",
       "position": 5
     },
     {
@@ -87,7 +87,7 @@ description: "Execute the Kimura from Butterfly Guard with precise grip mechanic
       "name": "What indicates you have reached the breaking point of the shoulder during a Kimura?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The breaking point is approached when the opponent's wrist has been rotated behind their back past the plane of their spine, and you feel the shoulder joint reach its end range of internal rotation. Indicators include the opponent's body stiffening, involuntary sounds of discomfort, visible tension in the shoulder musculature, and the arm reaching a hard stop where further rotation meets bone-on-bone resistance. In training, you must stop well before this point and apply pressure progressively."
+        "text": "The breaking point is approached when the opponent's wrist has been rotated behind their back past the plane of their spine, and you feel the shoulder joint reach its end range of internal rotation. Indicators include the opponent's body stiffening, involuntary sounds of discomfort, visible tension in the shoulder musculature, and the arm reaching a hard stop where further rotation meets bone-on-bone resistance. Stop well before this point, at the first firm resistance, hold and wait for the tap. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -103,7 +103,7 @@ description: "Execute the Kimura from Butterfly Guard with precise grip mechanic
       "name": "Your opponent grabs their own shorts to defend the Kimura rotation - what adjustments do you make?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use your butterfly hooks to bump their hips upward, which disrupts their grip connection by changing the angle of their arm relative to their body. Simultaneously, wedge your fingers under their defensive grip and peel it off while maintaining the figure-four. If the grip is very strong, transition to an angle change by scooting your hips, which changes the direction of rotational pressure and makes the grip defense less effective."
+        "text": "Use your butterfly hooks to bump their hips upward, which disrupts their grip connection by changing the angle of their arm relative to their body. Simultaneously, wedge your fingers under their defensive grip and peel it off while maintaining the figure-four. Stop the moment the hand comes off, so that the arm does not shoot into the lock. If the grip is very strong, transition to an angle change by scooting your hips, which changes the direction of rotational pressure and makes the grip defense less effective."
       }
     },
     {
@@ -316,7 +316,7 @@ Attacking the Kimura from Butterfly Guard requires coordinating upper body grip 
 2. **Secure wrist control**: Capture the exposed wrist with your same-side hand using a C-grip around the wrist, thumb on top. Immediately pull the wrist toward your hip to begin isolating the arm from the opponent's body and prevent retraction. (Timing: 1-2 seconds)
 3. **Establish the figure-four grip**: Thread your opposite arm over the opponent's trapped arm and grip your own wrist to complete the figure-four lock. Your forearm should press against the back of their forearm just above the wrist, creating the lever for rotation. (Timing: 1-2 seconds)
 4. **Adjust angle and hooks**: Angle your body so your chest faces the opponent's trapped shoulder. Maintain the near-side hook to prevent them from pulling away, and use the far-side hook to elevate slightly, compromising their base and creating rotational clearance. (Timing: 1-3 seconds)
-5. **Break defensive grip**: If the opponent grabs their own shorts, belt, or opposite hand to defend, use a combination of wrist peeling, hip bumps with the hooks, and angle changes to separate their hands. Pull their elbow tight to your body and use short, sharp hip movements to break the connection. (Timing: 2-5 seconds)
+5. **Break defensive grip**: If the opponent grabs their own shorts, belt, or opposite hand to defend, use a combination of wrist peeling, hip bumps with the hooks, and angle changes to separate their hands. Pull their elbow tight to your body and use short hip movements to open the connection. Stop the moment the hands come apart, so that the arm does not shoot into the lock. (Timing: 2-5 seconds)
 6. **Finish with controlled rotation**: Drive the opponent's wrist behind their back using hip rotation and core engagement while keeping the elbow pinned to your torso. Apply slow, steady rotational pressure on the shoulder joint, painting the wrist toward the ceiling. At firm resistance, hold there and wait for the tap. Maintain hook pressure throughout to prevent escape. (Timing: 2-4 seconds)
 
 
@@ -342,8 +342,8 @@ Attacking the Kimura from Butterfly Guard requires coordinating upper body grip 
 <p class="section-subtitle">How might your opponent defend against Kimura from Butterfly Guard?</p>
 
 - **Opponent straightens arm to prevent figure-four grip establishment** (Effectiveness: High) - Your Response: Transition to a straight armbar or switch to wrist control and pull the arm across your body to bend the elbow before re-establishing the figure-four → Leads to [[Positions/Butterfly Guard]]
-- **Opponent grabs own shorts or belt to block rotation** (Effectiveness: Medium) - Your Response: Use hook elevation to bump their hips and break the grip connection, or peel the defensive hand by wedging your fingers under their grip while maintaining the figure-four → Leads to [[Positions/Butterfly Guard]]
-- **Opponent drives forward aggressively to stack and smash through the guard** (Effectiveness: Medium) - Your Response: Use the forward momentum to roll to the Kimura Trap position, maintaining the grip while transitioning to a top finishing position as they overcommit their weight → Leads to [[Positions/Butterfly Guard]]
+- **Opponent grabs own shorts or belt to block rotation** (Effectiveness: Medium) - Your Response: Use hook elevation to bump their hips and break the grip connection, or peel the defensive hand by wedging your fingers under their grip while keeping the figure-four still; stop the moment the hand comes off → Leads to [[Positions/Butterfly Guard]]
+- **Opponent drives forward aggressively to stack and smash through the guard** (Effectiveness: Medium) - Your Response: Use the forward momentum to roll to the Kimura Trap position, holding the grip still while you roll, because the roll itself loads the shoulder; go on slowly once you are on top → Leads to [[Positions/Butterfly Guard]]
 - **Opponent circles toward the Kimura side to relieve rotational pressure** (Effectiveness: Low) - Your Response: Follow their rotation by scooting your hips and adjusting your angle to maintain perpendicular alignment to the trapped shoulder, or use the movement to transition to a sweep → Leads to [[Positions/Closed Guard]]
 
 

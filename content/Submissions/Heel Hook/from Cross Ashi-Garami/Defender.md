@@ -39,7 +39,7 @@ description: "Defend the heel hook from Cross Ashi-Garami with recognition cues,
     {
       "@type": "HowToStep",
       "name": "Spinning escape - rotate your entire body in the direction of the heel hook to relieve rotational pressure and extract your leg",
-      "text": "When the attacker's cross configuration loosens or you feel their outside leg slide during a grip adjustment If successful: Extracts your leg from the entanglement and allows recovery to guard position",
+      "text": "When the attacker's cross configuration loosens or you feel their outside leg slide during a grip adjustment, and only before your heel turns. Once it turns, do not spin: tap at once If successful: Extracts your leg from the entanglement and allows recovery to guard position",
       "position": 4
     }
   ],
@@ -269,7 +269,7 @@ Defending the heel hook from Cross Ashi-Garami demands immediate recognition of 
 
 ### 4. Spinning escape - rotate your entire body in the direction of the heel hook to relieve rotational pressure and extract your leg
 
-- **When to use**: When the attacker's cross configuration loosens or you feel their outside leg slide during a grip adjustment
+- **When to use**: When the attacker's cross configuration loosens or you feel their outside leg slide during a grip adjustment, and only before your heel turns. Once it turns, do not spin: tap at once
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Extracts your leg from the entanglement and allows recovery to guard position
 - **Risk**: If timed poorly with the attacker's cross still tight, your spin feeds rotational force directly into the heel hook
@@ -286,7 +286,7 @@ Defending the heel hook from Cross Ashi-Garami demands immediate recognition of 
 
 - Leg extraction through systematic clearing of the cross when attacker loosens control during grip changes or positional adjustments
 - Counter-entanglement entry to Inside Ashi-Garami or 50-50 Guard by threading your free leg when the attacker's inside leg becomes exposed
-- Spinning escape when the cross configuration is compromised, rotating in the direction of the heel hook to relieve torque and recover guard
+- Spinning escape when the cross configuration is compromised and your heel does not turn yet, rotating in the direction of the heel hook to relieve torque and recover guard
 
 
 </section>

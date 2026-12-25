@@ -248,7 +248,7 @@ Strategically, the Kimura from Kimura Trap creates compounding dilemmas: defendi
 
 - Straighten the trapped arm to break the figure-four grip configuration, then immediately pull the arm to your chest and recover half guard by inserting a knee shield between your body and the attacker
 
-- Bridge and roll toward the Kimura side while the attacker is focused on the finishing angle, using the momentum to create a scramble and recover to a neutral or guard position
+- Before the arm turns, bridge and roll toward the Kimura side while the attacker is focused on the finishing angle, using the momentum to create a scramble and recover to a neutral or guard position
 
 - Use your free arm to push the attacker's hip away while shrimping in the opposite direction, creating enough space to extract your trapped arm or insert your legs for guard recovery
 
@@ -264,7 +264,7 @@ Strategically, the Kimura from Kimura Trap creates compounding dilemmas: defendi
 **Come-Up Finish From Bottom**: The standard bottom finish. Hip-escape onto the near side, post on the near elbow and come up until your chest faces the trapped arm, then drive the wrist behind their back as your torso turns. The half guard or lockdown holds their base so they cannot follow the rotation or drive you flat. (When to use: The default whenever you own the grip from Kimura Trap Bottom and can get your hips off the mat.)
 
 
-**Rolling Kimura from Bottom**: From Kimura Trap Bottom, using hip elevation and the opponent's forward pressure to roll them over while maintaining the figure-four grip. The rolling momentum generates rotational force on the shoulder as you arrive in top position with the finish already loaded. (When to use: When the opponent drives forward aggressively, providing momentum that can be redirected into the roll.)
+**Rolling Kimura from Bottom**: From Kimura Trap Bottom, using hip elevation and the opponent's forward pressure to roll them over while maintaining the figure-four grip. Hold the grip still while you roll, because the roll itself loads the shoulder. Go on slowly once you have arrived in top position. (When to use: When the opponent drives forward aggressively, providing momentum that can be redirected into the roll.)
 
 
 **Lockdown Hold Finish**: Close the lockdown on the trapped leg before rotating, so the opponent cannot post out or step over as the shoulder loads. The legs do the holding that a top player would do with chest weight, which makes this the highest-percentage version against a heavier opponent. (When to use: Against a bigger, base-heavy opponent who would otherwise simply flatten you and wait.)

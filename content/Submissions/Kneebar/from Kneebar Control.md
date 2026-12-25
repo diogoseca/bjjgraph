@@ -180,11 +180,11 @@ Strategically, the kneebar from kneebar control functions as the terminal submis
 
 - **Break defensive posture**: Address the opponent's bent-knee defense by pulling their leg firmly toward your chest while using s...
 
-- **Straighten the captured leg**: Once defensive posture begins to crack, accelerate the straightening process by extending your body ...
+- **Straighten the captured leg**: Once defensive posture begins to crack, go on straightening the leg slowly by extending your body wh...
 
 - **Execute hip extension**: With the leg substantially straightened, drive your hips slowly forward while simultaneously arching...
 
-- **Complete the finish with controlled pressure**: Drive the hips slowly until the leg is straight, then hold there and wait for the tap. Maintain full...
+- **Complete the finish with controlled pressure**: Drive the hips slowly until the leg is straight (if it already is, do not push at all) or gives no m...
 
 
 ### Common Mistakes
@@ -192,7 +192,7 @@ Strategically, the kneebar from kneebar control functions as the terminal submis
 
 - **Attempting full extension before breaking the opponent's bent-knee defensive posture**
   - Consequence: Opponent maintains locked-out knee defense indefinitely, wasting attacker energy while the opponent waits for grip fatigue to escape
-  - Correction: Invest time in breaking defensive posture through rhythmic hip pulses and pulling pressure before committing to full extension force
+  - Correction: Invest time in breaking defensive posture through rhythmic hip pulses and pulling pressure before the slow extension
 
 - **Relying on arm strength to create extension force instead of hip drive and back arch**
   - Consequence: Arms fatigue rapidly without generating sufficient pressure to finish, and opponent can outlast the attacker's grip endurance
@@ -263,7 +263,7 @@ Strategically, the kneebar from kneebar control functions as the terminal submis
 **Belly-Down Kneebar Finish**: The attacker rotates to a prone position while maintaining the leg, using hip pressure just above the kneecap and body weight to create extension. This variation is particularly effective from top kneebar entries and provides stronger control against rotation escapes. (When to use: When attacking from top position entries like half guard or turtle, where belly-down alignment creates superior leverage and prevents the opponent from using frames to create distance.)
 
 
-**Rolling Kneebar Transition**: A dynamic entry where the attacker rolls through to kneebar control during a scramble or guard pass, immediately transitioning into the finish. The momentum of the roll helps break initial defensive posture and creates a disorienting effect on the opponent. (When to use: During transitions and scrambles where the opponent's leg becomes available but static control has not yet been established. Best used when the attacker has momentum advantage.)
+**Rolling Kneebar Transition**: A dynamic entry where the attacker rolls through to kneebar control during a scramble or guard pass, and only then going on to the finish. The roll helps to break the initial defensive posture. Do not push your hips while you both roll, because the roll can straighten the leg by itself; begin slowly once you lie still. (When to use: During transitions and scrambles where the opponent's leg becomes available but static control has not yet been established. Best used when the attacker has momentum advantage.)
 
 
 

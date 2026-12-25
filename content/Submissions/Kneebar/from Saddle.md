@@ -65,7 +65,7 @@ description: "The Kneebar from Saddle lets go of the heel hook, sets their knee 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kneebar from Saddle",
-  "description": "The kneebar from Saddle is a knee-joint hyperextension submission applied from the Saddle leg entanglement, where the attacker traps the opponent's leg, centers the knee above their hip as a fulcrum, and extends the hips to break the joint.",
+  "description": "The kneebar from Saddle is a knee-joint hyperextension submission applied from the Saddle leg entanglement, where the attacker traps the opponent's leg, centers the knee above their hip as a fulcrum, and extends the hips slowly until the leg is straight or gives no more.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -75,7 +75,7 @@ description: "The Kneebar from Saddle lets go of the heel hook, sets their knee 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The kneebar from Saddle is a knee-joint hyperextension submission applied from the Saddle leg entanglement, where the attacker traps the opponent's leg, centers the knee above their hip as a fulcrum, and extends the hips to break the joint.**
+**The kneebar from Saddle is a knee-joint hyperextension submission applied from the Saddle leg entanglement, where the attacker traps the opponent's leg, centers the knee above their hip as a fulcrum, and extends the hips slowly until the leg is straight or gives no more.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Leg Lock</span>

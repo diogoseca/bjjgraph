@@ -33,7 +33,7 @@ description: "In Russian Cowboy, the Bow and Arrow Choke turns dangerous once th
     {
       "@type": "HowToStep",
       "name": "Strip the pant grip and shrimp hips into the attacker during the extension phase",
-      "text": "When the attacker has both grips but is in the process of falling to the finishing angle—last viable defensive window If successful: Prevents the full extension and collapses the stretch distance, buying time to address the collar grip",
+      "text": "When the attacker has both grips but is only beginning to fall to the finishing angle, before the collar is tight—the last window. Once it is tight, tap If successful: Prevents the full extension and collapses the stretch distance, buying time to address the collar grip",
       "position": 3
     }
   ],
@@ -69,7 +69,7 @@ description: "In Russian Cowboy, the Bow and Arrow Choke turns dangerous once th
       "name": "What defensive options are available against the Bow and Arrow Choke from Russian Cowboy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three primary options exist depending on the phase: early-phase, use two-on-one grip control to strip the collar grip before it is fully seated behind the neck. Mid-phase, if the collar grip is secure but the pant grip has not been obtained, turn explosively into the attacker to collapse the choking angle and recover closed guard. Late-phase, if both grips are established, strip the pant grip and shrimp your hips toward the attacker to collapse stretch distance, then work to rotate and face them. Each option has a narrow window of effectiveness—recognizing which phase you are in determines which defense to deploy."
+        "text": "Three primary options exist depending on the phase: early-phase, use two-on-one grip control to strip the collar grip before it is fully seated behind the neck. Mid-phase, if the collar grip is secure but the pant grip has not been obtained, turn explosively into the attacker to collapse the choking angle and recover closed guard. Late-phase, when the pant grip has just been taken and the stretch has not begun, make one try: strip the pant grip and shrimp your hips toward the attacker to collapse the stretch distance. Once they stretch you, tap at once. Each option has a narrow window of effectiveness—recognizing which phase you are in determines which defense to deploy."
       }
     },
     {
@@ -221,7 +221,7 @@ Effective defense operates on a timeline: early-phase defense focuses on grip pr
 - Control the attacker's gripping wrist with two-on-one before they can eliminate collar slack and commit to the finish
 - Use hip movement toward the attacker to collapse the stretch distance needed for the bow-and-arrow finish
 - Address the collar grip and the leg hook as connected threats—solving one without the other allows the attacker to cycle back to the choke
-- Recognize the point of no return: once the pant grip is secured and the attacker begins the extension, survival requires immediate rotation rather than grip fighting
+- Recognize the point of no return: once the pant grip is secured and the attacker begins the extension, tap immediately; the rotation belongs before the pant grip
 
 
 </section>
@@ -246,11 +246,11 @@ Effective defense operates on a timeline: early-phase defense focuses on grip pr
 - **When to use**: When the attacker has secured the collar grip but has not yet obtained the pant grip or begun the extension—the narrow mid-phase window
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Collapses the choking angle and recovers to closed guard where the Bow and Arrow cannot be finished
-- **Risk**: Turning in with the collar grip secured may tighten the choke temporarily during rotation—must be committed and explosive
+- **Risk**: Turning in with the collar grip secured may tighten the choke temporarily during rotation—one try, before the pant grip; if both sides of your neck are pressed, tap
 
 ### 3. Strip the pant grip and shrimp hips into the attacker during the extension phase
 
-- **When to use**: When the attacker has both grips but is in the process of falling to the finishing angle—last viable defensive window
+- **When to use**: When the attacker has both grips but is only beginning to fall to the finishing angle, before the collar is tight—the last window. Once it is tight, tap
 - **Targets**: [[Positions/Russian Cowboy]]
 - **If successful**: Prevents the full extension and collapses the stretch distance, buying time to address the collar grip
 - **Risk**: If the collar grip is already deep and tight, closing distance may not relieve enough pressure to prevent the finish

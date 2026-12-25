@@ -57,7 +57,7 @@ description: "A Flying Armbar from Closed Guard is timed to their base. Secure t
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure (SLOWLY in training)",
-      "text": "With position secured, lift your hips while pulling opponent's wrist down toward your chest. The elbow joint is bent backward over your hip bones. In training, apply this pressure extremely slowly over 3-5 seconds minimum, giving partner ample time to tap. In competition, pressure is applied more quickly but still controlled. Stop immediately upon feeling tap or any resistance that suggests joint stress.",
+      "text": "With position secured, lift your hips while pulling opponent's wrist down toward your chest. Your hip bones are the fulcrum behind the elbow joint. In training, apply this pressure extremely slowly over 3-5 seconds minimum, giving partner ample time to tap. In competition too the pressure is applied slowly. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap; let go immediately when it comes.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "A Flying Armbar from Closed Guard is timed to their base. Secure t
       "name": "What does the flying armbar attack, and what signs show the breaking point is being reached?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The flying armbar attacks the elbow joint, specifically hyperextending the elbow by applying force against the natural bending direction. The breaking point indicators include: the opponent's arm becoming fully extended with no remaining slack, feeling increasing tension in the ligaments as you apply hip pressure, the opponent's body beginning to rise off the mat as they try to relieve pressure, and visible straightening of the arm beyond its natural range. In training, you must recognize these signs and apply pressure slowly enough that your partner can tap before injury occurs."
+        "text": "The flying armbar attacks the elbow joint, specifically hyperextending the elbow by applying force against the natural bending direction. The breaking point indicators include: the opponent's arm becoming fully extended with no remaining slack, feeling increasing tension in the ligaments as you apply hip pressure, the opponent's body beginning to rise off the mat as they try to relieve pressure, and visible straightening of the arm beyond its natural range. Do not wait for the later signs: stop when the arm is straight or gives no more before that, hold and wait for the tap."
       }
     },
     {
@@ -324,7 +324,7 @@ While spectacular when successful, the Flying Armbar carries significant risks i
 4. **Secure leg position mid-flight**: As your body rotates through the air, thread your top leg (furthest from opponent's body) across their face and neck area. Your bottom leg swings under their armpit on the trapped arm side. This creates the armbar frame before you land. Keep your knees pinched together throughout the rotation to maintain arm isolation. The trapped arm should be pulled tightly across your pelvis. (Timing: Simultaneous with jump, less than 1 second airborne)
 5. **Control the landing**: Land on your back/shoulders with proper breakfall technique, distributing impact across your shoulder blades rather than your spine. Your hips should land across opponent's chest/shoulder line. As you land, immediately squeeze your knees together and pull the controlled arm tight to your chest. Your training partner should be allowed to base with their free hand and lower themselves in a controlled manner - never pull them down violently. (Timing: Controlled landing over 1-2 seconds in training)
 6. **Establish armbar control position**: Once on the ground, adjust your hips perpendicular to opponent's body. Ensure their thumb is pointing up (arm internally rotated) and their elbow is centered on your hips. Top leg presses across their face to control head movement, bottom leg wraps under their armpit to prevent them turning into you. Knees remain pinched together. This is standard armbar position achieved through aerial entry. (Timing: 1-2 seconds of position adjustment)
-7. **Apply finishing pressure (SLOWLY in training)**: With position secured, lift your hips while pulling opponent's wrist down toward your chest. The elbow joint is bent backward over your hip bones. In training, apply this pressure extremely slowly over 3-5 seconds minimum, giving partner ample time to tap. In competition, pressure is applied more quickly but still controlled. Stop immediately upon feeling tap or any resistance that suggests joint stress. (Timing: 5-7 seconds minimum application in training)
+7. **Apply finishing pressure (SLOWLY in training)**: With position secured, lift your hips while pulling opponent's wrist down toward your chest. Your hip bones are the fulcrum behind the elbow joint. In training, apply this pressure extremely slowly over 3-5 seconds minimum, giving partner ample time to tap. In competition too the pressure is applied slowly. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap; let go immediately when it comes. (Timing: 5-7 seconds minimum application in training)
 
 
 </section>

@@ -27,7 +27,7 @@ description: "Defending the Ten Finger Guillotine from Guillotine Control, stop 
     {
       "@type": "HowToStep",
       "name": "Drive forward aggressively to stack and pass to side control",
-      "text": "When the attacker is on their back in guard and you still have enough posture to generate forward pressure through your legs If successful: You pass to side control and the choke angle becomes ineffective, potentially setting up Von Flue counter-choke",
+      "text": "When the attacker is on their back in guard and you still have enough posture to generate forward pressure through your legs, before the choke is sealed. Never ignore a sealed choke: tap If successful: You pass to side control and the choke angle becomes ineffective, potentially setting up Von Flue counter-choke",
       "position": 2
     },
     {
@@ -254,7 +254,7 @@ Defending the Ten Finger Guillotine from Guillotine Control requires early recog
 
 ### 2. Drive forward aggressively to stack and pass to side control
 
-- **When to use**: When the attacker is on their back in guard and you still have enough posture to generate forward pressure through your legs
+- **When to use**: When the attacker is on their back in guard and you still have enough posture to generate forward pressure through your legs, before the choke is sealed. Never ignore a sealed choke: tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You pass to side control and the choke angle becomes ineffective, potentially setting up Von Flue counter-choke
 - **Risk**: Driving forward into a fully locked ten finger guillotine in closed guard amplifies the choke pressure—only commit if you can maintain posture throughout

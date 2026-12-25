@@ -232,7 +232,7 @@ From a strategic perspective, the neck crank serves as a high-percentage finishi
 
 - **Applying explosive or jerking force to the neck instead of progressive pressure**
   - Consequence: Creates serious cervical spine injury risk for the training partner and may result in a less effective finish as the opponent's defensive panic response actually tightens muscles around the spine
-  - Correction: Always increase pressure gradually over 3-6 seconds, giving the opponent clear opportunity to feel the danger escalating and tap before reaching dangerous force levels
+  - Correction: Always move slowly, over 3-6 seconds, and stop at the first resistance of the neck, so that the opponent can tap long before it is dangerous
 
 - **Releasing leg control while reaching for the head grip**
   - Consequence: The opponent extracts their trapped leg and turns into you, completely escaping the Twister Control position and likely recovering to guard or half guard
@@ -262,7 +262,7 @@ From a strategic perspective, the neck crank serves as a high-percentage finishi
 
 - Hand fight continuously to prevent the attacker from establishing a clean grip path to your head
 
-- Tap early and without hesitation when the grip is locked and pressure is increasing—the cervical spine fails without adequate warning
+- Tap early and without hesitation as soon as the grip is locked; do not wait for the pressure—the cervical spine fails without adequate warning
 
 - Stay composed despite the extreme discomfort of the twisted position; panic breathing accelerates fatigue and worsens your situation
 

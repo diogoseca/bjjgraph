@@ -205,7 +205,7 @@ Inside Ashi-Garami provides a tactically valuable platform for the toe hold beca
 
 - **Apply Gradual Rotational Pressure**: Pull the opponent's toes toward your chest while simultaneously driving your elbow down against the ...
 
-- **Finish with Hip Extension and Controlled Torque**: For the final finishing pressure, extend your hips away from the opponent while maintaining the rota...
+- **Finish with Hip Extension and Controlled Torque**: Only if there is still slack in the ankle, extend your hips slowly away from the opponent while keep...
 
 
 ### Common Mistakes
@@ -267,7 +267,7 @@ Inside Ashi-Garami provides a tactically valuable platform for the toe hold beca
 
 - Strip the figure-four grip with both hands before rotation begins, then immediately address the ashi-garami leg entanglement by kicking through or rotating hips to extract the trapped leg
 
-- Roll in the direction of the toe hold rotation to relieve pressure, then use the momentum to kick the free leg through and extract the trapped leg from the entanglement to recover guard
+- Before the foot turns, roll in the direction of the toe hold rotation to relieve pressure, then use the momentum to kick the free leg through and extract the trapped leg from the entanglement to recover guard
 
 - Push the attacker's body away using the free leg against their hip while simultaneously curling toes and retracting the foot, creating enough distance to pull the leg free from the ashi-garami
 

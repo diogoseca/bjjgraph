@@ -29710,3 +29710,37 @@ Now the lines lit are the cards in the hand, on every half and in both rulesets,
 **What is lost, on purpose.** The map one could guess at behind a box stands still.
 
 **Price.** About 60 B gzip on the first download.
+
+## v1.427.3 — A page's own description goes out as written (25 Dec 2026)
+
+Quartz's Description plugin puts every description through the rule it needs for text taken from the body: " ..." after a first sentence of 150 characters or more, whether or not anything follows, no sentence after the one that crosses 150, a full stop at the end, no scheme on a link. The descriptions are 140 to 160 characters now, so a complete sentence often reaches 150: 470 of the 4,539 pages closed with "reviewing your rounds. ..." in the search snippet, the share card and the X card. None had lost a word. One more, the old tree page, had got a full stop nobody wrote.
+
+**The change.** `source/quartz.config.ts` puts one step after the plugin's own: a page with a description in its frontmatter gets those words back, unchanged. A page without one keeps the body's rule. `description.ts` is frozen and is not touched. The step stands in the config under the plugin's own name, so the build still has 14 recorded stages.
+
+**What moves in a build**, counted on the kept build of v1.426.0 and on every page's own file, not yet on a new build: 651 HTML files, in the three description tags only: 470 pages, 180 of them written twice (`X.html` and `X/index.html`), and `Tree.html`. 7,803 bytes fewer. The descriptions stay as different from each other as they were, so no census count should move, and none of the 20 pages of the search sample is among them.
+
+**Tests.** `tests/quartz_description_contract.test.mjs` has a case for each of the four things the plugin does to a text, and one that holds the body's rule in place. Two older cases said that an authored text gets a full stop and loses its link's scheme; they say the opposite now, because that was the fault.
+
+## v1.427.3 — Every joint lock says where the pressure ends (page texts, 25 Dec 2026)
+
+Corrected texts on 223 submission pages. No name of a page, address, edge, probability or outcome changes, no question changes, and every card keeps its key, so a player's record stays with it.
+
+**The attacker: joints, legs and the spine.** Every one of these pages now has a step that says where the movement ends, in the words of that lock. An arm or a knee: when it is straight, or when it gives no more before that, whichever comes first; if it is straight already, no push at all. A shoulder, a wrist, the groin, the back: at the first firm resistance. A heel hook or a toe hold: when the slack is gone, because a twisted leg gives hardly any warning. From there: hold, add nothing, wait for the tap, let go at once. Cards, timings and summaries that said otherwise ("until they tap", "past its natural range", "1-3 seconds to finish") say the same now.
+
+**The same end in competition.** Many pages stopped in training and went on in competition, faster or through the resistance. Now only the grip and the setup may be faster; the finish is slow and ends at the same point.
+
+**When the other one moves.** A bridge, a roll or a turn loads the caught joint by itself. The pages used to say "use their momentum" and turn on; now the attacker holds the grip, adds nothing, and goes on slowly once the other one lies still.
+
+**No race.** Where the opponent reaches for the attacker's own leg, the text no longer says to finish first: the own leg is defended first, or the lock is let go.
+
+**A grip that gives way.** Clasped hands, a belt grip or a hold on the own leg used to be broken with pulses, with the whole weight or through the lock itself; when such a grip opens, all of that force lands on the joint. The pages now peel the grip, slowly, and stop the moment it opens. Nobody falls back any more with an arm that is already straight, nobody falls with a heel in the grip, and no body hangs from a neck or a knee.
+
+**The caught player.** Escapes that move the body (a bridge, a roll, the hitchhiker turn) are now placed before the lock is on: while the arm or the knee is still bent, before the shoulder turns. Then one try, and if the pressure does not go at once, tap. At a heel hook or a toe hold there is no try at all once the heel or the foot turns: tap at once, not for pain. Turning the foot or the leg against the twist, which three pages taught, is gone: turn with it, and before it begins. On the spine the tap comes before anything hurts. Pages whose defender side never spoke of tapping do now.
+
+**Chokes.** Cards that ask what shows that a choke works used to answer with a weaker grip, a body that relaxes or breathing that stops: the signs of somebody passing out. They now name the position (no space on either side of the neck, the arm trapped). Every choke page in this change says to let go at the tap or when the other goes limp, and nearly all of them to hold a closed choke without adding; the caught player gets one try and then taps, instead of a list of escapes under a closed choke. Five guillotine pages put the wrist bone on the windpipe; it goes past it now, onto the side of the neck. Other choke pages still lack the sentence that names their end; they are not part of this change.
+
+**A sound of distress is a tap.** Cards that listed a cry among the signs that a lock is close, and then held on, now let go.
+
+**Wrong choices.** 36 of them were the right thing to do, or became it with these texts ("Same pace as in training", "Release grip and reset position"), and were exchanged. On 101 cards the right short answer itself is another one than before, wholly or in half.
+
+Two escape cards have a new name, because the old one was the turn against the twist (Outside Heel Hook from Saddle, Estima Lock from Estima Lock Control). Both keep their old key.

@@ -156,10 +156,10 @@
       "**Positional Risk-Reward Assessment**: Top kneebarring requires evaluating whether submission probability justifies abandoning dominant position—advanced practitioners develop systematic decision-making frameworks based on opponent defensive capabilities, time remaining, and scoring differentials",
       "**Hip Alignment and Control**: Submission effectiveness depends on achieving perpendicular hip alignment to opponent's leg while controlling the knee line—hips must be positioned above or across the knee joint to generate proper leverage angles for hyperextension",
       "**Leg Isolation Before Commitment**: Securing definitive leg control (typically through leg weave, step-over, or entanglement) BEFORE transitioning bodyweight prevents opponent leg extraction—premature commitment creates scramble opportunities that favor the bottom opponent",
-      "**Graduated Pressure**: Training methodology emphasizes building pressure progressively from 0% to tap threshold over minimum 5-7 seconds—competition finishing speed represents final application stage only after extensive controlled practice establishes proper mechanics",
+      "**Graduated Pressure**: Training methodology emphasizes building pressure progressively from 0% to tap threshold over minimum 5-7 seconds; in competition too the last stretch stays slow and stops when the leg is straight",
       "**Upper Body Connection Maintenance**: While leg control dominates submission mechanics, maintaining connection through opponent's upper body (chest contact, shoulder pressure, or head control) during entry phases prevents opponent from sitting up or creating defensive angles",
       "**Exit Strategy Preparation**: Every top kneebar entry requires predetermined contingency planning—if opponent defends successfully, advanced practitioners transition immediately to alternative leg attacks, positional recovery, or back exposure rather than stubbornly pursuing failed submissions",
-      "**Competition vs Training Distinction**: Training kneebarring emphasizes technical precision, control maintenance, and partner safety through slow application; competition application involves faster entries, tighter control, and finish-oriented mechanics—conflating these contexts creates injury risk"
+      "**Competition vs Training Distinction**: Training kneebarring emphasizes technical precision, control maintenance, and partner safety through slow application; competition application involves faster entries and tighter control, but the same slow finish—conflating these contexts creates injury risk"
     ],
     "setup_requirements": [
       "**Dominant Top Position**: Begin from established control positions (side control, mount, knee on belly, half guard top) with opponent grounded and defensive—standing positions offer kneebar opportunities but require modified entry mechanics",
@@ -204,7 +204,7 @@
       {
         "step_number": 6,
         "action": "Extend hips for submission finish",
-        "description": "Once opponent's leg is straightened (or maximally straightened given their defense), initiate the finishing mechanism by extending your hips upward while simultaneously pulling their ankle/foot toward your shoulder and squeezing your knees together. Your lower abdomen or pubic bone serves as the fulcrum pressing just above their kneecap, while your hip extension creates the hyperextension force. The movement should be slow and controlled (5-7 seconds in training), and when the leg is straight, hold there and wait for the tap. Your legs remain tightly squeezed throughout to prevent their leg from slipping out. Maintain connection to their upper body with your back or shoulder contact to prevent them from sitting up and stacking pressure onto you.",
+        "description": "Once opponent's leg is nearly straight, finish by extending your hips slowly upward while simultaneously pulling their ankle/foot toward your shoulder and squeezing your knees together. Your lower abdomen or pubic bone serves as the fulcrum pressing just above their kneecap, while your hip extension creates the hyperextension force. The movement should be slow and controlled (5-7 seconds in training), and when the leg is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Your legs remain tightly squeezed throughout to prevent their leg from slipping out. Maintain connection to their upper body with your back or shoulder contact to prevent them from sitting up and stacking pressure onto you.",
         "timing": "5-7 seconds progressive application in training; 2-3 seconds in competition"
       }
     ],
@@ -250,7 +250,7 @@
       {
         "error": "Spiking or explosive application during training",
         "consequence": "IMMEDIATE INJURY RISK—explosive kneebar application in training causes ACL tears, meniscus damage, and ligament ruptures before partners can tap safely",
-        "correction": "Implement mandatory 5-7 second progressive application during all training scenarios—build pressure gradually from 0% to tap threshold, allowing partner continuous opportunity to tap. Reserve faster application speeds exclusively for competition contexts."
+        "correction": "Implement mandatory 5-7 second progressive application during all training scenarios—build pressure gradually from 0% to tap threshold, allowing partner continuous opportunity to tap. In competition too, lift slowly and hold when the leg is straight."
       },
       {
         "error": "Abandoning top position prematurely without secure leg control",
@@ -313,7 +313,7 @@
     "flashcards": [
       {
         "question": "Why must kneebars be applied over at least 5-7 seconds with progressive pressure in training?",
-        "answer": "Progressive application allows training partners adequate time to recognize submission danger and tap before ligament or cartilage damage occurs. Knee joint injuries happen extremely rapidly—ACL tears can occur in milliseconds under sudden force. The 5-7 second guideline ensures pressure builds gradually from zero to tap threshold, giving partners continuous opportunity to tap at any discomfort level. This training methodology prevents catastrophic injuries while allowing practitioners to develop proper mechanical understanding. Competition application occurs faster, but only after extensive slow practice establishes correct technique patterns and safety awareness.",
+        "answer": "Progressive application allows training partners adequate time to recognize submission danger and tap before ligament or cartilage damage occurs. Knee joint injuries happen extremely rapidly—ACL tears can occur in milliseconds under sudden force. The 5-7 second guideline ensures pressure builds gradually from zero to tap threshold, giving partners continuous opportunity to tap at any discomfort level. This training methodology prevents catastrophic injuries while allowing practitioners to develop proper mechanical understanding. In competition too the last stretch stays slow and stops when the leg is straight.",
         "safety_critical": true,
         "answer_line": "Gives partner time to tap",
         "distractors": {
@@ -448,7 +448,7 @@
       },
       {
         "question": "What tells you a kneebar has passed the point of escape, and how do you apply pressure then?",
-        "answer": "The point of no escape is reached when three conditions are simultaneously met: (1) opponent's leg is straightened or nearly straightened—their heel-to-buttocks defense has been broken; (2) your knee squeeze has their leg trapped with zero extraction possibility—tested by their inability to rotate their leg within your thighs; (3) your fulcrum is positioned just above their kneecap with your hips ready for extension. From this point, manage pressure by beginning slow, progressive hip extension while maintaining the three-directional force system. In training, this is where the 5-7 second finishing timeline begins. Monitor opponent's tap response continuously. The submission is mechanically inevitable once these three conditions exist—the only variable is how quickly pressure reaches tap threshold.",
+        "answer": "The point of no escape is reached when three conditions are simultaneously met: (1) opponent's leg is straightened or nearly straightened—their heel-to-buttocks defense has been broken; (2) your knee squeeze has their leg trapped with zero extraction possibility—tested by their inability to rotate their leg within your thighs; (3) your fulcrum is positioned just above their kneecap with your hips ready for extension. If the leg is straight, do not lift at all: hold and wait for the tap. If it is only nearly straight, take up the rest slowly over 5-7 seconds and stop there. Monitor opponent's tap response continuously. The submission is mechanically inevitable once these three conditions exist, so there is no hurry.",
         "safety_critical": true,
         "answer_line": "Leg straight, trapped, fulcrum set",
         "distractors": {

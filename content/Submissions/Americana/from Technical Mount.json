@@ -227,15 +227,15 @@
       {
         "step_number": 7,
         "action": "Apply progressive finishing pressure",
-        "description": "Continue the rotational arc steadily, monitoring the opponent's shoulder tension and body language for tap signals. Maintain the figure-four grip tight and control the application speed deliberately, allowing the opponent adequate time to recognize the submission and tap safely before the joint reaches its structural limit.",
-        "timing": "2-3 seconds to tap"
+        "description": "Continue the arc slowly to the first firm resistance in the shoulder, wherever their hand is by then: stop there, hold and wait for the tap. Keep the figure-four grip tight and the elbow pinned while you wait, and watch the shoulder and their body for tap signals.",
+        "timing": "2-3 seconds to firm resistance, then hold"
       }
     ],
     "common_counters": [
       {
         "counter": "Opponent straightens arm to prevent figure-four establishment by extending the elbow",
         "effectiveness": "Medium",
-        "your_response": "Immediately transition to armbar—the straightened arm is the exact configuration needed for the armbar from technical mount. Flow directly into the armbar setup without releasing wrist control.",
+        "your_response": "Immediately transition to armbar—the straightened arm is the exact configuration needed for the armbar from technical mount. Flow directly into the armbar setup without releasing wrist control, and lift only slowly, or not at all: the arm is straight already.",
         "targets_outcome": "Technical Mount/Top"
       },
       {
@@ -334,7 +334,7 @@
       },
       {
         "question": "What signs show the shoulder is nearing its limit during the Americana?",
-        "answer": "The opponent's body stiffens noticeably as the rotation approaches end range. Their far shoulder lifts off the mat as the body attempts to follow the rotation to reduce stress. You feel increasing resistance in the figure-four as the joint reaches its structural limit. The opponent may vocalize distress, grimace, or their breathing becomes rapid and shallow. Any of these signals indicate you are near the breaking point and must stop adding pressure, hold, and wait for the tap.",
+        "answer": "The opponent's body stiffens noticeably as the rotation approaches end range. Their far shoulder lifts off the mat as the body attempts to follow the rotation to reduce stress. You feel increasing resistance in the figure-four as the joint reaches its structural limit. The opponent may grimace, or their breathing becomes rapid and shallow. Any of these signals indicate you are near the breaking point and must stop adding pressure, hold, and wait for the tap. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Body stiffens, far shoulder lifts",
         "distractors": {
@@ -409,7 +409,7 @@
       },
       {
         "question": "They straighten the arm against your Americana from technical mount — what do you do?",
-        "answer": "Immediately transition to the armbar. The straightened arm is exactly the configuration needed for the armbar from technical mount. Maintain wrist control as you begin the armbar swing-over, using the posted leg to initiate the transition. This is the core binary dilemma of technical mount offense: bending the arm invites the Americana, extending it invites the armbar. The ability to flow seamlessly between these two submissions based on the opponent's defensive reaction is what makes technical mount a high-percentage finishing position.",
+        "answer": "Immediately transition to the armbar. The straightened arm is exactly the configuration needed for the armbar from technical mount. Maintain wrist control as you begin the armbar swing-over, using the posted leg to initiate the transition. The arm is straight already, so lift only slowly, or not at all. This is the core binary dilemma of technical mount offense: bending the arm invites the Americana, extending it invites the armbar. The ability to flow seamlessly between these two submissions based on the opponent's defensive reaction is what makes technical mount a high-percentage finishing position.",
         "safety_critical": false,
         "answer_line": "Switch straight into the armbar",
         "distractors": {
@@ -454,9 +454,9 @@
       },
       {
         "question": "How does the posted leg affect Americana torque, and what do you do if the rotation stalls?",
-        "answer": "The posted leg anchors your base and allows you to drive hip weight toward the trapped shoulder without losing position. If the rotation stalls midway, first check that you have not drifted your hips away from the opponent—reseat your weight directly over their shoulder girdle. Then use the posted leg to push your hips slightly forward and into the opponent, which increases the downward and rotational force on the figure-four. You can also micro-adjust by driving the opponent's elbow slightly higher toward the crown of their head before continuing the arc, changing the rotational angle to bypass the stall point where their shoulder flexibility was absorbing the pressure.",
+        "answer": "The posted leg anchors your base and allows you to drive hip weight toward the trapped shoulder without losing position. If the rotation stalls, first ask why. If the shoulder itself gives no more, that is the end: hold there and wait for the tap. If only your weight has drifted, use the posted leg to bring your hips slightly forward again, over their shoulder girdle, without turning the arm meanwhile, and then go on slowly to the first firm resistance.",
         "safety_critical": false,
-        "answer_line": "Drive hips forward off post",
+        "answer_line": "Reset hips; if it is the joint, hold",
         "distractors": {
           "plausible": [
             "Lift hips for more leverage",
@@ -469,7 +469,7 @@
       },
       {
         "question": "You have the figure-four from technical mount late in a match — how do you maximize the finish?",
-        "answer": "Commit fully to the finish rather than hedging between the Americana and positional maintenance. Increase hip pressure on the shoulder to eliminate any remaining bridging capacity, ensuring the opponent cannot create space during your finishing attempt. Accelerate the rotational arc slightly while remaining controlled—competition pace is faster than drilling pace but must never become a spike. If the opponent anchors their wrist, immediately switch to the high-elbow variation rather than grinding against the anchor, as time pressure demands you bypass defenses rather than fight through them. Keep the posted leg active to prevent any last-second scramble from disrupting the finish.",
+        "answer": "Commit fully to the finish rather than hedging between the Americana and positional maintenance. Increase hip pressure on the shoulder to eliminate any remaining bridging capacity, ensuring the opponent cannot create space during your finishing attempt. The rotational arc itself stays as slow as in drilling and ends at the same first firm resistance. If the opponent anchors their wrist, immediately switch to the high-elbow variation rather than grinding against the anchor, as time pressure demands you bypass defenses rather than fight through them. Keep the posted leg active to prevent any last-second scramble from disrupting the finish.",
         "safety_critical": false,
         "answer_line": "Commit fully, add hip pressure",
         "distractors": {
@@ -556,7 +556,7 @@
       },
       {
         "action": "Hip escape toward the posted leg side during the attacker's rotational pressure phase to recover guard",
-        "when_to_use": "When the attacker lifts their hips slightly to apply finishing pressure, creating a momentary gap between their weight and your body",
+        "when_to_use": "When the attacker lifts their hips slightly before the arm turns, creating a momentary gap between their weight and your body; once it turns and you cannot stop it, tap",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Complete escape with guard recovery, removing the immediate submission threat entirely",
         "risk": "Requires precise timing and the attacker may follow the hip escape to maintain position"
@@ -564,7 +564,7 @@
     ],
     "escape_paths": [
       "Straighten the trapped arm before the figure-four locks to deny the grip, then immediately retract the elbow tight to the body and use the free arm to frame against the attacker's hip to prevent re-isolation",
-      "Bridge explosively toward the posted leg side during the attacker's weight shift for the finish, creating space to turn to the side and insert a knee shield for half guard recovery",
+      "Bridge explosively toward the posted leg side during the attacker's weight shift, before the arm turns, creating space to turn to the side and insert a knee shield for half guard recovery",
       "Grip fight the figure-four by inserting the free hand between the attacker's wrist connection and peeling it apart before the lock tightens, then immediately protect the arm against the body"
     ],
     "favorable_outcomes": [

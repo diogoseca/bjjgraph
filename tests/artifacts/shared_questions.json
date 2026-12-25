@@ -6,8 +6,8 @@
    "scripts/rewrite_questions.py may read it to reword a listed text as one unit, every copy keeping its key"
   ],
   "how_to_change": "Add a row only after reading every copy's full answer and wrong options: one fact (no answer wrong on another copy's card) stays one card; two facts are split (each copy names its move; the card met most in gi keeps the key, every other takes an id of its own). Remove a row when its copies are split. When a listed copy's answer line changes, read the copies again: one fact, store the new line; two facts, split.",
-  "rows": 53,
-  "copies": 111
+  "rows": 52,
+  "copies": 109
  },
  "rows": [
   {
@@ -1160,7 +1160,7 @@
       "flashcards",
       2
      ],
-     "answer_line": "Face reddens then turns purple"
+     "answer_line": "Face reddens, escapes turn frantic"
     },
     {
      "file": "content/Submissions/Arm in Guillotine/from Guillotine Control.json",
@@ -1592,36 +1592,6 @@
       2
      ],
      "answer_line": "Collapse posture, finish grip fast"
-    }
-   ]
-  },
-  {
-   "key": "0310a4f8",
-   "question": "Your opponent starts turning into you to reduce spinal rotation — how do you respond?",
-   "verdict": "one fact",
-   "reason": "SHARE1 review, 1 Dec 2026: one fact said two ways; no copy's answer is wrong on another copy's card. one submission (Twister) from 2 starts: the finish is the same.",
-   "copies": [
-    {
-     "file": "content/Submissions/Twister/from Cross Body Ride.json",
-     "array": "attacker/flashcards",
-     "index": 5,
-     "path": [
-      "attacker",
-      "flashcards",
-      5
-     ],
-     "answer_line": "Add leg pressure, attack neck"
-    },
-    {
-     "file": "content/Submissions/Twister/from Twister Control.json",
-     "array": "attacker/flashcards",
-     "index": 5,
-     "path": [
-      "attacker",
-      "flashcards",
-      5
-     ],
-     "answer_line": "Increase leg pressure, exploit neck"
     }
    ]
   },

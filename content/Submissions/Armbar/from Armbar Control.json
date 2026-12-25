@@ -19,8 +19,8 @@
     "gi": 58,
     "nogi": 58
   },
-  "summary": "The Armbar from Armbar Control is the finishing phase of the armbar, hyperextending the opponent's isolated elbow by bridging the hips into the trapped arm while pulling the wrist to the chest until they tap.",
-  "overview": "The Armbar Finish is the terminal submission phase from Armbar Control, converting positional dominance into a forced tap through hyperextension of the elbow joint. The attacker coordinates hip elevation, wrist control, and knee-pinch mechanics to generate breaking pressure that exceeds the structural tolerance of the elbow's collateral ligaments. This is not a single explosive motion but a systematic tightening sequence where each adjustment removes one more degree of defensive freedom from the trapped limb.\n\nStrategically, the Armbar Finish operates as the highest-percentage terminal option from Armbar Control, but its success depends entirely on the quality of the preceding positional work. Rushing the finish from a loose control position is the primary reason armbars fail at all skill levels. The attacker must confirm five checkpoints before committing to the extension: hip-to-shoulder proximity, thumb-up arm orientation, leg control over the head and chest, wrist grip below the elbow line, and knees pinched to eliminate defensive space. Missing any single checkpoint creates an escape window.\n\nThe finish itself requires coordinated opposing vectors: hips drive toward the ceiling using the glutes and core while both hands pull the wrist toward the sternum. The elbow joint, trapped between the thighs with the blade of the forearm pressed against the pubic bone, receives the combined force of these two movements. Advanced practitioners learn to micro-adjust the angle of hip elevation to target the weakest plane of the opponent's elbow based on their forearm rotation, making the submission effective even against strong grip-fighting defense.",
+  "summary": "The Armbar from Armbar Control is the finishing phase of the armbar, hyperextending the opponent's isolated elbow by bridging the hips into the trapped arm while pulling the wrist to the chest, then holding for the tap once the arm gives no more.",
+  "overview": "The Armbar Finish is the terminal submission phase from Armbar Control, converting positional dominance into a forced tap through hyperextension of the elbow joint. The attacker coordinates hip elevation, wrist control, and knee-pinch mechanics to straighten the arm slowly to its end, where the elbow's collateral ligaments begin to take the load. This is not a single explosive motion but a systematic tightening sequence where each adjustment removes one more degree of defensive freedom from the trapped limb.\n\nStrategically, the Armbar Finish operates as the highest-percentage terminal option from Armbar Control, but its success depends entirely on the quality of the preceding positional work. Rushing the finish from a loose control position is the primary reason armbars fail at all skill levels. The attacker must confirm five checkpoints before committing to the extension: hip-to-shoulder proximity, thumb-up arm orientation, leg control over the head and chest, wrist grip below the elbow line, and knees pinched to eliminate defensive space. Missing any single checkpoint creates an escape window.\n\nThe finish itself requires coordinated opposing vectors: hips drive toward the ceiling using the glutes and core while both hands pull the wrist toward the sternum. The elbow joint, trapped between the thighs with the blade of the forearm pressed against the pubic bone, receives the combined force of these two movements. Advanced practitioners learn to micro-adjust the angle of hip elevation to target the weakest plane of the opponent's elbow based on their forearm rotation, making the submission effective even against strong grip-fighting defense.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -154,14 +154,14 @@
     },
     {
       "variation_name": "Slow-cook progressive finish",
-      "description": "Rather than one continuous bridge, apply intermittent hip pulses with 1-second holds at each new extension point. Each pulse takes the arm slightly further past its defensive range. This approach exhausts the opponent's bicep strength progressively and is effective against strong, flexible defenders.",
+      "description": "Rather than one continuous bridge, apply intermittent hip pulses with 1-second holds at each new extension point. Each pulse straightens the arm a little more; once it is straight the pulses stop and you hold. This approach exhausts the opponent's bicep strength progressively and is effective against strong, flexible defenders.",
       "when_to_use": "When facing significantly stronger opponents or those with excellent grip endurance who can resist a single sustained finish attempt"
     }
   ],
   "attacker": {
     "name": "from Armbar Control Attacker",
     "description": "On the Armbar from Armbar Control, your hips rise while your hands draw the wrist to your chest. Check hip position first and add force gradually.",
-    "overview": "The Armbar Finish is the terminal submission phase from Armbar Control, converting positional dominance into a forced tap through hyperextension of the elbow joint. The attacker coordinates hip elevation, wrist control, and knee-pinch mechanics to generate breaking pressure that exceeds the structural tolerance of the elbow's collateral ligaments. This is not a single explosive motion but a systematic tightening sequence where each adjustment removes one more degree of defensive freedom from the trapped limb.\n\nStrategically, the Armbar Finish operates as the highest-percentage terminal option from Armbar Control, but its success depends entirely on the quality of the preceding positional work. Rushing the finish from a loose control position is the primary reason armbars fail at all skill levels. The attacker must confirm five checkpoints before committing to the extension: hip-to-shoulder proximity, thumb-up arm orientation, leg control over the head and chest, wrist grip below the elbow line, and knees pinched to eliminate defensive space. Missing any single checkpoint creates an escape window.\n\nThe finish itself requires coordinated opposing vectors: hips drive toward the ceiling using the glutes and core while both hands pull the wrist toward the sternum. The elbow joint, trapped between the thighs with the blade of the forearm pressed against the pubic bone, receives the combined force of these two movements. Advanced practitioners learn to micro-adjust the angle of hip elevation to target the weakest plane of the opponent's elbow based on their forearm rotation, making the submission effective even against strong grip-fighting defense.",
+    "overview": "The Armbar Finish is the terminal submission phase from Armbar Control, converting positional dominance into a forced tap through hyperextension of the elbow joint. The attacker coordinates hip elevation, wrist control, and knee-pinch mechanics to straighten the arm slowly to its end, where the elbow's collateral ligaments begin to take the load. This is not a single explosive motion but a systematic tightening sequence where each adjustment removes one more degree of defensive freedom from the trapped limb.\n\nStrategically, the Armbar Finish operates as the highest-percentage terminal option from Armbar Control, but its success depends entirely on the quality of the preceding positional work. Rushing the finish from a loose control position is the primary reason armbars fail at all skill levels. The attacker must confirm five checkpoints before committing to the extension: hip-to-shoulder proximity, thumb-up arm orientation, leg control over the head and chest, wrist grip below the elbow line, and knees pinched to eliminate defensive space. Missing any single checkpoint creates an escape window.\n\nThe finish itself requires coordinated opposing vectors: hips drive toward the ceiling using the glutes and core while both hands pull the wrist toward the sternum. The elbow joint, trapped between the thighs with the blade of the forearm pressed against the pubic bone, receives the combined force of these two movements. Advanced practitioners learn to micro-adjust the angle of hip elevation to target the weakest plane of the opponent's elbow based on their forearm rotation, making the submission effective even against strong grip-fighting defense.",
     "key_principles": [
       "Confirm all five positional checkpoints before committing to the extension: hip proximity, thumb orientation, leg control, wrist grip, knee pinch",
       "Generate finishing force through hip elevation and wrist pull simultaneously, never through arm strength alone",
@@ -198,7 +198,7 @@
       {
         "step_number": 4,
         "action": "Initiate hip elevation",
-        "description": "Drive your hips toward the ceiling using a powerful glute bridge, pressing your pubic bone upward into the back of the opponent's elbow joint. The force vector is perpendicular to their forearm, creating direct hyperextension pressure across the joint's weakest plane."
+        "description": "Raise your hips slowly, pressing your pubic bone upward into the back of the opponent's elbow joint, only until the arm is straight or gives no more; if it is straight already, do not lift. The force is perpendicular to their forearm, so past straight it hyperextends the joint at once."
       },
       {
         "step_number": 5,
@@ -208,7 +208,7 @@
       {
         "step_number": 6,
         "action": "Apply progressive pressure",
-        "description": "Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, and when the arm is straight, hold there and wait for the tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again."
+        "description": "Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, and when the arm is straight or gives no more before that, hold there and wait for the tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again."
       },
       {
         "step_number": 7,
@@ -426,9 +426,9 @@
       },
       {
         "question": "Armbar: what signs show it's fully loaded and the tap is near?",
-        "answer": "The arm is properly loaded when: the opponent's forearm blade is pressed firmly against your pubic bone with no gap, their elbow is visibly beginning to hyperextend past the natural 180-degree line, their grip defense has broken or weakened to the point of trembling, and they are no longer actively attempting escape movements but instead bracing against the pressure. At this stage, maintain steady pressure rather than increasing force—the tap will come within 2-3 seconds.",
+        "answer": "The arm is properly loaded when: the opponent's forearm blade is pressed firmly against your pubic bone with no gap, their elbow is straight or gives no more, their grip defense has broken or weakened to the point of trembling, and they are no longer actively attempting escape movements but instead bracing against the pressure. At this stage, maintain steady pressure rather than increasing force—the tap will come within 2-3 seconds.",
         "safety_critical": true,
-        "answer_line": "Forearm tight, elbow past straight",
+        "answer_line": "Forearm tight, arm straight",
         "distractors": {
           "plausible": [
             "They bridge hard to escape",
@@ -536,7 +536,7 @@
       },
       {
         "action": "Bridge and roll toward the trapped arm side: explosively bridge toward the side of your trapped arm to roll the attacker over and potentially land in top position",
-        "when_to_use": "When the attacker's base is narrow or they have committed heavily to the hip bridge, creating an off-balance moment that a well-timed explosive bridge can exploit",
+        "when_to_use": "When the attacker's base is narrow and your arm is still bent; once the arm is straight, do not roll: tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You roll through to top position, potentially ending in a scramble or passing situation where you can disengage and recover to a neutral or advantageous position",
         "risk": "The attacker may maintain grip through the roll and finish a belly-down armbar, which is often a stronger finishing position than the standard configuration"
@@ -633,7 +633,7 @@
       },
       {
         "question": "Armbar, grip failing as they bridge: what is your emergency escape?",
-        "answer": "When grip defense is failing, you must immediately commit to a positional escape rather than trying to re-strengthen the grip. Your two emergency options are: (1) explosive stack—plant your feet and drive your hips forward into the attacker to fold their body and neutralize the bridge angle, or (2) bridge and roll toward the trapped arm side to invert the position. Both require full commitment and explosive movement. Half-measures at this stage lead to arm extension and submission. If neither escape is available because your mobility is fully compromised, tap immediately.",
+        "answer": "When grip defense is failing, you must immediately commit to a positional escape rather than trying to re-strengthen the grip. Your two emergency options are: (1) explosive stack—plant your feet and drive your hips forward into the attacker to fold their body and neutralize the bridge angle, or (2) bridge and roll toward the trapped arm side to invert the position. Both require full commitment and explosive movement. Half-measures at this stage lead to arm extension and submission. Both work only while your arm is still bent. Once it is straight, or if neither works at once, tap immediately.",
         "safety_critical": true,
         "answer_line": "Stack them or roll toward the arm",
         "distractors": {

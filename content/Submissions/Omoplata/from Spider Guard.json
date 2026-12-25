@@ -209,7 +209,7 @@
       {
         "step_number": 7,
         "action": "Apply finishing pressure with progressive hip extension",
-        "description": "Lean your torso forward over the opponent's flattened back while extending your hips forward and upward. This creates rotational force on the opponent's shoulder joint as their arm is trapped behind their back at an unnatural angle. Apply this pressure slowly and progressively - the shoulder joint can sustain damage before the opponent fully registers pain. Maintain hip control throughout to prevent any escape attempts during the finish.",
+        "description": "Lean your torso forward over the opponent's flattened back while extending your hips forward and upward. This creates rotational force on the opponent's shoulder joint as their arm is trapped behind their back at an unnatural angle. Apply this pressure slowly, and at the first firm resistance in the shoulder hold there and wait for the tap - the joint can sustain damage before the opponent fully registers pain. Maintain hip control throughout to prevent any escape attempts during the finish.",
         "timing": "2-4 seconds, progressive application"
       }
     ],
@@ -258,7 +258,7 @@
       {
         "error": "Sitting up too slowly or remaining on your back during the omoplata entry",
         "consequence": "Opponent maintains their base and posture, preventing the shoulder lock from reaching full effectiveness and allowing escape opportunities",
-        "correction": "Sit up explosively once the leg clears the shoulder. The longer you remain on your back, the more time the opponent has to build defensive frames and posture."
+        "correction": "Sit up at once when the leg has cleared the shoulder, but without a jerk: sitting up already turns the shoulder. The longer you remain on your back, the more time the opponent has to build defensive frames and posture."
       },
       {
         "error": "Positioning hips too far from the opponent's trapped shoulder during the finish",
@@ -326,7 +326,7 @@
       },
       {
         "question": "What indicates you are approaching the breaking point of the shoulder during the omoplata finish?",
-        "answer": "As you approach the breaking point, the opponent's trapped arm will begin to rotate involuntarily, their shoulder will visibly elevate off the mat, and they will typically exhibit signs of increasing discomfort such as rapid breathing, vocalization, or frantic escape attempts. The opponent's wrist may also begin to rotate externally as the shoulder reaches its rotational limit. At this point, stop adding pressure, hold, and wait for the tap: the joint can fail suddenly without further warning.",
+        "answer": "As you approach the breaking point, the opponent's trapped arm will begin to rotate involuntarily, their shoulder will visibly elevate off the mat, and they will typically exhibit signs of increasing discomfort such as rapid breathing, vocalization, or frantic escape attempts. The opponent's wrist may also begin to rotate externally as the shoulder reaches its rotational limit. At this point, stop adding pressure, hold, and wait for the tap: the joint can fail suddenly without further warning. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Arm rotates, shoulder elevates",
         "distractors": {
@@ -371,7 +371,7 @@
       },
       {
         "question": "Spider guard omoplata: they clasp their hands to defend — what grip adjustments do you make?",
-        "answer": "First, wedge your free hand between their clasped hands and apply a prying grip break by pushing one wrist while pulling the other. If this fails, attack the top hand with a wrist lock by bending it toward the pinky side while maintaining omoplata hip pressure. Alternatively, maintain the omoplata pressure while transitioning to sweep them forward by shifting your weight and using the trapped arm as a lever, which often breaks the grip as they need their hands to post during the sweep.",
+        "answer": "First, wedge your free hand between their clasped hands and apply a prying grip break by pushing one wrist while pulling the other. If this fails, attack the top hand with a wrist lock by bending it toward the pinky side without adding omoplata pressure; when the hands come apart, stop. Alternatively, maintain the omoplata pressure while transitioning to sweep them forward by shifting your weight and using the trapped arm as a lever, which often breaks the grip as they need their hands to post during the sweep.",
         "safety_critical": false,
         "answer_line": "Pry wrists or wristlock, or sweep",
         "distractors": {
@@ -516,7 +516,7 @@
       },
       {
         "action": "Clasp hands together to prevent arm extension and buy time for escape",
-        "when_to_use": "Late stage - omoplata is established and you need to delay the finish while working an escape",
+        "when_to_use": "Late stage - omoplata is established but there is no pressure on your shoulder yet; once there is and you cannot relieve it, tap",
         "targets_outcome": "Omoplata Control/Top",
         "if_successful": "Prevents immediate tap and creates time window for other escape attempts or grip breaks",
         "risk": "High - this is a stalling defense only, and skilled attackers will break the clasp through wrist locks or leverage"
@@ -552,7 +552,7 @@
       {
         "error": "Allowing the torso to be flattened chest-down on the mat without fighting the pressure",
         "consequence": "Once flattened, all escape options are eliminated and the omoplata finish becomes nearly inevitable",
-        "correction": "Fight the flattening pressure by keeping your knees under you and driving your hips upward. If you feel yourself being flattened, immediately initiate the forward roll before it is too late."
+        "correction": "Fight the flattening pressure by keeping your knees under you and driving your hips upward. While they do not hold your far hip yet, roll forward at once. Once you are flattened and the shoulder is loaded, do not roll: tap."
       },
       {
         "error": "Ignoring the early warning signs in spider guard and not addressing the asymmetric pull before the entry develops",

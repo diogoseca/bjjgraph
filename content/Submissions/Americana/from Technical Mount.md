@@ -225,7 +225,7 @@ The finishing mechanics require a slow, paint-brush slide of the opponent's wris
 
 - **Execute the paint-brush rotation**: Slide the opponent's wrist along the mat toward their hip using a slow, controlled sweeping motion w...
 
-- **Apply progressive finishing pressure**: Continue the rotational arc steadily, monitoring the opponent's shoulder tension and body language f...
+- **Apply progressive finishing pressure**: Continue the arc slowly to the first firm resistance in the shoulder, wherever their hand is by then...
 
 
 ### Common Mistakes
@@ -289,7 +289,7 @@ The finishing mechanics require a slow, paint-brush slide of the opponent's wris
 
 - Straighten the trapped arm before the figure-four locks to deny the grip, then immediately retract the elbow tight to the body and use the free arm to frame against the attacker's hip to prevent re-isolation
 
-- Bridge explosively toward the posted leg side during the attacker's weight shift for the finish, creating space to turn to the side and insert a knee shield for half guard recovery
+- Bridge explosively toward the posted leg side during the attacker's weight shift, before the arm turns, creating space to turn to the side and insert a knee shield for half guard recovery
 
 - Grip fight the figure-four by inserting the free hand between the attacker's wrist connection and peeling it apart before the lock tightens, then immediately protect the arm against the body
 

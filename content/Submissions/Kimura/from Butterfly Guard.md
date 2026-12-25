@@ -289,9 +289,9 @@ Advanced practitioners chain the Kimura attempt directly off failed or feinted b
 
 - Drive forward to stack and pass while the attacker is committed to the grip, transitioning to top position
 
-- Circle away from the Kimura side to reduce rotation while peeling the figure-four grip with your free hand
+- Before your arm turns, circle away from the Kimura side to reduce rotation while peeling the figure-four grip with your free hand
 
-- Posture up explosively while keeping the trapped arm close to your body to create distance and break the grip
+- Before the figure-four is closed, posture up while keeping the trapped arm close to your body to create distance and break the grip
 
 
 </section>

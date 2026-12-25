@@ -185,7 +185,7 @@
       {
         "step_number": 7,
         "action": "Apply finishing extension",
-        "description": "From the belly down position, arch your hips slowly and progressively toward the mat while maintaining tight knee squeeze and wrist control. The extension force hyperextends the opponent's elbow against your hip line. Apply pressure gradually, monitor for tap signals, and be prepared for immediate release. The mechanical advantage in this position is extreme - minimal force creates significant joint pressure.",
+        "description": "From the belly down position, arch your hips slowly and progressively toward the mat while maintaining tight knee squeeze and wrist control. The arch straightens the opponent's elbow against your hip line. Apply pressure gradually; when the arm is straight (if it already is, do not arch at all) or gives no more before that, hold there and wait for the tap, ready to release immediately. The mechanical advantage in this position is extreme - minimal force creates significant joint pressure.",
         "timing": "Slow progressive application over 2-4 seconds - never jerk or spike"
       }
     ],
@@ -211,7 +211,7 @@
       {
         "counter": "Rolling through the armbar during belly down rotation to escape and pass to top position",
         "effectiveness": "Low",
-        "your_response": "Maintain tight knee squeeze and wrist control throughout the rotation. If they begin to roll, follow their roll and use their momentum to complete your own rotation to belly down. The rolling escape is difficult because your knee squeeze traps their arm regardless of body orientation.",
+        "your_response": "Maintain tight knee squeeze and wrist control throughout the rotation. If they begin to roll, follow their roll without pressing on the elbow, and complete your own rotation to belly down. The rolling escape is difficult because your knee squeeze traps their arm regardless of body orientation.",
         "targets_outcome": "Closed Guard/Top"
       }
     ],
@@ -282,9 +282,9 @@
       },
       {
         "question": "What visual and tactile signs show the elbow nearing its break in the belly down finish?",
-        "answer": "As the elbow approaches its limit, you will feel the arm become rigid with muscular resistance suddenly giving way to bone-on-bone mechanical stop. The opponent's body will tense significantly, they may vocalize distress or pain, and you may feel a subtle give or pop sensation in the joint. Any of these signals requires immediate cessation of pressure. Do not wait for a verbal tap if you feel structural change in the joint.",
+        "answer": "As the elbow approaches its limit, you will feel the arm become rigid with muscular resistance suddenly giving way to bone-on-bone mechanical stop. The opponent's body will tense significantly, they may vocalize distress or pain, and you may feel a subtle give or pop sensation in the joint. Do not go looking for these signs: stop when the arm is straight or gives no more before that, and hold. Any of them means you let go at once. Do not wait for a verbal tap if you feel structural change in the joint.",
         "safety_critical": true,
-        "answer_line": "Rigid then sudden give",
+        "answer_line": "Rigid arm, hard stop at straight",
         "distractors": {
           "plausible": [
             "Arm slowly softens and relaxes",

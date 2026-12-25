@@ -143,14 +143,14 @@
     },
     {
       "variation_name": "Rolling Kneebar Transition",
-      "description": "A dynamic entry where the attacker rolls through to kneebar control during a scramble or guard pass, immediately transitioning into the finish. The momentum of the roll helps break initial defensive posture and creates a disorienting effect on the opponent.",
+      "description": "A dynamic entry where the attacker rolls through to kneebar control during a scramble or guard pass, and only then going on to the finish. The roll helps to break the initial defensive posture. Do not push your hips while you both roll, because the roll can straighten the leg by itself; begin slowly once you lie still.",
       "when_to_use": "During transitions and scrambles where the opponent's leg becomes available but static control has not yet been established. Best used when the attacker has momentum advantage."
     }
   ],
   "attacker": {
     "name": "from Kneebar Control Attacker",
     "description": "With the Kneebar already held in Kneebar Control, you first beat their bent knee. Lock a tight grip low on the leg, get your hips in, then straighten it.",
-    "overview": "Attacking with the kneebar from kneebar control requires methodical execution through a sequence of grip consolidation, posture breaking, and hip-driven extension. The attacker's primary advantage from this established control position is the ability to systematically dismantle defensive structures before committing to the finish. Unlike scramble-based entries, kneebar control provides a stable platform for reading defensive reactions and adjusting grip configurations, hip angles, and extension timing. The key to high-percentage finishes lies in patience—breaking the opponent's bent-knee defense through rhythmic hip pulses and grip adjustments before applying full extension force. Rushing the finish against a locked-out defense wastes energy and opens counter opportunities.",
+    "overview": "Attacking with the kneebar from kneebar control requires methodical execution through a sequence of grip consolidation, posture breaking, and hip-driven extension. The attacker's primary advantage from this established control position is the ability to systematically dismantle defensive structures before committing to the finish. Unlike scramble-based entries, kneebar control provides a stable platform for reading defensive reactions and adjusting grip configurations, hip angles, and extension timing. The key to high-percentage finishes lies in patience—breaking the opponent's bent-knee defense through rhythmic hip pulses and grip adjustments before the slow extension. Rushing the finish against a locked-out defense wastes energy and opens counter opportunities.",
     "key_principles": [
       "Hip connection to opponent's knee joint creates the primary fulcrum - closing this gap is the highest priority before any finish attempt",
       "Finishing force comes from hip drive and back arch, not arm strength - arms hold position while the body creates extension",
@@ -188,20 +188,20 @@
       {
         "step_number": 4,
         "action": "Straighten the captured leg",
-        "description": "Once defensive posture begins to crack, accelerate the straightening process by extending your body while maintaining tight arm control around the lower leg. Walk your grip slightly toward the ankle if needed to increase the moment arm against their remaining knee bend resistance.",
+        "description": "Once defensive posture begins to crack, go on straightening the leg slowly by extending your body while maintaining tight arm control around the lower leg. Walk your grip slightly toward the ankle if needed to increase the moment arm against their remaining knee bend resistance.",
         "timing": "2-4 seconds"
       },
       {
         "step_number": 5,
         "action": "Execute hip extension",
-        "description": "With the leg substantially straightened, drive your hips slowly forward while simultaneously arching your back and pulling the leg tight to your chest. This three-point force application creates maximum hyperextension pressure against the posterior cruciate ligament and joint capsule.",
+        "description": "With the leg substantially straightened, drive your hips slowly forward while simultaneously arching your back and pulling the leg tight to your chest. Go no further than a straight leg: past it, this three-point force tears the posterior cruciate ligament and the joint capsule.",
         "timing": "1-3 seconds"
       },
       {
         "step_number": 6,
         "action": "Complete the finish with controlled pressure",
-        "description": "Drive the hips slowly until the leg is straight, then hold there and wait for the tap. Maintain full-body control throughout—never jerk or spike the extension. Keep your legs engaged around the opponent's body to prevent last-second rotation escapes during the finishing sequence.",
-        "timing": "1-3 seconds to tap"
+        "description": "Drive the hips slowly until the leg is straight (if it already is, do not push at all) or gives no more before that, then hold there and wait for the tap. Maintain full-body control throughout—never jerk or spike the extension. Keep your legs engaged around the opponent's body to prevent last-second rotation escapes during the finishing sequence.",
+        "timing": "Slowly until the leg is straight, then hold"
       }
     ],
     "common_counters": [
@@ -234,7 +234,7 @@
       {
         "error": "Attempting full extension before breaking the opponent's bent-knee defensive posture",
         "consequence": "Opponent maintains locked-out knee defense indefinitely, wasting attacker energy while the opponent waits for grip fatigue to escape",
-        "correction": "Invest time in breaking defensive posture through rhythmic hip pulses and pulling pressure before committing to full extension force"
+        "correction": "Invest time in breaking defensive posture through rhythmic hip pulses and pulling pressure before the slow extension"
       },
       {
         "error": "Relying on arm strength to create extension force instead of hip drive and back arch",
@@ -454,7 +454,7 @@
       },
       {
         "action": "Rotate hips toward the attacker to change the extension angle and reduce hyperextension pressure on the knee",
-        "when_to_use": "When bent-knee defense is weakening or attacker is making progress toward straightening your leg through rhythmic pressure",
+        "when_to_use": "Between their pulses, while your knee is still bent; once they straighten the leg, tap",
         "targets_outcome": "Kneebar Control/Top",
         "if_successful": "Disrupts attacker's finishing angle and may create enough space to begin leg extraction or transition to a more neutral position",
         "risk": "Rotation may expose heel for heel hook if attacker reads the movement; must be combined with grip fighting"
@@ -518,7 +518,7 @@
       },
       {
         "question": "What is the safest way to tap to a kneebar to prevent knee injury?",
-        "answer": "Tap immediately using any available signal: verbal tap by clearly saying 'tap,' physical hand tap on the opponent's body or mat, foot tap if hands are trapped, or any clear vocalization of distress. Tap before you feel sharp pain in the knee—the sensation of increasing pressure near your tolerance threshold should trigger the tap, not acute pain. The knee joint can sustain permanent damage within fractions of a second once the hyperextension threshold is breached. Never try to 'tough it out' against a locked kneebar in training.",
+        "answer": "Tap immediately using any available signal: verbal tap by clearly saying 'tap,' physical hand tap on the opponent's body or mat, foot tap if hands are trapped, or any clear vocalization of distress. Tap before you feel sharp pain in the knee—a leg you can no longer keep bent should trigger the tap, not the first pain. The knee joint can sustain permanent damage within fractions of a second once the hyperextension threshold is breached. Never try to 'tough it out' against a locked kneebar in training.",
         "safety_critical": true,
         "answer_line": "Tap early, before sharp pain",
         "distractors": {
@@ -565,9 +565,9 @@
       },
       {
         "question": "Kneebar Control, bent knee, they pulse their hips: how do you respond?",
-        "answer": "Counter rhythmic hip pulses by timing your hip rotation with their pulses—as they drive forward, rotate your hips toward them to redirect the force away from direct hyperextension. Simultaneously, use your free leg to push against their hip during each pulse to create incremental separation. If their pulses are weakening your defense over time, prioritize immediate escape attempts during the brief relaxation phase between pulses rather than waiting until your hamstring endurance fails completely.",
+        "answer": "Keep the knee bent through each pulse and move only between the pulses: rotate your hips toward them when the pressure eases, never while they press. Simultaneously, use your free leg to push against their hip during each pulse to create incremental separation. If their pulses are weakening your defense over time, prioritize immediate escape attempts during the brief relaxation phase between pulses and tap as soon as they straighten the leg.",
         "safety_critical": false,
-        "answer_line": "Time hip rotation to their pulses",
+        "answer_line": "Turn hips between their pulses",
         "distractors": {
           "plausible": [
             "Brace stiff and hold the bend",

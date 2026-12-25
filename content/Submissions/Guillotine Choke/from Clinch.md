@@ -263,7 +263,7 @@ In competition, the standing guillotine creates a compelling strategic dilemma. 
 
 - Keep your posture as upright as possible—every degree your head drops below your shoulders increases the choking pressure exponentially
 
-- If the choke is locked and you cannot strip the grip, commit fully to driving forward to side control rather than staying in the danger zone
+- If the choke is locked and you cannot strip the grip, drive forward to side control once; if the pressure does not ease at once, tap
 
 - Never stop moving in the standing guillotine—static defense guarantees the finish as the attacker adjusts and tightens
 

@@ -63,7 +63,7 @@ description: "The North-South Choke from Ushiro Kesa Gatame is finished by shoul
     {
       "@type": "HowToStep",
       "name": "Apply Bilateral Compression and Finish",
-      "text": "With the position locked, apply progressive pressure by continuing to drive your hips forward and squeezing your elbows together slightly. The bicep compresses one carotid artery while the shoulder and chest compress the opposite carotid. The choke should feel tight and produce a visible defensive reaction within seconds. Apply pressure gradually and wait for the tap.",
+      "text": "With the position locked, apply progressive pressure by continuing to drive your hips forward and squeezing your elbows together slightly. The bicep compresses one carotid artery while the shoulder and chest compress the opposite carotid. The choke should feel tight and produce a visible defensive reaction within seconds. Apply pressure gradually, hold once both sides of the neck are closed and wait for the tap; if they go limp, let go at once.",
       "position": 8
     }
   ],
@@ -115,7 +115,7 @@ description: "The North-South Choke from Ushiro Kesa Gatame is finished by shoul
       "name": "How do you tell a locked blood choke from an ineffective squeeze, and what shows it is working?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A correctly locked choke produces specific physical indicators: the opponent's face changes color (reddening from venous congestion), their resistance becomes progressively weaker over 4-8 seconds, and they may exhibit involuntary twitching or body tension changes. The attacker should feel their bicep and shoulder sinking into the soft tissue on both sides of the neck without significant bone contact. If you feel your forearm pressing against the chin, jaw, or trachea, the position needs adjustment. An ineffective squeeze produces pain but no progressive weakening."
+        "text": "A correctly locked choke shows in two places: the opponent's face changes color (reddening from venous congestion), and you feel your bicep and shoulder sinking into the soft tissue on both sides of the neck without significant bone contact. If their resistance weakens or their body twitches, let go at once: they are passing out. If you feel your forearm pressing against the chin, jaw, or trachea, the position needs adjustment. An ineffective squeeze hurts the jaw or the throat instead."
       }
     },
     {
@@ -304,7 +304,7 @@ Attacking the North-South Choke from Ushiro Kesa Gatame Hold requires understand
 5. **Drop Shoulder and Head to Lock Position**: As you reach north-south alignment, drop your shoulder on the choking-arm side directly into the opponent's neck on the far-side carotid. Simultaneously drop your head to the mat on the opposite side of the choking arm. This creates a locked triangle of pressure between your bicep, shoulder, and chest that compresses both carotid arteries simultaneously. (Timing: 1-2 seconds for shoulder drop and head placement)
 6. **Establish Grip Lock**: Connect your choking hand to your free hand using a palm-to-palm grip, gable grip, or by grabbing your own bicep to lock the choking structure in place. The grip prevents the opponent from pulling your arm out and maintains the depth of the choke. Choose whichever grip allows you to maintain the deepest arm position beneath the neck. (Timing: 1-2 seconds to establish grip)
 7. **Sprawl and Drive Hips Forward**: Extend your legs behind you in a sprawl and drive your hips forward toward the opponent's head. This sprawling action increases the downward pressure through your shoulder and chest into the neck without requiring you to squeeze harder with your arms. Your bodyweight becomes the primary compression force through structural alignment. (Timing: 1-3 seconds for sprawl and pressure engagement)
-8. **Apply Bilateral Compression and Finish**: With the position locked, apply progressive pressure by continuing to drive your hips forward and squeezing your elbows together slightly. The bicep compresses one carotid artery while the shoulder and chest compress the opposite carotid. The choke should feel tight and produce a visible defensive reaction within seconds. Apply pressure gradually and wait for the tap. (Timing: 3-8 seconds for tap once locked)
+8. **Apply Bilateral Compression and Finish**: With the position locked, apply progressive pressure by continuing to drive your hips forward and squeezing your elbows together slightly. The bicep compresses one carotid artery while the shoulder and chest compress the opposite carotid. The choke should feel tight and produce a visible defensive reaction within seconds. Apply pressure gradually, hold once both sides of the neck are closed and wait for the tap; if they go limp, let go at once. (Timing: 3-8 seconds for tap once locked)
 
 
 </section>

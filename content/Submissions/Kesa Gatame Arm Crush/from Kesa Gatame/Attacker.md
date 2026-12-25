@@ -51,13 +51,13 @@ description: "For the Kesa Gatame Arm Crush, stay low with your base leg wide. S
     {
       "@type": "HowToStep",
       "name": "Apply Hip Drive and Arch",
-      "text": "Drive your hips forward into the back of the opponent's elbow while simultaneously pulling their wrist toward your chest and slightly arching your upper back. The hip pressure creates hyperextension force against the elbow joint. Apply this pressure gradually and progressively, building the crush over 2-3 seconds to allow time for the tap.",
+      "text": "Drive your hips forward into the back of the opponent's elbow while simultaneously pulling their wrist toward your chest and slightly arching your upper back. Your hip is the fulcrum behind the elbow joint. Move slowly, over 2-3 seconds or more. When the arm is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Complete the Finish",
-      "text": "Hold steady hip pressure and wait for the tap. If they resist, keep the hip fulcrum and add no force or torque. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while the arm crush stays on.",
+      "text": "Keep your hips where they are and wait for the tap. If they resist, keep the hip fulcrum and add no force or torque. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while the arm crush stays on.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "For the Kesa Gatame Arm Crush, stay low with your base leg wide. S
       "name": "How do you know your opponent's elbow is correctly placed on your hip for the arm crush?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should feel bone-on-bone contact between the back of the opponent's elbow (the olecranon process) and your hip bone (iliac crest). The arm should be completely straight with zero bend remaining, and the wrist should be pulled tight against your chest with no slack in the arm. When you begin driving your hips forward, you should feel immediate resistance from the elbow joint rather than the arm sliding or bending. If the arm compresses into soft tissue, the fulcrum is misplaced and needs adjustment."
+        "text": "You should feel bone-on-bone contact between the back of the opponent's elbow (the olecranon process) and your hip bone (iliac crest). The arm should be completely straight with zero bend remaining, and the wrist should be pulled tight against your chest with no slack in the arm. When you begin driving your hips forward, you should feel immediate resistance from the elbow joint rather than the arm sliding or bending. That resistance is the end: stop there, hold and wait for the tap. If the arm compresses into soft tissue, the fulcrum is misplaced and needs adjustment."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "For the Kesa Gatame Arm Crush, stay low with your base leg wide. S
       "name": "They rotate the wrist to slip the elbow off your hip — what grip adjustment stops this?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately pronate their hand so the palm faces the ceiling by rotating your grip on their wrist, which locks the elbow in the most vulnerable hyperextension plane and prevents them from turning the joint to relieve pressure. Simultaneously squeeze your elbows tighter together to clamp the arm against your torso, eliminating the rotational freedom they need. If they continue fighting the grip, add a figure-four control around their forearm for maximum wrist immobilization before reapplying the hip drive."
+        "text": "Immediately pronate their hand so the palm faces the ceiling by rotating your grip on their wrist, which locks the elbow in the most vulnerable hyperextension plane and prevents them from turning the joint to relieve pressure. Simultaneously squeeze your elbows tighter together to clamp the arm against your torso, eliminating the rotational freedom they need. If they continue fighting the grip, add a figure-four control around their forearm for maximum wrist immobilization and do not push your hips into an arm that is straight already."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "For the Kesa Gatame Arm Crush, stay low with your base leg wide. S
       "name": "What common finishing error lets opponents survive the Kesa Gatame Arm Crush?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common error is leaving slack in the arm—a slight bend at the elbow or space between the arm and the attacker's torso absorbs all the crushing pressure without stressing the joint. Practitioners often feel they have the arm positioned correctly but fail to eliminate the final few degrees of bend before applying hip drive. The fix is to pull the wrist firmly into the chest while pressing the shoulder away with armpit pressure until the arm is completely rigid against your body, then confirm bone-on-bone contact at the elbow before driving the hips."
+        "text": "The most common error is leaving slack in the arm—a slight bend at the elbow or space between the arm and the attacker's torso absorbs all the crushing pressure without stressing the joint. Practitioners often feel they have the arm positioned correctly but fail to eliminate the final few degrees of bend before applying hip drive. The fix is to pull the wrist firmly into the chest while pressing the shoulder away with armpit pressure until the arm is completely rigid against your body, with bone-on-bone contact at the elbow. That is already the end: with the arm straight your hips only hold, they do not push."
       }
     }
   ]
@@ -237,8 +237,8 @@ Executing the Kesa Gatame Arm Crush requires precise arm isolation and hip posit
 3. **Straighten and Position the Arm**: Pull the opponent's wrist toward your chest while using your armpit pressure to push their shoulder away, straightening their arm across your torso. The arm should lay flat against your chest with the palm facing upward and the elbow pointing toward your hip. Eliminate all bend in the arm. (Timing: 2-4 seconds of controlled adjustment)
 4. **Seat the Elbow Against Your Hip**: Walk the opponent's elbow into position so that the back of their elbow joint sits directly against your hip bone or the crest of your iliac bone. This creates the fulcrum point that the entire submission depends upon. Adjust your hip position if needed to ensure bone-on-bone contact at the elbow. (Timing: 1-3 seconds of precise placement)
 5. **Lock the Arm Tight Against Your Body**: Clamp the opponent's arm tightly against your torso by squeezing your elbows together and pulling the wrist firmly into your chest. There should be zero slack—the arm must be completely immobilized against your body with the elbow locked onto your hip fulcrum. This is the point of no return for the opponent. (Timing: 1-2 seconds to secure)
-6. **Apply Hip Drive and Arch**: Drive your hips forward into the back of the opponent's elbow while simultaneously pulling their wrist toward your chest and slightly arching your upper back. The hip pressure creates hyperextension force against the elbow joint. Apply this pressure gradually and progressively, building the crush over 2-3 seconds to allow time for the tap. (Timing: 2-4 seconds of progressive pressure)
-7. **Complete the Finish**: Hold steady hip pressure and wait for the tap. If they resist, keep the hip fulcrum and add no force or torque. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while the arm crush stays on. (Timing: 1-3 seconds to completion)
+6. **Apply Hip Drive and Arch**: Drive your hips forward into the back of the opponent's elbow while simultaneously pulling their wrist toward your chest and slightly arching your upper back. Your hip is the fulcrum behind the elbow joint. Move slowly, over 2-3 seconds or more. When the arm is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap. (Timing: 2-4 seconds, slowly, then hold)
+7. **Complete the Finish**: Keep your hips where they are and wait for the tap. If they resist, keep the hip fulcrum and add no force or torque. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while the arm crush stays on. (Timing: Hold; let go at once at the tap)
 
 
 </section>
@@ -284,7 +284,7 @@ Executing the Kesa Gatame Arm Crush requires precise arm isolation and hip posit
 ### 2. Attempting the crush with the arm still bent at the elbow rather than fully straightened
 
 - **Consequence**: The compression force disperses through the bent joint without creating hyperextension pressure, and the opponent easily retracts their arm
-- **Correction**: Fully straighten the arm by pulling the wrist while pushing the shoulder before attempting any hip pressure—the arm must be completely extended for the fulcrum to function
+- **Correction**: Fully straighten the arm by pulling the wrist while pushing the shoulder before attempting any hip pressure—when it is fully straight, your hips only hold it there and do not push
 
 ### 3. Positioning the elbow against soft tissue (stomach or thigh) rather than bone (hip or iliac crest)
 

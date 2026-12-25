@@ -51,7 +51,7 @@ description: "The Darce Choke from Overhook Control turns your overhook into a c
     {
       "@type": "HowToStep",
       "name": "Apply Finishing Pressure",
-      "text": "Squeeze your elbows together while continuing to sprawl your hips away from the opponent. The compression comes from three simultaneous forces: your forearm blade on the near carotid, your bicep on the far carotid, and your shoulder driving downward on the trapped side. Apply pressure slowly and progressively over 3-5 seconds to allow time for tap recognition.",
+      "text": "Squeeze your elbows together while continuing to sprawl your hips away from the opponent. The compression comes from three simultaneous forces: your forearm blade on the near carotid, your bicep on the far carotid, and your shoulder driving downward on the trapped side. Apply pressure slowly and progressively over 3-5 seconds to allow time for tap recognition. When these three have closed the neck, stop moving your hips back and hold. Open the figure-four at once at the tap, or if they go limp or quiet.",
       "position": 6
     }
   ],
@@ -79,7 +79,7 @@ description: "The Darce Choke from Overhook Control turns your overhook into a c
       "name": "What tells you your Darce is set as a blood choke, not a windpipe crush?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When positioned correctly as a blood choke, the forearm blade sits against the lateral neck over the sternocleidomastoid muscle rather than centered on the trachea. The opponent will not cough or gasp for air but instead will feel immediate lightheadedness and pressure behind their eyes. If you hear choking or gagging sounds, your forearm is too far forward on the throat and you need to adjust the angle laterally to target the carotid arteries instead."
+        "text": "When positioned correctly as a blood choke, the forearm blade sits against the lateral neck over the sternocleidomastoid muscle rather than centered on the trachea. The opponent will not cough or gasp for air, and the pressure sits on the two sides of the neck. Do not wait for them to feel lightheaded: that comes just before they pass out. If you hear choking or gagging sounds, your forearm is too far forward on the throat and you need to adjust the angle laterally to target the carotid arteries instead."
       }
     },
     {
@@ -290,7 +290,7 @@ Executing the Darce Choke from Overhook Control requires converting your existin
 3. **Thread Choking Arm**: Release your overhook hand grip while maintaining the armpit seal and immediately thread that same arm underneath the opponent's chin and neck. Your forearm should pass beneath their throat with your palm facing upward. Drive the arm through until your hand emerges on the far side of their neck, past the opposite shoulder. Keep constant pressure to prevent them from lifting their chin. (Timing: 1-2 seconds - must be swift to prevent defensive response)
 4. **Establish Figure-Four Grip**: Connect your choking hand to the bicep of your opposite arm by reaching through and gripping firmly. Your opposite hand then comes behind the opponent's head or on top of their skull to complete the figure-four lock. Ensure the blade of your forearm sits directly against the carotid artery on the near side while your bicep compresses the far side carotid. (Timing: 1 second - lock the grip immediately upon threading through)
 5. **Adjust Body Angle and Sprawl**: Once the figure-four is locked, begin sprawling your hips backward and away from the opponent to create the extension that tightens the choke. Your chest should remain heavy on their shoulder and upper back. Walk your feet backward to flatten your body against the mat, which drives your shoulder weight into the choke and prevents them from rolling or posturing out. (Timing: 2-3 seconds of progressive sprawl)
-6. **Apply Finishing Pressure**: Squeeze your elbows together while continuing to sprawl your hips away from the opponent. The compression comes from three simultaneous forces: your forearm blade on the near carotid, your bicep on the far carotid, and your shoulder driving downward on the trapped side. Apply pressure slowly and progressively over 3-5 seconds to allow time for tap recognition. (Timing: 3-5 seconds progressive squeeze - monitor for tap)
+6. **Apply Finishing Pressure**: Squeeze your elbows together while continuing to sprawl your hips away from the opponent. The compression comes from three simultaneous forces: your forearm blade on the near carotid, your bicep on the far carotid, and your shoulder driving downward on the trapped side. Apply pressure slowly and progressively over 3-5 seconds to allow time for tap recognition. When these three have closed the neck, stop moving your hips back and hold. Open the figure-four at once at the tap, or if they go limp or quiet. (Timing: 3-5 seconds progressive squeeze - monitor for tap)
 
 
 </section>

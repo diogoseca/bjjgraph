@@ -21,7 +21,7 @@ description: "A Heel Hook from Kneebar Control keeps real kneebar pressure until
     {
       "@type": "HowToStep",
       "name": "Maintain kneebar pressure",
-      "text": "Continue applying genuine kneebar pressure to force the opponent into a deep bent-knee defensive posture. Pull their leg tight to your chest and drive your hips forward to maintain the threat. This is not a feint — apply enough pressure that the opponent must commit fully to bending their knee to survive.",
+      "text": "Continue applying genuine kneebar pressure, slowly and never past the first resistance of the knee, to force the opponent into a deep bent-knee defensive posture. Pull their leg tight to your chest and drive your hips forward to maintain the threat. This is not a feint — apply enough pressure that the opponent must commit fully to bending their knee to survive.",
       "position": 1
     },
     {
@@ -51,13 +51,13 @@ description: "A Heel Hook from Kneebar Control keeps real kneebar pressure until
     {
       "@type": "HowToStep",
       "name": "Clamp and begin rotation",
-      "text": "Squeeze your elbows together, pull the heel tight to your chest, and begin applying slow rotational pressure using your entire upper body — not just your arms. The rotation should come from your torso turning, transmitting force through your locked arms into the heel and creating torsion at the knee. Apply pressure progressively over several seconds.",
+      "text": "Squeeze your elbows together, pull the heel tight to your chest, and begin applying slow rotational pressure using your entire upper body — not just your arms. The rotation should come from your torso turning, transmitting force through your locked arms into the heel and creating torsion at the knee. Turn slowly, and only until the slack is gone: then hold there and wait for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
-      "name": "Finish with controlled torque",
-      "text": "Complete the submission by continuing the slow rotational pressure while maintaining your leg entanglement. Keep your legs controlling the opponent's hip to prevent them from rotating with the torque. The finish requires minimal additional movement once the grip and angle are correct — small adjustments in torque are sufficient. In training, wait for the tap and release immediately.",
+      "name": "Hold and wait for the tap",
+      "text": "Keep the heel where it is while maintaining your leg entanglement. Keep your legs controlling the opponent's hip to prevent them from rotating with the torque. Do not turn any further: there is hardly any warning before the knee gives. Release immediately at the tap; if none comes, let go.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "A Heel Hook from Kneebar Control keeps real kneebar pressure until
       "name": "What physical indicators suggest the heel hook is approaching the breaking point?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include feeling the opponent's knee begin to rotate involuntarily with your torque, sensing a sudden loss of muscular resistance as ligaments reach their elastic limit, and the opponent's body stiffening reflexively. In training, you must stop well before these indicators become apparent — the moment you feel the knee beginning to give rotationally, immediately reduce pressure and wait for the tap. Heel hooks cause damage before pain signals arrive."
+        "text": "The sign to act on is the first resistance once the slack is gone: stop there, hold and wait for the tap. If the opponent's knee begins to rotate with your torque, or the resistance is suddenly lost, the ligaments are at their limit already: let go at once. Heel hooks cause damage before pain signals arrive. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -310,13 +310,13 @@ Attacking the heel hook from kneebar control requires reading your opponent's de
 
 <p class="section-subtitle">How do you execute Heel Hook from Kneebar Control step by step?</p>
 
-1. **Maintain kneebar pressure**: Continue applying genuine kneebar pressure to force the opponent into a deep bent-knee defensive posture. Pull their leg tight to your chest and drive your hips forward to maintain the threat. This is not a feint — apply enough pressure that the opponent must commit fully to bending their knee to survive. (Timing: 2-3 seconds of sustained kneebar threat)
+1. **Maintain kneebar pressure**: Continue applying genuine kneebar pressure, slowly and never past the first resistance of the knee, to force the opponent into a deep bent-knee defensive posture. Pull their leg tight to your chest and drive your hips forward to maintain the threat. This is not a feint — apply enough pressure that the opponent must commit fully to bending their knee to survive. (Timing: 2-3 seconds of sustained kneebar threat)
 2. **Identify heel exposure**: As the opponent bends their knee to defend, observe which direction their foot is pointing and which side of the heel is accessible. Determine whether the inside or outside heel hook angle is available based on your leg configuration and their foot position. The heel should be within arm's reach without releasing your entanglement. (Timing: 1-2 seconds of assessment while maintaining pressure)
 3. **Thread near arm under ankle**: Reach your near-side arm under the opponent's ankle, threading between their Achilles tendon and calf muscle. Your forearm should contact the back of their heel with your wrist positioned to cup the heel bone. Keep your other arm maintaining the leg hug to prevent any extraction attempt during this transition. (Timing: 1-2 seconds for smooth arm threading)
 4. **Secure heel hook grip**: Establish a figure-four or S-grip by bringing your other hand to reinforce the heel grip. Your near-side wrist cups the heel while your far-side hand grabs your own wrist or forearm. Pinch your elbows tightly together to lock the heel in place — any looseness in the grip allows the opponent to rotate their foot free. (Timing: 1-2 seconds to lock the grip configuration)
 5. **Adjust hip angle for rotation**: Shift your hips slightly to align your torso with the rotational attack vector. Your body should be angled so that a twisting motion of your torso and arms creates torsion at the opponent's knee rather than at their ankle. Tighten your leg entanglement to prevent the opponent from rotating their hips to relieve the coming pressure. (Timing: 1 second of precise positional adjustment)
-6. **Clamp and begin rotation**: Squeeze your elbows together, pull the heel tight to your chest, and begin applying slow rotational pressure using your entire upper body — not just your arms. The rotation should come from your torso turning, transmitting force through your locked arms into the heel and creating torsion at the knee. Apply pressure progressively over several seconds. (Timing: 3-5 seconds of slow, progressive rotational pressure)
-7. **Finish with controlled torque**: Complete the submission by continuing the slow rotational pressure while maintaining your leg entanglement. Keep your legs controlling the opponent's hip to prevent them from rotating with the torque. The finish requires minimal additional movement once the grip and angle are correct — small adjustments in torque are sufficient. In training, wait for the tap and release immediately. (Timing: 2-3 seconds to completion or tap)
+6. **Clamp and begin rotation**: Squeeze your elbows together, pull the heel tight to your chest, and begin applying slow rotational pressure using your entire upper body — not just your arms. The rotation should come from your torso turning, transmitting force through your locked arms into the heel and creating torsion at the knee. Turn slowly, and only until the slack is gone: then hold there and wait for the tap. (Timing: 3-5 seconds, slowly, until the slack is gone)
+7. **Hold and wait for the tap**: Keep the heel where it is while maintaining your leg entanglement. Keep your legs controlling the opponent's hip to prevent them from rotating with the torque. Do not turn any further: there is hardly any warning before the knee gives. Release immediately at the tap; if none comes, let go. (Timing: Hold without turning further; let go at once at the tap)
 
 
 </section>
@@ -340,7 +340,7 @@ Attacking the heel hook from kneebar control requires reading your opponent's de
 
 <p class="section-subtitle">How might your opponent defend against Heel Hook from Kneebar Control?</p>
 
-- **Boot defense — opponent straightens leg forcefully during grip transition to prevent heel capture** (Effectiveness: High) - Your Response: Maintain leg entanglement and return to kneebar pressure on the now-straightened leg. The boot defense re-exposes the knee to extension, allowing you to cycle back to the kneebar and force another bent-knee reaction. → Leads to [[Positions/Kneebar Control]]
+- **Boot defense — opponent straightens leg forcefully during grip transition to prevent heel capture** (Effectiveness: High) - Your Response: Maintain leg entanglement and hold the now-straightened leg: do not press on a knee that is straight already, hold and wait for the tap. The boot defense re-exposes the knee to extension, allowing you to cycle back to the kneebar and force another bent-knee reaction. → Leads to [[Positions/Kneebar Control]]
 - **Hip rotation — opponent rotates hips in the direction of heel hook torque to relieve rotational pressure** (Effectiveness: Medium) - Your Response: Follow their rotation with your legs and maintain the entanglement. If they rotate far enough, transition to the opposite-side heel hook angle or redirect to a toe hold. Their rotation often exposes the opposite heel. → Leads to [[Positions/Kneebar Control]]
 - **Grip fighting — opponent reaches down to strip your hands from the heel before the grip locks** (Effectiveness: Medium) - Your Response: Secure the grip faster by pre-positioning your hands during the kneebar attack phase. If they commit both hands to grip fighting, their weight shifts forward, potentially creating sweep opportunities from the bottom entanglement. → Leads to [[Positions/Kneebar Control]]
 - **Full leg extraction — opponent explosively pulls their entire leg free from the entanglement** (Effectiveness: Low) - Your Response: If the opponent fully extracts, immediately recover guard by inserting butterfly hooks or transitioning to single leg X-guard before they can consolidate a passing position. Use the momentum of their extraction to initiate a sweep. → Leads to [[Positions/Closed Guard]]

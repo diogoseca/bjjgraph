@@ -77,7 +77,7 @@ description: "A trapped arm takes away many Guillotine defenses. Against the Arm
       "name": "Your arm is trapped in the guillotine from front headlock and pressure builds—what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately tuck your chin hard toward the trapped arm shoulder to reduce compression surface. Simultaneously post your free hand on the opponent's hip and drive upward to create posture while turning your entire body toward the trapped arm side. This rotational movement creates an angle where the trapped arm can begin sliding free along your neck. If posturing fails, commit to driving forward to stack the attacker and relieve the choking angle. Do not waste time on half-measures—choose your escape path and commit fully."
+        "text": "Immediately tuck your chin hard toward the trapped arm shoulder to reduce compression surface. Simultaneously post your free hand on the opponent's hip and drive upward to create posture while turning your entire body toward the trapped arm side. This rotational movement creates an angle where the trapped arm can begin sliding free along your neck. If posturing fails, commit to driving forward to stack the attacker and relieve the choking angle. Do not waste time on half-measures—choose your escape path and commit fully. If the pressure on both sides of your neck does not ease at once, tap."
       }
     },
     {
@@ -278,7 +278,7 @@ Defending the arm-in guillotine from front headlock is one of the most urgent de
 - **When to use**: When the attacker is attempting to finish and you cannot posture up or break the grip, as a last-resort defensive measure
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Stacking pressure relieves the choking angle, and the forward drive can lead to passing the attacker's guard or forcing them to release to avoid being flattened
-- **Risk**: If the attacker maintains top position and adjusts angle, the forward drive can increase choking pressure. Must be committed and explosive to succeed.
+- **Risk**: If the attacker maintains top position and adjusts angle, the forward drive can increase choking pressure. One committed try: if the pressure does not ease at once, tap.
 
 
 
@@ -305,7 +305,7 @@ Defending the arm-in guillotine from front headlock is one of the most urgent de
 
 ### → [[Positions/Closed Guard]]
 
-Drive forward explosively while turning toward the trapped arm side to relieve choke pressure. Stack the attacker and use the forward momentum to pass their legs and establish top position, forcing them to release the grip or end up in a compromised closed guard bottom.
+Before the choke is sealed, drive forward while turning toward the trapped arm side. Stack the attacker and use the forward momentum to pass their legs and establish top position, forcing them to release the grip or end up in a compromised closed guard bottom.
 
 ### → [[Positions/Front Headlock]]
 
@@ -339,7 +339,7 @@ Posture up with your free arm while extracting the trapped arm through turning a
 ### 4. Failing to tuck chin toward the trapped arm side
 
 - **Consequence**: Exposed neck provides maximum surface area for carotid compression, dramatically accelerating the effectiveness of the choke and reducing your available response time
-- **Correction**: Immediately tuck your chin firmly toward the shoulder of your trapped arm. This reduces the compression surface, buys additional seconds of consciousness, and makes it harder for the attacker to seat their wrist blade against the carotid.
+- **Correction**: Immediately tuck your chin firmly toward the shoulder of your trapped arm. This reduces the compression surface, buys you time for one escape, and makes it harder for the attacker to seat their wrist blade against the carotid.
 
 
 

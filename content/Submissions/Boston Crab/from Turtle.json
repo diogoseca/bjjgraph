@@ -203,7 +203,7 @@
       {
         "step_number": 5,
         "action": "Establish seated control position",
-        "description": "Continue sitting back until you reach a seated position with your weight posted back on your hands or full seated posture. Opponent's legs should be elevated and their lower back creating an arch. Their hips are off the mat and spine is in hyperextension. Maintain steady pressure without increasing - at this point pressure is already significant.",
+        "description": "Continue sitting back until you reach a seated position with your weight posted back on your hands or full seated posture. Opponent's legs should be elevated and their lower back creating an arch. Their hips are off the mat and spine is in hyperextension. If their lower back resists before you sit, stop there: the first resistance is the end. Maintain steady pressure without increasing - at this point pressure is already significant.",
         "timing": "3-4 seconds"
       },
       {
@@ -397,7 +397,7 @@
       },
       {
         "question": "What physical indicators tell you the opponent is approaching the breaking point in a Boston Crab?",
-        "answer": "Key indicators include: visible arching of the lumbar spine creating a pronounced curve in the lower back, opponent's hips elevating significantly off the mat, tensing of the abdominal and hip flexor muscles as they attempt to resist extension, verbal communication of discomfort, decreased resistance in the legs indicating muscle fatigue, and any tapping signals. In training, you should recognize these early indicators and reduce pressure before maximum stress. The submission is complete when opponent taps - never push to actual structural failure. Recognizing the approach to breaking point allows for controlled pressure application.",
+        "answer": "Key indicators include: visible arching of the lumbar spine creating a pronounced curve in the lower back, opponent's hips elevating significantly off the mat, tensing of the abdominal and hip flexor muscles as they attempt to resist extension, verbal communication of discomfort, decreased resistance in the legs indicating muscle fatigue, and any tapping signals. Stop sitting back at the first resistance, before any of these signs. A word or a sound of discomfort is a tap: take the pressure off at once. The submission is complete when opponent taps - never push to actual structural failure. Recognizing the approach to breaking point allows for controlled pressure application.",
         "safety_critical": true,
         "answer_line": "Arched back, elevated hips, tapping",
         "distractors": {
@@ -427,9 +427,9 @@
       },
       {
         "question": "Your opponent tries to roll to either side in the Boston Crab—how do you counter?",
-        "answer": "Counter the roll by immediately shifting your base in the opposite direction of their roll attempt, using your body weight to pin their hips in place. If they roll right, shift your weight and base left while pulling their ankles in that direction. You can also prevent rolling by keeping their ankles centered and elevating their hips higher - the more their hips are elevated, the less rotational momentum they can generate. If they successfully initiate a roll, follow the roll and transition to back control or leg entanglement rather than fighting against the rotation and potentially injuring the spine through twisting forces.",
+        "answer": "Counter the roll by immediately shifting your base in the opposite direction of their roll attempt, using your body weight to pin their hips in place. If they roll right, shift your weight and base left while pulling their ankles in that direction. You can also prevent rolling by keeping their ankles centered. Do not lift their hips higher for it: that bends the lower back further. If they successfully initiate a roll, follow the roll and transition to back control or leg entanglement rather than fighting against the rotation and potentially injuring the spine through twisting forces.",
         "safety_critical": false,
-        "answer_line": "Base opposite, elevate hips",
+        "answer_line": "Base opposite, ankles centered",
         "distractors": {
           "plausible": [
             "Squeeze their knees together",
@@ -442,7 +442,7 @@
       },
       {
         "question": "What body positioning separates a finishing Boston Crab from a control-only one?",
-        "answer": "A control-only Boston Crab maintains leg control with moderate hip elevation but minimal sit-back depth - your torso remains relatively upright and opponent's spine has only slight extension. A finishing Boston Crab requires full seat commitment where your hips are completely below your shoulders, creating maximum lever arm length. The transition from control to finish occurs when you commit your weight backward past the tipping point where opponent's lumbar spine moves into significant hyperextension. In training, you should demonstrate the finishing position exists without fully loading it - show you could finish without actually applying maximum pressure.",
+        "answer": "A control-only Boston Crab maintains leg control with moderate hip elevation but minimal sit-back depth - your torso remains relatively upright and opponent's spine has only slight extension. A finishing Boston Crab requires full seat commitment where your hips are completely below your shoulders, creating maximum lever arm length. The transition from control to finish occurs when you commit your weight backward past the tipping point where opponent's lumbar spine moves into significant hyperextension. In training, you should demonstrate the finishing position exists without fully loading it - show you could finish without actually applying maximum pressure, and stop at the first resistance in their lower back.",
         "safety_critical": false,
         "answer_line": "Full seat, hips below shoulders",
         "distractors": {
@@ -539,7 +539,7 @@
     ],
     "escape_paths": [
       "Extract one or both legs from attacker's control and immediately recover to strong turtle position with knees underneath hips",
-      "Roll through the submission attempt to disrupt attacker's base and scramble to guard recovery or neutral standing position",
+      "Roll during the step-over, before the attacker sits back, to disrupt attacker's base and scramble to guard recovery or neutral standing position",
       "Forward crawl explosively before step-over completes to break the entire attack chain and return to standard turtle defense"
     ],
     "favorable_outcomes": [
@@ -571,7 +571,7 @@
       {
         "error": "Failing to tap early when spinal pressure is felt",
         "consequence": "Spinal compression has a narrow window between discomfort and structural damage. Waiting too long to tap risks disc herniation or muscle tears that may not be immediately apparent.",
-        "correction": "Tap as soon as you feel legitimate lower back pressure that you cannot reduce through defensive movement. There is no ego benefit to absorbing spinal compression. In training, tap early and reset. In competition, tap when defense has failed rather than risking long-term spinal injury."
+        "correction": "Tap as soon as you feel pressure in your lower back. There is no ego benefit to absorbing spinal compression. That holds in competition too: no match is worth a spinal injury."
       }
     ],
     "flashcards": [
@@ -607,7 +607,7 @@
       },
       {
         "question": "When should you tap to a Boston Crab in training, and why is early tapping critical here?",
-        "answer": "You should tap as soon as you feel legitimate lower back pressure that you cannot reduce through active defensive movement such as knee retraction or rolling. Early tapping is critical because there is very little margin between discomfort and structural damage: disc herniation can occur without any dramatic pain signal. Additionally, the damage may not be immediately apparent - you might feel only moderate discomfort during the submission but develop significant symptoms hours or days later. Training is never worth a spinal injury.",
+        "answer": "You should tap as soon as you feel pressure in your lower back. Pulling the knees in and rolling belong before the attacker sits back. Early tapping is critical because there is very little margin between discomfort and structural damage: disc herniation can occur without any dramatic pain signal. Additionally, the damage may not be immediately apparent - you might feel only moderate discomfort during the submission but develop significant symptoms hours or days later. Training is never worth a spinal injury.",
         "safety_critical": true,
         "answer_line": "Tap at first real back pressure",
         "distractors": {

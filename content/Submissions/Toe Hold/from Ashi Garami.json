@@ -191,8 +191,8 @@
       {
         "step_number": 6,
         "action": "Apply progressive finishing pressure with full body mechanics",
-        "description": "Drive your hips slightly forward while continuing the medial rotation to create compound pressure on the ankle joint. The combination of rotational torque and linear pressure through the foot produces the breaking mechanism. Maintain steady, increasing force rather than jerking or pulsing. In training, apply incrementally and wait for the tap signal before any significant pressure increase.",
-        "timing": "5-7 seconds to completion"
+        "description": "Drive your hips slightly forward while continuing the medial rotation to create compound pressure on the ankle joint. The combination of rotational torque and linear pressure through the foot produces the breaking mechanism. Turn slowly, without jerking or pulsing, and only until the slack is gone: then hold there and wait for the tap. If none comes, add nothing: let go.",
+        "timing": "5-7 seconds at least, then hold"
       }
     ],
     "common_counters": [
@@ -211,7 +211,7 @@
       {
         "counter": "Rolling toward you - opponent rotates their body toward you to relieve rotational pressure on the ankle",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll by adjusting your hip angle and maintaining the rotational vector relative to their new body position. Their roll often exposes the heel for a transition to heel hook if you release the toe hold grip.",
+        "your_response": "Follow the roll by adjusting your hip angle, without turning the foot any further until they lie still: their roll already twists it. Their roll often exposes the heel for a transition to heel hook if you release the toe hold grip.",
         "targets_outcome": "Ashi Garami/Top"
       },
       {
@@ -230,7 +230,7 @@
       {
         "error": "Applying explosive rotational force instead of gradual progressive pressure",
         "consequence": "Causes sudden ligament tears before the opponent can tap, creating serious injury risk especially to the Lisfranc joint and lateral ankle ligaments",
-        "correction": "Build rotational pressure over 5-7 seconds minimum, using torso rotation rather than arm jerking, and pause at each increment to allow tap opportunity"
+        "correction": "Build rotational pressure over 5-7 seconds minimum, using torso rotation rather than arm jerking, pause at each increment to allow tap opportunity, and stop when the slack is gone"
       },
       {
         "error": "Neglecting knee line control before applying rotational pressure to the foot",
@@ -323,7 +323,7 @@
       },
       {
         "question": "What are the key safety considerations when applying the toe hold in training?",
-        "answer": "Apply pressure extremely slowly over 5-7 seconds minimum from grip to finish. Never grip individual toes. Never use explosive rotational force. Always cup across the ball of foot distributing force across multiple structures. Pause at each pressure increment to allow tap opportunity. The Lisfranc joint can suffer catastrophic injury from sudden force that requires surgical intervention.",
+        "answer": "Apply pressure extremely slowly over 5-7 seconds minimum from grip to finish. Never grip individual toes. Never use explosive rotational force. Always cup across the ball of foot distributing force across multiple structures. Pause at each pressure increment to allow tap opportunity. When the slack is gone, stop and hold. The Lisfranc joint can suffer catastrophic injury from sudden force that requires surgical intervention.",
         "safety_critical": true,
         "answer_line": "Slow, cup ball, never grip toes",
         "distractors": {
@@ -383,7 +383,7 @@
       },
       {
         "question": "What is the point of no return for the defender once the toe hold is properly applied?",
-        "answer": "The point of no return is when the figure-four is locked, the knee line is pinched at 90 degrees, and medial rotation begins loading the ankle. With correct wrist-to-wrist connection and the lateral ankle ligaments already under load, the defender has very limited escape options. At this point, the defender should strongly consider tapping rather than fighting a fully locked submission to avoid ligament damage.",
+        "answer": "The point of no return is when the figure-four is locked, the knee line is pinched at 90 degrees, and medial rotation begins loading the ankle. With correct wrist-to-wrist connection and the lateral ankle ligaments already under load, the defender has very limited escape options. At this point the defender should tap at once, and you stop turning, hold and wait for it.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -398,7 +398,7 @@
       },
       {
         "question": "They roll toward you during your ashi garami toe hold finish: what stops the escape?",
-        "answer": "Follow their roll by adjusting your hip angle to maintain the rotational vector relative to their new body orientation. Your torso must rotate with them so the figure-four continues applying medial force on the foot. If they roll far enough to fully neutralize the angle, consider releasing the toe hold and transitioning to a heel hook since their roll often exposes the heel.",
+        "answer": "Follow their roll by adjusting your hip angle to maintain the rotational vector relative to their new body orientation. Your torso rotates with them so that the figure-four keeps its place, without turning the foot any further: their roll already twists it. If they roll far enough to fully neutralize the angle, consider releasing the toe hold and transitioning to a heel hook since their roll often exposes the heel.",
         "safety_critical": false,
         "answer_line": "Rotate hips to follow their roll",
         "distractors": {
@@ -490,14 +490,14 @@
       },
       {
         "action": "Leg straightening with hip escape - extend your trapped leg forcefully while shrimping away to break the knee line clamp",
-        "when_to_use": "When both the figure-four grip and knee line control are established but the finish has not progressed past initial rotation",
+        "when_to_use": "When both the figure-four grip and knee line control are established but the foot does not turn yet; once it turns, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Extended leg denies the bent-knee angle required for toe hold mechanics, potentially leading to full disengagement from the entanglement",
         "risk": "The straightened leg may be vulnerable to a straight ankle lock transition if the opponent releases the toe hold and switches attacks"
       },
       {
         "action": "Roll toward the attacker to neutralize the rotational angle and relieve pressure on the ankle ligaments",
-        "when_to_use": "At the first rotation, before the figure-four is fully locked; if the roll does not relieve the pressure at once, tap",
+        "when_to_use": "Before the figure-four is fully locked and before the foot turns; once it turns, tap",
         "targets_outcome": "Ashi Garami/Top",
         "if_successful": "Rolling toward the attacker removes the medial rotational force from the ankle and may create enough slack to begin grip stripping",
         "risk": "The roll can expose your heel to a heel hook transition if the attacker reads the movement and releases the toe hold grip"
@@ -507,7 +507,7 @@
       "Retract foot and curl toes to prevent figure-four grip establishment before rotational pressure begins",
       "Strip the figure-four grip at the wrist connection using both hands while the knee line is still loose",
       "Straighten the trapped leg with a hip escape to deny the bent-knee mechanics required for the toe hold finish",
-      "Roll toward the attacker to neutralize the rotational angle and create space for grip disengagement"
+      "Before the foot turns, roll toward the attacker to neutralize the rotational angle and create space for grip disengagement"
     ],
     "favorable_outcomes": [
       {
@@ -538,7 +538,7 @@
       {
         "error": "Using only one hand to strip a fully established figure-four grip",
         "consequence": "Insufficient force to break the wrist-to-wrist connection, wasting time and energy while the rotational pressure continues building",
-        "correction": "Commit both hands to grip stripping when the figure-four is locked. Accept the temporary loss of your own offensive grips to address the immediate submission threat"
+        "correction": "Commit both hands to grip stripping when the figure-four is locked and the foot does not turn yet; once it turns, tap. Accept the temporary loss of your own offensive grips to address the immediate submission threat"
       }
     ],
     "flashcards": [
@@ -574,7 +574,7 @@
       },
       {
         "question": "What defensive options are available against the toe hold at different stages of the attack?",
-        "answer": "Before grip contact: retract foot and curl toes. After cup grip but before figure-four: strip the single hand grip. After figure-four establishment: use both hands to pry the wrist connection apart. After knee line is clamped: straighten your leg with a hip escape to deny bent-knee mechanics. At the first rotation: roll toward the attacker to neutralize the angle; if that does not relieve the pressure at once, tap.",
+        "answer": "Before grip contact: retract foot and curl toes. After cup grip but before figure-four: strip the single hand grip. After figure-four establishment: use both hands to pry the wrist connection apart. After knee line is clamped: straighten your leg with a hip escape to deny bent-knee mechanics. Before the foot turns: roll toward the attacker to neutralize the angle. Once it turns, tap.",
         "safety_critical": false,
         "answer_line": "Stage-matched defense, then tap",
         "distractors": {

@@ -1,6 +1,6 @@
 {
   "name": "Kneebar from Half Guard",
-  "summary": "The Kneebar from Half Guard is a leg-lock submission where the bottom player isolates the opponent's trapped leg and arches the hips against the front of the knee to hyperextend the joint until they tap.",
+  "summary": "The Kneebar from Half Guard is a leg-lock submission where the bottom player isolates the opponent's trapped leg and arches the hips just above the kneecap until the knee gives no more, then holds for the tap.",
   "description": "The Kneebar from Half Guard begins underneath with a deep underhook. Shrimp toward the trapped leg until you lie across it, then press your hips into the knee.",
   "tags": [
     "bjj",
@@ -200,7 +200,7 @@
       {
         "step_number": 6,
         "action": "Apply progressive hip extension to finish",
-        "description": "With all controls in place, initiate the finish by arching your hips upward while maintaining the opponent's leg position. Drive your hips up toward the ceiling while simultaneously pulling their ankle or foot toward your chest. The combination creates hyperextension at the knee joint across the fulcrum point of your body. Apply pressure SLOWLY and progressively—this is not a sudden jerk but a steady increase in tension. Watch for the tap signal and be prepared to release immediately. The finish comes from hip thrust, not from pulling the leg down with your arms.",
+        "description": "With all controls in place, initiate the finish by arching your hips upward while maintaining the opponent's leg position. Drive your hips up toward the ceiling while simultaneously pulling their ankle or foot toward your chest. The combination creates hyperextension at the knee joint across the fulcrum point of your body. Apply pressure SLOWLY and progressively—this is not a sudden jerk but a steady increase in tension. When the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap, ready to release immediately. The finish comes from hip thrust, not from pulling the leg down with your arms.",
         "timing": "3-5 seconds progressive application"
       }
     ],
@@ -208,7 +208,7 @@
       {
         "counter": "Opponent rotates their knee inward (heel toward you) to relieve pressure",
         "effectiveness": "High",
-        "your_response": "Immediately use your hands to grab their foot and rotate it back outward (toes away from you). You can also transition to a toe hold by catching their foot as they rotate. Maintain tight leg control to prevent full rotation.",
+        "your_response": "Take your hips off the knee first, then bring the foot back without force until the toes point away from you. You can also transition to a toe hold by catching their foot as they rotate. Maintain tight leg control to prevent full rotation.",
         "targets_outcome": "Half Guard/Top"
       },
       {
@@ -226,13 +226,13 @@
       {
         "counter": "Opponent stands up on their free leg to relieve pressure",
         "effectiveness": "Low",
-        "your_response": "Standing actually helps you finish—their own body weight adds force to the submission. Maintain your position and continue the finish. Use your top leg to kick their base leg if needed to return them to the mat.",
+        "your_response": "When they stand, their own body weight already loads the knee, so do not push while they rise. If the leg is straight or gives no more, hold there and wait for the tap. If you must bring them back to the mat, let go of the pressure first and never kick the standing leg away: they would fall with the knee in the lock.",
         "targets_outcome": "game-over"
       },
       {
         "counter": "Opponent grabs their own leg/shin to create frame and postures up to pass",
         "effectiveness": "Medium",
-        "your_response": "This creates a temporary defense but doesn't address the fundamental mechanics. Continue applying hip pressure while working to break their grip using your hands. If they successfully posture and begin to pass, they may advance to side control. Focus on pulling their foot/ankle toward you to break the frame before they can extract.",
+        "your_response": "This creates a temporary defense but doesn't address the fundamental mechanics. Hold your hips where they are while you open their grip with your hands. If they successfully posture and begin to pass, they may advance to side control. Focus on pulling their foot/ankle toward you to break the frame before they can extract.",
         "targets_outcome": "Side Control/Top"
       }
     ],
@@ -328,7 +328,7 @@
       },
       {
         "question": "What are the minimum safety protocols that must be followed when practicing kneebars in training?",
-        "answer": "Minimum safety protocols include: (1) Apply pressure slowly and progressively over 3-5 seconds minimum, never jerking or spiking the submission; (2) Constantly monitor your partner for tap signals including verbal, hand taps, foot taps, or any distress signals; (3) Release immediately upon tap by stopping hip extension and returning the leg to neutral position; (4) Never practice at competition speed in training; (5) Only practice with partners who understand and can perform the technique safely; (6) Avoid practicing on partners with existing knee injuries without explicit permission. The knee joint is particularly vulnerable to rapid force application, and PCL tears can occur before the pain response allows for tapping.",
+        "answer": "Minimum safety protocols include: (1) Apply pressure slowly and progressively over 3-5 seconds minimum, never jerking or spiking the submission; (2) Constantly monitor your partner for tap signals including verbal, hand taps, foot taps, or any distress signals; (3) Release immediately upon tap by stopping hip extension and returning the leg to neutral position; (4) Stretch the leg slowly in competition too; (5) Only practice with partners who understand and can perform the technique safely; (6) Avoid practicing on partners with existing knee injuries without explicit permission. The knee joint is particularly vulnerable to rapid force application, and PCL tears can occur before the pain response allows for tapping.",
         "safety_critical": true,
         "answer_line": "Slow pressure, watch for tap",
         "distractors": {
@@ -358,9 +358,9 @@
       },
       {
         "question": "They rotate their knee inward during your kneebar: how do you respond, and what submission opens?",
-        "answer": "If the opponent rotates their knee inward (bringing their heel toward you), immediately use your hands to grab their foot and forcibly rotate it back outward (toes away from you) to restore proper kneebar alignment. Maintain tight leg control to prevent full rotation. However, this inward rotation defense also creates an opportunity to transition to a toe hold—as they rotate their foot toward you, you can catch it and transition to the toe hold grip (figure-four grip on their foot) and finish that submission instead. This demonstrates the interconnected nature of leg lock systems where one defense opens another attack.",
+        "answer": "If the opponent rotates their knee inward (bringing their heel toward you), take your hips off the knee first, then bring the foot back without force until the toes point away from you. Maintain tight leg control to prevent full rotation. However, this inward rotation defense also creates an opportunity to transition to a toe hold—as they rotate their foot toward you, you can catch it and transition to the toe hold grip (figure-four grip on their foot) and finish that submission instead. This demonstrates the interconnected nature of leg lock systems where one defense opens another attack.",
         "safety_critical": false,
-        "answer_line": "Twist foot outward or hit toe hold",
+        "answer_line": "Ease hips, turn foot or hit toe hold",
         "distractors": {
           "plausible": [
             "Hug their shin and wait it out",
@@ -403,7 +403,7 @@
       },
       {
         "question": "What does the kneebar primarily target, and what warning signs show you are near the breaking point?",
-        "answer": "The primary anatomical targets are the posterior cruciate ligament (PCL), the patellar tendon, and the surrounding ligaments of the knee joint. The kneebar attacks the knee through hyperextension. Warning signs approaching the breaking point include: (1) Visible straightening or hyperextension of the leg beyond normal range; (2) Partner beginning to panic or show distress before tapping; (3) Feeling the leg become increasingly rigid as ligaments reach their limit; (4) Any popping or clicking sounds during application. In training, you should never approach these indicators—the goal is to reach the 'tap threshold' where pressure is felt but no damage is imminent.",
+        "answer": "The primary anatomical targets are the posterior cruciate ligament (PCL), the patellar tendon, and the surrounding ligaments of the knee joint. The kneebar attacks the knee through hyperextension. Warning signs approaching the breaking point include: (1) Visible straightening or hyperextension of the leg beyond normal range; (2) Partner beginning to panic or show distress before tapping; (3) Feeling the leg become increasingly rigid as ligaments reach their limit; (4) Any popping or clicking sounds during application. Stop before all of them: when the leg is straight, or gives no more before that, hold and wait for the tap. A sound of distress is a tap, and a pop or click means it is already too late: let go at once.",
         "safety_critical": true,
         "answer_line": "Knee ligaments; stop at rigidity",
         "distractors": {

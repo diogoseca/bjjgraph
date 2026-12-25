@@ -76,7 +76,7 @@ description: "The Belly Down Armbar from Kesa Gatame starts with their near arm 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Kesa Gatame",
-  "description": "The belly down armbar from Kesa Gatame is a prone elbow-hyperextension finish where the attacker steps the far leg over the opponent's head from scarf hold, isolates the trapped near arm between the thighs, and arches the hips to break the elbow.",
+  "description": "The belly down armbar from Kesa Gatame is a prone elbow-hyperextension finish where the attacker steps the far leg over the opponent's head from scarf hold, isolates the trapped near arm between the thighs, and presses the hips slowly until the arm is straight.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "The Belly Down Armbar from Kesa Gatame starts with their near arm 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The belly down armbar from Kesa Gatame is a prone elbow-hyperextension finish where the attacker steps the far leg over the opponent's head from scarf hold, isolates the trapped near arm between the thighs, and arches the hips to break the elbow.**
+**The belly down armbar from Kesa Gatame is a prone elbow-hyperextension finish where the attacker steps the far leg over the opponent's head from scarf hold, isolates the trapped near arm between the thighs, and presses the hips slowly until the arm is straight.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Arm Lock</span>

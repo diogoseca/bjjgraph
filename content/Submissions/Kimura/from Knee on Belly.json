@@ -330,7 +330,7 @@
       },
       {
         "question": "What is the breaking point indicator that tells you the Kimura is about to cause injury?",
-        "answer": "The critical indicator is when the opponent's forearm passes the plane of their back during rotation. Before this point, the shoulder has natural range of motion and the opponent can still resist. Once the forearm crosses the back plane, the rotator cuff is under maximum torsional load and injury becomes imminent. In training, apply pressure progressively and never rotate past this threshold without a tap. Additional indicators include visible grimacing and involuntary body tensing.",
+        "answer": "The critical indicator is when the opponent's forearm passes the plane of their back during rotation. Before this point, the shoulder has natural range of motion and the opponent can still resist. Once the forearm crosses the back plane, the rotator cuff is under maximum torsional load and injury becomes imminent. So do not wait for it: turn slowly, stop at the first firm resistance, hold and wait for the tap. Additional indicators include visible grimacing and involuntary body tensing.",
         "safety_critical": true,
         "answer_line": "Forearm passes plane of back",
         "distractors": {
@@ -492,7 +492,7 @@
       },
       {
         "action": "Bridge toward attacker and turn to knees",
-        "when_to_use": "When the figure-four is partially secured but elbow is not yet pinned — bridge explosively toward the attacker",
+        "when_to_use": "When the figure-four is partially secured and your elbow is not yet pinned — one bridge toward the attacker. Once your arm turns, tap",
         "targets_outcome": "Knee on Belly/Top",
         "if_successful": "Creates enough angle to extract the arm from the figure-four or forces the attacker off balance for guard recovery",
         "risk": "If the attacker maintains grip through the bridge, you may end in a worse position with the kimura still locked"
@@ -515,7 +515,7 @@
     "escape_paths": [
       "Bridge toward the attacker and extract arm from the figure-four before the elbow pin is established, then immediately frame and shrimp to recover guard",
       "Use the attacker's weight commitment to the kimura grip as an opportunity to shrimp away and recover half guard or closed guard",
-      "Roll toward the attacker in the direction of the kimura rotation to relieve shoulder pressure and scramble to turtle position"
+      "Before your arm turns, roll once toward the attacker in the direction of the kimura rotation to relieve shoulder pressure and scramble to turtle position"
     ],
     "favorable_outcomes": [
       {
@@ -536,7 +536,7 @@
       {
         "error": "Focusing on grip fighting after the figure-four is locked instead of addressing body position",
         "consequence": "The attacker has mechanical advantage in the grip exchange and will eventually secure the elbow pin while you waste energy",
-        "correction": "Once caught, immediately bridge toward the attacker to create slack and work to extract the entire arm rather than fighting grip-versus-grip"
+        "correction": "Once caught, immediately bridge toward the attacker to create slack and work to extract the entire arm rather than fighting grip-versus-grip. That is one try; if your arm turns already, tap"
       },
       {
         "error": "Pulling the captured arm away from the attacker instead of toward them",
@@ -568,7 +568,7 @@
       },
       {
         "question": "When should you tap to the Kimura from Knee on Belly?",
-        "answer": "Tap immediately when you feel rotational pressure on your shoulder that you cannot reverse through technique. Do not wait for pain — once your forearm passes the plane of your back, injury is imminent. In training, tap early and often to protect your shoulder. Use verbal taps, hand taps on the attacker or mat, or foot taps. There is no shame in tapping early — shoulders do not recover quickly from rotator cuff injuries.",
+        "answer": "Tap immediately when you feel rotational pressure on your shoulder and one quick try has not stopped it. Do not wait for pain — once your forearm passes the plane of your back, injury is imminent. In training, tap early and often to protect your shoulder. Use verbal taps, hand taps on the attacker or mat, or foot taps. There is no shame in tapping early — shoulders do not recover quickly from rotator cuff injuries.",
         "safety_critical": true,
         "answer_line": "Immediately, don't wait for pain",
         "distractors": {

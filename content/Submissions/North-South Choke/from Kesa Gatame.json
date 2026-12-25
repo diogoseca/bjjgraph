@@ -208,7 +208,7 @@
       {
         "step_number": 7,
         "action": "Fine-Tune Angle if Choke Is Not Finishing",
-        "description": "If the opponent is surviving the initial pressure, micro-adjust your angle by walking your hips slightly toward their choking-arm side. This changes the compression vector on the carotid arteries. You can also try pulling your choking elbow tighter toward your own hip to increase arm compression while maintaining sprawl pressure with your hips and chest.",
+        "description": "If the opponent is surviving the initial pressure, micro-adjust your angle by walking your hips slightly toward their choking-arm side. This changes the compression vector on the carotid arteries. You can also try pulling your choking elbow tighter toward your own hip to increase arm compression while maintaining sprawl pressure with your hips and chest. If they go limp or quiet, let go at once.",
         "timing": "5-10 seconds of patient angle adjustment"
       }
     ],
@@ -252,7 +252,7 @@
       {
         "error": "Squeezing primarily with arm strength rather than using sprawl pressure to finish",
         "consequence": "Arms fatigue rapidly within 10-15 seconds, the choke loosens as you tire, and the opponent survives long enough to mount an escape",
-        "correction": "Generate choking force through your hips and shoulders by sprawling hard and walking your hips forward. Your arms maintain the grip position while your body weight and sprawl do the actual compressing. This is sustainable for minutes rather than seconds."
+        "correction": "Generate choking force through your hips and shoulders by sprawling hard and walking your hips forward. Your arms maintain the grip position while your body weight and sprawl do the actual compressing. This does not tire your arms."
       },
       {
         "error": "Failing to control the opponent's near arm before initiating rotation",
@@ -345,7 +345,7 @@
       },
       {
         "question": "What is the correct way to generate finishing pressure - arm squeezing or sprawling?",
-        "answer": "Finishing pressure must come primarily from sprawling your hips toward the mat and walking them forward, driving your shoulder weight into the opponent's neck. The arms maintain grip position but do not generate the primary compression force. Arm squeezing alone fatigues within 10-15 seconds and produces inconsistent pressure, while sprawl-based pressure uses your entire bodyweight and can be sustained for minutes. The shoulders squeeze together as a consequence of the sprawl, not from active arm contraction.",
+        "answer": "Finishing pressure must come primarily from sprawling your hips toward the mat and walking them forward, driving your shoulder weight into the opponent's neck. The arms maintain grip position but do not generate the primary compression force. Arm squeezing alone fatigues within 10-15 seconds and produces inconsistent pressure, while sprawl-based pressure uses your bodyweight and does not tire you. Once both sides of the neck are closed, hold it there for the tap; if none comes in a few seconds, let go and set it again. The shoulders squeeze together as a consequence of the sprawl, not from active arm contraction.",
         "safety_critical": false,
         "answer_line": "Sprawl hips drive shoulder weight",
         "distractors": {
@@ -405,9 +405,9 @@
       },
       {
         "question": "How do you know the choke has passed the point of no escape, and what should you do once it has?",
-        "answer": "Once both carotid arteries are fully compressed - your shoulder buried into one side of the neck and your forearm locked across the other - the opponent has roughly three to five seconds before unconsciousness. The reliable indicators are their defensive frames going slack, their bridging slowing or stopping, and a short surge of panicked movement followed by stillness. At that point the finish is locked and they must tap. Maintain steady progressive pressure rather than cranking harder, and release instantly the moment they tap or go limp.",
+        "answer": "Once both carotid arteries are fully compressed - your shoulder buried into one side of the neck and your forearm locked across the other - the opponent has roughly three to five seconds before unconsciousness. The reliable indicator is the structure: no space on either side of the neck, and frames that no longer move you. Hold there, add nothing and wait for the tap. If their frames go slack, their bridging slows or stops, or panicked movement is followed by stillness, let go at once, without waiting for a tap: they are passing out.",
         "safety_critical": true,
-        "answer_line": "Frames go slack, then stillness",
+        "answer_line": "Both sides closed: hold, don't add",
         "distractors": {
           "plausible": [
             "Loud verbal tap only sign",

@@ -69,7 +69,7 @@ description: "Passing Open Guard with straight arms invites the Belly Down Armba
       "name": "What defensive options are available before versus after the belly-down rotation completes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the rotation, you can strip the 2-on-1 grip, stack the guard player forward, posture aggressively to prevent the leg from crossing your head, or retract the arm by bending the elbow toward your chest. After the rotation completes, options narrow dramatically to the hitchhiker escape and following the rotation to relieve pressure. The belly-down rotation is the critical threshold — defense before it is proactive and varied, defense after it is reactive and severely limited."
+        "text": "Before the rotation, you can strip the 2-on-1 grip, stack the guard player forward, posture aggressively to prevent the leg from crossing your head, or retract the arm by bending the elbow toward your chest. After the rotation completes, options narrow dramatically to the hitchhiker escape and following the rotation, both only while the elbow is still bent; once the arm straightens, tap. The belly-down rotation is the critical threshold — defense before it is proactive and varied, defense after it is reactive and severely limited."
       }
     },
     {
@@ -281,7 +281,7 @@ Defending the belly down armbar finish from open guard requires recognizing the 
 
 <p class="section-subtitle">How do you escape Belly Down Armbar from Open Guard?</p>
 
-- Hitchhiker escape — straighten the trapped arm and rotate your thumb toward the mat, turning your body in the same direction to slip the elbow past the attacker's hip line before the belly-down rotation completes
+- Hitchhiker escape — keep the elbow bent and rotate your thumb toward the mat, turning your body in the same direction to slip the elbow past the attacker's hip line before the belly-down rotation completes
 - Stack and retract — drive your weight forward onto the guard player while bending the trapped elbow and pulling it toward your centerline, collapsing the space needed for the leg to clear your head
 - Follow the rotation — turn your body in the same direction as the attacker's belly-down rotation, coming to your knees to relieve elbow pressure and working to extract the arm while establishing a top passing position
 

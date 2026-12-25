@@ -224,7 +224,7 @@
       {
         "counter": "Rolling through the compression by turning toward the attacking leg to relieve pressure",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll by maintaining your figure-four lock and hip extension. The compression remains effective regardless of orientation as long as your shin stays behind their knee and your hips continue to extend forward.",
+        "your_response": "Follow the roll and keep your figure-four lock, but do not extend your hips while they turn: a turn on the folded knee loads it by itself. Go on slowly once you both lie still; the lock works in any orientation as long as your shin stays behind their knee.",
         "targets_outcome": "50-50 Guard/Top"
       },
       {
@@ -346,7 +346,7 @@
       },
       {
         "question": "What is the minimum application speed for the hip extension finish in training, and why?",
-        "answer": "Hip extension must be applied over a minimum of five to seven seconds in training and should never be jerked or spiked. This slow application is critical because the calf slicer can cause muscle tears and Achilles tendon ruptures faster than the opponent can process the pain signal and execute a tap. The gradual pressure buildup gives the defender adequate time to recognize the danger and tap before structural damage occurs. Competition speed application in training is never acceptable.",
+        "answer": "Hip extension must be applied over a minimum of five to seven seconds in training and should never be jerked or spiked. This slow application is critical because the calf slicer can cause muscle tears and Achilles tendon ruptures faster than the opponent can process the pain signal and execute a tap. The gradual pressure buildup gives the defender adequate time to recognize the danger and tap before structural damage occurs. In competition too the squeeze stays this slow.",
         "safety_critical": true,
         "answer_line": "5 to 7 seconds, never spike",
         "distractors": {
@@ -422,9 +422,9 @@
       },
       {
         "question": "How should your finishing approach for the calf slicer differ between training and competition?",
-        "answer": "The mechanics stay identical in both settings: secure the figure-four, control the foot, and extend the hips through the calf. The strategic difference in competition is using the calf slicer and heel hook as a linked dilemma to force a fast tap or a positional mistake before the referee stands you up for stalling, committing to whichever attack the opponent's knee angle exposes and threatening the back take if they sacrifice position to escape the legs. Even under competitive pressure you must keep application controlled, because reckless leg-lock spiking endangers your opponent and can draw a disqualification under many rulesets.",
+        "answer": "The mechanics stay identical in both settings: secure the figure-four, control the foot, and extend the hips through the calf. The strategic difference in competition is using the calf slicer and heel hook as a linked dilemma to force a tap or a positional mistake before the referee stands you up for stalling, committing to whichever attack the opponent's knee angle exposes and threatening the back take if they sacrifice position to escape the legs. Even under competitive pressure you must keep application controlled, because reckless leg-lock spiking endangers your opponent and can draw a disqualification under many rulesets.",
         "safety_critical": false,
-        "answer_line": "Chain heel hook to force a fast tap",
+        "answer_line": "Chain it with the heel hook threat",
         "distractors": {
           "plausible": [
             "Alter the mechanics for competition",
@@ -499,7 +499,7 @@
     "escape_paths": [
       "Straighten the trapped leg and rotate the knee outward to remove the compression angle, then fight grips to return to neutral 50-50 position",
       "Use two-on-one grip fighting to strip foot control, then push off the attacker's hips and extract the trapped leg entirely from the entanglement",
-      "Roll toward the attacking leg to stack the attacker and reduce hip extension leverage, then use the scramble to disengage legs"
+      "Before the lock closes, roll toward the attacking leg to stack the attacker and reduce hip extension leverage, then use the scramble to disengage legs"
     ],
     "favorable_outcomes": [
       {
@@ -566,7 +566,7 @@
       },
       {
         "question": "What defensive options are available against the calf slicer from 50-50 Guard at different stages?",
-        "answer": "Early stage before the figure-four is set: straighten the trapped leg forcefully to eliminate the bent-knee angle. Middle stage during lock consolidation: use two-on-one grip fighting to strip foot control and push off attacker's hips to extract your leg. Late stage with the lock fully consolidated: attempt to roll toward the attacking leg to stack the attacker and reduce hip extension leverage. If no technique creates progress against a fully locked submission, tap immediately to prevent injury.",
+        "answer": "Early stage before the figure-four is set: straighten the trapped leg forcefully to eliminate the bent-knee angle. Middle stage during lock consolidation: use two-on-one grip fighting to strip foot control and push off attacker's hips to extract your leg. Late stage with the lock fully consolidated: do not roll, because a turn on the folded knee can tear it; tap immediately.",
         "safety_critical": false,
         "answer_line": "Extend the knee before lock sets",
         "distractors": {

@@ -39,7 +39,7 @@ description: "Defend the Americana from Kuzure Kesa Gatame with recognition cues
     {
       "@type": "HowToStep",
       "name": "Turn into the attacker to flatten shoulder and deny americana angle",
-      "text": "When the paint has begun but the rotation angle is still shallow - turning reduces the rotational leverage available If successful: Flattens the shoulder angle and prevents the americana from generating sufficient rotational force to finish",
+      "text": "At once when the paint begins, while the rotation angle is still shallow; if it does not stop, tap If successful: Flattens the shoulder angle and prevents the americana from generating sufficient rotational force to finish",
       "position": 4
     }
   ],
@@ -268,7 +268,7 @@ Defending the Americana from Kuzure Kesa Gatame requires immediate recognition a
 - **When to use**: When figure-four is already established and wrist is partially pinned - this is your last-line submission defense
 - **Targets**: [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **If successful**: Stalls the finish temporarily, buying time to work bridge escapes or wait for the attacker to adjust and create a timing window
-- **Risk**: Medium - only delays the finish. The attacker can walk your elbow out or switch to kimura. Must combine with escape attempts
+- **Risk**: Medium - only delays the finish. The attacker can walk your elbow out or switch to kimura. Must combine with one escape attempt at once; if your hand still moves toward your hip, tap
 
 ### 3. Bridge explosively toward attacker's posting leg during grip transition
 
@@ -279,7 +279,7 @@ Defending the Americana from Kuzure Kesa Gatame requires immediate recognition a
 
 ### 4. Turn into the attacker to flatten shoulder and deny americana angle
 
-- **When to use**: When the paint has begun but the rotation angle is still shallow - turning reduces the rotational leverage available
+- **When to use**: At once when the paint begins, while the rotation angle is still shallow; if it does not stop, tap
 - **Targets**: [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **If successful**: Flattens the shoulder angle and prevents the americana from generating sufficient rotational force to finish
 - **Risk**: Low for americana defense but opens mount transition - the attacker can slide their knee across as you turn

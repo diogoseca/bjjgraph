@@ -248,9 +248,9 @@ The combination of inside and outside heel hook threats from the Saddle creates 
 
 - Strip attacker's heel cup grip, clear their hip pressure with free leg frame, then extract trapped leg through systematic hip escape to recover closed guard or half guard
 
-- Counter-rotate your body to relieve rotational stress, fight grips to free the heel, then use free leg to push attacker's hips and create space for leg extraction to open guard
+- Before the heel turns, turn your body with the rotation and fight the grips to free the heel, then use free leg to push attacker's hips and create space for leg extraction to open guard
 
-- Tap immediately and reset when the outside heel hook mechanics are fully engaged and rotational force is loading the knee beyond your ability to defend
+- Tap immediately and reset when the outside heel hook grip is locked and rotational force begins to load the knee
 
 
 </section>

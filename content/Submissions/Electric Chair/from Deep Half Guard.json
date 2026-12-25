@@ -224,8 +224,8 @@
       },
       {
         "step_number": 6,
-        "action": "Maximize extension and control finish",
-        "description": "Continue progressive hip extension while maintaining all controls. Your body should be nearly inverted with maximum hip extension creating a powerful lever against opponent's trapped leg. Maintain tight lockdown pressure throughout and control their upper body to prevent escape attempts. Apply final pressure slowly over 2-3 seconds minimum, watching carefully for tap signals. If opponent does not tap, maintain position and consider transitioning to sweep rather than forcing excessive pressure.",
+        "action": "Extend slowly and control the finish",
+        "description": "Continue progressive hip extension while maintaining all controls. Your body is nearly inverted, and your hips are a powerful lever against opponent's trapped leg. Maintain tight lockdown pressure throughout and control their upper body to prevent escape attempts. Apply final pressure slowly over 2-3 seconds minimum, only to the first firm resistance in their hip and thigh; hold there and wait for the tap. If opponent does not tap, maintain position and consider transitioning to sweep rather than forcing excessive pressure.",
         "timing": "2-3 seconds for final controlled pressure application"
       },
       {
@@ -257,13 +257,13 @@
       {
         "counter": "Attempting to unlock lockdown by attacking your feet",
         "effectiveness": "Medium",
-        "your_response": "Maintain tight lockdown positioning and accelerate submission attempt before opponent can unlock; alternatively, transition to different lockdown attack",
+        "your_response": "Tighten the lockdown first and keep the split slow, never faster to beat the unlock; alternatively, transition to different lockdown attack",
         "targets_outcome": "Half Guard/Bottom"
       },
       {
         "counter": "Sprawling hips backward to create distance",
         "effectiveness": "Low",
-        "your_response": "Follow opponent's movement with your inversion and increase hip extension as they create distance, often amplifying submission pressure",
+        "your_response": "Follow the opponent's movement with your inversion and hold the split where it is: their moving away already stretches the leg. Go on slowly only once they are still",
         "targets_outcome": "game-over"
       }
     ],
@@ -369,7 +369,7 @@
       },
       {
         "question": "They posture and base a hand during your Electric Chair — how do you stop the escape?",
-        "answer": "When opponent attempts to posture and base, immediately use your free hand to control their posting arm by grabbing their wrist or sleeve and pulling it across their body. Simultaneously increase your lockdown squeeze and accelerate your inversion to remove their base. If you cannot control the posting arm, transition to a whip-up motion using your underhook to pull their weight forward and break their posture. The key is disrupting their ability to establish a stable base before they can complete the posture recovery.",
+        "answer": "When opponent attempts to posture and base, immediately use your free hand to control their posting arm by grabbing their wrist or sleeve and pulling it across their body. Simultaneously tighten your lockdown, and go on turning as slowly as before. If you cannot control the posting arm, transition to a whip-up motion using your underhook to pull their weight forward and break their posture. The key is disrupting their ability to establish a stable base before they can complete the posture recovery.",
         "safety_critical": false,
         "answer_line": "Trap the posting arm, squeeze",
         "distractors": {
@@ -414,7 +414,7 @@
       },
       {
         "question": "Your opponent is pulling their trapped leg out of the Electric Chair — how do you adjust?",
-        "answer": "If opponent begins extracting their leg, immediately tighten your lockdown by pulling your feet closer to your hip and squeezing your knees together harder. Accelerate your hip extension to maintain pressure on the trapped leg before they can complete extraction. Use your underhook arm to pull their upper body toward you, which transfers their weight onto the trapped leg and makes extraction harder. If extraction continues despite these adjustments, follow their leg movement by continuing your inversion while maintaining lockdown contact - their backward movement often opens the Old School sweep as a high-percentage backup option.",
+        "answer": "If opponent begins extracting their leg, immediately tighten your lockdown by pulling your feet closer to your hip and squeezing your knees together harder. Do not extend your hips faster to beat them: the lockdown holds the leg, not the stretch. Use your underhook arm to pull their upper body toward you, which transfers their weight onto the trapped leg and makes extraction harder. If extraction continues despite these adjustments, follow their leg movement by continuing your inversion while maintaining lockdown contact - their backward movement often opens the Old School sweep as a high-percentage backup option.",
         "safety_critical": false,
         "answer_line": "Tighten lockdown, pull underhook",
         "distractors": {
@@ -444,7 +444,7 @@
       },
       {
         "question": "What are the breaking point indicators that signal the opponent is about to tap to Electric Chair?",
-        "answer": "Key breaking point indicators include: opponent's body becoming rigid and tense as they absorb maximum pressure, audible grunting or pain vocalization, visible grimacing or facial distress, frantic attempts to create space or unlock the lockdown, cessation of all escape attempts as pressure overwhelms defensive capacity, and opponent reaching for your body or mat to tap. At any of these signals stop adding pressure, hold, and wait for the tap.",
+        "answer": "Key breaking point indicators include: opponent's body becoming rigid and tense as they absorb maximum pressure, audible grunting or pain vocalization, visible grimacing or facial distress, frantic attempts to create space or unlock the lockdown, cessation of all escape attempts as pressure overwhelms defensive capacity, and opponent reaching for your body or mat to tap. At any of these signals stop adding pressure, hold, and wait for the tap. A sound of distress is a tap: let go at once.",
         "safety_critical": false,
         "answer_line": "Body tenses, grunts, stops fighting",
         "distractors": {
@@ -474,7 +474,7 @@
       },
       {
         "question": "In competition, how do you finish the Electric Chair against aggressive defense?",
-        "answer": "Against aggressive defense, employ a systematic approach: first, maintain absolute lockdown integrity regardless of their defensive efforts. Second, use their defensive reactions to create secondary attacks - if they turn away, pursue back take; if they posture, transition to Old School sweep; if they attack your feet, accelerate submission pressure. Third, combine hip extension with rotational torque simultaneously rather than sequentially for compound pressure. Fourth, control their posting arm to eliminate their primary escape mechanism. Finally, be patient and recognize that in competition, the dilemma you create between submission and sweep forces them into compromised defensive choices.",
+        "answer": "Against aggressive defense, employ a systematic approach: first, maintain absolute lockdown integrity regardless of their defensive efforts. Second, use their defensive reactions to create secondary attacks - if they turn away, pursue back take; if they posture, transition to Old School sweep; if they attack your feet, protect your feet first, never finish faster. Third, let hip extension and turn work together, as slowly as in training, and stop at the first firm resistance. Fourth, control their posting arm to eliminate their primary escape mechanism. Finally, be patient and recognize that in competition, the dilemma you create between submission and sweep forces them into compromised defensive choices.",
         "safety_critical": false,
         "answer_line": "Chain to sweep or back take",
         "distractors": {
@@ -504,7 +504,7 @@
       },
       {
         "question": "Which controls must you hold through the Electric Chair finish to prevent a late escape?",
-        "answer": "Throughout the finish, maintain: (1) tight lockdown with constant squeeze - never relax leg pressure even during final extension, (2) underhook control pulling opponent's weight forward to prevent posture recovery, (3) control or monitoring of opponent's posting arm to prevent base establishment, (4) hip-to-hip connection through your inversion angle to maintain leverage, and (5) continuous pressure application without gaps that allow defensive reset. Loss of any single control point can enable escape even at maximum extension, so all controls must work in concert through the finish.",
+        "answer": "Throughout the finish, maintain: (1) tight lockdown with constant squeeze - never relax leg pressure even during final extension, (2) underhook control pulling opponent's weight forward to prevent posture recovery, (3) control or monitoring of opponent's posting arm to prevent base establishment, (4) hip-to-hip connection through your inversion angle to maintain leverage, and (5) steady pressure that stops at the first firm resistance. Loss of any single control point can enable escape, so all controls must work in concert through the finish.",
         "safety_critical": false,
         "answer_line": "Lockdown, underhook, arm control",
         "distractors": {
@@ -541,7 +541,7 @@
       "Recognize the submission progression stages and apply appropriate defense for each: posture defense, inversion prevention, extension resistance, and safe tapping",
       "Keep your hips low and weight driving forward into the attacker to compress their space and prevent the hip extension that generates finishing pressure",
       "When the attacker begins inversion, immediately address their rotation by turning into them rather than allowing them to create the finishing angle",
-      "Tap early when compression reaches significant intensity - the Electric Chair attacks multiple structures simultaneously and injury can occur rapidly once past the threshold"
+      "Tap early, as soon as the stretch begins and you cannot stop it - the Electric Chair attacks multiple structures simultaneously and injury can occur rapidly once past the threshold"
     ],
     "recognition_cues": [
       "Opponent establishes lockdown figure-four on your trapped leg and begins pulling your heel toward their hip with increasing pressure",
@@ -584,7 +584,7 @@
       "Extract trapped leg from lockdown by using circular hip pressure (hip in, knee up, leg out) combined with heavy shoulder pressure on opponent to prevent them from maintaining tight lockdown configuration",
       "Drive forward aggressively to compress opponent's space and prevent hip extension, then work to strip underhook and flatten them back to standard half guard position",
       "Turn into opponent's rotation to neutralize the rotational torque component, then work to re-establish half guard top position with crossface control",
-      "If inversion is complete but extension not yet maximum, bridge explosively toward opponent while pulling your leg back to create enough slack to extract from lockdown before compression reaches finishing threshold"
+      "If inversion is complete but the extension has only begun, bridge once toward the opponent, without a jerk, while you pull your leg back to create slack; if that does not free the leg, tap"
     ],
     "favorable_outcomes": [
       {
@@ -615,7 +615,7 @@
       {
         "error": "Refusing to tap when compression reaches significant intensity",
         "consequence": "The Electric Chair attacks multiple anatomical structures simultaneously (MCL, PCL, hip flexors, IT band); injury can occur rapidly and affect multiple areas with recovery times of weeks to months",
-        "correction": "Recognize that compression submissions have a narrow window between discomfort and injury; tap early when you feel significant pressure across your knee and hip rather than trying to ride out the pain"
+        "correction": "Recognize that compression submissions have a narrow window between discomfort and injury; tap early when you feel any pressure across your knee and hip rather than trying to ride out the pain"
       },
       {
         "error": "Focusing only on the leg while ignoring upper body positioning",
@@ -656,7 +656,7 @@
       },
       {
         "question": "They have fully inverted and are extending the Electric Chair — what is your last option?",
-        "answer": "At this late stage, your best option is an explosive bridge toward the attacker combined with pulling your leg back to create momentary slack in the lockdown. This must be timed precisely during a brief gap in their extension pressure. If you can create enough slack, immediately use circular hip motion to begin leg extraction. However, if the attacker has achieved full extension with rotational torque and tight lockdown, this window is extremely small. Recognize when the position is fully locked and tap safely rather than risking knee or hip injury attempting a low-percentage escape.",
+        "answer": "At this late stage, your best option is one bridge toward the attacker, without a jerk, combined with pulling your leg back to create momentary slack in the lockdown. This must be timed precisely during a brief gap in their extension pressure. If you can create enough slack, immediately use circular hip motion to begin leg extraction. However, if the attacker has achieved full extension with rotational torque and tight lockdown, this window is extremely small. Recognize when the position is fully locked and tap safely rather than risking knee or hip injury attempting a low-percentage escape.",
         "safety_critical": true,
         "answer_line": "Bridge in, pull leg for slack",
         "distractors": {

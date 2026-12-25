@@ -51,7 +51,7 @@ description: "The Arm Crush uses your weight to press their shoulder while it tu
     {
       "@type": "HowToStep",
       "name": "Add rotational torque for the finish",
-      "text": "While maintaining the crushing pressure, slightly rotate your torso toward opponent's legs. This adds a twisting component to the shoulder lock, combining compression with rotation. The movement should be small and controlled - 2-3 inches of rotation maximum. This final adjustment typically forces an immediate tap as the shoulder joint is simultaneously compressed and twisted.",
+      "text": "While maintaining the crushing pressure, slightly rotate your torso toward opponent's legs. This adds a twisting component to the shoulder lock, combining compression with rotation. The movement should be small and controlled - 2-3 inches of rotation maximum. The shoulder joint is compressed and twisted at the same time, so stop at the first firm resistance, even short of those 2-3 inches, hold there and wait for the tap.",
       "position": 6
     }
   ],
@@ -111,7 +111,7 @@ description: "The Arm Crush uses your weight to press their shoulder while it tu
       "name": "Which structures does the Arm Crush attack, and why is that combination so effective?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Arm Crush primarily attacks the shoulder joint complex including the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral joint capsule, and the labrum. The effectiveness comes from attacking these structures through two vectors simultaneously - vertical compression crushing the joint surfaces together and rotational torque stressing the rotator cuff tendons. This multi-directional stress overwhelms the joint's structural integrity faster than single-vector attacks like a standard Americana."
+        "text": "The Arm Crush primarily attacks the shoulder joint complex including the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral joint capsule, and the labrum. The effectiveness comes from attacking these structures through two vectors simultaneously - vertical compression crushing the joint surfaces together and rotational torque stressing the rotator cuff tendons. This combination injures the joint sooner than single-vector attacks like a standard Americana."
       }
     }
   ]
@@ -292,7 +292,7 @@ The Arm Crush is a powerful shoulder lock submission that combines crushing pres
 3. **Establish the grip configuration**: With your far arm wedged under their elbow, reach across with your near hand to grip your own wrist or forearm, creating a figure-four configuration around their trapped arm. Your grip should be tight and your elbows should be squeezed together. This creates the frame that will apply the crushing pressure. Ensure your chest remains heavy on their torso throughout this adjustment. (Timing: 1-2 seconds)
 4. **Position your hips for maximum pressure**: Walk your hips slightly toward opponent's head while maintaining chest pressure. This hip movement changes the angle of your torso relative to their trapped arm, increasing the crushing pressure on their shoulder. Your body should form approximately a 45-degree angle to their torso. Keep your weight consolidated and avoid lifting your chest. (Timing: 1-2 seconds)
 5. **Apply the crushing pressure**: Drive your chest down and forward toward the mat while simultaneously squeezing your elbows together. This creates intense crushing pressure on opponent's shoulder joint, compressing it between your chest weight and their own body. The pressure should be applied progressively over 2-3 seconds. Watch for the tap - opponent cannot verbally tap if you have a tight cross-face. (Timing: 2-3 seconds progressive pressure)
-6. **Add rotational torque for the finish**: While maintaining the crushing pressure, slightly rotate your torso toward opponent's legs. This adds a twisting component to the shoulder lock, combining compression with rotation. The movement should be small and controlled - 2-3 inches of rotation maximum. This final adjustment typically forces an immediate tap as the shoulder joint is simultaneously compressed and twisted. (Timing: 1-2 seconds)
+6. **Add rotational torque for the finish**: While maintaining the crushing pressure, slightly rotate your torso toward opponent's legs. This adds a twisting component to the shoulder lock, combining compression with rotation. The movement should be small and controlled - 2-3 inches of rotation maximum. The shoulder joint is compressed and twisted at the same time, so stop at the first firm resistance, even short of those 2-3 inches, hold there and wait for the tap. (Timing: 1-2 seconds)
 
 
 </section>
@@ -317,7 +317,7 @@ The Arm Crush is a powerful shoulder lock submission that combines crushing pres
 <p class="section-subtitle">How might your opponent defend against Arm Crush from Side Control?</p>
 
 - **Pulling trapped elbow out and away from body** (Effectiveness: Medium) - Your Response: Increase chest pressure immediately and use your near-side cross-face to drive opponent's head away, which makes pulling the elbow out biomechanically difficult. If they begin to extract the arm, quickly transition to Americana or Kimura. → Leads to [[Positions/Side Control]]
-- **Bridging explosively to create space** (Effectiveness: Medium) - Your Response: Anticipate the bridge by keeping your base wide and hips low. As they bridge, maintain your grip and ride the movement, then increase pressure as they return to the mat. The bridge often makes their arm more vulnerable by straightening it slightly. → Leads to [[Positions/Side Control]]
+- **Bridging explosively to create space** (Effectiveness: Medium) - Your Response: Anticipate the bridge by keeping your base wide and hips low. As they bridge, maintain your grip and ride the movement, then settle your weight again slowly once they are back on the mat; do not twist while they move. → Leads to [[Positions/Side Control]]
 - **Turning toward you to escape side control** (Effectiveness: High) - Your Response: This is the most effective defense. Counter by using your far arm control on their far shoulder to prevent the turn. If they begin turning successfully, abandon the Arm Crush and transition to taking their back or moving to north-south position. → Leads to [[Positions/Half Guard]]
 - **Straightening the trapped arm completely** (Effectiveness: Low) - Your Response: If they straighten their arm, this actually opens up the Americana finish. Simply adjust your figure-four grip to control their wrist instead of their elbow, then apply the Americana by rotating their forearm toward their head while maintaining chest pressure. → Leads to [[game-over]]
 

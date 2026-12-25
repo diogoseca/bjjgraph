@@ -209,7 +209,7 @@
       {
         "step_number": 7,
         "action": "Apply progressive squeeze",
-        "description": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. The chest expansion combined with elbow contraction creates bilateral carotid compression. Wait for the tap as blood flow restriction takes effect.",
+        "description": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. The chest expansion combined with elbow contraction creates bilateral carotid compression. When there is no space left between your chest, their shoulder and the neck, the choke is sealed: hold that pressure without adding to it and wait for the tap. Unlock your hands at once when it comes, or if their free arm drops or they go quiet.",
         "timing": "3-8 seconds to finish"
       }
     ],
@@ -341,9 +341,9 @@
       },
       {
         "question": "What indicators tell you the arm triangle is properly locked and approaching the point of no escape?",
-        "answer": "The choke is properly locked when you can feel the opponent's trapped shoulder bone pressing firmly into their neck with zero space between your chest and their body. Their face begins changing color as blood flow restricts. Their defensive movements become weaker and less coordinated, transitioning from structured escape attempts to disorganized struggling. If they cannot create any frame with their free hand, cannot bridge effectively, and their head is sealed between your forearm and their own shoulder, they have passed the point of no escape.",
+        "answer": "The choke is properly locked when you can feel the opponent's trapped shoulder bone pressing firmly into their neck with zero space between your chest and their body. Their face begins changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out. If they cannot create any frame with their free hand, cannot bridge effectively, and their head is sealed between your forearm and their own shoulder, they have passed the point of no escape.",
         "safety_critical": false,
-        "answer_line": "Shoulder buried, no space, fading",
+        "answer_line": "Shoulder buried, no space, no frame",
         "distractors": {
           "plausible": [
             "Opponent stops moving completely",

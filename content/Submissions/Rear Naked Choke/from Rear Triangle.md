@@ -211,7 +211,7 @@ Strategically, this submission creates a cascading dilemma: defending the triang
 
 - **Releasing triangle leg pressure when transitioning to the arm choke**
   - Consequence: Opponent extracts the trapped arm and recovers two-on-one grip defense, neutralizing the primary advantage of the rear triangle RNC
-  - Correction: Maintain or increase triangle squeeze throughout the entire RNC finishing sequence—the legs handle control so the arms can attack
+  - Correction: Keep the triangle closed throughout the entire RNC finishing sequence, but tighten it no further once the neck is closed—the legs handle control so the arms can attack
 
 - **Attempting to close the figure-four grip before threading the choking arm deep enough under the chin**
   - Consequence: The choke lands on the jaw or forehead rather than the neck, creating a crank instead of a blood choke and giving the opponent time to defend

@@ -208,7 +208,7 @@ The Boston Crab is a compression submission that targets the opponent's lumbar s
 
 - Extract one or both legs from attacker's control and immediately recover to strong turtle position with knees underneath hips
 
-- Roll through the submission attempt to disrupt attacker's base and scramble to guard recovery or neutral standing position
+- Roll during the step-over, before the attacker sits back, to disrupt attacker's base and scramble to guard recovery or neutral standing position
 
 - Forward crawl explosively before step-over completes to break the entire attack chain and return to standard turtle defense
 

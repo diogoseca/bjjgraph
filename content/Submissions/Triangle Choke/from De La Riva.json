@@ -190,7 +190,7 @@
       {
         "step_number": 6,
         "action": "Finish with leg extension and hip pressure",
-        "description": "Extend your locking leg while simultaneously squeezing your knees together and arching your hips upward. The choking pressure comes from the combination of their trapped arm against one carotid and your leg against the other. Maintain head control and optimal angle throughout. Apply pressure progressively, never explosively, monitoring for tap constantly.",
+        "description": "Extend your locking leg while simultaneously squeezing your knees together and arching your hips upward. The choking pressure comes from the combination of their trapped arm against one carotid and your leg against the other. Maintain head control and optimal angle throughout. Apply pressure progressively, never explosively, monitoring for tap constantly. Once both sides of the neck are closed, hold and add nothing; if they go limp, let go at once.",
         "timing": "3-5 seconds progressive tightening"
       }
     ],
@@ -397,7 +397,7 @@
       },
       {
         "question": "What indicators tell you the choke is properly aligned versus just causing neck discomfort?",
-        "answer": "A properly aligned blood choke creates rapid facial color change (reddening or purpling), visible distress without ability to speak clearly, and rapid onset of effects within 5-10 seconds. If opponent is only experiencing neck discomfort without these signs after 10+ seconds, the choke is likely an air choke or misaligned blood choke. Reposition by adjusting your angle and ensuring the trapped arm crosses their centerline before reapplying pressure.",
+        "answer": "A properly aligned blood choke presses on both sides of the neck, and the face reddens rapidly. If the face turns purple or they can no longer speak clearly, let go at once: they are passing out. If the opponent only feels neck discomfort, the choke is likely an air choke or misaligned blood choke: do not hold on or push harder. Reposition by adjusting your angle and ensuring the trapped arm crosses their centerline before reapplying pressure.",
         "safety_critical": true,
         "answer_line": "Fast color change = true choke",
         "distractors": {
@@ -486,7 +486,7 @@
       "Recognize the leg swim early and immediately posture up or stack before the triangle configuration can lock",
       "Once caught, posture is your primary weapon - standing tall prevents the attacker from creating the perpendicular angle needed to finish",
       "Address the trapped arm immediately by pulling it free or tucking it tight to your body to deny the cross-neck pressure",
-      "Use explosive posture recovery in combination with arm extraction rather than attempting one without the other",
+      "Recover posture and pull the arm out together, before the angle is cut; once both sides of your neck are pressed, tap",
       "When stacking, drive forward and to the side to create a passing angle rather than pushing straight into the attacker"
     ],
     "recognition_cues": [
@@ -538,7 +538,7 @@
       },
       {
         "outcome": "Open Guard/Top",
-        "how": "If caught in the triangle, use explosive standing combined with stacking pressure to break the attacker's angle and pass their guard during the escape sequence"
+        "how": "If the triangle is on but the angle is not cut yet, stand up under control and stack to break the attacker's angle and pass their guard during the escape sequence"
       }
     ],
     "common_errors": [
@@ -565,7 +565,7 @@
       {
         "error": "Staying on knees instead of standing when caught in the triangle",
         "consequence": "Remaining on knees gives the attacker maximum leverage to control your posture and create the perpendicular angle, limiting your defensive options to arm-only defenses",
-        "correction": "Stand up explosively when caught in a triangle. Standing gives you structural advantage through gravity and height, making it much harder for the attacker to maintain the perpendicular angle needed to finish."
+        "correction": "Stand up early and under control, before the angle is cut, never with a jerk: the partner hangs on you and can fall on their neck. Standing gives you structural advantage through gravity and height, making it much harder for the attacker to maintain the perpendicular angle needed to finish. Once both sides of your neck are pressed, tap."
       }
     ],
     "flashcards": [
@@ -601,7 +601,7 @@
       },
       {
         "question": "What should you do if you feel yourself losing consciousness while caught in a triangle?",
-        "answer": "Tap immediately using any available method - hand tap, foot tap, or verbal signal. Never attempt to tough out a blood choke, as unconsciousness can occur within 8-12 seconds of full arterial compression and there is no reliable way to predict when you will lose consciousness. If you feel lightheaded, experience visual changes, or sense cognitive impairment, tap instantly. Your training partner's safety and your own depend on early recognition and honest tapping behavior.",
+        "answer": "Tap immediately using any available method - hand tap, foot tap, or verbal signal. Never attempt to tough out a blood choke, as unconsciousness can occur within 8-12 seconds of full arterial compression and there is no reliable way to predict when you will lose consciousness. The right moment was earlier: when both sides of your neck are pressed and one try does not open it. If you feel lightheaded or your sight changes, you are already late, so tap instantly. Your training partner's safety and your own depend on early recognition and honest tapping behavior.",
         "safety_critical": true,
         "answer_line": "Tap immediately, any method",
         "distractors": {

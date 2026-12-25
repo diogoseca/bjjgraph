@@ -267,7 +267,7 @@ What makes this attack devastatingly effective is the positional advantage alrea
 
 - Straighten the trapped arm decisively to return to armbar defense dynamics, then execute a standard hitchhiker escape or stack defense from the armbar position
 
-- Bridge explosively toward the kimura side while simultaneously pulling your elbow tight to your ribs, creating rotational space to extract the arm and recover to closed guard
+- Before the figure-four is closed, bridge toward the kimura side while simultaneously pulling your elbow tight to your ribs, creating rotational space to extract the arm and recover to closed guard
 
 
 </section>

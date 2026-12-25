@@ -367,7 +367,7 @@ The Omoplata from Guard is a versatile shoulder lock that attacks the opponent's
 ### 6. Applying explosive or jerking motion during the finish in training
 
 - **Consequence**: SEVERE RISK: Immediate rotator cuff tear, shoulder dislocation, or labrum damage without warning
-- **Correction**: CRITICAL SAFETY: Apply pressure slowly over 3-5 seconds minimum. Extend hips in smooth, controlled motion and stop immediately at first resistance. In training, apply only enough pressure for partner to recognize the position - never finish fully. Competition finishing speed is never appropriate for training.
+- **Correction**: CRITICAL SAFETY: Apply pressure slowly over 3-5 seconds minimum. Extend hips in smooth, controlled motion and stop immediately at first resistance. In training, apply only enough pressure for partner to recognize the position - never finish fully. In competition too, build it slowly and hold at the first resistance.
 
 ### 7. Not recognizing opponent's defensive roll and attempting to force finish
 

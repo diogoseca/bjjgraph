@@ -27,13 +27,13 @@ description: "If a shin slides behind your knee in turtle, the Calf Slicer from 
     {
       "@type": "HowToStep",
       "name": "Roll aggressively toward the attacker to collapse the compression angle and create a scramble",
-      "text": "When the shin is already threaded and figure-four is being established—too late to straighten the leg If successful: The roll disrupts the attacker's base and compression angle, creating opportunity to extract the trapped leg during the scramble",
+      "text": "When the shin is threaded but the figure-four is not yet locked; once it is locked and squeezes, do not roll: tap If successful: The roll disrupts the attacker's base and compression angle, creating opportunity to extract the trapped leg during the scramble",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Sit through explosively toward the opposite side to recover half guard",
-      "text": "When the attacker commits their legs to the calf slicer, reducing their upper body control and base stability If successful: Escape to half guard where you can recover a guard position and neutralize the leg attack entirely",
+      "text": "As the attacker commits their legs, but before the figure-four is locked; once it is, a turn can tear the knee: tap If successful: Escape to half guard where you can recover a guard position and neutralize the leg attack entirely",
       "position": 3
     },
     {
@@ -67,7 +67,7 @@ description: "If a shin slides behind your knee in turtle, the Calf Slicer from 
       "name": "Caught in a calf slicer, why roll toward the attacker rather than away, and what does that do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rolling toward the attacker collapses the compression angle by reducing the distance between your calf and thigh, which decreases the effective force of the compression lock. It also disrupts the attacker's base and figure-four alignment since they are designed to work with you moving away from them. Rolling away stretches the compression further and assists the attacker's hip extension force. Additionally, rolling toward creates a scramble situation where the close quarters make it difficult for the attacker to maintain the mechanical structure needed to finish the submission."
+        "text": "Rolling toward the attacker collapses the compression angle by reducing the distance between your calf and thigh, which decreases the effective force of the compression lock. It also disrupts the attacker's base and figure-four alignment since they are designed to work with you moving away from them. Rolling away stretches the compression further and assists the attacker's hip extension force. Do it at once, before the figure-four is locked. Once it is locked and squeezes, do not roll: tap."
       }
     },
     {
@@ -223,7 +223,7 @@ Defending the Calf Slicer from Rodeo Ride requires immediate recognition of the 
 - Maintain straight or near-straight legs whenever possible in turtle to deny the knee bend angle needed for shin threading
 - React immediately to any shin contact behind the knee—delay of even one second allows the attacker to establish the figure-four
 - Prioritize leg straightening over all other defensive actions once the shin thread begins
-- Roll toward the attacker rather than away to reduce compression angle and create scramble opportunities
+- Before the figure-four is locked, roll toward the attacker rather than away to reduce compression angle and create scramble opportunities
 - Use the free leg actively to push off the attacker's hip, create leverage for escape, or hook their leg to prevent hip extension
 - Fight the foot control aggressively—if the attacker cannot control your foot, they cannot finish regardless of other controls
 
@@ -247,14 +247,14 @@ Defending the Calf Slicer from Rodeo Ride requires immediate recognition of the 
 
 ### 2. Roll aggressively toward the attacker to collapse the compression angle and create a scramble
 
-- **When to use**: When the shin is already threaded and figure-four is being established—too late to straighten the leg
+- **When to use**: When the shin is threaded but the figure-four is not yet locked; once it is locked and squeezes, do not roll: tap
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: The roll disrupts the attacker's base and compression angle, creating opportunity to extract the trapped leg during the scramble
 - **Risk**: If the roll is poorly timed, the attacker can follow and the figure-four may tighten during rotation
 
 ### 3. Sit through explosively toward the opposite side to recover half guard
 
-- **When to use**: When the attacker commits their legs to the calf slicer, reducing their upper body control and base stability
+- **When to use**: As the attacker commits their legs, but before the figure-four is locked; once it is, a turn can tear the knee: tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Escape to half guard where you can recover a guard position and neutralize the leg attack entirely
 - **Risk**: The sit-through requires explosive movement and if the attacker maintains upper body control, you may end up in a worse position
@@ -277,7 +277,7 @@ Defending the Calf Slicer from Rodeo Ride requires immediate recognition of the 
 <p class="section-subtitle">How do you escape Calf Slicer from Rodeo Ride?</p>
 
 - Straighten the trapped leg before the figure-four is locked—this is the highest percentage defense and must be attempted immediately upon recognizing the shin threading
-- Roll toward the attacker to collapse the compression angle and create a scramble, then extract the leg during the positional chaos
+- Before the figure-four is locked, roll toward the attacker to collapse the compression angle and create a scramble, then extract the leg during the positional chaos
 - Use the free leg to hook the attacker's far leg and prevent them from generating the hip extension needed to finish the compression
 - Sit through to the opposite side during the entry phase when the attacker's base is compromised by the leg threading motion
 
@@ -296,7 +296,7 @@ Execute an explosive sit-through to the side opposite the calf slicer entry whil
 
 ### → [[Positions/Turtle]]
 
-Roll toward the attacker to disrupt the figure-four and compression angle, then use the scramble to extract the trapped leg and return to basic turtle defense. While still a defensive position, basic turtle is significantly better than being locked in a calf slicer.
+Before the figure-four is locked, roll toward the attacker, then use the scramble to extract the trapped leg and return to basic turtle defense. While still a defensive position, basic turtle is significantly better than being locked in a calf slicer.
 
 
 
@@ -316,7 +316,7 @@ Roll toward the attacker to disrupt the figure-four and compression angle, then 
 ### 2. Rolling away from the attacker rather than toward them when caught in the compression
 
 - **Consequence**: Rolling away actually increases the compression angle and helps the attacker finish the submission faster by stretching the leg further
-- **Correction**: Always roll toward the attacker to collapse the compression angle and disrupt their base. Rolling toward them reduces the distance your calf travels and decreases the effective compression force.
+- **Correction**: Roll toward the attacker, and only before the figure-four is locked. Once it is, do not roll: tap. Rolling toward them reduces the distance your calf travels and decreases the effective compression force.
 
 ### 3. Focusing on fighting the upper body grips while ignoring the leg attack developing below
 

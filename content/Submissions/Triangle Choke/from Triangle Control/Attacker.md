@@ -51,13 +51,13 @@ description: "The Triangle Choke from Triangle Control is finished from the bott
     {
       "@type": "HowToStep",
       "name": "Squeeze and sustain compression",
-      "text": "With angle, arm position, head control, and hip elevation all established, squeeze your knees together with sustained progressive pressure. Pull down on the head while driving hips up to create opposing forces across the neck. Maintain this compression steadily—the tap typically comes within 3-6 seconds of full arterial occlusion.",
+      "text": "With angle, arm position, head control, and hip elevation all established, squeeze your knees together with sustained progressive pressure. Pull down on the head while driving hips up to create opposing forces across the neck. Once both sides of the neck are closed, maintain this compression steadily without squeezing harder—the tap typically comes within 3-6 seconds of full arterial occlusion.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Monitor and adjust",
-      "text": "Read the opponent's defensive reactions throughout the finish. If they begin posturing, increase head pull-down force and consider transitioning to armbar. If they stack forward, be prepared to pivot to omoplata. If they go limp or tap, release immediately following the safety release protocol.",
+      "text": "Read the opponent's defensive reactions throughout the finish. If they begin posturing, increase head pull-down force and consider transitioning to armbar. If they stack forward, be prepared to pivot to omoplata. If they tap, go limp or go quiet, release immediately following the safety release protocol.",
       "position": 7
     }
   ],
@@ -277,8 +277,8 @@ Finishing the triangle choke from triangle control requires mastering three simu
 3. **Pull the trapped arm across**: Grip the opponent's trapped wrist or sleeve and pull their arm diagonally across their own neck toward your opposite hip. Their forearm now acts as a wedge that amplifies carotid compression from the inside. If they resist, use a two-on-one grip to overpower their wrist control. (Timing: 1-2 seconds)
 4. **Secure head control**: Place both hands behind the opponent's head, cupping the crown or gripping the back of the neck. Pull their head down and forward into your chest. This eliminates the space they need to posture and forces their neck deeper into the compression zone between your thigh and shin. (Timing: 1-2 seconds)
 5. **Elevate hips for downward pressure**: Bridge your hips upward off the mat, using your upper back and shoulders as a base point. This hip elevation creates a powerful downward pressure vector through the triangle, driving your thigh and calf into both sides of the neck simultaneously. Keep your core engaged to maintain the elevated position. (Timing: 1-2 seconds)
-6. **Squeeze and sustain compression**: With angle, arm position, head control, and hip elevation all established, squeeze your knees together with sustained progressive pressure. Pull down on the head while driving hips up to create opposing forces across the neck. Maintain this compression steadily—the tap typically comes within 3-6 seconds of full arterial occlusion. (Timing: 3-6 seconds for finish)
-7. **Monitor and adjust**: Read the opponent's defensive reactions throughout the finish. If they begin posturing, increase head pull-down force and consider transitioning to armbar. If they stack forward, be prepared to pivot to omoplata. If they go limp or tap, release immediately following the safety release protocol. (Timing: Continuous throughout)
+6. **Squeeze and sustain compression**: With angle, arm position, head control, and hip elevation all established, squeeze your knees together with sustained progressive pressure. Pull down on the head while driving hips up to create opposing forces across the neck. Once both sides of the neck are closed, maintain this compression steadily without squeezing harder—the tap typically comes within 3-6 seconds of full arterial occlusion. (Timing: 3-6 seconds for finish)
+7. **Monitor and adjust**: Read the opponent's defensive reactions throughout the finish. If they begin posturing, increase head pull-down force and consider transitioning to armbar. If they stack forward, be prepared to pivot to omoplata. If they tap, go limp or go quiet, release immediately following the safety release protocol. (Timing: Continuous throughout)
 
 
 </section>

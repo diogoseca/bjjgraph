@@ -57,7 +57,7 @@ description: "Your shoulder lock grip in Williams Guard feeds straight into the 
     {
       "@type": "HowToStep",
       "name": "Extend hips to finish",
-      "text": "With the arm secured and your body prone, drive your hips down toward the mat to hyperextend the elbow joint against the fulcrum of your hip bones. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. Never jerk or spike—the mechanical advantage in belly down is enormous.",
+      "text": "With the arm secured and your body prone, drive your hips down toward the mat to hyperextend the elbow joint against the fulcrum of your hip bones. Apply pressure slowly, and when the arm is straight or gives no more before that, hold there and wait for the tap. Never jerk or spike—the mechanical advantage in belly down is enormous.",
       "position": 7
     }
   ],
@@ -278,7 +278,7 @@ Attacking with the belly down armbar from Williams Guard capitalizes on the arm 
 4. **Transition to wrist control**: As your leg crosses their face, smoothly transfer from the figure-four shoulder lock grip to a two-on-one wrist control, securing the arm at the wrist with both hands. This grip change must happen without creating any gap in control—slide your hands along the arm rather than releasing and regripping. (Timing: 1 second)
 5. **Rotate belly down**: Begin rotating your entire body toward the prone position by driving your hips over the controlled arm. Use your legs to generate rotational momentum while keeping the arm trapped between your thighs. Continue the rotation until you are face down with the opponent's arm secured between your legs and pulled tight to your chest. (Timing: 1-2 seconds)
 6. **Squeeze knees and align hips**: In the prone position, pinch your knees tightly around the opponent's upper arm just above the elbow. Position your hips directly over the back of their elbow joint. Pull their wrist to your chest with both hands to remove any slack. Your body weight should be settled and stable before applying extension. (Timing: 1 second)
-7. **Extend hips to finish**: With the arm secured and your body prone, drive your hips down toward the mat to hyperextend the elbow joint against the fulcrum of your hip bones. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. Never jerk or spike—the mechanical advantage in belly down is enormous. (Timing: 2-4 seconds, progressive)
+7. **Extend hips to finish**: With the arm secured and your body prone, drive your hips down toward the mat to hyperextend the elbow joint against the fulcrum of your hip bones. Apply pressure slowly, and when the arm is straight or gives no more before that, hold there and wait for the tap. Never jerk or spike—the mechanical advantage in belly down is enormous. (Timing: 2-4 seconds, progressive)
 
 
 </section>

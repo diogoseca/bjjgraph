@@ -57,7 +57,7 @@ description: "From Modified Mount, your Kimura takes the near arm. Control the w
     {
       "@type": "HowToStep",
       "name": "Maintain control through the finish",
-      "text": "Throughout the finishing rotation, keep your posted leg planted firmly for base and your across-body knee pressing down to prevent any last-second bridging escape. If the opponent tries to roll toward you during the finish, follow the roll while maintaining the figure-four and finish from the resulting position. Never release pressure during the transition — continuous tension prevents escape windows.",
+      "text": "Throughout the finishing rotation, keep your posted leg planted firmly for base and your across-body knee pressing down to prevent any last-second bridging escape. If the opponent tries to roll toward you during the finish, follow the roll while maintaining the figure-four and finish from the resulting position. Keep the grip closed during the transition, but do not turn the shoulder any further while you are both moving.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "From Modified Mount, your Kimura takes the near arm. Control the w
       "name": "What does the Kimura from Modified Mount attack, and what force causes the tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura attacks the glenohumeral (shoulder) joint by forcing internal rotation beyond its natural range. The primary structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The tap is caused by progressive torque on the shoulder joint as the hand is rotated toward the opponent's lower back while the elbow is lifted, creating a lever that concentrates rotational stress on the shoulder capsule and rotator cuff tendons."
+        "text": "The Kimura attacks the glenohumeral (shoulder) joint by turning it inward to the end of its range. The primary structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The tap is caused by progressive torque on the shoulder joint as the hand is rotated toward the opponent's lower back while the elbow is lifted, creating a lever that concentrates rotational stress on the shoulder capsule and rotator cuff tendons."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "From Modified Mount, your Kimura takes the near arm. Control the w
       "name": "In the Modified Mount Kimura, what tells you your rotational pressure is correct versus incorrect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Correct application: you feel resistance building smoothly in the figure-four grip as the shoulder reaches its rotational limit, the opponent's body tenses progressively, and the force comes from your hip rotation rather than arm pulling. Incorrect application: you feel your arms fatiguing, the opponent is able to incrementally reduce the rotation by turning their body, or the wrist lifts off the mat during rotation. If the wrist lifts off the mat, you have lost the anchor point and need to re-pin before continuing."
+        "text": "Correct application: you feel resistance building smoothly in the figure-four grip and stop where it becomes firm, the opponent's body tenses progressively, and the force comes from your hip rotation rather than arm pulling. Incorrect application: you feel your arms fatiguing, the opponent is able to incrementally reduce the rotation by turning their body, or the wrist lifts off the mat during rotation. If the wrist lifts off the mat, you have lost the anchor point and need to re-pin before continuing."
       }
     },
     {
@@ -297,7 +297,7 @@ Attacking the Kimura from Modified Mount gives you a structural advantage that s
 4. **Detach the arm from the body**: With the figure-four secured, use combined hip pressure and grip strength to peel the opponent's elbow away from their ribcage. Drive their elbow toward the mat on the far side using your body weight rather than arm strength. The across-body knee prevents them from following the arm by turning, creating separation between the arm and the torso that you need for the finishing rotation. (Timing: 2-4 seconds)
 5. **Pin the wrist to the mat**: Drive the opponent's wrist toward the mat beside their hip using a painting motion. The wrist should contact the mat below the elbow, at approximately waist level. This pins the arm in a position where the shoulder is maximally vulnerable to internal rotation. Keep your chest heavy on their torso — any space you create between your chest and their body gives them room to turn and relieve pressure. (Timing: 1-2 seconds)
 6. **Generate rotational finish**: From that pin, rotate the opponent's hand toward their lower back while lifting their elbow. The rotation comes from your entire torso turning, not from your arms pulling. Drive your hips forward and turn your body as a unit to generate smooth, progressive internal rotation of the shoulder joint. Apply pressure slowly; at firm resistance in the joint, hold there and wait for the tap. (Timing: 2-4 seconds, slow and controlled)
-7. **Maintain control through the finish**: Throughout the finishing rotation, keep your posted leg planted firmly for base and your across-body knee pressing down to prevent any last-second bridging escape. If the opponent tries to roll toward you during the finish, follow the roll while maintaining the figure-four and finish from the resulting position. Never release pressure during the transition — continuous tension prevents escape windows. (Timing: Continuous through tap)
+7. **Maintain control through the finish**: Throughout the finishing rotation, keep your posted leg planted firmly for base and your across-body knee pressing down to prevent any last-second bridging escape. If the opponent tries to roll toward you during the finish, follow the roll while maintaining the figure-four and finish from the resulting position. Keep the grip closed during the transition, but do not turn the shoulder any further while you are both moving. (Timing: Until the tap, without adding rotation)
 
 
 </section>

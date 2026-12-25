@@ -250,7 +250,7 @@
       {
         "counter": "Counter leg entanglement - opponent reaches for your legs attempting to establish 50-50 or their own ashi garami to neutralize your positional advantage",
         "effectiveness": "Medium",
-        "your_response": "Maintain your grip on the heel and prioritize finishing the submission before they can establish meaningful counter control. Use your free hand to strip their grips on your legs. If they establish 50-50, your pre-existing grip advantage means you finish first.",
+        "your_response": "Keep your grip on the heel without turning faster, and use your free hand to strip their grips on your legs. If they establish 50-50, do not race them: let the heel go and free your own leg first.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -284,7 +284,7 @@
       {
         "error": "Applying explosive or jerking rotational force rather than slow progressive pressure during the finish",
         "consequence": "Risk of causing serious ligament damage to training partners before they can tap, and loss of grip control from the sudden force that allows defensive scrambling",
-        "correction": "Apply rotation through your torso in a slow continuous arc, pausing at each increment of pressure to allow tap time. In competition, the pace can increase but should still be controlled and deliberate."
+        "correction": "Apply rotation through your torso in a slow continuous arc, pausing at each increment of pressure to allow tap time. In competition the pace is the same."
       },
       {
         "error": "Using arm strength alone to generate rotational force instead of engaging the entire torso in the rotation",
@@ -519,7 +519,7 @@
       },
       {
         "action": "Hip escape extraction - pump hips backward explosively when attacker's hip connection loosens during grip transition",
-        "when_to_use": "When the attacker momentarily loses hip-to-hip connection while reaching for your heel or adjusting their grip placement",
+        "when_to_use": "When the attacker momentarily loses hip-to-hip connection while reaching for your heel and does not hold it yet",
         "targets_outcome": "Inside Sankaku/Top",
         "if_successful": "Creates enough distance to begin extracting trapped leg and recovering to open guard or half guard",
         "risk": "If timed poorly while attacker has partial grip, the extraction movement can accelerate the rotational force on your knee"
@@ -533,7 +533,7 @@
       },
       {
         "action": "Granby roll escape - invert and roll through to clear the entanglement when knee line control is momentarily compromised",
-        "when_to_use": "When the attacker's knee line control slips during a transition or adjustment and you have space to initiate the rolling movement",
+        "when_to_use": "When the attacker's knee line control slips during a transition or adjustment and you have space to initiate the rolling movement, and only while no hand holds your heel",
         "targets_outcome": "Inside Sankaku/Top",
         "if_successful": "Clears the entanglement entirely and recovers to turtle or guard position with the immediate submission threat eliminated",
         "risk": "If the roll is incomplete or the attacker follows, you may expose your back or end up in a worse entanglement like Saddle"
@@ -541,7 +541,7 @@
     ],
     "escape_paths": [
       "Hip escape backward to create distance then extract trapped leg to recover open guard or half guard",
-      "Granby roll to invert through the entanglement clearing the knee line and recovering to turtle or seated guard",
+      "Before the heel is held, Granby roll to invert through the entanglement clearing the knee line and recovering to turtle or seated guard",
       "Counter leg entanglement transitioning to 50-50 Guard where positional advantage is neutralized"
     ],
     "favorable_outcomes": [

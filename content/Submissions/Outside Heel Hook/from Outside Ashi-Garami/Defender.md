@@ -27,7 +27,7 @@ description: "Defending the Outside Heel Hook from Outside Ashi-Garami goes in o
     {
       "@type": "HowToStep",
       "name": "Grip strip and leg extraction - fight the heel cup grip while straightening leg to pull free from figure-four",
-      "text": "When attacker has partial but not fully locked grip on your heel, and their leg triangle has some looseness If successful: Complete escape from leg entanglement returning to neutral or advantageous position",
+      "text": "As the hand reaches your heel, before the grip closes, and their leg triangle has some looseness. Once the heel turns, do not pull: tap at once If successful: Complete escape from leg entanglement returning to neutral or advantageous position",
       "position": 2
     },
     {
@@ -256,7 +256,7 @@ Defending the outside heel hook from outside ashi-garami requires immediate reco
 
 ### 2. Grip strip and leg extraction - fight the heel cup grip while straightening leg to pull free from figure-four
 
-- **When to use**: When attacker has partial but not fully locked grip on your heel, and their leg triangle has some looseness
+- **When to use**: As the hand reaches your heel, before the grip closes, and their leg triangle has some looseness. Once the heel turns, do not pull: tap at once
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Complete escape from leg entanglement returning to neutral or advantageous position
 - **Risk**: If the leg triangle tightens during extraction attempt, you may accelerate the submission by straightening into their extension pressure
@@ -287,7 +287,7 @@ Defending the outside heel hook from outside ashi-garami requires immediate reco
 
 - Boot defense to heel hide, followed by standing posture and leg extraction through internal hip rotation while controlling the attacker's gripping hand
 - Grip strip on partially established heel cup, immediate leg straightening and extraction before the attacker can re-establish the figure-four lock
-- Counter-entangle by establishing your own leg control on the attacker's exposed leg while rolling to neutralize rotational pressure
+- Before the heel turns, counter-entangle by establishing your own leg control on the attacker's exposed leg while rolling with the hold
 
 
 </section>

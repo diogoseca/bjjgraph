@@ -65,7 +65,7 @@ description: "The Kimura from Ushiro Kesa Gatame has you facing their legs with 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kimura from Ushiro Kesa Gatame",
-  "description": "The Kimura from Ushiro Kesa Gatame is a shoulder lock that exploits the reverse scarf hold's built-in far-arm isolation, using a figure-four grip and hip-driven rotation to force the shoulder past its internal-rotation limit.",
+  "description": "The Kimura from Ushiro Kesa Gatame is a shoulder lock that exploits the reverse scarf hold's built-in far-arm isolation, using a figure-four grip and hip-driven rotation to turn the shoulder to its internal-rotation limit.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -75,7 +75,7 @@ description: "The Kimura from Ushiro Kesa Gatame has you facing their legs with 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Kimura from Ushiro Kesa Gatame is a shoulder lock that exploits the reverse scarf hold's built-in far-arm isolation, using a figure-four grip and hip-driven rotation to force the shoulder past its internal-rotation limit.**
+**The Kimura from Ushiro Kesa Gatame is a shoulder lock that exploits the reverse scarf hold's built-in far-arm isolation, using a figure-four grip and hip-driven rotation to turn the shoulder to its internal-rotation limit.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -184,7 +184,7 @@ Strategically, this Kimura variant functions as both a direct finishing tool and
 
 - **Apply progressive rotational pressure**: Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotatio...
 
-- **Complete the finish and release on tap**: Drive the opponent's forearm past the plane of their back while maintaining the elbow pinned securel...
+- **Complete the finish and release on tap**: If the arm still turns freely, bring the opponent's forearm a little further behind their back, slow...
 
 
 ### Common Mistakes

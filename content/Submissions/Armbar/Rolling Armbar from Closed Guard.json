@@ -20,7 +20,7 @@
     "gi": 60,
     "nogi": 60
   },
-  "summary": "The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, and somersaults backward over a shoulder to finish a hyperextending armbar mid-rotation.",
+  "summary": "The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, somersaults backward over a shoulder and finishes the armbar slowly once the roll is over.",
   "overview": "The Rolling Armbar represents one of the most dynamic and technically sophisticated submissions in Brazilian Jiu-Jitsu, combining rotational movement with precise joint control to attack the elbow. Unlike static armbars from established positions, the rolling variation capitalizes on momentum and timing, making it particularly effective during transitions and scrambles. This technique requires excellent body coordination, spatial awareness, and the ability to maintain arm control while rotating through space. The rolling armbar is most commonly executed from guard positions when the opponent attempts to posture or stack, though advanced practitioners can hit it from standing, during takedown attempts, or even as a counter to passing attempts. The technique's effectiveness lies in its ability to surprise opponents who are focused on other objectives, making it a high-percentage finish for those who master the rolling mechanics. The continuous rotation creates tremendous leverage on the elbow joint while limiting the opponent's defensive options, as they must defend the submission while managing their own balance during the roll.",
   "safety_considerations": {
     "injury_risks": [
@@ -177,7 +177,7 @@
     "overview": "The Rolling Armbar represents one of the most dynamic and technically sophisticated submissions in Brazilian Jiu-Jitsu, combining rotational movement with precise joint control to attack the elbow. Unlike static armbars from established positions, the rolling variation capitalizes on momentum and timing, making it particularly effective during transitions and scrambles. This technique requires excellent body coordination, spatial awareness, and the ability to maintain arm control while rotating through space. The rolling armbar is most commonly executed from guard positions when the opponent attempts to posture or stack, though advanced practitioners can hit it from standing, during takedown attempts, or even as a counter to passing attempts. The technique's effectiveness lies in its ability to surprise opponents who are focused on other objectives, making it a high-percentage finish for those who master the rolling mechanics. The continuous rotation creates tremendous leverage on the elbow joint while limiting the opponent's defensive options, as they must defend the submission while managing their own balance during the roll.",
     "key_principles": [
       "Maintain unbreakable arm control throughout the entire rolling sequence",
-      "Use rotational momentum to create submission leverage rather than forcing the position",
+      "Use rotational momentum to reach the position, never to load the elbow: the lift comes after the roll",
       "Keep hips connected to the controlled arm to prevent escape during the roll",
       "Control the opponent's posture to facilitate the rolling entry",
       "Time the roll to coincide with opponent's forward pressure or posture attempts",
@@ -227,7 +227,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled extension",
-        "description": "With your hips positioned tight to their shoulder, pull their wrist toward your chest while simultaneously elevating your hips. The extension should be slow and controlled - imagine trying to make their arm straight rather than trying to break it. Pull their wrist down past your chest while lifting your hips up toward the ceiling. Apply pressure slowly over 2-3 seconds, and when the arm is straight, hold there and wait for the tap. The moment they tap, immediately release hip pressure and open your legs.",
+        "description": "With your hips positioned tight to their shoulder, pull their wrist toward your chest while simultaneously elevating your hips. The extension should be slow and controlled - imagine trying to make their arm straight rather than trying to break it. Pull their wrist down past your chest while lifting your hips up toward the ceiling. Apply pressure slowly over 2-3 seconds, and when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. The moment they tap, immediately release hip pressure and open your legs.",
         "timing": "5-8 seconds"
       }
     ],
@@ -241,7 +241,7 @@
       {
         "counter": "Opponent stacks you during the roll to pressure your neck and prevent rotation",
         "effectiveness": "Medium",
-        "your_response": "Anticipate the stack by rolling faster and more explosively. If already stacked, use your free leg to push off their hip or shoulder to complete the rotation. Can also abort the roll and transition to triangle choke from the stacked position.",
+        "your_response": "Anticipate the stack by rolling earlier; pull on the arm only after the roll. If already stacked, use your free leg to push off their hip or shoulder to complete the rotation. Can also abort the roll and transition to triangle choke from the stacked position.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -355,7 +355,7 @@
       },
       {
         "question": "Which joint does the rolling armbar attack, and what signs show the breaking point is near?",
-        "answer": "The rolling armbar attacks the elbow joint, specifically hyperextending it by applying force against the natural bending direction. The primary structures at risk are the ulnar collateral ligament (UCL), lateral collateral ligament (LCL), and the joint capsule itself. Warning signs approaching the breaking point include visible straightening of the arm past neutral, the opponent's increasing resistance followed by sudden relaxation, verbal or physical tap attempts, and any popping or cracking sensations. The submission should be released immediately at the first sign of any of these indicators.",
+        "answer": "The rolling armbar attacks the elbow joint, specifically hyperextending it by applying force against the natural bending direction. The primary structures at risk are the ulnar collateral ligament (UCL), lateral collateral ligament (LCL), and the joint capsule itself. The sign to act on is a straight arm, or one that gives no more before that: stop there, hold and wait for the tap. An arm past straight, a sudden relaxation, a pop or a crack mean it is already too far: release at once, and at every tap.",
         "safety_critical": true,
         "answer_line": "Elbow joint - release at first tap",
         "distractors": {

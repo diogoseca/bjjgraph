@@ -33,13 +33,13 @@ description: "In the Rear Triangle Choke, your own trapped shoulder closes one s
     {
       "@type": "HowToStep",
       "name": "Turn and roll toward the non-choking leg side to disrupt the attacker's angle and create a positional scramble",
-      "text": "When the attacker extends their hips for the finish and creates momentary space between their chest and your back If successful: The rotation breaks chest-to-back connection and can collapse the triangle, allowing escape to guard or neutral position",
+      "text": "As the legs close, before the triangle is sealed and while there is space between their chest and your back: one try. Once it is sealed, tap If successful: The rotation breaks chest-to-back connection and can collapse the triangle, allowing escape to guard or neutral position",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Insert free hand between attacker's knees to wedge open the compression and create space in the triangle structure",
-      "text": "When knee compression is the primary source of choking pressure and you need to buy time for arm extraction If successful: Creates enough space in the triangle to relieve carotid pressure and allow the trapped arm to begin its extraction path",
+      "text": "As the knees begin to close, before the choke is sealed. Once both sides of your neck are pressed, tap If successful: Creates enough space in the triangle to relieve carotid pressure and allow the trapped arm to begin its extraction path",
       "position": 4
     }
   ],
@@ -271,14 +271,14 @@ Defending the rear triangle choke from the rear triangle position demands immedi
 
 ### 3. Turn and roll toward the non-choking leg side to disrupt the attacker's angle and create a positional scramble
 
-- **When to use**: When the attacker extends their hips for the finish and creates momentary space between their chest and your back
+- **When to use**: As the legs close, before the triangle is sealed and while there is space between their chest and your back: one try. Once it is sealed, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: The rotation breaks chest-to-back connection and can collapse the triangle, allowing escape to guard or neutral position
 - **Risk**: If the rotation is incomplete, it can expose the neck at a worse angle and accelerate the choke. Commit fully to the turn or do not attempt it
 
 ### 4. Insert free hand between attacker's knees to wedge open the compression and create space in the triangle structure
 
-- **When to use**: When knee compression is the primary source of choking pressure and you need to buy time for arm extraction
+- **When to use**: As the knees begin to close, before the choke is sealed. Once both sides of your neck are pressed, tap
 - **Targets**: [[Positions/Triangle Control/Rear Triangle]]
 - **If successful**: Creates enough space in the triangle to relieve carotid pressure and allow the trapped arm to begin its extraction path
 - **Risk**: Committing the free hand between the knees sacrifices your ability to grip fight or control the attacker's legs simultaneously
@@ -295,7 +295,7 @@ Defending the rear triangle choke from the rear triangle position demands immedi
 
 - Extract trapped arm from the triangle, then shrimp hips away and work to turtle position before recovering guard
 - Break the figure-four by peeling the locking ankle, then fight back to standard back defense positioning
-- Roll toward the non-choking leg side during the attacker's hip extension to collapse the triangle and scramble to guard
+- Roll toward the non-choking leg side before the attacker's hips extend, to collapse the triangle and scramble to guard
 
 
 </section>
@@ -312,7 +312,7 @@ Successfully extract the trapped arm or break the figure-four ankle lock, neutra
 
 ### → [[Positions/Closed Guard]]
 
-Execute a committed roll toward the non-choking leg side during the finishing attempt, collapsing the triangle structure and recovering to a guard position
+Execute a committed roll toward the non-choking leg side before the triangle is sealed, collapsing the triangle structure and recovering to a guard position
 
 
 

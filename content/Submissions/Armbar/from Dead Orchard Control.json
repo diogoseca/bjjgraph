@@ -95,7 +95,7 @@
       {
         "step_number": 5,
         "action": "Apply pressure gradually",
-        "description": "Take up slack gradually. When the arm is straight, hold there and wait for the tap; never chase a late response."
+        "description": "Take up slack gradually. When the arm is straight or gives no more before that, hold there and wait for the tap; never chase a late response."
       },
       {
         "step_number": 6,

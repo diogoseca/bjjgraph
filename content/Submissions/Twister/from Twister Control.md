@@ -241,7 +241,7 @@ Strategically, the Twister requires patience and precise sequencing rather than 
 
 - Use frames against the opponent's shoulder and hip to prevent them from closing distance and deepening controls
 
-- Maintain composure despite significant discomfort - panicked explosive movements increase spinal torque and accelerate submission
+- Stay calm, and do not sit out discomfort in the spine: tap. Panicked explosive movements increase spinal torque and accelerate submission
 
 - Recognize when escape is no longer possible and tap early to protect cervical spine from permanent damage
 
@@ -271,7 +271,7 @@ Strategically, the Twister requires patience and precise sequencing rather than 
 
 - Free the trapped leg through systematic extraction to eliminate rotational base, then turn to recover closed guard or half guard
 
-- Turn into the opponent to square hips with shoulders, eliminating spinal torque and creating scramble to guard recovery
+- Before the chin strap is tight, turn into the opponent to square hips with shoulders, eliminating spinal torque and creating scramble to guard recovery
 
 - Hand fight the chin strap grip to prevent completion while simultaneously working leg extraction for combined defense
 

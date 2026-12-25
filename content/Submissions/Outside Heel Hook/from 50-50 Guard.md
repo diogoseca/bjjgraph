@@ -222,7 +222,7 @@ This submission carries extreme injury risk due to the nature of rotational heel
 
 - Early recognition determines survival: identify the heel hook setup within the first two to three seconds by reading grip fighting patterns, hip angle changes, and foot control attempts
 
-- Spinning defense relieves rotational pressure: rotating your entire body toward the direction of heel rotation neutralizes the rotational force on your knee when the figure-four is partially established
+- Spin early: rotating your entire body toward the direction of heel rotation takes the force off your knee only while the figure-four is partially established and the heel has not begun to turn. Once it turns, tap
 
 - Know when to disengage versus reverse: if you cannot match inside position within five seconds, prioritize leg extraction and standing over fighting for reversal from a disadvantaged position
 
@@ -250,7 +250,7 @@ This submission carries extreme injury risk due to the nature of rotational heel
 
 - Rotate knee inward to hide the heel, strip attacker's grips with two-on-one fighting, and recover to neutral 50-50 position with defensive grips re-established
 
-- Spin entire body toward the direction of heel rotation to relieve knee torque, then strip the figure-four grip and recover to 50-50 neutral
+- Before the heel turns, spin your entire body toward the direction of heel rotation, then strip the figure-four grip and recover to 50-50 neutral
 
 - Extract the trapped leg from the entanglement by straightening the leg and pushing off the attacker's hip to create distance, transitioning to standing or guard
 

@@ -274,7 +274,7 @@ The critical distinction from other leg lock positions is the degree of rotation
 
 - Hip escape backward to create distance then extract trapped leg to recover open guard or half guard
 
-- Granby roll to invert through the entanglement clearing the knee line and recovering to turtle or seated guard
+- Before the heel is held, Granby roll to invert through the entanglement clearing the knee line and recovering to turtle or seated guard
 
 - Counter leg entanglement transitioning to 50-50 Guard where positional advantage is neutralized
 

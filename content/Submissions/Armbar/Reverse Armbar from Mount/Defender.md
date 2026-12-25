@@ -181,7 +181,7 @@ Defending the Reverse Armbar requires a fundamentally different approach than de
 
 <p class="section-subtitle">What are the key principles for defending Reverse Armbar from Mount?</p>
 
-- Bend the trapped arm immediately and grip your own lapel or opposite bicep to resist extension at all costs
+- Bend the trapped arm immediately and grip your own lapel or opposite bicep to resist extension while it is still bent; once it is straight, tap
 - Disrupt the rotation early by rolling your body in the same direction as the attacker before they complete the 180-degree turn
 - Never allow your arm to fully straighten once the attacker has established the reversed position
 - Use the attacker's transitional instability during rotation as your primary escape window

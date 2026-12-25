@@ -286,7 +286,7 @@ Strategically, this submission functions as a natural chain attack from North-So
 
 - Hip escape to half guard by inserting knee between bodies during the attacker's grip transition when their weight shifts off center
 
-- Bridge and turn to turtle position when the attacker commits weight to the figure-four grip and creates a momentary balance vulnerability
+- Before the arm turns, bridge and turn to turtle position when the attacker commits weight to the figure-four grip and creates a momentary balance vulnerability
 
 - Straighten the arm and pull elbow tight to body before the figure-four completes, denying the grip configuration entirely
 

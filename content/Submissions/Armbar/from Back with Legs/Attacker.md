@@ -51,7 +51,7 @@ description: "For the Armbar from Back with Legs, keep the seatbelt while you pi
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "Maintaining tight wrist control pulled to your chest, extend your hips upward toward their shoulder while keeping your knees squeezed together. The extension should be slow and controlled, creating pressure on their elbow joint by using your hips as a lever against their straight arm. Keep their thumb pointing up throughout. Apply pressure slowly, never explosively; when the arm is straight, hold there and wait for the tap. Your legs remain active, controlling their upper body and preventing rolling escapes.",
+      "text": "Maintaining tight wrist control pulled to your chest, extend your hips upward toward their shoulder while keeping your knees squeezed together. The extension should be slow and controlled, creating pressure on their elbow joint by using your hips as a lever against their straight arm. Keep their thumb pointing up throughout. Apply pressure slowly, never explosively; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Your legs remain active, controlling their upper body and preventing rolling escapes.",
       "position": 6
     }
   ],
@@ -312,7 +312,7 @@ The Armbar from Back with Legs is an advanced finishing technique that leverages
 3. **Complete hip rotation and establish armbar configuration**: Rotate your hips fully perpendicular to their body while maintaining wrist control with both hands. Remove your bottom hook and bring that leg over their torso, establishing a figure-four or tight leg configuration around their upper body. Their arm should now be extended across your hips with your legs controlling their head and upper body. Ensure their thumb points upward (pronated position) for maximum elbow vulnerability. (Timing: 1-2 seconds)
 4. **Secure wrist control and eliminate space**: Grip their wrist with both hands in a strong configuration (one hand on wrist, one hand reinforcing or gripping their hand directly). Pull their wrist tight to your chest to eliminate any space between their arm and your body. Squeeze your knees together tightly, trapping their shoulder between your thighs. Your legs should be active, with your top leg pressing down on their face while your bottom leg hooks under their far shoulder. (Timing: 1 second)
 5. **Create proper alignment and angle**: Ensure their arm is positioned correctly across your hips with their elbow aligned over your hip bones (the fulcrum point). Your body should form a slight angle, with your shoulders turned toward their hand and your hips elevated. Adjust your leg position so your calf is tight across their face, making it difficult for them to turn into you or look at their trapped arm. The tighter your legs, the more control you maintain. (Timing: 1 second)
-6. **Apply finishing pressure**: Maintaining tight wrist control pulled to your chest, extend your hips upward toward their shoulder while keeping your knees squeezed together. The extension should be slow and controlled, creating pressure on their elbow joint by using your hips as a lever against their straight arm. Keep their thumb pointing up throughout. Apply pressure slowly, never explosively; when the arm is straight, hold there and wait for the tap. Your legs remain active, controlling their upper body and preventing rolling escapes. (Timing: 2-3 seconds progressive pressure)
+6. **Apply finishing pressure**: Maintaining tight wrist control pulled to your chest, extend your hips upward toward their shoulder while keeping your knees squeezed together. The extension should be slow and controlled, creating pressure on their elbow joint by using your hips as a lever against their straight arm. Keep their thumb pointing up throughout. Apply pressure slowly, never explosively; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Your legs remain active, controlling their upper body and preventing rolling escapes. (Timing: 2-3 seconds progressive pressure)
 
 
 </section>
@@ -374,7 +374,7 @@ The Armbar from Back with Legs is an advanced finishing technique that leverages
 ### 5. Explosive or jerking hip extension when applying finishing pressure
 
 - **Consequence**: SEVERE elbow dislocation or ligament rupture before opponent can tap, causing permanent injury
-- **Correction**: ALWAYS apply hip extension pressure gradually over 3-5 seconds minimum. The submission should feel like a steadily increasing force, not a sudden snap. Give your partner time to recognize the danger and tap. In training, never exceed 70% of maximum pressure.
+- **Correction**: ALWAYS apply hip extension pressure gradually over 3-5 seconds minimum. The submission should feel like a steadily increasing force, not a sudden snap. Give your partner time to recognize the danger and tap. Stop when the arm is straight or gives no more before that, and hold.
 
 ### 6. Positioning their elbow too high on your torso instead of over hip bones
 

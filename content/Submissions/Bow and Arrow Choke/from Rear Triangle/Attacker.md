@@ -85,7 +85,7 @@ description: "Legs first in the Bow and Arrow Choke from Rear Triangle: pull the
       "name": "What physical indicators tell you the choke is properly applied and approaching the breaking point?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The opponent's defensive movements become less coordinated and their grip strength diminishes noticeably. You may feel their body relax incrementally as blood flow restriction takes effect. Their grip-fighting hands slow down or drop away from your collar grip. Skin color changes, particularly reddening of the face and ears, indicate carotid compression is effective. Any loss of resistance requires immediate release and consciousness check."
+        "text": "The collar lies tight on both sides of the neck with no slack left, and the face and ears redden. Hold there, add nothing and wait for the tap. If their grip weakens, their hands slow down or drop away, or their body relaxes, let go at once and check that they respond: they are passing out."
       }
     },
     {
@@ -348,7 +348,7 @@ Executing the Bow and Arrow Choke from Rear Triangle requires maintaining your t
 ### 3. Extending explosively without progressive pressure application
 
 - **Consequence**: Risk of neck injury to training partner and potential jaw or TMJ damage from rapid force application before the opponent can recognize and signal a tap
-- **Correction**: Apply the extension gradually over 3-5 seconds. Start with light tension and progressively increase until you feel the opponent tap or the choke is clearly engaged.
+- **Correction**: Apply the extension gradually over 3-5 seconds. Start with light tension and progressively increase until both sides of the neck are closed; then hold there, add nothing and wait for the tap.
 
 ### 4. Failing to secure the pants grip before beginning the extension
 

@@ -45,7 +45,7 @@ description: "The Americana from S Mount relies on your hip against their should
     {
       "@type": "HowToStep",
       "name": "Drive hips forward to amplify shoulder pressure",
-      "text": "As the wrist passes the midline of the opponent's body, increase your hip drive forward and down into their shoulder joint. This amplifies the rotational force exponentially because the shoulder is now being compressed and rotated simultaneously. The opponent will feel sharp pressure in the rotator cuff area. Maintain steady, progressive force without any jerking motion.",
+      "text": "As the wrist passes the midline of the opponent's body, increase your hip drive forward and down into their shoulder joint. The shoulder is now compressed and turned at the same time, so the force grows quickly: press only a little, without any jerk. If the shoulder already resists here, stop and hold instead of going on to the next step.",
       "position": 5
     },
     {
@@ -79,7 +79,7 @@ description: "The Americana from S Mount relies on your hip against their should
       "name": "They go rigid as you rotate the Americana — what does this indicate and how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rigidity and stillness typically indicate that the joint is approaching its mechanical limit. They may be trying to endure rather than tap. At this point, stop adding pressure and hold what you have. Watch for verbal distress or involuntary facial grimacing as additional indicators the tap is imminent. In training, verbally ask if they want to tap rather than pushing further."
+        "text": "Rigidity and stillness typically indicate that the joint is approaching its mechanical limit. They may be trying to endure rather than tap. At this point, stop adding pressure and hold what you have. An involuntary grimace means the tap is imminent. A sound of distress is a tap: let go at once. In training, verbally ask if they want to tap rather than pushing further."
       }
     },
     {
@@ -290,8 +290,8 @@ Executing the Americana from S Mount requires precise figure-four grip mechanics
 2. **Thread the figure-four keylock grip**: Slide your near hand under the opponent's elbow from the outside, reaching through to grip your own wrist that is controlling their wrist. This creates the figure-four keylock configuration. Keep your elbows tight and close to their body throughout the threading motion to prevent them from pulling the arm free during the grip transition. (Timing: 1-2 seconds for smooth grip transition)
 3. **Pin the elbow to the mat**: Use the figure-four grip structure to drive the opponent's elbow firmly against the mat beside their torso. The elbow must be pinned before initiating rotation - a floating elbow allows the opponent to rotate their shoulder and relieve pressure. Your body weight through the hip connection assists in keeping the entire arm assembly anchored to the ground. (Timing: 1 second to confirm elbow contact with mat)
 4. **Initiate the wrist rotation toward the mat**: Begin painting the opponent's wrist in an arc toward the mat on the far side of their body. Drive this rotation through your hips rather than pulling with your arms - shift your hip angle slightly to direct force through the keylock grip. The rotation should be slow and progressive, feeling for the resistance that indicates the shoulder is loading. (Timing: 2-3 seconds of progressive rotational pressure)
-5. **Drive hips forward to amplify shoulder pressure**: As the wrist passes the midline of the opponent's body, increase your hip drive forward and down into their shoulder joint. This amplifies the rotational force exponentially because the shoulder is now being compressed and rotated simultaneously. The opponent will feel sharp pressure in the rotator cuff area. Maintain steady, progressive force without any jerking motion. (Timing: 1-2 seconds of increasing hip pressure)
-6. **Complete the finish with controlled pressure**: Continue the arc slowly until you feel firm resistance in the joint, then hold there and wait for the tap, with constant hip pressure. Watch for all tap signals including verbal taps, hand taps, foot taps, and distress vocalizations. The moment any tap signal is detected, immediately stop all rotation and begin the release protocol. Never rush past the tap or apply additional force after the signal. (Timing: 1-3 seconds to completion or tap recognition)
+5. **Drive hips forward to amplify shoulder pressure**: As the wrist passes the midline of the opponent's body, increase your hip drive forward and down into their shoulder joint. The shoulder is now compressed and turned at the same time, so the force grows quickly: press only a little, without any jerk. If the shoulder already resists here, stop and hold instead of going on to the next step. (Timing: 1-2 seconds of increasing hip pressure)
+6. **Complete the finish with controlled pressure**: Continue the arc slowly until you feel firm resistance in the joint, then hold there and wait for the tap, with constant hip pressure. Watch for all tap signals including verbal taps, hand taps, foot taps, and distress vocalizations. The moment any tap signal is detected, immediately stop all rotation and begin the release protocol. Never rush past the tap or apply additional force after the signal. (Timing: Slowly to the first resistance, then hold)
 
 
 </section>
@@ -317,7 +317,7 @@ Executing the Americana from S Mount requires precise figure-four grip mechanics
 
 - **Opponent grabs own collar or belt to prevent wrist rotation** (Effectiveness: High) - Your Response: Maintain the figure-four grip and use pulsing hip drives to fatigue their defensive grip. Alternatively, peel fingers one at a time from their grip anchor. If the grip holds, transition to armbar by working to extend their elbow since the defensive grip often straightens the arm. → Leads to [[Positions/Mount/S Mount]]
 - **Opponent bridges explosively to disrupt hip-to-shoulder connection** (Effectiveness: Medium) - Your Response: Drop your hips lower and widen your posted foot for base. Ride the bridge without releasing the keylock grip. As they land, immediately resume rotation while their energy is depleted from the failed bridge attempt. → Leads to [[Positions/Mount/S Mount]]
-- **Opponent hip escapes toward your legs to create space and recover guard** (Effectiveness: Medium) - Your Response: Follow their hip movement by scooting with them to maintain hip-to-shoulder pressure. If significant space opens, either complete the Americana quickly or abandon it and re-establish mount control before they recover full guard. → Leads to [[Positions/Closed Guard]]
+- **Opponent hip escapes toward your legs to create space and recover guard** (Effectiveness: Medium) - Your Response: Follow their hip movement by scooting with them to maintain hip-to-shoulder pressure. If significant space opens, abandon the Americana and re-establish mount control before they recover full guard. → Leads to [[Positions/Closed Guard]]
 - **Opponent straightens the trapped arm to strip the keylock grip** (Effectiveness: Low) - Your Response: Immediately transition to the armbar - a straight arm from S Mount is the highest percentage armbar setup in BJJ. Their defensive reaction has given you the exact arm configuration you need for the primary S Mount submission. → Leads to [[game-over]]
 
 

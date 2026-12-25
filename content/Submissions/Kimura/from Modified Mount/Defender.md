@@ -39,7 +39,7 @@ description: "Defend the Kimura from Modified Mount effectively. Recognize grip 
     {
       "@type": "HowToStep",
       "name": "Turn into the attacker to close the shoulder angle and reduce rotational pressure",
-      "text": "Late stage — if the figure-four is locked and the wrist is being driven toward the mat. Turn your body to face the attacker to reduce the effective rotation angle. If successful: Relieves immediate shoulder pressure and may create enough space to extract the arm or transition to a scramble",
+      "text": "Late stage — the figure-four is locked but the wrist is not yet pinned; once it is pinned and the turn begins, tap. Turn your body to face the attacker to reduce the effective rotation angle. If successful: Relieves immediate shoulder pressure and may create enough space to extract the arm or transition to a scramble",
       "position": 4
     }
   ],
@@ -296,7 +296,7 @@ Defending the Kimura from Modified Mount requires understanding that the opponen
 
 ### 4. Turn into the attacker to close the shoulder angle and reduce rotational pressure
 
-- **When to use**: Late stage — if the figure-four is locked and the wrist is being driven toward the mat. Turn your body to face the attacker to reduce the effective rotation angle.
+- **When to use**: Late stage — the figure-four is locked but the wrist is not yet pinned; once it is pinned and the turn begins, tap. Turn your body to face the attacker to reduce the effective rotation angle.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Relieves immediate shoulder pressure and may create enough space to extract the arm or transition to a scramble
 - **Risk**: The across-body knee may prevent effective turning. If only partially successful, you may end up in a worse position with the Kimura still locked.

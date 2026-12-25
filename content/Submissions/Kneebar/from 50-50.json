@@ -210,14 +210,14 @@
       {
         "step_number": 6,
         "action": "Apply hip extension for finish",
-        "description": "With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. When the leg is straight, hold there and wait for the tap: if you go on, the knee bends backward.",
+        "description": "With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. When the leg is straight or gives no more before that, hold there and wait for the tap: if you go on, the knee bends backward.",
         "timing": "5-7 seconds progressive pressure"
       },
       {
         "step_number": 7,
         "action": "Maintain until tap or adjust",
         "description": "Hold the position with steady pressure until opponent taps. Do not pump or jerk the submission. If opponent begins to escape, first focus on reclaiming positional control (hip position, foot control) rather than desperately finishing. In training, if 5 seconds of steady pressure produces no tap, consider releasing and resetting rather than forcing through resistance.",
-        "timing": "Until tap or reset"
+        "timing": "Hold without adding pressure until the tap or a reset"
       }
     ],
     "common_counters": [
@@ -236,7 +236,7 @@
       {
         "counter": "Opponent attacks your exposed leg with counter kneebar or heel hook",
         "effectiveness": "High",
-        "your_response": "This is the primary danger of 50-50. If opponent establishes control on your foot, you must simultaneously finish your attack quickly (competition) or release and defend (training). Never ignore counter-attacks to your own leg. Consider preemptively hiding your heel by turning it away.",
+        "your_response": "This is the primary danger of 50-50. If opponent establishes control on your foot, release your attack and defend your own leg first; never press faster to win the race. Never ignore counter-attacks to your own leg. Consider preemptively hiding your heel by turning it away.",
         "targets_outcome": "Inside Ashi-Garami/Top"
       },
       {
@@ -248,7 +248,7 @@
       {
         "counter": "Opponent grabs the mat or your gi/body, creating a frame to prevent hip extension",
         "effectiveness": "Low",
-        "your_response": "Use proper leverage—their grips cannot overcome correct hip extension mechanics. Adjust your angle slightly and continue progressive pressure. Break their grips methodically if necessary by increasing the kneebar pressure slightly (their grips will release to tap).",
+        "your_response": "Use proper leverage—their grips cannot overcome correct hip extension mechanics. Adjust your angle slightly and continue progressive pressure. Open their grips with your hands if necessary, never by pressing harder on the knee.",
         "targets_outcome": "game-over"
       }
     ],
@@ -271,7 +271,7 @@
       {
         "error": "Neglecting to defend your own exposed leg in 50-50 while attacking",
         "consequence": "Opponent counter-attacks your knee or heel, potentially injuring you or forcing you to abandon your submission",
-        "correction": "Maintain defensive awareness throughout the attack sequence. Keep your heel hidden (turned away) and monitor opponent's hand position on your foot. If they establish control, immediately assess whether to finish fast or release and defend."
+        "correction": "Maintain defensive awareness throughout the attack sequence. Keep your heel hidden (turned away) and monitor opponent's hand position on your foot. If they establish control, release your attack at once and defend your own leg."
       },
       {
         "error": "Losing leg entanglement by not squeezing legs together tightly",
@@ -359,7 +359,7 @@
       },
       {
         "question": "What physical sensation indicates you have reached the point of no escape for your opponent?",
-        "answer": "The point of no escape occurs when you feel your opponent's leg become completely rigid against your hip as your extension begins. At this moment, their thigh is pinned by your leg entanglement, their foot is locked in your armpit preventing rotation, and your hip is positioned across their knee joint. Any additional hip extension will immediately hyperextend the joint. Experienced practitioners recognize this feeling—once you achieve this locked configuration, the opponent must tap or suffer injury. In training, this is when you pause and check for the tap rather than completing the extension.",
+        "answer": "The point of no escape occurs when you feel your opponent's leg become completely rigid against your hip as your extension begins. At this moment, their thigh is pinned by your leg entanglement, their foot is locked in your armpit preventing rotation, and your hip is positioned across their knee joint. Any additional hip extension will immediately hyperextend the joint. Experienced practitioners recognize this feeling—once you achieve this locked configuration, the opponent must tap or suffer injury. This is where you stop, hold and wait for the tap, in training and in competition.",
         "safety_critical": true,
         "answer_line": "Their leg locks rigid on your hip",
         "distractors": {
@@ -404,7 +404,7 @@
       },
       {
         "question": "What counter-attack risk do you face attacking a kneebar from 50-50, and how do you address it?",
-        "answer": "The primary danger is opponent counter-attacking your exposed leg with their own kneebar or heel hook (in rule sets where heel hooks are legal). The 50-50 position is symmetrical—both legs are entangled and potentially vulnerable. To address this: (1) Keep your heel hidden by turning it away from opponent; (2) Monitor their hand position on your foot constantly; (3) Establish your controls faster than they establish theirs; (4) If they gain control on your foot, immediately decide whether to finish quickly (competition) or release and defend (training). Never become so focused on your attack that you ignore counter-attacks to your own leg.",
+        "answer": "The primary danger is opponent counter-attacking your exposed leg with their own kneebar or heel hook (in rule sets where heel hooks are legal). The 50-50 position is symmetrical—both legs are entangled and potentially vulnerable. To address this: (1) Keep your heel hidden by turning it away from opponent; (2) Monitor their hand position on your foot constantly; (3) Establish your controls faster than they establish theirs; (4) If they gain control on your foot, release your attack at once and defend your own leg. Never become so focused on your attack that you ignore counter-attacks to your own leg.",
         "safety_critical": true,
         "answer_line": "Counter heel hook on your leg",
         "distractors": {
@@ -434,7 +434,7 @@
       },
       {
         "question": "Your kneebar is technically correct but your training partner hasn't tapped in 5 seconds: what now?",
-        "answer": "Release the submission and reset the position. In training, if proper technique with progressive pressure does not produce a tap within 5 seconds, continuing to apply force risks injuring a stubborn partner or indicates a technical error in your execution. This is not competition where you might finish through resistance—training priorities are skill development and partner safety. Release, discuss with your partner whether they felt pressure, and either adjust your technique or acknowledge they successfully defended. Never 'teach someone a lesson' by forcing through their stubbornness in training.",
+        "answer": "Release the submission and reset the position. In training, if proper technique with progressive pressure does not produce a tap within 5 seconds, continuing to apply force risks injuring a stubborn partner or indicates a technical error in your execution. In competition too you never press through the resistance; in training, skill and the safety of your partner come first. Release, discuss with your partner whether they felt pressure, and either adjust your technique or acknowledge they successfully defended. Never 'teach someone a lesson' by forcing through their stubbornness in training.",
         "safety_critical": true,
         "answer_line": "Release and reset the position",
         "distractors": {
@@ -528,7 +528,7 @@
     "key_principles": [
       "Prevent foot capture: Your foot must never be secured in opponent's armpit—constant foot movement and retraction is your first line of defense",
       "Deny hip alignment: If opponent captures your foot, immediately work to prevent their hip from positioning across your knee joint by creating angles",
-      "Rotate your knee: Turning your knee inward or outward changes the plane of pressure and can relieve or prevent hyperextension",
+      "Rotate your knee while it is still bent: Turning it inward or outward changes the plane of pressure; once the leg is straight, do not twist, tap",
       "Sit up and face opponent: Establishing upper body engagement and facing the attacker neutralizes the kneebar angle and creates escape opportunities",
       "Counter-attack their exposed leg: The 50-50 position gives you access to their legs—threatening their knee or heel forces them to address your offense",
       "Tap early in training: If the attacker establishes full control with hip across your knee and foot locked, tap immediately rather than risking ligament damage"
@@ -558,7 +558,7 @@
         "action": "Counter-attack opponent's exposed leg with your own kneebar or heel hook threat",
         "when_to_use": "When opponent has committed to their kneebar attack and their own leg becomes accessible—the 50-50 symmetry means both legs are vulnerable simultaneously",
         "targets_outcome": "Inside Ashi-Garami/Top",
-        "if_successful": "Opponent must abandon their attack to defend their own leg, or a mutual submission exchange occurs where the faster or better-positioned practitioner wins",
+        "if_successful": "Opponent must abandon their attack to defend their own leg, but if your own knee is already under pressure, tap instead of racing",
         "risk": "Counter-attacking while being attacked creates a race condition—if your technique is slower, you may be submitted before your counter takes effect"
       },
       {

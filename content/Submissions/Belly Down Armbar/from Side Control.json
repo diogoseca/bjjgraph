@@ -146,7 +146,7 @@
   "attacker": {
     "name": "from Side Control Attacker",
     "description": "Your crossface and underhook set up the Belly Down Armbar from Side Control. Commit only once the arm is isolated, and pin their face as you step over.",
-    "overview": "Attacking the belly down armbar from side control requires methodical arm isolation before committing to the rotation. The side control position provides a stable platform where you can work systematically to separate one arm from the opponent's defensive structure using crossface pressure, underhook manipulation, or kimura grip conversions. The critical moment is the transition from side control to the prone armbar position, where you must step over the head while maintaining constant wrist control. Once belly down with the arm trapped between your thighs and the elbow positioned against your hips, the finish is nearly inevitable because the opponent cannot stack, bridge, or rotate to relieve pressure. Your body weight dropping directly onto the hyperextension line makes this one of the most mechanically efficient armbar finishes in the entire art.",
+    "overview": "Attacking the belly down armbar from side control requires methodical arm isolation before committing to the rotation. The side control position provides a stable platform where you can work systematically to separate one arm from the opponent's defensive structure using crossface pressure, underhook manipulation, or kimura grip conversions. The critical moment is the transition from side control to the prone armbar position, where you must step over the head while maintaining constant wrist control. Once belly down with the arm trapped between your thighs and the elbow positioned against your hips, the finish is nearly inevitable because the opponent cannot stack, bridge, or rotate to relieve pressure. Your body weight lies directly on the line of the elbow, so press slowly and never drop onto it.",
     "key_principles": [
       "Isolate the arm completely before initiating the rotation - premature commitment to the belly down position without secure wrist control results in the opponent pulling free",
       "Maintain constant wrist control through every phase of the transition using a two-on-one grip, kimura grip, or palm-to-palm clasp",
@@ -202,7 +202,7 @@
       {
         "step_number": 7,
         "action": "Apply controlled extension for the finish",
-        "description": "Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. Never jerk or spike the extension.",
+        "description": "Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure slowly, and when the arm is straight or gives no more before that, hold there and wait for the tap. Never jerk or spike the extension.",
         "timing": "2-5 seconds, slow and controlled"
       }
     ],
@@ -228,7 +228,7 @@
       {
         "counter": "Opponent rolls toward you to relieve pressure once belly down",
         "effectiveness": "Low",
-        "your_response": "Follow the roll while maintaining your knee squeeze and wrist grip. Their roll actually assists the hyperextension if you maintain control. Stay chest-to-mat and let their movement work against them.",
+        "your_response": "Follow the roll while maintaining your knee squeeze and wrist grip. Their roll loads the elbow by itself, so take your hips off the arm while they move. Stay chest-to-mat and press again slowly once they lie still.",
         "targets_outcome": "Side Control/Top"
       }
     ],
@@ -294,7 +294,7 @@
     "flashcards": [
       {
         "question": "Belly down armbar from side control: which joint does it attack?",
-        "answer": "The technique primarily attacks the elbow joint through hyperextension, targeting the ulnar collateral ligament and the joint capsule. The belly down position creates a fulcrum at the elbow by positioning the hip bones directly against the elbow crease while pulling the wrist in the opposite direction, generating extension force that exceeds the joint's physiological range of motion.",
+        "answer": "The technique primarily attacks the elbow joint through hyperextension, targeting the ulnar collateral ligament and the joint capsule. The belly down position creates a fulcrum at the elbow by positioning the hip bones directly against the elbow crease while pulling the wrist in the opposite direction, which straightens the arm; past straight the joint is hyperextended.",
         "safety_critical": false,
         "answer_line": "Elbow hyperextension",
         "distractors": {
@@ -406,7 +406,7 @@
       },
       {
         "question": "Belly Down Armbar: what tells you the elbow is locked to finish?",
-        "answer": "The decisive indicator is when the opponent's thumb points toward the ceiling with the elbow crease facing your hips and no slack remains anywhere in the arm. When the wrist is pinned to your chest, the upper arm is vised between your knees, and your hips are flush against the triceps with zero space, the joint is on its end range. From here even a few degrees of hip arch reaches the breaking point, so this is the moment to slow down and apply gradually rather than accelerate.",
+        "answer": "The decisive indicator is when the opponent's thumb points toward the ceiling with the elbow crease facing your hips and no slack remains anywhere in the arm. When the wrist is pinned to your chest, the upper arm is vised between your knees, and your hips are flush against the triceps with zero space, the joint is on its end range. From here even a few degrees of hip arch injure the elbow, so arch no further: hold and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Thumb up, zero slack left",
         "distractors": {

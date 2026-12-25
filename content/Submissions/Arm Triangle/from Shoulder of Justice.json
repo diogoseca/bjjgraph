@@ -206,7 +206,7 @@
       {
         "step_number": 7,
         "action": "Drop hip, seal position, and apply progressive squeeze",
-        "description": "Drop your hip closest to the trapped arm to the mat, sprawling your weight onto the opponent. Place your head on the mat on the far side of their head to seal the space. Expand your chest while pulling your elbows toward your own centerline. The opponent's trapped shoulder compresses one carotid while your forearm compresses the other. Apply slow, steady, progressive pressure and wait for the tap.",
+        "description": "Drop your hip closest to the trapped arm to the mat, sprawling your weight onto the opponent. Place your head on the mat on the far side of their head to seal the space. Expand your chest while pulling your elbows toward your own centerline. The opponent's trapped shoulder compresses one carotid while your forearm compresses the other. Apply slow, steady, progressive pressure until their shoulder and your forearm close both sides, then add nothing and wait for the tap. With your head on the mat you do not see their face, so feel for their free hand and their breathing: open the grip at once at the tap, or if they go limp or quiet.",
         "timing": "3-8 seconds to finish"
       }
     ],
@@ -368,7 +368,7 @@
       },
       {
         "question": "With the arm triangle locked from Shoulder of Justice, what shows escape is no longer possible?",
-        "answer": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with zero space between your chest and their body. Their face may begin changing color as blood flow restricts. Their defensive movements become weaker and less coordinated. If they cannot create any frame with their free hand and cannot bridge effectively to disrupt your angle, they have passed the point of no escape and the finish is imminent.",
+        "answer": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with zero space between your chest and their body. Their face may begin changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out. If they cannot create any frame with their free hand and cannot bridge effectively to disrupt your angle, they have passed the point of no escape and the finish is imminent.",
         "safety_critical": false,
         "answer_line": "Shoulder bone pinned, no space",
         "distractors": {

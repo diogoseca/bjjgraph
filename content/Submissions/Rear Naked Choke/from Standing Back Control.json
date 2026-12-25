@@ -202,13 +202,13 @@
       {
         "step_number": 5,
         "action": "Apply progressive structural squeeze",
-        "description": "Expand your chest and squeeze your elbows together using your back muscles rather than pulling with arm strength. The compression comes from the structural closing of the figure-four. Keep your hips tight against the opponent to prevent them from creating downward space to escape.",
+        "description": "Expand your chest and squeeze your elbows together using your back muscles rather than pulling with arm strength. The compression comes from the structural closing of the figure-four. Keep your hips tight against the opponent to prevent them from creating downward space to escape. Once both sides of the neck are closed, add nothing and wait for the tap; open your arms at once when it comes, and also if they go limp or quiet, and hold their body so that they do not fall.",
         "timing": "2-4 seconds progressive"
       },
       {
         "step_number": 6,
         "action": "Manage the descent and finish",
-        "description": "If the opponent drops their weight or the finish is not immediate, follow them to the ground while maintaining the choking grip. Establish hooks during the descent and continue the squeeze from grounded back control. The transition often tightens the choke as the opponent's defensive options decrease with the mat behind them.",
+        "description": "If the opponent drops their weight or the finish is not immediate, follow them to the ground while maintaining the choking grip. Establish hooks during the descent and continue the squeeze from grounded back control. The transition often tightens the choke as the opponent's defensive options decrease with the mat behind them, so add nothing of your own once both sides of the neck are closed. If their whole weight suddenly hangs in your arms, they may have passed out: open the choke at once, just as you do at the tap, and lower them to the mat.",
         "timing": "1-3 seconds"
       }
     ],
@@ -345,9 +345,9 @@
       },
       {
         "question": "What tells you the standing RNC is on the carotids rather than the trachea?",
-        "answer": "A properly positioned blood choke produces steady bilateral pressure without significant pain complaints from the training partner. The opponent will feel lightheaded and their vision may narrow before feeling unable to breathe. If the opponent reports sharp pain in the throat, coughs, or gags, the forearm is likely on the trachea. The elbow should be centered on the sternum with the forearm blade sitting in the soft tissue lateral to the windpipe on the choking side.",
+        "answer": "A properly positioned blood choke produces steady bilateral pressure without significant pain complaints from the training partner. Do not wait for them to feel lightheaded: that comes late, just before they pass out. If the opponent reports sharp pain in the throat, coughs, or gags, the forearm is likely on the trachea. The elbow should be centered on the sternum with the forearm blade sitting in the soft tissue lateral to the windpipe on the choking side.",
         "safety_critical": true,
-        "answer_line": "Lightheaded, no throat pain",
+        "answer_line": "Both sides pressed, no throat pain",
         "distractors": {
           "plausible": [
             "Opponent gasping loudly",
@@ -518,7 +518,7 @@
       },
       {
         "action": "Controlled drop to turtle position",
-        "when_to_use": "When standing defense is failing and the choke is partially locked — change the angle to buy time",
+        "when_to_use": "When standing defense is failing and the figure-four is not locked yet — change the angle. Once the choke is sealed, tap where you stand",
         "targets_outcome": "Standing Back Control/Top",
         "if_successful": "Changes the angle of attack, provides the mat as a defensive surface, and opens turtle escape sequences",
         "risk": "Opponent may follow to grounded back control with stronger finishing position"

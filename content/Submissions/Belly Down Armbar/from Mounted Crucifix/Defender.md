@@ -67,7 +67,7 @@ description: "Against the Belly Down Armbar from Mounted Crucifix, act while the
       "name": "What is the safest way to tap to the belly down armbar from mounted crucifix?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap early and clearly using multiple signals simultaneously. Verbal tap loudly saying 'tap' because your hands may be trapped or obscured in the prone position. Simultaneously tap with your free hand on the attacker, the mat, or your own body. Use foot taps on the mat with either leg as an additional signal. In the belly down position, the mechanical advantage is enormous and damage occurs quickly—tap at the first sign of significant extension pressure rather than attempting to tough it out. There is no shame in tapping to a fully locked submission."
+        "text": "Tap early and clearly using multiple signals simultaneously. Verbal tap loudly saying 'tap' because your hands may be trapped or obscured in the prone position. Simultaneously tap with your free hand on the attacker, the mat, or your own body. Use foot taps on the mat with either leg as an additional signal. In the belly down position, the mechanical advantage is enormous and damage occurs quickly—tap at the first sign of any extension pressure rather than attempting to tough it out. There is no shame in tapping to a fully locked submission."
       }
     },
     {

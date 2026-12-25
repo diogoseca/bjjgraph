@@ -236,13 +236,13 @@
       {
         "step_number": 6,
         "action": "Apply progressive hip extension to finish the kneebar",
-        "description": "Slowly and progressively extend your hips upward by engaging your glutes and driving your hips toward the ceiling while pulling their heel down toward your chest. The fulcrum point just above your hip bones presses against the space directly above their kneecap, creating controlled hyperextension of the knee joint. Do NOT arch your back - the motion is a controlled hip thrust with engaged core. In training, apply pressure over minimum 5-7 seconds, stopping immediately at any tap signal. The pressure should feel like steadily increasing tension, never a sudden spike.",
+        "description": "Slowly and progressively extend your hips upward by engaging your glutes and driving your hips toward the ceiling while pulling their heel down toward your chest. The fulcrum point just above your hip bones presses against the space directly above their kneecap, creating controlled hyperextension of the knee joint. Do NOT arch your back - the motion is a controlled hip thrust with engaged core. In training, apply pressure over minimum 5-7 seconds, with no sudden spike, until the leg is straight (if it already is, do not push at all) or gives no more before that. Then keep your hips still, wait for the tap, and let go immediately when it comes.",
         "timing": "5-7 seconds minimum in training - progressive and controlled"
       },
       {
         "step_number": 7,
         "action": "Follow opponent's defensive movement and adjust finishing angle",
-        "description": "As opponent attempts to roll, twist, or bridge to relieve pressure, maintain your heel grip and follow their movement by adjusting your hip angle and leg triangle squeeze. If they roll toward the kneebar, follow the roll while maintaining control for an even stronger finishing position. If they attempt to sit up, increase your free leg frame pressure and scoot your hips further from their body. The ability to dynamically adjust while maintaining the three critical control points separates successful finishes from escaped positions.",
+        "description": "As opponent attempts to roll, twist, or bridge to relieve pressure, maintain your heel grip and follow their movement by adjusting your hip angle and leg triangle squeeze. If they roll toward the kneebar, follow the roll without pushing your hips, and go on slowly once you have both settled. If they attempt to sit up, increase your free leg frame pressure and scoot your hips further from their body. The ability to dynamically adjust while maintaining the three critical control points separates successful finishes from escaped positions.",
         "timing": "Continuous adjustment throughout the finish sequence"
       }
     ],
@@ -274,7 +274,7 @@
       {
         "counter": "Initiating counter leg entanglement on your leg while defending the kneebar",
         "effectiveness": "Low",
-        "your_response": "If you have strong kneebar positioning, accelerate the finish before their counter entanglement develops. Your figure-four leg triangle and perpendicular angle give you a significant positional advantage over a reactionary counter-attack. If their counter develops before your finish, disengage your endangered leg by pulling your knee to your chest and re-enter with a dominant angle.",
+        "your_response": "Do not press faster to beat their counter entanglement. Disengage your endangered leg first by pulling your knee to your chest, and re-enter with a dominant angle. Your figure-four leg triangle and perpendicular angle give you the time for that.",
         "targets_outcome": "game-over"
       }
     ],

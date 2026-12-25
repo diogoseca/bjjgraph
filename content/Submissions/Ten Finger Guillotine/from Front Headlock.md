@@ -263,7 +263,7 @@ Strategically, this submission sits at the intersection of front headlock contro
 ## Variations
 
 
-**Standing Ten Finger from Front Headlock**: Applied while both practitioners are standing with the attacker having secured front headlock control. The standing variation uses gravity and hip positioning to amplify choking pressure, with the attacker stepping back and dropping their weight to increase compression on the neck. The choking arm threads under the chin from front headlock before interlacing fingers. (When to use: When you have front headlock control in the clinch and opponent is too heavy to pull guard with, or when you want to finish before going to the ground)
+**Standing Ten Finger from Front Headlock**: Applied while both practitioners are standing with the attacker having secured front headlock control. The standing variation is closed slowly with the arms while the attacker stands on a steady base. Do not drop your weight or let theirs hang from the neck. The choking arm threads under the chin from front headlock before interlacing fingers. (When to use: When you have front headlock control in the clinch and opponent is too heavy to pull guard with, or when you want to finish before going to the ground)
 
 
 **Closed Guard Ten Finger Finish**: Executed after pulling guard from front headlock or when the opponent drives into closed guard. The legs create a fulcrum on the opponent's back, amplifying the squeezing pressure of the interlocked fingers. Hip elevation and back arch generate additional compression without requiring raw grip strength. (When to use: When opponent drives you to your back from front headlock or you pull guard to maximize finishing leverage)

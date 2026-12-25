@@ -22,7 +22,7 @@
     "gi": 50,
     "nogi": 50
   },
-  "summary": "The Kimura from Knee Shield Half Guard is a bottom-position figure-four shoulder lock that traps the opponent's posting or reaching arm and rotates it internally behind their back to force a tap or open sweeps and back takes.",
+  "summary": "The Kimura from Knee Shield Half Guard is a bottom-position figure-four shoulder lock that traps the opponent's posting or reaching arm and rotates it internally behind their back for a tap, or opens the way to sweeps and back takes.",
   "overview": "The Kimura from Knee Shield Half Guard is a bottom-player shoulder lock attack that leverages the structural distance created by the knee shield frame. Unlike Kimura attempts from flat half guard where the top player's weight makes grip establishment difficult, the knee shield maintains separation that allows the bottom player to identify arm placement opportunities and thread the figure-four grip without being smashed. This makes it one of the more accessible Kimura entries from the bottom position.\n\nThe setup typically arises when the top player posts a hand on the mat for base, reaches across the body for grips, or extends an arm during a passing attempt. The bottom player captures the wrist with their near hand and threads the far arm under the opponent's tricep to establish the figure-four grip. The knee shield serves a critical dual function throughout the attack: it prevents the top player from driving forward to stack and escape while providing the bottom player with the hip mobility needed to create the perpendicular finishing angle.\n\nThis submission integrates naturally into the Kimura Trap system used extensively in modern competitive grappling. If the initial rotational finish is defended, the figure-four grip itself becomes a powerful control handle for sweeps, back takes, and transitions to other submissions. The grip is the position—even when the tap is not immediately available, maintaining the figure-four from knee shield creates a dominant control state that threatens multiple outcomes.",
   "safety_considerations": {
     "injury_risks": [
@@ -200,7 +200,7 @@
       {
         "step_number": 6,
         "action": "Apply the rotational finish",
-        "description": "With the elbow pinned and perpendicular angle established, drive the opponent's wrist in a smooth arc toward the mat behind their back. Apply pressure progressively over three to five seconds in training—never jerk or spike the rotation. The movement attacks the shoulder joint through forced internal rotation past its natural range of motion. Maintain tight control and watch for tap signals throughout the finish.",
+        "description": "With the elbow pinned and perpendicular angle established, drive the opponent's wrist in a smooth arc toward the mat behind their back. Apply pressure progressively over three to five seconds in training—never jerk or spike the rotation. The movement turns the shoulder inward. At its first firm resistance stop the wrist, wherever it is by then, hold it there with the elbow still pinned and wait for the tap. When it comes, ease the turn back before you open the grip.",
         "timing": "3-5 seconds progressive application in training"
       }
     ],
@@ -317,7 +317,7 @@
       },
       {
         "question": "When should you stop applying Kimura rotation in training?",
-        "answer": "Stop immediately upon any tap signal—verbal, hand tap, or foot tap. In training, also monitor for the shoulder approaching maximum internal rotation (visible resistance in the joint), visible discomfort or tension in the trapped arm, and any verbal distress. Shoulder locks cause gradual damage before acute pain, so apply pressure slowly enough that your partner has adequate time to recognize danger and tap before structural damage occurs.",
+        "answer": "Stop immediately upon any tap signal—verbal, hand tap, or foot tap. Before any tap, stop turning and hold at the first firm resistance in the joint or when the trapped arm tenses; at any sound of distress let go as at a tap. Shoulder locks cause gradual damage before acute pain, so apply pressure slowly enough that your partner has adequate time to recognize danger and tap before structural damage occurs.",
         "safety_critical": true,
         "answer_line": "Any tap — verbal, hand, or foot",
         "distractors": {
@@ -551,7 +551,7 @@
       },
       {
         "question": "Knee Shield top, their Kimura: what defense fits each stage?",
-        "answer": "In the early stage before the figure-four locks, immediately retract the arm and tuck the elbow tight to the body. In the mid stage after the grip is established, clasp hands in a gable grip and drive forward with heavy pressure to prevent the finishing angle. In the late stage when rotation begins, roll toward the kimura direction to relieve pressure while working to separate the attacker's grip. Prevention is always easier than late-stage escape.",
+        "answer": "In the early stage before the figure-four locks, immediately retract the arm and tuck the elbow tight to the body. In the mid stage after the grip is established, clasp hands in a gable grip and drive forward with heavy pressure to prevent the finishing angle. In the late stage when rotation begins, roll toward the kimura direction at once to relieve the pressure: one try, and if your arm still turns, tap. Prevention is always easier than late-stage escape.",
         "safety_critical": false,
         "answer_line": "Retract early, gable mid, roll late",
         "distractors": {

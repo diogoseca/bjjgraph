@@ -33,7 +33,7 @@ description: "Playing Lasso Guard, your free arm is the Kimura target. Keep that
     {
       "@type": "HowToStep",
       "name": "Release lasso grips entirely and use both hands to fight the figure-four grip while hip escaping",
-      "text": "When the Kimura is locked and rotational pressure is building beyond what single-hand defense can manage If successful: You break the grip configuration and can work to re-establish a guard position, though the lasso must be rebuilt",
+      "text": "At once when the Kimura is locked and one hand cannot hold it; if the arm turns against both hands, tap If successful: You break the grip configuration and can work to re-establish a guard position, though the lasso must be rebuilt",
       "position": 3
     },
     {
@@ -261,7 +261,7 @@ Defending against the Kimura from Lasso Guard requires understanding the specifi
 
 ### 3. Release lasso grips entirely and use both hands to fight the figure-four grip while hip escaping
 
-- **When to use**: When the Kimura is locked and rotational pressure is building beyond what single-hand defense can manage
+- **When to use**: At once when the Kimura is locked and one hand cannot hold it; if the arm turns against both hands, tap
 - **Targets**: [[Positions/Lasso Guard]]
 - **If successful**: You break the grip configuration and can work to re-establish a guard position, though the lasso must be rebuilt
 - **Risk**: Abandoning the lasso means losing your primary guard structure and potentially facing immediate passing pressure if the grip strip fails
@@ -302,7 +302,7 @@ Retract the targeted arm before the figure-four establishes, maintain lasso guar
 
 ### → [[Positions/Closed Guard]]
 
-Bridge toward the Kimura side and hip escape during the early rotation phase, pulling your arm free and immediately closing your guard around the attacker's waist before they can transition to passing
+Bridge toward the Kimura side and hip escape before the arm turns, pulling your arm free and immediately closing your guard around the attacker's waist before they can transition to passing
 
 
 

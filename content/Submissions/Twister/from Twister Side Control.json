@@ -183,7 +183,7 @@
       {
         "step_number": 6,
         "action": "Apply progressive spinal rotation",
-        "description": "Begin rotating the opponent's head and shoulders toward their hips by pulling with your clasped grip while maintaining the leg anchor. Apply pressure gradually over 5-7 seconds minimum, never jerking or spiking. The rotation should come from your entire body working as a unit—hips driving away, arms pulling the head toward the hips. Monitor for tap signals continuously throughout application.",
+        "description": "Begin rotating the opponent's head and shoulders toward their hips by pulling with your clasped grip while maintaining the leg anchor. Apply pressure gradually over 5-7 seconds minimum, never jerking or spiking. The rotation should come from your entire body working as a unit—hips driving away, arms bringing head and shoulders together toward the hips, never the head alone. If the trunk already resists here, stop and hold. Monitor for tap signals continuously throughout application.",
         "timing": "5-7 seconds minimum, NEVER rush"
       },
       {
@@ -351,7 +351,7 @@
       },
       {
         "question": "They resist the twister finish with neck strength — what grip adjustments improve your rotation?",
-        "answer": "If the opponent resists through neck strength alone, reposition the clasping grip lower behind the crown of the head rather than on top of it, which lengthens the lever arm and multiplies rotational force. Simultaneously, shift your hips slightly further from their head to increase the distance between the anchor point and the rotation point. These two adjustments dramatically increase mechanical advantage without requiring additional muscular force, overcoming neck strength resistance through superior leverage.",
+        "answer": "If the opponent resists with the neck, stop pulling: the force is on the neck and not on the trunk. Reposition the clasping grip lower behind the crown of the head rather than on top of it, so that head and shoulders move together. Simultaneously, shift your hips slightly further from their head to increase the distance between the anchor point and the rotation point. These two adjustments increase mechanical advantage without requiring additional muscular force, so turn more slowly than before. As soon as the neck or the trunk resists firmly, hold there and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Grip lower, hips further from head",
         "distractors": {
@@ -477,7 +477,7 @@
       {
         "error": "Failing to tap when feeling spinal rotation pressure, hoping to escape at the last moment",
         "consequence": "Cervical and thoracic spine injuries can occur suddenly and may be permanent—the twister has one of the highest injury potentials of any submission in grappling",
-        "correction": "Tap early and without hesitation when you feel rotational pressure on the spine that you cannot structurally resist. There is no shame in tapping to a spinal lock—the risk-reward calculation never favors fighting through it."
+        "correction": "Tap early and without hesitation when you feel rotational pressure on the spine. There is no shame in tapping to a spinal lock—the risk-reward calculation never favors fighting through it."
       }
     ],
     "flashcards": [
@@ -498,7 +498,7 @@
       },
       {
         "question": "What is the safest way to tap to the Twister and when should you tap?",
-        "answer": "Tap verbally as the primary signal since your hands may be trapped or restricted by the submission mechanics. Supplement with physical taps on the opponent's body or the mat with whichever hand is accessible. Tap immediately when you feel rotational pressure on the spine that you cannot structurally resist—do not wait to see if you can escape. The twister attacks the cervical and thoracic spine where injuries can be permanent, so the threshold for tapping should be much lower than for joint locks on the limbs.",
+        "answer": "Tap verbally as the primary signal since your hands may be trapped or restricted by the submission mechanics. Supplement with physical taps on the opponent's body or the mat with whichever hand is accessible. Tap immediately when you feel rotational pressure on the spine—do not wait to see if you can resist it or escape. The twister attacks the cervical and thoracic spine where injuries can be permanent, so the threshold for tapping should be much lower than for joint locks on the limbs.",
         "safety_critical": true,
         "answer_line": "Tap verbally, don't wait",
         "distractors": {
@@ -528,9 +528,9 @@
       },
       {
         "question": "They already have the clasping grip behind your head — what defensive options remain?",
-        "answer": "Options are severely limited at this stage. The primary defense is an explosive bridge timed with the attacker's initial rotation to disrupt their base before full torque is applied. You can attempt to strip the grip by prying at the clasped hands with your free hand if one is available. If you feel spinal pressure beginning, tap immediately—do not attempt to power through the rotation. At this point, successful defense probability is very low, which is why blocking the arm thread earlier is so critical.",
+        "answer": "Options are severely limited at this stage. Before they begin to turn you have one try: a bridge to disrupt their base. You can also attempt to strip the grip by prying at the clasped hands with your free hand if one is available. Once the turn begins, do not bridge: tap immediately, before you feel pressure in the spine. At this point, successful defense probability is very low, which is why blocking the arm thread earlier is so critical.",
         "safety_critical": true,
-        "answer_line": "Bridge early, tap if pressure builds",
+        "answer_line": "Bridge before they turn, else tap",
         "distractors": {
           "plausible": [
             "Free the trapped leg first",

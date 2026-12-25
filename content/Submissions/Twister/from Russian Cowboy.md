@@ -98,7 +98,7 @@ description: "The Twister from Russian Cowboy builds on a single hook. Swing you
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Twister from Russian Cowboy",
-  "description": "Twister from Russian Cowboy is an advanced spinal-lock finish that converts the position's single-leg ride into a figure-four entanglement, then rotates the trapped opponent's shoulders against their anchored hips to compress the thoracic spine until they tap.",
+  "description": "Twister from Russian Cowboy is an advanced spinal-lock finish that converts the position's single-leg ride into a figure-four entanglement, then rotates the trapped opponent's shoulders against their anchored hips until the trunk resists, and holds there for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -108,7 +108,7 @@ description: "The Twister from Russian Cowboy builds on a single hook. Swing you
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**Twister from Russian Cowboy is an advanced spinal-lock finish that converts the position's single-leg ride into a figure-four entanglement, then rotates the trapped opponent's shoulders against their anchored hips to compress the thoracic spine until they tap.**
+**Twister from Russian Cowboy is an advanced spinal-lock finish that converts the position's single-leg ride into a figure-four entanglement, then rotates the trapped opponent's shoulders against their anchored hips until the trunk resists, and holds there for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Spinal Lock</span>
@@ -223,7 +223,7 @@ The submission's danger profile demands extreme caution in training. The spinal 
 
 - Control the far shoulder and head as a single unit rather than isolating the neck to avoid creating a dangerous neck crank
 
-- Monitor opponent's spinal flexibility limits through gradual pressure escalation and constant verbal communication
+- Turn slowly and stop where the trunk first resists; keep talking with your partner, and never go looking for the limit of their spine
 
 - Commit fully to the finish only after the figure-four leg lock is completely secured and upper body control is established
 
@@ -309,7 +309,7 @@ The submission's danger profile demands extreme caution in training. The spinal 
 
 - Turn into the attacker before the figure-four completes to recover half guard or closed guard
 
-- Break the figure-four leg lock through explosive body extension and leg extraction to recover half guard or turtle
+- Before head and shoulder are held, break the figure-four leg lock by extending the body and pulling the leg out to recover half guard or turtle
 
 
 </section>

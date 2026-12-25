@@ -45,7 +45,7 @@ description: "From Dead Orchard Control, the Armbar takes one wrist while your l
     {
       "@type": "HowToStep",
       "name": "Apply pressure gradually",
-      "text": "Take up slack gradually. When the arm is straight, hold there and wait for the tap; never chase a late response.",
+      "text": "Take up slack gradually. When the arm is straight or gives no more before that, hold there and wait for the tap; never chase a late response.",
       "position": 5
     },
     {
@@ -294,7 +294,7 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 2. **Choose the captured arm**: Control one captured wrist without letting the other arm or shoulder escape the established high triangle.
 3. **Keep the elbow controlled**: Maintain the elbow's relationship to the leg frame before attempting any extension.
 4. **Align the arm**: Adjust through a comfortable hip angle so the elbow extends along its natural line, with no wrist or shoulder twist.
-5. **Apply pressure gradually**: Take up slack gradually. When the arm is straight, hold there and wait for the tap; never chase a late response.
+5. **Apply pressure gradually**: Take up slack gradually. When the arm is straight or gives no more before that, hold there and wait for the tap; never chase a late response.
 6. **Release at the first signal**: Stop immediately for a hand tap, foot tap, verbal stop, or other distress. Remove the extension before opening the high legs.
 
 

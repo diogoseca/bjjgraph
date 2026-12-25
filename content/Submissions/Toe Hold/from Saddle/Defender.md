@@ -272,7 +272,7 @@ Defending the toe hold from saddle demands immediate recognition of the grip cha
 
 - Strip the toe hold grip using two-on-one hand fighting on the figure-four, then address the underlying saddle position through standard leg entanglement escapes
 - Frame on opponent's hips during the grip transition to create space for leg extraction, recovering to closed guard or open guard
-- Roll in the direction of rotational pressure to temporarily relieve ankle stress, then pummel legs to escape the saddle entanglement
+- Before the foot turns, roll in the direction of rotational pressure to relieve ankle stress, then pummel legs to escape the saddle entanglement
 
 
 </section>

@@ -239,13 +239,13 @@
       {
         "counter": "Leg straightening and extraction - opponent fights to straighten their leg and pull it free from the figure-four",
         "effectiveness": "Medium",
-        "your_response": "Maintain constant clamp pressure with your legs, use hip extension to prevent full straightening, and accelerate your finishing sequence before extraction completes",
+        "your_response": "Maintain constant clamp pressure with your legs, use hip extension to prevent full straightening, and let the heel go if the leg still slips out: never turn faster to beat the extraction",
         "targets_outcome": "Outside Ashi-Garami/Bottom"
       },
       {
         "counter": "Rolling with the rotation - opponent rolls their entire body in the direction of the heel hook rotation to relieve pressure",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll while maintaining grip and leg configuration, the rotation still creates ligament stress even when they roll, or transition to inside ashi as their roll exposes the far leg",
+        "your_response": "Follow their roll while maintaining grip and leg configuration, without turning the heel any further: their own roll already loads the knee. Or transition to inside ashi as their roll exposes the far leg",
         "targets_outcome": "Outside Ashi-Garami/Bottom"
       },
       {
@@ -269,7 +269,7 @@
       {
         "error": "Explosive rotation instead of progressive pressure",
         "consequence": "Serious risk of knee injury to training partner due to the speed at which heel hooks cause damage, and the explosive motion telegraphs the finish allowing experienced opponents to defend",
-        "correction": "Apply slow steady rotation over a minimum of 5-7 seconds in training, feel for resistance gradually increasing, and stop immediately upon any tap signal"
+        "correction": "Apply slow steady rotation over a minimum of 5-7 seconds in training, stop turning at the first firm resistance and hold there, and let go immediately upon any tap signal"
       },
       {
         "error": "Gripping too high on the foot instead of cupping the heel bone",
@@ -422,7 +422,7 @@
       },
       {
         "question": "How does the outside heel hook finish differ in competition versus training application?",
-        "answer": "In competition, practitioners may apply the heel hook faster and with more commitment since the stakes of losing the grip are higher. However, responsible competitors still apply progressively rather than explosively. In training, the minimum 5-7 second application window is mandatory, and both partners should communicate clearly before engaging in heel hook exchanges. The mechanical technique is identical, but training demands more deliberate speed control, earlier tapping, and verbal communication about pressure levels throughout the attempt.",
+        "answer": "In competition, practitioners may take the heel faster, since the stakes of losing the grip are higher. The turn itself stays as slow as in training: until the slack is gone, and hold there. In training, the minimum 5-7 second application window is mandatory, and both partners should communicate clearly before engaging in heel hook exchanges. The mechanical technique is identical, but training adds earlier tapping and verbal communication about pressure levels throughout the attempt.",
         "safety_critical": true,
         "answer_line": "Same mechanics, stay progressive",
         "distractors": {
@@ -452,7 +452,7 @@
       },
       {
         "question": "They roll with your rotation to relieve pressure; do you follow the roll or transition?",
-        "answer": "Evaluate whether the roll is truly relieving pressure or just repositioning. If your grip is secure and elbows remain clamped, follow the roll while maintaining your grip because the rotational force on the knee ligaments persists even as the body rotates. If the roll creates enough slack for them to begin extracting their leg, transition to inside ashi by threading your leg through as their rotation exposes the far side, giving you a higher-percentage inside heel hook opportunity.",
+        "answer": "Evaluate whether the roll is truly relieving pressure or just repositioning. If your grip is secure and elbows remain clamped, follow the roll while maintaining your grip, without turning the heel any further: their own roll already loads the knee. Go on slowly once you both lie still. If the roll creates enough slack for them to begin extracting their leg, transition to inside ashi by threading your leg through as their rotation exposes the far side, giving you a higher-percentage inside heel hook opportunity.",
         "safety_critical": false,
         "answer_line": "Follow roll if grip stays secure",
         "distractors": {
@@ -516,7 +516,7 @@
       },
       {
         "action": "Grip strip and leg extraction - fight the heel cup grip while straightening leg to pull free from figure-four",
-        "when_to_use": "When attacker has partial but not fully locked grip on your heel, and their leg triangle has some looseness",
+        "when_to_use": "As the hand reaches your heel, before the grip closes, and their leg triangle has some looseness. Once the heel turns, do not pull: tap at once",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Complete escape from leg entanglement returning to neutral or advantageous position",
         "risk": "If the leg triangle tightens during extraction attempt, you may accelerate the submission by straightening into their extension pressure"
@@ -539,7 +539,7 @@
     "escape_paths": [
       "Boot defense to heel hide, followed by standing posture and leg extraction through internal hip rotation while controlling the attacker's gripping hand",
       "Grip strip on partially established heel cup, immediate leg straightening and extraction before the attacker can re-establish the figure-four lock",
-      "Counter-entangle by establishing your own leg control on the attacker's exposed leg while rolling to neutralize rotational pressure"
+      "Before the heel turns, counter-entangle by establishing your own leg control on the attacker's exposed leg while rolling with the hold"
     ],
     "favorable_outcomes": [
       {

@@ -241,7 +241,7 @@ The Triangle from De La Riva is a sophisticated blood choke that capitalizes on 
 
 - Address the trapped arm immediately by pulling it free or tucking it tight to your body to deny the cross-neck pressure
 
-- Use explosive posture recovery in combination with arm extraction rather than attempting one without the other
+- Recover posture and pull the arm out together, before the angle is cut; once both sides of your neck are pressed, tap
 
 - When stacking, drive forward and to the side to create a passing angle rather than pushing straight into the attacker
 

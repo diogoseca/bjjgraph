@@ -45,13 +45,13 @@ description: "The Can Opener is banned in most rule sets for the harm it can do 
     {
       "@type": "HowToStep",
       "name": "Drive elbows together",
-      "text": "Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates pressure on the neck. This increases the compression force while limiting opponent's ability to create space. The combined forward pull, downward pressure, and inward elbow drive maximizes discomfort forcing guard opening.",
+      "text": "Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates pressure on the neck. This increases the compression force while limiting opponent's ability to create space. Move small and slow: the first resistance in the neck is the end, and an injury can come without any warning.",
       "position": 5
     },
     {
       "@type": "HowToStep",
-      "name": "Maintain pressure until guard opens",
-      "text": "Continue the compression until opponent opens their guard to relieve neck pressure. The moment guard opens, immediately release all neck pressure and transition to a legal guard passing position. Never maintain this pressure longer than absolutely necessary, and never use in competitive or live training contexts where it is prohibited.",
+      "name": "Hold briefly, then let go",
+      "text": "Add nothing past that first resistance: hold there, and let go at a tap, at any sound, or if the guard does not open at once. The moment guard opens, immediately release all neck pressure and transition to a legal guard passing position. Never maintain this pressure longer than absolutely necessary, and never use in competitive or live training contexts where it is prohibited.",
       "position": 6
     }
   ],
@@ -311,8 +311,8 @@ The Can Opener attack is documented here strictly for educational and defensive 
 2. **Interlace fingers**: Lock your fingers together behind opponent's head creating a strong structural frame with your arms. The finger interlace should be tight with palms pressing against the back of their skull. This grip must be secure as it provides the foundation for all subsequent pressure. Position your elbows to point outward creating a wide base. (Timing: Grip establishment - 1-2 seconds)
 3. **Position forearms against neck**: Adjust your arm position so the bony portions of your forearms contact the sides and front of opponent's neck while your hands remain locked behind their head. The forearms should frame their neck creating a compression structure. Ensure your arms create an inverted V-shape that will drive downward pressure through the neck. (Timing: Structural positioning - 2-3 seconds)
 4. **Pull head forward and down**: Using your interlaced hands, pull opponent's head toward your chest while simultaneously driving your forearms into their neck. The motion combines forward pulling with downward compression. Their own closed guard prevents them from creating distance, trapping them in the compression. This creates the characteristic flexion overload on the cervical spine. (Timing: ONLY IF EDUCATIONAL DEMONSTRATION - 3-4 seconds minimum)
-5. **Drive elbows together**: Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates pressure on the neck. This increases the compression force while limiting opponent's ability to create space. The combined forward pull, downward pressure, and inward elbow drive maximizes discomfort forcing guard opening. (Timing: ONLY IF EDUCATIONAL DEMONSTRATION - 2-3 seconds)
-6. **Maintain pressure until guard opens**: Continue the compression until opponent opens their guard to relieve neck pressure. The moment guard opens, immediately release all neck pressure and transition to a legal guard passing position. Never maintain this pressure longer than absolutely necessary, and never use in competitive or live training contexts where it is prohibited. (Timing: RELEASE IMMEDIATELY upon guard opening or any distress signal)
+5. **Drive elbows together**: Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates pressure on the neck. This increases the compression force while limiting opponent's ability to create space. Move small and slow: the first resistance in the neck is the end, and an injury can come without any warning. (Timing: ONLY IF EDUCATIONAL DEMONSTRATION - 2-3 seconds)
+6. **Hold briefly, then let go**: Add nothing past that first resistance: hold there, and let go at a tap, at any sound, or if the guard does not open at once. The moment guard opens, immediately release all neck pressure and transition to a legal guard passing position. Never maintain this pressure longer than absolutely necessary, and never use in competitive or live training contexts where it is prohibited. (Timing: RELEASE IMMEDIATELY upon guard opening or any distress signal)
 
 
 </section>

@@ -33,7 +33,7 @@ description: "Defending the Neck Crank from Twister Control is about denying the
     {
       "@type": "HowToStep",
       "name": "Explosive roll with the rotation to scramble free of the position entirely",
-      "text": "When the attacker commits both hands to the head grip and temporarily loosens leg control—this creates a brief window for a full-body scramble If successful: You escape the Twister Control position entirely and recover to a guard position, neutralizing both the neck crank and the positional disadvantage",
+      "text": "Only before the grip on your head is locked, when the leg control loosens; once the head is held, do not roll, tap If successful: You escape the Twister Control position entirely and recover to a guard position, neutralizing both the neck crank and the positional disadvantage",
       "position": 3
     }
   ],
@@ -233,7 +233,7 @@ Defending the neck crank from Twister Control requires understanding that you ar
 - Protect your neck as the highest priority; positional recovery is secondary to cervical spine safety
 - Address the leg control first when possible, as freeing the trapped leg reduces the overall rotational force on your spine
 - Hand fight continuously to prevent the attacker from establishing a clean grip path to your head
-- Tap early and without hesitation when the grip is locked and pressure is increasing—the cervical spine fails without adequate warning
+- Tap early and without hesitation as soon as the grip is locked; do not wait for the pressure—the cervical spine fails without adequate warning
 - Stay composed despite the extreme discomfort of the twisted position; panic breathing accelerates fatigue and worsens your situation
 
 
@@ -263,7 +263,7 @@ Defending the neck crank from Twister Control requires understanding that you ar
 
 ### 3. Explosive roll with the rotation to scramble free of the position entirely
 
-- **When to use**: When the attacker commits both hands to the head grip and temporarily loosens leg control—this creates a brief window for a full-body scramble
+- **When to use**: Only before the grip on your head is locked, when the leg control loosens; once the head is held, do not roll, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You escape the Twister Control position entirely and recover to a guard position, neutralizing both the neck crank and the positional disadvantage
 - **Risk**: If the attacker maintains leg control during your roll attempt, the scramble can increase spinal rotation and accelerate the submission
@@ -307,7 +307,7 @@ Successfully scramble free during the attacker's grip transition by exploiting t
 ### 1. Attempting explosive bridging or twisting movements while the spine is already fully rotated
 
 - **Consequence**: Increases rotational torque on the cervical spine rather than reducing it, dramatically increasing injury risk and potentially completing the submission for the attacker
-- **Correction**: Work to reduce spinal rotation through technical leg extraction and incremental body adjustments before attempting any explosive movement. Reduce the twist first, then move explosively
+- **Correction**: Work to reduce spinal rotation through technical leg extraction and incremental body adjustments before attempting any explosive movement. Reduce the twist first, and move fast only while nobody holds your head
 
 ### 2. Focusing entirely on the head grip while ignoring the trapped leg and body position
 

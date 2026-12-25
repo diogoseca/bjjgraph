@@ -111,7 +111,7 @@ description: "Execute the Omoplata from Butterfly Guard with hook elevation setu
       "name": "What is the proper speed for applying finishing pressure in training, and why is this critical?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Finishing pressure must be applied slowly and progressively over a minimum of 4-6 seconds, gradually increasing the forward lean and rotational torque. The shoulder joint is vulnerable to sudden catastrophic damage including rotator cuff tears and labrum injuries requiring surgical intervention. Competition-speed application must never be used in training."
+        "text": "Finishing pressure must be applied slowly and progressively over a minimum of 4-6 seconds, gradually increasing the forward lean and rotational torque. The shoulder joint is vulnerable to sudden catastrophic damage including rotator cuff tears and labrum injuries requiring surgical intervention. In competition too it builds this slowly."
       }
     }
   ]
@@ -369,7 +369,7 @@ Attacking the Omoplata from Butterfly Guard requires mastery of the transition f
 ### 5. Rushing the finish with jerky or explosive pressure instead of progressive application
 
 - **Consequence**: Serious risk of catastrophic injury to training partner's shoulder from sudden rotational force, including potential rotator cuff tears or labrum damage
-- **Correction**: Apply finishing pressure slowly over 4-6 seconds with controlled forward lean; competitive speed should only ever be used in actual competition
+- **Correction**: Apply finishing pressure slowly over 4-6 seconds with controlled forward lean; in competition too the pressure builds this slowly
 
 ### 6. Neglecting to flatten opponent's upper body before applying finishing rotation
 

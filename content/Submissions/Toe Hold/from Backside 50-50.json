@@ -192,14 +192,14 @@
       {
         "step_number": 6,
         "action": "Apply gradual rotational torque",
-        "description": "Slowly rotate the foot inward (toward the opponent's midline) using your wrists and forearms while keeping elbows clamped. The rotation attacks the lateral ankle ligaments, midfoot joints, and toe structures simultaneously. Apply pressure incrementally over several seconds - never jerk or snap the rotation. Monitor opponent's reaction continuously for tap signals.",
+        "description": "Slowly rotate the foot inward (toward the opponent's midline) using your wrists and forearms while keeping elbows clamped. The rotation attacks the lateral ankle ligaments, midfoot joints, and toe structures simultaneously. Apply pressure incrementally over several seconds, only until the slack is gone - never jerk or snap the rotation. Monitor opponent's reaction continuously for tap signals.",
         "timing": "3-5 seconds of slow, controlled rotation"
       },
       {
         "step_number": 7,
         "action": "Drive finishing pressure with controlled hip extension",
-        "description": "Maintain the knee-line clamp and inside-foot frame while applying the controlled finishing movement described by your instructor. Increase pressure gradually, follow the partner's response, and release immediately on a tap.",
-        "timing": "2-3 seconds of gradual extension to finish"
+        "description": "Maintain the knee-line clamp and inside-foot frame while applying the controlled finishing movement described by your instructor. Go only to the first resistance, hold there and wait for the tap, and release immediately when it comes.",
+        "timing": "2-3 seconds to the first resistance, then hold"
       }
     ],
     "common_counters": [
@@ -218,7 +218,7 @@
       {
         "counter": "Counter heel hook - opponent releases foot defense to attack your heel while you grip their toes",
         "effectiveness": "Low",
-        "your_response": "Your top position gives you superior rotational leverage. Finish your toe hold before their counter develops - your mechanical advantage from the backside angle means your submission is ahead in the race. If concerned, hide your own heel by curling your foot while maintaining toe hold grip.",
+        "your_response": "Your top position gives you superior rotational leverage. Hide your own heel first by curling your foot while maintaining toe hold grip, and never turn faster to win the race. If they reach your heel, let the toe hold go and free your leg.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -391,7 +391,7 @@
       },
       {
         "question": "At what point during the toe hold application does the opponent reach the point of no escape?",
-        "answer": "The point of no escape occurs when the figure-four is fully locked with elbows clamped, wrist alignment is perpendicular to the shin, and rotational torque has begun loading the ankle ligaments. Once the rotation passes approximately 30-40 degrees of displacement, the opponent cannot strip the grip through strength alone and must tap or risk ligament damage. The key indicator is when you feel the ankle joint reach the end of its natural range of motion and begin to resist further rotation.",
+        "answer": "The point of no escape occurs when the figure-four is fully locked with elbows clamped, wrist alignment is perpendicular to the shin, and rotational torque has begun loading the ankle ligaments. Once the rotation passes approximately 30-40 degrees of displacement, the opponent cannot strip the grip through strength alone and must tap or risk ligament damage. The key indicator is when you feel the ankle joint reach the end of its natural range of motion and begin to resist further rotation: stop there, hold and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Locked grip, 30-40 deg rotation",
         "distractors": {
@@ -498,15 +498,15 @@
       },
       {
         "action": "Leg straightening - extend trapped leg forcefully to deny the rotational angle needed for the toe hold finish",
-        "when_to_use": "When the figure-four is partially locked but rotational pressure has not yet been applied",
+        "when_to_use": "Before the figure-four is locked; once it is, do not straighten against it",
         "targets_outcome": "Backside 50-50/Top",
         "if_successful": "Removes the knee bend angle required for toe hold rotation and may allow you to pull your foot free from the loosened grip",
         "risk": "Straightened leg is vulnerable to straight ankle lock and kneebar attacks that work better on extended legs"
       }
     ],
     "escape_paths": [
-      "Extract foot by straightening leg and pushing attacker's grip with free hand while bridging to create space for leg withdrawal",
-      "Rotate hips explosively to face the attacker, transitioning from backside position to standard 50-50 Guard where toe hold leverage is significantly reduced",
+      "Before the figure-four is locked, extract the foot by straightening the leg and pushing attacker's grip with free hand while bridging to create space for leg withdrawal",
+      "Before the figure-four is locked, rotate hips explosively to face the attacker, transitioning from backside position to standard 50-50 Guard where toe hold leverage is significantly reduced",
       "Strip the figure-four grip using both hands before rotation begins, then immediately recover boot defense position with foot hidden"
     ],
     "favorable_outcomes": [
@@ -559,7 +559,7 @@
       },
       {
         "question": "What is the safest way to tap to the toe hold from Backside 50-50 to prevent injury?",
-        "answer": "Tap immediately and decisively the moment you feel rotational pressure on your ankle that you cannot defend. Use both a verbal tap (say 'tap' loudly) and a physical tap simultaneously since the attacker may not feel a hand tap through their grip focus. Do not wait to see if you can escape once rotation has begun - the ankle's tolerance for rotational force is extremely low and injuries compound in fractions of a second. Tapping early preserves your training longevity; tapping late risks months of recovery.",
+        "answer": "Tap immediately and decisively the moment you feel rotational pressure on your ankle. Use both a verbal tap (say 'tap' loudly) and a physical tap simultaneously since the attacker may not feel a hand tap through their grip focus. Do not wait to see if you can escape once rotation has begun - the ankle's tolerance for rotational force is extremely low and injuries compound in fractions of a second. Tapping early preserves your training longevity; tapping late risks months of recovery.",
         "safety_critical": true,
         "answer_line": "Tap verbal and physical, early",
         "distractors": {

@@ -286,7 +286,7 @@ The Armbar from Back with Legs is an advanced finishing technique that leverages
 
 - Turn into attacker and stack their hips during the transition phase before leg configuration is complete, driving forward to compress their space and nullify the armbar angle
 
-- Forward roll over the trapped shoulder when the armbar is partially locked, using momentum to disrupt the attacker's hip alignment and create scramble opportunities
+- Forward roll over the trapped shoulder while the arm is still bent, using momentum to disrupt the attacker's hip alignment and create scramble opportunities
 
 - Hitchhiker escape by rotating the thumb downward and turning belly-down, threading the elbow out between the attacker's legs while they lose the proper finishing angle
 

@@ -162,7 +162,7 @@ What distinguishes this variant from other short choke entries is the stability 
 
 - Maintain chest-to-back connection throughout the entire grip sequence to prevent the defender from creating rotation space
 
-- Use the body triangle squeeze as a finishing amplifier—pulse leg pressure during the final tightening phase to compound arterial compression with breathing restriction
+- Use the body triangle squeeze as a finishing amplifier—close the legs evenly during the final tightening phase, without pulsing, and squeeze no harder once the neck is closed
 
 - Keep elbows tight to your body during the choke finish to prevent grip stripping and maximize pulling leverage
 

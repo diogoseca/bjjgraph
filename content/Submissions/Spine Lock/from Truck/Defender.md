@@ -27,19 +27,19 @@ description: "Defending the Spine Lock from Truck starts with the leg hold that 
     {
       "@type": "HowToStep",
       "name": "Aggressive leg extraction by circling trapped leg and attacking Truck hooks",
-      "text": "When compression is beginning but attacker has not fully committed weight, creating a window where their leg control may be loosened If successful: Freeing the trapped leg collapses the entire Truck structure, removing the anchor for both rotational control and spinal compression",
+      "text": "Before the weight comes onto your lower back, while their leg control is still loose. Once it presses, do not pull at the leg: tap If successful: Freeing the trapped leg collapses the entire Truck structure, removing the anchor for both rotational control and spinal compression",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Forward roll through the compression to invert and escape the Truck entirely",
-      "text": "When attacker's weight is committed forward and their balance is compromised by the compression attempt, creating opportunity to use their momentum If successful: Rolling through breaks the compression angle entirely and can leave you in turtle or half guard with the attacker displaced behind you",
+      "text": "Before the pressure is on your back, when the attacker's weight is committed forward; once you feel the pressure, do not roll: if you cannot shift them at once, tap If successful: Rolling through breaks the compression angle entirely and can leave you in turtle or half guard with the attacker displaced behind you",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Tap immediately when compression is locked and escape is no longer viable",
-      "text": "When full compression is established with secure leg control, proper hip positioning, and you cannot displace the attacker's alignment If successful: Prevents spinal injury and allows you to reset and address the positional problem that led to the Truck in the first place",
+      "text": "As soon as their legs hold you, their hips are over your lower back and you cannot shift them at once. Do not wait for the pressure If successful: Prevents spinal injury and allows you to reset and address the positional problem that led to the Truck in the first place",
       "position": 4
     }
   ],
@@ -193,7 +193,7 @@ The defensive framework centers on three sequential priorities: first, prevent f
 - Address the leg control first because it anchors the rotational constraint that enables compression
 - Never bridge explosively into spinal compression - this increases force on the vertebrae rather than alleviating it
 - Create lateral movement to shift attacker's hip alignment off the lumbar spine centerline
-- Tap early when escape is no longer viable - spinal injuries do not provide adequate warning before permanent damage
+- Tap before the pressure comes, as soon as you cannot shift them at once - spinal injuries do not provide adequate warning before permanent damage
 - Use frames against the attacker's hips to prevent them from settling weight onto the lower back
 - Maintain breathing control despite the discomfort to prevent panic-driven movements that worsen positioning
 
@@ -217,21 +217,21 @@ The defensive framework centers on three sequential priorities: first, prevent f
 
 ### 2. Aggressive leg extraction by circling trapped leg and attacking Truck hooks
 
-- **When to use**: When compression is beginning but attacker has not fully committed weight, creating a window where their leg control may be loosened
+- **When to use**: Before the weight comes onto your lower back, while their leg control is still loose. Once it presses, do not pull at the leg: tap
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: Freeing the trapped leg collapses the entire Truck structure, removing the anchor for both rotational control and spinal compression
 - **Risk**: Explosive leg movement during active compression can increase spinal loading momentarily before the leg comes free
 
 ### 3. Forward roll through the compression to invert and escape the Truck entirely
 
-- **When to use**: When attacker's weight is committed forward and their balance is compromised by the compression attempt, creating opportunity to use their momentum
+- **When to use**: Before the pressure is on your back, when the attacker's weight is committed forward; once you feel the pressure, do not roll: if you cannot shift them at once, tap
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: Rolling through breaks the compression angle entirely and can leave you in turtle or half guard with the attacker displaced behind you
 - **Risk**: Failed roll with active compression can result in worse spinal loading if attacker follows and re-establishes on the other side
 
 ### 4. Tap immediately when compression is locked and escape is no longer viable
 
-- **When to use**: When full compression is established with secure leg control, proper hip positioning, and you cannot displace the attacker's alignment
+- **When to use**: As soon as their legs hold you, their hips are over your lower back and you cannot shift them at once. Do not wait for the pressure
 - **Targets**: [[game-over]]
 - **If successful**: Prevents spinal injury and allows you to reset and address the positional problem that led to the Truck in the first place
 - **Risk**: No physical risk - the only risk is competitive point loss, which is always preferable to spinal injury
@@ -247,7 +247,7 @@ The defensive framework centers on three sequential priorities: first, prevent f
 <p class="section-subtitle">How do you escape Spine Lock from Truck?</p>
 
 - Lateral hip shift to displace attacker's compression alignment followed by standard Truck bottom escape sequences (granby roll, leg extraction, hip escape to guard)
-- Forward roll through the compression to collapse the Truck structure and recover to turtle or half guard position
+- Before the pressure is on your back: forward roll to collapse the Truck structure and recover to turtle or half guard position
 - Aggressive leg extraction to remove the anchor of the Truck, then immediate transition to guard recovery before attacker can re-establish control
 
 

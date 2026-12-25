@@ -103,7 +103,7 @@ description: "The Kimura from High Mount traps one arm while your weight on thei
 
 <section id="overview" class="content-section">
 
-The Kimura from High Mount exploits the elevated knee positioning to trap and isolate the defender's arm with a figure-four grip, then rotate the shoulder joint past its natural range of motion. High mount provides distinct advantages over standard mount or side control Kimura attacks: the top player's weight compresses the defender's upper chest, severely limiting their ability to straighten the trapped arm or roll to escape. The defender's elbows are naturally pushed higher by the attacker's knees, making wrist capture significantly easier than from lower mount variations.
+The Kimura from High Mount exploits the elevated knee positioning to trap and isolate the defender's arm with a figure-four grip, then rotate the shoulder joint slowly to the end of its range. High mount provides distinct advantages over standard mount or side control Kimura attacks: the top player's weight compresses the defender's upper chest, severely limiting their ability to straighten the trapped arm or roll to escape. The defender's elbows are naturally pushed higher by the attacker's knees, making wrist capture significantly easier than from lower mount variations.
 
 The mechanics differ from other Kimura positions because the attacker works from directly above rather than beside the opponent. This top-down angle allows gravity to assist the finishing rotation and makes the common arm-straightening defense far less effective. The defender cannot generate sufficient leverage to extend their elbow when pinned beneath the attacker's elevated hips. The attacker can also switch seamlessly between Kimura and Americana based on how the defender positions their hand, creating a two-way shoulder lock dilemma.
 
@@ -267,7 +267,7 @@ In competition, the Kimura from High Mount frequently appears as part of submiss
 ### Escape Paths
 
 
-- Bridge and roll toward the Kimura side when the attacker shifts weight laterally for the finish, using their commitment against them to escape mount
+- Bridge and roll toward the Kimura side when the attacker shifts weight laterally for the finish but before the arm turns, using their commitment against them to escape mount
 
 - Hip escape when the attacker's knee lifts away from your armpit during the Kimura setup, inserting your knee to recover half guard before the figure-four is completed
 

@@ -148,7 +148,7 @@
     },
     {
       "variation_name": "Belly-Down Finish",
-      "description": "After securing the heel grip, roll to a belly-down position by turning away from the opponent while maintaining the two-on-one grip. This creates enormous rotational leverage through bodyweight and eliminates the opponent's ability to sit up and fight grips. The belly-down position is considered the highest-percentage finishing position for heel hooks.",
+      "description": "After securing the heel grip, roll to a belly-down position by turning away from the opponent with the heel held still in the two-on-one grip: do not turn it while you roll. Belly down, your whole weight stands behind the turn, so a very small and slow movement reaches the end; stop at the first resistance. The opponent can no longer sit up and fight the grips. The belly-down position is considered the highest-percentage finishing position for heel hooks.",
       "when_to_use": "When the opponent is actively fighting your grips from the standard position or when you want maximum finishing leverage against a strong defender"
     },
     {
@@ -243,7 +243,7 @@
       {
         "counter": "Rolling escape - opponent initiates a forward roll to invert and extract their leg from the entanglement",
         "effectiveness": "Low",
-        "your_response": "Drive your weight down into the entanglement and pull their trapped knee tight to your body to prevent the roll. If they commit to the roll, follow with them and transition to Saddle control or maintain the heel grip throughout the scramble. The rolling escape rarely succeeds against a tight Inside Sankaku because the figure-four blocks the rotation needed.",
+        "your_response": "Drive your weight down into the entanglement and pull their trapped knee tight to your body to prevent the roll. If they commit to the roll, follow with them and transition to Saddle control or keep the heel grip still, without turning, and let go if you cannot keep up with the roll. The rolling escape rarely succeeds against a tight Inside Sankaku because the figure-four blocks the rotation needed.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -369,7 +369,7 @@
       },
       {
         "question": "You have the blade grip but they pull your hands off two-on-one: how do you adjust?",
-        "answer": "Strip their defensive grips one hand at a time using your free hand while maintaining wrist blade contact with the Achilles. If their two-on-one is too strong to strip directly, transition to the belly-down finish position by rolling away from them while maintaining your heel grip - the belly-down position makes their two-on-one grip fighting mechanically disadvantaged because they must fight against gravity. Alternatively, use the false grip approach on their toes first to strip their heel-hiding posture, then transition to the true heel grip once their defense is disrupted.",
+        "answer": "Strip their defensive grips one hand at a time using your free hand while maintaining wrist blade contact with the Achilles. If their two-on-one is too strong to strip directly, transition to the belly-down finish position by rolling away from them with the heel held still, without turning it while you roll - the belly-down position makes their two-on-one grip fighting mechanically disadvantaged because they must fight against gravity. Alternatively, use the false grip approach on their toes first to strip their heel-hiding posture, then transition to the true heel grip once their defense is disrupted.",
         "safety_critical": false,
         "answer_line": "Strip one hand, or go belly-down",
         "distractors": {
@@ -429,7 +429,7 @@
       },
       {
         "question": "What does hip extension add to the heel hook finish, and when should you apply it?",
-        "answer": "Hip extension adds a secondary force vector that combines with rotation to dramatically increase pressure on the knee ligaments. It works by driving your hips forward while maintaining the rotational alignment, creating both twisting and hyperextension forces simultaneously. Hip extension should only be added after controlled rotation alone has not produced a tap - it is the final escalation in the pressure sequence. In training, hip extension should be applied with extreme caution and minimal force because it represents the highest-risk phase of the submission where ligament failure occurs most rapidly.",
+        "answer": "Hip extension adds a secondary force vector that combines with rotation to dramatically increase pressure on the knee ligaments. It works by driving your hips forward while maintaining the rotational alignment, creating both twisting and hyperextension forces simultaneously. Use it only to take up the last slack, while the heel still turns freely. If there is resistance and no tap comes, add nothing: hold and wait, or let go. In training, hip extension should be applied with extreme caution and minimal force because it represents the highest-risk phase of the submission where ligament failure occurs most rapidly.",
         "safety_critical": true,
         "answer_line": "Adds hyperextension after rotation",
         "distractors": {
@@ -444,7 +444,7 @@
       },
       {
         "question": "They roll to escape while your heel grip is only partial: keep the grip or release?",
-        "answer": "If your grip is secure with wrist blade on the Achilles and foot trapped in the armpit, maintain the grip and follow the roll - the rotational movement of the escape can actually accelerate the submission finish as their own momentum generates force on the knee. If your grip is only partial without the foot secured in the armpit, release the grip and focus on maintaining the Inside Sankaku entanglement through the roll. A partial grip during a dynamic rolling scramble creates unpredictable forces that risk uncontrolled knee damage to both the opponent and yourself. Positional control can always be reestablished; knee ligaments cannot be reattached in training.",
+        "answer": "If your grip is secure with wrist blade on the Achilles and foot trapped in the armpit, keep the grip still and follow the roll without turning the heel - their own roll already puts force on the knee, so let go if you cannot keep up with it. If your grip is only partial without the foot secured in the armpit, release the grip and focus on maintaining the Inside Sankaku entanglement through the roll. A partial grip during a dynamic rolling scramble creates unpredictable forces that risk uncontrolled knee damage to both the opponent and yourself. Positional control can always be reestablished; knee ligaments cannot be reattached in training.",
         "safety_critical": true,
         "answer_line": "Secure grip: follow the roll",
         "distractors": {
@@ -522,7 +522,7 @@
     "escape_paths": [
       "Hip escape and leg extraction - create distance by pumping hips away from opponent while maintaining heel protection, then extract the trapped leg through the weakened entanglement once sufficient space is created",
       "Counter-entangle to 50-50 Guard - thread your free leg into a 50-50 configuration around the opponent's leg to neutralize the dominant Inside Sankaku position into a symmetrical entanglement",
-      "Granby roll to guard recovery - perform a shoulder roll away from the opponent to create rotational escape momentum, extracting the leg during the inversion phase and recovering to turtle or guard"
+      "Granby roll to guard recovery, only while nobody holds your heel - perform a shoulder roll away from the opponent to create rotational escape momentum, extracting the leg during the inversion phase and recovering to turtle or guard"
     ],
     "favorable_outcomes": [
       {

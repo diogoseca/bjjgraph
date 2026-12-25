@@ -301,7 +301,7 @@ Prevent the armbar from being established by immediately clasping hands or retra
 ### 4. Panicking and making explosive random movements once the leg crosses over the head
 
 - **Consequence**: Uncontrolled movement in a locked armbar position risks self-inflicted elbow injury and wastes energy without addressing the submission mechanics
-- **Correction**: If the armbar position is locked, focus on controlled stacking or hitchhiker rotation rather than explosive jerking. If the position is fully locked with hips elevated, tap early to prevent injury.
+- **Correction**: As long as the arm is bent, use controlled stacking or hitchhiker rotation rather than explosive jerking. Once the arm is straight and you cannot bend it again at once, tap.
 
 
 

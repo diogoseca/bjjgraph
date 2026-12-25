@@ -57,7 +57,7 @@ description: "Your stepped leg pins the shoulder line for the Americana from Tec
     {
       "@type": "HowToStep",
       "name": "Apply progressive finishing pressure",
-      "text": "Continue the rotational arc steadily, monitoring the opponent's shoulder tension and body language for tap signals. Maintain the figure-four grip tight and control the application speed deliberately, allowing the opponent adequate time to recognize the submission and tap safely before the joint reaches its structural limit.",
+      "text": "Continue the arc slowly to the first firm resistance in the shoulder, wherever their hand is by then: stop there, hold and wait for the tap. Keep the figure-four grip tight and the elbow pinned while you wait, and watch the shoulder and their body for tap signals.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "Your stepped leg pins the shoulder line for the Americana from Tec
       "name": "What signs show the shoulder is nearing its limit during the Americana?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The opponent's body stiffens noticeably as the rotation approaches end range. Their far shoulder lifts off the mat as the body attempts to follow the rotation to reduce stress. You feel increasing resistance in the figure-four as the joint reaches its structural limit. The opponent may vocalize distress, grimace, or their breathing becomes rapid and shallow. Any of these signals indicate you are near the breaking point and must stop adding pressure, hold, and wait for the tap."
+        "text": "The opponent's body stiffens noticeably as the rotation approaches end range. Their far shoulder lifts off the mat as the body attempts to follow the rotation to reduce stress. You feel increasing resistance in the figure-four as the joint reaches its structural limit. The opponent may grimace, or their breathing becomes rapid and shallow. Any of these signals indicate you are near the breaking point and must stop adding pressure, hold, and wait for the tap. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -316,7 +316,7 @@ The Americana from Technical Mount leverages the asymmetric leg positioning to c
 4. **Tighten the elbow connection**: Squeeze both elbows toward your centerline, eliminating all slack in the figure-four configuration. Your forearms should form a tight rectangular frame around the opponent's bent arm with no gaps. The tighter the elbow connection, the more efficiently rotational force transfers to the shoulder joint during the finish. (Timing: 1 second)
 5. **Adjust hip position for leverage**: Shift your hips slightly toward the trapped arm side, loading your weight onto the opponent's shoulder girdle. This hip adjustment serves dual purposes: it prevents bridging escapes by weighting the near shoulder and adds gravitational force to the rotational pressure. Keep the posted leg base active throughout the adjustment. (Timing: 1 second)
 6. **Execute the paint-brush rotation**: Slide the opponent's wrist along the mat toward their hip using a slow, controlled sweeping motion while keeping the elbow low and pinned. The rotation occurs at the glenohumeral joint through combined external rotation and abduction. The wrist traces an arc while the elbow remains the fixed pivot point on the mat surface. (Timing: 2-4 seconds)
-7. **Apply progressive finishing pressure**: Continue the rotational arc steadily, monitoring the opponent's shoulder tension and body language for tap signals. Maintain the figure-four grip tight and control the application speed deliberately, allowing the opponent adequate time to recognize the submission and tap safely before the joint reaches its structural limit. (Timing: 2-3 seconds to tap)
+7. **Apply progressive finishing pressure**: Continue the arc slowly to the first firm resistance in the shoulder, wherever their hand is by then: stop there, hold and wait for the tap. Keep the figure-four grip tight and the elbow pinned while you wait, and watch the shoulder and their body for tap signals. (Timing: 2-3 seconds to firm resistance, then hold)
 
 
 </section>
@@ -341,7 +341,7 @@ The Americana from Technical Mount leverages the asymmetric leg positioning to c
 
 <p class="section-subtitle">How might your opponent defend against Americana from Technical Mount?</p>
 
-- **Opponent straightens arm to prevent figure-four establishment by extending the elbow** (Effectiveness: Medium) - Your Response: Immediately transition to armbar—the straightened arm is the exact configuration needed for the armbar from technical mount. Flow directly into the armbar setup without releasing wrist control. → Leads to [[Positions/Mount/Technical Mount]]
+- **Opponent straightens arm to prevent figure-four establishment by extending the elbow** (Effectiveness: Medium) - Your Response: Immediately transition to armbar—the straightened arm is the exact configuration needed for the armbar from technical mount. Flow directly into the armbar setup without releasing wrist control, and lift only slowly, or not at all: the arm is straight already. → Leads to [[Positions/Mount/Technical Mount]]
 - **Opponent grabs own belt, pants, or gi lapel to anchor the wrist and prevent rotation** (Effectiveness: High) - Your Response: Use your knee or shin to wedge between their gripping hand and the anchor point, breaking the defensive grip. Alternatively, switch to a high-elbow variation by driving their elbow higher before rotating to change the angle of attack. → Leads to [[Positions/Mount/Technical Mount]]
 - **Opponent bridges explosively toward the posted leg side to disrupt base and create space** (Effectiveness: Medium) - Your Response: Ride the bridge by staying heavy on your inside leg and maintaining wrist control. If the bridge is powerful enough to compromise your base, transition to standard mount while retaining the figure-four grip and continue the Americana from mount. → Leads to [[Positions/Mount]]
 - **Opponent turns to knees and attempts to scramble out during the grip transition** (Effectiveness: Medium) - Your Response: Follow the turn and immediately transition to back control, releasing the Americana grip in favor of establishing seat belt control and hooks. The opponent turning away from technical mount creates one of the highest percentage back take opportunities. → Leads to [[Positions/Half Guard]]

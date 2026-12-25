@@ -57,7 +57,7 @@ description: "Belly Down Armbar from Open Guard: put two hands on the reaching a
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure progressively",
-      "text": "With your body prone, press your hips down gradually into the back of the opponent's elbow while maintaining chest-to-wrist contact. Press in small increments, and when the arm is straight, hold there and wait for the tap. Monitor for the tap signal constantly — the mechanical advantage is extreme and minimal movement creates significant extension pressure on the elbow joint.",
+      "text": "With your body prone, press your hips down gradually into the back of the opponent's elbow while maintaining chest-to-wrist contact. Press in small increments, and when the arm is straight or gives no more before that, hold there and wait for the tap. Monitor for the tap signal constantly — the mechanical advantage is extreme and minimal movement creates significant extension pressure on the elbow joint.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Belly Down Armbar from Open Guard: put two hands on the reaching a
       "name": "Belly Down Armbar: what does the finish mainly attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The belly down armbar finish targets the elbow joint by hyperextending it beyond its natural range of motion. Specifically, it attacks the ulnar collateral ligament and the joint capsule of the elbow, applying pressure against the natural hinge direction. The belly-down position amplifies this force because hip pressure acts directly against the posterior aspect of the extended elbow, creating substantial mechanical advantage."
+        "text": "The belly down armbar finish targets the elbow joint by straightening it to its end; past straight it is hyperextended. Specifically, it attacks the ulnar collateral ligament and the joint capsule of the elbow, applying pressure against the natural hinge direction. The belly-down position amplifies this force because hip pressure acts directly against the posterior aspect of the extended elbow, creating substantial mechanical advantage."
       }
     },
     {
@@ -297,7 +297,7 @@ Executing the belly down armbar finish from open guard requires reading your opp
 4. **Secure the armbar position**: Pinch both knees tightly together around the opponent's upper arm, trapping the bicep between your thighs. Pull the wrist firmly to your chest with both hands, ensuring the thumb side of their hand faces upward toward the ceiling and the elbow joint is aligned against your hip line for extension. (Timing: 1-2 seconds for full position consolidation)
 5. **Initiate the belly-down rotation**: Begin rotating toward the thumb side of the trapped arm by turning your shoulders and hips in a unified motion. Maintain the knee squeeze and wrist control throughout the rotation, using the momentum of the turn to prevent the opponent from following your movement and creating escape angles. (Timing: 1-3 seconds, committed and continuous rotation)
 6. **Complete the prone position**: Finish the full belly-down rotation so your chest faces the mat. Pull the trapped wrist tight against your sternum with both hands. Let your hips settle heavily on the arm, keeping your toes planted and your core braced for the finishing pressure application. (Timing: 1-2 seconds to settle into final position)
-7. **Apply finishing pressure progressively**: With your body prone, press your hips down gradually into the back of the opponent's elbow while maintaining chest-to-wrist contact. Press in small increments, and when the arm is straight, hold there and wait for the tap. Monitor for the tap signal constantly — the mechanical advantage is extreme and minimal movement creates significant extension pressure on the elbow joint. (Timing: 2-5 seconds, slow and progressive only)
+7. **Apply finishing pressure progressively**: With your body prone, press your hips down gradually into the back of the opponent's elbow while maintaining chest-to-wrist contact. Press in small increments, and when the arm is straight or gives no more before that, hold there and wait for the tap. Monitor for the tap signal constantly — the mechanical advantage is extreme and minimal movement creates significant extension pressure on the elbow joint. (Timing: 2-5 seconds, slow and progressive only)
 
 
 </section>
@@ -324,7 +324,7 @@ Executing the belly down armbar finish from open guard requires reading your opp
 - **Defender stacks forward immediately upon feeling arm isolation, driving weight onto the guard player to compress the attacking structure** (Effectiveness: High) - Your Response: Maintain the foot on hip as a frame and use it to push them back while simultaneously accelerating the hip cut angle — the stack loses effectiveness once you achieve perpendicular alignment → Leads to [[Positions/Open Guard]]
 - **Defender retracts the trapped arm by bending the elbow and pulling it toward their chest before the leg clears their head** (Effectiveness: High) - Your Response: Switch to an omoplata or triangle attempt by using the momentum and angle already established — the arm retraction creates space for these alternative attacks from the same hip angle → Leads to [[Positions/Open Guard]]
 - **Defender postures aggressively and stands tall to strip the guard player's feet off their hips and create distance** (Effectiveness: Medium) - Your Response: Follow their upward movement by elevating your hips and maintaining wrist control — their standing posture actually creates better angles for the leg to swing over the head → Leads to [[Positions/Open Guard]]
-- **Defender turns into the armbar during the belly-down rotation, following the rotation direction to relieve elbow pressure and work to pass** (Effectiveness: Medium) - Your Response: Accelerate the rotation and clamp knees tighter — if they begin to come on top, transition to standard face-up armbar finish with your far heel across their chest and hips raised → Leads to [[Positions/Closed Guard]]
+- **Defender turns into the armbar during the belly-down rotation, following the rotation direction to relieve elbow pressure and work to pass** (Effectiveness: Medium) - Your Response: Complete the rotation without pressing on the elbow and clamp knees tighter — if they begin to come on top, transition to standard face-up armbar finish with your far heel across their chest and hips raised → Leads to [[Positions/Closed Guard]]
 
 
 </section>

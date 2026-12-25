@@ -87,7 +87,7 @@ description: "The Omoplata from Omoplata Control is the finish once their should
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Omoplata from Omoplata Control",
-  "description": "Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to drive the isolated shoulder into internal rotation until the opponent taps.",
+  "description": "Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to turn the isolated shoulder inward to firm resistance and hold it there for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -97,7 +97,7 @@ description: "The Omoplata from Omoplata Control is the finish once their should
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to drive the isolated shoulder into internal rotation until the opponent taps.**
+**Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to turn the isolated shoulder inward to firm resistance and hold it there for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>

@@ -57,7 +57,7 @@ description: "The Omoplata from Spider Guard takes one foot off their bicep so t
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure with progressive hip extension",
-      "text": "Lean your torso forward over the opponent's flattened back while extending your hips forward and upward. This creates rotational force on the opponent's shoulder joint as their arm is trapped behind their back at an unnatural angle. Apply this pressure slowly and progressively - the shoulder joint can sustain damage before the opponent fully registers pain. Maintain hip control throughout to prevent any escape attempts during the finish.",
+      "text": "Lean your torso forward over the opponent's flattened back while extending your hips forward and upward. This creates rotational force on the opponent's shoulder joint as their arm is trapped behind their back at an unnatural angle. Apply this pressure slowly, and at the first firm resistance in the shoulder hold there and wait for the tap - the joint can sustain damage before the opponent fully registers pain. Maintain hip control throughout to prevent any escape attempts during the finish.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "The Omoplata from Spider Guard takes one foot off their bicep so t
       "name": "What indicates you are approaching the breaking point of the shoulder during the omoplata finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As you approach the breaking point, the opponent's trapped arm will begin to rotate involuntarily, their shoulder will visibly elevate off the mat, and they will typically exhibit signs of increasing discomfort such as rapid breathing, vocalization, or frantic escape attempts. The opponent's wrist may also begin to rotate externally as the shoulder reaches its rotational limit. At this point, stop adding pressure, hold, and wait for the tap: the joint can fail suddenly without further warning."
+        "text": "As you approach the breaking point, the opponent's trapped arm will begin to rotate involuntarily, their shoulder will visibly elevate off the mat, and they will typically exhibit signs of increasing discomfort such as rapid breathing, vocalization, or frantic escape attempts. The opponent's wrist may also begin to rotate externally as the shoulder reaches its rotational limit. At this point, stop adding pressure, hold, and wait for the tap: the joint can fail suddenly without further warning. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "The Omoplata from Spider Guard takes one foot off their bicep so t
       "name": "Spider guard omoplata: they clasp their hands to defend — what grip adjustments do you make?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First, wedge your free hand between their clasped hands and apply a prying grip break by pushing one wrist while pulling the other. If this fails, attack the top hand with a wrist lock by bending it toward the pinky side while maintaining omoplata hip pressure. Alternatively, maintain the omoplata pressure while transitioning to sweep them forward by shifting your weight and using the trapped arm as a lever, which often breaks the grip as they need their hands to post during the sweep."
+        "text": "First, wedge your free hand between their clasped hands and apply a prying grip break by pushing one wrist while pulling the other. If this fails, attack the top hand with a wrist lock by bending it toward the pinky side without adding omoplata pressure; when the hands come apart, stop. Alternatively, maintain the omoplata pressure while transitioning to sweep them forward by shifting your weight and using the trapped arm as a lever, which often breaks the grip as they need their hands to post during the sweep."
       }
     },
     {
@@ -278,7 +278,7 @@ Attacking the Omoplata from Spider Guard requires converting your bilateral slee
 4. **Sit up and secure control over opponent's back**: Sit up aggressively while maintaining the leg over the opponent's shoulder. Place your near hand on the mat behind you for base and reach your far hand over the opponent's back to control their far hip or belt. This sitting-up action begins flattening the opponent's torso to the mat, which is critical for preventing the forward roll escape. Your chest should be oriented toward the back of the opponent's head. (Timing: 1-2 seconds)
 5. **Flatten opponent and lock down hip control**: Drive forward pressure over the opponent's back to completely flatten their torso to the mat. Grab their far hip, belt, or pants to prevent them from rolling forward. Your legs should form a tight configuration around their trapped arm, with the attacking leg's hamstring pressing down on their shoulder blade. The opponent should be chest-down on the mat with their arm trapped and extended behind their back. (Timing: 2-3 seconds)
 6. **Adjust leg position for maximum shoulder torque**: Ensure your legs are properly configured with the attacking leg's hamstring pressing firmly against the back of the opponent's shoulder. Squeeze your knees together to prevent the arm from sliding free. Your hips should be positioned close to the opponent's trapped shoulder, not too far away which reduces leverage. The opponent's elbow should be trapped above the line of your hip for optimal rotational force. (Timing: 1-2 seconds)
-7. **Apply finishing pressure with progressive hip extension**: Lean your torso forward over the opponent's flattened back while extending your hips forward and upward. This creates rotational force on the opponent's shoulder joint as their arm is trapped behind their back at an unnatural angle. Apply this pressure slowly and progressively - the shoulder joint can sustain damage before the opponent fully registers pain. Maintain hip control throughout to prevent any escape attempts during the finish. (Timing: 2-4 seconds, progressive application)
+7. **Apply finishing pressure with progressive hip extension**: Lean your torso forward over the opponent's flattened back while extending your hips forward and upward. This creates rotational force on the opponent's shoulder joint as their arm is trapped behind their back at an unnatural angle. Apply this pressure slowly, and at the first firm resistance in the shoulder hold there and wait for the tap - the joint can sustain damage before the opponent fully registers pain. Maintain hip control throughout to prevent any escape attempts during the finish. (Timing: 2-4 seconds, progressive application)
 
 
 </section>
@@ -335,7 +335,7 @@ Attacking the Omoplata from Spider Guard requires converting your bilateral slee
 ### 4. Sitting up too slowly or remaining on your back during the omoplata entry
 
 - **Consequence**: Opponent maintains their base and posture, preventing the shoulder lock from reaching full effectiveness and allowing escape opportunities
-- **Correction**: Sit up explosively once the leg clears the shoulder. The longer you remain on your back, the more time the opponent has to build defensive frames and posture.
+- **Correction**: Sit up at once when the leg has cleared the shoulder, but without a jerk: sitting up already turns the shoulder. The longer you remain on your back, the more time the opponent has to build defensive frames and posture.
 
 ### 5. Positioning hips too far from the opponent's trapped shoulder during the finish
 

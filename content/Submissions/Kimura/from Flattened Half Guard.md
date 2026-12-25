@@ -224,7 +224,7 @@ The finishing mechanics differ from standard Kimura applications because the fla
 
 - **Initiate controlled internal rotation**: Begin rotating their forearm toward their hip using your figure-four grip as a lever. The rotation s...
 
-- **Complete the finish with hip pressure**: As you feel the shoulder begin to resist, bring your hips forward slowly while maintaining the rotat...
+- **Close in with your hips and hold**: When the shoulder resists, bring your hips in close, slowly, without turning the arm any further. Th...
 
 
 ### Common Mistakes
@@ -236,7 +236,7 @@ The finishing mechanics differ from standard Kimura applications because the fla
 
 - **Attempting to finish with arm strength alone rather than using hip rotation and body weight**
   - Consequence: Burns grip and arm endurance quickly, produces inconsistent finishing pressure, and allows stronger opponents to resist the rotation through muscular defense
-  - Correction: Drive the finish through hip rotation and forward pressure — your arms maintain the grip structure while your hips and body weight generate the rotational torque needed to overcome shoulder resistance
+  - Correction: Drive the finish through hip rotation and forward pressure — your arms maintain the grip structure while your hips and body weight generate the slow rotation, up to the first firm resistance in the shoulder
 
 - **Attacking the near arm instead of the far arm from crossface position**
   - Consequence: The near arm is protected by your own body position and the opponent can easily retract it beneath your chest — this also sacrifices crossface control for a low-percentage grip attempt

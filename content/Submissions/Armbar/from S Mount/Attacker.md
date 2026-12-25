@@ -51,13 +51,13 @@ description: "For the Armbar from S Mount, pin their free arm to the chest and b
     {
       "@type": "HowToStep",
       "name": "Initiate controlled lean-back",
-      "text": "With the arm fully isolated and positioned across your hips, begin leaning your upper body backward while maintaining hip-to-shoulder pressure. The lean-back should be gradual and controlled, not a sudden drop. Your hands continue controlling the wrist as your body creates the lever arm that extends the elbow joint beyond its natural range of motion.",
+      "text": "With the arm fully isolated and positioned across your hips, begin leaning your upper body backward while maintaining hip-to-shoulder pressure. The lean-back should be gradual and controlled, not a sudden drop. Your hands continue controlling the wrist as the slow lean begins to straighten the arm.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Elevate hips for finishing pressure",
-      "text": "As you lean back, elevate your hips upward into the opponent's elbow joint, creating a bridge-like pressure that hyperextends the arm. The upward hip drive combined with the downward wrist pull generates the finishing force. Apply pressure progressively, never spiking or jerking, and maintain the extension until the opponent taps or verbally submits.",
+      "text": "As you lean back, raise your hips under the opponent's elbow in a small, slow bridge. The hips going up and the wrist held down straighten the arm. Apply pressure progressively, never spiking or jerking. Once the arm is straight (if it already is, do not lift at all), or the elbow gives no more before that, keep your hips where they are and wait for the tap or a verbal stop. Then lower them at once, and only after that let go of the wrist.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "For the Armbar from S Mount, pin their free arm to the chest and b
       "name": "At what point during the armbar sequence does the submission become inescapable for the defender?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs when the arm is fully extended across the attacker's hips with knees squeezed, the thumb is pointing upward with proper rotation, and the attacker's hips begin driving upward into the elbow joint. Once the hips engage for the bridge-like extension, the mechanical advantage is overwhelming—no amount of bicep strength can overcome the leverage of the entire hip structure. Before this point, the defender can potentially extract the arm, clasp hands, or create space. After hip engagement with full extension, only the tap remains."
+        "text": "The point of no escape comes when the arm is pulled straight across the attacker's hips, with the thumb up and the knees squeezed, and the defender cannot bend it again at once. From there no amount of bicep strength can overcome the leverage of the entire hip structure. Before this point, the defender can potentially extract the arm, clasp hands, or create space. After it only the tap remains, so the attacker lifts no further: hold and wait for it."
       }
     },
     {
@@ -217,7 +217,7 @@ description: "For the Armbar from S Mount, pin their free arm to the chest and b
 
 Attacking the armbar from S Mount is among the most mechanically advantageous submissions in Brazilian Jiu-Jitsu. The position provides a pre-built fulcrum at the opponent's shoulder, leg control over their head and torso, and arm isolation that makes the finish nearly inevitable when proper technique is applied. The attacker's primary focus shifts from positional setup to finishing execution—controlling the wrist, squeezing the knees for retention, and applying progressive hip extension to hyperextend the elbow joint.
 
-The key to high-percentage finishing from S Mount lies in maintaining continuous control throughout the entire sequence. The wrist grip is non-negotiable from setup through tap. The knees must remain squeezed to prevent the opponent from pulling the arm free. And the hip-to-shoulder connection must stay tight until the moment you lean back to finish, ensuring no space exists for defensive movement. Rushing any phase—particularly releasing wrist control to adjust position or leaning back before the arm is fully extended across your hips—is the primary cause of failed armbar attempts from this dominant position.
+The key to high-percentage finishing from S Mount lies in maintaining continuous control throughout the entire sequence. The wrist grip is non-negotiable from setup through tap. The knees must remain squeezed to prevent the opponent from pulling the arm free. And the hip-to-shoulder connection must stay tight until the moment you lean back to finish, ensuring no space exists for defensive movement. Rushing any phase—particularly releasing wrist control to adjust position or leaning back before the arm lies across your hips—is the primary cause of failed armbar attempts from this dominant position.
 
 **From Position**: [[Positions/Mount/S Mount]] (Top)
 
@@ -300,8 +300,8 @@ The key to high-percentage finishing from S Mount lies in maintaining continuous
 3. **Pin opponent's defensive arm**: Control the opponent's free arm by pinning it to their chest with your elbow or by trapping it under your far leg. This prevents them from gripping their own wrist, grabbing your leg, or creating frames that could disrupt your finishing position. Eliminating the free arm removes their primary defensive tool. (Timing: Concurrent with leg verification)
 4. **Squeeze knees and align arm**: Squeeze your knees tightly together, creating a vise around the opponent's upper arm and shoulder. Pull their wrist across your centerline so the arm crosses perpendicular to your hips with the thumb pointing upward. The elbow joint must be positioned directly against your hip bone—this is the fulcrum point where extension force will be applied. (Timing: 2-3 seconds into the sequence)
 5. **Break defensive grips**: If the opponent has clasped their hands together or gripped their own collar, break the grip before attempting extension. Use a figure-four grip on their wrist and peel their hands apart by rotating toward their thumb side. Alternatively, stack their hands toward their face while driving your hips forward to create the angle that makes grip maintenance impossible. (Timing: 3-5 seconds if grip breaking is needed)
-6. **Initiate controlled lean-back**: With the arm fully isolated and positioned across your hips, begin leaning your upper body backward while maintaining hip-to-shoulder pressure. The lean-back should be gradual and controlled, not a sudden drop. Your hands continue controlling the wrist as your body creates the lever arm that extends the elbow joint beyond its natural range of motion. (Timing: 5-7 seconds into sequence)
-7. **Elevate hips for finishing pressure**: As you lean back, elevate your hips upward into the opponent's elbow joint, creating a bridge-like pressure that hyperextends the arm. The upward hip drive combined with the downward wrist pull generates the finishing force. Apply pressure progressively, never spiking or jerking, and maintain the extension until the opponent taps or verbally submits. (Timing: Final 2-3 seconds, slow and controlled)
+6. **Initiate controlled lean-back**: With the arm fully isolated and positioned across your hips, begin leaning your upper body backward while maintaining hip-to-shoulder pressure. The lean-back should be gradual and controlled, not a sudden drop. Your hands continue controlling the wrist as the slow lean begins to straighten the arm. (Timing: 5-7 seconds into sequence)
+7. **Elevate hips for finishing pressure**: As you lean back, raise your hips under the opponent's elbow in a small, slow bridge. The hips going up and the wrist held down straighten the arm. Apply pressure progressively, never spiking or jerking. Once the arm is straight (if it already is, do not lift at all), or the elbow gives no more before that, keep your hips where they are and wait for the tap or a verbal stop. Then lower them at once, and only after that let go of the wrist. (Timing: Final 2-3 seconds, slow and controlled, then hold)
 
 
 </section>
@@ -345,7 +345,7 @@ The key to high-percentage finishing from S Mount lies in maintaining continuous
 - **Consequence**: Opponent immediately pulls arm back to safety, escaping the submission and potentially the position entirely
 - **Correction**: Maintain continuous wrist control from initial isolation through complete finish—never release the wrist for any reason during the submission sequence
 
-### 2. Leaning back for the finish before the arm is fully extended across the hips
+### 2. Leaning back for the finish before the arm lies across the hips
 
 - **Consequence**: Opponent curls arm back, stacks you, or rolls to escape, potentially reversing position to closed guard
 - **Correction**: Ensure the elbow is positioned directly against your hip bone with the arm perpendicular to your body before initiating any lean-back
@@ -358,7 +358,7 @@ The key to high-percentage finishing from S Mount lies in maintaining continuous
 ### 4. Applying extension force with arm pulling rather than hip elevation
 
 - **Consequence**: Inefficient finish that relies on upper body strength, tires the attacker, and gives opponent time to establish defensive grips
-- **Correction**: Drive hips upward into the elbow joint while controlling the wrist—the hips generate far more force than the arms and make the finish mechanically inevitable
+- **Correction**: Raise your hips slowly under the elbow while controlling the wrist—the hips generate far more force than the arms, so a small lift is enough
 
 ### 5. Ignoring opponent's free arm and allowing them to grip fight or establish frames
 

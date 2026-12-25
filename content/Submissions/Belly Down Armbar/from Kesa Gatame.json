@@ -1,6 +1,6 @@
 {
   "name": "Belly Down Armbar from Kesa Gatame",
-  "summary": "The belly down armbar from Kesa Gatame is a prone elbow-hyperextension finish where the attacker steps the far leg over the opponent's head from scarf hold, isolates the trapped near arm between the thighs, and arches the hips to break the elbow.",
+  "summary": "The belly down armbar from Kesa Gatame is a prone elbow-hyperextension finish where the attacker steps the far leg over the opponent's head from scarf hold, isolates the trapped near arm between the thighs, and presses the hips slowly until the arm is straight.",
   "description": "The Belly Down Armbar from Kesa Gatame starts with their near arm under your armpit. Take the wrist in both hands, step over the head and turn prone.",
   "tags": [
     "bjj",
@@ -202,7 +202,7 @@
       {
         "step_number": 7,
         "action": "Monitor for tap and release",
-        "description": "Maintain awareness of all tap signals throughout the finishing sequence—verbal, hand tap, or foot tap on the mat. As the arm straightens, slow your extension; when it is straight, hold there and wait for the tap. If they attempt last-second hitchhiker escapes by rotating their thumb, follow their rotation with your body rather than cranking against it to maintain safe pressure angles on the joint.",
+        "description": "Maintain awareness of all tap signals throughout the finishing sequence—verbal, hand tap, or foot tap on the mat. As the arm straightens, slow your extension; when it is straight or gives no more before that, hold there and wait for the tap. If they attempt last-second hitchhiker escapes by rotating their thumb, follow their rotation with your body rather than cranking against it to maintain safe pressure angles on the joint.",
         "timing": "Continuous monitoring throughout finish"
       }
     ],
@@ -222,7 +222,7 @@
       {
         "counter": "Opponent bridges explosively during the step-over phase to disrupt base and create space for arm extraction",
         "effectiveness": "Medium",
-        "your_response": "Stay heavy on their chest during the transition. If the bridge is strong, either re-establish Kesa Gatame or use their upward momentum to complete your rotation faster by timing the step-over with their bridge.",
+        "your_response": "Stay heavy on their chest during the transition. If the bridge is strong, either re-establish Kesa Gatame or step over in time with their bridge and press the hips only once you lie still.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {

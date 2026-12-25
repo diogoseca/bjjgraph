@@ -196,13 +196,13 @@
       {
         "step_number": 6,
         "action": "Squeeze and sustain compression",
-        "description": "With angle, arm position, head control, and hip elevation all established, squeeze your knees together with sustained progressive pressure. Pull down on the head while driving hips up to create opposing forces across the neck. Maintain this compression steadily—the tap typically comes within 3-6 seconds of full arterial occlusion.",
+        "description": "With angle, arm position, head control, and hip elevation all established, squeeze your knees together with sustained progressive pressure. Pull down on the head while driving hips up to create opposing forces across the neck. Once both sides of the neck are closed, maintain this compression steadily without squeezing harder—the tap typically comes within 3-6 seconds of full arterial occlusion.",
         "timing": "3-6 seconds for finish"
       },
       {
         "step_number": 7,
         "action": "Monitor and adjust",
-        "description": "Read the opponent's defensive reactions throughout the finish. If they begin posturing, increase head pull-down force and consider transitioning to armbar. If they stack forward, be prepared to pivot to omoplata. If they go limp or tap, release immediately following the safety release protocol.",
+        "description": "Read the opponent's defensive reactions throughout the finish. If they begin posturing, increase head pull-down force and consider transitioning to armbar. If they stack forward, be prepared to pivot to omoplata. If they tap, go limp or go quiet, release immediately following the safety release protocol.",
         "timing": "Continuous throughout"
       }
     ],
@@ -422,7 +422,7 @@
       },
       {
         "question": "Triangle finish: what kind of leg squeeze works best?",
-        "answer": "Blood chokes work through sustained arterial occlusion—the carotid arteries must be compressed continuously for 4-8 seconds to produce unconsciousness. Explosive squeezing at maximum force fatigues the leg muscles within 10-15 seconds, after which the squeeze weakens and the opponent can survive the pressure wave. Progressive compression at 70-80% effort can be maintained indefinitely, ensuring continuous arterial occlusion. The opponent cannot outlast a steady squeeze the way they can wait out an explosive burst.",
+        "answer": "Blood chokes work through even pressure on both sides of the neck, not through a burst of force. Explosive squeezing at maximum force fatigues the leg muscles within 10-15 seconds, after which the squeeze weakens and the opponent can survive the pressure wave. Progressive compression at 70-80% effort closes both sides and stays even, so you can feel the tap. If none comes within a few seconds, open your legs and check that they respond. The opponent cannot outlast a steady squeeze the way they can wait out an explosive burst.",
         "safety_critical": false,
         "answer_line": "Steady 70-80% squeeze",
         "distractors": {

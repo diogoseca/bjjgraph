@@ -183,13 +183,13 @@
       {
         "step_number": 6,
         "action": "Coordinate lockdown extension with final rotation",
-        "description": "As you approach the finishing angle, extend the lockdown simultaneously with the final Kimura rotation. This dual pressure prevents the opponent from bridging or rolling to relieve shoulder pressure while the rotation continues. The extension drives their hip away while the Kimura drives their arm back, creating opposing forces that multiply the submission pressure on the shoulder joint.",
-        "timing": "1-2 seconds, slow and controlled"
+        "description": "As you approach the finishing angle, extend the lockdown simultaneously with the final Kimura rotation. This dual pressure prevents the opponent from bridging or rolling to relieve shoulder pressure while the rotation continues. The extension drives their hip away while the Kimura drives their arm back, so the shoulder is loaded from two sides: move slowly, and if it already resists firmly here, stop both and hold.",
+        "timing": "3-5 seconds, slowly"
       },
       {
         "step_number": 7,
         "action": "Complete the finish with progressive pressure",
-        "description": "Continue the wrist rotation toward their back until you feel the shoulder lock engage. Apply pressure progressively, not explosively, giving your opponent time to tap. The finish comes when their wrist is driven past the midline of their back with their elbow pinned. In training, stop the moment you feel the shoulder lock tighten and wait for the tap rather than cranking through.",
+        "description": "Continue the wrist rotation toward their back until the shoulder first resists firmly, which can already happen during the lockdown extension. Apply pressure progressively, not explosively, giving your opponent time to tap. At that resistance stop your hands and your legs, keep their elbow pinned and wait for the tap rather than cranking through. At the tap take the pressure off before you open the grip.",
         "timing": "2-3 seconds of slow pressure, then hold"
       }
     ],
@@ -197,7 +197,7 @@
       {
         "counter": "Opponent straightens arm and grabs own shorts or belt to create a frame preventing rotation",
         "effectiveness": "High",
-        "your_response": "Keep elbow pinched to your body and use short pulsing rotations to break the grip. Alternatively, switch to straight armbar by throwing your leg over their head while maintaining the grip on their straightened arm.",
+        "your_response": "Keep elbow pinched to your body and wear the grip down with slow, even pressure; stop the moment it opens, before you turn on. Alternatively, switch to straight armbar by throwing your leg over their head while maintaining the grip on their straightened arm.",
         "targets_outcome": "Lockdown/Bottom"
       },
       {
@@ -209,7 +209,7 @@
       {
         "counter": "Opponent drives forward aggressively with shoulder pressure to flatten you and strip the grip",
         "effectiveness": "Medium",
-        "your_response": "Use their forward pressure for the whip-up sweep by extending the lockdown and coming up to your elbow. Their forward commitment makes the sweep higher percentage, and you can maintain the Kimura grip throughout the sweep to finish from top.",
+        "your_response": "Use their forward pressure for the whip-up sweep by extending the lockdown and coming up to your elbow. Their forward commitment makes the sweep higher percentage, and you can keep the Kimura grip through the sweep, without turning the arm, to finish slowly from top.",
         "targets_outcome": "Lockdown/Bottom"
       },
       {
@@ -326,9 +326,9 @@
       },
       {
         "question": "From lockdown, they straighten the trapped arm against your Kimura—what adjustment do you make?",
-        "answer": "When the opponent straightens their arm, maintain the figure-four grip and keep their elbow pinched to your torso. Use short pulsing rotations to fatigue their grip rather than trying to overpower the straightened arm in one motion. If the arm remains straight, consider transitioning to a straight armbar by throwing your outside leg over their head while maintaining wrist control, using the straightened arm against them. The key is not to abandon the position but to chain to a complementary attack.",
+        "answer": "When the opponent straightens their arm, maintain the figure-four grip and keep their elbow pinched to your torso. Use slow, even pressure to tire their grip rather than trying to overpower the straightened arm in one motion, and stop the moment it opens. If the arm remains straight, consider transitioning to a straight armbar by throwing your outside leg over their head while maintaining wrist control, using the straightened arm against them. The key is not to abandon the position but to chain to a complementary attack.",
         "safety_critical": false,
-        "answer_line": "Pulse grip, elbow pinned tight",
+        "answer_line": "Even pressure, elbow pinned tight",
         "distractors": {
           "plausible": [
             "One explosive crank to break it",
@@ -386,7 +386,7 @@
       },
       {
         "question": "How does the lockdown extension coordinate with the Kimura rotation during the finish?",
-        "answer": "The lockdown extension and Kimura rotation create opposing forces that multiply finishing pressure. The lockdown extension drives the opponent's hip and trapped leg away from you, preventing them from bridging toward the Kimura side to relieve pressure. Simultaneously, the Kimura rotation drives their arm behind their back. These opposing vectors mean the opponent cannot use whole-body movement to resist the shoulder lock because their lower body is being pulled in the opposite direction from their arm.",
+        "answer": "The lockdown extension and Kimura rotation create opposing forces that multiply finishing pressure. The lockdown extension drives the opponent's hip and trapped leg away from you, preventing them from bridging toward the Kimura side to relieve pressure. Simultaneously, the Kimura rotation drives their arm behind their back. These opposing vectors mean the opponent cannot use whole-body movement to resist the shoulder lock. Because both load the shoulder, move slowly and stop both at the first firm resistance.",
         "safety_critical": false,
         "answer_line": "Opposing forces multiply pressure",
         "distractors": {
@@ -485,7 +485,7 @@
       },
       {
         "action": "Roll toward the Kimura side to relieve rotational pressure and potentially expose opponent's back",
-        "when_to_use": "When the Kimura rotation is advancing and grip defense alone is insufficient to prevent the finish",
+        "when_to_use": "At once when the rotation begins, while the shoulder still moves freely; one try, and if the pressure does not go, tap",
         "targets_outcome": "Lockdown/Bottom",
         "if_successful": "Relieves shoulder pressure and may create scramble opportunity where you can recover position",
         "risk": "Opponent may follow the roll and finish from a different angle, or transition to back control with the Kimura grip maintained"
@@ -557,7 +557,7 @@
       },
       {
         "question": "What defensive options are available at each stage of the Kimura from Lockdown attack?",
-        "answer": "During the posture-break stage, fight to maintain posture and prevent the overhook by keeping elbows tight. During the grip-transition stage, immediately clasp hands together to prevent wrist isolation. During the hip-escape stage, drive weight forward to deny the finishing angle. During the rotation stage, roll toward the Kimura to relieve pressure and create a scramble. Throughout all stages, work on extracting the trapped leg from the lockdown, as this removes the control foundation that makes every other defense harder.",
+        "answer": "During the posture-break stage, fight to maintain posture and prevent the overhook by keeping elbows tight. During the grip-transition stage, immediately clasp hands together to prevent wrist isolation. During the hip-escape stage, drive weight forward to deny the finishing angle. When the rotation begins, roll toward the Kimura at once; if that does not take the pressure off, tap. Throughout all stages, work on extracting the trapped leg from the lockdown, as this removes the control foundation that makes every other defense harder.",
         "safety_critical": false,
         "answer_line": "Posture, clasp, drive, roll toward",
         "distractors": {

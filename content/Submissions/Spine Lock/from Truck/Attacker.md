@@ -45,12 +45,12 @@ description: "The Spine Lock from Truck squeezes the lower back with your hips s
     {
       "@type": "HowToStep",
       "name": "Increase spinal curvature",
-      "text": "As you maintain hip pressure, use your upper body positioning to increase the spinal curvature. You may need to adjust your angle slightly to find the most effective compression angle. The goal is to create a bow-like curve in opponent's spine that becomes progressively more uncomfortable.",
+      "text": "As you maintain hip pressure, use your upper body positioning to increase the spinal curvature. You may need to adjust your angle slightly to find the most effective compression angle. Go only as far as their back gives, slowly: as soon as it resists, stop there and hold instead of going on.",
       "position": 5
     },
     {
       "@type": "HowToStep",
-      "name": "Maintain compression until tap",
+      "name": "Hold still and wait for the tap",
       "text": "Hold steady, sustained pressure without sudden increases. Do not wait for discomfort: as soon as their back resists, hold there and wait for the tap. If none comes, let go. Never increase pressure rapidly or explosively. Be prepared to release immediately upon any tap signal. In training, maintain communication and use minimal pressure to achieve the position rather than force the tap.",
       "position": 6
     }
@@ -233,8 +233,8 @@ The Spine Lock is an advanced spinal compression submission that targets the opp
 2. **Position hips for compression**: Adjust your hip position so your hips are directly above opponent's lower back/sacrum area. Your body weight should be concentrated on their lumbar spine region. Keep your chest upright and posture strong to maximize downward pressure through your hips. (Timing: 1-2 seconds adjustment)
 3. **Secure rotational control**: Maintain leg control on opponent's near leg while using your free hand to control their far hip or far leg. This prevents them from rotating out of the compression. Your other hand can post on the mat for base or control their upper body to increase rotational strain. (Timing: 1-2 seconds)
 4. **Drive hips forward into spine**: Begin applying compression by driving your hips forward and down into opponent's lower back. The pressure should be slow and progressive, creating hyperextension of the lumbar spine. Imagine pushing their chest toward their knees while keeping their hips elevated. Monitor opponent's reaction continuously. (Timing: 3-4 seconds gradual increase)
-5. **Increase spinal curvature**: As you maintain hip pressure, use your upper body positioning to increase the spinal curvature. You may need to adjust your angle slightly to find the most effective compression angle. The goal is to create a bow-like curve in opponent's spine that becomes progressively more uncomfortable. (Timing: 2-3 seconds)
-6. **Maintain compression until tap**: Hold steady, sustained pressure without sudden increases. Do not wait for discomfort: as soon as their back resists, hold there and wait for the tap. If none comes, let go. Never increase pressure rapidly or explosively. Be prepared to release immediately upon any tap signal. In training, maintain communication and use minimal pressure to achieve the position rather than force the tap. (Timing: Hold until tap (2-5 seconds typical))
+5. **Increase spinal curvature**: As you maintain hip pressure, use your upper body positioning to increase the spinal curvature. You may need to adjust your angle slightly to find the most effective compression angle. Go only as far as their back gives, slowly: as soon as it resists, stop there and hold instead of going on. (Timing: 2-3 seconds)
+6. **Hold still and wait for the tap**: Hold steady, sustained pressure without sudden increases. Do not wait for discomfort: as soon as their back resists, hold there and wait for the tap. If none comes, let go. Never increase pressure rapidly or explosively. Be prepared to release immediately upon any tap signal. In training, maintain communication and use minimal pressure to achieve the position rather than force the tap. (Timing: Hold until tap (2-5 seconds typical))
 
 
 </section>
@@ -259,7 +259,7 @@ The Spine Lock is an advanced spinal compression submission that targets the opp
 <p class="section-subtitle">How might your opponent defend against Spine Lock from Truck?</p>
 
 - **Attempting to rotate body out of alignment** (Effectiveness: Medium) - Your Response: Maintain strong leg control on near leg and use free hand to control far hip, preventing rotation. Adjust your hip angle to follow their movement and maintain compression line. → Leads to [[Positions/Twister Control/Truck]]
-- **Bridging or arching back into the pressure** (Effectiveness: Low) - Your Response: This typically increases their discomfort. Maintain steady pressure and wait for tap. Be aware this may indicate they don't understand the danger and consider releasing to educate. → Leads to [[game-over]]
+- **Bridging or arching back into the pressure** (Effectiveness: Low) - Your Response: They are loading their own spine: take the pressure off at once. Tell them why, and only then start again, slowly. → Leads to [[game-over]]
 - **Attempting to straighten captured leg** (Effectiveness: Medium) - Your Response: Tighten your leg control and adjust Truck position. If they free their leg, transition immediately to alternative control or submission rather than losing position entirely. → Leads to [[Positions/Twister Control/Truck]]
 - **Driving shoulders to mat and tucking chin** (Effectiveness: Low) - Your Response: This defensive posture actually facilitates the spine lock by creating more curvature. Maintain hip pressure and ensure you're positioned correctly over lumbar spine. → Leads to [[game-over]]
 - **Explosive escape attempt or scrambling** (Effectiveness: High) - Your Response: If opponent begins explosive movement, immediately reduce pressure to prevent injury during uncontrolled motion. Reassess position and either re-establish control or transition to safer submission. → Leads to [[Positions/Turtle]]

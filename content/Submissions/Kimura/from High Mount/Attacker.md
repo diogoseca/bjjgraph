@@ -85,7 +85,7 @@ description: "For the Kimura from High Mount, pick the most exposed arm. Take th
       "name": "How do you recognize when the Kimura is approaching the breaking point during application?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The breaking point approaches when the defender's forearm passes approximately 90 degrees of rotation behind their back relative to the starting position. You will feel increasing resistance in the figure-four grip as the shoulder capsule tightens, and the defender's body may begin to involuntarily arch or twist. In training, you must slow down significantly before this point and apply pressure progressively, giving your partner clear opportunity to tap before structural damage occurs. Never push through sudden increases in resistance."
+        "text": "The sign to act on is the resistance in the figure-four grip as the shoulder capsule tightens, wherever the defender's forearm is by then. Their body may also begin to arch or twist. Stop there, in competition too, hold, and wait for the tap. Do not go on until the forearm has passed a certain angle: past roughly 90 degrees behind their back the shoulder is close to its breaking point. Never push through sudden increases in resistance."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "For the Kimura from High Mount, pick the most exposed arm. Take th
       "name": "Your opponent straightens their arm to break the Kimura angle - what is your immediate response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A straightened arm is an invitation to transition to the armbar. Immediately step your leg over their head on the trapped arm side while maintaining wrist control, then fall back perpendicular to their body to finish the armbar. The defender has traded one submission threat for another, and the armbar from this position has an even higher success rate because their arm is already extended. Alternatively, if the armbar angle is not available, maintain wrist control and re-bend their arm by driving their elbow back toward the mat."
+        "text": "A straightened arm is an invitation to transition to the armbar. Immediately step your leg over their head on the trapped arm side while maintaining wrist control, then sit back slowly, perpendicular to their body and without lifting: the arm is straight already. The defender has traded one submission threat for another, and the armbar from this position has an even higher success rate because their arm is already extended. Alternatively, if the armbar angle is not available, maintain wrist control and re-bend their arm by pushing their wrist toward their hip. Never press on the elbow of a straight arm: that is an armlock already."
       }
     },
     {
@@ -322,9 +322,9 @@ Attacking the Kimura from High Mount requires securing the figure-four grip on t
 
 <p class="section-subtitle">How might your opponent defend against Kimura from High Mount?</p>
 
-- **Straightening the trapped arm to break the figure-four angle** (Effectiveness: High) - Your Response: Immediately transition to armbar by stepping over their head and falling back, or switch to a straight armbar from mount since their arm is already extended. The straightened arm is a gift for armbar attacks. → Leads to [[Positions/Mount/High Mount]]
-- **Clasping hands together or gripping own lapel to prevent wrist isolation** (Effectiveness: Medium) - Your Response: Use two-on-one grip breaking by peeling their fingers with both hands, or drive their elbow toward the mat to create a lever that separates the grip. You can also attack the other arm while they commit both hands to defense. → Leads to [[Positions/Mount/High Mount]]
-- **Explosive bridge and roll toward the Kimura side to escape mount** (Effectiveness: Medium) - Your Response: Post your outside foot wide for base when you feel the bridge coming. If they succeed in rolling you, maintain the figure-four grip and finish the Kimura from guard or transition to a sweep from the new position. → Leads to [[Positions/Closed Guard]]
+- **Straightening the trapped arm to break the figure-four angle** (Effectiveness: High) - Your Response: Immediately transition to armbar by stepping over their head and sitting back slowly, or switch to a straight armbar from mount since their arm is already extended. The straightened arm is a gift for armbar attacks. → Leads to [[Positions/Mount/High Mount]]
+- **Clasping hands together or gripping own lapel to prevent wrist isolation** (Effectiveness: Medium) - Your Response: Use two-on-one grip breaking by peeling their fingers with both hands, or drive their elbow toward the mat to create a lever that separates the grip. Stop the moment it opens. You can also attack the other arm while they commit both hands to defense. → Leads to [[Positions/Mount/High Mount]]
+- **Explosive bridge and roll toward the Kimura side to escape mount** (Effectiveness: Medium) - Your Response: Post your outside foot wide for base when you feel the bridge coming. If they succeed in rolling you, maintain the figure-four grip without turning the arm during the roll, and finish the Kimura slowly from guard or transition to a sweep from the new position. → Leads to [[Positions/Closed Guard]]
 - **Tucking the elbow tight to the body and turning away to prevent arm isolation** (Effectiveness: Low) - Your Response: Use your knee to wedge against their elbow and pry the arm away from their body. Alternatively, threaten the back take as they turn away, which forces them to face you and re-expose the arm for the Kimura. → Leads to [[Positions/Mount/High Mount]]
 
 

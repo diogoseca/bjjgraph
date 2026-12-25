@@ -39,7 +39,7 @@ description: "Under a Side Control Kimura, glue your near elbow to your ribs. Ho
     {
       "@type": "HowToStep",
       "name": "Bridge and roll toward the Kimura side to reverse position",
-      "text": "When the attacker commits their weight to the arm attack and sacrifices their side control base, creating vulnerability to the bridge and roll reversal If successful: Reverses the position entirely, potentially ending in top position or at minimum recovering guard while the attacker loses their grip",
+      "text": "Before the arm turns, when the attacker commits their weight to the arm attack and sacrifices their side control base, creating vulnerability to the bridge and roll reversal If successful: Reverses the position entirely, potentially ending in top position or at minimum recovering guard while the attacker loses their grip",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Under a Side Control Kimura, glue your near elbow to your ribs. Ho
       "name": "Kimura, you are caught: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap when you feel the combination of elbow elevation and rotational pressure beginning to stress the shoulder joint, particularly if your escape attempts have failed and the attacker has secured hip control with their knee. The signals are rotation you cannot stop and an arm that is being pushed toward the end of its range. Do not wait for sharp pain. Never try to tough it out once genuine shoulder stress is present - the joint can dislocate suddenly without gradual warning. In training, always err on the side of tapping early."
+        "text": "You should tap when you feel the combination of elbow elevation and rotational pressure beginning to stress the shoulder joint and you cannot stop it at once. The signals are rotation you cannot stop and an arm that is being pushed toward the end of its range. Do not wait for sharp pain. Never try to tough it out once genuine shoulder stress is present - the joint can dislocate suddenly without gradual warning. In training, always err on the side of tapping early."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Under a Side Control Kimura, glue your near elbow to your ribs. Ho
       "name": "Late-stage Kimura, elbow already lifted: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In a late-stage Kimura with elevation already applied, your options are limited and you must act decisively. If there is any space, roll your entire body in the direction the attacker is rotating your arm - essentially rolling with the submission to relieve pressure while creating a scramble. If you cannot roll, tap immediately rather than risking shoulder injury. Never attempt to muscle out of a late-stage Kimura with pure strength, as the mechanical disadvantage is too great and you risk catastrophic shoulder damage. The key lesson is that late-stage defense is emergency defense - the real battle was lost when the grip and elevation were established."
+        "text": "In a late-stage Kimura with elevation already applied, your options are limited and you must act decisively. If there is any space, roll your entire body in the direction the attacker is rotating your arm - essentially rolling with the submission to relieve pressure while creating a scramble. One try: if you cannot roll at once or your arm still turns, tap immediately rather than risking shoulder injury. Never attempt to muscle out of a late-stage Kimura with pure strength, as the mechanical disadvantage is too great and you risk catastrophic shoulder damage. The key lesson is that late-stage defense is emergency defense - the real battle was lost when the grip and elevation were established."
       }
     }
   ]
@@ -288,7 +288,7 @@ Defending the Kimura from Side Control requires immediate recognition and proact
 
 ### 4. Bridge and roll toward the Kimura side to reverse position
 
-- **When to use**: When the attacker commits their weight to the arm attack and sacrifices their side control base, creating vulnerability to the bridge and roll reversal
+- **When to use**: Before the arm turns, when the attacker commits their weight to the arm attack and sacrifices their side control base, creating vulnerability to the bridge and roll reversal
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Reverses the position entirely, potentially ending in top position or at minimum recovering guard while the attacker loses their grip
 - **Risk**: If the bridge is weak or poorly timed, the attacker can ride it out and use the momentum to accelerate the submission finish
@@ -304,7 +304,7 @@ Defending the Kimura from Side Control requires immediate recognition and proact
 <p class="section-subtitle">How do you escape Kimura from Side Control?</p>
 
 - Turn into the attacker to reduce shoulder rotation, fight the grip to break the figure-four, and recover to closed guard or half guard as the attacker's base is disrupted
-- Bridge explosively toward the Kimura side when the attacker shifts weight to finish, using the reversal momentum to break free and recover guard or achieve top position
+- Before the arm turns, bridge explosively toward the Kimura side when the attacker shifts weight, using the reversal momentum to break free and recover guard or achieve top position
 - Straighten the arm to break the figure-four grip structure, immediately reconnect the elbow to the ribs, and use the reset to initiate standard side control escape sequences
 
 

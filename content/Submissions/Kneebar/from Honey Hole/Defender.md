@@ -304,7 +304,7 @@ Defending the kneebar from Honey Hole requires recognizing the transition from h
 <p class="section-subtitle">How do you escape Kneebar from Honey Hole?</p>
 
 - Bend knee forcefully and rotate toward attacker to break extension alignment, then use free leg to push their hips away and extract trapped leg
-- Explosive hip escape combined with pushing attacker's hips with free leg to create space for leg extraction and transition to guard
+- While the knee is still bent, an explosive hip escape combined with pushing attacker's hips with free leg to create space for leg extraction and transition to guard
 - Counter-entangle into 50-50 guard by rotating hips and threading your free leg around attacker's leg to neutralize positional advantage
 
 

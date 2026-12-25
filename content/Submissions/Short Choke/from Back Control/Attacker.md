@@ -57,7 +57,7 @@ description: "The Short Choke from Back Control sets two cross collar grips clos
     {
       "@type": "HowToStep",
       "name": "Monitor and adjust",
-      "text": "If the choke is not producing a tap, micro-adjust by walking your dominant grip slightly deeper or shifting your chest angle to change the pressure vector. Avoid releasing grips to re-set unless the position has degraded significantly. Listen and feel for tap signals throughout the application.",
+      "text": "If they are still fighting and the choke is not closed, micro-adjust by walking your dominant grip slightly deeper or shifting your chest angle to change the pressure vector. Avoid releasing grips to re-set unless the position has degraded significantly. Once it is closed, hold it and add nothing. Listen and feel for tap signals throughout the application, and let go at once if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -316,7 +316,7 @@ Attacking with the Short Choke from Back Control requires methodical grip establ
 4. **Consolidate first grip depth**: Before moving your second hand, test grip depth by applying slight inward pressure with the collar hand. The collar fabric should be taut across the opponent's neck with your knuckles past center. If the grip is shallow, walk fingers deeper before proceeding. A premature second hand transition with a shallow first grip produces a loose, ineffective choke. (Timing: 2-3 seconds to confirm depth)
 5. **Transition second hand to collar**: Release the underhook hand from the seatbelt and immediately grip the near-side collar close to your first hand. The distance between your two grips should be minimal, with the collar fabric forming a tight band across both sides of the neck. Keep your elbows close to your body during this transition. (Timing: 1-2 seconds - quick transition to minimize control gap)
 6. **Apply finishing pressure**: With both collar grips set, expand your chest forward into the opponent's back while simultaneously retracting both elbows toward your ribcage. This creates bilateral compression on both carotid arteries through the collar fabric. Maintain hook pressure and chest connection throughout the squeeze. Apply pressure progressively in training, never with sudden jerking motion. (Timing: 3-5 seconds progressive application in training)
-7. **Monitor and adjust**: If the choke is not producing a tap, micro-adjust by walking your dominant grip slightly deeper or shifting your chest angle to change the pressure vector. Avoid releasing grips to re-set unless the position has degraded significantly. Listen and feel for tap signals throughout the application. (Timing: Ongoing until tap or position change)
+7. **Monitor and adjust**: If they are still fighting and the choke is not closed, micro-adjust by walking your dominant grip slightly deeper or shifting your chest angle to change the pressure vector. Avoid releasing grips to re-set unless the position has degraded significantly. Once it is closed, hold it and add nothing. Listen and feel for tap signals throughout the application, and let go at once if they go limp or quiet. (Timing: Ongoing until tap or position change)
 
 
 </section>
