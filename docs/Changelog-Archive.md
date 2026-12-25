@@ -29744,3 +29744,31 @@ Corrected texts on 223 submission pages. No name of a page, address, edge, proba
 **Wrong choices.** 36 of them were the right thing to do, or became it with these texts ("Same pace as in training", "Release grip and reset position"), and were exchanged. On 101 cards the right short answer itself is another one than before, wholly or in half.
 
 Two escape cards have a new name, because the old one was the turn against the twist (Outside Heel Hook from Saddle, Estima Lock from Estima Lock Control). Both keep their old key.
+
+## v1.427.4 — Most submission pages read whole, so that a page no longer contradicts its own steps (page texts, 25 Dec 2026)
+
+v1.427.3 gave every joint lock a step that says where the pressure ends, and corrected the sentences a search had found. The rest of those pages had not been read. This change comes from reading them from the first word to the last, both sides, every card with its wrong choices. 3,289 places on 309 pages: 274 submission pages, 34 pages of other moves that lead into or out of a submission, and one position. No name of a page, address, edge, probability or outcome changes, and every card keeps its key, so a player's record stays with it.
+
+**Speed and pressure are not a matter of training.** Many sentences asked for a slow turn, little pressure or an early tap "in training", as if a competition were another matter. The two words are taken out where such a sentence is about speed, pressure or the tap. They stay where training is meant as a place.
+
+**When the other one moves, the lock does not.** Counters, variations and cards still followed a roll, a bridge or a turn with the arm turning, the hips pushing or the neck squeezed, and some used the roll to finish. The attacker now follows with the grip closed and adds nothing, lets a caught arm bend, and goes on slowly once both lie still. A choke that travels with somebody falling, standing up or rolling is held loose or let go.
+
+**A held grip is peeled, not forced.** Pulses, hip pressure and the whole weight against clasped hands are out on the pages of the arm locks, slicers and kneebars: when the hands come apart, all of that force lands on the joint. The lock stays still, the fingers are peeled, and the attacker stops the moment the grip opens.
+
+**No weight dropped on a neck or a trapped arm.** Shoulders and chests are lowered slowly. In the belly-down armbars the weight stays on the attacker's own knees and feet. Nobody stands up with both legs of a Boston Crab, and nobody sweeps a partner by the neck.
+
+**The forearm goes past the windpipe.** Guillotines, Ezekiels, the rear naked choke, the short choke, the paper cutter and the Darce put the forearm or the wrist "across the throat" in one place or another, a few of them against the windpipe by name. It goes under the chin and past the windpipe now, to the side of the neck. The Chin Strap Guillotine holds the chin and does not turn the neck. Dizziness and restricted breathing are no longer named as signs that something works.
+
+**No race.** Pages that told the attacker to finish first while the opponent already held their heel, passed their guard or stacked them say now to let go, or to finish only a choke that is closed already, as slowly as ever.
+
+**The caught player.** Ways out that turn or extend the body belong before the lock closes. After that it is one try, then the tap; at a heel or a foot that turns, no try at all. Advice to survive or to endure a closed lock or a closed choke is taken out, and so is the advice to breathe calmly through a blood choke, which does not help against it.
+
+**Drills stop in time.** Rounds that let the caught player work on under rising pressure, made holding out in a closed lock the goal or counted a tap as a failure are written anew: the partner holds without pressing, or stops at the first firm resistance, and an early tap is the right answer. "At full intensity" means the entry and the grip, not the finish.
+
+**Jumping to closed guard with the neck in the arms** is out of the general text of Guillotine from Turtle and Guillotine Setup. It stays only in the variant named after it, with its limits: never onto somebody who is bent over with the neck held deep, or who is lighter. The IBJJF does not allow the jump to white belts, nor to anybody in the divisions up to 15 years (ibjjf.com/rule-changes-2027).
+
+**Cards.** 106 cards have another short answer. 116 wrong choices are exchanged, most of them because they were the right thing to do or had become it, such as letting go at once at the tap. One question has other words: Calf Slicer from Truck asked why the slicer must be slower in training than in competition, which says that it may be faster there; it asks now what may be faster, and only the entry is. It keeps its key. Questions over 70 characters: 13,656 before, 13,655 now.
+
+**Escape cards.** Three have a new name and keep their old key: Triangle Choke from De La Riva (stand up early and under control, not explosively), Von Flue Choke from Side Control (turn in with the guillotine released), Spine Lock from Truck (the roll comes before the weight presses).
+
+**What was read, and what was not.** Of the 287 submission pages, without the overview pages of the families, 232 have been read whole. 55 have not: 31 chokes, 17 shoulder and arm locks and 7 leg locks. Those were searched for the faults named above and corrected sentence by sentence, so a sentence that no search finds can still say the old thing there. The same is true of most of the 34 pages of other moves: 11 of them were read whole. Every changed sentence was read by a second reader in its final wording.
