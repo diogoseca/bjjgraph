@@ -354,7 +354,7 @@ The Armbar from Mount represents one of the most fundamental and high-percentage
 ### 5. Jerking or spiking the armbar suddenly
 
 - **Consequence**: CRITICAL INJURY RISK - Can cause immediate elbow dislocation or ligament rupture requiring surgery
-- **Correction**: ALWAYS apply progressive pressure over 3-5 seconds minimum in training. Extend hips smoothly and steadily. In competition too the extension stays smooth and slow; in training a sudden one is the most common cause of serious elbow injuries. Respect your training partners' safety.
+- **Correction**: ALWAYS apply progressive pressure over 3-5 seconds minimum. Extend hips smoothly and steadily. In competition too the extension stays smooth and slow; in training a sudden one is the most common cause of serious elbow injuries. Respect your training partners' safety.
 
 ### 6. Failing to control opponent's head with knees
 

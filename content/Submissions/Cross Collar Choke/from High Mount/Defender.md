@@ -397,8 +397,8 @@ Partner establishes one deep collar grip from high mount and maintains it at 50-
 **Phase 3: Escape Timing and Integration** - Combining grip defense with positional escape
 Partner works the full grip sequence from high mount and closes the choke slowly; tap as soon as both sides of your neck are pressed. Practice the complete defensive sequence: recognize setup, fight first grip, bridge during second grip insertion, and escape to guard. Develop timing for when to fight grips versus when to bridge and escape.
 
-**Phase 4: Live Positional Defense** - Full resistance survival and escape
-Positional sparring starting in high mount with partner actively attacking cross collar choke at full resistance. Defend and escape using all available tools. Track success rate over multiple rounds and identify recurring defensive failures for targeted improvement.
+**Phase 4: Live Positional Defense** - Full resistance defense and escape
+Positional sparring starting in high mount with partner actively attacking with the cross collar choke, who closes every choke slowly. Defend and escape using all available tools, and tap as soon as both sides of your neck are pressed. Track success rate over multiple rounds and identify recurring defensive failures for targeted improvement.
 
 
 

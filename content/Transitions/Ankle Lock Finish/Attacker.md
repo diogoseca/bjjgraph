@@ -44,8 +44,8 @@ description: "The Ankle Lock Finish attacks the Achilles tendon. Set your forear
     },
     {
       "@type": "HowToStep",
-      "name": "Apply breaking pressure",
-      "text": "Simultaneously arch your back strongly, extend your hips upward, and pull the heel toward your shoulder. The pressure comes from your entire body coordination, not arm strength alone. It forces the foot straight, toes away from their shin.",
+      "name": "Straighten the foot slowly",
+      "text": "Slowly arch your back, extend your hips upward, and pull the heel toward your shoulder, all at the same time. The pressure comes from your entire body coordination, not arm strength alone. It brings the foot straight, toes away from their shin. Stop when the slack is gone: hold, wait for the tap, and let go at once.",
       "position": 5
     },
     {
@@ -103,7 +103,7 @@ description: "The Ankle Lock Finish attacks the Achilles tendon. Set your forear
       "name": "What breaking mechanics generate effective pressure for the finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The break comes from arching your back and extending your hips while pulling the heel tight to your chest — not from arm strength alone. Coordinate the full body: arch strongly as you pull the heel to your chest and extend your hips upward to drive downward pressure into the ankle, so that the foot is forced straight, toes away from their shin. Hip extension and back arch working together produce the finishing force."
+        "text": "The break comes from arching your back and extending your hips while pulling the heel tight to your chest — not from arm strength alone. Coordinate the full body: arch slowly as you pull the heel to your chest and extend your hips upward, so that the foot is brought straight, toes away from their shin. Stop when the slack is gone. Hip extension and back arch working together produce the finishing force."
       }
     },
     {
@@ -232,7 +232,7 @@ Strategically, the Ankle Lock Finish serves as a high-percentage option when hee
 2. **Consolidate leg control**: Tighten your figure-four leg configuration around the opponent's trapped leg, using your outside leg to press their knee line while your inside leg maintains underneath control. This prevents the hip rotation that would relieve ankle pressure.
 3. **Create initial tension**: Pull the opponent's heel tight to your chest while slightly elevating your hips. This removes slack from the system and establishes the connection needed for effective breaking mechanics. Feel for the opponent's resistance level.
 4. **Position hips for extension**: Adjust your hip angle to allow full back arch and extension. Your hips should be positioned underneath the opponent's lower leg with your body perpendicular to their trapped limb. This alignment maximizes mechanical advantage.
-5. **Apply breaking pressure**: Simultaneously arch your back strongly, extend your hips upward, and pull the heel toward your shoulder. The pressure comes from your entire body coordination, not arm strength alone. It forces the foot straight, toes away from their shin.
+5. **Straighten the foot slowly**: Slowly arch your back, extend your hips upward, and pull the heel toward your shoulder, all at the same time. The pressure comes from your entire body coordination, not arm strength alone. It brings the foot straight, toes away from their shin. Stop when the slack is gone: hold, wait for the tap, and let go at once.
 6. **Finish or transition**: If the opponent taps, release immediately. If they begin escaping before the finish, maintain ankle grip and follow their movement to re-establish control or transition to Straight Ankle Lock Control position for continued attack.
 
 

@@ -101,7 +101,7 @@ description: "For an Inside Heel Hook from Honey Hole, check the inside leg tria
       "name": "Inside Heel Hook: when can they no longer escape safely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs once the figure-four finishing grip is established (Kimura grip on your own wrist) with the heel tucked into the armpit AND rotational tension has begun. At this stage, the mechanical advantage is overwhelming and any explosive escape attempt by the defender risks catastrophic knee damage because the rotational force is already loaded through the joint. The defender's only safe option is to tap immediately. As the attacker, recognizing this threshold means you must apply the remaining pressure with extreme control because your partner's safety depends entirely on your discipline."
+        "text": "The point of no escape occurs once the figure-four finishing grip is established (Kimura grip on your own wrist) with the heel tucked into the armpit AND rotational tension has begun. At this stage, the mechanical advantage is overwhelming and any explosive escape attempt by the defender risks catastrophic knee damage because the rotational force is already loaded through the joint. The defender's only safe option is to tap immediately. As the attacker, recognizing this threshold means you add nothing once the slack is gone, because your partner's safety depends entirely on your discipline."
       }
     },
     {
