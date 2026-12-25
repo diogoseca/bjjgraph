@@ -253,7 +253,7 @@
       },
       {
         "error": "Leaving space between your chest and the opponent's trapped shoulder during the squeeze",
-        "consequence": "The opponent can breathe through the choke, create incremental space to extract their arm, or work defensive frames with their free hand to prevent the finish",
+        "consequence": "The choke does not close: the opponent can create incremental space to extract their arm, or work defensive frames with their free hand to prevent the finish",
         "correction": "Drop your full weight directly onto the opponent's face and trapped shoulder. Your chest must be completely flush against their body with zero gap. Think about melting your weight through them rather than hovering above them."
       },
       {
@@ -281,7 +281,7 @@
       {
         "phase": "Phase 2: Finishing angle and compression mechanics",
         "focus": "Walking to the correct perpendicular angle and generating choke pressure through body positioning",
-        "description": "Start with the head-and-arm grip already established and locked. Partner gives 30% resistance. Practice walking your hips to the perpendicular angle, dropping your hip to the mat, sealing your head on the far side, and applying progressive chest compression. Partner provides real-time feedback on where the pressure is hitting and when the choke becomes effective versus when it feels like a neck crank. Alternate sides."
+        "description": "Start with the head-and-arm grip already established and locked. Partner gives 30% resistance. Practice walking your hips to the perpendicular angle, dropping your hip to the mat, sealing your head on the far side, and lowering your chest slowly; partner taps as soon as both sides of the neck are pressed. Partner provides real-time feedback on where the pressure lies and says at once if it feels like a neck crank. Alternate sides."
       },
       {
         "phase": "Phase 3: Setup recognition from live side control",
@@ -409,7 +409,7 @@
       },
       {
         "question": "Arm Triangle from Side Control: how do you apply it safely?",
-        "answer": "Apply chest compression progressively over 3-5 seconds minimum, never spike or jerk the squeeze. Monitor the opponent's consciousness by feeling for resistance changes and watching for facial color changes indicating blood restriction. Always ensure at least one of the opponent's hands is free for tapping in training. Release immediately upon any tap signal including verbal, hand, or foot taps. If the opponent goes limp or stops resisting suddenly, release immediately, place them in recovery position on their side, elevate their legs, and monitor breathing until they regain consciousness.",
+        "answer": "Apply chest compression progressively over 3-5 seconds minimum, never spike or jerk the squeeze. Monitor the opponent's consciousness by feeling for resistance changes and watching for facial color changes indicating blood restriction. Always ensure at least one of the opponent's hands is free for tapping. Release immediately upon any tap signal including verbal, hand, or foot taps. If the opponent goes limp or stops resisting suddenly, release immediately, place them in recovery position on their side, elevate their legs, and monitor breathing until they regain consciousness.",
         "safety_critical": true,
         "answer_line": "Progressive squeeze, watch for tap",
         "distractors": {
@@ -441,7 +441,7 @@
       },
       {
         "question": "Arm Triangle, they lock hands and straighten arm: how do you finish?",
-        "answer": "When the opponent locks hands and straightens the trapped arm to prevent their shoulder from compressing their carotid, maintain the head-and-arm grip and focus on improving your angle and compression rather than fighting the grip. Walk further toward the opponent's head to increase the perpendicular angle, which collapses their defensive structure. Drop your hip even lower and expand your chest maximally. You can also use your free knee to push against their locked hands from underneath to break the grip. Patience is critical—maintain steady progressive pressure and the defensive grip will fatigue before your body mechanics position does.",
+        "answer": "When the opponent locks hands and straightens the trapped arm to prevent their shoulder from compressing their carotid, maintain the head-and-arm grip and focus on improving your angle and compression rather than fighting the grip. Walk further toward the opponent's head to increase the perpendicular angle, which collapses their defensive structure. Lower your hip further and expand your chest slowly. You can also use your free knee to push against their locked hands from underneath to break the grip. Patience is critical—keep the pressure steady until the choke closes, and hold there for the tap.",
         "answer_line": "Improve angle, walk toward head",
         "distractors": {
           "plausible": [
@@ -604,7 +604,7 @@
       },
       {
         "question": "Arm Triangle locked, before they walk to the angle: how do you escape?",
-        "answer": "This is your last high-percentage escape window before the choke is sealed. Frame your free arm against the attacker's near hip and turn aggressively into them toward your trapped-arm side, fighting to get your knees under your body. If you can face into the attacker and prevent them from achieving the perpendicular angle, they cannot generate the chest compression needed to finish. Alternatively, bridge powerfully toward the trapped-arm side and shrimp your hips to pull them into closed guard, which disrupts the finishing angle entirely.",
+        "answer": "This is your last high-percentage escape window before the choke is sealed. Frame your free arm against the attacker's near hip and turn aggressively into them toward your trapped-arm side, fighting to get your knees under your body. If you can face into the attacker and prevent them from achieving the perpendicular angle, they cannot generate the chest compression needed to finish. Alternatively, bridge powerfully toward the trapped-arm side and shrimp your hips to pull them into closed guard, which disrupts the finishing angle entirely. If both sides of your neck are already pressed, tap instead.",
         "safety_critical": false,
         "answer_line": "Turn in, frame their near hip",
         "distractors": {
@@ -649,7 +649,7 @@
       {
         "phase": "Phase 3: Angle defense and guard recovery from locked position",
         "focus": "Turning into the attacker, hip framing, and recovering guard when caught",
-        "description": "Start with the arm triangle grip already locked but the attacker not yet at the finishing angle. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips to prevent the walk-around, and bridging to recover guard. Build timing for when to bridge versus when to turn in versus when to tap. 3-minute rounds with full reset on escape or submission."
+        "description": "Start with the arm triangle grip already closed but not squeezed, and the attacker not yet at the finishing angle. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips to prevent the walk-around, and bridging to recover guard. Build timing for when to bridge versus when to turn in versus when to tap. 3-minute rounds with full reset on escape or submission."
       },
       {
         "phase": "Phase 4: Live defensive sparring from side control",

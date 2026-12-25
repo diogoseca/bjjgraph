@@ -191,8 +191,8 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure",
-        "description": "With both collar grips set, expand your chest forward into the opponent's back while simultaneously retracting both elbows toward your ribcage. This creates bilateral compression on both carotid arteries through the collar fabric. Maintain hook pressure and chest connection throughout the squeeze. Apply pressure progressively in training, never with sudden jerking motion.",
-        "timing": "3-5 seconds progressive application in training"
+        "description": "With both collar grips set, expand your chest forward into the opponent's back while simultaneously retracting both elbows toward your ribcage. This creates bilateral compression on both carotid arteries through the collar fabric. Maintain hook pressure and chest connection throughout the squeeze. Apply pressure progressively, never with sudden jerking motion.",
+        "timing": "3-5 seconds progressive application"
       },
       {
         "step_number": 7,
@@ -217,13 +217,13 @@
       {
         "counter": "Turning toward choking side and hip escaping to disrupt back control angle",
         "effectiveness": "Medium",
-        "your_response": "Drive your bottom hook deeper and use your chest pressure to follow the rotation. If the turn progresses far enough, transition to mount or side control while maintaining collar grip to finish from the new position.",
+        "your_response": "Drive your bottom hook deeper and use your chest pressure to follow the rotation. If the turn progresses far enough, transition to mount or side control while keeping the collar grip, without pulling on it while they turn, and finish from the new position.",
         "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Stripping hooks and sliding hips to mat to flatten and begin escape sequence",
         "effectiveness": "Low",
-        "your_response": "Lock body triangle before opponent can clear both hooks. If one hook is stripped, immediately re-insert or transition to body triangle. Maintain collar grip throughout hook defense since the choke can finish even during positional transitions.",
+        "your_response": "Lock body triangle before opponent can clear both hooks. If one hook is stripped, immediately re-insert or transition to body triangle. Keep the collar grip throughout hook defense, but do not pull on it while they move: the collar tightens by itself.",
         "targets_outcome": "Half Guard/Top"
       }
     ],
@@ -277,7 +277,7 @@
       },
       {
         "phase": "Phase 4: Live Application",
-        "focus": "Competition-speed execution from back control",
+        "focus": "Execution from back control against full resistance, with a slow squeeze",
         "description": "Full resistance positional sparring starting from back control. Integrate Short Choke with RNC and Bow and Arrow as part of complete back attack system. Focus on recognizing which choke opportunity presents based on defender's hand positioning. Track finish rate across rounds."
       }
     ],
@@ -389,7 +389,7 @@
       },
       {
         "question": "With seconds left and your collar grips defended, how do you finish the Short Choke from the back?",
-        "answer": "Commit to the RNC-versus-collar dilemma rather than forcing a single grip: feint the RNC to drag both defending hands under the chin, then snap your over-the-shoulder hand into the exposed far collar and drive your knuckles past center in one motion. Lock the body triangle first so a late escape cannot strip your hooks, keep chest expansion continuous, and finish on the side the defender is not covering. Hunting the open side under time pressure beats grinding on the hand the opponent is already defending.",
+        "answer": "Commit to the RNC-versus-collar dilemma rather than forcing a single grip: feint the RNC to drag both defending hands under the chin, then snap your over-the-shoulder hand into the exposed far collar and drive your knuckles past center in one motion. Lock the body triangle first so a late escape cannot strip your hooks, close the choke as slowly as ever, and finish on the side the defender is not covering. Hunting the open side under time pressure beats grinding on the hand the opponent is already defending.",
         "safety_critical": false,
         "answer_line": "Feint RNC, snap far collar",
         "distractors": {
@@ -404,7 +404,7 @@
       },
       {
         "question": "What are the immediate risks of applying the Short Choke with sudden jerking force in training?",
-        "answer": "Sudden application can cause loss of consciousness before the training partner has time to recognize the choke and tap. The collar fabric concentrates force efficiently on the carotid arteries, meaning full arterial occlusion can occur within 2-3 seconds of aggressive application. Additionally, sudden jerking can compress the trachea causing throat injury, or strain cervical vertebrae and neck muscles. Always apply progressive pressure over 3-5 seconds minimum in training to allow your partner adequate time to tap.",
+        "answer": "Sudden application can cause loss of consciousness before the training partner has time to recognize the choke and tap. The collar fabric concentrates force efficiently on the carotid arteries, meaning full arterial occlusion can occur within 2-3 seconds of aggressive application. Additionally, sudden jerking can compress the trachea causing throat injury, or strain cervical vertebrae and neck muscles. Always apply progressive pressure over 3-5 seconds minimum to allow your partner adequate time to tap.",
         "safety_critical": true,
         "answer_line": "Sudden blackout, no tap time",
         "distractors": {
@@ -469,7 +469,7 @@
   "defender": {
     "name": "Short Choke from Back Control Defender",
     "description": "Defending the Short Choke from Back Control is about their first grip. As they reach, use two hands on the entering one, shrug and turn to the choking side.",
-    "overview": "Defending the Short Choke from Back Control demands early recognition and immediate hand fighting to prevent collar grip establishment. The most critical defensive window occurs during the transition from seatbelt to collar grip, when the attacker temporarily reduces upper body control to reach for the collar. Your primary defense targets the entering hand before it achieves depth in the far-side collar, using two-on-one grip control to strip or block the insertion. Once both collar grips are set with proper depth past the neck centerline, defensive options narrow dramatically and tapping becomes the safest response. Systematic two-on-one grip stripping combined with chin protection and active escape attempts creates the foundation for survival against this tight gi choke. Understanding the attacker's grip sequence allows you to time defensive interventions at the moments of greatest vulnerability in their setup.",
+    "overview": "Defending the Short Choke from Back Control demands early recognition and immediate hand fighting to prevent collar grip establishment. The most critical defensive window occurs during the transition from seatbelt to collar grip, when the attacker temporarily reduces upper body control to reach for the collar. Your primary defense targets the entering hand before it achieves depth in the far-side collar, using two-on-one grip control to strip or block the insertion. Once both collar grips are set with proper depth past the neck centerline, defensive options narrow dramatically and tapping becomes the safest response. Systematic two-on-one grip stripping combined with chin protection and active escape attempts creates the foundation for survival against this tight gi choke. Understanding the attacker's grip sequence allows you to time defensive interventions at the moments of greatest vulnerability in their setup. Once both sides of your neck are pressed, tap.",
     "key_principles": [
       "Defend collar grip insertion before it achieves depth past the neck centerline, as early intervention is exponentially more effective than late defense",
       "Use two-on-one grip control on the entering hand to strip or block collar access rather than fighting both hands simultaneously",
@@ -497,7 +497,7 @@
         "when_to_use": "When you feel collar pressure beginning but cannot immediately strip the grip with your hands",
         "targets_outcome": "Back Control/Top",
         "if_successful": "Prevents first grip from achieving depth past centerline, keeping the choke ineffective and buying time for grip stripping",
-        "risk": "Only delays the choke rather than removing the threat; attacker can use finger-walking to slowly bypass chin defense"
+        "risk": "Only delays the choke rather than removing the threat; attacker can use finger-walking to slowly bypass chin defense; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Turn toward choking side with hip escape to disrupt back control angle and create escape opportunity",
@@ -631,7 +631,7 @@
       {
         "phase": "Phase 3: Integrated Escape",
         "focus": "Combining grip defense with positional escape",
-        "description": "Partner attempts full Short Choke sequence at 50-75% resistance. Practice stripping collar grip and immediately initiating hip escape toward half guard recovery. Work the complete defensive chain: recognize, strip, escape. 3-minute positional rounds with progressive resistance."
+        "description": "Partner attempts the full Short Choke sequence at 50-75% speed, closing it slowly. Practice stripping collar grip and immediately initiating hip escape toward half guard recovery. Work the complete defensive chain: recognize, strip, escape. 3-minute positional rounds with progressive resistance."
       },
       {
         "phase": "Phase 4: Live Defense",

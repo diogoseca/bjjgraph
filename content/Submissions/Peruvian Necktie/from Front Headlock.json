@@ -1,6 +1,6 @@
 {
   "name": "Peruvian Necktie from Front Headlock",
-  "description": "The Peruvian Necktie from Front Headlock needs your forearm deep across the throat first. Pin the far arm, step a leg over their neck and sit to the side.",
+  "description": "The Peruvian Necktie from Front Headlock needs your forearm deep under the chin first. Pin the far arm, step a leg over their neck and sit to the side.",
   "summary": "The Peruvian Necktie from front headlock is a bilateral blood choke where you lock a gable grip and drape a leg over the back of a bent-forward opponent's neck, driving their head into the choking forearm to seal both carotid arteries.",
   "tags": [
     "bjj",
@@ -161,7 +161,7 @@
       "Secure a deep forearm-across-throat grip before initiating the leg throw — shallow grips produce trachea pressure instead of carotid compression",
       "Control the far arm throughout setup to prevent the opponent from posturing, framing, or pulling their head free",
       "The leg must land across the back of the neck at cervical spine level, not across the skull where it provides no choking leverage",
-      "Sit through at a 45-degree angle away from the trapped arm side to maximize the stretch across both carotid arteries",
+      "Sit through at a 45-degree angle away from the trapped arm side so that both sides of the neck close",
       "Pull the head toward your hip while driving the leg downward — these opposing forces create the compression that finishes the choke",
       "Maintain gable grip tightness throughout the finish — any slack in the grip allows blood flow and gives the opponent recovery time"
     ],
@@ -200,8 +200,8 @@
       {
         "step_number": 5,
         "action": "Sit through at a 45-degree angle",
-        "description": "Drop your hips to the mat on the choking arm side, sitting at approximately 45 degrees away from the opponent rather than straight back. As you sit, pull their head steadily toward your near hip using the gable grip. The leg over their head acts as a fulcrum, preventing them from following your movement and creating the opposing forces needed for the choke.",
-        "timing": "1 second"
+        "description": "Lower your hips slowly to the mat on the choking arm side, at approximately 45 degrees away from the opponent rather than straight back. Keep the gable grip closed as you sit, without pulling: their neck comes down with you, under your leg. The leg over their head acts as a fulcrum, preventing them from following your movement and creating the opposing forces needed for the choke.",
+        "timing": "2-3 seconds, lowered and not dropped"
       },
       {
         "step_number": 6,
@@ -238,7 +238,7 @@
       {
         "counter": "Forward roll through the choke to invert and recover guard",
         "effectiveness": "Low",
-        "your_response": "Maintain heavy hip pressure and sprawl your hips back as they attempt to roll. The leg over their head acts as a hook that prevents clean forward rolls. If they do manage to roll partially, follow the roll and finish the choke from the new angle — the grip and leg position usually survive the roll.",
+        "your_response": "Maintain heavy hip pressure and sprawl your hips back as they attempt to roll. The leg over their head acts as a hook that prevents clean forward rolls. If they do manage to roll, ease the leg and the grip and go with them: their neck is between your leg and your arm. Close the choke slowly only when you both lie still.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -251,7 +251,7 @@
       {
         "error": "Sitting straight back instead of at a 45-degree angle",
         "consequence": "Reduces the stretch across the carotid arteries and allows the opponent to follow your movement, relieving pressure and potentially escaping",
-        "correction": "Sit to the choking arm side at a 45-degree angle. This creates opposing force vectors — your grip pulls one direction while your leg pushes the other — maximizing compression."
+        "correction": "Sit to the choking arm side at a 45-degree angle. This creates opposing force vectors — your grip pulls one direction while your leg pushes the other — and both sides of the neck close."
       },
       {
         "error": "Failing to trap the opponent's far arm before locking the grip",
@@ -271,7 +271,7 @@
       {
         "error": "Applying the choke with a jerking or spiking motion instead of progressive squeeze",
         "consequence": "Risk of cervical spine injury to training partner, trachea damage, or neck muscle strain that can sideline them for weeks",
-        "correction": "Always apply pressure progressively over 2-4 seconds in training. Increase compression steadily and give your partner time to recognize the choke and tap before unconsciousness."
+        "correction": "Always apply pressure progressively over 2-4 seconds. Increase compression steadily and give your partner time to recognize the choke and tap before unconsciousness."
       }
     ],
     "training_progressions": [
@@ -329,9 +329,9 @@
       },
       {
         "question": "Why sit through at 45 degrees rather than straight back to finish the Peruvian Necktie?",
-        "answer": "Sitting at a 45-degree angle away from the trapped arm side creates opposing force vectors that maximize carotid compression. Your grip pulls the opponent's head toward your hip in one direction while the leg pushes their neck in the opposite direction. Sitting straight back allows the opponent to follow your movement and relieves the stretch across their neck. The 45-degree angle also positions your forearm optimally across the carotid rather than against the trachea, producing a cleaner blood choke with less discomfort but faster unconsciousness.",
+        "answer": "Sitting at a 45-degree angle away from the trapped arm side creates opposing force vectors that maximize carotid compression. Your grip pulls the opponent's head toward your hip in one direction while the leg pushes their neck in the opposite direction. Sitting straight back allows the opponent to follow your movement and relieves the pressure on their neck. The 45-degree angle also positions your forearm optimally across the carotid rather than against the trachea, producing a cleaner blood choke with less discomfort but faster unconsciousness.",
         "safety_critical": false,
-        "answer_line": "45° angle stretches the neck",
+        "answer_line": "45° angle closes both sides",
         "distractors": {
           "plausible": [
             "Sit straight back for power",
@@ -419,9 +419,9 @@
       },
       {
         "question": "They chin-tuck against your locked Peruvian Necktie; which adjustments add pressure in place?",
-        "answer": "With the choke locked and the opponent chin-tucking, three micro-adjustments can increase pressure without repositioning. First, walk your hips one to two inches further from the opponent to increase the stretch across their neck. Second, extend the leg over their head more aggressively, increasing the downward force that drives their head into your forearm. Third, rotate your forearm slightly so the radius bone edge contacts the carotid rather than the flat of the forearm — this concentrates the compression force into a smaller surface area. Competition finishing often comes down to these small adjustments rather than gross positional changes.",
+        "answer": "With the choke locked and the opponent chin-tucking, two small adjustments can close the choke without repositioning. First, walk your hips one to two inches further out, slowly, to take up the slack. Second, rotate your forearm slightly so the edge of the radius bone lies on the side of the neck rather than the flat of the forearm. Do not press the head down harder with the leg: that bends the neck and closes nothing. If the choke still does not close, let go and set the grip again under the chin.",
         "safety_critical": false,
-        "answer_line": "Walk hips out, extend the leg",
+        "answer_line": "Walk hips out, turn the forearm",
         "distractors": {
           "plausible": [
             "Grip harder with both hands",
@@ -556,7 +556,7 @@
       },
       {
         "question": "What is the safest way to tap to the Peruvian Necktie and when should you tap?",
-        "answer": "Tap immediately once the leg is over your head, the grip is locked, and the sit-through begins. Do not wait to see if you can survive — this choke produces unconsciousness within seconds of a clean lock and you may not have time to tap once it fully sets. Use a clear hand tap on the attacker's body or the mat, combined with a verbal tap if possible. Because your far arm may be trapped, ensure your near hand is free to tap. If both hands are trapped, tap with your feet on the mat and verbalize loudly. Never attempt to tough out a locked Peruvian Necktie in training.",
+        "answer": "Tap immediately once the leg is over your head, the grip is locked, and the sit-through begins. Do not wait to see if you can survive — this choke produces unconsciousness within seconds of a clean lock and you may not have time to tap once it fully sets. Use a clear hand tap on the attacker's body or the mat, combined with a verbal tap if possible. Because your far arm may be trapped, ensure your near hand is free to tap. If both hands are trapped, tap with your feet on the mat and verbalize loudly. Never attempt to tough out a locked Peruvian Necktie.",
         "safety_critical": true,
         "answer_line": "Tap the instant the lock sets",
         "distractors": {

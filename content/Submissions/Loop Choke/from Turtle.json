@@ -193,19 +193,19 @@
       {
         "step_number": 4,
         "action": "Position body angle for the rolling finish",
-        "description": "Shift your body to the side of your deep collar grip while maintaining head control and collar tension. Your head should drop toward the mat on the same side as your choking hand, and your hips should begin to align for the forward roll. If attacking from the front, angle your body at roughly 45 degrees to the opponent's centerline. Your weight should be slightly forward, loaded onto the arm holding the collar grip. This positioning sets up the rotational mechanics that will tighten the choke during the roll.",
+        "description": "Shift your body to the side of your deep collar grip while maintaining head control and collar tension. Your head should drop toward the mat on the same side as your choking hand, and your hips should begin to align for the forward roll. If attacking from the front, angle your body at roughly 45 degrees to the opponent's centerline. Your weight should be slightly forward, loaded onto the arm holding the collar grip. This positioning sets up the roll; the choke is closed after it, not during it.",
         "timing": "1-2 seconds"
       },
       {
         "step_number": 5,
         "action": "Execute the rolling motion to cinch the loop",
-        "description": "Commit fully to the forward roll by driving your head to the mat and rotating over your shoulder on the choking-hand side. As you roll, maintain absolute grip tension on the collar - any slack allows the opponent to escape. Your head-controlling hand pulls the opponent's head into the loop as you rotate, ensuring the collar wraps tightly around both sides of the neck. The roll should be smooth and controlled, not explosive. Your body rotation converts into collar tension through the mechanical advantage of the loop configuration. The opponent will either follow your roll or resist it, and both responses tighten the choke.",
+        "description": "Commit fully to the forward roll by driving your head to the mat and rotating over your shoulder on the choking-hand side. As you roll, keep the grip closed and deep, but do not pull on the collar. Your head-controlling hand guides the opponent's head along as you rotate, so that the collar lies on both sides of the neck. The roll should be smooth and controlled, not explosive. The opponent will either follow your roll or resist it, and both tighten the collar by themselves: open your hand if they tap on the way.",
         "timing": "2-3 seconds"
       },
       {
         "step_number": 6,
         "action": "Complete the roll and establish finishing position",
-        "description": "As you complete the rolling motion, you should end up on your back or side with the opponent's head trapped in the collar loop. Pull your choking elbow tight to your ribs while your head-control hand maintains pressure on the back of their skull, driving their face into the tightening loop. Your legs can wrap around their body or post on the mat for additional control. The finished position should have your chest facing the ceiling with the opponent's neck locked in the collar loop between your body and your deep grip.",
+        "description": "As you complete the rolling motion, you should end up on your back or side with the opponent's head trapped in the collar loop. Pause until you both lie still. Then bring your choking elbow to your ribs, with your head-control hand resting on the back of their head. Your legs can wrap around their body or post on the mat for additional control. The finished position should have your chest facing the ceiling with the opponent's neck locked in the collar loop between your body and your deep grip.",
         "timing": "1-2 seconds"
       },
       {
@@ -231,7 +231,7 @@
       {
         "counter": "Stands up explosively before the rolling motion begins, using their four-point base to drive upward and break the setup",
         "effectiveness": "Medium",
-        "your_response": "Maintain the collar grip and snap them back down using the collar as a handle while sprawling your weight onto their upper back. If they achieve a partial standup, the collar grip becomes a snap-down tool that can return them to turtle. Alternatively, use the standing position to convert to a standing loop choke or guillotine variation.",
+        "your_response": "Keep the collar grip loose and bring them back down with your weight on their upper back, never by pulling on the collar around their neck. Alternatively, use the standing position to convert to a standing loop choke or guillotine variation.",
         "targets_outcome": "Turtle/Top"
       },
       {
@@ -281,7 +281,7 @@
       {
         "error": "Continuing to apply pressure after the partner taps or shows distress signals during the rolling sequence",
         "consequence": "Risk of causing unconsciousness or neck injury, particularly dangerous because the rolling mechanics make it harder to feel taps compared to static positions",
-        "correction": "Develop heightened awareness for tap signals during the rolling motion. Verbal taps are especially important to listen for since hand taps may be harder to feel. Release all grips immediately upon any tap signal. In training, pause briefly after completing the roll to check for a tap before applying finishing pressure."
+        "correction": "Develop heightened awareness for tap signals during the rolling motion. Verbal taps are especially important to listen for since hand taps may be harder to feel. Release all grips immediately upon any tap signal. Pause briefly after completing the roll to check for a tap before applying finishing pressure."
       }
     ],
     "training_progressions": [
@@ -292,13 +292,13 @@
       },
       {
         "phase": "Phase 2: Rolling Mechanics with Collar Tension",
-        "focus": "Forward rolling motion while maintaining constant collar grip tension",
-        "description": "With the deep grip already established on a compliant partner in turtle, practice the rolling motion in isolation. Focus on dropping your head to the mat, driving through the rotation, and maintaining zero slack in the collar throughout the roll. Partner provides light resistance to simulate the feeling of collar tension during rotation. Complete 15 repetitions per side, focusing on smooth, controlled rolls that end in proper finishing position."
+        "focus": "Forward rolling motion with the grip closed and the collar loose",
+        "description": "With the deep grip already established on a compliant partner in turtle, practice the rolling motion in isolation. Focus on dropping your head to the mat, rotating slowly, and keeping the grip closed without pulling on the collar. Partner goes with the roll and taps as soon as the collar closes. Complete 15 repetitions per side, focusing on smooth, controlled rolls that end in proper finishing position."
       },
       {
         "phase": "Phase 3: Complete Sequence Integration",
         "focus": "Combining grip entry, head control, rolling motion, and finishing pressure into one fluid sequence",
-        "description": "Against a partner providing 50% resistance from turtle, execute the full loop choke sequence from turtle top control through to the finishing position. Partner provides realistic defensive reactions including chin tucks, grip fighting, and light sit-out attempts. Focus on adapting the grip entry to defensive reactions and maintaining the full sequence without losing collar tension. Track successful completions and identify which defensive reactions cause the most difficulty."
+        "description": "Against a partner providing 50% resistance from turtle, execute the full loop choke sequence from turtle top control through to the finishing position. Partner provides realistic defensive reactions including chin tucks, grip fighting, and light sit-out attempts. Focus on adapting the grip entry to defensive reactions and keeping the grip through the full sequence, with the collar loose during the roll. Track successful completions and identify which defensive reactions cause the most difficulty."
       },
       {
         "phase": "Phase 4: Chain Attacks from Turtle Top",
@@ -344,7 +344,7 @@
       },
       {
         "question": "They start a sit-out as you commit to the roll: what saves both the choke and your position?",
-        "answer": "If you feel the sit-out beginning as you initiate the roll, immediately abort the rolling motion and redirect your weight back onto the opponent's upper back using your chest pressure. Maintain the deep collar grip at all costs, as it becomes a powerful control tool even if the choke attempt fails. Use the collar grip to snap their head back down toward the mat while sprawling your hips to drive weight through their shoulders. If they partially complete the sit-out, follow their hips with your body and use the collar grip to drag them back into turtle or transition to a front headlock position where the collar grip still threatens a modified loop choke finish.",
+        "answer": "If you feel the sit-out beginning as you initiate the roll, immediately abort the rolling motion and redirect your weight back onto the opponent's upper back using your chest pressure. Maintain the deep collar grip at all costs, as it becomes a powerful control tool even if the choke attempt fails. Sprawl your hips and put your weight on their shoulders to bring them down, not a pull on the collar around their neck. If they partially complete the sit-out, follow their hips with your body and bring them back into turtle with your weight, or transition to a front headlock position where the collar grip still threatens a modified loop choke finish.",
         "safety_critical": false,
         "answer_line": "Abort the roll, sprawl, keep grip",
         "distractors": {
@@ -389,7 +389,7 @@
       },
       {
         "question": "Your collar grip starts slipping mid-roll on the loop choke: what grip adjustment saves it?",
-        "answer": "If the grip begins to slip mid-roll, immediately clamp your elbow tight to your ribs to prevent further slippage and drive your fist deeper into the collar by rotating your wrist inward. Do not try to re-grip mid-roll, as releasing and re-gripping will lose all collar tension. Instead, compensate by pulling the collar grip harder toward your hip while using your head-control hand to drive the opponent's neck more aggressively into the remaining collar tension. If the grip has slipped to the point where only your fingertips remain in the collar, abandon the choke attempt cleanly and use the remaining body contact to transition to back control or side control rather than forcing a failed choke from a compromised position.",
+        "answer": "If the grip begins to slip mid-roll, immediately clamp your elbow tight to your ribs to prevent further slippage and drive your fist deeper into the collar by rotating your wrist inward. Do not try to re-grip mid-roll, as releasing and re-gripping will lose all collar tension. Do not make up for it by pulling harder or by pushing their head into the collar: finish the roll, and set the grip again when you both lie still. If the grip has slipped to the point where only your fingertips remain in the collar, abandon the choke attempt cleanly and use the remaining body contact to transition to back control or side control rather than forcing a failed choke from a compromised position.",
         "safety_critical": false,
         "answer_line": "Clamp elbow, drive grip deeper",
         "distractors": {
@@ -419,7 +419,7 @@
       },
       {
         "question": "How do you adjust the loop choke when the turtled opponent has elbows tight and chin buried?",
-        "answer": "Against a tight defensive turtle, the direct loop choke entry will be blocked by the chin tuck and elbow barrier. Instead of forcing the collar grip, use chain attacks to break down their defensive structure first. Threaten a clock choke setup from the side to force them to defend laterally, then use the opening to thread the cross-collar grip. Alternatively, snap their head down forcefully to create momentary collar slack, or attack with an anaconda setup that forces them to extend their arms, creating collar access. The loop choke works best as the second or third attack in a sequence, not as the opening move against a well-defended turtle. Patience and systematic defense degradation produce higher completion rates than repeated forced collar grip attempts.",
+        "answer": "Against a tight defensive turtle, the direct loop choke entry will be blocked by the chin tuck and elbow barrier. Instead of forcing the collar grip, use chain attacks to break down their defensive structure first. Threaten a clock choke setup from the side to force them to defend laterally, then use the opening to thread the cross-collar grip. Alternatively, snap their head down to create momentary collar slack, or attack with an anaconda setup that forces them to extend their arms, creating collar access. The loop choke works best as the second or third attack in a sequence, not as the opening move against a well-defended turtle. Patience and systematic defense degradation produce higher completion rates than repeated forced collar grip attempts.",
         "safety_critical": false,
         "answer_line": "Chain attacks to open the collar",
         "distractors": {
@@ -623,7 +623,7 @@
       },
       {
         "question": "When should you tap to the loop choke from turtle rather than continue attempting to escape?",
-        "answer": "You should tap immediately when you feel bilateral compression on both carotid arteries after the attacker has completed the rolling motion with a deep grip and the collar loop is fully cinched around your neck. Once the roll completes with proper mechanics, unconsciousness can occur within 8-12 seconds of full compression, and no effective escape exists from this configuration. The rolling motion creates sudden, powerful collar tension that can compress the carotids rapidly. In training, always err on the side of tapping early rather than trying to ride out a locked choke, as the rolling mechanics can cause faster onset of unconsciousness than static chokes due to the sudden rotational tightening.",
+        "answer": "You should tap immediately when you feel bilateral compression on both carotid arteries after the attacker has completed the rolling motion with a deep grip and the collar loop is fully cinched around your neck. Once the roll completes with proper mechanics, unconsciousness can occur within 8-12 seconds of full compression, and no effective escape exists from this configuration. The rolling motion creates sudden, powerful collar tension that can compress the carotids rapidly. Always err on the side of tapping early rather than trying to ride out a locked choke, as the rolling mechanics can cause faster onset of unconsciousness than static chokes due to the sudden rotational tightening.",
         "safety_critical": true,
         "answer_line": "Tap once the roll locks it in",
         "distractors": {
@@ -696,7 +696,7 @@
       {
         "phase": "Phase 3: Grips Integration Under Pressure",
         "focus": "Combining collar defense, grip fighting, and escape timing against the complete loop choke sequence",
-        "description": "Partner performs the complete loop choke setup and rolling motion at controlled speed while you practice the full defensive sequence: initial collar defense, grip fighting if the grip is established, and escape timing if the roll begins. Partner applies moderate finishing pressure to create urgency without risk. Develop the ability to chain defensive responses and recognize when to abandon grip fighting in favor of positional escapes."
+        "description": "Partner performs the complete loop choke setup and rolling motion at controlled speed while you practice the full defensive sequence: initial collar defense, grip fighting if the grip is established, and escape timing if the roll begins. Partner stops when the roll is done and does not close the choke; tap as soon as the collar closes. Develop the ability to chain defensive responses and recognize when to abandon grip fighting in favor of positional escapes."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring from Turtle",
@@ -718,7 +718,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Front-Facing Rolling Loop Choke",
-      "description": "The classic version where the attacker positions directly in front of the turtled opponent, threads the cross-collar grip under the chin, controls the head, and rolls directly forward over the opponent's head and shoulders. This creates maximum rotational collar tension and is the highest-percentage finish but requires full commitment to the roll.",
+      "description": "The classic version where the attacker positions directly in front of the turtled opponent, threads the cross-collar grip under the chin, controls the head, and rolls directly forward over the opponent's head and shoulders. The roll takes up the collar by itself, so roll slowly and close the choke only when you both lie still.",
       "when_to_use": "Use when you have clear collar access from the front of the turtle and the opponent's defensive shell is compromised. Best when transitioning from a snap-down or front headlock position where you already have head and collar proximity."
     },
     {
@@ -728,7 +728,7 @@
     },
     {
       "variation_name": "Snap-Down to Loop Choke",
-      "description": "From turtle top, the attacker snaps the opponent's head down forcefully to break their base structure, then immediately threads the cross-collar grip into the momentarily loosened collar. The snap-down creates both collar slack for grip insertion and forward weight disruption that enables the rolling finish. This is a chain technique that combines positional disruption with submission attack.",
+      "description": "From turtle top, the attacker snaps the opponent's head down to break their base structure, then immediately threads the cross-collar grip into the momentarily loosened collar. The snap-down creates both collar slack for grip insertion and forward weight disruption that enables the rolling finish. This is a chain technique that combines positional disruption with submission attack.",
       "when_to_use": "Use against opponents with tight defensive turtle posture who protect their collar effectively. The snap-down breaks their structure first, creating the collar access needed for the loop choke entry that a direct grip attempt cannot achieve."
     },
     {

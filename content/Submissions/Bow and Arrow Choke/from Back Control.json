@@ -290,7 +290,7 @@
       },
       {
         "phase": "Phase 5: Live Application",
-        "focus": "Competition-speed execution in sparring",
+        "focus": "Execution in sparring, with a slow squeeze",
         "description": "Specific sparring starting from back control. Attacker must use bow and arrow as primary attack with RNC and armbar as secondary options. Focus on reading defensive reactions, timing the collar entry, and committing decisively to the finish. Track success rate over 10 rounds."
       }
     ],
@@ -393,7 +393,7 @@
       },
       {
         "question": "Bow and Arrow: how do you apply the finish so they can tap safely?",
-        "answer": "Apply the finishing squeeze over a minimum of 3-5 seconds by gradually increasing the pull on the collar and the extension against the leg. Start at moderate tension and increase incrementally while monitoring for tap signals including verbal tap, hand tap on your body or the mat, foot tapping, or any audible distress. Never jerk or spike the choke to full pressure instantly, as this does not allow the opponent adequate time to recognize the danger and signal submission. In training, err on the side of slower application.",
+        "answer": "Apply the finishing squeeze over a minimum of 3-5 seconds by gradually increasing the pull on the collar and the extension against the leg. Start at moderate tension and increase incrementally while monitoring for tap signals including verbal tap, hand tap on your body or the mat, foot tapping, or any audible distress. Never jerk or spike the choke to full pressure instantly, as this does not allow the opponent adequate time to recognize the danger and signal submission. If in doubt, go slower.",
         "safety_critical": true,
         "answer_line": "Squeeze gradually over 3-5 sec",
         "distractors": {
@@ -572,7 +572,7 @@
       },
       {
         "question": "Bow and Arrow Choke: when should you tap?",
-        "answer": "Tap immediately when the choke is locked from the perpendicular position and you feel it tighten on both sides of your neck. Do not wait to see if you can escape, and do not wait for dimming vision or lightheadedness. Use clear signals: tap your hand on the attacker's body or the mat repeatedly, tap your foot on the mat, or verbally say tap. In training, err on the side of tapping early to prevent loss of consciousness.",
+        "answer": "Tap immediately when the choke is locked from the perpendicular position and you feel it tighten on both sides of your neck. Do not wait to see if you can escape, and do not wait for dimming vision or lightheadedness. Use clear signals: tap your hand on the attacker's body or the mat repeatedly, tap your foot on the mat, or verbally say tap. Err on the side of tapping early to prevent loss of consciousness.",
         "safety_critical": true,
         "answer_line": "Tap once it tightens on both sides",
         "distractors": {
@@ -638,7 +638,7 @@
       {
         "phase": "Phase 4: Full Defense Sparring",
         "focus": "Live defense against committed bow and arrow attempts",
-        "description": "Specific sparring starting from back control where the attacker's primary goal is the bow and arrow choke. Defender works the full defensive sequence: grip prevention, grip stripping, turn-in escape, and survival if caught deep. Track successful escapes over 10 rounds."
+        "description": "Specific sparring starting from back control where the attacker's primary goal is the bow and arrow choke. Defender works the full defensive sequence: grip prevention, grip stripping, turn-in escape, and the tap if caught deep. Track successful escapes over 10 rounds."
       }
     ],
     "clips": [

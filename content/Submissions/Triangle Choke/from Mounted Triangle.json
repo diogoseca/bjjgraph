@@ -21,7 +21,7 @@
     "gi": 65,
     "nogi": 65
   },
-  "overview": "The triangle choke from mounted triangle combines the positional dominance of mount with devastating blood choke mechanics, creating one of the highest-percentage submission finishes in Brazilian Jiu-Jitsu. Unlike standard triangles from guard where the attacker works against gravity, the mounted variation uses gravity as an ally, allowing the top player to settle weight into the choke while maintaining superior positioning throughout the finishing sequence.\n\nThe biomechanics center on compressing both carotid arteries using the legs and the defender's own trapped shoulder. From mounted triangle, the attacker has exceptional angle control and can use downward pressure to amplify the choke. The position rewards patient practitioners who establish proper structure before committing to the squeeze rather than rushing the finish.\n\nStrategically, this submission represents the culmination of a mount attack sequence. Reaching mounted triangle typically requires winning several positional battles through mount progression. The high success rate reflects both the mechanical advantage of top-position triangle mechanics and the accumulated fatigue the defender experiences from defending the entire sequence.",
+  "overview": "The triangle choke from mounted triangle combines the positional dominance of mount with devastating blood choke mechanics, creating one of the highest-percentage submission finishes in Brazilian Jiu-Jitsu. Unlike standard triangles from guard where the attacker works against gravity, the mounted variation uses gravity as an ally, allowing the top player to stay heavy on the chest while maintaining superior positioning throughout the finishing sequence.\n\nThe biomechanics center on compressing both carotid arteries using the legs and the defender's own trapped shoulder. From mounted triangle, the attacker has exceptional angle control and can use downward pressure to amplify the choke. The position rewards patient practitioners who establish proper structure before committing to the squeeze rather than rushing the finish.\n\nStrategically, this submission represents the culmination of a mount attack sequence. Reaching mounted triangle typically requires winning several positional battles through mount progression. The high success rate reflects both the mechanical advantage of top-position triangle mechanics and the accumulated fatigue the defender experiences from defending the entire sequence.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -149,7 +149,7 @@
     "description": "The Triangle Choke from Mounted Triangle starts with a leg over their shoulder. Check that your ankle sits behind your knee, then pull their head in.",
     "overview": "Finishing the triangle choke from mounted triangle demands precise angle control, patient pressure application, and the ability to read defensive reactions. The top position provides gravity assistance and superior leverage compared to guard-based triangles, but the attacker must balance submission pressure with mount retention. Success requires methodical tightening of the triangle structure, proper head control to prevent posture recovery, and readiness to transition to armbar or back take when the defender commits to specific escape patterns.",
     "key_principles": [
-      "Use gravity as your primary finishing tool by settling weight through the triangle structure rather than relying solely on leg squeeze",
+      "Use gravity to hold the position, with your weight on their chest and your base leg; the choke itself comes from slowly closing the legs",
       "Establish proper perpendicular angle before attempting the finish — the choke requires your legs to cross the neck at approximately 90 degrees to the spine",
       "Control the defender's head with your free hand, pulling it toward the trapped shoulder to close remaining space in the triangle",
       "Maintain base awareness throughout — your bottom leg positioning determines whether you retain mount if the finish fails",
@@ -191,13 +191,13 @@
       {
         "step_number": 5,
         "action": "Settle Weight and Apply Progressive Squeeze",
-        "description": "Lower your hips toward the mat while maintaining the triangle lock, using your body weight to drive downward pressure through the choking configuration. Begin squeezing your knees together progressively. The combination of gravity, adductor squeeze, and proper angle should create bilateral carotid compression. Increase pressure gradually over three to five seconds.",
+        "description": "Lower your hips toward the mat while maintaining the triangle lock, with your weight on their chest and your base leg, not on their neck. Begin squeezing your knees together progressively. The slow squeeze and the proper angle should create bilateral carotid compression. Increase pressure gradually over three to five seconds.",
         "timing": "3-5 seconds"
       },
       {
         "step_number": 6,
-        "action": "Tighten and Grab Shin for Maximum Pressure",
-        "description": "Reach down with your free hand and grab your own shin on the choking leg, pulling it toward you to close any remaining slack in the triangle. Simultaneously curl your heels toward your glutes and squeeze your thighs together. This final tightening creates maximum compression. Monitor your partner's tap signals throughout — release immediately upon any indication of submission.",
+        "action": "Take Out the Slack and Grab Shin",
+        "description": "Reach down with your free hand and grab your own shin on the choking leg, pulling it toward you to close any remaining slack in the triangle. Simultaneously curl your heels toward your glutes and squeeze your thighs together. If this closes both sides of the neck, hold there and add nothing. Monitor your partner's tap signals throughout — release immediately upon any indication of submission.",
         "timing": "2-4 seconds"
       },
       {
@@ -217,7 +217,7 @@
       {
         "counter": "Explosive bridge and roll to sweep the top player",
         "effectiveness": "Medium",
-        "your_response": "Post your base leg wide on the side they bridge toward to absorb momentum. If the bridge is powerful enough to threaten your balance, release the triangle and recover to high mount or S mount to restart the sequence.",
+        "your_response": "Post your base leg wide on the side they bridge toward to absorb momentum, and do not squeeze while they bridge. If the bridge is powerful enough to threaten your balance, release the triangle and recover to high mount or S mount to restart the sequence.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -252,7 +252,7 @@
       {
         "error": "Committing all body weight forward into the choke and abandoning base",
         "consequence": "Defender bridges and rolls to sweep, converting the position into closed guard or even top position",
-        "correction": "Keep your base leg posted wide and low on the opponent's hip or the mat. Distribute approximately 60% of weight into the choke and retain 40% in your base for stability."
+        "correction": "Keep your base leg posted wide and low on the opponent's hip or the mat. Keep your weight on their chest and in your base, not on their neck."
       },
       {
         "error": "Ignoring the armbar transition when the defender tucks their chin effectively",
@@ -262,7 +262,7 @@
       {
         "error": "Squeezing with maximum force from the start rather than progressive tightening",
         "consequence": "Rapid energy depletion in the legs, giving the defender time to outlast the squeeze and escape once the attacker fatigues",
-        "correction": "Apply pressure in stages: establish angle first, then settle weight, then begin moderate adductor squeeze, then add shin pull for final compression. Progressive pressure is sustainable and more effective."
+        "correction": "Apply pressure in stages: establish angle first, then settle weight, then begin moderate adductor squeeze, then take out the last slack with the shin pull. Once both sides of the neck are closed, hold. Progressive pressure is sustainable and more effective."
       }
     ],
     "training_progressions": [
@@ -274,17 +274,17 @@
       {
         "phase": "Phase 2: Finishing Sequence",
         "focus": "Progressive pressure application",
-        "description": "From established mounted triangle, practice the full finishing sequence against a cooperative partner: angle, head control, weight settling, shin grab, progressive squeeze. Partner taps at moderate pressure. Focus on smooth sequencing and controlled application speed."
+        "description": "From established mounted triangle, practice the full finishing sequence against a cooperative partner: angle, head control, weight settling, shin grab, progressive squeeze. Partner taps at moderate pressure. Focus on smooth sequencing and slow closing; partner taps as soon as both sides of the neck are pressed."
       },
       {
         "phase": "Phase 3: Defensive Reaction Drilling",
         "focus": "Reading and countering defenses",
-        "description": "Partner performs specific defensive reactions (posture recovery, bridge attempt, arm extraction, turning escape) one at a time. Practice identifying each reaction and executing the appropriate counter: re-break posture, base out, catch armbar, or take back. Build pattern recognition."
+        "description": "Partner performs specific defensive reactions (posture recovery, bridge attempt, arm extraction, turning escape) one at a time. Keep the legs closed but not squeezed while they move. Practice identifying each reaction and executing the appropriate counter: re-break posture, base out, catch armbar, or take back. Build pattern recognition."
       },
       {
         "phase": "Phase 4: Progressive Resistance",
         "focus": "Live finishing under resistance",
-        "description": "Partner defends with increasing intensity from 50% to 100%. Start from established mounted triangle and work to finish or transition within 60 seconds. Develops timing, pressure management, and decision-making under resistance. Track finishing rate across sessions."
+        "description": "Partner defends with increasing intensity from 50% to 100%. Start from established mounted triangle and work up to the closed lock or transition within 60 seconds; the squeeze itself is never hurried. Develops timing, pressure management, and decision-making under resistance. Track finishing rate across sessions."
       },
       {
         "phase": "Phase 5: Full Sequence Integration",
@@ -355,7 +355,7 @@
       },
       {
         "question": "At what point during the mounted triangle sequence is the defender past the point of no escape?",
-        "answer": "The point of no escape occurs when the attacker has achieved proper perpendicular angle, locked the figure-four behind the knee, broken the defender's posture flat, and begun settling weight into the squeeze with the shin grab engaged. At this stage, the defender's framing options are eliminated, their bridge leverage is neutralized by the attacker's weight distribution, and the trapped arm cannot be extracted without extending it into an armbar. Before this point, determined defense through bridging, framing, or arm extraction can still create escape opportunities.",
+        "answer": "The point of no escape occurs when the attacker has achieved proper perpendicular angle, locked the figure-four behind the knee, broken the defender's posture flat, and begun the slow squeeze with the shin grab engaged. At this stage, the defender's framing options are eliminated, their bridge leverage is neutralized by the attacker's weight distribution, and the trapped arm cannot be extracted without extending it into an armbar. Before this point, determined defense through bridging, framing, or arm extraction can still create escape opportunities.",
         "safety_critical": false,
         "answer_line": "Angle set, lock closed, posture flat",
         "distractors": {
@@ -364,7 +364,7 @@
             "When they start to bridge hard"
           ],
           "trap": [
-            "Relax the lock once they stop moving"
+            "Squeeze harder once they stop moving"
           ]
         }
       },
@@ -400,7 +400,7 @@
       },
       {
         "question": "In a long mounted triangle finish where they survive but don't escape, how do you manage energy?",
-        "answer": "Use structural pressure rather than muscular effort. Let gravity and your body weight create compression through the triangle rather than relying on sustained adductor squeeze, which fatigues rapidly. Close it slowly and hold for three to five seconds; if no tap comes, ease off, mend the angle or the grips, then close it slowly again. If the defender still fights after a few of these, the choke is not set: transition to armbar or back take rather than continuing to deplete your legs. If they go limp or quiet, let go at once. A fresh transition attack is higher percentage than grinding through a stalled choke.",
+        "answer": "Use structural pressure rather than muscular effort. Let the angle and the lock do the work rather than sustained adductor squeeze, which fatigues rapidly, and keep your weight off their neck. Close it slowly and hold for three to five seconds; if no tap comes, ease off, mend the angle or the grips, then close it slowly again. If the defender still fights after a few of these, the choke is not set: transition to armbar or back take rather than continuing to deplete your legs. If they go limp or quiet, let go at once. A fresh transition attack is higher percentage than grinding through a stalled choke.",
         "safety_critical": false,
         "answer_line": "Hold, ease off to fix, then switch",
         "distractors": {
@@ -498,7 +498,7 @@
         "when_to_use": "As soon as you feel the triangle configuration forming, before the attacker establishes the full lock and angle",
         "targets_outcome": "Mounted Triangle/Top",
         "if_successful": "Prevents the attacker from establishing the finishing angle, buying time and potentially opening space for further escape",
-        "risk": "If the frame is weak or poorly placed, the attacker can re-settle and tighten. Energy expenditure is moderate."
+        "risk": "If the frame is weak or poorly placed, the attacker can re-settle and tighten; if both sides of your neck are pressed, tap. Energy expenditure is moderate."
       },
       {
         "action": "Explosive bridge toward the triangle lock side to sweep the attacker",
@@ -546,7 +546,7 @@
       {
         "error": "Attempting to posture up or bench press the attacker off from bottom position",
         "consequence": "Plays directly into the attacker's gravity advantage, wastes energy on an ineffective vertical escape, and may tighten the triangle by driving your shoulder deeper into your own neck",
-        "correction": "Focus on lateral movement through hip escapes and shrimping. You cannot out-muscle gravity from this position — space creation comes from hip movement, not vertical lifting."
+        "correction": "Focus on lateral movement through hip escapes and shrimping. You cannot out-muscle gravity from this position — space creation comes from hip movement, not vertical lifting. Once both sides of your neck are pressed, tap."
       },
       {
         "error": "Forgetting chin tuck and allowing head to drift into the optimal choking angle",
@@ -578,7 +578,7 @@
       },
       {
         "question": "Mounted triangle choke: what is the safest way to tap?",
-        "answer": "Tap clearly and repeatedly using whatever limb has the most freedom of movement. Your free arm should tap the attacker's body, leg, or the mat with firm, unmistakable multiple taps. If both hands are trapped, tap with your feet on the mat or verbally say 'tap' loudly and clearly. Do not wait until you feel lightheaded to tap — blood chokes can cause unconsciousness within seconds of full bilateral compression. Tap as soon as you recognize you cannot escape and the choke is tightening. There is no advantage to waiting in training; early tapping protects your brain and builds trust with training partners.",
+        "answer": "Tap clearly and repeatedly using whatever limb has the most freedom of movement. Your free arm should tap the attacker's body, leg, or the mat with firm, unmistakable multiple taps. If both hands are trapped, tap with your feet on the mat or verbally say 'tap' loudly and clearly. Do not wait until you feel lightheaded to tap — blood chokes can cause unconsciousness within seconds of full bilateral compression. Tap as soon as you recognize you cannot escape and the choke is tightening. There is no advantage to waiting; early tapping protects your brain and builds trust with training partners.",
         "safety_critical": true,
         "answer_line": "Tap early with any free limb",
         "distractors": {
@@ -650,7 +650,7 @@
       {
         "phase": "Phase 2: Escape Technique Drilling",
         "focus": "Individual escape mechanics",
-        "description": "Drill each escape technique separately against light resistance: bridge and roll at 45 degrees, frame-and-shrimp lateral escape, and arm extraction with elbow-tight technique. Partner provides enough resistance to require correct mechanics but allows successful escapes. 8 repetitions per escape per side."
+        "description": "Drill each escape technique separately, with the legs around your neck closed only loosely and never squeezed while you bridge: bridge and roll at 45 degrees, frame-and-shrimp lateral escape, and arm extraction with elbow-tight technique. Partner provides enough resistance to require correct mechanics but allows successful escapes. 8 repetitions per escape per side."
       },
       {
         "phase": "Phase 3: Reaction-Based Defense",

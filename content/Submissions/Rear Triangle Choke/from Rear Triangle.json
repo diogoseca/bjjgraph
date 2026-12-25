@@ -57,7 +57,7 @@
     ],
     "training_restrictions": [
       "Never apply full squeeze pressure on training partners below blue belt or with less than one year of consistent training",
-      "Always use controlled, progressive application during drilling—save competitive-speed finishing for supervised sparring only",
+      "Always close the choke slowly, in a drill, in sparring and in competition",
       "Do not hold the choke after the tap to demonstrate control; release is immediate and unconditional",
       "Practitioners with neck injuries, cardiovascular conditions, or blood pressure disorders should consult a physician before training this technique"
     ]
@@ -167,7 +167,7 @@
       {
         "step_number": 5,
         "action": "Break posture forward",
-        "description": "Use your leg pressure to curl the opponent's head forward toward their own chest. Pull with your hamstrings to drive their chin down, which straightens the neck and exposes the carotid arteries to maximum compression. This posture break also removes their ability to create defensive space by extending.",
+        "description": "Use your leg pressure to curl the opponent's head forward toward their own chest. Pull slowly with your hamstrings to bring their chin down, and stop where the neck resists: this is a posture break, not a bend of the neck. This posture break also removes their ability to create defensive space by extending.",
         "timing": "2-3 seconds"
       },
       {
@@ -193,19 +193,19 @@
       {
         "counter": "Opponent turns their body toward the choking leg side to relieve carotid pressure and change the angle",
         "effectiveness": "Medium",
-        "your_response": "Follow their rotation with your hips, maintaining the same relative angle. Use chest pressure to resist the turn. If they turn significantly, capitalize by switching to rear naked choke grip or transitioning to crucifix control on the exposed arms.",
+        "your_response": "Follow their rotation with your hips, keeping the same relative angle, and do not squeeze while they turn: their head is between your legs. Use chest pressure to resist the turn. If they turn significantly, capitalize by switching to rear naked choke grip or transitioning to crucifix control on the exposed arms.",
         "targets_outcome": "Rear Triangle/Top"
       },
       {
         "counter": "Opponent pulls the elbow tight to ribs and attempts to thread the trapped arm out of the triangle structure",
         "effectiveness": "Medium",
-        "your_response": "Squeeze knees together immediately to collapse space around the arm. Use your free hand to control their wrist and push the arm back in. Angle hips more aggressively toward the trapped arm to pin it between your thigh and their neck.",
+        "your_response": "Close your knees around the arm at once, without squeezing the neck. Use your free hand to control their wrist and push the arm back in. Angle hips more aggressively toward the trapped arm to pin it between your thigh and their neck.",
         "targets_outcome": "Rear Triangle/Top"
       },
       {
         "counter": "Opponent bridges explosively and rolls toward the non-choking leg side to escape the back position entirely",
         "effectiveness": "Low",
-        "your_response": "Maintain the triangle lock and ride the bridge by keeping hips heavy and following their movement. The figure-four structure survives positional changes. Re-establish chest contact after the movement settles and resume the finishing sequence.",
+        "your_response": "Keep the triangle closed without squeezing and ride the bridge by following their movement: their head is between your legs. The figure-four structure survives positional changes. Re-establish chest contact after the movement settles and resume the finishing sequence.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -250,7 +250,7 @@
       {
         "phase": "Phase 2: Squeeze Mechanics",
         "focus": "Knee compression and hip extension sequence",
-        "description": "With the lock established, practice the two-phase finishing sequence: knees together first, then hips extend. Partner provides feedback on pressure location and intensity. Drill transitioning smoothly between compression and extension phases."
+        "description": "With the lock established, practice the two-phase finishing sequence: knees together first, then hips extend. Partner provides feedback on pressure location and intensity. Drill transitioning smoothly between compression and extension phases; partner taps as soon as both sides of the neck are pressed."
       },
       {
         "phase": "Phase 3: Counter Integration",
@@ -265,7 +265,7 @@
       {
         "phase": "Phase 5: Competition Simulation",
         "focus": "Full resistance finishing under fatigue",
-        "description": "Positional sparring rounds starting from rear triangle. Attacker must finish within 60 seconds against full resistance. Builds finishing composure, timing, and the ability to execute precise mechanics under competitive pressure and fatigue."
+        "description": "Positional sparring rounds starting from rear triangle. 60-second rounds against full resistance; the attacker works up to the lock and closes the choke slowly, however little time is left. Builds finishing composure, timing, and the ability to execute precise mechanics under competitive pressure and fatigue."
       }
     ],
     "flashcards": [
@@ -473,14 +473,14 @@
         "when_to_use": "Early in the choke setup before the triangle is fully locked and the attacker has established full compression",
         "targets_outcome": "Rear Triangle/Top",
         "if_successful": "The triangle structure collapses, reducing the choke threat and creating space for arm extraction or positional escape back to standard back defense",
-        "risk": "If the attacker has already locked the triangle tightly, peeling the ankle requires significant grip strength and exposes your free hand to wrist control"
+        "risk": "If the attacker has already locked the triangle tightly, peeling the ankle requires significant grip strength and exposes your free hand to wrist control; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Extract the trapped arm by pulling the elbow tight to your ribs and threading the forearm across your centerline and out of the triangle",
         "when_to_use": "When the triangle is locked but the attacker has not yet fully engaged the finishing squeeze—highest priority escape at any stage",
         "targets_outcome": "Rear Triangle/Top",
         "if_successful": "Removing the trapped arm eliminates the choking mechanism entirely, converting the position from submission danger to a back control escape scenario",
-        "risk": "If extraction is attempted without first creating space in the triangle, the movement can tighten the choke as the arm shifts against the carotid"
+        "risk": "If extraction is attempted without first creating space in the triangle, the movement can tighten the choke as the arm shifts against the carotid; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Turn and roll toward the non-choking leg side to disrupt the attacker's angle and create a positional scramble",
@@ -494,7 +494,7 @@
         "when_to_use": "As the knees begin to close, before the choke is sealed. Once both sides of your neck are pressed, tap",
         "targets_outcome": "Rear Triangle/Top",
         "if_successful": "Creates enough space in the triangle to relieve carotid pressure and allow the trapped arm to begin its extraction path",
-        "risk": "Committing the free hand between the knees sacrifices your ability to grip fight or control the attacker's legs simultaneously"
+        "risk": "Committing the free hand between the knees sacrifices your ability to grip fight or control the attacker's legs simultaneously; if both sides of your neck are pressed, tap"
       }
     ],
     "escape_paths": [
@@ -521,7 +521,7 @@
       {
         "error": "Panicking and making explosive, undirected escape attempts that waste energy",
         "consequence": "Rapid energy depletion, accelerated oxygen consumption, and erratic movement that the attacker capitalizes on to tighten the triangle further",
-        "correction": "Stay calm, breathe through the nose in controlled patterns, and execute deliberate sequential escape movements. Composure directly extends your survival window"
+        "correction": "Stay calm, breathe through the nose in controlled patterns, and execute deliberate sequential escape movements. Once both sides of your neck are pressed, tap"
       },
       {
         "error": "Reaching behind the head to fight the attacker's hands instead of addressing the leg structure",
@@ -582,7 +582,7 @@
       },
       {
         "question": "What are your defensive options at each stage of a rear triangle attack from the back?",
-        "answer": "Before the lock: clamp the elbow to prevent arm entrapment and fight the threading leg. During the lock: grip the locking ankle and attempt to peel it from the knee crook while keeping the chin tucked. After the lock but before the squeeze: prioritize arm extraction by pulling the elbow to the ribs and threading the forearm across the centerline. During the squeeze: wedge the free hand between the knees to create space and attempt an emergency roll to disrupt the angle. At every stage keep your chin tucked. If the squeeze is on and you cannot relieve it at once, tap.",
+        "answer": "Before the lock: clamp the elbow to prevent arm entrapment and fight the threading leg. During the lock: grip the locking ankle and attempt to peel it from the knee crook while keeping the chin tucked. After the lock but before the squeeze: prioritize arm extraction by pulling the elbow to the ribs and threading the forearm across the centerline. During the squeeze: one try to wedge the free hand between the knees and create space. Do not roll with your neck between their legs. At every stage keep your chin tucked. If the squeeze is on and you cannot relieve it at once, tap.",
         "safety_critical": false,
         "answer_line": "Clamp elbow, peel ankle, extract",
         "distractors": {
@@ -597,7 +597,7 @@
       },
       {
         "question": "How do you manage breathing and oxygen conservation when caught in a tightening rear triangle choke?",
-        "answer": "Breathe exclusively through the nose using controlled diaphragmatic patterns rather than gasping through the mouth. Avoid holding your breath, which accelerates panic and oxygen depletion. Minimize unnecessary muscular exertion by using technical escape movements rather than explosive strength. Accept that your airway is partially compromised and focus on efficient, deliberate defensive actions. Mental calm directly reduces oxygen demand. If the choke tightens and you cannot relieve it at once, tap immediately; do not wait for lightheadedness or visual changes.",
+        "answer": "Breathe exclusively through the nose using controlled diaphragmatic patterns rather than gasping through the mouth. Avoid holding your breath, which accelerates panic and oxygen depletion. Minimize unnecessary muscular exertion by using technical escape movements rather than explosive strength. Focus on efficient, deliberate defensive actions. Mental calm directly reduces oxygen demand. If the choke tightens and you cannot relieve it at once, tap immediately; do not wait for lightheadedness or visual changes.",
         "safety_critical": true,
         "answer_line": "Nose breathe, stay calm, no panic",
         "distractors": {
@@ -627,9 +627,9 @@
       },
       {
         "question": "Your arm extraction fails and the attacker retightens the rear triangle: what is your next escape?",
-        "answer": "Shift focus to breaking the figure-four structure itself by using your free hand to grip the attacker's locking ankle and peel it away from the knee crook. If the ankle grip is too tight, wedge your free hand between the attacker's knees to create space and relieve compression while buying time for a second extraction attempt. As a last resort, commit fully to a roll toward the non-choking leg side during the attacker's next hip extension, using the momentary space between their chest and your back as the escape window. If the choke is on and the first of these does not relieve it at once, tap immediately: do not work through the list, and do not wait for lightheadedness or visual changes.",
+        "answer": "Shift focus to breaking the figure-four structure itself by using your free hand to grip the attacker's locking ankle and peel it away from the knee crook. If the ankle grip is too tight, wedge your free hand between the attacker's knees to create space and relieve compression while buying time for a second extraction attempt. Do not roll now: your neck is between their legs. If the choke is on and the first of these does not relieve it at once, tap immediately: do not work through the list, and do not wait for lightheadedness or visual changes.",
         "safety_critical": true,
-        "answer_line": "Peel the ankle, wedge, then roll",
+        "answer_line": "Peel the ankle, wedge, else tap",
         "distractors": {
           "plausible": [
             "Yank the same arm free again",
@@ -645,22 +645,22 @@
       {
         "phase": "Phase 1: Recognition and Survival",
         "focus": "Identifying the rear triangle setup and practicing chin protection under pressure",
-        "description": "Partner applies rear triangle at low intensity while defender practices recognizing the position, tucking the chin, and maintaining composure for 30-60 second intervals. Build comfort with the pressure sensation before adding escape techniques."
+        "description": "Partner closes the legs without squeezing while defender practices recognizing the position, tucking the chin, and staying calm for 30-60 second intervals. Then partner closes slowly, and defender taps as soon as both sides of the neck are pressed."
       },
       {
         "phase": "Phase 2: Arm Extraction Mechanics",
         "focus": "Trapped arm extraction technique drilling with progressive resistance",
-        "description": "Start from locked rear triangle and drill the arm extraction pathway: elbow to ribs, forearm across centerline, thread out. Partner provides progressive resistance levels. Aim for 30 successful extractions per side before moving to live resistance."
+        "description": "Start from locked rear triangle, legs closed but not squeezed, and drill the arm extraction pathway: elbow to ribs, forearm across centerline, thread out. Partner provides progressive resistance levels. Aim for 30 successful extractions per side before moving to live resistance."
       },
       {
         "phase": "Phase 3: Integrated Escape Sequences",
         "focus": "Combining arm extraction with positional escape to turtle or guard",
-        "description": "Chain arm extraction into full escape sequences. After extracting the arm, immediately shrimp and recover to turtle or roll to guard. Partner applies 60-70% resistance and transitions between choke and armbar threats to build the complete defensive chain."
+        "description": "Chain arm extraction into full escape sequences. After extracting the arm, immediately shrimp and recover to turtle or roll to guard. Partner gives 60-70% resistance to the escape, without squeezing the neck, and transitions between choke and armbar threats to build the complete defensive chain."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",
         "focus": "Full resistance escape attempts under competitive conditions",
-        "description": "Positional rounds starting from locked rear triangle with full resistance. Defender earns points for arm extraction and escape; attacker earns points for submission or maintained control. Builds the ability to execute escapes under fatigue and adrenaline."
+        "description": "Positional rounds starting from locked rear triangle with full resistance, the choke itself always closed slowly. Defender earns points for arm extraction and escape; attacker earns points for submission or maintained control. Builds the ability to execute escapes under fatigue and adrenaline."
       }
     ],
     "clips": [

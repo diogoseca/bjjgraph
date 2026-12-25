@@ -172,7 +172,7 @@
       "Use hip extension and back arch to generate choking force, not arm strength",
       "Maintain tight connection between your chest and opponent's shoulder throughout",
       "Control opponent's head position to prevent them from turning into you",
-      "Finish with legs extended and hips driving forward for maximum pressure"
+      "Finish with legs extended and hips moving slowly forward, until both sides of the neck are closed"
     ],
     "setup_requirements": [
       "Secure front headlock control with opponent in turtle or bent-over position",
@@ -211,7 +211,7 @@
       {
         "step_number": 5,
         "action": "Extend Hips and Arch Back",
-        "description": "With grips secured and shoulder positioned, begin extending your hips forward while simultaneously arching your back and driving your shoulder into their neck. This creates a powerful scissoring action where your shoulder compresses one side while their own shoulder (held by your overhook) compresses the other side. Your choking arm functions primarily as a restraint rather than the main source of pressure. Extend your legs fully and drive your hips toward the ceiling.",
+        "description": "With grips secured and shoulder positioned, begin extending your hips forward slowly while arching your back and bringing your shoulder against their neck. This creates a powerful scissoring action where your shoulder compresses one side while their own shoulder (held by your overhook) compresses the other side. Your choking arm functions primarily as a restraint rather than the main source of pressure. Raise your hips only until both sides of the neck are closed.",
         "timing": "3-5 seconds gradual pressure increase"
       },
       {
@@ -237,7 +237,7 @@
       {
         "counter": "Rolling toward you to relieve neck pressure",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll by rolling with them, maintaining the same perpendicular angle throughout the rotation. Often their roll actually tightens the choke as it loads more weight into the position. Keep your grips locked and your shoulder pressure consistent during the roll.",
+        "your_response": "Follow their roll by rolling with them, maintaining the same perpendicular angle throughout the rotation. Their roll tightens the choke by itself, with their weight on their own neck: keep your grips closed and the squeeze loose. Close it slowly again when you both lie still.",
         "targets_outcome": "game-over"
       },
       {
@@ -283,7 +283,7 @@
       {
         "error": "Applying explosive, jerking pressure instead of gradual compression",
         "consequence": "Risk of trachea damage, neck injury, or causing partner to panic and sustain injury while attempting escape",
-        "correction": "In training, apply pressure gradually over 5-7 seconds. Use smooth, controlled hip extension. In competition too, tighten steadily and never with a jerk. Your training partner should have time to recognize the choke and tap safely."
+        "correction": "Apply pressure gradually over 5-7 seconds. Use smooth, controlled hip extension. In competition too, tighten steadily and never with a jerk. Your training partner should have time to recognize the choke and tap safely."
       },
       {
         "error": "Raising your head higher than opponent's head during setup",
@@ -725,7 +725,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Rolling Japanese Necktie",
-      "description": "After securing the initial position, instead of finishing with hip extension from the side, you roll over your far shoulder into an inverted position. This rolling motion often dramatically tightens the choke by changing the pressure angle on the carotid arteries. The inversion also uses gravity to load opponent's bodyweight into the choke, making it extremely effective against larger opponents with good base.",
+      "description": "After securing the initial position, instead of finishing with hip extension from the side, you roll over your far shoulder into an inverted position. Loosen the squeeze before you roll: the roll puts their weight on their own neck. Close the choke slowly only when you both lie still. It helps against larger opponents with a good base.",
       "when_to_use": "When opponent has excellent base and won't allow you to extend your hips effectively, or when the standard finish isn't generating sufficient pressure. Also effective when opponent is attempting to stand up from turtle position."
     },
     {

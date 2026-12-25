@@ -155,7 +155,7 @@
     "description": "The Ten Finger Guillotine from Guillotine Control laces all your fingers around the neck. Set the arm deep, keep your elbows in, shrug and arch your back.",
     "overview": "Attacking with the Ten Finger Guillotine from Guillotine Control requires a systematic approach that prioritizes grip depth and alignment before committing to the interlocked finger configuration. Because Guillotine Control is already established, the attacker's primary task shifts from catching the neck to optimizing the choking angle and sealing the finish. The interlaced ten finger grip creates a unified compression ring around the neck that is extremely resistant to hand fighting and peeling defenses. The attacker must coordinate upper body squeeze with lower body control—whether through closed guard, sprawl pressure, or hip positioning—to prevent the opponent from creating the space needed to posture out or extract their head. Timing the grip transition from initial guillotine control to the ten finger configuration is the critical skill that separates successful finishes from lost positions.",
     "key_principles": [
-      "Establish maximum choking arm depth before transitioning to ten finger grip—the forearm blade must cross the centerline of the throat",
+      "Establish maximum choking arm depth before transitioning to ten finger grip—the wrist must come past the windpipe to the far side of the neck",
       "Keep elbows pinned to your ribcage throughout the finish to eliminate any gap between your arm and the opponent's neck",
       "Use lat engagement and shoulder shrug rather than bicep strength to generate primary choking compression",
       "Maintain heavy hip pressure or closed guard connection to prevent opponent from creating posture or extraction space",
@@ -165,7 +165,7 @@
     "setup_requirements": [
       "Guillotine Control already established with choking arm wrapped around opponent's neck and posture broken",
       "Opponent's head positioned below their hips with limited ability to posture up or create space",
-      "Choking arm deep enough that the blade of the forearm crosses the front of the throat, not resting on chin or shoulder",
+      "Choking arm deep enough that the wrist is past the windpipe at the side of the neck, not resting on chin or shoulder",
       "Non-choking hand free and available to transition to ten finger interlocking configuration",
       "Lower body control established through guard, sprawl, or hip pressure to prevent opponent backing out"
     ],
@@ -191,7 +191,7 @@
       {
         "step_number": 4,
         "action": "Interlace all ten fingers",
-        "description": "Weave all ten fingers together in a palm-to-palm prayer-style configuration with maximum finger engagement. The fingers should be tightly interlaced with no gaps between them. Position the locked grip so your choking forearm remains centered on the throat structures, not displaced to either side. This grip is significantly stronger than gable or S-grip alternatives and resists peeling attempts.",
+        "description": "Weave all ten fingers together in a palm-to-palm prayer-style configuration with maximum finger engagement. The fingers should be tightly interlaced with no gaps between them. Position the locked grip so that your forearm closes the two sides of the neck and does not press on the windpipe. This grip is significantly stronger than gable or S-grip alternatives and resists peeling attempts.",
         "timing": "1 second"
       },
       {
@@ -209,7 +209,7 @@
       {
         "step_number": 7,
         "action": "Follow opponent's movement and maintain pressure",
-        "description": "As the opponent begins to react to the choke—attempting to posture, turn, or hand fight—follow their movement with your hips and adjust your angle to maintain optimal compression. If they turn to one side, angle your body to keep the forearm centered. If they attempt to stand, close guard or hook a leg to prevent them from creating upward distance. Do not squeeze harder: hold until the tap, and let go at once when they tap or go limp.",
+        "description": "As the opponent begins to react to the choke—attempting to posture, turn, or hand fight—follow their movement with your hips and adjust your angle to maintain optimal compression. If they turn to one side, angle your body so that the forearm does not slip onto the windpipe. If they attempt to stand, close guard or hook a leg to prevent them from creating upward distance. Do not squeeze harder: hold until the tap, and let go at once when they tap or go limp.",
         "timing": "Until the tap; let go at once if they go limp"
       }
     ],
@@ -235,7 +235,7 @@
       {
         "counter": "Opponent traps their arm inside the guillotine to create a frame and reduce pressure",
         "effectiveness": "Low",
-        "your_response": "The trapped arm actually increases your compression surface. Maintain the ten finger grip and squeeze across both the arm and neck—the arm-in configuration still attacks the carotid effectively. Alternatively, use the arm as a lever by driving their elbow across their own face to increase neck pressure.",
+        "your_response": "The trapped arm actually increases your compression surface. Maintain the ten finger grip and squeeze across both the arm and neck—the arm-in configuration still attacks the carotid effectively. Close it as slowly as without the arm, and do not push their elbow across their face: that turns the neck.",
         "targets_outcome": "Guillotine Control/Top"
       }
     ],
@@ -243,7 +243,7 @@
       {
         "error": "Transitioning to ten finger grip before establishing sufficient choking arm depth",
         "consequence": "The interlocked fingers lock in a shallow position across the chin or face rather than the throat, producing discomfort but no actual choke, and the rigid grip makes readjustment difficult",
-        "correction": "Always verify forearm blade position across the centerline of the throat before interlacing fingers. Use hip movement and shoulder pressure to walk the arm deeper first. Once fingers are locked, depth cannot be easily adjusted."
+        "correction": "Always check that the wrist is past the windpipe before interlacing fingers. Use hip movement and shoulder pressure to walk the arm deeper first. Once fingers are locked, depth cannot be easily adjusted."
       },
       {
         "error": "Releasing hip pressure or guard control during the grip transition phase",
@@ -263,7 +263,7 @@
       {
         "error": "Maintaining static body position while squeezing instead of making micro-adjustments",
         "consequence": "Opponent settles into a defensive position where they can breathe and manage the pressure indefinitely, leading to a stalling situation where the attacker burns energy without finishing",
-        "correction": "Continuously adjust hip angle, shoulder pressure, and squeeze direction in small increments. Each micro-adjustment disrupts the opponent's defensive equilibrium and creates new choking angles they must address."
+        "correction": "While the choke is not closed yet, adjust hip angle and squeeze direction in small increments. Once both sides of the neck are closed, hold still and add nothing. If it does not close, let go and set the arm deeper."
       },
       {
         "error": "Refusing to transition when opponent successfully defends the ten finger grip",
@@ -275,28 +275,28 @@
       {
         "phase": "Phase 1: Grip Mechanics",
         "focus": "Ten finger interlocking grip configuration and choking pressure generation",
-        "description": "Practice interlacing all ten fingers from various guillotine control positions without resistance. Focus on speed of grip transition, proper forearm alignment across the throat, and lat-driven squeeze mechanics. Partner provides no resistance—emphasis is purely on hand positioning and muscle engagement patterns. Drill 20 repetitions from each position (standing, guard, top)."
+        "description": "Practice interlacing all ten fingers from various guillotine control positions without resistance. Focus on speed of grip transition, proper forearm alignment at the sides of the neck, and lat-driven squeeze mechanics. Partner provides no resistance—emphasis is purely on hand positioning and muscle engagement patterns. Drill 20 repetitions from each position (standing, guard, top)."
       },
       {
         "phase": "Phase 2: Finishing Sequence Integration",
         "focus": "Combining grip mechanics with hip positioning and body movement for the complete finish",
-        "description": "From established Guillotine Control, execute the full finishing sequence against a partner who maintains position but does not actively defend. Focus on coordinating the shoulder shrug, lat engagement, back arch, and hip elevation into one fluid motion. Partner provides feedback on choking pressure quality. Work 5-minute rounds alternating roles."
+        "description": "From established Guillotine Control, execute the full finishing sequence against a partner who maintains position but does not actively defend. Focus on coordinating the shoulder shrug, lat engagement, back arch, and hip elevation into one slow, even motion; partner taps as soon as both sides of the neck are pressed. Partner provides feedback on choking pressure quality. Work 5-minute rounds alternating roles."
       },
       {
         "phase": "Phase 3: Counter-Response Drilling",
         "focus": "Maintaining finish through common defensive reactions",
-        "description": "Partner defends with specific counters one at a time: posture attempts, chin tuck, hand fighting, driving forward. Practice the prescribed response for each counter while maintaining choking pressure. Gradually combine multiple defenses. Partner at 50-70% resistance. Work 3-minute rounds with specific counter assignments per round."
+        "description": "Partner defends with specific counters one at a time: posture attempts, chin tuck, hand fighting, driving forward. Practice the prescribed response for each counter with the grip closed but not squeezed while they move. Gradually combine multiple defenses. Partner at 50-70% resistance. Work 3-minute rounds with specific counter assignments per round."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",
         "focus": "Applying the submission under realistic resistance with transition awareness",
-        "description": "Start each round with Guillotine Control established. Attacker must finish or transition within 30 seconds. Defender uses full resistance. Attacker practices recognizing when to commit to the ten finger finish versus when to transition to alternative submissions or positional advancement. Track finish rate over multiple rounds to measure improvement."
+        "description": "Start each round with Guillotine Control established. Attacker works up to the closed grip or transitions within 30 seconds; the squeeze itself is never hurried. Defender uses full resistance. Attacker practices recognizing when to commit to the ten finger finish versus when to transition to alternative submissions or positional advancement. Track finish rate over multiple rounds to measure improvement."
       }
     ],
     "flashcards": [
       {
         "question": "Ten Finger Guillotine: what in the neck does it mainly attack?",
-        "answer": "The Ten Finger Guillotine primarily attacks the carotid arteries on both sides of the neck, restricting blood flow to the brain. The forearm blade also applies compression to the trachea. Proper technique emphasizes bilateral carotid compression (blood choke) over tracheal crushing (air choke) because blood chokes are faster acting, more reliable, and cause less injury to training partners.",
+        "answer": "The Ten Finger Guillotine primarily attacks the carotid arteries on both sides of the neck, restricting blood flow to the brain. If the forearm presses on the trachea, it sits too shallow: open and set it deeper. Proper technique emphasizes bilateral carotid compression (blood choke) over tracheal crushing (air choke) because blood chokes are faster acting, more reliable, and cause less injury to training partners.",
         "safety_critical": false,
         "answer_line": "Bilateral carotid arteries",
         "distractors": {
@@ -312,7 +312,7 @@
       },
       {
         "question": "Ten Finger Guillotine: why does the timing of your arm depth matter?",
-        "answer": "Once all ten fingers are interlaced, the rigid grip structure makes it extremely difficult to adjust arm depth or forearm angle. If you lock the grip while the forearm is positioned too shallow—across the chin or face rather than the throat—you create discomfort but no actual choke. Establishing depth first ensures the forearm blade crosses the centerline of the throat structures before the grip locks the position permanently.",
+        "answer": "Once all ten fingers are interlaced, the rigid grip structure makes it extremely difficult to adjust arm depth or forearm angle. If you lock the grip while the forearm is positioned too shallow—across the chin or face rather than the throat—you create discomfort but no actual choke. Establishing depth first brings the wrist past the windpipe to the side of the neck before the grip locks the position permanently.",
         "safety_critical": false,
         "answer_line": "Grip locks, can't adjust after",
         "distractors": {
@@ -330,7 +330,7 @@
         "question": "Ten Finger Guillotine, they posture up as you regrip: what do you do?",
         "answer": "Immediately close your guard or drive your hips forward to collapse their posture before completing the grip change. The grip transition should never take more than one second, and you must maintain constant downward pressure with your choking arm throughout. If the opponent begins posturing before you can interlace, abandon the ten finger transition and maintain your existing guillotine control grip until you can re-break their posture.",
         "safety_critical": false,
-        "answer_line": "Collapse posture, finish grip fast",
+        "answer_line": "Collapse posture, then close grip",
         "distractors": {
           "plausible": [
             "Grip fight to stop posturing",
@@ -467,7 +467,7 @@
         "when_to_use": "As soon as you feel the attacker's non-choking hand moving to meet the choking hand—this is the primary escape window",
         "targets_outcome": "Guillotine Control/Top",
         "if_successful": "You break the guillotine control and return to neutral position or top position with the opponent's grip broken",
-        "risk": "If you posture late and the grip locks, you've wasted energy and the attacker may use your upward momentum to tighten the choke"
+        "risk": "If you posture late and the grip locks, you've wasted energy and the attacker may use your upward momentum to tighten the choke; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Drive forward aggressively to stack and pass to side control",
@@ -481,7 +481,7 @@
         "when_to_use": "When the grip has already locked but the squeeze has not fully engaged—use the transition between grip lock and full compression",
         "targets_outcome": "Guillotine Control/Top",
         "if_successful": "Your chin and arm create enough space to relieve carotid compression and you can begin working head extraction",
-        "risk": "Arm inside the guillotine can become trapped, but the arm-in position is generally less dangerous than clean no-arm guillotine"
+        "risk": "Arm inside the guillotine can become trapped, but the arm-in position is generally less dangerous than clean no-arm guillotine. One try: once both sides of your neck are pressed, tap"
       },
       {
         "action": "Tap immediately if the choke locks in and you cannot loosen it",
@@ -526,7 +526,7 @@
       {
         "error": "Refusing to tap when the choke is fully locked due to ego or competition mindset in training",
         "consequence": "Loss of consciousness can occur within 4-6 seconds of full carotid compression. Repeated unconsciousness episodes carry cumulative neurological risk. The ten finger grip leaves almost no margin for late escapes once the squeeze engages.",
-        "correction": "Tap early and often in training. The ten finger guillotine from guillotine control is one of the highest-percentage finishes in the guillotine family—recognize when the position is lost and preserve your health for the next round."
+        "correction": "Tap early and often. The ten finger guillotine from guillotine control is one of the highest-percentage finishes in the guillotine family—recognize when the position is lost and preserve your health for the next round."
       }
     ],
     "flashcards": [
@@ -547,13 +547,13 @@
       },
       {
         "question": "Ten Finger Guillotine: what is the safest way to tap?",
-        "answer": "Tap immediately using the clearest available signal—verbal tap (saying 'tap'), physical hand tap on the attacker's body or the mat, or foot tap on the mat. Use multiple signals simultaneously for clarity. Do not wait to see if you can escape once the squeeze is engaged, and do not wait for lightheadedness. The ten finger grip tightens rapidly and consciousness can be lost within 4-6 seconds of full carotid compression. Tap early in training—there is no benefit to risking unconsciousness.",
+        "answer": "Tap immediately using the clearest available signal—verbal tap (saying 'tap'), physical hand tap on the attacker's body or the mat, or foot tap on the mat. Use multiple signals simultaneously for clarity. Do not wait to see if you can escape once the squeeze is engaged, and do not wait for lightheadedness. The ten finger grip tightens rapidly and consciousness can be lost within 4-6 seconds of full carotid compression. Tap early—there is no benefit to risking unconsciousness.",
         "safety_critical": true,
         "answer_line": "Tap verbally, hand, and foot",
         "distractors": {
           "plausible": [
             "Blink hard and grimace in pain",
-            "Shout for the referee to stop"
+            "Tap once, softly, on your own leg"
           ],
           "trap": [
             "Try to fight through it first"
@@ -579,7 +579,7 @@
       },
       {
         "question": "What defensive options are available once the ten finger grip has already locked in?",
-        "answer": "Once locked, options are limited but include: turning your chin toward the choking arm to reduce direct throat exposure, swimming your near-side arm inside the grip to create a frame, driving forward to pass guard and change the choke angle, and circle-walking toward the choking arm side while posturing. If you feel the squeeze engaging and none of these relieves it at once, tap immediately rather than risking unconsciousness.",
+        "answer": "Once locked, options are limited but include: turning your chin toward the choking arm to reduce direct throat exposure, swimming your near-side arm inside the grip to create a frame, driving forward to pass guard and change the choke angle, and circle-walking toward the choking arm side while posturing. If you feel the squeeze engaging and the first of these does not relieve it at once, tap immediately. Do not work through the list.",
         "safety_critical": false,
         "answer_line": "Turn chin, frame, pass, circle",
         "distractors": {
@@ -622,12 +622,12 @@
       {
         "phase": "Phase 3: Survival and Late Defense",
         "focus": "Managing the position when the grip is already locked and squeeze is beginning",
-        "description": "Start with ten finger grip already established but squeeze not yet engaged. Defender practices chin positioning, arm swimming, and posture recovery against progressive resistance. Partner increases squeeze slowly—defender must either escape or tap. Develops judgment for when escape is still possible versus when tapping is the correct response. Work 3-minute rounds."
+        "description": "Start with ten finger grip already established but squeeze not yet engaged. Defender practices chin positioning, arm swimming, and posture recovery against progressive resistance. Partner increases squeeze slowly—defender taps as soon as both sides of the neck are pressed. Develops the feeling for that moment. Work 3-minute rounds."
       },
       {
         "phase": "Phase 4: Live Positional Defense",
         "focus": "Defending the complete submission sequence under realistic conditions",
-        "description": "Partner begins in Guillotine Control with intent to finish via ten finger guillotine at full speed and resistance. Defender must escape or survive for 30 seconds. Track escape success rate across multiple rounds and identify which defensive option produces the best results. Develop personalized defensive strategy based on body type and grappling style."
+        "description": "Partner begins in Guillotine Control with intent to finish via ten finger guillotine at full speed up to the grip, closing the choke slowly. Defender escapes, or taps as soon as the grip closes on both sides of the neck. Track escape success rate across multiple rounds and identify which defensive option produces the best results. Develop personalized defensive strategy based on body type and grappling style."
       }
     ],
     "clips": [

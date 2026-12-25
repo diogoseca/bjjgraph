@@ -60,7 +60,7 @@
       "Never apply at competition speed during drilling — control the spin",
       "Never jerk or spike the choke to force a finish",
       "Always ensure partner can signal a tap with at least one hand or verbally",
-      "Never continue past initial resistance in training — reset and refine grip depth",
+      "Never continue past initial resistance — reset and refine grip depth",
       "Stop immediately if partner shows any signs of distress, color change, or unconsciousness"
     ]
   },
@@ -238,7 +238,7 @@
       {
         "error": "Staying upright after the spin instead of dropping chest to the mat",
         "consequence": "Without the chest-to-mat pressure, the rotational tightening of the collar is insufficient to close both carotid arteries simultaneously",
-        "correction": "After completing the spin, immediately sprawl and drop your chest flat to the mat. Your body weight pressing downward creates the final torsional force that completes the choke"
+        "correction": "After completing the spin, lower your chest slowly to the mat with your hands still. The spin has already tightened the collar; the low chest only takes out the last slack"
       },
       {
         "error": "Attempting to finish by squeezing with arm strength rather than body rotation",
@@ -324,7 +324,7 @@
       },
       {
         "question": "Baseball Bat Choke in training: how do you apply it safely?",
-        "answer": "The spin must be controlled and progressive, never explosive or jerking. Apply the choke over 3-5 seconds minimum in training. Because this is a blood choke, unconsciousness can occur within seconds of full engagement — monitor your partner's responsiveness continuously. Release immediately upon any tap signal including verbal tap, hand tap, foot tap, or any loss of muscle tension. After release, allow your partner to recover in a side-lying position and confirm verbal responsiveness before continuing training.",
+        "answer": "The spin must be controlled and progressive, never explosive or jerking. Apply the choke over 3-5 seconds minimum. Because this is a blood choke, unconsciousness can occur within seconds of full engagement — monitor your partner's responsiveness continuously. Release immediately upon any tap signal including verbal tap, hand tap, foot tap, or any loss of muscle tension. After release, allow your partner to recover in a side-lying position and confirm verbal responsiveness before continuing training.",
         "safety_critical": true,
         "answer_line": "Apply slow, release on any tap",
         "distractors": {
@@ -486,7 +486,7 @@
         "when_to_use": "When the attacker lifts their knee to initiate the spinning finish — this brief moment of reduced pinning pressure is your last escape window",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Recover to closed guard or half guard, nullifying the choke even if grips remain because the attacker cannot complete the spin",
-        "risk": "If grips are already deep, the attacker may complete the choke from inside your guard"
+        "risk": "If grips are already deep, the attacker may complete the choke from inside your guard; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Cross-face frame and bridge to disrupt base before grips are established",
@@ -629,7 +629,7 @@
       {
         "phase": "Spin Escape Timing",
         "focus": "Hip escaping during the transition moment when the knee lifts for the spin",
-        "description": "Partner establishes double grips and initiates slow spin. Bottom player reads the knee lift and practices hip escape to guard recovery during the transition window. Gradually increase spin speed as timing improves."
+        "description": "Partner establishes double grips and initiates slow spin. Bottom player reads the knee lift and practices hip escape to guard recovery during the transition window. The spin stays slow, and you tap as soon as the collar closes."
       },
       {
         "phase": "Full Defense Under Pressure",

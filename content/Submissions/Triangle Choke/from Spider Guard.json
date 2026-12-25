@@ -246,7 +246,7 @@
       {
         "counter": "Standing up to slam or stack more violently",
         "effectiveness": "High",
-        "your_response": "In competition, this is dangerous. Immediately transition to armbar on the trapped arm or release and re-guard. In training, if partner stands, release immediately—this indicates they are in panic mode and safety is compromised.",
+        "your_response": "Open the legs and re-guard as soon as they stand: if you fall or are dropped, you land on your neck. In training this also shows that they are in panic; stop and talk about it.",
         "targets_outcome": "Side Control/Bottom"
       }
     ],
@@ -312,7 +312,7 @@
     "flashcards": [
       {
         "question": "How long should you take applying triangle choke pressure in training, and why does it matter?",
-        "answer": "A minimum of 3-5 seconds of progressive pressure application is critical for safety. This allows your training partner time to recognize the submission, make a decision to tap or defend, and signal the tap before losing consciousness. Applying chokes too quickly in training can cause unconsciousness before the partner has time to tap, creating serious injury risk and an unsafe training environment. In competition a blood choke closes no faster.",
+        "answer": "A minimum of 3-5 seconds of progressive pressure application is critical for safety. This allows your training partner time to recognize the submission, make a decision to tap or defend, and signal the tap before losing consciousness. Applying chokes too quickly can cause unconsciousness before the partner has time to tap, creating serious injury risk and an unsafe training environment. In competition a blood choke closes no faster.",
         "safety_critical": true,
         "answer_line": "3-5 seconds, progressive pressure",
         "distractors": {
@@ -387,7 +387,7 @@
       },
       {
         "question": "Your training partner stands up while caught in your triangle: what do you do and why?",
-        "answer": "If your partner stands up while you have them in a triangle, you must immediately release the submission or transition to a safer position like an armbar on the trapped arm. Standing while caught in a triangle indicates your partner is in panic mode and may slam you, creating serious injury risk to your head, neck, and spine. In training, this is a sign that safety has been compromised—release immediately and discuss proper training protocols. Never hold onto the triangle if your partner stands, as the risk of being slammed far outweighs the benefit of getting the tap. In competition, you can transition to armbar or sweep, but in training, safety is paramount.",
+        "answer": "If your partner stands up while you have them in a triangle, you must immediately release the submission or transition to a safer position like an armbar on the trapped arm. Standing while caught in a triangle indicates your partner is in panic mode and may slam you, creating serious injury risk to your head, neck, and spine. This is a sign that safety has been compromised—release immediately, and talk about it afterwards. Never hold onto the triangle if your partner stands, as the risk of being slammed far outweighs the benefit of getting the tap. In competition too, let go of the neck before you are lifted.",
         "safety_critical": true,
         "answer_line": "Release at once - slam risk",
         "distractors": {
@@ -543,25 +543,25 @@
         "when_to_use": "When triangle is partially locked but opponent has not yet secured proper angle or arm control. Drive your weight forward immediately to prevent them from pivoting their hips perpendicular.",
         "targets_outcome": "Side Control/Bottom",
         "if_successful": "You pass directly through the triangle to side control as opponent's guard structure collapses under the stack pressure",
-        "risk": "If opponent has good angle already, stacking drives your neck deeper into the choke. Only effective before angle is established."
+        "risk": "If opponent has good angle already, stacking drives your neck deeper into the choke. Only effective before angle is established; after that, tap once both sides of your neck are pressed."
       },
       {
         "action": "Arm extraction with posture and base—straighten trapped arm and drive it toward their hip",
         "when_to_use": "When triangle is fully locked but opponent has not yet pulled your arm across their body. Immediately straighten your trapped arm and post it on their hip to create a frame that prevents them from completing the arm-across finish.",
         "targets_outcome": "Spider Guard/Bottom",
         "if_successful": "Extracting the trapped arm eliminates the 'one arm in, one arm out' configuration needed for the choke, allowing you to work toward opening the triangle",
-        "risk": "Opponent may transition to armbar on your straightened arm if you extend it carelessly without maintaining posture"
+        "risk": "Opponent may transition to armbar on your straightened arm if you extend it carelessly without maintaining posture. One try: once both sides of your neck are pressed, tap"
       },
       {
         "action": "Walk hips back to square alignment then stand to break triangle open",
         "when_to_use": "As the legs lock, before the choke is sealed: one try. Once both sides of your neck are pressed, tap. Walk your knees and hips back to realign your body square with theirs, eliminating the perpendicular angle that creates choking pressure.",
         "targets_outcome": "Spider Guard/Bottom",
         "if_successful": "Removing the angle drastically reduces choking effectiveness and creates opportunity to work arm extraction and posture to eventually break the triangle open",
-        "risk": "Opponent will actively re-angle by hip escaping. You must be persistent and combine alignment correction with posture and arm defense."
+        "risk": "Opponent will actively re-angle by hip escaping. Combine alignment correction with posture and arm defense in the one try you have; then tap."
       }
     ],
     "escape_paths": [
-      "Posture up forcefully while gripping opponent's pants at the hips, then straighten your trapped arm and drive it into their hip as a frame. Walk your knees back to square your body with theirs, eliminating the choking angle. Once squared, stand with wide base and work to pry the triangle open by pushing their top leg off your neck.",
+      "Posture up forcefully while gripping opponent's pants at the hips, then straighten your trapped arm and drive it into their hip as a frame. Walk your knees back to square your body with theirs, eliminating the choking angle. Once squared and the pressure is off, stand up under control with wide base and push their top leg off your neck. If both sides of your neck stay pressed, tap.",
       "When stacking is available (before full angle), drive your weight forward through your shoulder into their face and chest. Pin their hips flat to the mat with your pressure, then use your free hand to control their top leg and push it over your head. As the triangle opens, immediately pass to side control before they can recover guard.",
       "If triangle is deep and tight, tuck your chin to your chest to protect your neck and buy time. Grip your own collar or lapel to create a frame preventing the arm from being pulled across. Walk your body incrementally back to square while maintaining posture. Once angle is neutralized, work the arm extraction by straightening it toward their hip. If this does not open the triangle at once, tap."
     ],
@@ -594,7 +594,7 @@
       {
         "error": "Trying to rip the trapped arm out with brute force while opponent has proper angle",
         "consequence": "Wastes enormous energy, rarely succeeds against a properly locked triangle, and can expose you to armbar if your arm extends. The angle must be addressed before arm extraction becomes viable.",
-        "correction": "Eliminate the angle first by walking your body back to square alignment. Only after you've reduced the choking pressure by squaring up should you attempt to extract the arm. Work systematically rather than explosively."
+        "correction": "Eliminate the angle first by walking your body back to square alignment. Only after you've reduced the choking pressure by squaring up should you attempt to extract the arm. Work systematically rather than explosively, and tap once both sides of your neck are pressed."
       },
       {
         "error": "Ignoring spider guard grip fighting and allowing opponent to establish full sleeve control",
@@ -693,12 +693,12 @@
       {
         "phase": "Phase 3: Escape Under Progressive Finishing Pressure",
         "focus": "Executing escapes while partner actively works to finish the triangle",
-        "description": "Partner locks triangle and applies progressive finishing pressure—adjusting angle, pulling head down, controlling arm. Defender must execute the escape sequence under active resistance. Start at 50% finishing intensity, increase to 75% over sessions. If defender cannot escape within 15 seconds, tap and reset. Emphasizes urgency and correct prioritization under pressure."
+        "description": "Partner locks triangle and works for the finish—adjusting angle, holding the head down, controlling arm—at 50% speed, later 75%, and closes the legs slowly. Defender makes one escape try and taps as soon as both sides of the neck are pressed, then reset. Emphasizes the right order and an early tap."
       },
       {
         "phase": "Phase 4: Live Positional Defense",
         "focus": "Full-speed defense starting from spider guard with attacker hunting triangle",
-        "description": "Start in spider guard with attacker having full grips. Attacker hunts the triangle and all chain attacks at full speed. Defender works prevention, early escapes, and locked-triangle escapes as the situation demands. 3-minute rounds with resets on submission, pass, or sweep. Track how often the triangle is locked versus prevented, and escape success rate when locked."
+        "description": "Start in spider guard with attacker having full grips. Attacker hunts the triangle and all chain attacks at full speed, but closes a choke slowly. Defender works prevention, early escapes, and locked-triangle escapes as the situation demands. 3-minute rounds with resets on submission, pass, or sweep. Track how often the triangle is locked versus prevented, and escape success rate when locked."
       }
     ],
     "clips": [

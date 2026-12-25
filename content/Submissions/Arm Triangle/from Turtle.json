@@ -187,7 +187,7 @@
       {
         "step_number": 5,
         "action": "Transition opponent off their turtle base",
-        "description": "With the grip secured, begin transitioning the opponent to their side or back. Walk your hips toward their head while driving your shoulder into them, or step over their body to the far side using a walkover motion. The goal is to collapse the four-point turtle base so the opponent ends on their side or back, where the squeeze becomes effective. Follow their body as it turns, maintaining the grip throughout.",
+        "description": "With the grip secured, begin transitioning the opponent to their side or back. Walk your hips toward their head while driving your shoulder into them, or step over their body to the far side using a walkover motion. The goal is to collapse the four-point turtle base so the opponent ends on their side or back, where the squeeze becomes effective. Follow their body as it turns with the grip closed and without squeezing: their neck turns with it.",
         "timing": "3-5 seconds for controlled transition"
       },
       {
@@ -213,13 +213,13 @@
       {
         "counter": "Opponent attempts explosive standup to break the grip before it locks",
         "effectiveness": "Medium",
-        "your_response": "Follow their upward movement while maintaining the choking arm position. As they stand, use their momentum to drag them back down or transition to a standing arm triangle finish. Keep hips connected to prevent full separation.",
+        "your_response": "Follow their upward movement while maintaining the choking arm position. As they stand, do not drag them down by the neck: go up with them, the grip closed and not squeezed, and bring them down slowly, or let go. Keep hips connected to prevent full separation.",
         "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent rolls through to guard to escape the choke and create distance",
         "effectiveness": "Medium",
-        "your_response": "Maintain the grip through the roll and finish in the new position. If they recover closed guard, the arm triangle is still viable from inside guard with proper head positioning and hip pressure.",
+        "your_response": "Keep the grip closed through the roll without squeezing, and close the choke slowly when you both lie still. If they recover closed guard, the arm triangle is still viable from inside guard with proper head positioning and hip pressure.",
         "targets_outcome": "Closed Guard/Top"
       },
       {
@@ -280,7 +280,7 @@
       {
         "phase": "Phase 4: Live Integration and Chain Attacks",
         "focus": "Incorporating arm triangle into turtle attack sequences",
-        "description": "Positional sparring from turtle top where you combine the arm triangle with back takes, anacondas, darces, and other turtle attacks. When opponents defend one attack, flow into the arm triangle as a secondary option. Develop the timing to recognize when the arm triangle opportunity presents itself during live exchanges and execute at competition speed."
+        "description": "Positional sparring from turtle top where you combine the arm triangle with back takes, anacondas, darces, and other turtle attacks. When opponents defend one attack, flow into the arm triangle as a secondary option. Develop the timing to recognize when the arm triangle opportunity presents itself during live exchanges; only the way to the grip may be quick."
       }
     ],
     "flashcards": [
@@ -301,7 +301,7 @@
       },
       {
         "question": "Why must you break your opponent off their turtle base before applying the finishing squeeze?",
-        "answer": "The four-point turtle base distributes the opponent's weight across their hands and knees, creating structural resistance that prevents full carotid occlusion. The base allows the opponent to resist the squeeze by posting and maintaining skeletal alignment. Transitioning them to their side or back eliminates this structural support, allowing your shoulder pressure and body weight to drive directly into the choke configuration and close both arteries effectively.",
+        "answer": "The four-point turtle base distributes the opponent's weight across their hands and knees, creating structural resistance that prevents full carotid occlusion. The base allows the opponent to resist the squeeze by posting and maintaining skeletal alignment. Transitioning them to their side or back eliminates this structural support, so that a slow squeeze closes both sides of the neck.",
         "safety_critical": false,
         "answer_line": "Break their base, then squeeze",
         "distractors": {
@@ -376,9 +376,9 @@
       },
       {
         "question": "Your opponent rolls as you lock the arm triangle from turtle—do you follow the roll or release?",
-        "answer": "Follow the roll while maintaining the figure-four grip. As the opponent rolls, use their momentum to transition with them, often ending in a superior finishing position on the far side. Keep your chest-to-chest connection throughout the roll and your elbows tight to prevent the grip from loosening. The arm triangle remains effective after a roll because the arm-and-shoulder compression does not change with body orientation. Releasing allows the opponent to recover guard for free, wasting your positional advantage.",
+        "answer": "Follow the roll with the figure-four closed and without squeezing: their own movement tightens it. As the opponent rolls, use their momentum to transition with them, often ending in a superior finishing position on the far side. Keep your chest-to-chest connection throughout the roll and your elbows tight to prevent the grip from loosening. The arm triangle remains effective after a roll because the arm-and-shoulder compression does not change with body orientation. Releasing allows the opponent to recover guard for free, wasting your positional advantage.",
         "safety_critical": false,
-        "answer_line": "Follow the roll, keep the grip",
+        "answer_line": "Follow the roll, do not squeeze",
         "distractors": {
           "plausible": [
             "Base out to stop the roll",

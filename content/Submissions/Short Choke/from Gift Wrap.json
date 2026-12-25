@@ -187,13 +187,13 @@
       {
         "step_number": 4,
         "action": "Seat the forearm across both carotid arteries",
-        "description": "Position the radius bone of your forearm directly across the throat at the level of the carotid arteries. The wrist blade should press one carotid while the inner elbow crease or bicep area compresses the other. Ensure the forearm is deep enough that the defender cannot create space by tucking the chin.",
+        "description": "Bring your forearm under the chin until the wrist is past the windpipe. The wrist blade should press one carotid while the inner elbow crease or bicep area compresses the other. Ensure the forearm is deep enough that the defender cannot create space by tucking the chin.",
         "timing": "1-2 seconds"
       },
       {
         "step_number": 5,
         "action": "Drive shoulder pressure into the occipital bone",
-        "description": "Lower the shoulder of your choking arm into the back of the defender's head, pushing their head forward and down. Simultaneously pull your choking elbow tight toward your own ribcage. This creates a vise between your forearm on the front of the neck and your shoulder on the back of the head.",
+        "description": "Lower the shoulder of your choking arm slowly against the back of the defender's head, so that the head cannot move back. Simultaneously pull your choking elbow tight toward your own ribcage. The forearm and the bicep press the two sides of the neck, and nothing presses on the front.",
         "timing": "2-3 seconds"
       },
       {
@@ -352,9 +352,9 @@
       },
       {
         "question": "What does shoulder pressure add to the Gift Wrap short choke that arm squeeze alone cannot?",
-        "answer": "The shoulder drives into the occipital bone at the back of the opponent's head, pushing the head forward and down into the choking forearm. This creates a vise effect between the forearm on the anterior neck and the shoulder on the posterior head. Arm squeeze alone typically only compresses one carotid effectively. The shoulder pressure completes the bilateral compression by forcing the neck into the forearm with body weight rather than relying on isometric arm contraction, which fatigues quickly.",
+        "answer": "The shoulder rests against the back of the opponent's head, so that the head cannot move back. The forearm and the bicep press the two sides of the neck, and nothing presses on the front. Arm squeeze alone typically only compresses one carotid effectively. The shoulder takes away the space behind the head, so that a slow squeeze closes both sides.",
         "safety_critical": false,
-        "answer_line": "Drives head into forearm",
+        "answer_line": "Keeps the head from moving back",
         "distractors": {
           "plausible": [
             "Arm squeeze alone is enough",

@@ -25,7 +25,7 @@
     "gi": 65,
     "nogi": 65
   },
-  "overview": "The Rear Naked Choke from Russian Cowboy exploits the asymmetric single-hook back control to establish a blood choke while the opponent manages competing threats from the leg entanglement. Unlike the standard RNC from full back control with both hooks, this variant uses the Russian Cowboy's diagonal body mechanics to create rotational exposure of the neck. The single leg hook pulls the opponent's hips in one direction while the choking arm drives across from the opposite side, generating a stretching force that opens the neck and prevents the defensive curl.\n\nThe setup sequence requires careful grip transition from the riding seatbelt to choking configuration without sacrificing chest-to-back contact. The Russian Cowboy rider must clear the chin line using the free hand while maintaining hook depth with the leg—a coordination challenge that distinguishes this variant from standard back mount applications. The position's inherent instability compared to full back control means the window for choke insertion is narrower, demanding precise timing during the opponent's defensive transitions.\n\nStrategically, the RNC threat serves as the primary fork in the Russian Cowboy attack tree. When the opponent prioritizes neck defense, they expose truck entries, calf slicers, and crucifix transitions. When they prioritize escaping the hook, the neck opens for the choke. This constant threat cycling between upper and lower body attacks makes Russian Cowboy a complete offensive position rather than merely a transitional state.",
+  "overview": "The Rear Naked Choke from Russian Cowboy exploits the asymmetric single-hook back control to establish a blood choke while the opponent manages competing threats from the leg entanglement. Unlike the standard RNC from full back control with both hooks, this variant uses the Russian Cowboy's diagonal body mechanics to create rotational exposure of the neck. The single leg hook pulls the opponent's hips in one direction while the choking arm drives across from the opposite side, which keeps the body long, opens the neck and prevents the defensive curl.\n\nThe setup sequence requires careful grip transition from the riding seatbelt to choking configuration without sacrificing chest-to-back contact. The Russian Cowboy rider must clear the chin line using the free hand while maintaining hook depth with the leg—a coordination challenge that distinguishes this variant from standard back mount applications. The position's inherent instability compared to full back control means the window for choke insertion is narrower, demanding precise timing during the opponent's defensive transitions.\n\nStrategically, the RNC threat serves as the primary fork in the Russian Cowboy attack tree. When the opponent prioritizes neck defense, they expose truck entries, calf slicers, and crucifix transitions. When they prioritize escaping the hook, the neck opens for the choke. This constant threat cycling between upper and lower body attacks makes Russian Cowboy a complete offensive position rather than merely a transitional state.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -179,7 +179,7 @@
       {
         "step_number": 5,
         "action": "Engage the diagonal stretch",
-        "description": "Increase pressure through your leg hook by pulling the opponent's hips toward you while simultaneously driving your chest forward into their upper back. This diagonal stretch extends their body along two opposing axes, preventing the defensive curl that would relieve pressure on the neck and creating structural tension that amplifies the choke.",
+        "description": "Keep the leg hook where it is, so that the opponent's hips stay close to you, with your chest on their upper back. This keeps their body long and prevents the defensive curl. Do not pull their hips away while you hold the neck: the choke comes from your arms, not from a stretched neck.",
         "timing": "Begin stretch simultaneously with grip lock"
       },
       {
@@ -211,7 +211,7 @@
       {
         "counter": "Opponent rolls their body toward the hook side attempting to turn and face you",
         "effectiveness": "Low",
-        "your_response": "Follow the roll maintaining chest contact and hook tension—the roll actually feeds into a tighter choke position as you end on top, or transition to truck if they overcommit to the roll",
+        "your_response": "Follow the roll with chest contact and the hook in place, without squeezing, and go on slowly once you end on top, or transition to truck if they overcommit to the roll",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -240,17 +240,17 @@
       {
         "error": "Squeezing with arms only without engaging the hook stretch or chest expansion",
         "consequence": "Burns grip endurance rapidly and produces a weaker choke that experienced opponents can weather while preparing their escape",
-        "correction": "Coordinate the finish as a system: expand chest into their back, engage hook to stretch their hips, and squeeze elbows together simultaneously for maximum multilateral compression"
+        "correction": "Coordinate the finish as a system: expand your chest into their back, keep the hook in place, and bring the elbows together slowly"
       },
       {
         "error": "Applying the choke with a sudden jerk or snap instead of progressive pressure",
         "consequence": "Risk of serious neck injury to training partner and violation of training safety protocols",
-        "correction": "Build pressure progressively over three to five seconds in training, allowing your partner full opportunity to recognize and signal a tap before pressure becomes dangerous"
+        "correction": "Build pressure progressively over three to five seconds, allowing your partner full opportunity to recognize and signal a tap before pressure becomes dangerous"
       },
       {
         "error": "Neglecting the leg hook during the finishing sequence and allowing it to become shallow",
         "consequence": "Opponent extracts the hooked leg, eliminates the diagonal stretch advantage, and escapes to guard or turtle",
-        "correction": "Actively maintain hook depth by pulling your heel toward your buttock throughout the choke, using the hook tension to complement the upper body squeeze"
+        "correction": "Actively maintain hook depth by pulling your heel toward your buttock throughout the choke, so that their hips stay with you, without stretching them further"
       }
     ],
     "training_progressions": [
@@ -353,7 +353,7 @@
       },
       {
         "question": "RNC from Russian Cowboy: they wedge fingers under your forearm, what grip change kills the space?",
-        "answer": "Rather than fighting their fingers directly, shift to a palm-to-palm grip variation by releasing the bicep grip and clasping both hands together behind the opponent's head in a Gable grip or S-grip. This changes the compression vector and eliminates the gap their fingers were exploiting. Simultaneously increase the diagonal stretch through your hook to extend their body, which pulls the neck deeper into whatever grip configuration you hold. Switching grip style is faster than stripping fingers.",
+        "answer": "Rather than fighting their fingers directly, shift to a palm-to-palm grip variation by releasing the bicep grip and clasping both hands together behind the opponent's head in a Gable grip or S-grip. This changes the compression vector and eliminates the gap their fingers were exploiting. Keep your hook as it is meanwhile: stretching their body would pull on the neck you hold. Switching grip style is faster than stripping fingers.",
         "safety_critical": false,
         "answer_line": "Switch to Gable grip on head",
         "distractors": {
@@ -368,7 +368,7 @@
       },
       {
         "question": "How does the single hook in Russian Cowboy contribute to the RNC finish?",
-        "answer": "The hook creates a diagonal stretch by pulling the opponent's hips in one direction while the upper body drives the opposite way. This extending force prevents the defensive curl where the opponent tucks their chin and rounds their shoulders to protect the neck. The stretched body position also makes it mechanically harder for the opponent to generate the hip movement needed to escape or the arm strength needed for grip fighting. Without active hook engagement during the squeeze, the choke loses roughly thirty percent of its mechanical efficiency.",
+        "answer": "The hook creates a diagonal stretch by pulling the opponent's hips in one direction while the upper body drives the opposite way. This extending force prevents the defensive curl where the opponent tucks their chin and rounds their shoulders to protect the neck. The stretched body position also makes it mechanically harder for the opponent to generate the hip movement needed to escape or the arm strength needed for grip fighting. During the squeeze the hook only holds: do not stretch them further with the neck caught.",
         "safety_critical": false,
         "answer_line": "Diagonal stretch blocks chin tuck",
         "distractors": {
@@ -398,7 +398,7 @@
       },
       {
         "question": "RNC from Russian Cowboy: what finish works against a hard chin tuck to the chest?",
-        "answer": "Apply a palm-to-palm squeeze that compresses through the jawline rather than requiring clean forearm-to-neck contact. Cup your choking hand over the chin area and clasp your other hand over it, then squeeze elbows together while expanding your chest. The pressure transmits through the jaw into the carotid arteries beneath. Alternatively, maintain patient chin-line pressure with your forearm while using the hook stretch to extend their body—the extension gradually weakens their chin tuck as their muscles fatigue under the stretch.",
+        "answer": "Apply a palm-to-palm squeeze that compresses through the jawline rather than requiring clean forearm-to-neck contact. Cup your choking hand over the chin area and clasp your other hand over it, then squeeze elbows together while expanding your chest. The pressure transmits through the jaw into the carotid arteries beneath. Alternatively, maintain patient chin-line pressure with your forearm until their chin tuck tires. Do not stretch their body with your hook while you press.",
         "safety_critical": false,
         "answer_line": "Palm-to-palm squeeze on the jaw",
         "distractors": {
@@ -479,7 +479,7 @@
         "when_to_use": "When the attacker loosens their positional control to commit fully to the choke—the moment their seatbelt breaks or hook lightens",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Escape to guard position facing the opponent, neutralizing both the back control and the choke threat entirely",
-        "risk": "If timed poorly before the attacker has truly committed to the choke, they maintain back control with a partially set choking grip"
+        "risk": "If timed poorly before the attacker has truly committed to the choke, they maintain back control with a partially set choking grip; when it locks and one pull does not open it, tap"
       }
     ],
     "escape_paths": [
@@ -533,7 +533,7 @@
       },
       {
         "question": "When should you tap to an RNC from Russian Cowboy and what tap signals are available to you?",
-        "answer": "Tap immediately once the choke is locked and the squeeze begins. Do not wait for tunnel vision, lightheadedness, or a rushing sensation in your ears: these mean you are already late. Available tap signals include hand tapping the attacker's body or the mat, foot tapping the mat, saying tap verbally, or making any vocal sound. In training, tap early and tap often. An ego-driven late tap risks unconsciousness and the secondary injuries that come with it.",
+        "answer": "Tap immediately once the choke is locked and the squeeze begins. Do not wait for tunnel vision, lightheadedness, or a rushing sensation in your ears: these mean you are already late. Available tap signals include hand tapping the attacker's body or the mat, foot tapping the mat, saying tap verbally, or making any vocal sound. Tap early and tap often. An ego-driven late tap risks unconsciousness and the secondary injuries that come with it.",
         "safety_critical": true,
         "answer_line": "Tap as it locks, by hand or voice",
         "distractors": {
@@ -601,7 +601,7 @@
       {
         "phase": "Phase 2: Grips Mechanics",
         "focus": "Two-on-one defense and grip strip timing",
-        "description": "Partner attempts the RNC at moderate speed while you drill the two-on-one wrist grip at each stage of the choke setup. Practice stripping the arm before figure-four locks, during chin clearing, and as a last resort against a partially locked grip. Build muscle memory for immediate grip engagement on recognition."
+        "description": "Partner attempts the RNC at moderate speed while you drill the two-on-one wrist grip at each stage of the choke setup. Practice stripping the arm before figure-four locks, during chin clearing, and once against a grip that is only half locked; if that fails, tap. Build muscle memory for immediate grip engagement on recognition."
       },
       {
         "phase": "Phase 3: Positional Escape Integration",

@@ -151,7 +151,7 @@
     "key_principles": [
       "Create a tight angle between your body and opponent's neck using leg positioning",
       "Trap the opponent's arm to prevent defensive hand fighting and neck protection",
-      "Drive shoulder pressure into the neck while pulling with the choking arm",
+      "Bring the shoulder slowly against the side of the neck while pulling with the choking arm",
       "Use your legs to control opponent's posture and prevent escape routes",
       "Maintain connection between your chest and opponent's trapped shoulder throughout",
       "Angle your body to maximize compression on the carotid arteries, not the windpipe",
@@ -193,7 +193,7 @@
       {
         "step_number": 5,
         "action": "Drive Shoulder and Hip Pressure",
-        "description": "Begin applying the choke by driving your shoulder into the side of their neck while simultaneously pulling with your arms and driving your hips forward. The pressure comes from your entire body rotation, not just arm strength. Your trapped leg should extend slightly to create additional leverage while your free leg hooks over their back or maintains half guard control. This coordinated movement compresses the carotid arteries from multiple angles.",
+        "description": "Begin applying the choke by bringing your shoulder slowly against the side of their neck while pulling with your arms and moving your hips forward. The pressure comes from your entire body rotation, not just arm strength. Your trapped leg should extend slightly to create additional leverage while your free leg hooks over their back or maintains half guard control. This coordinated movement compresses the carotid arteries from multiple angles.",
         "timing": "3-5 seconds progressive pressure increase"
       },
       {
@@ -231,7 +231,7 @@
       {
         "counter": "Complete the guard pass to escape the choke angle entirely",
         "effectiveness": "High",
-        "your_response": "Tighten your half guard hooks and use your free leg to prevent the pass. If they begin completing the pass, you must either finish the choke immediately or abandon it to retain guard. Do not hold a losing grip while they consolidate side control.",
+        "your_response": "Tighten your half guard hooks and use your free leg to prevent the pass. If they begin completing the pass, abandon the choke to retain guard; finish only if both sides of the neck are closed already, with the same slow squeeze. Do not hold a losing grip while they consolidate side control.",
         "targets_outcome": "Side Control/Bottom"
       }
     ],
@@ -743,7 +743,7 @@
       },
       {
         "question": "What should you do if you feel the Buggy Choke tightening and you cannot extract your arm?",
-        "answer": "If arm extraction fails and the choke is tightening, you must tap immediately rather than waiting to lose consciousness. Blood chokes can cause unconsciousness within seconds once fully locked. Only while the choke is still open, change your posture or finish the pass; once it closes on both sides of your neck, tap. In training, there is no benefit to enduring a fully locked blood choke.",
+        "answer": "If arm extraction fails and the choke is tightening, you must tap immediately rather than waiting to lose consciousness. Blood chokes can cause unconsciousness within seconds once fully locked. Only while the choke is still open, change your posture or finish the pass; once it closes on both sides of your neck, tap. There is no benefit to enduring a fully locked blood choke.",
         "safety_critical": true,
         "answer_line": "Tap immediately, don't wait",
         "distractors": {
@@ -922,7 +922,7 @@
     },
     {
       "variation_name": "Rolling Buggy Choke",
-      "description": "If opponent attempts to roll away from the pressure, maintain all your grips and follow them through the roll. Often the submission actually tightens during the roll, or you can take the back if they complete the rotation.",
+      "description": "If opponent attempts to roll away from the pressure, keep your grips closed without squeezing and follow them through the roll: it tightens the choke by itself. Close it slowly when you both lie still, or take the back if they complete the rotation.",
       "when_to_use": "Against explosive opponents who try to scramble out of bad positions"
     }
   ]

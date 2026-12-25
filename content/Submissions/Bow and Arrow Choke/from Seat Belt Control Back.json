@@ -189,7 +189,7 @@
       {
         "step_number": 4,
         "action": "Begin controlled body extension",
-        "description": "Start extending your body away from your opponent by straightening your hips and legs while pulling the collar grip across their neck toward your far hip. Keep your bottom hook engaged to prevent them from turning. The initial extension should be gradual to confirm your grips are secure and properly placed before committing full power. Feel for the collar tightening across the front of their throat as you create distance.",
+        "description": "Start extending your body away from your opponent by straightening your hips and legs while pulling the collar grip across their neck toward your far hip. Keep your bottom hook engaged to prevent them from turning. The initial extension should be gradual to confirm your grips are secure and properly placed before you extend any further. Feel for the collar tightening across the front of their throat as you create distance.",
         "timing": "2-3 seconds"
       },
       {
@@ -369,7 +369,7 @@
       },
       {
         "question": "How do you adjust if the collar rides up over their chin during the extension?",
-        "answer": "If the collar rides over the chin, do not jerk it down forcefully as this risks jaw and TMJ injury. Instead, slightly reduce extension pressure, use your collar-grip hand to reposition the lapel lower on the neck by pulling it slightly downward and across before re-extending. You can also increase the downward angle of your pull by dropping your elbow closer to the mat. In training, if the collar is firmly lodged on the chin, release and reset the grip rather than forcing through a jaw crush. In competition, maintaining steady pressure will often cause the chin to slip as the opponent fatigues.",
+        "answer": "If the collar rides over the chin, do not jerk it down forcefully as this risks jaw and TMJ injury. Instead, slightly reduce extension pressure, use your collar-grip hand to reposition the lapel lower on the neck by pulling it slightly downward and across before re-extending. You can also increase the downward angle of your pull by dropping your elbow closer to the mat. If the collar is firmly lodged on the chin, release and reset the grip rather than forcing through a jaw crush.",
         "safety_critical": true,
         "answer_line": "Reposition lapel lower on the neck",
         "distractors": {

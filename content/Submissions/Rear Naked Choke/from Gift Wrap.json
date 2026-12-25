@@ -187,7 +187,7 @@
       {
         "step_number": 6,
         "action": "Finish the Choke",
-        "description": "Expand your chest and pull your elbows together while driving the back of their head forward with your supporting hand. Arch your back slightly to increase pressure. The squeeze comes from chest expansion and shoulder retraction, not from bicep curling. Apply pressure progressively in training—never jerk or spike the choke. Once the choking arm is tight on both sides, stop pushing the head forward and hold. Monitor your partner for tap signals continuously, and when one comes, or when they go limp or quiet, take your hand from behind the head and open the choking arm at once.",
+        "description": "Expand your chest and pull your elbows together while driving the back of their head forward with your supporting hand. Arch your back slightly to increase pressure. The squeeze comes from chest expansion and shoulder retraction, not from bicep curling. Apply pressure progressively—never jerk or spike the choke. Once the choking arm is tight on both sides, stop pushing the head forward and hold. Monitor your partner for tap signals continuously, and when one comes, or when they go limp or quiet, take your hand from behind the head and open the choking arm at once.",
         "timing": "2-4 seconds of progressive pressure application"
       }
     ],
@@ -207,7 +207,7 @@
       {
         "counter": "Defender turns into the attacker and recovers guard during grip change",
         "effectiveness": "Medium",
-        "your_response": "Follow the turn and transition to technical mount while maintaining whatever neck control you have. The Gift Wrap to mount pathway is a legitimate plan B if the choke fails.",
+        "your_response": "Follow the turn and transition to technical mount keeping whatever neck control you have, without squeezing while they turn. The Gift Wrap to mount pathway is a legitimate plan B if the choke fails.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -457,7 +457,7 @@
       "Use hip escapes and shoulder rotation to create arm recovery space rather than pulling with strength",
       "Time escape attempts to the attacker's grip transitions rather than fighting settled control",
       "If the choking arm clears your chin, immediately grip fight the forearm before it seats fully",
-      "Tap early in training—the choke can produce unconsciousness in seconds once locked"
+      "Tap early—the choke can produce unconsciousness in seconds once locked"
     ],
     "recognition_cues": [
       "Attacker's free hand begins walking along your jaw line or probing under your chin while the arm trap remains active",
@@ -485,7 +485,7 @@
         "when_to_use": "When the attacker commits both hands to the choke and reduces hook pressure, creating a window to turn the hips",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Escapes back control entirely and recovers to closed guard, a dramatically safer position",
-        "risk": "Turning into the attacker while the choking arm is under the chin can accelerate the choke finish"
+        "risk": "Turning into the attacker while the choking arm is under the chin can accelerate the choke finish; once the figure-four locks, tap"
       }
     ],
     "escape_paths": [
@@ -517,12 +517,12 @@
       {
         "error": "Pulling the choking forearm down toward the chest instead of turning the chin toward the elbow crook",
         "consequence": "Pulling downward has minimal mechanical advantage against the attacker's full arm strength and back expansion, exhausting your one free arm quickly",
-        "correction": "Turn your chin toward the crook of the attacker's elbow to relieve arterial pressure. This requires neck rotation, not arm strength, and is mechanically more effective than pulling the forearm away"
+        "correction": "Turn your chin toward the crook of the attacker's elbow to relieve arterial pressure. This requires neck rotation, not arm strength, and is mechanically more effective than pulling the forearm away. If the pressure on both sides stays, tap"
       },
       {
         "error": "Waiting too long to tap when the figure-four is locked and pressure is building",
         "consequence": "Blood chokes can produce unconsciousness within 6-10 seconds of a locked configuration, making delayed taps dangerous",
-        "correction": "Tap immediately when you feel the figure-four lock and bilateral pressure on both sides of the neck. In training, there is no benefit to testing your resistance to unconsciousness"
+        "correction": "Tap immediately when you feel the figure-four lock and bilateral pressure on both sides of the neck. There is no benefit to testing your resistance to unconsciousness"
       }
     ],
     "flashcards": [
@@ -559,7 +559,7 @@
       },
       {
         "question": "Gift Wrap RNC, arm past your chin, no figure-four: what do you do?",
-        "answer": "This is a narrow but critical window. Use your free hand to grip the choking forearm and pull it toward the crook-of-elbow side to prevent full seating. Simultaneously turn your chin aggressively toward the elbow crook to relieve carotid pressure. Attempt to strip one hook with your legs while turning your hips to face the attacker. If you can prevent the support hand from locking behind your head, the choke cannot achieve full bilateral compression.",
+        "answer": "This is a narrow but critical window. Use your free hand to grip the choking forearm and pull it toward the crook-of-elbow side to prevent full seating. Simultaneously turn your chin aggressively toward the elbow crook to relieve carotid pressure. Attempt to strip one hook with your legs while turning your hips to face the attacker. If you can prevent the support hand from locking behind your head, the choke cannot achieve full bilateral compression. If it does lock, tap.",
         "safety_critical": false,
         "answer_line": "Turn chin into elbow crook",
         "distractors": {
@@ -604,12 +604,12 @@
       {
         "phase": "Phase 3: Full Escape Sequences",
         "focus": "Combining neck defense, arm recovery, and guard recovery",
-        "description": "Partner attacks the full Gift Wrap to RNC sequence at 70% resistance. Practice the complete defensive flow: defend the chin, attempt arm recovery during transition, and if the choke begins to lock, turn into the attacker to recover guard. Develop decision-making for which escape to attempt based on how far the choke has progressed."
+        "description": "Partner attacks the full Gift Wrap to RNC sequence at 70% resistance. Practice the complete defensive flow: defend the chin, attempt arm recovery during transition, turn into the attacker to recover guard while the arm is not yet under your chin, and tap when the choke locks. Develop decision-making for which escape to attempt based on how far the choke has progressed."
       },
       {
         "phase": "Phase 4: Live Positional Defense",
         "focus": "Surviving and escaping under full resistance",
-        "description": "Start from Gift Wrap Bottom with full resistance. Goal is to either prevent the choke finish and recover guard, or survive long enough to force a positional reset. Develop comfort under pressure and refine tap timing—learning when continued defense is viable versus when tapping is the correct decision."
+        "description": "Start from Gift Wrap Bottom with full resistance. Goal is to either prevent the choke finish and recover guard, or defend the neck long enough to force a positional reset. Develop calm under pressure and tap when the figure-four locks."
       }
     ],
     "clips": []

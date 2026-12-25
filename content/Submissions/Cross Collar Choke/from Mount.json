@@ -196,7 +196,7 @@
         "step_number": 6,
         "action": "Execute the choke finish",
         "description": "Pull both elbows down and apart toward the mat while simultaneously driving your chest weight forward, creating a scissoring compression action that closes both carotid arteries. The forearm bones act as the compression surface against the arteries. Once both sides of the neck are closed, hold and add nothing.",
-        "timing": "3-5 seconds gradual pressure increase in training"
+        "timing": "3-5 seconds gradual pressure increase"
       },
       {
         "step_number": 7,
@@ -368,7 +368,7 @@
       },
       {
         "question": "Cross Collar Choke, both grips set in an X: how do you finish?",
-        "answer": "Pull both elbows down toward the mat and apart from each other while simultaneously driving your chest weight forward over the opponent's face. This creates a scissoring action where each forearm compresses one carotid artery. The force comes from body weight driving through the forearms, not from arm squeezing strength. Your forehead should drop toward the mat beside their head to maximize the weight transfer into the choke.",
+        "answer": "Pull both elbows down toward the mat and apart from each other while simultaneously bringing your chest slowly forward beside the opponent's head. This creates a scissoring action where each forearm compresses one carotid artery. The force comes from body weight driving through the forearms, not from arm squeezing strength. Your forehead should drop toward the mat beside their head to take out the last slack.",
         "safety_critical": false,
         "answer_line": "Elbows down/apart, chest drives in",
         "distractors": {
@@ -432,7 +432,7 @@
       },
       {
         "question": "Cross Collar Choke, tight for seconds, no tap: what do you adjust?",
-        "answer": "If pressure feels tight but no tap comes, the grip is likely compressing the trachea rather than the carotid arteries. Without releasing the position, rotate your wrists slightly to reposition the forearm bones laterally toward the sides of the neck. Ensure the X-formation is at mid-neck height rather than against the chin or throat. In training, if repositioning does not produce a tap within a few additional seconds, release and reset rather than cranking harder on an incorrectly positioned choke.",
+        "answer": "If pressure feels tight but no tap comes, the grip is likely compressing the trachea rather than the carotid arteries. Ease the pull first, then rotate your wrists slightly to reposition the forearm bones laterally toward the sides of the neck. Ensure the X-formation is at mid-neck height rather than against the chin or throat. If repositioning does not produce a tap within a few additional seconds, release and reset rather than cranking harder on an incorrectly positioned choke.",
         "safety_critical": true,
         "answer_line": "Rotate wrists to sides of neck",
         "distractors": {
@@ -572,7 +572,7 @@
       },
       {
         "question": "Cross Collar Choke from Mount, in training: when do you tap?",
-        "answer": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot strip either grip. Blood chokes can cause unconsciousness in 4-8 seconds, leaving almost no margin for last-second escapes once the choke is fully locked. In training, tapping early preserves your safety and allows you to reset and practice the earlier defensive windows where prevention is most effective.",
+        "answer": "Tap immediately when you feel bilateral pressure on both sides of your neck and cannot strip either grip. Blood chokes can cause unconsciousness in 4-8 seconds, leaving almost no margin for last-second escapes once the choke is fully locked. Tapping early preserves your safety and allows you to reset and practice the earlier defensive windows where prevention is most effective.",
         "safety_critical": true,
         "answer_line": "Tap at bilateral neck pressure",
         "distractors": {

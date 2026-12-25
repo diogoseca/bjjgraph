@@ -189,7 +189,7 @@
       {
         "step_number": 4,
         "action": "Thread choking forearm across the neck using collar tension",
-        "description": "With both grips established, begin walking your deep collar grip hand outward while pulling the near lapel across their throat. Your forearm should now lie diagonally across the front of their neck with the collar fabric creating a constricting band on both sides. The collar itself becomes the choking mechanism—your forearm serves as the fulcrum that presses the fabric into both carotid arteries simultaneously. Adjust your elbow angle so the forearm bone sits across the centerline of their neck.",
+        "description": "With both grips established, begin walking your deep collar grip hand outward while pulling the near lapel across their throat. Your forearm lies diagonally in front of their neck without pressing on it, with the collar fabric as a band on both sides. The collar itself becomes the choking mechanism—your forearm serves as the fulcrum that presses the fabric into both carotid arteries simultaneously. Adjust your elbow angle so that the forearm bone never lies on the windpipe.",
         "timing": "2-3 seconds"
       },
       {
@@ -227,7 +227,7 @@
       {
         "counter": "Defender shrimps away explosively to create distance and recover guard before choke is locked",
         "effectiveness": "Medium",
-        "your_response": "Follow their hip escape by maintaining collar grip and driving your shoulder forward. Their shrimping motion can actually tighten the collar around their neck if you maintain grip depth. If they create significant distance, use the collar grip as an anchor to pull yourself back into chest-to-chest contact. The collar grip gives you a tether that makes their shrimp less effective than against standard side control.",
+        "your_response": "Follow their hip escape by maintaining collar grip and driving your shoulder forward. Their shrimping motion tightens the collar around their neck by itself, so pull nothing while they move. If they create significant distance, walk back into chest-to-chest contact with your legs; never pull yourself in by the collar. The collar grip stays closed meanwhile, without a pull on it.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -331,7 +331,7 @@
       },
       {
         "question": "Loop choke from side control, they shrimp away: how do you finish?",
-        "answer": "When the opponent shrimps away, follow their hip movement by driving your shoulder forward while maintaining collar grip depth. The shrimping motion can actually tighten the collar around their neck if you keep the grip deep and drive forward with your chest, because their movement creates distance that stretches the collar tight. Use the collar grip as a tether to pull yourself back into chest contact. If they create significant distance, hip-switch to follow them rather than reaching. The key is that your collar grip converts their escape movement into choking pressure when you maintain forward drive.",
+        "answer": "When the opponent shrimps away, follow their hip movement by driving your shoulder forward while maintaining collar grip depth. The shrimping motion tightens the collar around their neck by itself if your grip is deep. Walk back into chest contact with your legs, and never pull yourself in by the collar. If they create significant distance, hip-switch to follow them rather than reaching. Pull nothing while they move, and close the choke slowly once they are still.",
         "safety_critical": false,
         "answer_line": "Follow hips, drive shoulder forward",
         "distractors": {
@@ -580,7 +580,7 @@
       },
       {
         "question": "Loop Choke from Side Control: when should you stop escaping and tap?",
-        "answer": "You should tap immediately when you feel bilateral carotid compression with both grips established in the loop configuration and the attacker's sprawl committed to the finish. Once the horizontal sprawl tension is applied with proper grip depth and diagonal vectors, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics from side control. The sprawl-based finish creates stretching tension that only increases as you resist. In training, always err on the side of tapping early—the cost of resetting is negligible compared to the risk of losing consciousness.",
+        "answer": "You should tap immediately when you feel bilateral carotid compression with both grips established in the loop configuration and the attacker's sprawl committed to the finish. Once the horizontal sprawl tension is applied with proper grip depth and diagonal vectors, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics from side control. The sprawl-based finish creates stretching tension that only increases as you resist. Always err on the side of tapping early—the cost of resetting is negligible compared to the risk of losing consciousness.",
         "safety_critical": true,
         "answer_line": "Both carotids sealed, tap at once",
         "distractors": {
@@ -657,7 +657,7 @@
       {
         "phase": "Phase 3: Full Defense Against Controlled Choke Attempts",
         "focus": "Integrating all defensive responses against the complete loop choke sequence",
-        "description": "Partner performs the complete loop choke from side control at controlled speed. Practice the full defensive hierarchy: prevent collar insertion, strip lapel grip if collar is established, bridge during grip transitions, and turn in as a last resort. Partner applies light finishing pressure to create urgency without risk. Build the ability to select the correct defensive response based on where the attacker is in their setup sequence."
+        "description": "Partner performs the complete loop choke from side control at controlled speed. Practice the full defensive hierarchy: prevent collar insertion, strip lapel grip if collar is established, bridge during grip transitions, and turn in as a last resort. Partner applies light finishing pressure and lets go at once at the tap. Build the ability to select the correct defensive response based on where the attacker is in their setup sequence."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring Against Side Control Attacks",

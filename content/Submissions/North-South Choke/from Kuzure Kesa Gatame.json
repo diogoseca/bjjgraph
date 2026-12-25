@@ -134,7 +134,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Standard shoulder drop entry",
-      "description": "Thread the choking arm under the opponent's neck directly from the Kuzure Kesa Gatame arm position, then slide to north-south alignment using a smooth rotational walk of the knees. The shoulder drops into the carotid pocket as you reach north-south.",
+      "description": "Thread the choking arm under the opponent's neck directly from the Kuzure Kesa Gatame arm position, then slide to north-south alignment using a smooth rotational walk of the knees. Lower the shoulder slowly onto the side of the neck as you reach north-south.",
       "when_to_use": "When opponent is relatively still under chest pressure and their near arm is fully controlled"
     },
     {
@@ -189,7 +189,7 @@
       {
         "step_number": 4,
         "action": "Establish shoulder compression in carotid pocket",
-        "description": "As you reach north-south alignment, drop your choking-side shoulder deep into the pocket between the opponent's neck and their near shoulder. Your armpit should be positioned directly over their throat line with your shoulder blade pressing firmly into the near-side carotid artery. Adjust your shoulder angle so the bone drives into the soft tissue of the neck rather than sliding off the jaw or clavicle.",
+        "description": "As you reach north-south alignment, lower your choking-side shoulder slowly into the pocket between the opponent's neck and their near shoulder. Your armpit should be positioned directly over their throat line with your shoulder blade pressing firmly into the near-side carotid artery. Adjust your shoulder angle so that it lies on the side of the neck and not on the jaw or the clavicle.",
         "timing": "9-12 seconds"
       },
       {
@@ -227,7 +227,7 @@
       {
         "counter": "Roll toward the choking arm side to relieve shoulder pressure and attempt guard recovery",
         "effectiveness": "Low",
-        "your_response": "Maintain your choking arm position and follow the roll by staying heavy on top. The roll often exposes the back for a back take transition. If they complete the roll to guard, maintain the choking grip and attempt to finish from inside guard or transition to a guillotine variation.",
+        "your_response": "Keep your choking arm in place without squeezing and follow the roll, with your weight on their chest and not on the neck. The roll often exposes the back for a back take transition. If they complete the roll to guard, keep the grip and close it slowly from inside guard once you are both still, or transition to a guillotine variation.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -348,7 +348,7 @@
       },
       {
         "question": "What are the key safety protocols when applying this choke in training?",
-        "answer": "Apply pressure slowly and progressively over 3-5 seconds minimum to give the partner time to recognize the choke and tap. Always ensure the partner has at least one hand free to signal a tap. Watch for signs of unconsciousness including going limp, loss of resistance, or involuntary body movements. Release immediately upon any tap signal or sign of unconsciousness. After release, roll off completely and allow the partner to recover in a side-lying position without moving their neck. Never apply this choke with explosive or jerking force in training.",
+        "answer": "Apply pressure slowly and progressively over 3-5 seconds minimum to give the partner time to recognize the choke and tap. Always ensure the partner has at least one hand free to signal a tap. Watch for signs of unconsciousness including going limp, loss of resistance, or involuntary body movements. Release immediately upon any tap signal or sign of unconsciousness. After release, roll off completely and allow the partner to recover in a side-lying position without moving their neck. Never apply this choke with explosive or jerking force.",
         "safety_critical": true,
         "answer_line": "Apply slow, release on any tap",
         "distractors": {
@@ -523,7 +523,7 @@
       },
       {
         "question": "What is the safest way to tap when caught in the North-South Choke from Kuzure Kesa Gatame?",
-        "answer": "Tap rapidly and clearly using whichever method is available. The preferred tap is multiple rapid hand taps directly on the opponent's body where they can feel it. If your hands are trapped, use rapid foot taps on the mat or give a clear verbal submission. Do not wait to see if you can escape once you feel blood restriction to the brain - the onset of unconsciousness happens suddenly without warning. Tap early rather than risking going unconscious, especially in training where there is nothing to gain from stubbornness.",
+        "answer": "Tap rapidly and clearly using whichever method is available. The preferred tap is multiple rapid hand taps directly on the opponent's body where they can feel it. If your hands are trapped, use rapid foot taps on the mat or give a clear verbal submission. Do not wait to see if you can escape once you feel blood restriction to the brain - the onset of unconsciousness happens suddenly without warning. Tap early rather than risking going unconscious: there is nothing to gain from stubbornness.",
         "safety_critical": true,
         "answer_line": "Rapid taps, tap early",
         "distractors": {
