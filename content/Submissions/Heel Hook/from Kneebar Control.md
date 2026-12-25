@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Kneebar Control | BJJ Submission | BJJ Graph"
-description: "Learn the heel hook from kneebar control in BJJ. Complete guide covering grip transition mechanics, finishing details, defensive counters, and safety protocols."
+description: "The Heel Hook from Kneebar Control is for when they bend the knee against your kneebar. Thread your near arm under the ankle, take the heel and turn slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the heel hook from kneebar control in BJJ. Complete guide co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Kneebar Control",
-  "description": "Learn the heel hook from kneebar control in BJJ. Complete guide covering grip transition mechanics, finishing details, defensive counters, and safety protocols.",
+  "description": "The Heel Hook from Kneebar Control is for when they bend the knee against your kneebar. Thread your near arm under the ankle, take the heel and turn slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn the heel hook from kneebar control in BJJ. Complete guide co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Kneebar Control", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Kneebar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Kneebar Control", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Kneebar-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Learn the heel hook from kneebar control in BJJ. Complete guide co
   "@type": "DefinedTerm",
   "name": "Heel Hook from Kneebar Control",
   "description": "The Heel Hook from Kneebar Control is a leg-lock transition that converts a defended kneebar into a rotational heel hook, attacking the knee's ACL, MCL, and LCL once the defender bends their knee to escape the straight-line extension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -118,7 +118,7 @@ The heel hook from kneebar control exploits a fundamental defensive dilemma in t
 
 This transition represents a core concept in systematic leg lock play: submissions exist in chains rather than isolation. The attacker reads defensive reactions and redirects to whichever attack the defense creates. From kneebar control, the grip change is mechanically straightforward — shifting from arms hugging the leg across the torso to hands cupping the heel with rotational control — but the attacking vector changes dramatically from linear extension to rotational torsion against the knee's ligamentous structures.
 
-The danger level escalates significantly with this transition. Kneebars provide relatively clear proprioceptive feedback, giving defenders time to recognize pressure and tap. Heel hooks attack the ACL, MCL, and LCL with far less warning, as rotational damage to these structures often occurs before the defender perceives pain. This makes the heel hook from kneebar control one of the most dangerous transitions in grappling, demanding strict adherence to safety protocols during training.
+The danger level escalates significantly with this transition. A kneebar can already injure the knee before pain comes. A heel hook adds rotation, which loads the ACL, MCL, and LCL at once, and the damage often occurs before the defender perceives pain. This makes the heel hook from kneebar control one of the most dangerous transitions in grappling, demanding strict adherence to safety protocols.
 
 **Starting Position**: [[Positions/Kneebar Control]] · **From**: [[Positions/Kneebar Control]] (Bottom)
 
@@ -202,7 +202,7 @@ The danger level escalates significantly with this transition. Kneebars provide 
 
 - Control the opponent's hip rotation to prevent them from spinning with the heel hook torque and relieving pressure
 
-- Apply rotational force progressively and slowly — the heel hook finishes with minimal visible movement but devastating structural force
+- Apply rotational force progressively and slowly — a heel hook needs almost no movement, and stops when the slack is gone
 
 - Use the constant kneebar threat to dictate the opponent's defensive posture and keep them reactive
 
@@ -212,7 +212,7 @@ The danger level escalates significantly with this transition. Kneebars provide 
 ### Execution Steps
 
 
-- **Maintain kneebar pressure**: Continue applying genuine kneebar pressure to force the opponent into a deep bent-knee defensive pos...
+- **Maintain kneebar pressure**: Continue applying genuine kneebar pressure, slowly and never past the first resistance of the knee, ...
 
 - **Identify heel exposure**: As the opponent bends their knee to defend, observe which direction their foot is pointing and which...
 
@@ -224,7 +224,7 @@ The danger level escalates significantly with this transition. Kneebars provide 
 
 - **Clamp and begin rotation**: Squeeze your elbows together, pull the heel tight to your chest, and begin applying slow rotational ...
 
-- **Finish with controlled torque**: Complete the submission by continuing the slow rotational pressure while maintaining your leg entang...
+- **Hold and wait for the tap**: Keep the heel where it is while maintaining your leg entanglement. Keep your legs controlling the op...
 
 
 ### Common Mistakes
@@ -236,7 +236,7 @@ The danger level escalates significantly with this transition. Kneebars provide 
 
 - **Applying explosive rotational force instead of slow progressive pressure**
   - Consequence: Causes ligament damage before the opponent can tap, potentially causing career-ending ACL or MCL tears that could have been prevented
-  - Correction: Apply rotation over 3-5 seconds minimum. The finish requires less force than most practitioners expect — slow, steady torque is both safer and more mechanically efficient
+  - Correction: Apply rotation over 3-5 seconds minimum and stop when the slack is gone. The finish requires less force than most practitioners expect — slow, steady torque is both safer and more mechanically efficient
 
 - **Cupping the toes or ball of the foot instead of securing the heel bone**
   - Consequence: Insufficient rotational leverage on the knee because force dissipates through the ankle joint rather than transmitting directly to the knee ligaments
@@ -260,7 +260,7 @@ The danger level escalates significantly with this transition. Kneebars provide 
 
 - Protect the heel actively by tucking your foot behind the attacker's body or between their legs where hands cannot reach
 
-- Control your own hip rotation — if a heel hook grip is established, rotate your hips in the direction of torque to relieve pressure
+- Control your own hip rotation — while the heel hook grip is not locked yet, turn your hips the same way as the twist, never against it
 
 - Tap early and without hesitation if the heel hook grip locks and rotation begins — ligament damage occurs before pain
 
@@ -284,9 +284,9 @@ The danger level escalates significantly with this transition. Kneebars provide 
 ### Escape Paths
 
 
-- Straighten leg forcefully during grip transition to prevent heel capture, then work to clear the leg entanglement entirely
+- Straighten the leg without a jerk during the grip transition to prevent heel capture, stopping before the knee is locked, then work to clear the leg entanglement entirely
 
-- Rotate hips in the direction of heel hook torque to relieve pressure, then extract leg while attacker adjusts angle
+- Before the grip is locked, rotate your hips the way they will turn the heel, never against it, and pull the leg out; once the heel turns, tap at once
 
 - Strip attacker's hands from heel before the figure-four grip locks, using both hands to pry and peel their fingers
 

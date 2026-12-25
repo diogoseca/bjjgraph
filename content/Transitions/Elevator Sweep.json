@@ -1,6 +1,6 @@
 {
   "name": "Elevator Sweep",
-  "description": "Master the Elevator Sweep from butterfly guard. Complete guide to hook elevation, overhook control, and sweep execution for BJJ practitioners at all levels.",
+  "description": "The Elevator Sweep sets both butterfly hooks inside their thighs and an overhook on one arm. You lift and pull at once, tipping them over into Mount.",
   "summary": "The Elevator Sweep is a butterfly guard reversal where the seated bottom player uses both hooks to elevate the opponent's hips while pulling with an overhook, tipping them over to land in top mount.",
   "tags": [
     "bjj",
@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Elevator Sweep Attacker",
-    "description": "How to execute the Elevator Sweep from butterfly guard in BJJ. Attacking perspective with setup, execution steps, counters, and training progressions.",
+    "description": "The Elevator Sweep is done sitting up: overhook one arm, put your head to their chest, shift your hips that way, then kick both hooks up as you pull.",
     "overview": "The Elevator Sweep is a fundamental butterfly guard technique that uses both hooks and upper body control to lift and sweep the opponent. This sweep capitalizes on the mechanical advantage created by the butterfly hooks positioned on the opponent's inner thighs, combined with an overhook or underhook grip that controls their upper body. When executed properly, the practitioner uses their legs like an elevator to lift the opponent while simultaneously pulling them off balance with the upper body grip, resulting in a clean reversal to mount or top position.\n\nThe elevator sweep is particularly effective against opponents who are sitting heavy in your butterfly guard or attempting to pass with forward pressure. Unlike some butterfly sweeps that rely purely on timing and off-balancing, the elevator sweep provides a more forceful, mechanical advantage through the coordinated lifting action of both hooks. This makes it an excellent choice for practitioners who may not have perfect timing but possess good hip mobility and leg strength.\n\nStrategically, the elevator sweep serves as a cornerstone technique in the butterfly guard system, working in combination with other butterfly attacks like the basic butterfly sweep, arm drag to back takes, and guillotine attacks. The threat of the elevator sweep forces opponents to adjust their base and posture, creating opportunities for these complementary techniques. Mastering this sweep is essential for anyone looking to develop a dangerous butterfly guard game.",
     "key_principles": [
       "Maintain active butterfly hooks on both inner thighs for maximum elevation",
@@ -155,7 +155,7 @@
       {
         "counter": "Opponent posts far arm to the mat to block the sweep",
         "effectiveness": "Medium",
-        "your_response": "Switch to arm drag on the posting arm, transitioning to back take or alternative sweep direction. Alternatively, trap the posting arm with your leg and continue the elevator sweep.",
+        "your_response": "Switch to arm drag on the posting arm, transitioning to back take or alternative sweep direction. Alternatively, take that hand off the mat by the sleeve or wrist, hug the arm, and continue the elevator sweep.",
         "targets_outcome": "Butterfly Guard/Bottom"
       },
       {
@@ -300,8 +300,8 @@
       },
       {
         "question": "Elevator Sweep starts, they post their far hand: how do you adjust?",
-        "answer": "When opponent posts their far hand, you have two primary responses. First, you can immediately switch to an arm drag on the posting arm, pulling it across their body and transitioning to a back take since the posting arm is now extended and vulnerable. Second, you can trap the posting arm by adjusting your hook on that side to pin their wrist or elbow against the mat, then continue the elevator sweep since their post is now neutralized. The key is recognizing the post early and reacting before they establish a strong base with it.",
-        "answer_line": "Arm drag or trap the post",
+        "answer": "When opponent posts their far hand, you have two primary responses. First, you can immediately switch to an arm drag on the posting arm, pulling it across their body and transitioning to a back take since the posting arm is now extended and vulnerable. Second, you can take that hand off the mat by the sleeve or wrist and hug the arm, then continue the elevator sweep since the post is gone. Never sweep over an arm that is pinned to the mat or stands straight. The key is recognizing the post early and reacting before they establish a strong base with it.",
+        "answer_line": "Arm drag, or lift the hand off",
         "distractors": {
           "plausible": [
             "Push the posting arm down",
@@ -418,7 +418,7 @@
   },
   "defender": {
     "name": "Elevator Sweep Defender",
-    "description": "How to defend against the Elevator Sweep in BJJ. Recognition cues, defensive options, counter strategies, and escape techniques from the top perspective.",
+    "description": "Defending the Elevator Sweep from on top, you post your far hand on the falling side, or sprawl your hips back, or pull your overhooked elbow free.",
     "overview": "Defending the elevator sweep requires the top player to understand the precise mechanics that make this sweep effective and systematically deny each component. The elevator sweep relies on three interconnected elements: deep butterfly hooks providing vertical lift, an overhook or underhook controlling upper body rotation, and tight head positioning preventing the defender from posting. Successful defense means disrupting at least one of these three elements before the sweep reaches its point of no return, which occurs when both hooks elevate simultaneously while the upper body pull commits your weight past the tipping point.\n\nThe defender's primary advantage is anticipation. Because the elevator sweep requires a specific setup sequence - hooks, overhook, head position, angle creation, then explosive lift - there are multiple intervention windows where the top player can disrupt the technique. Early intervention during the grip-fighting phase is far more energy-efficient than attempting to resist a fully loaded sweep. The most dangerous moment for the defender is when they allow all three elements to be established simultaneously, as even athletic opponents will struggle to resist the combined mechanical advantage of coordinated hook lift and upper body pull.\n\nFrom a strategic perspective, the defender should view elevator sweep defense not as a static problem but as a dynamic exchange where their defensive reactions create their own offensive opportunities. Sprawling back to deny the sweep opens leg drag and smash passing opportunities. Clearing the overhook allows for crossface pressure and knee slice entries. Even being swept partway can be converted into a scramble that favors the more prepared practitioner. The best defenders use sweep defense as the starting point for their own passing game rather than treating it purely as survival.",
     "key_principles": [
       "Deny the overhook by maintaining strong elbow-to-hip connection and active hand fighting to prevent arm control",

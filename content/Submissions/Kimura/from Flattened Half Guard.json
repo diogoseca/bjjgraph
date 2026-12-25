@@ -1,7 +1,7 @@
 {
   "name": "Kimura from Flattened Half Guard",
   "summary": "The Kimura from Flattened Half Guard is a top-position shoulder lock that captures the bottom player's far arm in a figure-four grip while sustained chest pressure pins them flat, stripping away the hip mobility they need to defend the rotation.",
-  "description": "Master the Kimura shoulder lock from flattened half guard top. Expert guide covering grip capture, pressure finishing mechanics, and counter management.",
+  "description": "The Kimura from Flattened Half Guard keeps your chest on the bottom player while you catch their far wrist, slide your far arm under the elbow and turn it.",
   "tags": [
     "bjj",
     "submission",
@@ -182,21 +182,21 @@
       {
         "step_number": 6,
         "action": "Initiate controlled internal rotation",
-        "description": "Begin rotating their forearm toward their hip using your figure-four grip as a lever. The rotation should come primarily from your hip drive and body positioning rather than arm strength alone. Keep your chest heavy to prevent them from bridging or turning. Paint their hand toward the mat behind their back in a slow arc — never jerk or spike the rotation. The opponent's shoulder reaches end range and the submission pressure builds progressively.",
+        "description": "Begin rotating their forearm toward their hip using your figure-four grip as a lever. The rotation should come primarily from your hip drive and body positioning rather than arm strength alone. Keep your chest heavy to prevent them from bridging or turning. Paint their hand toward the mat behind their back in a slow arc — never jerk or spike the rotation. At the first firm resistance in the shoulder stop turning.",
         "timing": "3-5 seconds of smooth, progressive rotation"
       },
       {
         "step_number": 7,
-        "action": "Complete the finish with hip pressure",
-        "description": "As you feel the shoulder reaching its rotational limit, drive your hips forward while maintaining the rotational angle. This hip drive compounds the submission pressure by adding a compression element to the rotation. The opponent's arm is now trapped between your figure-four grip and their own body, with your weight preventing any escape movement. Hold steady pressure and wait for the tap rather than forcing additional rotation past the breaking point.",
-        "timing": "Hold finishing pressure until tap — never rush past resistance"
+        "action": "Close in with your hips and hold",
+        "description": "When the shoulder resists, bring your hips in close, slowly, without turning the arm any further. This keeps the rotational angle and takes away their space. The opponent's arm is now trapped between your figure-four grip and their own body, with your weight preventing any escape movement. Hold there and wait for the tap; add neither rotation nor hip drive.",
+        "timing": "Hold without adding anything; let go at once at the tap"
       }
     ],
     "common_counters": [
       {
         "counter": "Opponent clasps hands together or grabs their own belt to prevent arm isolation",
         "effectiveness": "High",
-        "your_response": "Maintain the figure-four grip and drive their clasped hands toward the mat using hip pressure. Alternatively, wedge your knee against their elbow to create separation, or peel their grip by attacking the weakest fingers. If the grip holds, use the stalling as an opportunity to advance position past the half guard.",
+        "your_response": "Maintain the figure-four grip and drive their clasped hands toward the mat using hip pressure. Alternatively, wedge your knee against their elbow to create separation, or peel their grip by attacking the weakest fingers. Stop the moment the hands come apart, so that the arm does not turn under your weight. If the grip holds, use the stalling as an opportunity to advance position past the half guard.",
         "targets_outcome": "Flattened Half Guard/Top"
       },
       {
@@ -208,7 +208,7 @@
       {
         "counter": "Opponent bridges explosively and turns into you to create space and recover guard",
         "effectiveness": "Medium",
-        "your_response": "Maintain the figure-four grip throughout the bridge. Post your far foot wide to absorb the bridge energy without being rolled. As they settle back to the mat after the failed bridge, immediately tighten the grip and resume the rotational finish while they are fatigued from the effort.",
+        "your_response": "Maintain the figure-four grip throughout the bridge. Post your far foot wide to absorb the bridge energy without being rolled. As they settle back to the mat after the failed bridge, tighten the grip and take up the rotation again slowly, once their back is flat.",
         "targets_outcome": "Flattened Half Guard/Top"
       },
       {
@@ -227,7 +227,7 @@
       {
         "error": "Attempting to finish with arm strength alone rather than using hip rotation and body weight",
         "consequence": "Burns grip and arm endurance quickly, produces inconsistent finishing pressure, and allows stronger opponents to resist the rotation through muscular defense",
-        "correction": "Drive the finish through hip rotation and forward pressure — your arms maintain the grip structure while your hips and body weight generate the rotational torque needed to overcome shoulder resistance"
+        "correction": "Drive the finish through hip rotation and forward pressure — your arms maintain the grip structure while your hips and body weight generate the slow rotation, up to the first firm resistance in the shoulder"
       },
       {
         "error": "Attacking the near arm instead of the far arm from crossface position",
@@ -242,7 +242,7 @@
       {
         "error": "Jerking or spiking the rotational finish instead of applying progressive pressure",
         "consequence": "Creates serious injury risk to training partners, does not allow time for the tap, and in competition can result in disqualification for dangerous technique application",
-        "correction": "Apply rotation in a smooth, progressive arc over 3-5 seconds minimum — feel for the endpoint of shoulder range and hold steady pressure rather than forcing past resistance"
+        "correction": "Apply rotation in a smooth, progressive arc over 3-5 seconds minimum — stop at the first firm resistance, hold there and wait for the tap"
       },
       {
         "error": "Leaving slack in the figure-four grip with elbows flared away from your body",
@@ -280,7 +280,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura attack when applied from flattened half guard?",
-        "answer": "The Kimura primarily attacks the shoulder joint through forced internal rotation beyond its normal range of motion. The specific structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments that stabilize the shoulder capsule, and the glenoid labrum. Secondary stress is placed on the bicep tendon at its attachment point. The flattened position amplifies these forces because the opponent cannot use hip movement to relieve the rotational pressure on the joint.",
+        "answer": "The Kimura primarily attacks the shoulder joint through internal rotation to the end of its range of motion. The specific structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments that stabilize the shoulder capsule, and the glenoid labrum. Secondary stress is placed on the bicep tendon at its attachment point. The flattened position amplifies these forces because the opponent cannot use hip movement to relieve the rotational pressure on the joint.",
         "safety_critical": false,
         "answer_line": "Shoulder joint, internal rotation",
         "distractors": {
@@ -295,7 +295,7 @@
       },
       {
         "question": "What cues show the Kimura from flattened half guard is nearing the shoulder's limit?",
-        "answer": "You will feel a progressive increase in resistance as the shoulder approaches its end range, followed by a distinct hardening where the rotation meets bony and ligamentous limits. The opponent's body may involuntarily stiffen or arch. Their breathing pattern changes — often becoming rapid or held. You may feel micro-tremors in their arm as the muscles resist the rotation under load. These cues signal you should hold steady pressure and wait for the tap rather than increasing force, as the joint is at its structural limit.",
+        "answer": "You will feel a progressive increase in resistance as the shoulder approaches its end range, followed by a distinct hardening where the rotation meets bony and ligamentous limits. The opponent's body may involuntarily stiffen or arch. Their breathing pattern changes — often becoming rapid or held. You may feel micro-tremors in their arm as the muscles resist the rotation under load. At the first firm resistance hold still and wait for the tap rather than increasing force: the hardening after it is the structural limit of the joint.",
         "safety_critical": true,
         "answer_line": "Rotation stiffens, breath changes",
         "distractors": {
@@ -340,7 +340,7 @@
       },
       {
         "question": "They clasp both hands to block your Kimura from flattened half guard — how do you break it?",
-        "answer": "First, maintain your figure-four grip and chest pressure without releasing anything. Drive their clasped hands toward the mat using your hip weight rather than pulling with your arms. If the clasp holds, wedge your knee against the outside of their captured elbow to create a lever that separates their grip. You can also attack the weakest point of their clasp by peeling the bottom hand's fingers while maintaining downward pressure. If the grip remains unbreakable, use the stalling opportunity to advance your passing position past the half guard while they are occupied with hand defense.",
+        "answer": "First, maintain your figure-four grip and chest pressure without releasing anything. Drive their clasped hands toward the mat using your hip weight rather than pulling with your arms. If the clasp holds, wedge your knee against the outside of their captured elbow to create a lever that separates their grip. You can also attack the weakest point of their clasp by peeling the bottom hand's fingers while maintaining downward pressure. Stop the moment the hands come apart, so that the arm does not turn under your weight. If the grip remains unbreakable, use the stalling opportunity to advance your passing position past the half guard while they are occupied with hand defense.",
         "safety_critical": false,
         "answer_line": "Drive clasp down, knee-wedge elbow",
         "distractors": {
@@ -385,12 +385,12 @@
       },
       {
         "question": "How does the competition finishing strategy differ from the training application of this Kimura?",
-        "answer": "In competition, you can apply the Kimura at a faster pace than training, but the fundamental mechanics remain identical — grip establishment, elbow pinning, and hip-driven rotation. The key competition adjustment is maintaining relentless forward pressure throughout the sequence to prevent the referee from standing you up for inactivity. Chain the Kimura threat with passing attempts so the referee sees continuous advancement. If the opponent defends the Kimura, immediately transition to a pass or positional upgrade rather than stalling in the grip. Time management matters — begin the Kimura attack when there is sufficient time on the clock to work through defensive responses.",
+        "answer": "The finish itself is the same in competition: a slow rotation that stops at the first firm resistance, where you hold and wait for the tap. The key competition adjustment comes before it: maintaining relentless forward pressure throughout the sequence to prevent the referee from standing you up for inactivity. Chain the Kimura threat with passing attempts so the referee sees continuous advancement. If the opponent defends the Kimura, immediately transition to a pass or positional upgrade rather than stalling in the grip. Time management matters — begin the Kimura attack when there is sufficient time on the clock to work through defensive responses.",
         "safety_critical": false,
-        "answer_line": "Faster pace, identical mechanics",
+        "answer_line": "Same slow finish, keep advancing",
         "distractors": {
           "plausible": [
-            "Slower pace to save energy",
+            "Crank it before they can defend",
             "Different grips for the ruleset"
           ],
           "trap": [
@@ -400,7 +400,7 @@
       },
       {
         "question": "They bridge and turn into you during the flattened half guard Kimura — what do you adjust?",
-        "answer": "Post your far-side foot wide and lower your base to absorb the bridge energy without being displaced. Keep the figure-four grip locked throughout the bridge — do not release to post your hands. As the opponent's bridge peaks and they begin settling back to the mat, tighten the grip and drive your hips forward to recapture the flattened position. The bridge actually exposes more rotational range if you maintain the grip through it, because their shoulder extends as they arch. Use this window to advance the rotation as they return to the mat.",
+        "answer": "Post your far-side foot wide and lower your base to absorb the bridge energy without being displaced. Keep the figure-four grip locked throughout the bridge — do not release to post your hands. As the opponent's bridge peaks and they begin settling back to the mat, tighten the grip and bring your hips forward to recapture the flattened position. Do not turn the arm while they bridge: their own movement already loads the shoulder. Take up the rotation again, slowly, once their back is flat.",
         "safety_critical": false,
         "answer_line": "Post wide, keep grip, retighten",
         "distractors": {
@@ -463,7 +463,7 @@
   "defender": {
     "name": "from Flattened Half Guard Defender",
     "description": "Defend against the Kimura from flattened half guard. Recognition cues, grip prevention, escape sequences, and safety protocols for shoulder lock defense.",
-    "overview": "Defending the Kimura from flattened half guard bottom is among the most difficult defensive scenarios because you are already in a compromised position before the submission even begins. Your back is flat, your breathing is restricted by chest pressure, and the arm movements required for positional survival are the same movements that expose you to the Kimura grip. The critical defensive insight is that prevention is vastly more effective than escape once the figure-four is locked — recognizing the attack early and denying the initial wrist capture gives you significantly better survival odds than attempting to fight a fully established Kimura grip while pinned flat. Your defensive priorities must be sequenced: deny the grip first, fight the figure-four second, and escape the rotation as a last resort before tapping.",
+    "overview": "Defending the Kimura from flattened half guard bottom is among the most difficult defensive scenarios because you are already in a compromised position before the submission even begins. Your back is flat, your breathing is restricted by chest pressure, and the arm movements required for positional survival are the same movements that expose you to the Kimura grip. The critical defensive insight is that prevention is vastly more effective than escape once the figure-four is locked — recognizing the attack early and denying the initial wrist capture gives you significantly better survival odds than attempting to fight a fully established Kimura grip while pinned flat. Your defensive priorities must be sequenced: deny the grip first, fight the figure-four second, and when the rotation begins you have one try, then tap.",
     "key_principles": [
       "Prevention over escape — deny the initial wrist capture by keeping your elbows tight to your body and avoiding arm extensions past your torso centerline",
       "Recognize the grip transition early — the moment the attacker releases crossface with their hand, they are likely targeting your arm for the Kimura wrist capture",
@@ -488,7 +488,7 @@
       },
       {
         "action": "Turn into the attacker by bridging toward the Kimura side and recovering knee shield",
-        "when_to_use": "When the rotation has begun but has not reached the point of no return — you still have enough shoulder mobility to turn your body toward the threat",
+        "when_to_use": "At once when the rotation begins, while the shoulder still moves freely; one try, and if the pressure does not go, tap",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Relieves rotational pressure on the shoulder, creates space to recover frames, and may break the attacker's chest pressure enough to re-establish functional half guard",
         "risk": "Requires significant effort from a compromised position — if the bridge is too weak, you expend energy without creating meaningful positional change"
@@ -502,7 +502,7 @@
       },
       {
         "action": "Straighten the captured arm forcefully to remove the figure-four bending angle",
-        "when_to_use": "As a last resort when grip clasping has failed and rotation is beginning — straightening removes the lever arm the figure-four requires",
+        "when_to_use": "Before the rotation begins, when grip clasping has failed — straightening removes the lever arm the figure-four requires; once the arm turns, do not pull it straight, tap",
         "targets_outcome": "Flattened Half Guard/Top",
         "if_successful": "Eliminates the rotational leverage and may allow you to retract the arm to safety, though the attacker may redirect to an Americana",
         "risk": "A straight arm under the figure-four is vulnerable to Americana-direction rotation and hyperextension — this defense trades one danger for another"
@@ -533,7 +533,7 @@
       {
         "error": "Continuing to fight the Kimura grip after the rotation has passed the point of no return",
         "consequence": "Risks catastrophic shoulder injury including rotator cuff tears, dislocation, and labral damage — the flattened position means you cannot generate enough counter-force to reverse an established rotation",
-        "correction": "Tap immediately and clearly when you feel the rotation reach your shoulder's end range — the compressed position means there is very little buffer between discomfort and structural failure"
+        "correction": "Tap immediately and clearly when you cannot stop the rotation, before your shoulder reaches its end range — the compressed position means there is very little buffer between discomfort and structural failure"
       },
       {
         "error": "Using only hand clasping as a permanent defense without working to improve position",
@@ -565,7 +565,7 @@
         "distractors": {
           "plausible": [
             "Only when pain is severe",
-            "Tap only if grip is fully locked"
+            "Tap once the arm goes numb"
           ],
           "trap": [
             "Try to power out first"
@@ -632,12 +632,12 @@
       {
         "phase": "Phase 3: Escape Sequences",
         "focus": "Surviving the locked figure-four and recovering position",
-        "description": "Partner establishes the full Kimura grip at moderate resistance. Practice the complete defensive sequence — clasp hands, bridge toward the attack, hip escape, recover frames. Focus on converting grip defense time into positional improvement rather than static stalling. Include tap timing awareness throughout."
+        "description": "Partner establishes the full Kimura grip at moderate resistance. Practice the complete defensive sequence — clasp hands, bridge toward the attack, hip escape, recover frames. Focus on converting grip defense time into positional improvement rather than static stalling. Include tap timing awareness throughout. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn."
       },
       {
         "phase": "Phase 4: Live Defensive Rounds",
         "focus": "Full-speed Kimura defense from flattened half guard",
-        "description": "Three-minute rounds starting from flattened half guard with partner actively attacking the Kimura. Full resistance both directions. Track survival rate, escape rate, and time spent in danger. Develop the instinctive responses needed when the attack comes at full speed under real pressure."
+        "description": "Three-minute rounds starting from flattened half guard with partner actively attacking the Kimura. Full resistance both directions. The attacker turns slowly in every round. Track your escapes, and count an early tap as the right answer. Develop the instinctive responses needed when the attack comes at full speed under real pressure."
       }
     ],
     "clips": [

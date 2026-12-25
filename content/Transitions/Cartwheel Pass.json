@@ -1,6 +1,6 @@
 {
   "name": "Cartwheel Pass",
-  "description": "Learn Cartwheel Pass in BJJ. Athletic passing technique from Inverted Guard to Side Control. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Cartwheel Pass goes over Inverted Guard into Side Control. Plant the lead hand and commit to the turn, because a pause lets their leg hooks in.",
   "tags": [
     "bjj",
     "transition",
@@ -82,7 +82,7 @@
   ],
   "attacker": {
     "name": "Cartwheel Pass Attacker",
-    "description": "How to execute Cartwheel Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Cartwheel Pass is for you on top of Inverted Guard: step to the side, plant your lead hand beside their hip and swing your legs over theirs.",
     "overview": "The Cartwheel Pass is an athletic and dynamic technique used to bypass inverted guards, particularly the Inverted Guard. When facing an opponent who has inverted with their legs elevated and threatening leg entanglements, the cartwheel motion allows you to vault over their defensive structure entirely, landing directly into side control. This pass exploits a fundamental weakness of inverted guards: while they excel at controlling opponents who engage directly with their legs, they struggle against aerial passes that avoid leg contact altogether.\n\nThe technique requires committing to the cartwheel motion with conviction, as hesitation mid-pass creates vulnerability to being pulled into the guard player's entanglement system. Your hands plant on the mat beside the opponent's hips, and you rotate your body laterally through the air, allowing your legs to clear their elevated guard completely. The landing must be controlled, transitioning immediately into heavy side control pressure before the opponent can reorganize their defensive structure.\n\nStrategically, the Cartwheel Pass functions best as a surprise element within your passing game. Its athletic nature means it cannot be spammed repeatedly without significant energy expenditure. The optimal timing occurs when the guard player has committed deeply to their inversion, creating space beside their body for your hand placement. Attempting the pass when they are actively adjusting or have legs extended toward you significantly reduces success probability and increases counter risk.",
     "key_principles": [
       "Commit fully to the cartwheel motion - hesitation allows opponent to establish leg hooks",
@@ -353,7 +353,7 @@
   },
   "defender": {
     "name": "Cartwheel Pass Defender",
-    "description": "How to defend against Cartwheel Pass in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Facing the Cartwheel Pass while inverted, you keep turning to track the passer and hold one leg out at their hip or shoulder line as a barrier.",
     "overview": "Defending the Cartwheel Pass from bottom inverted guard requires early recognition and proactive leg management. The pass succeeds when the top player finds a clear lane beside your body and vaults over your elevated legs before you can react. Your defensive strategy centers on denying that lane by tracking their lateral movement with your inversion angle, keeping at least one leg extended toward them as a barrier, and maintaining active hip elevation that allows rapid repositioning. The cartwheel's explosive nature means late reactions are almost always insufficient - once the top player is airborne, your options narrow dramatically to damage control rather than prevention.\n\nThe most effective defensive window occurs during the passer's setup phase, before they commit to the cartwheel rotation. During this phase, you can read their circling movement, adjust your inversion to follow, and extend legs to intercept their intended trajectory. If the cartwheel is already in motion, your best options shift to recovering closed guard by wrapping legs as they land, or Granby rolling underneath to reset the engagement entirely. Understanding which defensive response matches each phase of the pass is critical for consistent defense.",
     "key_principles": [
       "Track the passer's lateral movement continuously - rotate your inversion angle to always face the threat and deny clear passing lanes",

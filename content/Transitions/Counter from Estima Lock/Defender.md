@@ -4,7 +4,7 @@
 
 ---
 title: "Counter from Estima Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against Counter from Estima Lock attempts in BJJ. Strategies for maintaining Estima Lock control, grip adjustment, and transitioning when opponent initiates escape."
+description: "With the lock on, expect the Counter from Estima Lock to make space. Keep both hands on your grip, follow their hips, and pass if you must let go."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against Counter from Estima Lock attempts in BJJ. Strategie
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter from Estima Lock Defender",
-  "description": "Defend against Counter from Estima Lock attempts in BJJ. Strategies for maintaining Estima Lock control, grip adjustment, and transitioning when opponent initiates escape.",
+  "description": "With the lock on, expect the Counter from Estima Lock to make space. Keep both hands on your grip, follow their hips, and pass if you must let go.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against Counter from Estima Lock attempts in BJJ. Strategie
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

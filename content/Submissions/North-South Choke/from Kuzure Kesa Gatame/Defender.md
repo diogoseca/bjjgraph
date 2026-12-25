@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Kuzure Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the North-South Choke from Kuzure Kesa Gatame. Learn early recognition cues, frame-based prevention, escape techniques, and when to tap safely."
+description: "The North-South Choke from Kuzure Kesa Gatame starts with an arm sliding under your neck. Frame on their hip and shrimp away before the shoulder sinks in."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Complete defensive guide against the North-South Choke from Kuzure
       "name": "What is the safest way to tap when caught in the North-South Choke from Kuzure Kesa Gatame?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap rapidly and clearly using whichever method is available. The preferred tap is multiple rapid hand taps directly on the opponent's body where they can feel it. If your hands are trapped, use rapid foot taps on the mat or give a clear verbal submission. Do not wait to see if you can escape once you feel blood restriction to the brain - the onset of unconsciousness happens suddenly without warning. Tap early rather than risking going unconscious, especially in training where there is nothing to gain from stubbornness."
+        "text": "Tap rapidly and clearly using whichever method is available. The preferred tap is multiple rapid hand taps directly on the opponent's body where they can feel it. If your hands are trapped, use rapid foot taps on the mat or give a clear verbal submission. Do not wait to see if you can escape once you feel blood restriction to the brain - the onset of unconsciousness happens suddenly without warning. Tap early rather than risking going unconscious: there is nothing to gain from stubbornness."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the North-South Choke from Kuzure
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Kuzure Kesa Gatame Defender",
-  "description": "Complete defensive guide against the North-South Choke from Kuzure Kesa Gatame. Learn early recognition cues, frame-based prevention, escape techniques, and when to tap safely.",
+  "description": "The North-South Choke from Kuzure Kesa Gatame starts with an arm sliding under your neck. Frame on their hip and shrimp away before the shoulder sinks in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Complete defensive guide against the North-South Choke from Kuzure
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from Kuzure Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Kuzure-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Kuzure-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Kuzure-Kesa-Gatame/Defender"
     }
   ]
 }

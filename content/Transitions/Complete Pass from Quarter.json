@@ -1,7 +1,7 @@
 {
   "name": "Complete Pass from Quarter",
   "summary": "The Complete Pass from Quarter Guard is the final guard-passing action in which the top player extracts their trapped leg from a deteriorated quarter guard while maintaining continuous crossface pressure to establish dominant side control.",
-  "description": "Master the Complete Pass from Quarter Guard in BJJ. Expert guide to leg extraction, crossface pressure, and finishing the pass to dominant side control.",
+  "description": "A Complete Pass from Quarter keeps the crossface on while you free the trapped leg in a circle, drive that knee over their hips and settle chest down.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Complete Pass from Quarter Attacker",
-    "description": "Master completing the guard pass from quarter guard top position. Step-by-step guide covering crossface maintenance, leg extraction mechanics, and side control consolidation for finishing the pass decisively.",
+    "description": "The Complete Pass from Quarter is for you on top: push out any knee shield left, add chest pressure and circle the trapped leg back without delay.",
     "overview": "Completing the pass from quarter guard is the top player's highest-priority action from this transitional position. You have already invested significant energy winning the underhook battle, establishing crossface control, and advancing your hips past the opponent's centerline. The complete pass converts that investment into three IBJJF points and access to the side control submission platform. The technique demands coordinated upper body pressure maintenance during leg extraction—the moment you reduce crossface weight to free your leg, the bottom player will attempt to recover frames, insert a knee shield, or initiate sweeps. Your success depends on making the extraction invisible under sustained pressure rather than treating it as a separate phase that telegraphs your intention.",
     "key_principles": [
       "Maintain continuous crossface pressure throughout the entire extraction—never trade upper body control for leg freedom",
@@ -386,7 +386,7 @@
   },
   "defender": {
     "name": "Complete Pass from Quarter Defender",
-    "description": "Defend and counter the complete guard pass from quarter guard bottom. Learn recognition cues, guard recovery techniques, sweep timing, and systematic defensive responses to prevent side control establishment.",
+    "description": "Under the Complete Pass from Quarter, keep your underhook and put the free leg to work. Slip a knee shield in, hip escape, or sweep as their leg comes out.",
     "overview": "Defending the complete pass from quarter guard demands immediate recognition and explosive action—you are one movement away from being pinned in side control with limited escape options. Your remaining leg engagement is minimal, your frames may be compromised, and the top player has significant positional advantage. Despite this disadvantage, the transitional nature of quarter guard creates specific windows of vulnerability for the passer that a prepared defender can exploit. The moment the top player begins extracting their trapped leg, their pressure distribution shifts and their base narrows, creating the optimal timing for guard recovery, sweep attempts, or back take entries that reverse the positional exchange entirely.\n\nSuccess in this defensive position requires understanding that passivity guarantees failure. Every second spent absorbing pressure without counter-action allows the passer to eliminate your remaining defensive structures and complete the pass at their leisure. Your defensive hierarchy should prioritize maintaining your underhook as the primary offensive anchor, using your free leg actively for frames or hooks, and committing to either guard recovery or sweep within the first three seconds of recognizing the pass attempt.",
     "key_principles": [
       "Recognize the pass attempt within one second through pressure changes—increased crossface, hand moving to your knee, or hip advancement signals the extraction is imminent",

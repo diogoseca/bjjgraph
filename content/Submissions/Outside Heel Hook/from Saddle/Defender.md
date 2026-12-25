@@ -32,8 +32,8 @@ description: "Defend against the outside heel hook from saddle with recognition 
     },
     {
       "@type": "HowToStep",
-      "name": "Counter-rotate your body in the opposite direction of the attacker's rotational force to neutralize torque on the knee",
-      "text": "When the figure-four is connected and you feel initial rotational pressure beginning to load your knee If successful: Reduces rotational stress on knee ligaments and may create enough movement to begin working grip breaks",
+      "name": "Turn your body the same way the heel is turned, never against it, to take the twist off the knee",
+      "text": "As soon as the figure-four closes, before the heel turns: one try. Once it turns, tap at once If successful: Reduces rotational stress on knee ligaments and may create enough movement to begin working grip breaks",
       "position": 3
     },
     {
@@ -75,7 +75,7 @@ description: "Defend against the outside heel hook from saddle with recognition 
       "name": "What defenses are available at each stage of an outside heel hook from the saddle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before the grip is established: rotate your knee outward to hide the lateral heel and fight the attacker's hand positioning. During grip transition: use two-on-one grip fighting to strip the heel cup before the figure-four connects. After figure-four is locked: counter-rotate your body to reduce rotational stress while working grip breaks. Once rotation is actively loading the knee: tap immediately, as escape is no longer safely possible at this stage."
+        "text": "Before the grip is established: rotate your knee outward to hide the lateral heel and fight the attacker's hand positioning. During grip transition: use two-on-one grip fighting to strip the heel cup before the figure-four connects. After figure-four is locked but before the heel turns: one try, turn your body with the rotation while you break the grip. Once rotation is actively loading the knee: tap immediately, as escape is no longer safely possible at this stage."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defend against the outside heel hook from saddle with recognition 
       "name": "Why is explosively yanking your leg out dangerous once they have heel control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Explosive leg retraction creates kinetic energy that adds to the rotational force already being applied to your knee by the attacker's grip. Instead of helping you escape, the pulling motion accelerates the very mechanics that cause ligament damage. The correct response is to move your body toward the attacker to reduce extension and rotational stress, then systematically address their grips before attempting any leg movement."
+        "text": "Explosive leg retraction creates kinetic energy that adds to the rotational force already being applied to your knee by the attacker's grip. Instead of helping you escape, the pulling motion accelerates the very mechanics that cause ligament damage. Before the heel turns, move your body toward the attacker and address their grips before attempting any leg movement. Once it turns, do not move: tap at once."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend against the outside heel hook from saddle with recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Saddle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Saddle/Defender"
     }
   ]
 }
@@ -278,12 +278,12 @@ Defending against the outside heel hook from the Saddle is one of the most deman
 - **If successful**: Prevents the submission from being established and forces the attacker to reset their grip sequence
 - **Risk**: Committing both hands to grip fighting removes your ability to post and frame, potentially allowing attacker to tighten positional control
 
-### 3. Counter-rotate your body in the opposite direction of the attacker's rotational force to neutralize torque on the knee
+### 3. Turn your body the same way the heel is turned, never against it, to take the twist off the knee
 
-- **When to use**: When the figure-four is connected and you feel initial rotational pressure beginning to load your knee
+- **When to use**: As soon as the figure-four closes, before the heel turns: one try. Once it turns, tap at once
 - **Targets**: [[Positions/Ashi Garami/Saddle]]
 - **If successful**: Reduces rotational stress on knee ligaments and may create enough movement to begin working grip breaks
-- **Risk**: If counter-rotation is insufficient, you remain in the submission with reduced defensive options and must tap immediately
+- **Risk**: There is no second try: once the heel turns, tap immediately
 
 ### 4. Full leg extraction through hip escape and systematic clearing of attacker's leg configuration
 
@@ -303,8 +303,8 @@ Defending against the outside heel hook from the Saddle is one of the most deman
 <p class="section-subtitle">How do you escape Outside Heel Hook from Saddle?</p>
 
 - Strip attacker's heel cup grip, clear their hip pressure with free leg frame, then extract trapped leg through systematic hip escape to recover closed guard or half guard
-- Counter-rotate your body to relieve rotational stress, fight grips to free the heel, then use free leg to push attacker's hips and create space for leg extraction to open guard
-- Tap immediately and reset when the outside heel hook mechanics are fully engaged and rotational force is loading the knee beyond your ability to defend
+- Before the heel turns, turn your body with the rotation and fight the grips to free the heel, then use free leg to push attacker's hips and create space for leg extraction to open guard
+- Tap immediately and reset when the outside heel hook grip is locked and rotational force begins to load the knee
 
 
 </section>
@@ -341,7 +341,7 @@ After breaking grips and clearing hip pressure, extract the trapped leg through 
 ### 2. Waiting too long to tap when the outside heel hook rotation is engaged
 
 - **Consequence**: Severe knee ligament tears requiring surgical reconstruction and 6-12 months recovery. Heel hook damage typically occurs before significant pain is felt, making delayed tapping extremely dangerous.
-- **Correction**: Tap immediately when you feel rotational force loading the knee joint and your defensive grip fight has been overcome. Training partners and future mat time are worth far more than surviving one submission attempt.
+- **Correction**: Tap immediately when you feel rotational force loading the knee joint, also when your hands are still fighting the grip. Training partners and future mat time are worth far more than surviving one submission attempt.
 
 ### 3. Defending only the outside heel hook without accounting for the attacker's ability to switch to inside heel hook
 

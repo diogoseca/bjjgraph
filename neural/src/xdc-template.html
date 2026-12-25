@@ -18,7 +18,6 @@
   .ng-logo:hover .ng-kbd{opacity:1;color:#9fb0d8;}
   .ng-logo .ng-kbd span{color:inherit;}
   .ng-logo[aria-busy="true"],.ng-search[aria-busy="true"]{color:#fff!important;background:rgba(120,160,255,.16)!important;}
-  @keyframes ngSpin{to{transform:rotate(360deg);}}
   @keyframes ngCount{from{transform:scaleX(1);}to{transform:scaleX(0);}}
   @keyframes ngCardIn{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
   @keyframes ngPulseChip{0%,100%{box-shadow:0 0 0 0 rgba(120,170,255,.5);}50%{box-shadow:0 0 0 6px rgba(120,170,255,0);}}
@@ -48,13 +47,13 @@
 </style>
 <script src="technique-content.js"></script>
 </helmet>
-<div ref="{{ wrapRef }}" style="position:fixed;inset:0;background:#1a1a2e;overflow:hidden;font-family:'Plus Jakarta Sans',sans-serif;cursor:grab;touch-action:none;">
+<div ref="{{ wrapRef }}" style="position:fixed;inset:0;overflow:hidden;font-family:'Plus Jakarta Sans',sans-serif;cursor:grab;touch-action:none;">
   <canvas ref="{{ canvasRef }}" style="position:absolute;inset:0;display:block;width:100%;height:100%;"></canvas>
 
-  <div ref="{{ loaderRef }}" role="status" aria-live="polite" style="position:absolute;inset:0;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;pointer-events:none;">
-    <div style="width:26px;height:26px;border:2px solid rgba(255,255,255,.15);border-top-color:rgba(120,160,255,.9);border-radius:50%;animation:ngSpin .9s linear infinite;"></div>
-    <div style="font-size:11px;font-weight:600;letter-spacing:.06em;color:#8b97b0;">Loading the graph&#8230;</div>
-  </div>
+  <!-- Said to a screen reader; on the screen the page's own outline of the map stands here, seen through this box until the app
+       takes the loader away (boot; source/quartz/opening.inline.ts). No words and no spinner, which would show and go again (v1.425.0);
+       under reduced motion, where no outline stands, and in high contrast the words come after a second (helmet.html). -->
+  <div ref="{{ loaderRef }}" class="ng-loading" role="status" aria-live="polite" style="position:absolute;inset:0;display:grid;place-items:center;font-size:13px;color:#8b97b0;opacity:0;pointer-events:none;">Loading the graph&#8230;</div>
 
   <!-- dominance flash overlay -->
   <div ref="{{ fxRef }}" style="position:absolute;inset:0;pointer-events:none;opacity:0;"></div>
@@ -173,10 +172,13 @@
          privacy, stars, and feedback should be a final line under the user card"). Its home is inside `.ng-you`, so the rules
          that hide you on a short phone hide it too. The badge's menu (v1.94.0 to v1.408.x) is gone (app.src.jsx `_footPress`).
          The slab keeps the old row's handles (`data-explore-stats`, `data-b="due"`): it IS that row, moved to the foot. -->
+    <!-- A GUEST'S FOOT (v1.418.0) is these same parts in another order (helmet.html, `[data-guest]`): "Create account" with the
+         log-in link beside it, then the avatar with the day's goal in the place of the name, then the last line. -->
     <div ref="{{ accountRef }}" class="ng-acctwrap">
+      <button type="button" class="ng-join" onClick="{{ openJoin }}">Create account</button>
       <div ref="{{ goalSlabRef }}" class="ng-goal" data-goal-slab="1" data-explore-stats="1">
         <button type="button" class="ng-goal-go ngStat" data-b="due" onClick="{{ openGoal }}" style="pointer-events:auto;">
-          <span class="ng-goal-txt"><span class="ng-goal-line" data-goal-line="1"></span><span class="ng-goal-thr" aria-hidden="true"><i></i></span></span>
+          <span class="ng-goal-txt"><span class="ng-goal-line" data-goal-line="1"></span><span class="ng-goal-thr" aria-hidden="true"><i></i></span><small data-goal-kept="1"></small></span>
           <span class="ng-goal-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"></path></svg></span>
         </button>
       </div>
@@ -188,7 +190,7 @@
         <button type="button" class="ng-you-cog" data-you-cog="1" aria-label="Settings" title="Settings" onClick="{{ openCog }}">
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg>
         </button>
-        <div class="ng-last" data-last-line="1" onClick="{{ openLast }}"><button type="button" data-last="feedback">Feedback</button><button type="button" data-last="terms">Terms</button><button type="button" data-last="privacy">Privacy</button><a ref="{{ ghChipRef }}" data-gh-chip="1" href="https://github.com/diogoseca/bjjgraph" target="_blank" rel="noopener" aria-label="GitHub: star the project"><i>GitHub </i><span data-gh-label="1">★</span></a></div>
+        <div class="ng-last" data-last-line="1" onClick="{{ openLast }}"><button type="button" data-last="feedback">Feedback</button><button type="button" data-last="terms">Terms</button><button type="button" data-last="privacy">Privacy</button><button type="button" data-last="contact">Contact</button><a ref="{{ ghChipRef }}" data-gh-chip="1" href="https://github.com/diogoseca/bjjgraph" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub: star the project"><span data-gh-label="1">★</span></a></div>
       </div>
     </div>
   </div>

@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { existsSync, readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 import { ngWireConcepts } from "../../neural/src/wire-keys.src.js"
 import { bootVideoCards, CARD, installPlayerStub } from "../fixtures/video-cards"
 
@@ -110,6 +110,7 @@ const scene = (page: Page) => page.evaluate(() => {
 
 /** A touch tap at the target's measured centre, refused unless the target (or a child) owns that point. */
 async function tap(page: Page, selector: string, what: string) {
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts); the mouse asks it itself
   const hit = await page.evaluate(sel => {
     const el = document.querySelector(sel)!, r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2
     const top = document.elementFromPoint(x, y)

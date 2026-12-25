@@ -4,7 +4,7 @@
 
 ---
 title: "Fight to Inside Ashi from Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Guide to defending against Inside Ashi degradation from Saddle top. Maintain dominant entanglement through hip pressure, leg configuration management, and strategic submission timing."
+description: "In the Fight to Inside Ashi from Saddle you hold the Saddle. Keep your hips heavy on the trapped leg, close the figure four and attack the heel if it shows."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Guide to defending against Inside Ashi degradation from Saddle top
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Fight to Inside Ashi from Saddle Defender",
-  "description": "Guide to defending against Inside Ashi degradation from Saddle top. Maintain dominant entanglement through hip pressure, leg configuration management, and strategic submission timing.",
+  "description": "In the Fight to Inside Ashi from Saddle you hold the Saddle. Keep your hips heavy on the trapped leg, close the figure four and attack the heel if it shows.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Guide to defending against Inside Ashi degradation from Saddle top
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

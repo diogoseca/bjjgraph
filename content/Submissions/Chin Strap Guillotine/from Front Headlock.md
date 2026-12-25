@@ -4,7 +4,7 @@
 
 ---
 title: "Chin Strap Guillotine from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the Chin Strap Guillotine in BJJ. High-control choke targeting the neck from front headlock positions with figure-four grip and shoulder drive mechanics."
+description: "The Chin Strap Guillotine from Front Headlock slips a forearm under their chin to your other biceps. Hold the chin in and close slowly with your shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Chin Strap Guillotine in BJJ. High-control choke target
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chin Strap Guillotine from Front Headlock",
-  "description": "Master the Chin Strap Guillotine in BJJ. High-control choke targeting the neck from front headlock positions with figure-four grip and shoulder drive mechanics.",
+  "description": "The Chin Strap Guillotine from Front Headlock slips a forearm under their chin to your other biceps. Hold the chin in and close slowly with your shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Chin Strap Guillotine in BJJ. High-control choke target
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Chin Strap Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/Chin-Strap-Guillotine-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Chin Strap Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/Chin-Strap-Guillotine/from-Front-Headlock" }
   ]
 }
 </script>
@@ -65,8 +65,8 @@ description: "Master the Chin Strap Guillotine in BJJ. High-control choke target
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Chin Strap Guillotine from Front Headlock",
-  "description": "A front-headlock blood choke in which the attacker threads a forearm beneath the opponent's chin, locks a figure-four grip, then pulls the chin toward the chest while driving the shoulder into the neck to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "A front-headlock blood choke in which the attacker threads a forearm beneath the opponent's chin, locks a figure-four grip, then holds the chin at the chest and brings the shoulder slowly against the side of the neck to compress both carotid arteries.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -75,7 +75,7 @@ description: "Master the Chin Strap Guillotine in BJJ. High-control choke target
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**A front-headlock blood choke in which the attacker threads a forearm beneath the opponent's chin, locks a figure-four grip, then pulls the chin toward the chest while driving the shoulder into the neck to compress both carotid arteries.**
+**A front-headlock blood choke in which the attacker threads a forearm beneath the opponent's chin, locks a figure-four grip, then holds the chin at the chest and brings the shoulder slowly against the side of the neck to compress both carotid arteries.**
 <div class="principle-meta">
 <span class="meta-chip">Choke</span>
 <span class="meta-chip">Blood Choke</span>
@@ -92,9 +92,9 @@ description: "Master the Chin Strap Guillotine in BJJ. High-control choke target
 
 <section id="overview" class="content-section">
 
-As a front headlock finish, the chin strap earns its keep precisely when an opponent's strong posture or buried chin shuts down the standard guillotine grip. You wrap the arm around the opponent's head with the choking arm passing under the chin and connecting to the bicep of the opposite arm, and unlike the standard guillotine where you clasp a guillotine grip, this variation creates a unique angle of attack by cupping the opponent's chin and pulling it toward your chest while simultaneously driving your shoulder into their neck. This technique is particularly effective when the opponent has good posture defense against traditional guillotines or when they're attempting to pass your guard with their head positioned to one side. The chin strap creates tremendous pressure on both the carotid arteries and the windpipe, making it a high-percentage finishing option from various front headlock scenarios.
+As a front headlock finish, the chin strap earns its keep precisely when an opponent's strong posture or buried chin shuts down the standard guillotine grip. You wrap the arm around the opponent's head with the choking arm passing under the chin and connecting to the bicep of the opposite arm, and unlike the standard guillotine where you clasp a guillotine grip, this variation creates a unique angle of attack by cupping the opponent's chin and holding it at your chest while your shoulder comes slowly against the side of their neck. This technique is particularly effective when the opponent has good posture defense against traditional guillotines or when they're attempting to pass your guard with their head positioned to one side. The chin strap puts its pressure on the two sides of the neck and stays off the windpipe, making it a high-percentage finishing option from various front headlock scenarios.
 
-The submission works exceptionally well in no-gi situations where collar grips are unavailable, and it can be applied from standing positions, turtle attacks, or guard pull situations where you've secured front headlock control. The figure-four grip configuration provides superior control compared to standard guillotine clasps, as it allows independent action of both arms - one pulling the chin while the other drives the head forward. This dual-action mechanism creates a scissoring compression that is extremely difficult to defend once fully locked. The chin strap has become a staple in modern front headlock systems, offering a reliable finishing option when traditional guillotine grips are stripped or when the opponent's chin defense prevents standard entries.
+The submission works exceptionally well in no-gi situations where collar grips are unavailable, and it can be applied from standing positions, turtle attacks, or guard pull situations where you've secured front headlock control. The figure-four grip configuration provides superior control compared to standard guillotine clasps, as it allows independent action of both arms - one holding the chin while the other keeps the head from slipping back. This dual-action mechanism creates a scissoring compression that is extremely difficult to defend once fully locked. The chin strap has become a staple in modern front headlock systems, offering a reliable finishing option when traditional guillotine grips are stripped or when the opponent's chin defense prevents standard entries.
 
 **Starting Position**: [[Positions/Front Headlock]] · **From**: [[Positions/Front Headlock]] (Top)
 
@@ -156,11 +156,11 @@ The submission works exceptionally well in no-gi situations where collar grips a
 
 - Secure front headlock control with opponent's head positioned to one side of your body before attempting the chin strap thread
 
-- Thread the choking arm under the chin with palm facing up toward opponent's far ear, ensuring wrist blade crosses the front of the throat
+- Thread the choking arm under the chin with palm facing up toward opponent's far ear, until the wrist is past the windpipe
 
 - Connect the choking hand to the bicep of the opposite arm creating a figure-four configuration with opposite hand behind opponent's head
 
-- Pull the chin toward your chest while simultaneously driving your shoulder into opponent's neck for bilateral carotid compression
+- Hold the chin at your chest and bring your shoulder slowly against the side of opponent's neck, so that both sides are pressed
 
 - Maintain hip pressure and prevent opponent from turning away or posturing out using sprawl weight or guard closure
 
@@ -182,7 +182,7 @@ The submission works exceptionally well in no-gi situations where collar grips a
 
 - **Pull the chin toward your chest**: With the grip secured, begin to pull their chin in toward your chest using your choking arm. At the ...
 
-- **Drive shoulder pressure into the neck**: As you pull the chin, simultaneously drive your shoulder (on the choking arm side) forward and down ...
+- **Close the side of the neck with your shoulder**: As you hold the chin in, bring your shoulder (on the choking arm side) slowly against the side of th...
 
 - **Control hips and prevent escape**: While maintaining the upper body control and choke, use your legs to control opponent's hips. If in ...
 
@@ -194,10 +194,10 @@ The submission works exceptionally well in no-gi situations where collar grips a
 
 - **Attempting to finish the choke with the chin on top of your forearm rather than under it**
   - Consequence: This creates a painful but ineffective neck crank rather than a proper blood choke. Opponent can endure much longer and may not tap.
-  - Correction: Ensure your forearm is positioned under the chin with your wrist deep beneath their jaw. Your arm should be cutting across the front of their throat, not pushing their chin back. Take time in the setup to get the proper depth.
+  - Correction: Ensure your forearm is positioned under the chin with your wrist deep beneath their jaw. Your forearm should pass the windpipe and lie against the side of the neck, not push their chin back. Take time in the setup to get the proper depth.
 
 - **Applying the choke with sudden jerking or spiking motion**
-  - Consequence: Can cause severe neck injury, cervical spine damage, or whiplash. This is extremely dangerous and unacceptable in training.
+  - Consequence: Can cause severe neck injury, cervical spine damage, or whiplash. This is extremely dangerous and unacceptable.
   - Correction: Apply all pressure slowly and progressively over 3-5 seconds minimum. There should never be any sudden movements or jerking. Communicate with your partner and respect the tap immediately.
 
 - **Failing to secure the proper grip before attempting to finish**
@@ -226,7 +226,7 @@ The submission works exceptionally well in no-gi situations where collar grips a
 
 - Never pull straight back against the choking arm as this tightens the choke - instead move perpendicular to the force by circling, turning, or rolling
 
-- Recognize the difference between early-stage defense (preventing the grip) and late-stage defense (surviving the locked choke) and adjust your response accordingly
+- Recognize the difference between early-stage defense (preventing the grip) and late-stage defense (loosening a grip that is closing) and adjust your response accordingly; once the choke is sealed, tap
 
 - Stay calm under pressure and work systematically rather than panicking, as explosive uncontrolled movements often accelerate the choke and waste energy
 
@@ -256,7 +256,7 @@ The submission works exceptionally well in no-gi situations where collar grips a
 
 - Posture up with explosive hip extension while using both hands to peel the choking arm off your chin, then immediately create distance and recover standing position
 
-- Roll through toward the choking arm side to disrupt the choking angle, then use the momentum to recover guard or create a scramble
+- Before the choke is sealed, roll through toward the choking arm side to disrupt the choking angle, then use the momentum to recover guard or create a scramble
 
 
 </section>
@@ -273,7 +273,7 @@ The submission works exceptionally well in no-gi situations where collar grips a
 **Turtle Attack Chin Strap**: When opponent is in turtle position and you have front headlock control from the side or behind. Thread your arm under their chin from the side angle. This variation often requires more aggressive hip control with your legs wrapping around their hips or establishing a body triangle to prevent them from rolling away. (When to use: When opponent turtles to defend guard passes or when you're attacking turtle position from top. Particularly effective when opponent is hiding their neck from traditional chokes.)
 
 
-**Guard Pull Chin Strap**: Initiated by pulling guard with front headlock control already established. As you pull guard, immediately establish the chin strap grip while closing your guard or establishing leg control. This variation combines the submission with a guard pull entry, making it useful in competition when you want to avoid extended standing grappling. (When to use: When you secure front headlock control from standing but want to pull guard rather than maintain the standing position. Common in gi and no-gi sport BJJ.)
+**Guard Pull Chin Strap**: Initiated by pulling guard with front headlock control already established. Sit to guard first, without pulling on the neck, then establish the chin strap grip while closing your guard or establishing leg control. This variation combines the submission with a guard pull entry, making it useful in competition when you want to avoid extended standing grappling. (When to use: When you secure front headlock control from standing but want to pull guard rather than maintain the standing position. Common in gi and no-gi sport BJJ.)
 
 
 **Arm-In Chin Strap**: A hybrid variation where opponent's arm is trapped inside your chin strap configuration. This makes the choke even tighter and removes one of their primary defensive tools. The trapped arm also sets up transitions to other submissions if the choke is defended. (When to use: When opponent's arm gets trapped during the setup or when you can intentionally trap their defending arm as you establish the chin strap. More common from turtle or scramble positions.)

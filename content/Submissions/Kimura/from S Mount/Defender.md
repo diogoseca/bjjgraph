@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from S Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura from S Mount in BJJ. Recognition cues, arm protection strategies, escape techniques, and critical safety principles for grapplers at all levels."
+description: "Against the Kimura from S Mount, grip your own collar or belt and pin the elbow to your ribs. Frame on their near hip with the free hand and hip escape."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Kimura from S Mount in BJJ. Recognition cues, a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from S Mount Defender",
-  "description": "Defend against the Kimura from S Mount in BJJ. Recognition cues, arm protection strategies, escape techniques, and critical safety principles for grapplers at all levels.",
+  "description": "Against the Kimura from S Mount, grip your own collar or belt and pin the elbow to your ribs. Frame on their near hip with the free hand and hip escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Defend against the Kimura from S Mount in BJJ. Recognition cues, a
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from S Mount",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-S-Mount"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-S-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-S-Mount/Defender"
     }
   ]
 }
@@ -192,7 +192,7 @@ Defending against the Kimura from S Mount is one of the most challenging defensi
 - Use your free hand to control the opponent's near hip, creating frames that enable hip escape movement
 - Time defensive actions to the opponent's grip transitions when their control is momentarily weakened
 - Hip escape toward opponent's legs to create distance and disrupt the perpendicular S Mount angle
-- Tap immediately if the figure-four is locked and rotation has begun past your comfortable range of motion
+- Tap immediately if the figure-four is locked and the rotation begins
 
 
 </section>
@@ -244,7 +244,7 @@ Defending against the Kimura from S Mount is one of the most challenging defensi
 <p class="section-subtitle">How do you escape Kimura from S Mount?</p>
 
 - Hip escape toward opponent's legs during grip transition to recover closed guard position
-- Bridge and turn to disrupt S Mount angle, then extract trapped arm and recover to half guard or mount bottom
+- Before the rotation begins, bridge and turn to disrupt the S Mount angle, then extract trapped arm and recover to half guard or mount bottom
 - Pull trapped arm back aggressively during opponent's grip change and immediately frame to create distance
 
 

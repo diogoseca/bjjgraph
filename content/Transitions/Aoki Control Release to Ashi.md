@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Control Release to Ashi | BJJ Technique | BJJ Graph"
-description: "The Aoki holder removes finishing pressure and opens the foot grip while retaining the Ashi Garami leg connection, returning to control before choosing a new attack."
+description: "The Aoki Control Release to Ashi lets go of a foot lock but not of the legs. The bottom player eases off, opens the grip and is back in Ashi Garami."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Aoki holder removes finishing pressure and opens the foot grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Control Release to Ashi",
-  "description": "The Aoki holder removes finishing pressure and opens the foot grip while retaining the Ashi Garami leg connection, returning to control before choosing a new attack.",
+  "description": "The Aoki Control Release to Ashi lets go of a foot lock but not of the legs. The bottom player eases off, opens the grip and is back in Ashi Garami.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "The Aoki holder removes finishing pressure and opens the foot grip
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Aoki Control Release to Ashi", "item": "https://bjjgraph.org/Transitions/Aoki-Control-Release-to-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Aoki holder removes finishing pressure and opens the foot grip
   "@type": "DefinedTerm",
   "name": "Aoki Control Release to Ashi",
   "description": "The Aoki holder removes finishing pressure and opens the foot grip while retaining the Ashi Garami leg connection, returning to control before choosing a new attack.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Ushiro Ashi-Garami Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the sweep from Ushiro Ashi-Garami bottom to achieve mount. Learn grip control, timing windows, hip drive mechanics, and leg extraction for this high-reward leg entanglement reversal."
+description: "The Sweep from Ushiro Ashi-Garami turns your hips toward them. Strip the heel hook grip, post your free leg and drive through, then pull the caught leg out."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the sweep from Ushiro Ashi-Garami bottom to achieve mount.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Ushiro Ashi-Garami Attacker",
-  "description": "Execute the sweep from Ushiro Ashi-Garami bottom to achieve mount. Learn grip control, timing windows, hip drive mechanics, and leg extraction for this high-reward leg entanglement reversal.",
+  "description": "The Sweep from Ushiro Ashi-Garami turns your hips toward them. Strip the heel hook grip, post your free leg and drive through, then pull the caught leg out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the sweep from Ushiro Ashi-Garami bottom to achieve mount.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

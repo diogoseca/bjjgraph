@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Harness | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Harness in BJJ. Complete guide to grip transitions, choking mechanics, defense strategies, and safety protocols."
+description: "The Rear Naked Choke from Harness walks your choking arm toward the neck bit by bit. Clear the hands on your wrist, slide under the chin and lock a figure four."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Harness in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Harness",
-  "description": "Master the Rear Naked Choke from Harness in BJJ. Complete guide to grip transitions, choking mechanics, defense strategies, and safety protocols.",
+  "description": "The Rear Naked Choke from Harness walks your choking arm toward the neck bit by bit. Clear the hands on your wrist, slide under the chin and lock a figure four.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Rear Naked Choke from Harness in BJJ. Complete guide to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Harness", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Harness" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Harness", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Harness" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Rear Naked Choke from Harness in BJJ. Complete guide to
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Harness",
   "description": "The Rear Naked Choke from Harness is a blood choke finished from back control, threading the seatbelt's over-the-shoulder arm under the opponent's chin to compress both carotid arteries and force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -205,7 +205,7 @@ Strategically, this creates a cascading dilemma system. The opponent must commit
 
 - **Apply the squeeze with proper body mechanics**: Generate choking pressure by expanding your chest forward while pulling your elbows back and togethe...
 
-- **Adjust angle and maintain pressure until tap**: If the initial squeeze does not produce a tap, micro-adjust by angling your body slightly to one sid...
+- **Adjust the angle, then hold for the tap**: If they are still fighting after the first squeeze, one side of the neck is not closed: micro-adjust...
 
 
 ### Common Mistakes

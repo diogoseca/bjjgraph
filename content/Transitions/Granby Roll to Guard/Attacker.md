@@ -4,7 +4,7 @@
 
 ---
 title: "Granby Roll to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The turtled player rolls across the shoulder and upper back, keeps weight off the neck, and reinserts the legs to recover facing closed or open guard under controlled contact."
+description: "In the Granby Roll to Guard, first check that your head and rolling shoulder can move. Then roll, bring your hips through and put your knees between you."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The turtled player rolls across the shoulder and upper back, keeps
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Granby Roll to Guard Attacker",
-  "description": "The turtled player rolls across the shoulder and upper back, keeps weight off the neck, and reinserts the legs to recover facing closed or open guard under controlled contact.",
+  "description": "In the Granby Roll to Guard, first check that your head and rolling shoulder can move. Then roll, bring your hips through and put your knees between you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "The turtled player rolls across the shoulder and upper back, keeps
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

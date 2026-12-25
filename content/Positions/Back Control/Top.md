@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control Top | BJJ Position Guide | BJJ Graph"
-description: "Master attacking from back control in BJJ. Learn hook control, harness grip, submission entries, and systematic breakdown of this dominant 4-point position."
+description: "Back Control Top keeps your chest tight to their back, feet inside their thighs. Stop them turning to face you and control their arms to win the hand fight."
 ---
 
 
@@ -78,7 +78,7 @@ description: "Master attacking from back control in BJJ. Learn hook control, har
       "name": "What happens if you placing hooks too high near opponent's hips instead of deep inside their thighs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Allows opponent to easily clear hooks by turning their knees inward, pushing your feet away with their hands, or executing basic escapes The correct approach is: Insert hooks deep with feet crossing inside opponent's thighs near groin area, toes pointing outward for maximum control and hook retention"
+        "text": "Allows opponent to easily clear hooks by turning their knees inward, pushing your feet away with their hands, or executing basic escapes The correct approach is: Insert hooks deep with both feet inside opponent's thighs near groin area, never crossed, toes pointing outward for maximum control and hook retention"
       }
     },
     {
@@ -115,7 +115,7 @@ description: "Master attacking from back control in BJJ. Learn hook control, har
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control Top",
-  "description": "Master attacking from back control in BJJ. Learn hook control, harness grip, submission entries, and systematic breakdown of this dominant 4-point position.",
+  "description": "Back Control Top keeps your chest tight to their back, feet inside their thighs. Stop them turning to face you and control their arms to win the hand fight.",
   "alternateName": ["Back Mount", "Rear Mount"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master attacking from back control in BJJ. Learn hook control, har
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Back Control Top",
-      "item": "https://bjjgraph.org/Positions/Back-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Back-Control/Top"
     }
   ]
 }
@@ -314,7 +314,7 @@ The attacking methodology from back control follows a layered approach. First, e
 ### 2. Placing hooks too high near opponent's hips instead of deep inside their thighs
 
 - ❌ **Consequence**: Allows opponent to easily clear hooks by turning their knees inward, pushing your feet away with their hands, or executing basic escapes
-- ✅ **Correction**: Insert hooks deep with feet crossing inside opponent's thighs near groin area, toes pointing outward for maximum control and hook retention
+- ✅ **Correction**: Insert hooks deep with both feet inside opponent's thighs near groin area, never crossed, toes pointing outward for maximum control and hook retention
 
 ### 3. Breaking harness grip prematurely to attack neck before establishing dominant positional control
 

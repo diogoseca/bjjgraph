@@ -4,7 +4,7 @@
 
 ---
 title: "Dogfight Position Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The bottom player counters a leg-weave pass by establishing an underhook and far-leg connection, then rising into dogfight without assuming a completed sweep."
+description: "To reach Dogfight Position from under a leg weave, frame first to make room. Get the underhook, connect to the far leg, then come up on your elbow and knee."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The bottom player counters a leg-weave pass by establishing an und
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Dogfight Position Attacker",
-  "description": "The bottom player counters a leg-weave pass by establishing an underhook and far-leg connection, then rising into dogfight without assuming a completed sweep.",
+  "description": "To reach Dogfight Position from under a leg weave, frame first to make room. Get the underhook, connect to the far leg, then come up on your elbow and knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "The bottom player counters a leg-weave pass by establishing an und
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

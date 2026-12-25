@@ -1,6 +1,6 @@
 {
   "name": "Arm Triangle from Turtle",
-  "description": "Master the arm triangle choke from turtle position in BJJ. Learn setup mechanics, grip transitions, and finishing details for this blood choke attack.",
+  "description": "The Arm Triangle from Turtle reaches under their chin and drives the near arm into the neck. Lock the figure four, then take them off their turtle base.",
   "tags": [
     "bjj",
     "submission",
@@ -142,7 +142,7 @@
   ],
   "attacker": {
     "name": "from Turtle Attacker",
-    "description": "Learn to attack the arm triangle choke from turtle top position. Step-by-step setup, grip mechanics, and finishing details for this high-percentage blood choke.",
+    "description": "Arm Triangle from Turtle: your weight stays on their back while the arm goes under the chin. Then move them to side or back and walk your hips in.",
     "overview": "Attacking the arm triangle from turtle requires a methodical approach that combines upper body control with systematic transitions to a finishing position. The key challenge is converting the initial grip setup into a completed choke, since the opponent's four-point base provides structural resistance to the squeeze. The attacker must first establish dominant chest-to-back contact, thread the choking arm while maintaining pressure, lock the figure-four configuration, and then transition the opponent off their base before applying finishing pressure. Success depends on reading the opponent's defensive reactions and choosing the correct flattening method—walking over, driving to the near side, or rolling them—based on their weight distribution and defensive posture.",
     "key_principles": [
       "Maintain heavy chest-to-back pressure throughout the setup to limit opponent's defensive options and mobility",
@@ -187,7 +187,7 @@
       {
         "step_number": 5,
         "action": "Transition opponent off their turtle base",
-        "description": "With the grip secured, begin transitioning the opponent to their side or back. Walk your hips toward their head while driving your shoulder into them, or step over their body to the far side using a walkover motion. The goal is to collapse the four-point turtle base so the opponent ends on their side or back, where the squeeze becomes effective. Follow their body as it turns, maintaining the grip throughout.",
+        "description": "With the grip secured, begin transitioning the opponent to their side or back. Walk your hips toward their head while driving your shoulder into them, or step over their body to the far side using a walkover motion. The goal is to collapse the four-point turtle base so the opponent ends on their side or back, where the squeeze becomes effective. Follow their body as it turns with the grip closed and without squeezing: their neck turns with it.",
         "timing": "3-5 seconds for controlled transition"
       },
       {
@@ -199,8 +199,8 @@
       {
         "step_number": 7,
         "action": "Apply finishing squeeze",
-        "description": "With the position established, walk your hips toward the opponent's head in small steps while squeezing your elbows together. Drive your choking shoulder forward and down into the trapped arm, compressing both carotid arteries simultaneously. The pressure should be progressive and steady, not explosive. The finish comes from structural pressure through your skeleton, not muscular effort. Monitor for tap signals throughout.",
-        "timing": "3-5 seconds of progressive pressure to finish"
+        "description": "With the position established, walk your hips toward the opponent's head in small steps while squeezing your elbows together. Drive your choking shoulder forward and down into the trapped arm, compressing both carotid arteries simultaneously. The pressure should be progressive and steady, not explosive. The finish comes from structural pressure through your skeleton, not muscular effort. Once their shoulder and your arm have closed both sides of the neck, stop walking, keep that pressure and wait for the tap. Open your arms at once when it comes, or if they go limp or quiet.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -213,13 +213,13 @@
       {
         "counter": "Opponent attempts explosive standup to break the grip before it locks",
         "effectiveness": "Medium",
-        "your_response": "Follow their upward movement while maintaining the choking arm position. As they stand, use their momentum to drag them back down or transition to a standing arm triangle finish. Keep hips connected to prevent full separation.",
+        "your_response": "Follow their upward movement while maintaining the choking arm position. As they stand, do not drag them down by the neck: go up with them, the grip closed and not squeezed, and bring them down slowly, or let go. Keep hips connected to prevent full separation.",
         "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent rolls through to guard to escape the choke and create distance",
         "effectiveness": "Medium",
-        "your_response": "Maintain the grip through the roll and finish in the new position. If they recover closed guard, the arm triangle is still viable from inside guard with proper head positioning and hip pressure.",
+        "your_response": "Keep the grip closed through the roll without squeezing, and close the choke slowly when you both lie still. If they recover closed guard, the arm triangle is still viable from inside guard with proper head positioning and hip pressure.",
         "targets_outcome": "Closed Guard/Top"
       },
       {
@@ -280,7 +280,7 @@
       {
         "phase": "Phase 4: Live Integration and Chain Attacks",
         "focus": "Incorporating arm triangle into turtle attack sequences",
-        "description": "Positional sparring from turtle top where you combine the arm triangle with back takes, anacondas, darces, and other turtle attacks. When opponents defend one attack, flow into the arm triangle as a secondary option. Develop the timing to recognize when the arm triangle opportunity presents itself during live exchanges and execute at competition speed."
+        "description": "Positional sparring from turtle top where you combine the arm triangle with back takes, anacondas, darces, and other turtle attacks. When opponents defend one attack, flow into the arm triangle as a secondary option. Develop the timing to recognize when the arm triangle opportunity presents itself during live exchanges; only the way to the grip may be quick."
       }
     ],
     "flashcards": [
@@ -301,7 +301,7 @@
       },
       {
         "question": "Why must you break your opponent off their turtle base before applying the finishing squeeze?",
-        "answer": "The four-point turtle base distributes the opponent's weight across their hands and knees, creating structural resistance that prevents full carotid occlusion. The base allows the opponent to resist the squeeze by posting and maintaining skeletal alignment. Transitioning them to their side or back eliminates this structural support, allowing your shoulder pressure and body weight to drive directly into the choke configuration and close both arteries effectively.",
+        "answer": "The four-point turtle base distributes the opponent's weight across their hands and knees, creating structural resistance that prevents full carotid occlusion. The base allows the opponent to resist the squeeze by posting and maintaining skeletal alignment. Transitioning them to their side or back eliminates this structural support, so that a slow squeeze closes both sides of the neck.",
         "safety_critical": false,
         "answer_line": "Break their base, then squeeze",
         "distractors": {
@@ -376,9 +376,9 @@
       },
       {
         "question": "Your opponent rolls as you lock the arm triangle from turtle—do you follow the roll or release?",
-        "answer": "Follow the roll while maintaining the figure-four grip. As the opponent rolls, use their momentum to transition with them, often ending in a superior finishing position on the far side. Keep your chest-to-chest connection throughout the roll and your elbows tight to prevent the grip from loosening. The arm triangle remains effective after a roll because the arm-and-shoulder compression does not change with body orientation. Releasing allows the opponent to recover guard for free, wasting your positional advantage.",
+        "answer": "Follow the roll with the figure-four closed and without squeezing: their own movement tightens it. As the opponent rolls, use their momentum to transition with them, often ending in a superior finishing position on the far side. Keep your chest-to-chest connection throughout the roll and your elbows tight to prevent the grip from loosening. The arm triangle remains effective after a roll because the arm-and-shoulder compression does not change with body orientation. Releasing allows the opponent to recover guard for free, wasting your positional advantage.",
         "safety_critical": false,
-        "answer_line": "Follow the roll, keep the grip",
+        "answer_line": "Follow the roll, do not squeeze",
         "distractors": {
           "plausible": [
             "Base out to stop the roll",
@@ -610,7 +610,7 @@
   },
   "defender": {
     "name": "from Turtle Defender",
-    "description": "Learn to defend and escape the arm triangle choke from turtle. Recognition cues, escape timing, and defensive techniques to prevent the finish.",
+    "description": "Turtled against the Arm Triangle, tuck your chin, swim the trapped arm free before the grip locks, or sit through to guard as they move to finish.",
     "overview": "Defending the arm triangle from turtle requires early recognition and immediate action before the attacker can lock the figure-four grip and transition to a finishing position. The defender's priorities shift through three phases: preventing the arm thread, disrupting the grip lock, and escaping if the choke is established. The turtle position offers unique defensive advantages because the four-point base provides structural resistance to the finishing squeeze, buying time that other positions do not. However, the defender must use this time actively rather than passively absorbing pressure. Successful defense combines chin protection, arm extraction techniques, and explosive positional escapes timed to the attacker's transition attempts.",
     "key_principles": [
       "Recognize the arm triangle setup early by monitoring for the choking arm threading under your chin and defend before the grip locks",
@@ -713,7 +713,7 @@
       },
       {
         "question": "When should you tap to an arm triangle, and what are the proper signals to use?",
-        "answer": "Tap as soon as you feel bilateral pressure on both sides of your neck combined with lightheadedness or vision changes, which indicate carotid compression. Do not wait for pain, as blood chokes can cause unconsciousness without significant pain. Use clear tap signals: multiple rapid hand taps on the opponent or mat, verbal tap statement, or foot taps. If you cannot tap with hands due to the arm being trapped, use verbal tap or foot taps immediately. Never try to tough out a locked arm triangle.",
+        "answer": "Tap as soon as you feel pressure on both sides of your neck that you cannot relieve, which indicates carotid compression. Do not wait for pain, lightheadedness or vision changes, as blood chokes can cause unconsciousness without significant pain. Use clear tap signals: multiple rapid hand taps on the opponent or mat, verbal tap statement, or foot taps. If you cannot tap with hands due to the arm being trapped, use verbal tap or foot taps immediately. Never try to tough out a locked arm triangle.",
         "safety_critical": true,
         "answer_line": "Tap early, hand or verbal signal",
         "distractors": {

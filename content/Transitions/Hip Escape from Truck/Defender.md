@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Truck Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the hip escape from truck as the top player. Maintain truck control through boot pressure management, leg entanglement adjustments, and strategic transitions to back control."
+description: "Against the Hip Escape from Truck, add boot pressure and drive your hips forward. As they circle the leg out, fold it for a calf slicer or take the back."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Counter the hip escape from truck as the top player. Maintain truc
     {
       "@type": "HowToStep",
       "name": "Attack calf slicer on trapped leg during extraction attempt",
-      "text": "When bottom player begins circular leg extraction motion. Their movement creates angles that can be exploited for calf slicer by extending their trapped leg while they are focused on escape mechanics. If successful: Bottom player must abandon escape and defend the calf slicer, resetting you to full truck control with submission pressure",
+      "text": "When bottom player begins circular leg extraction motion. Their movement creates angles that can be exploited for calf slicer by folding their trapped leg while they are focused on escape mechanics. If successful: Bottom player must abandon escape and defend the calf slicer, resetting you to full truck control with submission pressure",
       "position": 3
     },
     {
@@ -96,7 +96,7 @@ description: "Counter the hip escape from truck as the top player. Maintain truc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Truck Defender",
-  "description": "Counter the hip escape from truck as the top player. Maintain truck control through boot pressure management, leg entanglement adjustments, and strategic transitions to back control.",
+  "description": "Against the Hip Escape from Truck, add boot pressure and drive your hips forward. As they circle the leg out, fold it for a calf slicer or take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Counter the hip escape from truck as the top player. Maintain truc
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -211,7 +211,7 @@ As the truck top player defending against the hip escape, your objective is to m
 
 ### 3. Attack calf slicer on trapped leg during extraction attempt
 
-- **When to use**: When bottom player begins circular leg extraction motion. Their movement creates angles that can be exploited for calf slicer by extending their trapped leg while they are focused on escape mechanics.
+- **When to use**: When bottom player begins circular leg extraction motion. Their movement creates angles that can be exploited for calf slicer by folding their trapped leg while they are focused on escape mechanics.
 - **Targets**: [[Positions/Twister Control/Truck]]
 - **If successful**: Bottom player must abandon escape and defend the calf slicer, resetting you to full truck control with submission pressure
 - **Risk**: Committing to the calf slicer attack may loosen your overall control if the submission fails and the bottom player continues extraction

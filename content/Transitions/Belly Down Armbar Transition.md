@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar Transition | BJJ Technique | BJJ Graph"
-description: "Master the belly down armbar transition from armbar control. Learn to follow rolling opponents, secure the finish, and defend against this dangerous position."
+description: "The Belly Down Armbar Transition chases their roll. When they turn to their stomach to escape the armbar, keep the wrist, follow with your hips and extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar transition from armbar control. Learn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar Transition",
-  "description": "Master the belly down armbar transition from armbar control. Learn to follow rolling opponents, secure the finish, and defend against this dangerous position.",
+  "description": "The Belly Down Armbar Transition chases their roll. When they turn to their stomach to escape the armbar, keep the wrist, follow with your hips and extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the belly down armbar transition from armbar control. Learn
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar Transition", "item": "https://bjjgraph.org/Transitions/Belly-Down-Armbar-Transition" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the belly down armbar transition from armbar control. Learn
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar Transition",
   "description": "The Belly Down Armbar Transition is a follow-the-roll finish where the attacker chases an opponent escaping the supine armbar by turning to their stomach, maintaining arm isolation to complete the submission from a gravity-assisted prone position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

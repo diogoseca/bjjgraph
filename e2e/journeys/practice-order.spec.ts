@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey, masterListSeam, stepTechnique } from "../dsl"
+import { barTakes, journey, masterListSeam, stepTechnique } from "../dsl"
 // v1.282.0 (rulings R2, SET1-GO; the reader of #423, D3): written when nothing stored meant Classic recall in the sidebar;
 // since then nothing stored is Auto (a new card asks multiple choice). A test whose claim is about what a player with nothing
 // stored meets runs on the DEFAULT (`boot(…, DEFAULT)`): "the planner's first position comes first … nothing is stored" and
@@ -74,6 +74,7 @@ type W = any
 const SERVED = resolve(__dirname, "../../source/public/static/neural")
 
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  await barTakes(page)
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
@@ -167,7 +168,7 @@ for (const touch of [true, false]) {
       const row = '[data-explore-stats] [data-b="due"]'
       await expect(page.locator(row), "the Practice row").toBeVisible()
       await expect(page.locator(row), "no due count on the slab").not.toContainText("due")
-      await expect(page.locator(row + " [data-goal-line]"), "today's count against the goal").toHaveText("0 of 20 · reach today's goal")
+      await expect(page.locator(row + " [data-goal-line]"), "today's count against the goal (a guest's words, v1.418.0)").toHaveText("0 of 20 today")
       const title = await page.locator(row).getAttribute("title")
       expect(title, "the tooltip names no due count").not.toMatch(/due/)
       // since the merge with v1.276.0 the tooltip opens with what a tap does (#412, STAGE2-GO 7); before, "0 answered today · "

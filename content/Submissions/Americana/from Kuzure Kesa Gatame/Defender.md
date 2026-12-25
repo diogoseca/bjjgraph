@@ -39,7 +39,7 @@ description: "Defend the Americana from Kuzure Kesa Gatame with recognition cues
     {
       "@type": "HowToStep",
       "name": "Turn into the attacker to flatten shoulder and deny americana angle",
-      "text": "When the paint has begun but the rotation angle is still shallow - turning reduces the rotational leverage available If successful: Flattens the shoulder angle and prevents the americana from generating sufficient rotational force to finish",
+      "text": "At once when the paint begins, while the rotation angle is still shallow; if it does not stop, tap If successful: Flattens the shoulder angle and prevents the americana from generating sufficient rotational force to finish",
       "position": 4
     }
   ],
@@ -121,19 +121,19 @@ description: "Defend the Americana from Kuzure Kesa Gatame with recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Kuzure Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Kuzure-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Kuzure-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Kuzure-Kesa-Gatame/Defender"
     }
   ]
 }
@@ -268,7 +268,7 @@ Defending the Americana from Kuzure Kesa Gatame requires immediate recognition a
 - **When to use**: When figure-four is already established and wrist is partially pinned - this is your last-line submission defense
 - **Targets**: [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **If successful**: Stalls the finish temporarily, buying time to work bridge escapes or wait for the attacker to adjust and create a timing window
-- **Risk**: Medium - only delays the finish. The attacker can walk your elbow out or switch to kimura. Must combine with escape attempts
+- **Risk**: Medium - only delays the finish. The attacker can walk your elbow out or switch to kimura. Must combine with one escape attempt at once; if your hand still moves toward your hip, tap
 
 ### 3. Bridge explosively toward attacker's posting leg during grip transition
 
@@ -279,7 +279,7 @@ Defending the Americana from Kuzure Kesa Gatame requires immediate recognition a
 
 ### 4. Turn into the attacker to flatten shoulder and deny americana angle
 
-- **When to use**: When the paint has begun but the rotation angle is still shallow - turning reduces the rotational leverage available
+- **When to use**: At once when the paint begins, while the rotation angle is still shallow; if it does not stop, tap
 - **Targets**: [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **If successful**: Flattens the shoulder angle and prevents the americana from generating sufficient rotational force to finish
 - **Risk**: Low for americana defense but opens mount transition - the attacker can slide their knee across as you turn
@@ -359,13 +359,13 @@ Deny the americana through early recognition and arm positioning - keep elbow be
 Partner slowly walks through the americana setup while you practice identifying each phase: wrist reach, wrist pin, figure-four threading. Focus on establishing and maintaining the defensive 90-degree arm position. No resistance from partner - purely developing recognition timing and defensive posture habits.
 
 **Phase 2: Grip Defense and Stalling** - Last-line defensive grips and stalling techniques
-Partner establishes the figure-four at 50% resistance. Practice grabbing your own wrist, belt, or shorts to resist the paint. Work on combining grip defense with breathing control and maintaining composure under pressure. Develop awareness of how long each grip defense can sustain before needing to transition to positional escape.
+Partner establishes the figure-four at 50% resistance. Practice grabbing your own wrist, belt, or shorts to resist the paint. Work on combining grip defense with breathing control and maintaining composure under pressure. Develop awareness of how long each grip defense can sustain before needing to transition to positional escape. Partner holds the lock still; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 3: Timed Escape Integration** - Combining submission defense with bridge and hip escape timing
 Partner attacks the americana at 60-70% effort with realistic grip transitions. Practice timing bridges to coincide with their grip changes, and hip escapes during their figure-four threading. Develop the ability to combine grip stalling with active escape sequences rather than treating them as separate defensive phases.
 
 **Phase 4: Full Resistance Survival** - Defending and escaping under competitive pressure
-Two-minute rounds starting in Kuzure Kesa Gatame bottom against 80-100% resistance. Goal is to defend all submission attempts and escape to guard or standing within the time limit. Track success rate across rounds to measure defensive improvement. Builds the composure, timing, and technical precision needed for real training and competition scenarios.
+Two-minute rounds starting in Kuzure Kesa Gatame bottom against 80-100% resistance. Goal is to defend all submission attempts and escape to guard or standing within the time limit. Tap as soon as you cannot stop the turn; that is part of the drill. Track success rate across rounds to measure defensive improvement. Builds the composure, timing, and technical precision needed for real training and competition scenarios.
 
 
 

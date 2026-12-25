@@ -1,7 +1,7 @@
 {
   "name": "Reverse X to Back Take",
   "summary": "Reverse X to Back Take is an inverting transition from Reverse X-Guard bottom where the guard player follows the opponent's defensive backstep, spins underneath while keeping hook connection, and emerges on their back to establish seatbelt control and hooks.",
-  "description": "Master the Reverse X to Back Take in BJJ. Complete guide to inverting from Reverse X-Guard to Back Control with setup, execution, and defense.",
+  "description": "Reverse X to Back Take punishes a backstep or retreat. Keep their near sleeve, invert beneath them toward your far shoulder, rise to their back and set hooks.",
   "tags": [
     "bjj",
     "transition",
@@ -93,7 +93,7 @@
   ],
   "attacker": {
     "name": "Reverse X to Back Take Attacker",
-    "description": "How to execute Reverse X to Back Take in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Reverse X to Back Take follows an opponent who widens or pulls away. Control the near wrist, spin under them and finish chest to back with both hooks in.",
     "overview": "The Reverse X to Back Take is a high-percentage transitional attack from Reverse X-Guard that exploits the opponent's defensive reactions to sweeping pressure. When the opponent backsteps, widens their base, or attempts to disengage from your hook control, their back becomes exposed. This technique capitalizes on that exposure by inverting underneath the opponent while maintaining hook connection, allowing you to follow their movement and establish back control with seatbelt grip and hooks.\n\nThis back take represents one of the most elegant applications of the inversion principle in modern guard play. Rather than fighting against the opponent's weight and defensive posture, you flow with their movement, using their escape attempt as the catalyst for your advancement to the most dominant position in BJJ. The technique requires excellent hip mobility, timing, and the ability to maintain connection throughout the transition.\n\nStrategically, the Reverse X to Back Take creates a powerful dilemma for the opponent. If they stay committed to defending sweeps with a strong forward base, they become vulnerable to traditional elevation sweeps. If they attempt to disengage or backstep away from the sweep threat, they expose their back. This lose-lose scenario exemplifies positional BJJ at its highest level, where every defensive choice opens a different offensive pathway.",
     "key_principles": [
       "Follow opponent's movement rather than fighting against it - their backstep or disengagement creates the back take opportunity",
@@ -385,7 +385,7 @@
   },
   "defender": {
     "name": "Reverse X to Back Take Defender",
-    "description": "How to defend against Reverse X to Back Take in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Your own backstep can trigger the Reverse X to Back Take. Drop your hips low and stay heavy, post a hand and turn to face them, or smash them before they spin.",
     "overview": "Defending the Reverse X to Back Take requires the top player to recognize the attack early and respond with precise timing before the guard player completes their inversion. The most dangerous moment occurs when you begin to backstep or widen your base in response to sweep threats from Reverse X-Guard, as this backward weight shift is exactly what the guard player needs to initiate the back take. Successful defense depends on understanding that the technique exploits your own defensive reactions, so the counter is not simply to avoid moving but to move in ways that deny the inversion while still addressing the sweep threat.\n\nThe defender's primary strategy centers on denying the space required for the inversion by maintaining forward pressure and hip position. Rather than retreating from sweep threats, the top player should address the guard player's hooks and grips directly through controlled pressure passing or systematic hook removal. When the back take is already in motion, the defender must immediately focus on preventing chest-to-back connection and seatbelt establishment, as these two control points determine whether the back take succeeds or fails. Early intervention during the inversion phase is far more effective than attempting to escape fully established back control.",
     "key_principles": [
       "Recognize that your own backstep or base widening triggers the back take - avoid reflexive retreat from sweep pressure",
@@ -402,11 +402,11 @@
     ],
     "defensive_options": [
       {
-        "action": "Drop hips and sit back immediately to deny inversion space",
+        "action": "Drop hips low and stay heavy immediately to deny inversion space",
         "when_to_use": "At the earliest recognition of inversion initiation, before the guard player's shoulders have rotated past the midline",
         "targets_outcome": "Reverse X-Guard/Bottom",
         "if_successful": "Guard player is unable to complete the inversion and remains in Reverse X-Guard bottom, allowing you to re-establish passing posture",
-        "risk": "Sitting back too aggressively can compromise your own base and make you vulnerable to the original elevation sweep"
+        "risk": "Dropping too aggressively can compromise your own base and make you vulnerable to the original elevation sweep"
       },
       {
         "action": "Post near hand firmly on the mat and turn aggressively to face the guard player",

@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Leg Weave | BJJ Technique | BJJ Graph"
-description: "Backstep from Leg Weave uses the passer's woven arm and upper-body control to change the passing angle, clear the legs, and consolidate side control from above."
+description: "The Backstep from Leg Weave passes with an arm woven through the legs. The passer steps the free leg behind, clears the last hook and settles in Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Leg Weave",
-  "description": "Backstep from Leg Weave uses the passer\u0027s woven arm and upper-body control to change the passing angle, clear the legs, and consolidate side control from above.",
+  "description": "The Backstep from Leg Weave passes with an arm woven through the legs. The passer steps the free leg behind, clears the last hook and settles in Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Backstep from Leg Weave", "item": "https://bjjgraph.org/Transitions/Backstep-from-Leg-Weave" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Backstep from Leg Weave uses the passer's woven arm and upper-body
   "@type": "DefinedTerm",
   "name": "Backstep from Leg Weave",
   "description": "Backstep from Leg Weave uses the passer's woven arm and upper-body control to change the passing angle, clear the legs, and consolidate side control from above.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

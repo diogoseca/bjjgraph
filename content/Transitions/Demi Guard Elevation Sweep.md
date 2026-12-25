@@ -4,7 +4,7 @@
 
 ---
 title: "Demi Guard Elevation Sweep | BJJ Technique | BJJ Graph"
-description: "Demi Guard Elevation Sweep in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange."
+description: "The Demi Guard Elevation Sweep uses a foot on the gi lapel to lift a passer who presses forward. The bottom player follows the reversal and comes on top."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Demi Guard Elevation Sweep in gi BJJ: learn the starting controls,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Demi Guard Elevation Sweep",
-  "description": "Demi Guard Elevation Sweep in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.",
+  "description": "The Demi Guard Elevation Sweep uses a foot on the gi lapel to lift a passer who presses forward. The bottom player follows the reversal and comes on top.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Demi Guard Elevation Sweep in gi BJJ: learn the starting controls,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Demi Guard Elevation Sweep", "item": "https://bjjgraph.org/Transitions/Demi-Guard-Elevation-Sweep" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Demi Guard Elevation Sweep in gi BJJ: learn the starting controls,
   "@type": "DefinedTerm",
   "name": "Demi Guard Elevation Sweep",
   "description": "The Demi Guard elevation sweep uses the gi lapel-and-foot connection to lift a forward-pressing passer off balance and come on top while freeing the fabric for stabilization.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

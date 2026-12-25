@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control Escape | BJJ Technique | BJJ Graph"
-description: "Master the Side Control Escape in BJJ. Frame-based guard recovery from side control bottom with systematic hip movement, timing, and defensive principles."
+description: "The Side Control Escape frames on your attacker, bridges and shrimps away, then turns in and fits a knee shield or hook to recover half or full guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Side Control Escape in BJJ. Frame-based guard recovery 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control Escape",
-  "description": "Master the Side Control Escape in BJJ. Frame-based guard recovery from side control bottom with systematic hip movement, timing, and defensive principles.",
+  "description": "The Side Control Escape frames on your attacker, bridges and shrimps away, then turns in and fits a knee shield or hook to recover half or full guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Side Control Escape in BJJ. Frame-based guard recovery 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control Escape", "item": "https://bjjgraph.org/Transitions/Side-Control-Escape" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Side Control Escape in BJJ. Frame-based guard recovery 
   "@type": "DefinedTerm",
   "name": "Side Control Escape",
   "description": "The Side Control Escape is a defensive transition where the bottom player frames, bridges, and angle-shrimps to create space, then turns into the opponent and inserts a knee shield to recover closed or half guard from underneath side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -108,9 +108,12 @@ export function ngMasterStart({ done = 0, goal = 20, first = null, newPlayer = f
 // the rows need the plan, so they never paint before this bundle is in anyway. The app keeps the skeleton, the press, the
 // navigation and `openMasterAt` (app.src.jsx, `_masterSkeleton` and below), and calls this from `_masterPaint`.
 
-// the plan's visits as the list shows them: one row a place, in the order the session holds them (the plan's own), with what
-// is still to answer there today (an answer given today, here or anywhere, is no longer due)
-function ngMasterPlanOf(app, s) {
+// the plan's visits as the list shows them: one row a place, IN THE PLAN'S OWN ORDER (v1.424.4), with what is still to answer
+// there today (an answer given today, here or anywhere, is no longer due). So what is due comes first, and the page opens there.
+// Until v1.424.4 the loop below took only the places asked for their moves, so those stood before all others: a day with cards due
+// could open on new moves, and the due cards came after everything new. A place the plan did not number keeps its turn after the
+// rest. Pinned by tests/plan_first_price.test.mjs
+export function ngMasterPlanOf(app, s) {
   const seen = new Set(ngGameplanReviewed(app.srs, app._epochDay())), out = new Map();
   const rows = s.plan ? s.plan.due.concat(s.plan.fresh) : s.review ? s.review.rows : [];
   const put = (seat) => out.get(seat) || out.set(seat, { seat, due: 0, fresh: 0, newMoves: 0 }).get(seat);
@@ -119,7 +122,8 @@ function ngMasterPlanOf(app, s) {
   // move is due, a new one is new
   if (s.plan && s.plan.order === "worth" && s.plan.moves) {
     const asked = new Set(s.plan.moves.map((m) => m.seat));
-    for (const v of s.plan.visits) if (v.seat && asked.has(v.seat)) put(v.seat);
+    const held = new Set(s.keys.map((k) => app._masterSeatOf(s, k)));
+    for (const v of s.plan.visits) if (asked.has(v.seat) || held.has(v.seat || "")) put(v.seat || "");
     for (const seat of asked) {
       const v = put(seat);
       for (const m of ngClozeLeft(app, s, seat)) { if (m.owed) v.due++; else { v.fresh++; v.newMoves++; } }
@@ -168,7 +172,7 @@ function ngMasterOwedIn(app, s, game, map) {
   const day = app._epochDay();
   // L2: with the moves, as the plan is handed them (`_asksMoves`: never on "Multiple choice"). `s.owedMoves`: place → its
   // owed moves, heaviest first (the builder's own order), which a place outside today's plan asks as its cloze
-  const moves = app._asksMoves() ? { moves: app.moves || {}, moveSeats: (app._practiceSeatsAt && app._practiceSeatsAt.mseats) || {} } : {};
+  const moves = app._asksMoves() ? { moves: app.moves || {}, moveSeats: app._practiceSeatsAt?.mseats || {} } : {};
   const built = game && game.status === "ok" ? ngPracticeItems({ day, srs: app.srs, stage: app.stage, decks: app._gameplanDecks(true), game, seats: map, live: app._ratingLiveNow(), ...moves }) : null;
   s.owedMoves = new Map();
   if (!built || built.status !== "ok") return (s.owedAt = null);
@@ -194,7 +198,7 @@ function ngMasterViewIn(app, s) {
   const at = ngMasterOwedIn(app, s, game, map), n = (k) => { let c = (s.owedMoves.get(k) || []).length; for (const q of (at.get(k) || new Map()).values()) c += q.length; return c; };
   // the cards answered at a place today: its own deck's and the decks the plan files under it, a question counted once;
   // and the moves answered there today (L2: a move answered is one, as a card is, so the open place's figure still agrees)
-  const day = app._epochDay(), ms = (app._practiceSeatsAt && app._practiceSeatsAt.mseats) || {}, movesAt = new Map();
+  const day = app._epochDay(), ms = app._practiceSeatsAt?.mseats || {}, movesAt = new Map();
   if (app._asksMoves()) for (const st in app.moves || {}) {
     const seat = ms[st], rows = app.moves[st];
     if (seat && rows) for (const mv in rows) if (Array.isArray(rows[mv]) && rows[mv][2] === day) movesAt.set(seat, (movesAt.get(seat) || 0) + 1);
@@ -289,9 +293,11 @@ export function ngMasterPaint(app, s) {
   // THE EMPTY CARD FRAME (U266 a, app.src.jsx `_paintFrame`, `_unframe`) is lifted here when no card will open by itself:
   // the plan is in and this paint did not queue the open, or the queued open was given up (the list is the page then)
   if (s.list && !s.auto && !s.beltsOpen && !folds() && v && s.plan && first && !w.met) {
-    s.auto = 1;
-    const go = () => { if (s.auto === 1 && app._session === s && s.list && !s.beltsOpen && !folds() && app._sessionInline()) { app._masterStart(s); app.fx("master_card_first", { seat: first.seat || "" }); } else if (s.list) app._unframe(s); };
-    Promise.resolve().then(() => { if (app._panePress) (app._paneOwed || (app._paneOwed = [])).push(go); else go(); });
+    if (!app._practiceWaits(s, first.seat)) {   // (else no price is in yet: the frame waits for the right first card)
+      s.auto = 1;
+      const go = () => { if (s.auto === 1 && app._session === s && s.list && !s.beltsOpen && !folds() && app._sessionInline()) { s.own = true; try { app._masterStart(s); } finally { s.own = false; } app.fx("master_card_first", { seat: first.seat || "" }); } else if (s.list) app._unframe(s); };
+      Promise.resolve().then(() => { if (app._panePress) (app._paneOwed || (app._paneOwed = [])).push(go); else go(); });
+    }
   } else if (s.list && !s.auto && v && s.plan) app._unframe(s);
   return { w, open: !!first || !!w.keep || (!v && s.keys.length > 0) };
 }
@@ -357,9 +363,6 @@ export const ngMasterLookCSS = (L) =>
   B + "{gap:6px;justify-content:space-between}" + B + ">button{height:46px!important;min-height:0;border-radius:999px!important;box-shadow:none!important}" +
   B + ">:is(.mp,.mn){width:44px!important;border:1px solid transparent!important;background:transparent!important;color:#8f98b5!important;font-size:18px!important}" + B + ">.mn{width:56px!important}" + B + ">:is(.mp,.mn):disabled{opacity:.35}" +
   "@media (hover:hover){" + B + ">button:not(:disabled):hover{background:rgba(255,255,255,.06)!important}}" +
-  // H1 (the reader of PR #526; Cobbler's ruling): after "Try again" › says what it will write, "Not known ›", in the "Review
-  // again" ink, whole at 390 (it grows from 56 px to its words)
-  B + ">.mn[data-cz-miss][data-cz-step]:not(:disabled){width:auto!important;padding:0 14px!important;white-space:nowrap;font-size:14px!important;font-weight:700!important;border-color:rgba(232,150,107,.55)!important;color:#f0c4ad!important}" +
   B + ">:is(.mr[aria-pressed=false]:not(:disabled),[data-cz-show],[data-cz-peek][aria-pressed=false],[data-mini-got])," + B + ">.mn[data-lead]:not(:disabled)," + B + ":is(:has(>.mr[hidden]),:has(>.mr[aria-pressed=true]))>.mn:not(:disabled){" + L.pill + "}" +
   B + ">:is(.mr[aria-pressed=true],[data-cz-hide],[data-cz-peek][aria-pressed=true],[data-mini-again]){" + L.quiet + "}" + B + ">:is([data-mini-again],[data-mini-got]){font-size:13px!important;white-space:nowrap}" + B + " kbd{font-size:10px!important;opacity:.55!important;border-radius:999px!important}" +
   B + ">.mr:disabled{border:0!important;background:none!important;color:#6f7894!important;font-size:13px!important;font-weight:500!important;opacity:1!important}" +
@@ -480,11 +483,9 @@ export function ngMasterCard(app, s) {
   for (const r of s.rowEls ? s.rowEls.values() : []) { const h = !s.list && r.hasAttribute("data-on"); if (h !== (r.getAttribute("tabindex") === "-1")) { if (h) r.tabIndex = -1; else r.removeAttribute("tabindex"); } if (r.inert !== h) r.inert = h; }
   // the first ask drawn whole fills the empty frame (U266 a): a cloze, or a card whose deck is in (not "Loading N cards…").
   // The ask's focus (a cloze's `ngClozeShow`, a card's opener in app.src.jsx: Space and the arrows follow it) cannot land on
-  // a hidden frame, so it is given here, unless the player put it somewhere outside the drawer meanwhile
+  // a hidden frame, so it is given here, unless the player put it somewhere else meanwhile (`_ownFocus`)
   if (s.frame && !s.list && !s.ask.querySelector("[data-mini-deck-state=pending],[data-mini-deck-state=loading]")) {
-    s.frame = false; app._paintFrame();
-    const f = document.activeElement, d = app.drillRef.current, el = s.czOpen != null ? s.czHost : app._openMini && app._openMini.el;
-    if (el && d.contains(el) && (!f || f === document.body || d.contains(f))) el.focus({ preventScroll: true });
+    s.frame = false; app._paintFrame(); app._ownFocus(s);
   }
   // THE BELT READS AFTER EACH ANSWER (BELTROW, PUX1): the number is read again when the knowledge moved (a card's answer, a
   // cloze's grade: the revisions `rating()` keys its cache on, so a read with nothing moved costs nothing), for the list's

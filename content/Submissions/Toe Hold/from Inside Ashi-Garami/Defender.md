@@ -33,7 +33,7 @@ description: "Defend against the toe hold from Inside Ashi-Garami with recogniti
     {
       "@type": "HowToStep",
       "name": "Roll with the rotation and kick free leg through to escape entanglement",
-      "text": "When the figure-four is fully locked and rotational pressure has begun - rather than fighting the rotation, use it to create scramble opportunities If successful: You escape the leg entanglement entirely by using the rotational momentum to extract your leg and recover to guard position",
+      "text": "As soon as the figure-four closes, before the foot turns: one try, in the direction they will turn it, never against it. Once it turns, tap at once If successful: You escape the leg entanglement entirely by using the rotational momentum to extract your leg and recover to guard position",
       "position": 3
     },
     {
@@ -67,7 +67,7 @@ description: "Defend against the toe hold from Inside Ashi-Garami with recogniti
       "name": "Toe Hold, fully locked and rotating: what is the safest response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately using any available signal - verbal tap, hand tap on the attacker or mat, or foot tap with the free leg. The toe hold attacks ankle ligaments that provide minimal warning before structural failure. There is no safe way to power through a locked toe hold with rotational pressure already being applied. Tapping early is always the correct decision in training. You can work on earlier defenses - toe curling and grip fighting - to prevent the situation from reaching this point in future training."
+        "text": "Tap immediately using any available signal - verbal tap, hand tap on the attacker or mat, or foot tap with the free leg. The toe hold attacks ankle ligaments that provide minimal warning before structural failure. There is no safe way to power through a locked toe hold with rotational pressure already being applied. Tapping early is always the correct decision. You can work on earlier defenses - toe curling and grip fighting - to prevent the situation from reaching this point in future training."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defend against the toe hold from Inside Ashi-Garami with recogniti
       "name": "Toe Hold from Inside Ashi-Garami: what defensive options do you have?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary defense is immediate toe curling and foot flexion to prevent the figure-four grip from being established. If the grip is partially completed, use both hands to strip the figure-four before the attacker squeezes their elbows together. If the grip is locked, roll in the direction of the rotation to relieve pressure while kicking the free leg through to escape the entanglement. Pushing the attacker's hips away with the free leg can also create space for leg extraction. The best defense addresses the ashi-garami position itself rather than just the submission grip."
+        "text": "The primary defense is immediate toe curling and foot flexion to prevent the figure-four grip from being established. If the grip is partially completed, use both hands to strip the figure-four before the attacker squeezes their elbows together. If the grip is locked but the foot does not turn yet, you have one try: roll in the direction of the rotation while kicking the free leg through. Once the foot turns, tap. Pushing the attacker's hips away with the free leg can also create space for leg extraction. The best defense addresses the ashi-garami position itself rather than just the submission grip."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defend against the toe hold from Inside Ashi-Garami with recogniti
       "name": "Toe Hold escape: which way do you roll relative to the rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The toe hold applies medial rotation to the foot, twisting it inward toward your other leg. Rolling in the same direction as the rotation (the direction your foot is being twisted) relieves the rotational pressure on your ankle ligaments. Rolling in the opposite direction amplifies the torque and can cause immediate ligament damage. Before attempting a rolling escape, you must identify the direction of the rotational force and ensure you roll with it, not against it."
+        "text": "The toe hold applies medial rotation to the foot, twisting it inward toward your other leg. Rolling in the same direction as the rotation (the direction your foot is being twisted) relieves the rotational pressure on your ankle ligaments. Rolling in the opposite direction amplifies the torque and can cause immediate ligament damage. Before attempting a rolling escape, you must identify the direction of the rotational force and ensure you roll with it, not against it. You have one try, before the foot turns; once it turns, tap."
       }
     },
     {
@@ -99,7 +99,7 @@ description: "Defend against the toe hold from Inside Ashi-Garami with recogniti
       "name": "Toe Hold, defending: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The toe hold's rotational mechanism attacks the MCL and ankle ligaments through torsion rather than linear hyperextension. Rotational ligament damage can occur with minimal pain warning because the spiraling force loads multiple structures simultaneously, and ligaments under rotational stress can fail catastrophically without the gradual pain progression seen in straight joint locks. This means defenders must tap at the first sign of significant rotational pressure rather than waiting for sharp pain, because by the time sharp pain arrives, structural damage may already be occurring. Training partners should establish a conservative tapping threshold well below their actual structural limits."
+        "text": "The toe hold's rotational mechanism attacks the MCL and ankle ligaments through torsion rather than linear hyperextension. Rotational ligament damage can occur with minimal pain warning because the spiraling force loads multiple structures simultaneously, and ligaments under rotational stress can fail catastrophically without the gradual pain progression seen in straight joint locks. This means defenders must tap at the first sign of any rotational pressure rather than waiting for sharp pain, because by the time sharp pain arrives, structural damage may already be occurring. Training partners should establish a conservative tapping threshold well below their actual structural limits."
       }
     }
   ]
@@ -137,19 +137,19 @@ description: "Defend against the toe hold from Inside Ashi-Garami with recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Inside Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Ashi-Garami/Defender"
     }
   ]
 }
@@ -269,7 +269,7 @@ Defending the toe hold from Inside Ashi-Garami begins with recognizing the grip 
 
 ### 3. Roll with the rotation and kick free leg through to escape entanglement
 
-- **When to use**: When the figure-four is fully locked and rotational pressure has begun - rather than fighting the rotation, use it to create scramble opportunities
+- **When to use**: As soon as the figure-four closes, before the foot turns: one try, in the direction they will turn it, never against it. Once it turns, tap at once
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You escape the leg entanglement entirely by using the rotational momentum to extract your leg and recover to guard position
 - **Risk**: Mistiming the roll can amplify the rotational force on your ankle if you roll against the direction of the toe hold pressure
@@ -292,7 +292,7 @@ Defending the toe hold from Inside Ashi-Garami begins with recognizing the grip 
 <p class="section-subtitle">How do you escape Toe Hold from Inside Ashi-Garami?</p>
 
 - Strip the figure-four grip with both hands before rotation begins, then immediately address the ashi-garami leg entanglement by kicking through or rotating hips to extract the trapped leg
-- Roll in the direction of the toe hold rotation to relieve pressure, then use the momentum to kick the free leg through and extract the trapped leg from the entanglement to recover guard
+- Before the foot turns, roll in the direction of the toe hold rotation to relieve pressure, then use the momentum to kick the free leg through and extract the trapped leg from the entanglement to recover guard
 - Push the attacker's body away using the free leg against their hip while simultaneously curling toes and retracting the foot, creating enough distance to pull the leg free from the ashi-garami
 
 
@@ -306,7 +306,7 @@ Defending the toe hold from Inside Ashi-Garami begins with recognizing the grip 
 
 ### → [[Positions/Closed Guard]]
 
-Successfully strip the toe hold grip or roll with the rotation to escape the ashi-garami leg entanglement entirely, then immediately recover to closed guard by pulling the attacker into your guard before they can re-establish the leg attack position
+Successfully strip the toe hold grip or, before the foot turns, roll with the rotation to escape the ashi-garami leg entanglement entirely, then immediately recover to closed guard by pulling the attacker into your guard before they can re-establish the leg attack position
 
 ### → [[Positions/Ashi Garami/Inside Ashi-Garami]]
 
@@ -335,7 +335,7 @@ Prevent the toe hold finish through toe curling and grip fighting without escapi
 ### 3. Rolling against the direction of the toe hold rotation
 
 - **Consequence**: Rolling against the rotation amplifies the torque on your ankle rather than relieving it, dramatically increasing the risk of ligament damage
-- **Correction**: If you choose to roll as an escape, always roll in the same direction as the rotational pressure to relieve tension on the ankle. Feel which way your foot is being twisted and roll that direction.
+- **Correction**: If you choose to roll as an escape, roll before the foot turns, and always in the direction they will turn it. Once it turns, tap.
 
 ### 4. Focusing only on the toe hold grip while ignoring the ashi-garami leg entanglement
 

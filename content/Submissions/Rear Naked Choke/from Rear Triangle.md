@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Rear Triangle | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Rear Triangle position. Learn how triangle leg control frees both hands for the choke while eliminating common RNC defenses."
+description: "The Rear Naked Choke from Rear Triangle lets your legs hold one arm and the neck. Catch the free wrist, slide under the chin and then lock your hands."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Rear Triangle position. Learn how
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Rear Triangle",
-  "description": "Master the Rear Naked Choke from Rear Triangle position. Learn how triangle leg control frees both hands for the choke while eliminating common RNC defenses.",
+  "description": "The Rear Naked Choke from Rear Triangle lets your legs hold one arm and the neck. Catch the free wrist, slide under the chin and then lock your hands.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Rear Naked Choke from Rear Triangle position. Learn how
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Rear-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Rear-Triangle" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Rear Naked Choke from Rear Triangle position. Learn how
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Rear Triangle",
   "description": "The Rear Naked Choke from Rear Triangle is a back-attack finish where the triangled legs trap one arm and control the neck, freeing both of the attacker's hands to thread the choking forearm across the carotid arteries for a high-percentage blood choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -179,7 +179,7 @@ Strategically, this submission creates a cascading dilemma: defending the triang
 
 - Thread the choking arm deep under the chin before attempting to close the grip—depth determines finishing power
 
-- Squeeze the triangle tighter when the opponent defends the RNC to create a compounding pressure dilemma
+- Close the triangle slowly when the opponent defends the RNC, so that they have two chokes to answer
 
 - Keep your chest glued to the opponent's back throughout the finishing sequence to prevent rotation escapes
 
@@ -197,7 +197,7 @@ Strategically, this submission creates a cascading dilemma: defending the triang
 
 - **Control the Free Arm**: Use your non-choking hand to grab your opponent's free wrist or bicep. Pin it to their body or push ...
 
-- **Thread Choking Arm Under Chin**: Slide your choking forearm under the opponent's chin from the trapped-arm side. Drive your wrist bon...
+- **Thread Choking Arm Under Chin**: Slide your choking forearm under the opponent's chin from the trapped-arm side. Take your wrist unde...
 
 - **Establish Figure-Four Grip**: Release the free-arm control and immediately place that hand on the back of the opponent's head or y...
 
@@ -211,7 +211,7 @@ Strategically, this submission creates a cascading dilemma: defending the triang
 
 - **Releasing triangle leg pressure when transitioning to the arm choke**
   - Consequence: Opponent extracts the trapped arm and recovers two-on-one grip defense, neutralizing the primary advantage of the rear triangle RNC
-  - Correction: Maintain or increase triangle squeeze throughout the entire RNC finishing sequence—the legs handle control so the arms can attack
+  - Correction: Keep the triangle closed throughout the entire RNC finishing sequence, but tighten it no further once the neck is closed—the legs handle control so the arms can attack
 
 - **Attempting to close the figure-four grip before threading the choking arm deep enough under the chin**
   - Consequence: The choke lands on the jaw or forehead rather than the neck, creating a crank instead of a blood choke and giving the opponent time to defend

@@ -1,6 +1,6 @@
 {
   "name": "Arm Recovery to Guard",
-  "description": "Learn Arm Recovery to Guard from Kuzure Kesa Gatame bottom. Step-by-step arm extraction to re-guard. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Arm Recovery to Guard answers Kuzure Kesa Gatame. Turn the shoulder inward, bridge into the posting leg and slip the elbow out to get your guard back.",
   "tags": [
     "bjj",
     "transition",
@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Arm Recovery to Guard Attacker",
-    "description": "How to execute Arm Recovery to Guard in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Arm Recovery to Guard takes you from under Kuzure Kesa Gatame to guard. Frame on their hip, bridge, free your elbow, hip away and insert a knee.",
     "overview": "From Kuzure Kesa Gatame bottom, the arm recovery is your highest-return escape because it solves the position's defining problem—the trapped arm—rather than working around it. As the player executing this transition, your job is to recognize the brief window when the opponent's weight shifts forward, then convert that window into a freed arm and a recovered guard before they can re-clamp.\n\nThe strategic value of this transition lies in its directness. Rather than conceding positional regression to Turtle or fighting for a difficult bridge-and-roll reversal, successful arm recovery places you immediately into Closed Guard or Half Guard with both arms free, full breathing capacity restored, and a complete offensive toolkit available. This makes it the highest-value escape from Kuzure Kesa Gatame when the timing window presents itself.\n\nThe technique requires precise coordination between shoulder mechanics, hip movement, and frame placement. The trapped arm cannot simply be pulled free against the opponent's clamping pressure. Instead, you must create a momentary release through a combination of bridge-induced weight shift and internal shoulder rotation that changes the angle of the trapped arm relative to the opponent's armpit clamp. This window is brief, typically coinciding with the opponent's weight shifting forward during a submission attempt or positional adjustment, making timing sensitivity the single most important skill for this technique.",
     "key_principles": [
       "Internal shoulder rotation changes the angle of the trapped arm, reducing the cross-section that must pass through the opponent's armpit clamp",
@@ -295,7 +295,7 @@
         "answer_line": "Bridge as clamp loosens",
         "distractors": {
           "plausible": [
-            "Tap early to avoid Americana",
+            "Turn away as they reach across",
             "Pull elbow in immediately"
           ],
           "trap": [
@@ -402,12 +402,12 @@
         }
       }
     ],
-    "safety_considerations": "Arm Recovery to Guard involves extracting a trapped arm from a clamped position, which creates risk for the shoulder joint and elbow. Never attempt to yank the arm free with explosive force against a fully locked clamp—this can strain the shoulder rotator cuff or create an armbar angle that the opponent finishes. If you feel sharp pain in the shoulder during extraction, stop immediately and tap if necessary. During training, communicate with partners about the tightness of the armpit clamp, particularly when drilling at higher resistance levels. Partners should release pressure immediately if the bottom practitioner signals discomfort. Practitioners with existing shoulder injuries or hypermobility should approach this technique with extra caution and may need to rely more on alternative escapes like the Granby Roll that do not stress the trapped shoulder joint.",
+    "safety_considerations": "Arm Recovery to Guard involves extracting a trapped arm from a clamped position, which creates risk for the shoulder joint and elbow. Never attempt to yank the arm free with explosive force against a fully locked clamp—this can strain the shoulder rotator cuff or create an armbar angle that the opponent finishes. If the clamp tightens on your shoulder during extraction, stop pulling; if you cannot relieve it at once, tap, and do not wait for sharp pain. During training, communicate with partners about the tightness of the armpit clamp, particularly when drilling at higher resistance levels. Partners should release pressure immediately if the bottom practitioner signals discomfort. Practitioners with existing shoulder injuries or hypermobility should approach this technique with extra caution and may need to rely more on alternative escapes like the Granby Roll that do not stress the trapped shoulder joint.",
     "clips": []
   },
   "defender": {
     "name": "Arm Recovery to Guard Defender",
-    "description": "How to defend against Arm Recovery to Guard in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending Arm Recovery to Guard, clamp their upper arm in your armpit and drop your chest. Armbar the arm as it comes out, or follow their hips closely.",
     "overview": "As the top player in Kuzure Kesa Gatame, your opponent's arm recovery attempt represents one of the most common and highest-value escapes they will attempt. Your role as the defender in this context means maintaining your dominant top position by preventing the trapped arm from being extracted and denying the subsequent guard recovery. Understanding the mechanics of this escape is essential for shutting it down at each phase: the initial shoulder rotation, the bridge that creates the extraction window, the elbow pull, and the hip escape to guard.\n\nThe critical defensive principle is that arm recovery requires a specific sequence of events—bridge, extract, hip escape, insert legs—and disrupting any single link in that chain defeats the entire escape. Your primary weapons are armpit clamp pressure on the trapped arm, hip-to-rib weight distribution that restricts their bridge power, and the ability to follow their hip movement to deny guard recovery space. The most common error defenders make is reacting only to the arm pull itself while ignoring the bridge that precedes it. By the time they feel the arm moving, the weight shift has already created the opening.\n\nAdvanced defense involves reading the escape attempt before it develops and preemptively attacking. When you feel the opponent internally rotating their shoulder or planting their feet for a bridge, you have two strategic options: tighten your control to deny the escape entirely, or deliberately allow partial extraction to transition into an armbar. This counter-offensive approach transforms a defensive moment into an attacking opportunity, punishing the escape attempt and discouraging future extraction efforts. The key is recognizing the early signals and choosing your response before the opponent commits to their bridge.",
     "key_principles": [
       "Maintain constant armpit clamp pressure on the trapped upper arm—your armpit and chest create a vise that the arm cannot pass through when properly loaded with chest weight",
@@ -447,7 +447,7 @@
         "risk": "Driving forward aggressively into their hip escape may run you into a knee shield if they insert it faster than you advance, potentially creating a Half Guard situation rather than maintaining your original control"
       },
       {
-        "action": "Switch to North-South by rotating perpendicular to their body when you feel the bridge coming, denying the guard recovery angle entirely",
+        "action": "Switch to North-South by rotating round their head, in line with their body, when you feel the bridge coming, denying the guard recovery angle entirely",
         "when_to_use": "When the opponent's bridge is powerful enough that maintaining Kuzure Kesa Gatame becomes difficult—rather than fighting their bridge strength, flow with it by transitioning to North-South where their guard recovery mechanics cannot function",
         "targets_outcome": "Kuzure Kesa Gatame/Bottom",
         "if_successful": "You transition to North-South control, which eliminates the guard recovery threat entirely since their legs cannot reach you from this angle. You maintain top control and can attack from the new position",

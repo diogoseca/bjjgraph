@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Rodeo Ride Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Escape from Rodeo Ride in BJJ. Step-by-step guide to disrupting rider control, creating escape windows, and transitioning to side control top from turtle defense."
+description: "The Escape from Rodeo Ride starts in turtle. Free your near arm, hip escape a little, drive into their posted leg and rotate under them to Side Control."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Escape from Rodeo Ride in BJJ. Step-by-step guide to d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Rodeo Ride Attacker",
-  "description": "Execute the Escape from Rodeo Ride in BJJ. Step-by-step guide to disrupting rider control, creating escape windows, and transitioning to side control top from turtle defense.",
+  "description": "The Escape from Rodeo Ride starts in turtle. Free your near arm, hip escape a little, drive into their posted leg and rotate under them to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Escape from Rodeo Ride in BJJ. Step-by-step guide to d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

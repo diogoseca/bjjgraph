@@ -1,7 +1,7 @@
 {
   "name": "Knee Shield from Quarter Guard",
   "summary": "Knee Shield from Quarter Guard is a defensive guard-recovery transition where the bottom player frames, hip-escapes, and drives the near-side knee across the opponent's torso to rebuild Knee Shield Half Guard before the pass is completed.",
-  "description": "Master Knee Shield recovery from Quarter Guard in BJJ. Complete guide to frame creation, hip escape timing, knee insertion mechanics, and half guard retention.",
+  "description": "Knee Shield from Quarter Guard saves a nearly passed guard. Frame, shrimp away and drive your near knee across their body before the pressure settles.",
   "tags": [
     "guard-recovery",
     "half-guard",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Knee Shield from Quarter Guard Attacker",
-    "description": "Learn to recover Knee Shield Half Guard from compromised Quarter Guard. Essential BJJ technique covering frame creation, hip escape timing, and knee insertion mechanics for guard retention.",
+    "description": "Knee Shield from Quarter Guard starts with your forearm on their chest when the pass is nearly done. Hip escape, bring the knee past their middle, then grip.",
     "overview": "As the attacker executing this recovery, you are the bottom player in a compromised quarter guard who must urgently reinsert a knee shield to recover a defensively sound position. Your primary challenge is creating sufficient space under pressure to drive your knee across the opponent's torso while they actively work to complete the guard pass. Success depends on coordinating frames, hip escape, and knee insertion into a single fluid sequence executed within a two-to-three second window. The technique transforms you from a defensive crisis back into an offensive platform where sweeps, submissions, and further guard transitions become available.",
     "key_principles": [
       "Create space before inserting the knee—never attempt to force the shield against settled chest-to-chest pressure without first establishing frames and hip angle",
@@ -370,7 +370,7 @@
   },
   "defender": {
     "name": "Knee Shield from Quarter Guard Defender",
-    "description": "Defend against Knee Shield recovery from Quarter Guard top. Learn to maintain passing pressure, prevent knee insertion, and complete guard passes against recovery attempts.",
+    "description": "Against Knee Shield from Quarter Guard you are the passer on top. Flatten them with a crossface, pin their near knee to the mat and drive your hip across.",
     "overview": "As the defender in this context, you are the top player in quarter guard attempting to complete the guard pass while your opponent works to insert a knee shield and recover to Knee Shield Half Guard. Your objective is to prevent the recovery by maintaining pressure, controlling the insertion leg, and completing your pass before the shield can be established. The critical understanding is that prevention is far easier than dealing with an established knee shield—once the knee crosses the centerline, your passing difficulty increases dramatically. Every second you spend in quarter guard without completing the pass gives the bottom player another opportunity to recover.",
     "key_principles": [
       "Maintain constant forward and downward pressure to eliminate the space needed for knee insertion—settled pressure prevents recovery",

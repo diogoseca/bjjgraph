@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Saddle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the toe hold from saddle with precise grip mechanics, rotational pressure application, and counters to common defensive responses."
+description: "The Toe Hold from Saddle is a second threat behind the Heel Hook. Wrap a figure four over the toes and ball, then twist with your whole upper body."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Learn to finish the toe hold from saddle with precise grip mechani
     {
       "@type": "HowToStep",
       "name": "Apply Controlled Rotational Pressure",
-      "text": "Use your entire upper body to apply gradual twisting pressure on the foot. Drive the rotation with your chest and shoulders, not just your arms. Maintain hip pressure through the saddle throughout to prevent the opponent from rolling or straightening their leg to relieve the stress.",
+      "text": "Use your entire upper body to twist the foot gradually, only until the slack is gone from the ankle. Drive the rotation with your chest and shoulders, not just your arms. Maintain hip pressure through the saddle throughout to prevent the opponent from rolling or straightening their leg to relieve the stress.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Complete the Finish",
-      "text": "Continue controlled rotational pressure while adding slight hip extension to increase mechanical advantage on the ankle ligaments. Monitor the opponent closely for tap signals. Release immediately upon any verbal or physical tap, maintaining light contact until your partner confirms they are okay.",
+      "text": "When the slack is gone, add nothing, neither rotation nor hip extension: hold there, watch the opponent closely and wait for the tap. Release immediately upon any verbal or physical tap, maintaining light contact until your partner confirms they are okay.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "Learn to finish the toe hold from saddle with precise grip mechani
       "name": "What physical indicators tell you the toe hold is reaching the breaking point and a tap is imminent?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's foot beginning to rotate past its natural range of motion, visible tension in the ankle joint area, the opponent's body stiffening as they instinctively try to resist the rotation, and increasing defensive urgency in their grip fighting. You may also feel the structural resistance of the joint change from elastic resistance to a harder end-feel. At any of these signs, maintain pressure but do not increase it sharply, giving the opponent time to tap."
+        "text": "Key indicators include the opponent's foot nearing the end of its natural range of motion, visible tension in the ankle joint area, the opponent's body stiffening as they instinctively try to resist the rotation, and increasing defensive urgency in their grip fighting. You may also feel the structural resistance of the joint change from elastic resistance to a harder end-feel. At any of these signs, hold the pressure without increasing it, and wait for the tap."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Learn to finish the toe hold from saddle with precise grip mechani
       "name": "What is the most common toe hold finishing error from saddle, and why is it dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common finishing error is applying rotational pressure too quickly or explosively. Unlike chokes where the opponent gradually loses consciousness and can tap throughout, the toe hold attacks small ligaments and bones that can fail suddenly without significant warning pain. Explosive application can cause ankle ligament tears, toe fractures, or Lisfranc joint injuries before the opponent registers the danger and taps. All rotational pressure must build gradually over at least 5-7 seconds."
+        "text": "The most common finishing error is applying rotational pressure too quickly or explosively. The toe hold attacks small ligaments and bones that can fail suddenly without significant warning pain. Explosive application can cause ankle ligament tears, toe fractures, or Lisfranc joint injuries before the opponent registers the danger and taps. All rotational pressure must build gradually over at least 5-7 seconds."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Learn to finish the toe hold from saddle with precise grip mechani
       "name": "At what point during the toe hold application does escape become nearly impossible for the defender?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Escape becomes extremely difficult once the figure-four grip is fully locked with the foot pulled tight against the attacker's chest and rotational pressure has begun. At this point, the defender's options are limited to tapping or attempting an emergency hip clear. The critical window for defensive action is before the figure-four locks—once both hands connect and the foot is secured against the chest, the mechanical advantage overwhelmingly favors the attacker and the ankle is in immediate danger."
+        "text": "Escape becomes extremely difficult once the figure-four grip is fully locked with the foot pulled tight against the attacker's chest and rotational pressure has begun. At this point, the defender's options are limited to tapping. The critical window for defensive action is before the figure-four locks—once both hands connect and the foot is secured against the chest, the mechanical advantage overwhelmingly favors the attacker and the ankle is in immediate danger."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to finish the toe hold from saddle with precise grip mechani
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Saddle Attacker",
-  "description": "Learn to finish the toe hold from saddle with precise grip mechanics, rotational pressure application, and counters to common defensive responses.",
+  "description": "The Toe Hold from Saddle is a second threat behind the Heel Hook. Wrap a figure four over the toes and ball, then twist with your whole upper body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the toe hold from saddle with precise grip mechani
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Saddle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Saddle/Attacker"
     }
   ]
 }
@@ -296,8 +296,8 @@ Attacking with the toe hold from saddle requires understanding its role as a sec
 3. **Establish Initial Foot Grip**: Reach your near-side hand over the top of the opponent's foot, wrapping your fingers around the outside edge near the ball of the foot and toes. Your grip should cover multiple toes and the ball of the foot, never isolating individual toes. (Timing: 1-2 seconds from recognition to initial grip)
 4. **Lock the Figure-Four Grip**: Thread your far-side hand under your gripping forearm to create a kimura-style figure-four configuration. Pull the captured foot tight against your chest while maintaining hip pressure on the opponent's leg through the saddle entanglement. (Timing: 1-2 seconds to complete the figure-four lock)
 5. **Set the Rotational Angle**: Adjust your upper body angle so the direction of rotation targets the opponent's ankle ligaments at their weakest point. The twist should direct the foot toward the opponent's centerline, not away from their body, maximizing the mechanical stress on the joint. (Timing: Simultaneous with grip establishment)
-6. **Apply Controlled Rotational Pressure**: Use your entire upper body to apply gradual twisting pressure on the foot. Drive the rotation with your chest and shoulders, not just your arms. Maintain hip pressure through the saddle throughout to prevent the opponent from rolling or straightening their leg to relieve the stress. (Timing: 5-7 seconds minimum from start of pressure to finish)
-7. **Complete the Finish**: Continue controlled rotational pressure while adding slight hip extension to increase mechanical advantage on the ankle ligaments. Monitor the opponent closely for tap signals. Release immediately upon any verbal or physical tap, maintaining light contact until your partner confirms they are okay. (Timing: Continue until tap or release)
+6. **Apply Controlled Rotational Pressure**: Use your entire upper body to twist the foot gradually, only until the slack is gone from the ankle. Drive the rotation with your chest and shoulders, not just your arms. Maintain hip pressure through the saddle throughout to prevent the opponent from rolling or straightening their leg to relieve the stress. (Timing: 5-7 seconds minimum from start of pressure to finish)
+7. **Complete the Finish**: When the slack is gone, add nothing, neither rotation nor hip extension: hold there, watch the opponent closely and wait for the tap. Release immediately upon any verbal or physical tap, maintaining light contact until your partner confirms they are okay. (Timing: Hold at the first resistance until the tap, or let go)
 
 
 </section>
@@ -324,7 +324,7 @@ Attacking with the toe hold from saddle requires understanding its role as a sec
 - **Straightening the trapped leg to reduce rotational leverage and prevent the figure-four grip from generating torque** (Effectiveness: High) - Your Response: Maintain tight figure-four grip and increase hip pressure to prevent full extension. If the leg straightens completely, transition to straight ankle lock attack on the now-extended foot. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Rotating the foot and flexing toes to strip the kimura grip off the ball of the foot** (Effectiveness: Medium) - Your Response: Deepen your grip toward the heel side of the foot and tighten the figure-four. If the grip partially breaks, reset immediately rather than chasing a loose grip that risks losing saddle control. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Framing on your hips and beginning leg extraction from the saddle during your grip transition** (Effectiveness: High) - Your Response: Abandon the toe hold attempt and re-tighten saddle control by increasing hip pressure and addressing frames. Preserving the dominant position is more valuable than forcing a submission from compromised control. → Leads to [[Positions/Closed Guard]]
-- **Rolling in the direction of the twist to relieve rotational pressure on the ankle joint** (Effectiveness: Medium) - Your Response: Follow the roll with your body weight while maintaining grip tension. The roll can actually tighten your saddle control if you ride it correctly, and you can reapply rotational pressure once the roll stalls. → Leads to [[Positions/Ashi Garami/Saddle]]
+- **Rolling in the direction of the twist to relieve rotational pressure on the ankle joint** (Effectiveness: Medium) - Your Response: Follow the roll with your body weight and keep the grip without turning the foot. The roll can actually tighten your saddle control if you ride it correctly, and you can go on slowly once the roll stalls. → Leads to [[Positions/Ashi Garami/Saddle]]
 
 
 </section>
@@ -343,7 +343,7 @@ Attacking with the toe hold from saddle requires understanding its role as a sec
 ### 2. Applying rotational pressure explosively rather than gradually
 
 - **Consequence**: Can cause serious ankle ligament damage before the opponent has time to recognize danger and tap, creating a dangerous training environment
-- **Correction**: Build pressure over 5-7 seconds minimum from initial grip to any meaningful force, allowing your training partner to assess the threat and signal if needed
+- **Correction**: Build pressure over 5-7 seconds minimum, stop at the first resistance and wait there for the tap
 
 ### 3. Releasing hip pressure on the trapped leg to focus on establishing the foot grip
 
@@ -385,7 +385,7 @@ From established saddle position, practice the grip transition while maintaining
 Partner alternates between hiding heel and hiding foot. Practice recognizing which target is exposed and transitioning seamlessly between heel hook and toe hold attacks without releasing saddle control.
 
 **Live Finishing Under Resistance** - Completing the toe hold against full defensive resistance
-Full positional sparring from saddle with partner attempting all available defenses including grip fighting, leg straightening, rolling, and leg extraction. Practice maintaining control hierarchy while applying graduated finishing pressure.
+Full positional sparring from saddle with partner attempting all available defenses including grip fighting, leg straightening, rolling, and leg extraction. Practice maintaining control hierarchy while applying graduated finishing pressure. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

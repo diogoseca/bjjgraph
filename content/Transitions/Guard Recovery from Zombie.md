@@ -27,7 +27,7 @@ description: "Guard recovery after a blocked Zombie pummel restores inside frame
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guard Recovery from Zombie", "item": "https://bjjgraph.org/Transitions/Guard-Recovery-from-Zombie" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Guard recovery after a blocked Zombie pummel restores inside frame
   "@type": "DefinedTerm",
   "name": "Guard Recovery from Zombie",
   "description": "Guard recovery after a blocked Zombie pummel restores inside frames and a comfortable guard when the high-leg posture connection has been lost.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

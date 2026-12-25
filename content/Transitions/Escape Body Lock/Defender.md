@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Body Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Escape Body Lock. Recognition cues, counter-strategies, and techniques to maintain body lock control and advance position when opponent attempts escape."
+description: "Holding on against Escape Body Lock, press your hips in and your chest to their back. Lock again if the grip slips, or set hooks as they switch their hips."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Escape Body Lock. Recognition cues, counter-str
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Body Lock Defender",
-  "description": "Defend against the Escape Body Lock. Recognition cues, counter-strategies, and techniques to maintain body lock control and advance position when opponent attempts escape.",
+  "description": "Holding on against Escape Body Lock, press your hips in and your chest to their back. Lock again if the grip slips, or set hooks as they switch their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against the Escape Body Lock. Recognition cues, counter-str
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Squeeze Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the body triangle squeeze submission in BJJ. Step-by-step rib compression mechanics, pressure modulation, and finishing strategies from body triangle position."
+description: "With the Body Triangle Squeeze, seat the lock on their floating ribs, drive your hips forward and build pressure while your seat belt threatens the choke."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the body triangle squeeze submission i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Squeeze Attacker",
-  "description": "Complete guide to executing the body triangle squeeze submission in BJJ. Step-by-step rib compression mechanics, pressure modulation, and finishing strategies from body triangle position.",
+  "description": "With the Body Triangle Squeeze, seat the lock on their floating ribs, drive your hips forward and build pressure while your seat belt threatens the choke.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the body triangle squeeze submission i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -336,7 +336,7 @@ From the attacker's perspective, the Body Triangle Squeeze transforms a dominant
 ### 5. Maintaining constant maximum squeeze without pulsing or strategic pressure variation
 
 - **Consequence**: Your legs fatigue rapidly from sustained maximum effort, and opponent adapts to the constant pressure level, finding a breathing rhythm that allows them to survive indefinitely
-- **Correction**: Use pulsing pressure with rhythmic variation between maximum and moderate squeeze levels. This prevents leg fatigue, prevents opponent adaptation, and creates unpredictable pressure spikes.
+- **Correction**: Use pulsing pressure with rhythmic variation between maximum and moderate squeeze levels. This prevents leg fatigue and prevents opponent adaptation. Build every pulse up again gradually, without a sudden spike.
 
 ### 6. Positioning hips elevated on opponent's back instead of on the mat beside them
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Triangle Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the arm attack while addressing the retained triangle entanglement."
+description: "The Americana from Triangle Control turns the threat from your neck to your arm. Join your hands, keep the neck guarded and recover posture only after that."
 ---
 
 
@@ -82,7 +82,7 @@ description: "Defend the arm attack while addressing the retained triangle entan
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Triangle Control Defender",
-  "description": "Defend the arm attack while addressing the retained triangle entanglement.",
+  "description": "The Americana from Triangle Control turns the threat from your neck to your arm. Join your hands, keep the neck guarded and recover posture only after that.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -107,19 +107,19 @@ description: "Defend the arm attack while addressing the retained triangle entan
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Triangle Control",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Triangle-Control"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Triangle-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Triangle-Control/Defender"
     }
   ]
 }

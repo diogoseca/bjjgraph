@@ -1,6 +1,6 @@
 {
   "name": "Ashi Garami to Leg Entanglement",
-  "description": "Master the transition to leg entanglement from Ashi Garami top position. Learn systematic entries, counter-entanglement setups, and positional advancement strategies.",
+  "description": "Ashi Garami to Leg Entanglement is for a top player who cannot pull the trapped leg out. Grip their foot, drive forward and weave your free leg in.",
   "tags": [
     "bjj",
     "leg-entanglement",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Ashi Garami to Leg Entanglement Attacker",
-    "description": "Execute the transition to leg entanglement from Ashi Garami top position. Systematic counter-entanglement entries, inside space competition, and positional conversion.",
+    "description": "Ashi Garami to Leg Entanglement answers a caught leg with a tangle of your own. Wait until they move, step the free leg in and take the inside space.",
     "overview": "As the attacker executing this transition, you are the top player caught in your opponent's Ashi Garami who decides to enter the leg exchange rather than escape. Your goal is to thread your free leg into an entanglement configuration around the opponent's lower body, establishing reciprocal control that neutralizes their positional advantage. This requires reading the opponent's connection points, identifying which of their legs is vulnerable to counter-entanglement, and timing your entry during their advancement attempts when their free leg management lapses. Success transforms a defensive crisis into a competitive bilateral exchange where your base and upper body freedom become offensive weapons.",
     "key_principles": [
       "Thread your free leg into counter-entanglement during opponent's transitional movements when their leg management is weakest",
@@ -383,7 +383,7 @@
   },
   "defender": {
     "name": "Ashi Garami to Leg Entanglement Defender",
-    "description": "Defend against the transition to leg entanglement when your opponent counters your Ashi Garami with their own leg threading. Recognition, prevention, and recovery.",
+    "description": "In Ashi Garami to Leg Entanglement, the threat is their free leg threading in. Keep your knees pinched, block it with a knee shield or hip away.",
     "overview": "As the defender against this transition, you are the bottom player who has established Ashi Garami control on the opponent's leg and they are now attempting to thread their free leg into a counter-entanglement rather than simply escaping. Your primary goal is preventing the counter-entry from completing, which preserves your positional advantage in the Ashi Garami hierarchy. If prevention fails, your secondary goal is ensuring you arrive in the resulting bilateral exchange with superior inside space control and positional hierarchy. Recognition of the counter-entanglement attempt is critical because the response differs fundamentally from defending against a standard escape: against an escape you chase and re-hook, but against a counter-entanglement you must protect your own far leg while maintaining your original control.",
     "key_principles": [
       "Monitor the opponent's free leg position constantly as it is the weapon they use to initiate counter-entanglement threading",

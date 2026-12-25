@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Armbar from Mount | BJJ Submission | BJJ Graph"
-description: "Master the Reverse Armbar in BJJ. Complete guide with safety protocols, setup, execution, and variations. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Reverse Armbar from Mount starts as a standard armbar. Pin the arm to your chest, turn your hips to face the feet, take leg control again and extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reverse Armbar in BJJ. Complete guide with safety proto
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Armbar from Mount",
-  "description": "Master the Reverse Armbar in BJJ. Complete guide with safety protocols, setup, execution, and variations. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Reverse Armbar from Mount starts as a standard armbar. Pin the arm to your chest, turn your hips to face the feet, take leg control again and extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Reverse Armbar in BJJ. Complete guide with safety proto
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Reverse Armbar from Mount", "item": "https://bjjgraph.org/Submissions/Reverse-Armbar-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Reverse Armbar from Mount", "item": "https://bjjgraph.org/Submissions/Armbar/Reverse-Armbar-from-Mount" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Reverse Armbar in BJJ. Complete guide with safety proto
   "@type": "DefinedTerm",
   "name": "Reverse Armbar from Mount",
   "description": "The Reverse Armbar from Mount is an elbow lock attacked by rotating 180 degrees to face your opponent's feet, hyperextending their isolated arm in the opposite plane to defeat defenses trained against the conventional mount armbar.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -92,7 +92,7 @@ description: "Master the Reverse Armbar in BJJ. Complete guide with safety proto
 
 <section id="overview" class="content-section">
 
-The Reverse Armbar is an advanced elbow hyperextension technique distinguished by its inverted body positioning relative to the standard armbar. Unlike the traditional armbar where you face toward your opponent's head, the reverse armbar requires you to rotate your body 180 degrees so your hips face toward their feet while maintaining control of their arm. This submission is particularly effective in scramble situations, failed standard armbar attempts, or when opponents defend the conventional armbar by turning their thumb down. The reverse mechanics create unexpected leverage angles that catch even experienced practitioners off-guard, as defensive instincts trained for standard armbars often fail against this variation. The technique demands precise hip positioning, tight arm isolation, and careful rotational control to prevent escape while maintaining submission pressure. Success hinges on understanding how the reversed body angle changes the leverage dynamics—your legs must control their shoulder and head differently, and your hip placement becomes critical for generating breaking force without losing control.
+The Reverse Armbar is an advanced elbow hyperextension technique distinguished by its inverted body positioning relative to the standard armbar. Unlike the traditional armbar where you face toward your opponent's head, the reverse armbar requires you to rotate your body 180 degrees so your hips face toward their feet while maintaining control of their arm. This submission is particularly effective in scramble situations, failed standard armbar attempts, or when opponents defend the conventional armbar by turning their thumb down. The reverse mechanics create unexpected leverage angles that catch even experienced practitioners off-guard, as defensive instincts trained for standard armbars often fail against this variation. The technique demands precise hip positioning, tight arm isolation, and careful rotational control to prevent escape while maintaining submission pressure. Success hinges on understanding how the reversed body angle changes the leverage dynamics—your legs must control their shoulder and head differently, and your hip placement becomes critical for straightening the arm slowly without losing control.
 
 **Starting Position**: [[Positions/Mount]] · **From**: [[Positions/Mount]] (Top)
 
@@ -212,7 +212,7 @@ The Reverse Armbar is an advanced elbow hyperextension technique distinguished b
 ### Key Principles
 
 
-- Bend the trapped arm immediately and grip your own lapel or opposite bicep to resist extension at all costs
+- Bend the trapped arm immediately and grip your own lapel or opposite bicep to resist extension while it is still bent; once it is straight, tap
 
 - Disrupt the rotation early by rolling your body in the same direction as the attacker before they complete the 180-degree turn
 
@@ -262,7 +262,7 @@ The Reverse Armbar is an advanced elbow hyperextension technique distinguished b
 **Reverse Armbar from Failed Standard Armbar**: When opponent defends traditional armbar by turning thumb down or grabbing their gi, immediately rotate into reverse armbar as counter. This is the highest-percentage entry as opponent is already committed to defending standard mechanics. (When to use: When standard armbar is defended but you still have arm control)
 
 
-**Reverse Armbar from Mount Scramble**: During mount escapes when opponent turns to their side, trap their bottom arm and use their escape momentum to facilitate your rotation into reverse armbar. The scramble motion disguises your setup. (When to use: When opponent is actively escaping mount and creates arm isolation)
+**Reverse Armbar from Mount Scramble**: During mount escapes when opponent turns to their side, trap their bottom arm and go with their turn into the reverse armbar, without pulling on the arm while you both move. The scramble motion disguises your setup. (When to use: When opponent is actively escaping mount and creates arm isolation)
 
 
 **Spinning Reverse Armbar from Guard**: From closed guard with arm control, open guard and use leg posts on hips to create space for full 360-degree spin directly into reverse armbar position. This dynamic entry bypasses traditional setup phases. (When to use: Against opponents who defend standard guard armbars effectively)

@@ -1,6 +1,6 @@
 {
   "name": "Rolling Armbar from Closed Guard",
-  "description": "Master the Rolling Armbar in BJJ. Dynamic submission from guard and scrambles with technical precision. Success rates: Beginner 35%, Intermediate 50%, Advanced 70%.",
+  "description": "The Rolling Armbar from Closed Guard breaks the posture, then rolls with the arm. Never let the arm go on the way around, and extend under control.",
   "tags": [
     "bjj",
     "submission",
@@ -20,7 +20,7 @@
     "gi": 60,
     "nogi": 60
   },
-  "summary": "The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, and somersaults backward over a shoulder to finish a hyperextending armbar mid-rotation.",
+  "summary": "The Rolling Armbar from Closed Guard is a dynamic elbow lock where the bottom player isolates one arm, breaks the opponent's posture, somersaults backward over a shoulder and finishes the armbar slowly once the roll is over.",
   "overview": "The Rolling Armbar represents one of the most dynamic and technically sophisticated submissions in Brazilian Jiu-Jitsu, combining rotational movement with precise joint control to attack the elbow. Unlike static armbars from established positions, the rolling variation capitalizes on momentum and timing, making it particularly effective during transitions and scrambles. This technique requires excellent body coordination, spatial awareness, and the ability to maintain arm control while rotating through space. The rolling armbar is most commonly executed from guard positions when the opponent attempts to posture or stack, though advanced practitioners can hit it from standing, during takedown attempts, or even as a counter to passing attempts. The technique's effectiveness lies in its ability to surprise opponents who are focused on other objectives, making it a high-percentage finish for those who master the rolling mechanics. The continuous rotation creates tremendous leverage on the elbow joint while limiting the opponent's defensive options, as they must defend the submission while managing their own balance during the roll.",
   "safety_considerations": {
     "injury_risks": [
@@ -173,11 +173,11 @@
   ],
   "attacker": {
     "name": "Rolling Armbar Attacker",
-    "description": "How to execute Rolling Armbar in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Rolling Armbar from Closed Guard uses momentum and timing: control one arm, tuck your chin, roll and finish with your hips tight to their shoulder.",
     "overview": "The Rolling Armbar represents one of the most dynamic and technically sophisticated submissions in Brazilian Jiu-Jitsu, combining rotational movement with precise joint control to attack the elbow. Unlike static armbars from established positions, the rolling variation capitalizes on momentum and timing, making it particularly effective during transitions and scrambles. This technique requires excellent body coordination, spatial awareness, and the ability to maintain arm control while rotating through space. The rolling armbar is most commonly executed from guard positions when the opponent attempts to posture or stack, though advanced practitioners can hit it from standing, during takedown attempts, or even as a counter to passing attempts. The technique's effectiveness lies in its ability to surprise opponents who are focused on other objectives, making it a high-percentage finish for those who master the rolling mechanics. The continuous rotation creates tremendous leverage on the elbow joint while limiting the opponent's defensive options, as they must defend the submission while managing their own balance during the roll.",
     "key_principles": [
       "Maintain unbreakable arm control throughout the entire rolling sequence",
-      "Use rotational momentum to create submission leverage rather than forcing the position",
+      "Use rotational momentum to reach the position, never to load the elbow: the lift comes after the roll",
       "Keep hips connected to the controlled arm to prevent escape during the roll",
       "Control the opponent's posture to facilitate the rolling entry",
       "Time the roll to coincide with opponent's forward pressure or posture attempts",
@@ -227,7 +227,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled extension",
-        "description": "With your hips positioned tight to their shoulder, pull their wrist toward your chest while simultaneously elevating your hips. The extension should be slow and controlled - imagine trying to make their arm straight rather than trying to break it. Pull their wrist down past your chest while lifting your hips up toward the ceiling. Apply pressure progressively over 2-3 seconds, watching for the tap. The moment they tap, immediately release hip pressure and open your legs.",
+        "description": "With your hips positioned tight to their shoulder, pull their wrist toward your chest while simultaneously elevating your hips. The extension should be slow and controlled - imagine trying to make their arm straight rather than trying to break it. Pull their wrist down past your chest while lifting your hips up toward the ceiling. Apply pressure slowly over 2-3 seconds, and when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. The moment they tap, immediately release hip pressure and open your legs.",
         "timing": "5-8 seconds"
       }
     ],
@@ -241,7 +241,7 @@
       {
         "counter": "Opponent stacks you during the roll to pressure your neck and prevent rotation",
         "effectiveness": "Medium",
-        "your_response": "Anticipate the stack by rolling faster and more explosively. If already stacked, use your free leg to push off their hip or shoulder to complete the rotation. Can also abort the roll and transition to triangle choke from the stacked position.",
+        "your_response": "Anticipate the stack by rolling earlier; pull on the arm only after the roll. If already stacked, use your free leg to push off their hip or shoulder to complete the rotation. Can also abort the roll and transition to triangle choke from the stacked position.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -253,7 +253,7 @@
       {
         "counter": "Opponent hitchhikes (rotates thumb away) to relieve elbow pressure during the finish",
         "effectiveness": "Medium",
-        "your_response": "Immediately after completing the roll, forcefully rotate their arm back to thumb-up position using both hands. Pinch your knees tighter together and pull their wrist down past your chest to prevent the rotation. If they persist, transition to belly-down armbar.",
+        "your_response": "Immediately after completing the roll, stop the extension and turn their arm slowly back to thumb-up position with both hands. Pinch your knees tighter together and keep their wrist at your chest. If they persist, let the arm bend and transition to belly-down armbar.",
         "targets_outcome": "game-over"
       },
       {
@@ -355,7 +355,7 @@
       },
       {
         "question": "Which joint does the rolling armbar attack, and what signs show the breaking point is near?",
-        "answer": "The rolling armbar attacks the elbow joint, specifically hyperextending it by applying force against the natural bending direction. The primary structures at risk are the ulnar collateral ligament (UCL), lateral collateral ligament (LCL), and the joint capsule itself. Warning signs approaching the breaking point include visible straightening of the arm past neutral, the opponent's increasing resistance followed by sudden relaxation, verbal or physical tap attempts, and any popping or cracking sensations. The submission should be released immediately at the first sign of any of these indicators.",
+        "answer": "The rolling armbar attacks the elbow joint, specifically hyperextending it by applying force against the natural bending direction. The primary structures at risk are the ulnar collateral ligament (UCL), lateral collateral ligament (LCL), and the joint capsule itself. The sign to act on is a straight arm, or one that gives no more before that: stop there, hold and wait for the tap. An arm past straight, a sudden relaxation, a pop or a crack mean it is already too far: release at once, and at every tap.",
         "safety_critical": true,
         "answer_line": "Elbow joint - release at first tap",
         "distractors": {
@@ -445,7 +445,7 @@
       },
       {
         "question": "They hitchhike as you finish the rolling armbar — what grip adjustment stops the escape?",
-        "answer": "When the opponent hitchhikes, immediately clamp your knees together tightly to prevent further rotation of their forearm. Simultaneously, use both hands to grip their wrist and forcefully rotate their arm back to the thumb-up position. Pull their wrist down toward your hip rather than straight to your chest - this creates a mechanical disadvantage for their hitchhike attempt. If their rotation continues despite these adjustments, transition to a belly-down armbar by rolling onto your stomach while maintaining the arm, which reverses the hitchhike direction and reapplies pressure to the elbow joint.",
+        "answer": "When the opponent hitchhikes, immediately clamp your knees together tightly to prevent further rotation of their forearm. Simultaneously, stop the extension, grip their wrist with both hands and turn the arm slowly back to the thumb-up position. Pull their wrist down toward your hip rather than straight to your chest - this creates a mechanical disadvantage for their hitchhike attempt. If their rotation continues despite these adjustments, let the arm bend and transition to a belly-down armbar by rolling onto your stomach with it; close slowly only once you lie still.",
         "safety_critical": false,
         "answer_line": "Knees clamp, rotate wrist back down",
         "distractors": {
@@ -480,7 +480,7 @@
         "answer_line": "Keep grip, post leg, switch attack",
         "distractors": {
           "plausible": [
-            "Release the arm and reset guard",
+            "Pull on the arm to drag them along",
             "Roll to your knees and stand up"
           ],
           "trap": [
@@ -518,7 +518,7 @@
   },
   "defender": {
     "name": "Rolling Armbar Defender",
-    "description": "How to defend against Rolling Armbar in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Facing a Rolling Armbar from Closed Guard, spot the two hands on one arm and the new angle. Circle your elbow out, stack them or follow the roll.",
     "overview": "Defending the Rolling Armbar requires early recognition and immediate reaction because the technique's rotational momentum makes late-stage escapes extremely difficult. The dynamic nature of this submission means the attacker is using movement and surprise rather than established positional control, which creates a narrow but exploitable window for defensive action. Your primary defensive objective is preventing the arm from being isolated across the attacker's centerline, because once the two-on-one grip is established and the rolling angle is created, the attacker has significant mechanical advantage.\n\nThe defender must understand that the rolling armbar attack typically emerges from guard positions or scrambles when the attacker senses forward commitment or a momentary lapse in elbow discipline. Recognizing the grip pattern and initial angle creation gives you the critical seconds needed to either deny the setup entirely, interrupt the rolling motion mid-technique, or escape the finishing position before extension is applied. Each phase of the attack presents different defensive priorities: during setup, focus on grip denial and posture; during the roll, focus on following the rotation and preventing arm isolation; during the finish, focus on hitchhiker escape mechanics and stacking counter-pressure.",
     "key_principles": [
       "Keep elbows tight to your body and never allow a single arm to be isolated across the attacker's centerline",
@@ -560,11 +560,11 @@
         "when_to_use": "When the roll is complete and the attacker has established the finishing position but has not yet fully extended your arm",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Relieves elbow pressure and allows you to extract your arm, recovering to top position or neutral scramble",
-        "risk": "High risk if arm is already near full extension - the rotation must happen before the breaking point is reached or serious injury results"
+        "risk": "High risk if the arm is already near full extension - turn only while the elbow is still bent; once it is straight, tap"
       }
     ],
     "escape_paths": [
-      "Hitchhiker escape: rotate thumb away from your body, turn belly-down, and step your leg over the attacker's head to relieve elbow pressure and extract the arm",
+      "Hitchhiker escape, while the elbow is still bent: rotate thumb away from your body, turn belly-down, and step your leg over the attacker's head to relieve elbow pressure and extract the arm",
       "Stack and drive: pin the attacker's shoulders to the mat with heavy forward pressure to kill rotational momentum, then work to free your arm while maintaining top pressure",
       "Follow the roll: turn your entire body in the direction of the attacker's rotation, keeping your elbow bent and arm tight, ending up in top position as the roll completes"
     ],
@@ -635,7 +635,7 @@
       },
       {
         "question": "Rolling Armbar, roll done: what do you do with your arm?",
-        "answer": "Keep your elbow bent at maximum flexion and pull your hand toward your own chest or shoulder, creating a defensive frame that resists extension. Simultaneously, turn your body toward the attacker and attempt to get your trapped elbow to the mat on the attacker's hip side, which removes the angle needed for hyperextension. Pinch your knees together toward the attacker and attempt to stack forward to compress their finishing structure. The combination of bent arm, body rotation toward attacker, and forward pressure can neutralize the finishing mechanics long enough to work an escape.",
+        "answer": "Keep your elbow bent at maximum flexion and pull your hand toward your own chest or shoulder, creating a defensive frame that resists extension. Simultaneously, turn your body toward the attacker and attempt to get your trapped elbow to the mat on the attacker's hip side, which removes the angle needed for hyperextension. Pinch your knees together toward the attacker and attempt to stack forward to compress their finishing structure. The combination of bent arm, body rotation toward attacker, and forward pressure can neutralize the finishing mechanics long enough to work an escape. If the arm is pulled straight and you cannot bend it again at once, tap.",
         "safety_critical": false,
         "answer_line": "Bend elbow tight, hand to chest",
         "distractors": {
@@ -667,7 +667,7 @@
       },
       {
         "question": "Rolling Armbar, defending: what do you do during the roll itself?",
-        "answer": "During the rolling phase, your primary defense is following the rotation by turning your body with the roll while keeping your arm bent and tight, which can land you in top position as the roll completes. After the roll is completed and the attacker has established the finishing position with legs crossed and hips against your shoulder, the defensive options narrow significantly to hitchhiker escape, stacking, or clasping your hands together to prevent extension. The rolling phase offers higher-percentage defensive options with better positional outcomes, while post-roll defenses are last-resort measures with higher injury risk if timed incorrectly.",
+        "answer": "During the rolling phase, your primary defense is following the rotation by turning your body with the roll while keeping your arm bent and tight, which can land you in top position as the roll completes. After the roll is completed and the attacker has established the finishing position with legs crossed and hips against your shoulder, the defensive options narrow significantly to hitchhiker escape, stacking, or clasping your hands together to prevent extension. The rolling phase offers higher-percentage defensive options with better positional outcomes, while post-roll defenses are one last try and only work with a bent arm. If the arm is already straight, tap.",
         "safety_critical": false,
         "answer_line": "Roll phase: turn with it, arm bent",
         "distractors": {
@@ -696,7 +696,7 @@
       {
         "phase": "Phase 3: Post-Roll Escape Mechanics",
         "focus": "Drilling hitchhiker escape and hand-clasping defense from the finishing position",
-        "description": "Start in the rolling armbar finishing position with the attacker's legs crossed and hips against your shoulder but with no extension applied. Practice the hitchhiker escape by rotating your thumb, turning belly-down, and stepping over the head. Perform 15 repetitions per side. Partner progressively adds light extension pressure as your timing improves, never exceeding safe levels."
+        "description": "Start in the rolling armbar finishing position with the attacker's legs crossed and hips against your shoulder but with no extension applied. While your arm is still bent, practice the hitchhiker escape by rotating your thumb, turning belly-down, and stepping over the head. Perform 15 repetitions per side. Partner adds light pressure as your timing improves and stops the moment the arm is straight; then tap."
       },
       {
         "phase": "Phase 4: Live Defense Integration",

@@ -4,7 +4,7 @@
 
 ---
 title: "Tani Otoshi Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Tani Otoshi in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Tani Otoshi is a sacrifice throw with roots in Judo. Block at or below their knee and commit to the drop fully, or you end up in a worse position."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Tani Otoshi in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tani Otoshi Attacker",
-  "description": "How to execute Tani Otoshi in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Tani Otoshi is a sacrifice throw with roots in Judo. Block at or below their knee and commit to the drop fully, or you end up in a worse position.",
   "alternateName": ["Valley Drop"],
   "isPartOf": {
     "@type": "WebSite",
@@ -150,7 +150,7 @@ description: "How to execute Tani Otoshi in BJJ. Attacking perspective with setu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -319,7 +319,7 @@ Executing Tani Otoshi requires committing fully to a sacrifice motion that excha
 
 - **Opponent sprawls their hips back and widens their base before you can complete the drop** (Effectiveness: High) - Your Response: Abandon the technique immediately and transition to a different attack such as single leg or ankle pick. If you have already dropped, convert to seated guard and work from butterfly guard rather than remaining in a compromised position on the mat. → Leads to [[Positions/Standing Position]]
 - **Opponent steps over your blocking leg with a wide step, maintaining balance and posture** (Effectiveness: Medium) - Your Response: Immediately transition to a single leg attack on the leg that stepped over, or convert to butterfly guard hooks. The key is not to remain static in the failed throwing position - transition instantly to maintain offensive initiative. → Leads to [[Positions/Standing Position]]
-- **Opponent posts their free hand on the mat to prevent rotation and arrest the fall** (Effectiveness: Medium) - Your Response: Increase the rotational pull with your upper body grips, focusing on collapsing their posting arm. Alternatively, target the posted arm for a kimura grip as they defend the throw, or circle to take their back as they base on the mat. → Leads to [[Positions/Standing Position]]
+- **Opponent posts their free hand on the mat to prevent rotation and arrest the fall** (Effectiveness: Medium) - Your Response: Do not pull them down over that arm: a straight arm under the fall can break. Stop the pull and circle to take their back as they base on the mat, or take the hand off the mat with a kimura grip. → Leads to [[Positions/Standing Position]]
 - **Opponent recognizes the setup early and circles away from your angle, denying the lateral step** (Effectiveness: High) - Your Response: Follow their circular movement and chain into a different throwing attack that works with their direction of movement, such as Kosoto Gari or Tai Otoshi on the opposite side. Never force Tani Otoshi against opponent's movement direction. → Leads to [[Positions/Standing Position]]
 - **Opponent drops their level and shoots a takedown as you begin your lateral step** (Effectiveness: Medium) - Your Response: Sprawl and disengage, or use the dropping motion to stuff their shot by driving your hips down onto their upper back. If their shot is deep, convert to a guillotine attempt as your body is already lowering toward the mat. → Leads to [[Positions/Standing Position]]
 

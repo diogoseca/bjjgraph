@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Sweep from Outside Ashi | BJJ Technique | BJJ Graph"
-description: "Master the Counter Sweep from Outside Ashi-Garami in BJJ. Complete guide covering sweep mechanics, timing, setups, and transitions to dominant side control."
+description: "A Counter Sweep from Outside Ashi punishes the top player for leaving. As they stand or drive to free a leg, your entangled legs tip them over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Counter Sweep from Outside Ashi-Garami in BJJ. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Sweep from Outside Ashi",
-  "description": "Master the Counter Sweep from Outside Ashi-Garami in BJJ. Complete guide covering sweep mechanics, timing, setups, and transitions to dominant side control.",
+  "description": "A Counter Sweep from Outside Ashi punishes the top player for leaving. As they stand or drive to free a leg, your entangled legs tip them over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Counter Sweep from Outside Ashi-Garami in BJJ. Complete
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Sweep from Outside Ashi", "item": "https://bjjgraph.org/Transitions/Counter-Sweep-from-Outside-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Counter Sweep from Outside Ashi-Garami in BJJ. Complete
   "@type": "DefinedTerm",
   "name": "Counter Sweep from Outside Ashi",
   "description": "The Counter Sweep from Outside Ashi is a bottom-player reversal from outside ashi-garami that converts the figure-four leg entanglement into a sweeping fulcrum, timed to the opponent's leg-extraction escape, toppling them to establish side control top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

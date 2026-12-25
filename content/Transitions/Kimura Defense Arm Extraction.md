@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura Defense Arm Extraction | BJJ Technique | BJJ Graph"
-description: "Master the Kimura Defense Arm Extraction in BJJ. Step-by-step guide to freeing your trapped arm from the Kimura grip and returning to half guard safely."
+description: "Kimura Defense Arm Extraction straightens your caught arm toward the mat while your chest stays heavy and your hips walk back, ending in Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura Defense Arm Extraction in BJJ. Step-by-step guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura Defense Arm Extraction",
-  "description": "Master the Kimura Defense Arm Extraction in BJJ. Step-by-step guide to freeing your trapped arm from the Kimura grip and returning to half guard safely.",
+  "description": "Kimura Defense Arm Extraction straightens your caught arm toward the mat while your chest stays heavy and your hips walk back, ending in Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Kimura Defense Arm Extraction in BJJ. Step-by-step guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura Defense Arm Extraction", "item": "https://bjjgraph.org/Transitions/Kimura-Defense-Arm-Extraction" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Kimura Defense Arm Extraction in BJJ. Step-by-step guid
   "@type": "DefinedTerm",
   "name": "Kimura Defense Arm Extraction",
   "description": "The Kimura Defense Arm Extraction is a defensive escape where the trapped player straightens and drives the captured arm toward the mat to break the opponent's figure-four Kimura grip and recover to half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

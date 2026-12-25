@@ -4,7 +4,7 @@
 
 ---
 title: "Monoplata from Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Monoplata from Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Monoplata from Guard starts before their legs close. Pull your arm back and regain posture, or stack your weight on them with your elbow tight."
 ---
 
 
@@ -39,7 +39,7 @@ description: "How to defend against Monoplata from Guard in BJJ. Recognition, es
     {
       "@type": "HowToStep",
       "name": "Roll forward over your trapped shoulder to relieve pressure and scramble",
-      "text": "As a last resort when the figure-four is locked but the attacker's free leg has not yet secured your far hip If successful: You escape the submission angle and can scramble to top position or at minimum reset to open guard top",
+      "text": "As a last resort when the figure-four is locked but the attacker's free leg has not yet secured your far hip, and only before their hips push; after that, tap If successful: You escape the submission angle and can scramble to top position or at minimum reset to open guard top",
       "position": 4
     }
   ],
@@ -104,7 +104,7 @@ description: "How to defend against Monoplata from Guard in BJJ. Recognition, es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Monoplata from Guard Defender",
-  "description": "How to defend against Monoplata from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Monoplata from Guard starts before their legs close. Pull your arm back and regain posture, or stack your weight on them with your elbow tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Monoplata from Guard in BJJ. Recognition, es
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Monoplata from Guard",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Monoplata-from-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Monoplata/from-Guard/Defender"
     }
   ]
 }
@@ -229,7 +229,7 @@ Defending the Monoplata from Guard requires early recognition and immediate acti
 
 ### 4. Roll forward over your trapped shoulder to relieve pressure and scramble
 
-- **When to use**: As a last resort when the figure-four is locked but the attacker's free leg has not yet secured your far hip
+- **When to use**: As a last resort when the figure-four is locked but the attacker's free leg has not yet secured your far hip, and only before their hips push; after that, tap
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: You escape the submission angle and can scramble to top position or at minimum reset to open guard top
 - **Risk**: High risk - the roll can increase shoulder torque if the attacker follows and maintains the figure-four through the roll

@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from Deep Half Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the backstep from deep half guard bottom. Recognition cues, defensive options, and counter techniques to maintain your guard position and prevent the back take."
+description: "The Backstep from Deep Half comes from a side your guard does not cover. Feel the weight shift, hip escape the same way or hook the stepping leg mid-arc."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the backstep from deep half guard bottom. Recogniti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from Deep Half Defender",
-  "description": "Defend against the backstep from deep half guard bottom. Recognition cues, defensive options, and counter techniques to maintain your guard position and prevent the back take.",
+  "description": "The Backstep from Deep Half comes from a side your guard does not cover. Feel the weight shift, hip escape the same way or hook the stepping leg mid-arc.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the backstep from deep half guard bottom. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

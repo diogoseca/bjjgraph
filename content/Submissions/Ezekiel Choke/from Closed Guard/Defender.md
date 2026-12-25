@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleeve grip setups, prevent forearm placement, and counter with sweeps exploiting compromised posture."
+description: "The Ezekiel Choke from Closed Guard comes from inside your own legs. Tuck your chin, strip the forearm with both hands or hip bump as they lean forward."
 ---
 
 
@@ -61,7 +61,7 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
       "name": "Ezekiel Choke, defending: when should you stop fighting and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately if the blade forearm has crossed your throat, both of the attacker's arms are locked in the closed choking structure, and your attempts to push the forearm away with both hands are failing to create space. Blood chokes can cause unconsciousness in as little as four to six seconds once fully applied. In training, there is no benefit to fighting a fully locked Ezekiel. Tap early, analyze how you missed the setup cues, and focus on earlier prevention next time."
+        "text": "Tap immediately if the blade forearm has crossed your throat, both of the attacker's arms are locked in the closed choking structure, and your attempts to push the forearm away with both hands are failing to create space. Blood chokes can cause unconsciousness in as little as four to six seconds once fully applied. There is no benefit to fighting a fully locked Ezekiel. Tap early, analyze how you missed the setup cues, and focus on earlier prevention next time."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Closed Guard Defender",
-  "description": "Defend the Ezekiel Choke from closed guard bottom. Recognize sleeve grip setups, prevent forearm placement, and counter with sweeps exploiting compromised posture.",
+  "description": "The Ezekiel Choke from Closed Guard comes from inside your own legs. Tuck your chin, strip the forearm with both hands or hip bump as they lean forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "Defend the Ezekiel Choke from closed guard bottom. Recognize sleev
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ezekiel Choke from Closed Guard",
-      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Closed-Guard"
+      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Closed-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Closed-Guard/Defender"
     }
   ]
 }
@@ -271,7 +271,7 @@ Defending the Ezekiel Choke from closed guard bottom requires early recognition 
 - **When to use**: When the attacker commits chest weight forward and their base is loaded toward you, ideally before the choking loop is fully closed
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Reverses position completely, landing you in mount or top closed guard with significant momentum advantage
-- **Risk**: If the attacker has a wide enough knee base, the hip bump may fail and you expend energy without addressing the choke directly
+- **Risk**: If the attacker has a wide enough knee base, the hip bump may fail and you expend energy without addressing the choke directly; if both sides of your neck are pressed, tap
 
 ### 3. Open guard to triangle attack since the attacker's sleeve-grip arm is functionally trapped
 
@@ -329,7 +329,7 @@ Strip the sleeve grip early using two-on-one control and force the attacker to a
 ### 2. Attempting to push the forearm away with only one hand after the choke is partially locked
 
 - **Consequence**: One arm lacks sufficient strength to overcome the combined sleeve grip tension and forearm pressure, wasting energy while the choke tightens progressively toward unconsciousness
-- **Correction**: Always use both hands in a two-on-one configuration to address the choking forearm. Push with both palms against the forearm while simultaneously bridging and turning your head away from the pressure side to create space between the forearm and your carotid.
+- **Correction**: Always use both hands in a two-on-one configuration to address the choking forearm. Push with both palms against the forearm while simultaneously bridging and turning your head away from the pressure side to create space between the forearm and your carotid. If that does not open it at once, tap.
 
 ### 3. Panicking and opening guard to scramble away when the choke is partially set
 
@@ -355,10 +355,10 @@ Strip the sleeve grip early using two-on-one control and force the attacker to a
 Partner slowly sets up the Ezekiel from closed guard top while you practice identifying the sleeve grip entry, posture change, and forearm approach. Call out each recognition cue verbally as you notice it. Build reliable pattern recognition across 50 repetitions before adding any defensive physical responses.
 
 **Phase 2: Defensive Mechanics** - Chin defense and two-on-one grip stripping technique
-Practice the chin tuck and two-on-one forearm strip against the sleeve grip and blade forearm. Partner applies the choke at 30-50% speed and pressure while you work defensive responses at the earliest possible intervention point. Focus on timing the defense to the sleeve grip entry rather than waiting for the forearm to reach the throat.
+Practice the chin tuck and two-on-one forearm strip against the sleeve grip and blade forearm. Partner applies the choke at 30-50% speed and stops before it closes, while you work defensive responses at the earliest possible intervention point. Focus on timing the defense to the sleeve grip entry rather than waiting for the forearm to reach the throat.
 
 **Phase 3: Counter-Offense Integration** - Combining defense with sweeps and submission counters
-Combine defensive recognition with counter-attacks including hip bump sweeps and triangle setups. Partner attempts the Ezekiel at increasing speed and intensity while you defend and immediately transition to counter-offense. Progress from isolated drilling to positional sparring rounds starting in closed guard with the Ezekiel as the attacker's primary goal.
+Combine defensive recognition with counter-attacks including hip bump sweeps and triangle setups. Partner attempts the Ezekiel at increasing speed up to the grip and closes it slowly, while you defend and immediately transition to counter-offense. Progress from isolated drilling to positional sparring rounds starting in closed guard with the Ezekiel as the attacker's primary goal. Tap as soon as both sides of your neck are pressed.
 
 
 

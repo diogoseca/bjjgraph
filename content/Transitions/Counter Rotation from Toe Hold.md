@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Rotation from Toe Hold | BJJ Technique | BJJ Graph"
-description: "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutralize ankle torque by rotating with the submission pressure, transitioning into 50-50 Guard."
+description: "Counter Rotation from Toe Hold spins with the pressure on your ankle, removing the torque. Your free leg hooks in and you finish in 50-50 Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutral
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Rotation from Toe Hold",
-  "description": "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutralize ankle torque by rotating with the submission pressure, transitioning into 50-50 Guard.",
+  "description": "Counter Rotation from Toe Hold spins with the pressure on your ankle, removing the torque. Your free leg hooks in and you finish in 50-50 Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutral
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Counter Rotation from Toe Hold", "item": "https://bjjgraph.org/Transitions/Counter-Rotation-from-Toe-Hold" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Counter Rotation from Toe Hold in BJJ. Learn to neutral
   "@type": "DefinedTerm",
   "name": "Counter Rotation from Toe Hold",
   "description": "Counter Rotation from Toe Hold is a defensive escape from Toe Hold Control Bottom where you spin your body in the same direction as the ankle's rotational pressure, zeroing out the torque and landing in a neutral 50-50 Guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -67,7 +67,7 @@ Within the modern leg lock meta, the toe hold stands out as one of the few ankle
 
 The biomechanical foundation of this technique relies on eliminating the rotational differential between the foot and the body. When an opponent applies a toe hold, they generate torque by rotating the foot relative to the stationary body. By rotating the entire body in the same direction as the foot pressure, the practitioner reduces the effective torque on the ankle joint to near zero, buying critical time to reposition. During this rotation, the free leg hooks the opponent's leg, creating the leg entanglement necessary to establish 50-50 Guard rather than simply returning to a vulnerable position.
 
-This transition occupies a specialized niche in the leg lock defense hierarchy. While techniques like the Boot Defense and Angle Change Escape address the toe hold through grip breaking and positional adjustment respectively, the Counter Rotation represents a more dynamic response that completely changes the positional landscape. It is particularly valuable when grip-fighting defenses have been exhausted or when the opponent's toe hold control is too deep for static defensive measures. The technique requires precise timing, as rotating too early wastes the defensive opportunity while rotating too late risks injury from an already-locked submission.
+This transition occupies a specialized niche in the leg lock defense hierarchy. While techniques like the Boot Defense and Angle Change Escape address the toe hold through grip breaking and positional adjustment respectively, the Counter Rotation represents a more dynamic response that completely changes the positional landscape. It belongs to the moment when grip-fighting has not opened the hold and the ankle is still free of pressure. Once the toe hold is deep or locked, it is too late to turn: tap. The technique requires precise timing, as rotating too early wastes the defensive opportunity while rotating too late risks injury from an already-locked submission.
 
 **From Position**: [[Positions/Toe Hold Control]] (Bottom)
 **Success Rate**: 45%
@@ -114,7 +114,7 @@ This transition occupies a specialized niche in the leg lock defense hierarchy. 
 
 - Maintain constant leg-to-leg contact throughout the rotation to prevent the opponent from disengaging and re-engaging from a superior angle
 
-- Time the rotation before maximum torque is applied but after committing to a direction, using the opponent's rotational energy to assist your movement
+- Time the rotation before the toe hold is locked but after committing to a direction, using the opponent's rotational energy to assist your movement
 
 - Use your free leg as an active hooking tool during rotation, threading it around the opponent's leg to establish 50-50 entanglement as you rotate
 
@@ -156,7 +156,7 @@ This transition occupies a specialized niche in the leg lock defense hierarchy. 
 
 - **Attempting counter rotation when the toe hold is already fully locked at maximum torque**
   - Consequence: Rotating through a locked submission creates severe injury risk to the ankle ligaments as the rotation can actually increase force vectors on the joint through different planes
-  - Correction: The counter rotation must be initiated before maximum torque. If the toe hold is fully locked and applying significant pressure, tap rather than attempting a dynamic escape. This technique requires anticipatory timing, not reactive desperation.
+  - Correction: The counter rotation must begin before the toe hold is locked. If it is locked, tap rather than attempting a dynamic escape. This technique requires anticipatory timing, not reactive desperation.
 
 
 </section>
@@ -174,7 +174,7 @@ This transition occupies a specialized niche in the leg lock defense hierarchy. 
 
 - Maintain figure-four grip integrity throughout dynamic movement by keeping elbows tight and wrists locked rather than relying on static hand positioning
 
-- Follow the rotation with your own body to maintain the angular relationship between your grip and their foot, preserving torque even as they move
+- Follow the rotation with your own body, so that your grip stays with their foot, and add no pressure while they turn
 
 - Use the opponent's rotation as a transition opportunity to saddle or inside ashi-garami rather than fighting to maintain the exact same toe hold position
 
@@ -200,7 +200,7 @@ This transition occupies a specialized niche in the leg lock defense hierarchy. 
 ### Defensive Options
 
 
-- **Follow the rotation while maintaining toe hold grip, rotating your own body to match their movement and preserve angular torque on the ankle** - When: When you recognize the rotation early and your grip is strong enough to maintain through dynamic movement, keeping the submission threat intact
+- **Follow the rotation while maintaining toe hold grip, rotating your own body to match their movement and adding no pressure while they turn** - When: When you recognize the rotation early and your grip is strong enough to maintain through dynamic movement, so that you can go on slowly once both of you are still
 
 - **Release toe hold and immediately transition to saddle by threading your far leg across their hip line as they rotate** - When: When you feel the rotation is going to successfully neutralize your toe hold grip and you need to capitalize on their movement to achieve a deeper entanglement
 
@@ -215,7 +215,7 @@ This transition occupies a specialized niche in the leg lock defense hierarchy. 
 ## Variations
 
 
-**Rolling Counter Rotation**: A full shoulder roll variation where the practitioner commits to a complete body roll rather than a partial hip rotation. The momentum of the full roll carries the body past the toe hold pressure point more decisively, but requires more space and carries higher risk if the opponent follows the roll and achieves back control. (When to use: When the toe hold pressure is too deep for a partial rotation to neutralize, or when the opponent's grip is extremely tight and requires maximum rotational momentum to relieve the torque.)
+**Rolling Counter Rotation**: A full shoulder roll variation where the practitioner commits to a complete body roll rather than a partial hip rotation. The momentum of the full roll carries the body past the toe hold pressure point more decisively, but requires more space and carries higher risk if the opponent follows the roll and achieves back control. (When to use: When a partial rotation does not take you far enough and the ankle is still free of pressure. If the toe hold is already deep or the grip is locked tight, do not roll: tap.)
 
 
 **Seated Counter Rotation**: Performed from a more upright posture where the practitioner uses their posted arm and seated position to generate rotational torque through the hips rather than rolling. This variation maintains better upper body awareness and grip-fighting ability throughout the rotation, trading rotational speed for positional control. (When to use: When you have maintained seated posture during the toe hold defense and have enough upper body control to rotate without needing to commit to a full roll. Preferred when opponent's pressure is moderate and you want to maintain visual awareness.)
@@ -233,7 +233,7 @@ This transition occupies a specialized niche in the leg lock defense hierarchy. 
 
 ## Position Integration
 
-Counter Rotation from Toe Hold sits within the broader leg lock defense framework as a dynamic escape option that converts defensive positioning into neutral entanglement. It complements static defenses like Boot Defense from Toe Hold and Angle Change Escape by providing an alternative when grip-based defenses fail. The transition feeds directly into the 50-50 Guard system, where practitioners can immediately access sweeps, leg attacks, or further transitions. Understanding this technique is essential for any practitioner engaging with modern leg lock exchanges, as it provides a reliable escape valve from one of the most dangerous ankle lock positions while maintaining offensive potential through the resulting 50-50 entanglement.
+Counter Rotation from Toe Hold sits within the broader leg lock defense framework as a dynamic escape option that converts defensive positioning into neutral entanglement. It complements static defenses like Boot Defense from Toe Hold and Angle Change Escape by providing an alternative for the time before the toe hold is locked. The transition feeds directly into the 50-50 Guard system, where practitioners can immediately access sweeps, leg attacks, or further transitions. Understanding this technique is essential for any practitioner engaging with modern leg lock exchanges, as it provides a reliable escape valve from one of the most dangerous ankle lock positions while maintaining offensive potential through the resulting 50-50 entanglement.
 
 </section>
 

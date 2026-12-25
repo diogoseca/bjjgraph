@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge to Mount from High Mount | BJJ Technique | BJJ Graph"
-description: "Master the Bridge to Mount escape from High Mount in BJJ. Explosive hip mechanics, timing windows, and bridging technique to regress opponent's position."
+description: "Bridge to Mount from High Mount drives their high knees back with your hips. You are still mounted afterwards, but in standard Mount, where escapes open up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bridge to Mount escape from High Mount in BJJ. Explosiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge to Mount from High Mount",
-  "description": "Master the Bridge to Mount escape from High Mount in BJJ. Explosive hip mechanics, timing windows, and bridging technique to regress opponent\u0027s position.",
+  "description": "Bridge to Mount from High Mount drives their high knees back with your hips. You are still mounted afterwards, but in standard Mount, where escapes open up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Bridge to Mount escape from High Mount in BJJ. Explosiv
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge to Mount from High Mount", "item": "https://bjjgraph.org/Transitions/Bridge-to-Mount-from-High-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Bridge to Mount escape from High Mount in BJJ. Explosiv
   "@type": "DefinedTerm",
   "name": "Bridge to Mount from High Mount",
   "description": "Bridge to Mount from High Mount is a bottom-player escape that uses an explosive, well-timed hip bridge to dislodge the opponent's elevated knees, regressing the worst mount variation back to standard mount where conventional escapes reopen.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

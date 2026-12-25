@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap to Back | BJJ Technique | BJJ Graph"
-description: "Master Gift Wrap to Back in BJJ. Transition from S Mount to Back Control using arm control. Complete guide with setup, execution, and defense."
+description: "Gift Wrap to Back pins their near arm across their own neck from S Mount. You walk around their head until they turn and you can set your hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap to Back in BJJ. Transition from S Mount to Back C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap to Back",
-  "description": "Master Gift Wrap to Back in BJJ. Transition from S Mount to Back Control using arm control. Complete guide with setup, execution, and defense.",
+  "description": "Gift Wrap to Back pins their near arm across their own neck from S Mount. You walk around their head until they turn and you can set your hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Gift Wrap to Back in BJJ. Transition from S Mount to Back C
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap to Back", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-to-Back" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Gift Wrap to Back in BJJ. Transition from S Mount to Back C
   "@type": "DefinedTerm",
   "name": "Gift Wrap to Back",
   "description": "Gift Wrap to Back is a high-percentage mount-to-back transition where the top player feeds the opponent's near arm across their own neck and traps it, forcing back exposure and rotation into back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

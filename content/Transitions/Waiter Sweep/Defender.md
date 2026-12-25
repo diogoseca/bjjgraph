@@ -4,7 +4,7 @@
 
 ---
 title: "Waiter Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Waiter Sweep (defender): A deep-half player supporting your elevated leg is setting the waiter mechanism. Preserve hand or foot support before the opponent controls the tipping direction."
+description: "A leg lifted and held from below means the Waiter Sweep is being set. Keep a hand or foot free to post and do not leave your hips right above their shoulder."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Waiter Sweep (defender): A deep-half player supporting your elevat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Waiter Sweep Defender",
-  "description": "Waiter Sweep (defender): A deep-half player supporting your elevated leg is setting the waiter mechanism. Preserve hand or foot support before the opponent controls the tipping direction.",
+  "description": "A leg lifted and held from below means the Waiter Sweep is being set. Keep a hand or foot free to post and do not leave your hips right above their shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Waiter Sweep (defender): A deep-half player supporting your elevat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

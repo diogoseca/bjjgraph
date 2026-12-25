@@ -62,8 +62,8 @@ const HARVEST = () =>
           ev: o.ev ? [o.ev.e0, o.ev.c1, o.ev.att] : null,
           // ...and the integer the card actually prints.
           mark: (() => {
-            const m = a.edgeMark(o)
-            return m ? m.i : null
+            const v = a.moveEdge(o)
+            return v == null ? null : Math.round(v) + 0
           })(),
         }))
       }
@@ -368,7 +368,7 @@ test("the hand is identical from either half of a site", async ({ page }) => {
             a.optionsFor(i).map((o: Any) => [
               site(o.idx),
               o.ev ? [o.ev.e0, o.ev.c1, o.ev.att] : null,
-              a.edgeMark(o) ? a.edgeMark(o).i : null,
+              ((v: number | null) => (v == null ? null : Math.round(v) + 0))(a.moveEdge(o)),
             ]),
           )
         }

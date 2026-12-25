@@ -1,7 +1,7 @@
 {
   "name": "Calf Slicer from Rodeo Ride",
-  "summary": "The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, crushing the calf against the shinbone while hyperextending the knee until the opponent taps.",
-  "description": "Master the Calf Slicer from Rodeo Ride in BJJ. Complete guide to compression lock mechanics, defensive escapes, and training progressions from turtle control.",
+  "summary": "The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, pressing the calf against the shinbone until it is fully compressed, then holding for the tap.",
+  "description": "From Rodeo Ride, the Calf Slicer threatens the leg of a turtled opponent. Slide your shin behind the knee, control the foot and figure four your legs.",
   "tags": [
     "bjj",
     "submission",
@@ -60,11 +60,11 @@
     "gi": 40,
     "nogi": 40
   },
-  "overview": "Built for the modern turtle-attack game, the Calf Slicer from Rodeo Ride converts a control-oriented riding position into a leg-attack threat, forcing the defender to divide their attention between defending the back take and protecting their own legs. From the rodeo ride—an advanced turtle control position where the attacker maintains asymmetric pressure on the turtled opponent—the attacker threads their shin behind the defender's knee and folds the leg to create devastating compression between the shin bone and the calf muscle, while simultaneously threatening knee hyperextension.\n\nThis submission is particularly effective because the rodeo ride's natural positioning places the attacker's legs in close proximity to the defender's knee line, making the entry relatively short compared to other calf slicer setups. The transitional nature of rodeo ride means the defender is already under pressure and dealing with multiple threats, often leaving their legs vulnerable as they focus on defending the back take and collar chokes. The compression submission adds another layer to the dilemma-based attack system that makes rodeo ride so effective.\n\nThe calf slicer from this position requires precise leg threading mechanics and proper understanding of when to commit to the submission versus maintaining positional control. Because the attacker must redirect their legs from a control orientation to a submission orientation, there is inherent risk of losing the dominant position if the technique fails. This risk-reward calculation makes timing and recognition of the right opportunity critical—the best entries come when the opponent's defensive reactions to other threats inadvertently expose the leg for the calf slicer entry.",
+  "overview": "Built for the modern turtle-attack game, the Calf Slicer from Rodeo Ride converts a control-oriented riding position into a leg-attack threat, forcing the defender to divide their attention between defending the back take and protecting their own legs. From the rodeo ride—an advanced turtle control position where the attacker maintains asymmetric pressure on the turtled opponent—the attacker threads their shin behind the defender's knee and folds the leg to create devastating compression between the shin bone and the calf muscle, while also forcing the knee past the limit of its fold (hyperflexion).\n\nThis submission is particularly effective because the rodeo ride's natural positioning places the attacker's legs in close proximity to the defender's knee line, making the entry relatively short compared to other calf slicer setups. The transitional nature of rodeo ride means the defender is already under pressure and dealing with multiple threats, often leaving their legs vulnerable as they focus on defending the back take and collar chokes. The compression submission adds another layer to the dilemma-based attack system that makes rodeo ride so effective.\n\nThe calf slicer from this position requires precise leg threading mechanics and proper understanding of when to commit to the submission versus maintaining positional control. Because the attacker must redirect their legs from a control orientation to a submission orientation, there is inherent risk of losing the dominant position if the technique fails. This risk-reward calculation makes timing and recognition of the right opportunity critical—the best entries come when the opponent's defensive reactions to other threats inadvertently expose the leg for the calf slicer entry.",
   "safety_considerations": {
     "injury_risks": [
       {
-        "injury": "Knee ligament damage (MCL/LCL tears) from hyperextension force applied through the compression lock",
+        "injury": "Knee ligament damage (MCL/LCL tears) from forced folding of the knee (hyperflexion) in the compression lock",
         "severity": "High",
         "recovery_time": "4-12 weeks depending on severity; partial tears may require 6-8 weeks, complete tears may require surgery and 4-6 months"
       },
@@ -79,7 +79,7 @@
         "recovery_time": "6-16 weeks; may require arthroscopic surgery with 3-6 month full recovery"
       },
       {
-        "injury": "Posterior knee capsule strain from sustained hyperextension pressure during the finishing sequence",
+        "injury": "Posterior knee capsule strain from sustained pressure on the folded knee during the finishing sequence",
         "severity": "Medium",
         "recovery_time": "2-4 weeks with rest and ice; chronic cases may require 6-8 weeks rehabilitation"
       }
@@ -99,7 +99,7 @@
       "After release, maintain safe distance and allow opponent to assess their knee and calf before resuming training"
     ],
     "training_restrictions": [
-      "Purple belt and above only for live application due to the rapid onset of knee hyperextension and compression damage potential",
+      "Purple belt and above only for live application because the folded knee and the calf can be damaged very quickly",
       "Always apply with slow, controlled pressure during drilling—never use explosive hip extension to finish",
       "Tap early and often when caught in this submission during training; ego tapping leads to preventable knee injuries",
       "Do not drill this technique on partners with pre-existing knee injuries, recent meniscus surgery, or ligament reconstruction"
@@ -113,7 +113,7 @@
     },
     {
       "variation_name": "Rolling Calf Slicer Entry",
-      "description": "Use a barrel roll motion from rodeo ride to thread the leg behind the knee during the rotation. The rolling momentum helps secure the leg position and can catch opponents who are defending the standard entry by keeping their legs straight.",
+      "description": "Use a barrel roll motion from rodeo ride to thread the leg behind the knee during the rotation. Take only the position during the roll, and press only when you both lie still. It can catch opponents who are defending the standard entry by keeping their legs straight.",
       "when_to_use": "When the opponent is actively defending the standard entry by straightening their legs or when they attempt to roll away from your rodeo ride control."
     },
     {
@@ -161,7 +161,7 @@
   ],
   "attacker": {
     "name": "from Rodeo Ride Attacker",
-    "description": "Learn to finish the Calf Slicer from Rodeo Ride. Step-by-step execution from turtle control, setup requirements, counters and responses, and progressive training for this compression submission.",
+    "description": "The Calf Slicer from Rodeo Ride slides your shin behind a turtled opponent's knee. Hold the foot, figure-four your legs and extend your hips to crush the calf.",
     "overview": "Executing the Calf Slicer from Rodeo Ride requires precise leg threading from the dynamic turtle attack position. The attacker leverages their rodeo ride control to thread their shin behind the opponent's knee joint, creating a fulcrum for devastating compression against the calf muscle. This submission adds a powerful leg attack dimension to the rodeo ride attack system, forcing defenders to address threats to both their back and their legs simultaneously. The key to finishing lies in maintaining upper body connection throughout the leg attack sequence, preventing the opponent from creating the space needed to straighten their leg or roll free. The most reliable entries come when the opponent's defensive reactions to back take or choke threats inadvertently bend their knee and expose the calf slicer opportunity.",
     "key_principles": [
       "Maintain chest-to-back connection throughout the entire calf slicer entry and finishing sequence to prevent opponent from creating escape space",
@@ -212,13 +212,13 @@
       {
         "step_number": 6,
         "action": "Initiate Hip Extension for Compression",
-        "description": "Begin the finishing pressure by driving your hips forward and away from the opponent while simultaneously pulling the opponent's trapped foot toward their glute using your hand control. This dual action creates compression between your shin bone and their calf muscle while applying progressive hyperextension pressure to the knee joint. The force vector should travel through the center of the calf toward the knee.",
+        "description": "Begin the finishing pressure by driving your hips forward while simultaneously pulling the opponent's trapped foot toward their glute using your hand control. This dual action creates compression between your shin bone and their calf muscle while forcing the knee to fold further. The force vector should travel through the center of the calf toward the knee.",
         "timing": "2-3 seconds of gradual pressure increase"
       },
       {
         "step_number": 7,
         "action": "Apply Progressive Finishing Pressure",
-        "description": "Increase the compression gradually by continuing to extend your hips and pulling the trapped foot closer to their buttock. Monitor for tap signals throughout the finishing sequence. Arch your back slightly to maximize hip extension and increase the compression angle. The submission should be applied with controlled, steady pressure rather than explosive jerking—the compression builds progressively and the tap will come as the pain threshold is reached.",
+        "description": "Increase the compression gradually by continuing to extend your hips and pulling the trapped foot closer to their buttock. Monitor for tap signals throughout the finishing sequence. Arch your back slightly to maximize hip extension and increase the compression angle. The submission should be applied with controlled, steady pressure rather than explosive jerking—when the calf is fully compressed, hold there and wait for the tap.",
         "timing": "3-5 seconds of controlled finishing pressure, monitoring for tap"
       }
     ],
@@ -232,19 +232,19 @@
       {
         "counter": "Opponent rolls toward you aggressively to relieve compression and disrupt your base",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll while maintaining your figure-four lock and chest connection. The roll may actually improve your finishing angle if you stay connected. If you lose the lock during the roll, immediately re-establish rodeo ride or turtle top control before they can recover guard.",
+        "your_response": "Follow the roll with your figure-four lock and chest connection held still, and add no pressure while they turn: a turn on the folded knee can tear it. Go on slowly once you both lie still. If you lose the lock during the roll, immediately re-establish rodeo ride or turtle top control before they can recover guard.",
         "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent grabs your attacking foot or ankle and attempts to pry it from behind their knee",
         "effectiveness": "Medium",
-        "your_response": "Deepen the figure-four lock and increase hip pressure to make the grip fight difficult. If they commit both hands to fighting your leg, their upper body is completely undefended—immediately transition to a choke attack or back take since their hands are occupied below.",
+        "your_response": "Deepen the figure-four lock, but do not press while they pull: when their grip gives, the whole force lands on the calf. If they commit both hands to fighting your leg, their upper body is completely undefended—immediately transition to a choke attack or back take since their hands are occupied below.",
         "targets_outcome": "Rodeo Ride/Top"
       },
       {
         "counter": "Opponent sits through explosively to recover half guard, using the moment of transition to escape",
         "effectiveness": "Medium",
-        "your_response": "If you feel the sit-through beginning, you have a split-second choice: either commit fully to the calf slicer by locking the figure-four tighter and following their movement, or release the leg and consolidate top half guard control. The worst outcome is getting stuck halfway between both options.",
+        "your_response": "If you feel the sit-through beginning, release the leg and consolidate top half guard control. Do not lock the figure-four tighter and ride along: a turn on the folded knee can tear it.",
         "targets_outcome": "Half Guard/Top"
       }
     ],
@@ -267,7 +267,7 @@
       {
         "error": "Applying explosive or jerking pressure rather than progressive compression",
         "consequence": "Risk of serious knee injury to training partner, and the explosive motion often causes you to lose control of the position if the submission fails",
-        "correction": "Build pressure gradually through steady hip extension. The calf slicer is a progressive compression—the pain builds incrementally and the tap comes without needing explosive force."
+        "correction": "Build pressure gradually through steady hip extension. When the calf is fully compressed, hold there and wait for the tap. Do not count on pain: the knee and the calf can be damaged before it hurts."
       },
       {
         "error": "Overcommitting to the calf slicer when the entry is not clean, abandoning positional control for a low-percentage finish",
@@ -309,13 +309,13 @@
       {
         "phase": "Phase 5: Live Application",
         "focus": "Full resistance positional sparring",
-        "description": "Start from rodeo ride with full resistance. Both practitioners work at competition intensity—top works to finish the calf slicer or advance position, bottom works to escape. Review after each round to identify timing windows and missed opportunities."
+        "description": "Start from rodeo ride with full resistance. Both practitioners work at competition intensity—top works to finish the calf slicer or advance position, bottom works to escape. Review after each round to identify timing windows and missed opportunities. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
       {
         "question": "Calf slicer from rodeo ride: what does it compress, and how does the mechanism work?",
-        "answer": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is placed under hyperextension stress as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The combined compression pain and knee hyperextension threat forces the tap.",
+        "answer": "The calf slicer primarily attacks the gastrocnemius and soleus muscles of the calf through compression against the shin bone fulcrum positioned behind the knee. The secondary target is the knee joint itself, which is forced past its limit as the leg is folded. The shin bone acts as a wedge in the popliteal fossa, and as the attacker extends their hips while controlling the foot, the calf muscle is crushed between the attacker's shin and the opponent's own hamstring/thigh. The compression and the pressure on the folded knee force the tap.",
         "safety_critical": false,
         "answer_line": "Calf crushed against shin fulcrum",
         "distractors": {
@@ -330,7 +330,7 @@
       },
       {
         "question": "What signs show the rodeo ride calf slicer is near its limit and your opponent is about to tap?",
-        "answer": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee joint beginning to reach its hyperextension limit through increased structural resistance.",
+        "answer": "Key indicators include: the opponent's body tensing significantly as the compression builds, audible distress sounds or sharp breathing changes, the opponent's free leg beginning to kick or flail involuntarily, their hand reaching toward the trapped leg or toward you for a tap, and a noticeable change in their defensive movement pattern from active resistance to stillness or desperation. Tactile indicators include feeling the calf muscle fully compressed against your shin with no remaining space, and feeling the knee resist further folding. Do not wait for all of these: once the calf is fully compressed, hold and wait for the tap. A sound of distress or a reaching hand is a tap: let go at once.",
         "safety_critical": false,
         "answer_line": "Tensing, kicking, hand reaching",
         "distractors": {
@@ -360,7 +360,7 @@
       },
       {
         "question": "During the rodeo ride calf slicer setup, at what point can your opponent no longer escape, and why?",
-        "answer": "The point of no escape occurs when the figure-four leg lock is fully established AND the opponent's foot is secured. Before the figure-four is locked, the opponent can kick free or straighten their leg to escape. Before the foot is controlled, they can extend the leg to nullify the compression angle. Once both controls are in place simultaneously, the mechanical advantage shifts decisively to the attacker—the opponent cannot straighten the leg against the locked figure-four, and cannot rotate free because the foot trap prevents angular escape. Any remaining defense is limited to managing the pain threshold or tapping.",
+        "answer": "The point of no escape occurs when the figure-four leg lock is fully established AND the opponent's foot is secured. Before the figure-four is locked, the opponent can kick free or straighten their leg to escape. Before the foot is controlled, they can extend the leg to nullify the compression angle. Once both controls are in place simultaneously, the mechanical advantage shifts decisively to the attacker—the opponent cannot straighten the leg against the locked figure-four, and cannot rotate free because the foot trap prevents angular escape. What is left for them is the tap: hold and give them time for it.",
         "safety_critical": false,
         "answer_line": "Figure-four locked and foot secured",
         "distractors": {
@@ -390,9 +390,9 @@
       },
       {
         "question": "Rodeo ride calf slicer: they start straightening the trapped leg—how do you adjust?",
-        "answer": "If the leg begins to straighten, immediately increase downward pressure on the foot by pulling it more aggressively toward their glute, using both hands if necessary. Simultaneously, tighten the figure-four by squeezing your knees together and driving your hips lower toward the mat to reduce the space available for leg extension. If the foot is slipping from your grip, switch to an armpit trap by tucking their foot under your armpit and clamping your elbow down. If the leg continues to straighten despite these adjustments, the submission is lost—release the figure-four and immediately transition back to rodeo ride or turtle top control before the opponent can capitalize.",
+        "answer": "If the leg begins to straighten, hold the foot where it is, using both hands if necessary, without folding it further. Simultaneously, tighten the figure-four by squeezing your knees together and driving your hips lower toward the mat to reduce the space available for leg extension. If the foot is slipping from your grip, switch to an armpit trap by tucking their foot under your armpit and clamping your elbow down. If the leg continues to straighten despite these adjustments, the submission is lost—release the figure-four and immediately transition back to rodeo ride or turtle top control before the opponent can capitalize.",
         "safety_critical": false,
-        "answer_line": "Pull foot harder toward the glute",
+        "answer_line": "Hold the foot, squeeze your knees",
         "distractors": {
           "plausible": [
             "Drive your hips higher off the mat",
@@ -405,7 +405,7 @@
       },
       {
         "question": "What injury risks does the calf slicer carry, and what guidelines prevent training injuries?",
-        "answer": "The calf slicer carries risk of MCL and LCL tears from knee hyperextension (4-12 week recovery, potentially requiring surgery), calf muscle tears from direct compression (2-6 weeks), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), and posterior knee capsule strain (2-4 weeks). To prevent injuries: always apply progressive pressure rather than explosive jerking, release immediately upon any tap signal without finishing the motion, never drill at full speed on partners with knee history, and restrict live application to purple belt and above. The knee damage potential makes this one of the submissions where early tapping should be strongly encouraged.",
+        "answer": "The calf slicer carries risk of MCL and LCL tears from forced folding of the knee (4-12 week recovery, potentially requiring surgery), calf muscle tears from direct compression (2-6 weeks), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), and posterior knee capsule strain (2-4 weeks). To prevent injuries: always apply progressive pressure rather than explosive jerking, release immediately upon any tap signal without finishing the motion, never drill at full speed on partners with knee history, and restrict live application to purple belt and above. The knee damage potential makes this one of the submissions where early tapping should be strongly encouraged.",
         "safety_critical": true,
         "answer_line": "Progressive pressure, tap early",
         "distractors": {
@@ -420,9 +420,9 @@
       },
       {
         "question": "How does finishing the calf slicer differ under IBJJF rules versus submission-only rulesets?",
-        "answer": "Under IBJJF rules, calf slicers are only legal at brown and black belt level, so this technique is restricted in most divisions. When legal, the IBJJF time pressure means you must commit decisively and finish quickly or return to position to avoid point deductions for losing control. Under submission-only rulesets, you can be more patient with the setup and use the calf slicer as part of a longer-term leg attack strategy, threatening it repeatedly to accumulate fatigue and defensive errors. In overtime/EBI format, the calf slicer from rodeo ride is excellent because you start in a dominant position and can threaten the finish while the clock pressures the defender.",
+        "answer": "Under IBJJF rules, calf slicers are only legal at brown and black belt level, so this technique is restricted in most divisions. When legal, the clock means you decide early whether to enter or to keep the position; the squeeze itself stays slow. Under submission-only rulesets, you can be more patient with the setup and use the calf slicer as part of a longer-term leg attack strategy, threatening it repeatedly to accumulate fatigue and defensive errors. In overtime/EBI format, the calf slicer from rodeo ride is excellent because you start in a dominant position and can threaten the finish while the clock pressures the defender.",
         "safety_critical": false,
-        "answer_line": "IBJJF: commit fast, brown belt+",
+        "answer_line": "IBJJF: decide early, brown belt+",
         "distractors": {
           "plausible": [
             "Legal at every belt in IBJJF",
@@ -485,13 +485,13 @@
   },
   "defender": {
     "name": "from Rodeo Ride Defender",
-    "description": "Defend the Calf Slicer from Rodeo Ride in BJJ. Recognition cues, escape techniques, and defensive strategies to survive this compression lock from turtle position.",
-    "overview": "Defending the Calf Slicer from Rodeo Ride requires immediate recognition of the leg threading attempt and rapid response to prevent the compression lock from being established. The defender's primary goal is to straighten the targeted leg before the attacker can secure the figure-four configuration, denying the mechanical advantage needed to finish the submission. When prevention fails, the defender must manage the compression by rolling toward the attacker to reduce pressure while working to extract the trapped leg. Understanding the progression from rodeo ride to calf slicer entry is critical—the earlier the defense begins in the attack sequence, the higher the probability of successful escape. The defense integrates with broader turtle defense principles: constant movement, grip fighting, and awareness of the attacker's weight distribution all contribute to preventing the calf slicer entry from developing.",
+    "description": "If a shin slides behind your knee in turtle, the Calf Slicer from Rodeo Ride is coming. Drive that foot back and straighten the leg, and tap early if caught.",
+    "overview": "Defending the Calf Slicer from Rodeo Ride requires immediate recognition of the leg threading attempt and rapid response to prevent the compression lock from being established. The defender's primary goal is to straighten the targeted leg before the attacker can secure the figure-four configuration, denying the mechanical advantage needed to finish the submission. A roll toward the attacker belongs before the figure-four is locked too. Once it is locked and squeezes, do not roll: tap. Understanding the progression from rodeo ride to calf slicer entry is critical—the earlier the defense begins in the attack sequence, the higher the probability of successful escape. The defense integrates with broader turtle defense principles: constant movement, grip fighting, and awareness of the attacker's weight distribution all contribute to preventing the calf slicer entry from developing.",
     "key_principles": [
       "Maintain straight or near-straight legs whenever possible in turtle to deny the knee bend angle needed for shin threading",
       "React immediately to any shin contact behind the knee—delay of even one second allows the attacker to establish the figure-four",
       "Prioritize leg straightening over all other defensive actions once the shin thread begins",
-      "Roll toward the attacker rather than away to reduce compression angle and create scramble opportunities",
+      "Before the figure-four is locked, roll toward the attacker rather than away to reduce compression angle and create scramble opportunities",
       "Use the free leg actively to push off the attacker's hip, create leverage for escape, or hook their leg to prevent hip extension",
       "Fight the foot control aggressively—if the attacker cannot control your foot, they cannot finish regardless of other controls"
     ],
@@ -512,14 +512,14 @@
       },
       {
         "action": "Roll aggressively toward the attacker to collapse the compression angle and create a scramble",
-        "when_to_use": "When the shin is already threaded and figure-four is being established—too late to straighten the leg",
+        "when_to_use": "When the shin is threaded but the figure-four is not yet locked; once it is locked and squeezes, do not roll: tap",
         "targets_outcome": "Turtle/Top",
         "if_successful": "The roll disrupts the attacker's base and compression angle, creating opportunity to extract the trapped leg during the scramble",
         "risk": "If the roll is poorly timed, the attacker can follow and the figure-four may tighten during rotation"
       },
       {
         "action": "Sit through explosively toward the opposite side to recover half guard",
-        "when_to_use": "When the attacker commits their legs to the calf slicer, reducing their upper body control and base stability",
+        "when_to_use": "As the attacker commits their legs, but before the figure-four is locked; once it is, a turn can tear the knee: tap",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Escape to half guard where you can recover a guard position and neutralize the leg attack entirely",
         "risk": "The sit-through requires explosive movement and if the attacker maintains upper body control, you may end up in a worse position"
@@ -534,7 +534,7 @@
     ],
     "escape_paths": [
       "Straighten the trapped leg before the figure-four is locked—this is the highest percentage defense and must be attempted immediately upon recognizing the shin threading",
-      "Roll toward the attacker to collapse the compression angle and create a scramble, then extract the leg during the positional chaos",
+      "Before the figure-four is locked, roll toward the attacker to collapse the compression angle and create a scramble, then extract the leg during the positional chaos",
       "Use the free leg to hook the attacker's far leg and prevent them from generating the hip extension needed to finish the compression",
       "Sit through to the opposite side during the entry phase when the attacker's base is compromised by the leg threading motion"
     ],
@@ -545,7 +545,7 @@
       },
       {
         "outcome": "Turtle/Top",
-        "how": "Roll toward the attacker to disrupt the figure-four and compression angle, then use the scramble to extract the trapped leg and return to basic turtle defense. While still a defensive position, basic turtle is significantly better than being locked in a calf slicer."
+        "how": "Before the figure-four is locked, roll toward the attacker, then use the scramble to extract the trapped leg and return to basic turtle defense. While still a defensive position, basic turtle is significantly better than being locked in a calf slicer."
       }
     ],
     "common_errors": [
@@ -557,7 +557,7 @@
       {
         "error": "Rolling away from the attacker rather than toward them when caught in the compression",
         "consequence": "Rolling away actually increases the compression angle and helps the attacker finish the submission faster by stretching the leg further",
-        "correction": "Always roll toward the attacker to collapse the compression angle and disrupt their base. Rolling toward them reduces the distance your calf travels and decreases the effective compression force."
+        "correction": "Roll toward the attacker, and only before the figure-four is locked. Once it is, do not roll: tap. Rolling toward them reduces the distance your calf travels and decreases the effective compression force."
       },
       {
         "error": "Focusing on fighting the upper body grips while ignoring the leg attack developing below",
@@ -572,7 +572,7 @@
       {
         "error": "Tapping too late due to ego or misunderstanding the injury risk of calf slicers",
         "consequence": "Knee ligament damage, meniscus tears, or calf muscle contusions that require weeks or months of recovery",
-        "correction": "Tap early when the compression begins to build. Unlike chokes where you have seconds to escape, the calf slicer can cause structural damage before the pain fully registers. Protect your training longevity."
+        "correction": "Tap early when the compression begins to build. The calf slicer can cause structural damage before the pain fully registers. Protect your training longevity."
       }
     ],
     "flashcards": [
@@ -593,7 +593,7 @@
       },
       {
         "question": "Caught in a calf slicer, why roll toward the attacker rather than away, and what does that do?",
-        "answer": "Rolling toward the attacker collapses the compression angle by reducing the distance between your calf and thigh, which decreases the effective force of the compression lock. It also disrupts the attacker's base and figure-four alignment since they are designed to work with you moving away from them. Rolling away stretches the compression further and assists the attacker's hip extension force. Additionally, rolling toward creates a scramble situation where the close quarters make it difficult for the attacker to maintain the mechanical structure needed to finish the submission.",
+        "answer": "Rolling toward the attacker collapses the compression angle by reducing the distance between your calf and thigh, which decreases the effective force of the compression lock. It also disrupts the attacker's base and figure-four alignment since they are designed to work with you moving away from them. Rolling away stretches the compression further and assists the attacker's hip extension force. Do it at once, before the figure-four is locked. Once it is locked and squeezes, do not roll: tap.",
         "safety_critical": false,
         "answer_line": "Rolling in collapses the angle",
         "distractors": {
@@ -608,7 +608,7 @@
       },
       {
         "question": "What calf slicer injury risks make early tapping essential in training?",
-        "answer": "The calf slicer threatens MCL and LCL knee ligament tears from hyperextension (4-12 week recovery, potentially requiring surgery), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), calf muscle tears from direct compression (2-6 weeks), and posterior knee capsule strain (2-4 weeks). Unlike chokes where you feel the submission approaching and have several seconds to escape, the calf slicer can cause structural knee damage before the full pain signal registers. Tapping early in training is not weakness—it is necessary self-preservation for long-term training ability.",
+        "answer": "The calf slicer threatens MCL and LCL knee ligament tears from forced folding of the knee (4-12 week recovery, potentially requiring surgery), meniscus damage from rotational force during escape attempts (6-16 weeks, often requiring arthroscopic surgery), calf muscle tears from direct compression (2-6 weeks), and posterior knee capsule strain (2-4 weeks). The calf slicer can cause structural knee damage before the full pain signal registers. Tapping early is not weakness—it is necessary self-preservation for long-term training ability.",
         "safety_critical": true,
         "answer_line": "Ligament tears before pain warns",
         "distractors": {
@@ -650,8 +650,8 @@
       },
       {
         "phase": "Phase 3: Escape from Locked Position",
-        "focus": "Surviving and escaping when the figure-four is already established",
-        "description": "Partner establishes the full calf slicer position with figure-four locked but applies pressure slowly. Defender works on rolling toward attacker, extracting the trapped leg, and recognizing when tapping is the correct decision. Emphasis on understanding the tap threshold and developing safe training habits."
+        "focus": "Escaping just before the figure-four locks, and tapping once it does",
+        "description": "Partner sets the calf slicer up slowly and stops before the figure-four is locked. Defender works on rolling toward attacker and extracting the trapped leg from there. Then partner locks it without pressing, and defender taps at once: no rolling out of a locked figure-four."
       },
       {
         "phase": "Phase 4: Live Positional Defense",

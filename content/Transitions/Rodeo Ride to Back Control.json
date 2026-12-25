@@ -1,7 +1,7 @@
 {
   "name": "Rodeo Ride to Back Control",
   "summary": "Rodeo Ride to Back Control is a turtle-attack transition in which the top player converts dynamic riding pressure into full back control by sequentially inserting both hooks and locking a seat belt grip behind a turtled opponent.",
-  "description": "Master the Rodeo Ride to Back Control transition in BJJ. Learn hook insertion, seat belt mechanics, and systematic back take techniques from turtle top.",
+  "description": "Rodeo Ride to Back Control moves you from a sideways ride to chest on back. Trap the near arm, slide one hook in, lock the seat belt and then add the second.",
   "tags": [
     "bjj",
     "transition",
@@ -116,7 +116,7 @@
   ],
   "attacker": {
     "name": "Rodeo Ride to Back Control Attacker",
-    "description": "Execute the Rodeo Ride to Back Control transition with systematic hook insertion, seat belt mechanics, and weight management strategies for converting turtle control into dominant back position.",
+    "description": "In Rodeo Ride to Back Control your first hook is the anchor. Press your chest on the upper back, turn until you are in line behind them, then add the far hook.",
     "overview": "Executing the Rodeo Ride to Back Control transition requires converting your dynamic, perpendicular turtle pressure into parallel back alignment through sequential hook insertion and coordinated upper body control changes. The attacker must manage a fundamental tension throughout this transition: maintaining enough chest-to-back pressure to prevent escapes while simultaneously shifting weight and leg position to insert hooks. This process follows a strict mechanical sequence—near-arm control, angle change, first hook, seat belt establishment, second hook—where skipping or rushing any step dramatically increases the probability of losing position entirely. The transition rewards patience and systematic execution over explosive athleticism, as the critical moments require precise timing rather than raw speed.",
     "key_principles": [
       "Maintain unbroken chest-to-back connection throughout the entire transition to prevent escape space creation",
@@ -393,7 +393,7 @@
   },
   "defender": {
     "name": "Rodeo Ride to Back Control Defender",
-    "description": "Defend the Rodeo Ride to Back Control transition. Learn recognition cues, escape timing, and defensive strategies to prevent hook insertion and back control establishment from turtle bottom.",
+    "description": "From Turtle you stop Rodeo Ride to Back Control by closing the space for hooks. Keep your knees and thighs tight, strip the near-arm grip and sit back to guard.",
     "overview": "Defending the Rodeo Ride to Back Control transition requires recognizing the critical moments when the attacker begins shifting from lateral turtle pressure to parallel back alignment. The defender's primary objective is preventing hook insertion, as established hooks represent the point of no return in the turtle-to-back-control progression. Defense operates on multiple levels: maintaining a tight turtle base that limits hook insertion angles, active hand fighting to strip grips and prevent seat belt establishment, and explosive movement timed to the attacker's weight shifts during the transition phase. Understanding the attacker's sequential process—near-arm control, angle change, first hook, seat belt, second hook—allows the defender to disrupt specific steps before the transition reaches completion. The most effective defensive window occurs between the first and second hook insertion, when the attacker is most vulnerable to sit-back escapes and granby rolls due to asymmetric weight distribution.",
     "key_principles": [
       "Protect hips by keeping knees tight and thighs pressed together to eliminate hook insertion space between legs and mat",

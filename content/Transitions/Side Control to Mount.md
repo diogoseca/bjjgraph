@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Mount | BJJ Technique | BJJ Graph"
-description: "Master the fundamental transition from side control to mount in BJJ. Step-by-step execution, timing, pressure control. Success: Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "From Side Control to Mount: keep your shoulder heavy all the way, isolate the near arm and step the near leg over the body once the angle is there."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the fundamental transition from side control to mount in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Mount",
-  "description": "Master the fundamental transition from side control to mount in BJJ. Step-by-step execution, timing, pressure control. Success: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "From Side Control to Mount: keep your shoulder heavy all the way, isolate the near arm and step the near leg over the body once the angle is there.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the fundamental transition from side control to mount in BJ
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control to Mount", "item": "https://bjjgraph.org/Transitions/Side-Control-to-Mount" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the fundamental transition from side control to mount in BJ
   "@type": "DefinedTerm",
   "name": "Side Control to Mount",
   "description": "Side Control to Mount is a fundamental top transition in which you isolate the near-side arm and step your near leg over a pinned opponent's body to advance from the perpendicular side control pin into the higher-scoring mount position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -170,9 +170,9 @@ The transition to mount from side control represents one of the most fundamental
 
 - **Create angle and posting base**: Shift your hips slightly toward opponent's head while maintaining chest pressure, creating a 30-45 d...
 
-- **Step near leg over**: Bring your near-side knee (the one closest to opponent's head) up and step it over opponent's body i...
+- **Step near leg over**: Bring your near-side knee (the one closest to opponent's hips) up and step it over opponent's body i...
 
-- **Establish mount base**: As your first leg clears to the opposite side, immediately bring your second leg over, establishing ...
+- **Establish mount base**: As your first leg clears to the opposite side, immediately bring your second knee in tight on the ne...
 
 - **Consolidate mount control**: Sit back slightly to distribute your weight across opponent's hips and lower chest, making it diffic...
 
@@ -254,10 +254,10 @@ The transition to mount from side control represents one of the most fundamental
 **Gift Wrap Control Transition**: Instead of traditional underhook, use gift wrap control where you thread your arm under opponent's near arm and grab their far shoulder. This creates exceptional control of their upper body and prevents them turning away as you step over to mount. The gift wrap makes it nearly impossible for opponent to create frames or turn, giving you a very high-percentage transition. (When to use: Use when opponent is defensive and trying to turn away from side control, or when they have strong far-side frames you need to neutralize. Particularly effective in gi where you can grip their far collar through the gift wrap.)
 
 
-**Knee-on-Belly Step-Through to Mount**: From knee-on-belly position, use opponent's defensive reaction (turning away or pushing the knee) to step through to mount. Your knee-on-belly leg becomes the first leg over their body, and you bring your far leg over to complete mount. This creates a different angle and timing than traditional side control to mount transition. (When to use: Excellent when opponent is defending side control well but you can achieve knee-on-belly. Also useful when opponent is particularly good at preventing traditional side-to-mount but reacts predictably to knee-on-belly pressure by turning into you.)
+**Knee-on-Belly Step-Through to Mount**: From knee-on-belly position, use opponent's defensive reaction (turning away or pushing the knee) to step through to mount. Your knee-on-belly leg becomes the first leg over their body, and your posted leg closes in on the near side to complete mount. This creates a different angle and timing than traditional side control to mount transition. (When to use: Excellent when opponent is defending side control well but you can achieve knee-on-belly. Also useful when opponent is particularly good at preventing traditional side-to-mount but reacts predictably to knee-on-belly pressure by turning into you.)
 
 
-**Modified Mount (S-Mount) Entry**: Instead of bringing your second leg over to standard mount, bring it high up near opponent's head while keeping first leg low near their hip. This creates the modified or S-mount position with superior submission opportunities (armbar, triangle) and makes it harder for opponent to bridge or escape due to asymmetrical leg positioning. (When to use: Use when opponent immediately tries to frame and push against your chest as you achieve mount, or when you want to immediately threaten armbar submissions. Also effective against larger opponents where standard mount might be vulnerable to bridge-and-roll escapes.)
+**Modified Mount (S-Mount) Entry**: Instead of closing your second knee in for standard mount, bring it high up near opponent's head while keeping first leg low near their hip. This creates the modified or S-mount position with superior submission opportunities (armbar, triangle) and makes it harder for opponent to bridge or escape due to asymmetrical leg positioning. (When to use: Use when opponent immediately tries to frame and push against your chest as you achieve mount, or when you want to immediately threaten armbar submissions. Also effective against larger opponents where standard mount might be vulnerable to bridge-and-roll escapes.)
 
 
 **North-South to Mount Transition**: From north-south position, use opponent's reaction (typically pushing or framing against your chest) to spin around and establish mount. Your hips swivel 180 degrees while maintaining chest pressure and arm control. This is less common than side-to-mount but effective when you've isolated their arms in north-south. (When to use: Use when you transition to north-south but opponent is defending kimura or north-south choke well. Their defensive frames in north-south often create the perfect setup for spinning to mount. Particularly effective when they extend their arms to push against your chest.)

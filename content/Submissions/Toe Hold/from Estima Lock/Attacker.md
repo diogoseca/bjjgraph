@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Estima Lock Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the toe hold from Estima Lock. Step-by-step grip transitions, rotational finishing mechanics, and chain attack strategies for BJJ leg lock practitioners."
+description: "The Toe Hold from Estima Lock changes grip without losing the leg. Cup across the toes, thread your near arm behind the Achilles and turn the foot gradually."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute the toe hold from Estima Lock. Step-by-step grip tr
     {
       "@type": "HowToStep",
       "name": "Apply controlled rotational pressure to finish",
-      "text": "Begin turning the opponent's foot toward their opposite hip using gradual body rotation through the figure-four grip. The pressure should increase slowly over five to seven seconds minimum, giving the opponent clear time to recognize and tap. Monitor their reaction continuously and release immediately upon any tap signal.",
+      "text": "Begin turning the opponent's foot toward their opposite hip using gradual body rotation through the figure-four grip. Increase the pressure slowly over five to seven seconds minimum, only until the slack is gone, then hold there and wait for the tap. Monitor their reaction continuously and release immediately upon any tap signal.",
       "position": 6
     }
   ],
@@ -95,7 +95,7 @@ description: "How to execute the toe hold from Estima Lock. Step-by-step grip tr
       "name": "What is the minimum toe hold application time, and why is that safety-critical?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The toe hold must be applied over a minimum of five to seven seconds from initial grip establishment to full pressure. The small joints of the foot and ankle have very low injury thresholds compared to larger joints like the knee or shoulder. Rapid application can cause ligament tears, toe fractures, or Lisfranc injuries before the defender has time to recognize the danger and tap. In training, always err on the side of slower application."
+        "text": "The toe hold must be applied over a minimum of five to seven seconds from initial grip establishment to the first firm resistance, where you stop and hold. The small joints of the foot and ankle have very low injury thresholds compared to larger joints like the knee or shoulder. Rapid application can cause ligament tears, toe fractures, or Lisfranc injuries before the defender has time to recognize the danger and tap. Always err on the side of slower application."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute the toe hold from Estima Lock. Step-by-step grip tr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Estima Lock Attacker",
-  "description": "How to execute the toe hold from Estima Lock. Step-by-step grip transitions, rotational finishing mechanics, and chain attack strategies for BJJ leg lock practitioners.",
+  "description": "The Toe Hold from Estima Lock changes grip without losing the leg. Cup across the toes, thread your near arm behind the Achilles and turn the foot gradually.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute the toe hold from Estima Lock. Step-by-step grip tr
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Estima Lock",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Estima-Lock"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Estima-Lock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Estima-Lock/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Estima-Lock/Attacker"
     }
   ]
 }
@@ -270,7 +270,7 @@ Attacking with the toe hold from Estima Lock requires precise timing of the grip
 3. **Secure the forefoot cupping grip**: Thread your far hand around the outside of the opponent's foot and cup the ball of the foot and toes with your palm. Your fingers wrap across the top of the forefoot, creating broad contact across multiple toes rather than isolating individual joints. The grip should feel like holding a baseball with the forefoot. (Timing: 1 second, performed smoothly without hesitation)
 4. **Establish figure-four configuration**: Thread your near arm behind the opponent's Achilles tendon area and grip your own wrist or forearm to complete the figure-four lock. This creates a unified lever system where your cupping hand controls rotational direction while the figure-four provides structural reinforcement for finishing pressure. (Timing: 1-2 seconds, completing the grip structure)
 5. **Consolidate hip position and body angle**: Adjust your hip placement to maintain firm contact against the opponent's calf while settling into the toe hold finishing position. Your body should be angled so that chest rotation drives the submission pressure rather than relying solely on arm strength. Lock your elbows to your body to create a connected structure. (Timing: 1-2 seconds for final positional adjustment)
-6. **Apply controlled rotational pressure to finish**: Begin turning the opponent's foot toward their opposite hip using gradual body rotation through the figure-four grip. The pressure should increase slowly over five to seven seconds minimum, giving the opponent clear time to recognize and tap. Monitor their reaction continuously and release immediately upon any tap signal. (Timing: 5-7 seconds of gradual pressure application minimum)
+6. **Apply controlled rotational pressure to finish**: Begin turning the opponent's foot toward their opposite hip using gradual body rotation through the figure-four grip. Increase the pressure slowly over five to seven seconds minimum, only until the slack is gone, then hold there and wait for the tap. Monitor their reaction continuously and release immediately upon any tap signal. (Timing: 5-7 seconds of gradual pressure application minimum)
 
 
 </section>
@@ -295,8 +295,8 @@ Attacking with the toe hold from Estima Lock requires precise timing of the grip
 <p class="section-subtitle">How might your opponent defend against Toe Hold from Estima Lock?</p>
 
 - **Opponent counter-rotates foot and pulls knee toward chest to create slack** (Effectiveness: High) - Your Response: Follow their leg retraction by driving hips forward immediately to close the gap. Re-establish hip pressure contact against their calf before they can complete the extraction. If they create significant space, transition back to Estima Lock grip before they fully escape. → Leads to [[Positions/Estima Lock Control]]
-- **Opponent sits up and establishes frames on your hips to push you away** (Effectiveness: Medium) - Your Response: Use your legs to control their free leg mobility, preventing them from generating effective pushing force. Increase rotational pressure timing to finish before they can generate enough distance. If frames are strong, circle your body angle to negate their push direction. → Leads to [[Positions/Estima Lock Control]]
-- **Opponent rolls toward the attack direction to relieve rotational pressure and recover guard** (Effectiveness: Low) - Your Response: Follow the roll while maintaining your figure-four grip, using their rolling momentum to adjust your own body position into a more favorable finishing angle. Re-establish hip contact and continue gradual pressure from the new position. → Leads to [[Positions/Closed Guard]]
+- **Opponent sits up and establishes frames on your hips to push you away** (Effectiveness: Medium) - Your Response: Use your legs to control their free leg mobility, preventing them from generating effective pushing force. Never turn the foot faster because they push. If frames are strong, circle your body angle to negate their push direction. → Leads to [[Positions/Estima Lock Control]]
+- **Opponent rolls toward the attack direction to relieve rotational pressure and recover guard** (Effectiveness: Low) - Your Response: Follow the roll while maintaining your figure-four grip, without turning the foot: their own roll already loads the ankle. Re-establish hip contact, and go on slowly once the roll has ended. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -349,7 +349,7 @@ Practice the grip transition from Estima Lock to toe hold without resistance. Pa
 Partner performs specific Estima Lock defenses (counter-rotation, foot adjustment, knee retraction) at 30% resistance. Practice recognizing each defensive pattern and initiating the toe hold transition at the correct moment. Focus on maintaining complete control throughout the grip change.
 
 **Phase 3: Controlled Application** - Safe pressure application and submission completion
-Full transition from Estima Lock to toe hold finish at 50% resistance. Partner provides realistic defense and taps when pressure reaches submission threshold. Focus on gradual pressure application speed, monitoring partner comfort through verbal check-ins, and proper release protocol after every tap.
+Full transition from Estima Lock to toe hold finish at 50% resistance. Partner provides realistic defense and taps at the first turn of the foot. Focus on gradual pressure application speed, monitoring partner comfort through verbal check-ins, and proper release protocol after every tap.
 
 **Phase 4: Live Integration** - Applying the Estima Lock to toe hold chain in sparring
 Positional sparring starting from Estima Lock top position at full resistance. Integrate the toe hold as part of your submission chain, flowing between Estima Lock and toe hold based on opponent's defensive reactions. Practice recognizing which attack is available based on foot position and defensive posture.

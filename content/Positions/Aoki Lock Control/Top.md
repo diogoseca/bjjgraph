@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Lock Control Top | BJJ Position Guide | BJJ Graph"
-description: "Aoki Lock Control top perspective: A turned-out foot enclosed beside the armpit is a rotational threat, not simply a straight ankle-lock grip. Prevent the foot enclosure and recover leg position while the opponent still lacks a secure connection."
+description: "Aoki Lock Control Top is the side that defends. Hand fight before your turned-out foot is enclosed, and clear the upper-body grip before you pull the leg."
 ---
 
 
@@ -85,7 +85,7 @@ description: "Aoki Lock Control top perspective: A turned-out foot enclosed besi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Lock Control Top",
-  "description": "Aoki Lock Control top perspective: A turned-out foot enclosed beside the armpit is a rotational threat, not simply a straight ankle-lock grip. Prevent the foot enclosure and recover leg position while the opponent still lacks a secure connection.",
+  "description": "Aoki Lock Control Top is the side that defends. Hand fight before your turned-out foot is enclosed, and clear the upper-body grip before you pull the leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -110,13 +110,13 @@ description: "Aoki Lock Control top perspective: A turned-out foot enclosed besi
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Aoki Lock Control Top",
-      "item": "https://bjjgraph.org/Positions/Aoki-Lock-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Aoki-Lock-Control/Top"
     }
   ]
 }

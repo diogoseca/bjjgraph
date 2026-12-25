@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Recovery from Jailbreak Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the North-South Recovery from Jailbreak in BJJ. Recognition cues, guard recovery strategies, and frame techniques to prevent consolidation to the dominant north-south pin."
+description: "In North-South Recovery from Jailbreak they start to walk around your head. Pull your legs back, shift your hips with them to stay face to face, and frame."
 ---
 
 
@@ -21,7 +21,7 @@ description: "Defend the North-South Recovery from Jailbreak in BJJ. Recognition
     {
       "@type": "HowToStep",
       "name": "Retract legs and insert knee shield between bodies",
-      "text": "As soon as you recognize the circular walking motion beginning, before the top player achieves perpendicular alignment If successful: Recover half guard position with knee shield established, resetting the passing exchange to a more defensible state",
+      "text": "As soon as you recognize the circular walking motion beginning, before the top player achieves in-line alignment If successful: Recover half guard position with knee shield established, resetting the passing exchange to a more defensible state",
       "position": 1
     },
     {
@@ -33,7 +33,7 @@ description: "Defend the North-South Recovery from Jailbreak in BJJ. Recognition
     {
       "@type": "HowToStep",
       "name": "Establish structural forearm frames against chest during the transition",
-      "text": "When the top player has begun walking around but has not yet achieved full perpendicular alignment If successful: Frames prevent chest pressure consolidation and create sufficient space for leg recovery and guard re-establishment",
+      "text": "When the top player has begun walking around but has not yet achieved full in-line alignment If successful: Frames prevent chest pressure consolidation and create sufficient space for leg recovery and guard re-establishment",
       "position": 3
     },
     {
@@ -67,12 +67,12 @@ description: "Defend the North-South Recovery from Jailbreak in BJJ. Recognition
       "name": "Your Jailbreak leg barriers are being bypassed as they walk around — immediate defensive response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately retract your legs from the extended Jailbreak position and work to insert a knee shield between your bodies. Your extended legs were defending against forward passes but are now irrelevant against the circular movement. Pull your knees toward your chest while simultaneously hip escaping to follow the top player's direction of travel. The goal is to get your legs between your bodies before they complete the perpendicular alignment. Every fraction of a second matters since North-South is dramatically harder to escape than half guard."
+        "text": "Immediately retract your legs from the extended Jailbreak position and work to insert a knee shield between your bodies. Your extended legs were defending against forward passes but are now irrelevant against the circular movement. Pull your knees toward your chest while simultaneously hip escaping to follow the top player's direction of travel. The goal is to get your legs between your bodies before they complete the in-line alignment. Every fraction of a second matters since North-South is dramatically harder to escape than half guard."
       }
     },
     {
       "@type": "Question",
-      "name": "They reach partial perpendicular alignment on you — how do you prevent arm isolation?",
+      "name": "They almost have North-South on you: how do you stop arm isolation?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Keep your elbows tight against your ribs with forearms creating structural frames against the top player's chest. Never extend your arms away from your torso or allow them to cross your centerline, as both positions create easy kimura opportunities. If you feel them working to isolate one arm, immediately pull that elbow back tight to your body and use a hip escape to create an angle that makes the isolation grip harder to maintain. Active hand fighting throughout the transition is essential to prevent the arm control that characterizes consolidated North-South."
@@ -104,7 +104,7 @@ description: "Defend the North-South Recovery from Jailbreak in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Recovery from Jailbreak Defender",
-  "description": "Defend the North-South Recovery from Jailbreak in BJJ. Recognition cues, guard recovery strategies, and frame techniques to prevent consolidation to the dominant north-south pin.",
+  "description": "In North-South Recovery from Jailbreak they start to walk around your head. Pull your legs back, shift your hips with them to stay face to face, and frame.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend the North-South Recovery from Jailbreak in BJJ. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -156,7 +156,7 @@ description: "Defend the North-South Recovery from Jailbreak in BJJ. Recognition
 
 <section id="overview" class="content-section">
 
-Defending the North-South Recovery from Jailbreak requires the bottom player to recognize the top player's intent to transition and respond before perpendicular alignment is established. The primary danger is that once North-South is consolidated, escape becomes significantly more difficult due to crushing chest pressure and severely limited mobility. The bottom player's best opportunity to counter this transition occurs during the movement itself, when the top player's weight distribution shifts and momentary gaps in control appear. Understanding the recognition cues and having pre-planned defensive responses transforms this transition from a vulnerability into a guard recovery opportunity, since the angle change inherently creates brief windows that can be exploited by a prepared defender.
+Defending the North-South Recovery from Jailbreak requires the bottom player to recognize the top player's intent to transition and respond before in-line alignment is established. The primary danger is that once North-South is consolidated, escape becomes significantly more difficult due to crushing chest pressure and severely limited mobility. The bottom player's best opportunity to counter this transition occurs during the movement itself, when the top player's weight distribution shifts and momentary gaps in control appear. Understanding the recognition cues and having pre-planned defensive responses transforms this transition from a vulnerability into a guard recovery opportunity, since the angle change inherently creates brief windows that can be exploited by a prepared defender.
 
 **Opponent's Starting Position**: [[Positions/Jailbreak]] (Top)
 
@@ -187,7 +187,7 @@ Defending the North-South Recovery from Jailbreak requires the bottom player to 
 
 <p class="section-subtitle">What are the key principles for defending North-South Recovery from Jailbreak?</p>
 
-- Recognize the circular walking motion early before perpendicular alignment is established, since prevention is far easier than escape
+- Recognize the circular walking motion early before in-line alignment is established, since prevention is far easier than escape
 - Retract extended legs immediately when the top player begins shifting weight toward your head rather than driving forward
 - Follow the top player's circular movement with your own hip escape to maintain frontal alignment and negate the angle change
 - Create forearm frames against the top player's chest during the transition to prevent pressure consolidation
@@ -205,7 +205,7 @@ Defending the North-South Recovery from Jailbreak requires the bottom player to 
 
 ### 1. Retract legs and insert knee shield between bodies
 
-- **When to use**: As soon as you recognize the circular walking motion beginning, before the top player achieves perpendicular alignment
+- **When to use**: As soon as you recognize the circular walking motion beginning, before the top player achieves in-line alignment
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Recover half guard position with knee shield established, resetting the passing exchange to a more defensible state
 - **Risk**: If too slow, the top player clears your legs entirely and consolidates North-South before the knee shield can be inserted
@@ -219,7 +219,7 @@ Defending the North-South Recovery from Jailbreak requires the bottom player to 
 
 ### 3. Establish structural forearm frames against chest during the transition
 
-- **When to use**: When the top player has begun walking around but has not yet achieved full perpendicular alignment
+- **When to use**: When the top player has begun walking around but has not yet achieved full in-line alignment
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Frames prevent chest pressure consolidation and create sufficient space for leg recovery and guard re-establishment
 - **Risk**: Extended arms may be targeted for kimura or americana if the frames collapse under pressure
@@ -247,7 +247,7 @@ Retract extended legs and insert a knee shield during the transition window whil
 
 ### → [[Positions/Jailbreak]]
 
-Follow the top player's circular movement with hip escapes to maintain frontal alignment, preventing them from achieving the perpendicular angle needed for North-South. Combined with active leg engagement, this keeps the position in the Jailbreak stalemate where your leg barriers remain effective.
+Follow the top player's circular movement with hip escapes to maintain frontal alignment, preventing them from achieving the in-line angle needed for North-South. Combined with active leg engagement, this keeps the position in the Jailbreak stalemate where your leg barriers remain effective.
 
 
 

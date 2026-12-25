@@ -4,7 +4,7 @@
 
 ---
 title: "Shin Shield Recovery | BJJ Technique | BJJ Graph"
-description: "Master Shin Shield Recovery in BJJ. Essential defensive framing from half guard. Prevent passing and create space. Success rates: Beginner 45%, Intermediate 65%, Advanced 80%."
+description: "Shin Shield Recovery turns a Leg Hook under pressure into Knee Shield Half Guard. The shin goes across the torso and keeps the chest off you."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Shin Shield Recovery in BJJ. Essential defensive framing fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shin Shield Recovery",
-  "description": "Master Shin Shield Recovery in BJJ. Essential defensive framing from half guard. Prevent passing and create space. Success rates: Beginner 45%, Intermediate 65%, Advanced 80%.",
+  "description": "Shin Shield Recovery turns a Leg Hook under pressure into Knee Shield Half Guard. The shin goes across the torso and keeps the chest off you.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Shin Shield Recovery in BJJ. Essential defensive framing fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shin Shield Recovery", "item": "https://bjjgraph.org/Transitions/Shin-Shield-Recovery" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Shin Shield Recovery in BJJ. Essential defensive framing fr
   "@type": "DefinedTerm",
   "name": "Shin Shield Recovery",
   "description": "Shin Shield Recovery is a half guard retention technique in which the bottom player threads their inside shin across the opponent's torso to build a load-bearing frame, stalling a developing pass and rebuilding to knee shield half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

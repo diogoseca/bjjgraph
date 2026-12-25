@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard to Omoplata Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Spider Guard to Omoplata in BJJ. Recognition cues, early prevention, and escape strategies for the top player."
+description: "When Spider Guard to Omoplata threatens your shoulder, pull the elbow in, stack and pass, or roll through. Strip the grips before the leg ever swings."
 ---
 
 
@@ -67,7 +67,7 @@ description: "How to defend the Spider Guard to Omoplata in BJJ. Recognition cue
       "name": "Why not rip your arm out of a fully locked omoplata with strength?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The omoplata uses the opponent's entire leg and bodyweight to control your single arm, creating an extreme leverage disadvantage. Attempting to muscle the arm free not only exhausts your energy rapidly but often drives your shoulder deeper into the external rotation angle, accelerating the submission. The correct approach is to first neutralize their positional control by clearing hip hooks and belt grips, then use technique-based escapes like the forward roll or posture-up extraction to create the space needed for arm recovery."
+        "text": "The omoplata uses the opponent's entire leg and bodyweight to control your single arm, creating an extreme leverage disadvantage. Attempting to muscle the arm free not only exhausts your energy rapidly but often drives your shoulder deeper into the internal rotation angle, accelerating the submission. The correct approach is to first neutralize their positional control by clearing hip hooks and belt grips, then use technique-based escapes like the forward roll or posture-up extraction to create the space needed for arm recovery."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend the Spider Guard to Omoplata in BJJ. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard to Omoplata Defender",
-  "description": "How to defend the Spider Guard to Omoplata in BJJ. Recognition cues, early prevention, and escape strategies for the top player.",
+  "description": "When Spider Guard to Omoplata threatens your shoulder, pull the elbow in, stack and pass, or roll through. Strip the grips before the leg ever swings.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend the Spider Guard to Omoplata in BJJ. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

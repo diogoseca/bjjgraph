@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle from Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Triangle from Guard in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping the Triangle from Guard means reading the bait when their head control eases. Keep your chin tucked, stack forward or pull the trapped arm outside."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Triangle from Guard in BJJ. Recognition cues
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle from Guard Defender",
-  "description": "How to defend against Triangle from Guard in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping the Triangle from Guard means reading the bait when their head control eases. Keep your chin tucked, stack forward or pull the trapped arm outside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Triangle from Guard in BJJ. Recognition cues
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

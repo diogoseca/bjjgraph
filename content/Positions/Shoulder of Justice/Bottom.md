@@ -4,7 +4,7 @@
 
 ---
 title: "Shoulder of Justice Bottom | BJJ Position Guide | BJJ Graph"
-description: "Defend against intense shoulder pressure in Shoulder of Justice Bottom. Complete escape guide with frame creation, pressure relief, and guard recovery strategies."
+description: "Shoulder of Justice Bottom puts their shoulder hard into your jaw. Breathe through your nose, guard the near arm and shrimp when their weight shifts."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Defend against intense shoulder pressure in Shoulder of Justice Bo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shoulder of Justice Bottom",
-  "description": "Defend against intense shoulder pressure in Shoulder of Justice Bottom. Complete escape guide with frame creation, pressure relief, and guard recovery strategies.",
+  "description": "Shoulder of Justice Bottom puts their shoulder hard into your jaw. Breathe through your nose, guard the near arm and shrimp when their weight shifts.",
   "disambiguatingDescription": "Often confused with Side Control \u2014 Side Control is the general position; Shoulder of Justice is its concentrated shoulder-pressure variant.",
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Defend against intense shoulder pressure in Shoulder of Justice Bo
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Shoulder of Justice Bottom",
-      "item": "https://bjjgraph.org/Positions/Shoulder-of-Justice-Bottom"
+      "item": "https://bjjgraph.org/Positions/Shoulder-of-Justice/Bottom"
     }
   ]
 }

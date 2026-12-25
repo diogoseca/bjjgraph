@@ -1,6 +1,6 @@
 {
   "name": "Triangle Setup",
-  "description": "Master Triangle Setup from guard in BJJ. Complete guide covering angle creation, posture breaking, arm isolation, and leg configuration for triangle control.",
+  "description": "The Triangle Setup pulls their head down from Closed Guard, draws one arm across your centerline, then angles your hips and throws your leg over.",
   "summary": "Triangle Setup is the closed-guard attacking sequence that breaks the opponent's posture, isolates one arm across your centerline, and creates the angle and leg position needed to lock triangle control around their neck and trapped arm.",
   "tags": [
     "bjj",
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Triangle Setup Attacker",
-    "description": "How to execute Triangle Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "A Triangle Setup needs their posture broken before you move any arm. Make the hip angle before the first leg goes up, then close over the trapped arm.",
     "overview": "The Triangle Setup is a fundamental attacking sequence from closed guard that establishes the control position necessary for finishing the triangle choke. This technique exploits the opponent's defensive posture and arm positioning to create the angle and leg configuration required for effective triangle control. The setup phase is arguably more critical than the finish itself, as poor initial positioning makes the submission nearly impossible to complete regardless of technical knowledge.\n\nThe triangle setup demonstrates the principle of using the opponent's defensive structure against them — their posting arm becomes the trapped limb, and their attempt to maintain base provides the opening for angle creation. This technique serves as a gateway to multiple attacking options including the triangle choke itself, omoplata transitions, armbar variations, and back take opportunities. Mastering the setup phase dramatically increases submission success rates across all skill levels and forms the foundation of a dangerous guard game.",
     "key_principles": [
       "Break opponent's posture to create forward weight commitment before any arm manipulation",
@@ -457,7 +457,7 @@
   },
   "defender": {
     "name": "Triangle Setup Defender",
-    "description": "How to defend against Triangle Setup in BJJ. Recognition cues, defensive options, and escape strategies from inside closed guard.",
+    "description": "Against a Triangle Setup in Closed Guard, keep your elbows tight. Push your hands into their hips, pull a caught elbow back or stack them as the leg rises.",
     "overview": "Defending the triangle setup from inside closed guard requires proactive awareness and disciplined posture management rather than reactive scrambling once the legs are already closing around your neck. The triangle setup is one of the most common offensive sequences from closed guard bottom, and the defender's primary objective is to prevent the conditions necessary for the attack — specifically, preventing posture breaks, arm isolation, and angle creation. Understanding the sequential nature of the setup allows you to identify and disrupt the attack at its earliest stages, where defense is significantly easier than once the triangle configuration begins to close.\n\nThe defensive framework follows a priority hierarchy: first, maintain posture and prevent the bottom player from pulling your head below your shoulder line. Second, keep your elbows connected to your ribs to prevent arm isolation across the centerline. Third, if arm isolation occurs, immediately work to recover the arm before angle creation begins. Fourth, if the opponent achieves angle and begins the leg throw, address the leg before it crosses your shoulder by posturing hard and turning into the trapped arm side. Each stage represents an escalating level of danger, and the earlier you intervene, the higher your probability of successful defense with minimal energy expenditure.\n\nExperienced defenders recognize that the triangle setup creates a decision tree where their own defensive reactions can open alternative attacks. Posturing hard to defend the triangle may expose you to hip bump sweeps. Pulling your arm back aggressively can give the opponent an omoplata angle. This understanding informs intelligent defense — you must deny the triangle without overcorrecting into other vulnerabilities, maintaining a balanced defensive posture that addresses the immediate threat while preserving your overall positional safety inside the closed guard.",
     "key_principles": [
       "Maintain upright posture with head over hips at all times — posture is the first and most important line of defense against the entire triangle setup sequence",

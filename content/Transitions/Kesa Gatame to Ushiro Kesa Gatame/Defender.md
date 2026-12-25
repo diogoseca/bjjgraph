@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and counter the transition from Kesa Gatame to Ushiro Kesa Gatame. Recognition cues, defensive timing, and guard recovery strategies."
+description: "Defending Kesa Gatame to Ushiro Kesa Gatame starts as they let go of your head. Bridge or shrimp mid turn, and clamp your far elbow to your ribs."
 ---
 
 
@@ -59,7 +59,7 @@ description: "How to defend and counter the transition from Kesa Gatame to Ushir
       "name": "What is the earliest recognition cue that your opponent is transitioning to Ushiro Kesa Gatame?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The earliest cue is the release of head control, where you feel the arm unwrap from around your head while chest pressure simultaneously increases or maintains. This indicates the top player is freeing their arm to begin the rotation. The hip direction change follows shortly after, with their hips starting to swing from beside your head toward your legs. Feeling for this head control release is critical because it provides the maximum defensive response time."
+        "text": "The earliest cue is the release of head control, where you feel the arm unwrap from around your head while chest pressure simultaneously increases or maintains. This indicates the top player is freeing their arm to begin the rotation. The hip direction change follows shortly after, with their hips starting to swing round beside your head as they turn to face your legs. Feeling for this head control release is critical because it provides the maximum defensive response time."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend and counter the transition from Kesa Gatame to Ushir
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Ushiro Kesa Gatame Defender",
-  "description": "How to defend and counter the transition from Kesa Gatame to Ushiro Kesa Gatame. Recognition cues, defensive timing, and guard recovery strategies.",
+  "description": "Defending Kesa Gatame to Ushiro Kesa Gatame starts as they let go of your head. Bridge or shrimp mid turn, and clamp your far elbow to your ribs.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend and counter the transition from Kesa Gatame to Ushir
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -215,7 +215,7 @@ The defender must understand that once Ushiro Kesa Gatame is fully established w
 <p class="section-subtitle">How do you know when someone is attempting Kesa Gatame to Ushiro Kesa Gatame?</p>
 
 - Top player releases arm wrapped around your head while maintaining or increasing chest pressure, indicating they are freeing a limb for the rotation
-- Top player's hips begin shifting direction, moving from beside your head toward your legs in an arcing motion
+- Top player's hips begin shifting direction, swinging round beside your head in an arcing motion as they turn to face your legs
 - You feel the top player's weight shift from your upper chest toward your sternum and lower chest as they pivot around the contact point
 - Top player's near arm begins threading toward your far arm rather than maintaining the head wrap position
 - The angle of chest pressure changes, pressing more centrally on your sternum rather than across your face and neck

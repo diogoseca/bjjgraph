@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard to Omoplata Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Spider Guard to Omoplata in BJJ. Attacking perspective with grip mechanics, leg swing timing, and counter-to-counter sequences."
+description: "Spider Guard to Omoplata starts with both sleeves. Stretch one arm with foot pressure, swing that leg over the shoulder, sit up and pinch the arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Spider Guard to Omoplata in BJJ. Attacking perspect
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard to Omoplata Attacker",
-  "description": "How to execute Spider Guard to Omoplata in BJJ. Attacking perspective with grip mechanics, leg swing timing, and counter-to-counter sequences.",
+  "description": "Spider Guard to Omoplata starts with both sleeves. Stretch one arm with foot pressure, swing that leg over the shoulder, sit up and pinch the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Spider Guard to Omoplata in BJJ. Attacking perspect
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -381,7 +381,7 @@ Practice the entire sequence during full-resistance positional sparring starting
 
 <p class="section-subtitle">What are the safety concerns for Spider Guard to Omoplata?</p>
 
-When training the spider guard to omoplata transition, both partners must exercise control to prevent shoulder injuries. The omoplata attacks the shoulder joint through external rotation, which is vulnerable to rotator cuff tears, labral damage, and dislocation if excessive force is applied suddenly. The person executing the technique should apply finishing pressure gradually and incrementally, stopping immediately if the partner taps or shows discomfort. During drilling, focus on position control and the transition mechanics rather than finishing the submission until you have developed sensitivity to how much pressure the position creates. Partners defending should tap early when they feel rotational pressure on the shoulder and should never attempt to power through shoulder locks, as this dramatically increases injury risk. When practicing the leg swing, be mindful of your partner's neck and avoid dropping your full weight suddenly onto their cervical spine. Warm up shoulders thoroughly before omoplata drilling sessions.
+When training the spider guard to omoplata transition, both partners must exercise control to prevent shoulder injuries. The omoplata attacks the shoulder joint through internal rotation, which is vulnerable to rotator cuff tears, labral damage, and dislocation if excessive force is applied suddenly. The person executing the technique should apply finishing pressure gradually and incrementally, stopping immediately if the partner taps or shows discomfort. During drilling, focus on position control and the transition mechanics rather than finishing the submission until you have developed sensitivity to how much pressure the position creates. Partners defending should tap early when they feel rotational pressure on the shoulder and should never attempt to power through shoulder locks, as this dramatically increases injury risk. When practicing the leg swing, be mindful of your partner's neck and avoid dropping your full weight suddenly onto their cervical spine. Warm up shoulders thoroughly before omoplata drilling sessions.
 
 </section>
 

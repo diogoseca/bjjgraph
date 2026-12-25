@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Setup from Double Sleeve Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the armbar setup from double sleeve guard with precision. Learn sleeve isolation, hip pivot mechanics, and timing for high-percentage armbar entries from open guard bottom."
+description: "The Armbar Setup from Double Sleeve needs your grip on both sleeves first. Push their hip with a foot to break posture, then pivot your hips for the arm."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the armbar setup from double sleeve guard with precision. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Setup from Double Sleeve Attacker",
-  "description": "Execute the armbar setup from double sleeve guard with precision. Learn sleeve isolation, hip pivot mechanics, and timing for high-percentage armbar entries from open guard bottom.",
+  "description": "The Armbar Setup from Double Sleeve needs your grip on both sleeves first. Push their hip with a foot to break posture, then pivot your hips for the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the armbar setup from double sleeve guard with precision. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

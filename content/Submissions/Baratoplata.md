@@ -4,7 +4,7 @@
 
 ---
 title: "Baratoplata | BJJ Submission Family | BJJ Graph"
-description: "Master the Baratoplata shoulder lock in BJJ. Advanced submission from rubber guard combining omoplata mechanics with arm weave isolation for devastating finishing pressure."
+description: "The Baratoplata, a shoulder lock of the omoplata family, weaves your arm through their trapped one. It is usually set up from positions in rubber guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Baratoplata shoulder lock in BJJ. Advanced submission f
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Baratoplata",
-  "description": "Master the Baratoplata shoulder lock in BJJ. Advanced submission from rubber guard combining omoplata mechanics with arm weave isolation for devastating finishing pressure.",
+  "description": "The Baratoplata, a shoulder lock of the omoplata family, weaves your arm through their trapped one. It is usually set up from positions in rubber guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Baratoplata shoulder lock in BJJ. Advanced submission f
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Baratoplata", "item": "https://bjjgraph.org/Submissions/Baratoplata" }
   ]
 }
@@ -87,8 +87,8 @@ description: "Master the Baratoplata shoulder lock in BJJ. Advanced submission f
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Baratoplata",
-  "description": "The Baratoplata is a 10th Planet shoulder lock that weaves the attacker's arm through the opponent's trapped arm and levers the shoulder past its range from rubber guard, functioning as the omoplata's harder-to-defend cousin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Baratoplata is a 10th Planet shoulder lock that weaves the attacker's arm through the opponent's trapped arm and levers the shoulder to the end of its range from rubber guard, functioning as the omoplata's harder-to-defend cousin.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -100,7 +100,7 @@ description: "Master the Baratoplata shoulder lock in BJJ. Advanced submission f
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
-    { "@type": "Question", "name": "What is the Baratoplata?", "acceptedAnswer": { "@type": "Answer", "text": "The Baratoplata is a 10th Planet shoulder lock that weaves the attacker\u0027s arm through the opponent\u0027s trapped arm and levers the shoulder past its range from rubber guard, functioning as the omoplata\u0027s harder-to-defend cousin." } },
+    { "@type": "Question", "name": "What is the Baratoplata?", "acceptedAnswer": { "@type": "Answer", "text": "The Baratoplata is a 10th Planet shoulder lock that weaves the attacker\u0027s arm through the opponent\u0027s trapped arm and levers the shoulder to the end of its range from rubber guard, functioning as the omoplata\u0027s harder-to-defend cousin." } },
     { "@type": "Question", "name": "What positions can you finish the Baratoplata from?", "acceptedAnswer": { "@type": "Answer", "text": "You can finish the Baratoplata from Crackhead Control." } },
     { "@type": "Question", "name": "Is the Baratoplata dangerous?", "acceptedAnswer": { "@type": "Answer", "text": "Baratoplata targets the Shoulder joint and rotator cuff. Primary risk: Rotator cuff tear or strain. Tap early and release immediately on the tap." } }
   ]
@@ -112,7 +112,7 @@ description: "Master the Baratoplata shoulder lock in BJJ. Advanced submission f
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Baratoplata is a 10th Planet shoulder lock that weaves the attacker's arm through the opponent's trapped arm and levers the shoulder past its range from rubber guard, functioning as the omoplata's harder-to-defend cousin.**
+**The Baratoplata is a 10th Planet shoulder lock that weaves the attacker's arm through the opponent's trapped arm and levers the shoulder to the end of its range from rubber guard, functioning as the omoplata's harder-to-defend cousin.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -122,7 +122,7 @@ description: "Master the Baratoplata shoulder lock in BJJ. Advanced submission f
 
 <section id="overview" class="content-section">
 
-The Baratoplata is an advanced shoulder lock submission that originated from the 10th Planet Jiu-Jitsu system, combining elements of the omoplata with unique arm isolation mechanics. This technique is typically initiated from rubber guard positions, particularly Mission Control or New York, and represents a sophisticated understanding of shoulder manipulation and control. The submission works by trapping the opponent's arm while rotating their shoulder beyond its natural range of motion, creating intense pressure on the rotator cuff and shoulder capsule. Unlike traditional omoplatas that focus primarily on forward shoulder rotation, the Baratoplata incorporates a unique arm weave that increases the mechanical advantage and makes escape more difficult.
+The Baratoplata is an advanced shoulder lock submission that originated from the 10th Planet Jiu-Jitsu system, combining elements of the omoplata with unique arm isolation mechanics. This technique is typically initiated from rubber guard positions, particularly Mission Control or New York, and represents a sophisticated understanding of shoulder manipulation and control. The submission works by trapping the opponent's arm while rotating their shoulder to the end of its range of motion, creating intense pressure on the rotator cuff and shoulder capsule. Unlike traditional omoplatas that focus primarily on forward shoulder rotation, the Baratoplata incorporates a unique arm weave that increases the mechanical advantage and makes escape more difficult.
 
 The technique exemplifies the innovation within modern no-gi grappling, offering a creative solution to opponents who defend conventional rubber guard attacks. The arm weave creates a closed kinetic chain that eliminates the primary defensive hand fighting available against standard omoplatas, while the high guard leg maintains constant posture control throughout the finishing sequence. While technically demanding and requiring significant flexibility and timing, the Baratoplata has proven effective at the highest levels of competition when executed with proper setup and control. The submission chains naturally with triangle chokes, standard omoplatas, and armbar attacks, creating a decision tree from rubber guard where each defensive reaction opens a different submission pathway.
 
@@ -184,7 +184,7 @@ The technique exemplifies the innovation within modern no-gi grappling, offering
 <summary>Mechanical variations (how the choke is finished)</summary>
 
 - **Baratoplata from Triangle**: When opponent defends triangle by grabbing their own bicep, thread your arm through to establish arm weave while maintaining triangle control with legs (When to use: When triangle defense creates the necessary arm isolation, particularly effective in no-gi where arm grip defense is common)
-- **Rolling Baratoplata**: If opponent attempts to roll forward to escape, maintain arm weave and follow the roll, often ending in crucifix or improved finishing angle (When to use: Against opponents who use forward rolls as primary omoplata defense, the roll actually improves your position)
+- **Rolling Baratoplata**: If opponent attempts to roll forward to escape, keep the arm weave closed without adding pressure and follow the roll, often ending in crucifix or improved finishing angle (When to use: Against opponents who use forward rolls as primary omoplata defense, the roll actually improves your position)
 - **Baratoplata from Closed Guard**: Establish arm isolation from standard closed guard by controlling wrist and bringing leg over shoulder, transitioning to weave without rubber guard setup (When to use: When opponent presents arm across your body in closed guard, faster entry for experienced practitioners)
 - **Baratoplata to Armbar Transition**: If shoulder submission is defended by opponent's flexibility, maintain arm isolation and transition to traditional armbar by adjusting leg position (When to use: Against flexible opponents or when shoulder pressure is insufficient, creates submission chain that's difficult to defend)
 

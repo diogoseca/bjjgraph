@@ -1,7 +1,7 @@
 {
   "name": "Monoplata from Mount",
   "summary": "The Monoplata from Mount is an advanced shoulder lock that isolates one arm and uses a leg-based figure-four from the dominant mount to torque the shoulder joint, forcing a tap while closing off common omoplata escape routes.",
-  "description": "Master Monoplata from Mount in BJJ. Complete safety guide covering setup, execution, and injury prevention. Success rates: Beginner 25%, Intermediate 40%, Advanced 55%.",
+  "description": "The Monoplata from Mount starts in a high mount with an isolated arm. Swing a leg over the head, thread it through and add pressure bit by bit.",
   "tags": [
     "bjj",
     "submission",
@@ -159,7 +159,7 @@
   ],
   "attacker": {
     "name": "Monoplata from Mount Attacker",
-    "description": "How to execute Monoplata from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Monoplata from Mount climbs high toward their head. Hold one arm, swing the leg on that side over their head, thread it through and lock a figure four.",
     "overview": "The Monoplata from Mount is an advanced shoulder lock submission that combines elements of the traditional omoplata with mounted control. This technique targets the opponent's shoulder joint and rotator cuff by isolating one arm and applying rotational pressure through a leg-based figure-four configuration. From the mount position, the attacker transitions to isolate the opponent's arm, threads their leg through to create the lock, and applies controlled pressure to force the tap. The monoplata is particularly effective against opponents who defend by framing with their arms or attempting to create distance from mount. Unlike the traditional omoplata which is executed from guard positions, the monoplata from mount provides superior control and eliminates many common escape routes. The technique requires excellent hip mobility, precise timing, and thorough understanding of shoulder mechanics to execute safely. When performed correctly, the monoplata creates an inescapable position where the opponent must tap or risk serious shoulder injury. This submission has gained popularity in modern no-gi grappling due to its effectiveness against athletic opponents who maintain strong defensive frames from bottom mount.",
     "key_principles": [
       "Isolate one arm completely before attempting the lock configuration",
@@ -213,7 +213,7 @@
       {
         "step_number": 6,
         "action": "Apply submission pressure gradually",
-        "description": "Begin applying pressure by extending your hips away from opponent's body while simultaneously squeezing your legs together. This creates rotational pressure on the shoulder joint in two directions: internal rotation from the leg squeeze and external leverage from your hip extension. Apply pressure SLOWLY and progressively over 5-7 seconds minimum. Watch for the tap constantly. The pressure should feel like a gradual tightening, never a sudden jerk. Stop immediately upon any tap signal or sign of distress.",
+        "description": "Begin applying pressure by extending your hips away from opponent's body while simultaneously squeezing your legs together. This creates rotational pressure on the shoulder joint in two directions: internal rotation from the leg squeeze and external leverage from your hip extension. Apply pressure SLOWLY and progressively over 5-7 seconds minimum. At firm resistance, hold there and wait for the tap; if none comes, let go. The pressure should feel like a gradual tightening, never a sudden jerk. Stop immediately upon any tap signal or sign of distress.",
         "timing": "5-7 seconds minimum application"
       }
     ],
@@ -239,7 +239,7 @@
       {
         "counter": "Rolling to their side toward the trapped arm",
         "effectiveness": "Low",
-        "your_response": "This actually helps complete the submission as it loads more pressure on their shoulder. Follow their roll and maintain the figure-four lock. Adjust your hip position to stay perpendicular to their body. The roll eliminates their bridge escape and typically forces the tap faster.",
+        "your_response": "Their roll loads the shoulder by itself, so add nothing while they turn. Follow their roll and maintain the figure-four lock. Adjust your hip position to stay perpendicular to their body, and go on slowly once they lie still.",
         "targets_outcome": "game-over"
       },
       {
@@ -253,7 +253,7 @@
       {
         "error": "Applying pressure too quickly or explosively on the shoulder",
         "consequence": "Causes rotator cuff tears or shoulder dislocation before opponent can tap safely",
-        "correction": "Always apply pressure gradually over minimum 5-7 seconds in training. Think of slowly tightening a vice, not yanking a lever. Watch your partner's face and hand for tap signals constantly."
+        "correction": "Always apply pressure gradually over minimum 5-7 seconds. Think of slowly tightening a vice, not yanking a lever. Watch your partner's face and hand for tap signals constantly."
       },
       {
         "error": "Losing mount control while transitioning to the leg thread",
@@ -278,7 +278,7 @@
       {
         "error": "Jerking or cranking the shoulder when partner doesn't tap immediately",
         "consequence": "Severe shoulder injuries including rotator cuff tears and dislocations",
-        "correction": "If partner doesn't tap after 5-7 seconds of gradual pressure, they may not understand the position. Stop, reset, and communicate. NEVER increase speed or force dramatically. In competition this may finish faster, but training requires patience."
+        "correction": "If partner doesn't tap after 5-7 seconds of gradual pressure, they may not understand the position. Stop, reset, and communicate. NEVER increase speed or force dramatically. In competition too, hold at the first firm resistance instead of adding more."
       },
       {
         "error": "Attempting monoplata when opponent's arm is not properly isolated",
@@ -311,7 +311,7 @@
     "flashcards": [
       {
         "question": "How slowly must you apply monoplata pressure from mount in training, and why?",
-        "answer": "You must apply pressure over a minimum of 5-7 seconds during training because the shoulder joint is highly susceptible to rotator cuff tears and dislocations. Slow application gives your training partner adequate time to recognize the submission and tap safely before injury occurs. The shoulder complex involves multiple tendons and ligaments that can tear catastrophically with fast application.",
+        "answer": "You must apply pressure over a minimum of 5-7 seconds because the shoulder joint is highly susceptible to rotator cuff tears and dislocations. Slow application gives your training partner adequate time to recognize the submission and tap safely before injury occurs. The shoulder complex involves multiple tendons and ligaments that can tear catastrophically with fast application.",
         "safety_critical": true,
         "answer_line": "Apply pressure over 5-7 seconds",
         "distractors": {
@@ -356,13 +356,13 @@
       },
       {
         "question": "What do you do if your partner doesn't tap after several seconds of monoplata pressure?",
-        "answer": "If your partner doesn't tap after 5-7 seconds of gradual pressure, immediately stop and release the submission. Your partner may not understand the position or may be unfamiliar with the shoulder lock mechanics. Communicate verbally, explain what you were attempting, and ask if they felt pressure. NEVER increase the speed or intensity hoping to force a tap. In training, education and safety always take priority over finishing the submission.",
+        "answer": "If your partner doesn't tap after 5-7 seconds of gradual pressure, immediately stop and release the submission. Your partner may not understand the position or may be unfamiliar with the shoulder lock mechanics. Communicate verbally, explain what you were attempting, and ask if they felt pressure. NEVER increase the speed or intensity hoping to force a tap. Education and safety always take priority over finishing the submission.",
         "safety_critical": true,
         "answer_line": "Stop immediately and release",
         "distractors": {
           "plausible": [
-            "Hold steady and wait longer",
-            "Ask them to tap verbally first"
+            "Wait ten seconds, then go on",
+            "Change the angle and add a little"
           ],
           "trap": [
             "Increase pressure to force tap"
@@ -416,7 +416,7 @@
       },
       {
         "question": "What creates the breaking pressure in the monoplata, and when does it become inescapable?",
-        "answer": "The monoplata creates breaking pressure through two simultaneous rotational forces: internal rotation from the leg squeeze compressing the arm against the body, and external leverage from hip extension pulling the shoulder joint beyond its natural range. The submission becomes functionally inescapable once the figure-four lock is fully secured with your ankle behind your knee and your hips are positioned tight against the opponent's shoulder, eliminating all slack from the system.",
+        "answer": "The monoplata creates its pressure through two simultaneous rotational forces: internal rotation from the leg squeeze compressing the arm against the body, and external leverage from hip extension bringing the shoulder joint to the end of its range. The submission becomes functionally inescapable once the figure-four lock is fully secured with your ankle behind your knee and your hips are positioned tight against the opponent's shoulder, eliminating all slack from the system.",
         "safety_critical": false,
         "answer_line": "Leg squeeze plus hip extension",
         "distractors": {
@@ -461,9 +461,9 @@
       },
       {
         "question": "How does monoplata speed differ between competition and training, and why does that matter?",
-        "answer": "In competition, once control is established, pressure application can be faster (2-3 seconds) because the opponent is expected to tap immediately. In training, you must apply pressure over 5-7 seconds minimum regardless of your skill level. This distinction is critical because training injuries end careers while competition submissions win matches. Training partners trust you with their joints—violating that trust by applying competition speed in training risks permanent shoulder damage and destroys the training environment.",
+        "answer": "The setup may be faster in competition, the pressure is not: 5-7 seconds minimum in both, regardless of your skill level, then hold at the first firm resistance. This matters because the shoulder can be injured before pain gives a warning. Training partners trust you with their joints—violating that trust by speeding up risks permanent shoulder damage and destroys the training environment.",
         "safety_critical": true,
-        "answer_line": "Training needs 5-7 sec, always",
+        "answer_line": "5-7 sec in both, only setup faster",
         "distractors": {
           "plausible": [
             "Match your partner's skill level",
@@ -476,7 +476,7 @@
       },
       {
         "question": "Your opponent straightens their arm to defend the monoplata—what submission opens up?",
-        "answer": "When opponent straightens their arm to defend, they expose themselves to a straight armbar. Immediately transition by maintaining wrist control, swinging your leg from behind their head to across their face, and sitting back into armbar position. Their defensive arm extension becomes your attacking leverage. Keep the submission chain flowing—if they bend the arm to defend the armbar, you can re-enter the monoplata. This creates a submission dilemma where defending one attack exposes another.",
+        "answer": "When opponent straightens their arm to defend, they expose themselves to a straight armbar. Immediately transition by maintaining wrist control, swinging your leg from behind their head to across their face, and sitting back slowly without lifting your hips, because the arm is straight already. Keep the submission chain flowing—if they bend the arm to defend the armbar, you can re-enter the monoplata. This creates a submission dilemma where defending one attack exposes another.",
         "safety_critical": false,
         "answer_line": "Switch to a straight armbar",
         "distractors": {
@@ -518,7 +518,7 @@
   },
   "defender": {
     "name": "Monoplata from Mount Defender",
-    "description": "How to defend against Monoplata from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Defending the Monoplata from Mount centers on the leg swinging over your head. Grab it with your free hand, or bridge toward the trapped arm as it threads.",
     "overview": "Defending the Monoplata from Mount requires early recognition and immediate preventive action, as once the figure-four leg configuration is fully locked, escape options diminish rapidly and the shoulder joint faces catastrophic risk. The defender's primary challenge is that the monoplata attack originates from mount—already the most dominant position in grappling—meaning any defensive failure carries double consequences: continued submission threat and persistent positional disadvantage.\n\nThe defensive framework centers on three time-dependent phases. In the early phase, before the attacker threads their leg, the defender must prevent arm isolation by keeping elbows tight, denying the high mount position, and disrupting the attacker's base through timed bridging. During the mid-phase, as the attacker swings their leg over, the defender's priority shifts to grabbing the threading leg and preventing the figure-four from closing. In the late phase, with the lock partially or fully established, the defender must protect the shoulder by turning toward the trapped arm, clasping hands to prevent extension, and seeking emergency escapes before pressure is applied.\n\nSuccessful defense requires understanding that the monoplata becomes exponentially harder to escape at each stage of completion. Prevention is worth ten times more than late-stage escape. Defenders who recognize the setup indicators early—arm isolation attempts, high mount advancement, and the distinctive leg swing—can interrupt the attack before it reaches the danger zone. Training should emphasize recognition speed and early-stage prevention over desperate late-stage escapes, while maintaining the composure needed to execute technical defense under the pressure of bottom mount.",
     "key_principles": [
       "Prevent arm isolation as the absolute first priority—keep elbows tight to your ribs and never allow one arm to be pinned away from your body",
@@ -549,7 +549,7 @@
       },
       {
         "action": "Turn toward the trapped arm and clasp both hands together to prevent arm extension",
-        "when_to_use": "When the figure-four is partially or fully closed and you cannot prevent the lock from forming—this is your last-resort defense",
+        "when_to_use": "When the figure-four is closing and no pressure has begun—this is your last-resort defense; once their hips push, tap",
         "targets_outcome": "Mount/Top",
         "if_successful": "Prevents the attacker from extending your arm and applying full rotational pressure. Creates a stalemate where attacker must break your grip before finishing, buying time for further escape attempts",
         "risk": "The attacker can use hip pressure and leg squeeze to gradually break the grip. This defense only delays the submission rather than escaping it. You must transition to a positional escape while maintaining the grip"
@@ -557,8 +557,8 @@
     ],
     "escape_paths": [
       "Bridge and roll toward the trapped arm side when the attacker is mid-transition with their leg over your head, using their compromised base to reverse position and recover to closed guard",
-      "Hip escape away from the trapped arm while maintaining grip defense, creating enough distance to extract your arm from the figure-four and recover to half guard or open guard",
-      "If the attacker commits fully to the monoplata and rolls to their side for finishing pressure, follow the roll and scramble to turtle position, then work to recover guard from turtle"
+      "Hip escape away from the trapped arm while maintaining grip defense, creating enough distance to extract your arm from the figure-four and recover to half guard or open guard; once their hips push, tap",
+      "If the attacker rolls to their side while the lock is still open, follow the roll and scramble to turtle position, then work to recover guard from turtle"
     ],
     "favorable_outcomes": [
       {
@@ -635,9 +635,9 @@
       },
       {
         "question": "How does early monoplata defense differ from late, and why does timing decide which you use?",
-        "answer": "Early-stage defense (before the figure-four closes) focuses on prevention: grabbing the threading leg, bridging to disrupt the transition, and keeping your arm from being isolated. These defenses have high success rates because they attack the technique before it reaches completion. Late-stage defense (figure-four locked) shifts to damage mitigation: clasping hands to prevent arm extension, turning toward the trapped arm to reduce leverage, and preparing to tap. Late-stage escapes are low-percentage because the mechanical advantage strongly favors the attacker once the lock is complete.",
+        "answer": "Early-stage defense (before the figure-four closes) focuses on prevention: grabbing the threading leg, bridging to disrupt the transition, and keeping your arm from being isolated. These defenses have high success rates because they attack the technique before it reaches completion. Late-stage defense (figure-four locked) leaves one thing while no pressure has begun: clasp your hands and turn toward the trapped arm. As soon as their hips push, tap. Late-stage escapes are low-percentage because the mechanical advantage strongly favors the attacker once the lock is complete.",
         "safety_critical": false,
-        "answer_line": "Early: prevent; late: mitigate",
+        "answer_line": "Early: prevent; late: tap",
         "distractors": {
           "plausible": [
             "Late-stage has the best odds",
@@ -678,7 +678,7 @@
       {
         "phase": "Phase 3: Late-Stage Survival and Tap Recognition",
         "focus": "Defending when the figure-four is partially or fully closed",
-        "description": "Start with the figure-four partially established and practice late-stage defenses: hand clasping to prevent extension, turning toward the trapped arm, and hip escaping to create space. Partner applies gradual pressure so you learn to recognize when defense is still viable versus when tapping is the correct decision. Develop the judgment to distinguish between defensible and indefensible positions. Emphasize that tapping to a locked monoplata is always the correct choice."
+        "description": "Start with the figure-four partially established and practice late-stage defenses: hand clasping to prevent extension, turning toward the trapped arm, and hip escaping to create space. Then the partner closes the lock and pushes slowly with the hips; tap as soon as you feel the push. Emphasize that tapping to a locked monoplata is always the correct choice."
       }
     ],
     "clips": [
@@ -710,7 +710,7 @@
     },
     {
       "variation_name": "Monoplata to Crucifix Transition",
-      "description": "If opponent defends the monoplata by rolling toward the trapped arm, follow the roll and transition to crucifix position. Your leg configuration shifts to trap both arms while you take their back. This creates a seamless chain attack that penalizes defensive movement.",
+      "description": "If opponent defends the monoplata by rolling toward the trapped arm, follow the roll without pushing your hips and transition to crucifix position. Your leg configuration shifts to trap both arms while you take their back. This creates a seamless chain attack that penalizes defensive movement.",
       "when_to_use": "When opponent attempts to roll out of the monoplata pressure, convert their escape attempt into crucifix control"
     }
   ]

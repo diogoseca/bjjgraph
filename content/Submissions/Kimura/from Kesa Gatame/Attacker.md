@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack the Kimura from Kesa Gatame with expert grip transitions, rotational finishing mechanics, and submission chains for BJJ competition and training."
+description: "For a Kimura from Kesa Gatame, keep your chest pressure heavy while you change grips. Your head side arm leaves the headlock and takes their wrist."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Learn to attack the Kimura from Kesa Gatame with expert grip trans
     {
       "@type": "HowToStep",
       "name": "Complete the Submission",
-      "text": "Continue progressive rotation, monitoring opponent's resistance carefully. Increasing resistance indicates you are approaching the structural limit of the shoulder joint. Apply steady controlled pressure maintaining the elbow-to-body clamp throughout. Be prepared to release immediately upon any tap signal—verbal, hand tap, foot tap, or any distress sound. Never jerk or spike the final rotation.",
+      "text": "Continue progressive rotation, monitoring opponent's resistance carefully. Increasing resistance indicates you are approaching the structural limit of the shoulder joint. Stop turning there, keep the elbow-to-body clamp, and wait for the tap. Be prepared to release immediately upon any tap signal—verbal, hand tap, foot tap, or any distress sound. Never jerk or spike the final rotation.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "Learn to attack the Kimura from Kesa Gatame with expert grip trans
       "name": "Your opponent clasps their hands together as you establish the figure-four—what are your options?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You have three primary options. First, use your knee or hip as a wedge between their hands to mechanically pry the grip apart, which works well when their grip is a loose S-grip. Second, transition to an Americana by reversing the rotational direction since their clasped hands actually facilitate the opposite rotation. Third, maintain the figure-four and wait—their grip will fatigue faster than your body position, and you can use small rotational pulses to incrementally break their connection."
+        "text": "You have three primary options. First, use your knee or hip as a wedge between their hands to mechanically pry the grip apart, which works well when their grip is a loose S-grip. Second, transition to an Americana by reversing the rotational direction since their clasped hands actually facilitate the opposite rotation. Third, maintain the figure-four and wait—their grip will fatigue faster than your body position, so hold it still, without pulses, and stop the moment the hands come apart."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Learn to attack the Kimura from Kesa Gatame with expert grip trans
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kesa Gatame Attacker",
-  "description": "Learn to attack the Kimura from Kesa Gatame with expert grip transitions, rotational finishing mechanics, and submission chains for BJJ competition and training.",
+  "description": "For a Kimura from Kesa Gatame, keep your chest pressure heavy while you change grips. Your head side arm leaves the headlock and takes their wrist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack the Kimura from Kesa Gatame with expert grip trans
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kesa-Gatame/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kesa-Gatame/Attacker"
     }
   ]
 }
@@ -296,8 +296,8 @@ Attacking the Kimura from Kesa Gatame leverages the position's built-in arm isol
 3. **Shift Weight for Grip Transition**: This is the critical preparatory moment. Shift your weight heavily onto your chest and shoulder, pressing firmly into the opponent's face and upper chest to compensate for the head control you are about to release. Your entire upper body should feel like a dead weight pinning them to the mat. Without this weight shift, the opponent will escape during the grip change. (Timing: 2-3 seconds to establish maximum pressure before releasing head)
 4. **Establish Figure-Four Grip**: Your head-side arm releases the headlock and immediately grabs the opponent's wrist with a firm C-grip. Your other hand then secures the figure-four by gripping your own wrist, creating the classic double-wrist Kimura configuration. This must happen quickly and decisively—the grip change is the most vulnerable moment in the entire sequence and hesitation invites escape. (Timing: 1-2 seconds for rapid but precise grip establishment)
 5. **Secure Hip Position and Pin Elbow**: With the figure-four locked, drop your hips low and tight against the opponent's ribcage. Pin their elbow firmly against your torso using body pressure rather than just hand strength. Your near hip acts as a wedge preventing them from creating space or turning into you. Keep your posted leg wide throughout to maintain three-point base stability. (Timing: 2-3 seconds to settle position before initiating rotation)
-6. **Execute Finishing Rotation**: Begin the finishing rotation by pulling the opponent's wrist toward their hip while keeping their elbow clamped to your body. Drive the movement with your entire torso and hips rather than just your arms. The motion should feel like painting the mat with their hand, arcing it behind their back in a smooth progressive arc toward their opposite shoulder. (Timing: 3-5 seconds of controlled progressive rotation in training)
-7. **Complete the Submission**: Continue progressive rotation, monitoring opponent's resistance carefully. Increasing resistance indicates you are approaching the structural limit of the shoulder joint. Apply steady controlled pressure maintaining the elbow-to-body clamp throughout. Be prepared to release immediately upon any tap signal—verbal, hand tap, foot tap, or any distress sound. Never jerk or spike the final rotation. (Timing: 2-4 seconds of final progressive pressure until tap)
+6. **Execute Finishing Rotation**: Begin the finishing rotation by pulling the opponent's wrist toward their hip while keeping their elbow clamped to your body. Drive the movement with your entire torso and hips rather than just your arms. The motion should feel like painting the mat with their hand, arcing it behind their back in a smooth progressive arc toward their opposite shoulder. (Timing: 3-5 seconds of controlled progressive rotation)
+7. **Complete the Submission**: Continue progressive rotation, monitoring opponent's resistance carefully. Increasing resistance indicates you are approaching the structural limit of the shoulder joint. Stop turning there, keep the elbow-to-body clamp, and wait for the tap. Be prepared to release immediately upon any tap signal—verbal, hand tap, foot tap, or any distress sound. Never jerk or spike the final rotation. (Timing: 2-4 seconds of slow pressure, then hold)
 
 
 </section>

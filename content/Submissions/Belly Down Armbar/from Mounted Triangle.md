@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Mounted Triangle | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from mounted triangle. Learn rotation mechanics, arm isolation, and prone finishing details for this high-control submission."
+description: "The Belly Down Armbar from Mounted Triangle holds the wrist while you unlock your ankles. Turn over the trapped arm, pinch your knees and lift the wrist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from mounted triangle. Learn r
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Mounted Triangle",
-  "description": "Master the belly down armbar finish from mounted triangle. Learn rotation mechanics, arm isolation, and prone finishing details for this high-control submission.",
+  "description": "The Belly Down Armbar from Mounted Triangle holds the wrist while you unlock your ankles. Turn over the trapped arm, pinch your knees and lift the wrist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the belly down armbar finish from mounted triangle. Learn r
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Mounted Triangle", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Mounted Triangle", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Triangle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the belly down armbar finish from mounted triangle. Learn r
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Mounted Triangle",
   "description": "The belly down armbar from mounted triangle is a prone arm-extension finish where the attacker rotates face-down over the triangle-trapped arm, using hip pressure and bodyweight to hyperextend the isolated elbow.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -186,7 +186,7 @@ Strategically, this finish represents a high-percentage option when the defender
 
 - **Pinch knees and anchor position**: Squeeze your knees tightly together around the upper arm just above the elbow to prevent any lateral...
 
-- **Apply progressive extension pressure**: Lift the wrist slowly upward toward the ceiling while driving your hips down into the elbow joint. T...
+- **Apply progressive extension pressure**: Lift the wrist slowly upward toward the ceiling while pressing your hips down gently. Extend gradual...
 
 
 ### Common Mistakes
@@ -218,7 +218,7 @@ Strategically, this finish represents a high-percentage option when the defender
 
 - Recognize wrist control as the primary indicator that the belly down transition is imminent
 
-- Defend before the rotation completes - once belly down, escape probability drops dramatically
+- Defend before the rotation completes - once they are belly down with their hips on your elbow, tap
 
 - Keep the trapped elbow bent and tight to your body to prevent the arm from straightening during rotation
 

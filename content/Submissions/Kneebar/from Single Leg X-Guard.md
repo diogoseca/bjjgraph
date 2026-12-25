@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Single Leg X-Guard | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from Single Leg X-Guard. Expert guide to this BJJ leg lock counter-attack with entry mechanics, finishing details, and safety protocols."
+description: "The Kneebar from Single Leg X-Guard is the top player's counter. Hold the hooking foot, backstep, sit down square to their leg and clamp the heel to your chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from Single Leg X-Guard. Expert guide to this B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Single Leg X-Guard",
-  "description": "Master the kneebar from Single Leg X-Guard. Expert guide to this BJJ leg lock counter-attack with entry mechanics, finishing details, and safety protocols.",
+  "description": "The Kneebar from Single Leg X-Guard is the top player\u0027s counter. Hold the hooking foot, backstep, sit down square to their leg and clamp the heel to your chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from Single Leg X-Guard. Expert guide to this B
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Single Leg X-Guard", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Single-Leg-X-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Single Leg X-Guard", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Single-Leg-X-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the kneebar from Single Leg X-Guard. Expert guide to this B
   "@type": "DefinedTerm",
   "name": "Kneebar from Single Leg X-Guard",
   "description": "The kneebar from Single Leg X-Guard is a top-side leg-lock counter that isolates the SLX guard player's controlling leg, backsteps to a perpendicular angle, clamps the heel to the chest, and hyperextends the knee through progressive hip extension.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -298,7 +298,7 @@ The kneebar from SLX has become an essential component of top-player strategy wh
 **Standard Backstep Kneebar Entry**: The fundamental entry from SLX Top where you control the bottom player's outside hooking foot, backstep your free leg behind their entangling leg, and sit back into kneebar position. Your backstep leg clears their hook line and your body pivots perpendicular to their trapped leg in one fluid motion. The key detail is maintaining foot control throughout the backstep to prevent them from retracting hooks. (When to use: When the bottom player extends their hooks aggressively for a sweep attempt, creating maximum leg extension and minimal defensive awareness. Best initiated at the peak of their sweep commitment.)
 
 
-**Rolling Kneebar from SLX Top**: When the bottom player blocks the standard backstep by keeping their hooks tight and hips close, the top player initiates a forward roll over the bottom player's entangling leg while maintaining ankle control. The rolling momentum carries you past their defensive structure and lands you in kneebar position on the opposite side. This entry is faster than the backstep but requires more precise timing and commitment. (When to use: Effective when the bottom player anticipates the backstep and tightens their hooks defensively, or when their hips are positioned too close for a clean backstep angle.)
+**Rolling Kneebar from SLX Top**: When the bottom player blocks the standard backstep by keeping their hooks tight and hips close, the top player initiates a forward roll over the bottom player's entangling leg while maintaining ankle control. The rolling momentum carries you past their defensive structure and lands you in kneebar position on the opposite side. Press nothing during the roll, and begin slowly once you both lie still. This entry is faster than the backstep but requires more precise timing and commitment. (When to use: Effective when the bottom player anticipates the backstep and tightens their hooks defensively, or when their hips are positioned too close for a clean backstep angle.)
 
 
 **Kneebar from Guard Pass Transition**: During a guard passing sequence against SLX, when you partially clear the bottom hook but the top hook remains active, pivot your passing motion into a kneebar attack on the hooking leg rather than completing the pass. This takes advantage of the partially cleared leg position where the bottom player's leg is isolated but still engaged, making it ideal for kneebar entry without full backstep commitment. (When to use: When your guard passing attempt partially succeeds but stalls — rather than fighting to complete the pass against a resilient hook, redirect into the kneebar opportunity created by the partial clearance.)

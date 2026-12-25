@@ -51,13 +51,13 @@ description: "Step-by-step guide to finishing the Twister spinal lock from Twist
     {
       "@type": "HowToStep",
       "name": "Apply progressive spinal rotation",
-      "text": "Begin rotating the opponent's head and shoulders toward their hips by pulling with your clasped grip while maintaining the leg anchor. Apply pressure gradually over 5-7 seconds minimum, never jerking or spiking. The rotation should come from your entire body working as a unit—hips driving away, arms pulling the head toward the hips. Monitor for tap signals continuously throughout application.",
+      "text": "Begin rotating the opponent's head and shoulders toward their hips by pulling with your clasped grip while maintaining the leg anchor. Apply pressure gradually over 5-7 seconds minimum, never jerking or spiking. The rotation should come from your entire body working as a unit—hips driving away, arms bringing head and shoulders together toward the hips, never the head alone. If the trunk already resists here, stop and hold. Monitor for tap signals continuously throughout application.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Complete finish and monitor for tap",
-      "text": "Maintain steady rotational pressure until the opponent taps verbally, physically, or shows any sign of distress. The twister finishes when the rotational force on the spine exceeds the opponent's tolerance. Release immediately upon any tap signal. Do not apply additional force once you feel the submission is locked—the structural mechanics provide sufficient pressure without cranking.",
+      "text": "As soon as their trunk resists, hold there and wait for a verbal or physical tap. If none comes, or they show any sign of distress, let go: the spine gives no reliable warning before it is injured. Release immediately upon any tap signal. Do not apply additional force once you feel the submission is locked—the structural mechanics provide sufficient pressure without cranking.",
       "position": 7
     }
   ],
@@ -117,7 +117,7 @@ description: "Step-by-step guide to finishing the Twister spinal lock from Twist
       "name": "They resist the twister finish with neck strength — what grip adjustments improve your rotation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the opponent resists through neck strength alone, reposition the clasping grip lower behind the crown of the head rather than on top of it, which lengthens the lever arm and multiplies rotational force. Simultaneously, shift your hips slightly further from their head to increase the distance between the anchor point and the rotation point. These two adjustments dramatically increase mechanical advantage without requiring additional muscular force, overcoming neck strength resistance through superior leverage."
+        "text": "If the opponent resists with the neck, stop pulling: the force is on the neck and not on the trunk. Reposition the clasping grip lower behind the crown of the head rather than on top of it, so that head and shoulders move together. Simultaneously, shift your hips slightly further from their head to increase the distance between the anchor point and the rotation point. These two adjustments increase mechanical advantage without requiring additional muscular force, so turn more slowly than before. As soon as the neck or the trunk resists firmly, hold there and wait for the tap."
       }
     }
   ]
@@ -155,19 +155,19 @@ description: "Step-by-step guide to finishing the Twister spinal lock from Twist
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Twister from Twister Side Control",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Twister-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Twister-from-Twister-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Twister/from-Twister-Side-Control/Attacker"
     }
   ]
 }
@@ -243,7 +243,7 @@ Attacking with the Twister from Twister Side Control requires methodical control
 - Achieve full shoulder-to-mat contact on the near side before attempting to thread the arm under the head
 - Apply progressive rotational pressure through structural positioning rather than explosive muscular force
 - Control the far arm to prevent the opponent from framing against the head rotation or blocking the grip connection
-- Use hip positioning to amplify torque on the thoracic spine by creating maximum distance between anchored hips and rotated shoulders
+- Use hip positioning so that the turn reaches the thoracic spine and not the neck, by creating distance between anchored hips and rotated shoulders
 - Maintain base with the outside leg posted wide to prevent bridge-and-roll reversals during the finishing sequence
 
 
@@ -277,8 +277,8 @@ Attacking with the Twister from Twister Side Control requires methodical control
 3. **Thread arm under opponent's head**: With shoulder pinned and legs anchored, reach your far arm under the opponent's head from the far side, sliding your forearm beneath their neck. This is the critical moment—if the opponent blocks this thread with their hands or chin tuck, you must reset shoulder pressure before reattempting. Feed the arm through smoothly without releasing shoulder control. (Timing: 2-4 seconds, may require multiple attempts)
 4. **Secure clasping grip on far wrist**: Connect your threading hand to the opponent's far wrist using a gable grip or S-grip, locking your hands together behind their head with their own arm trapped. This grip creates the mechanical lever that will rotate the upper torso against the fixed lower body. Ensure the grip is tight and positioned behind the crown of the head for maximum rotational leverage. (Timing: 1-2 seconds for grip connection)
 5. **Establish opposing force structure**: With grip secured and legs anchored, position your body to create maximum separation between the fixed lower body and the upper torso control point. Shift your hips slightly away from the opponent's head to lengthen the lever arm. Your legs continue anchoring their hips in place while your arms prepare to rotate the head and shoulders in the opposite direction. (Timing: 2-3 seconds for positional adjustment)
-6. **Apply progressive spinal rotation**: Begin rotating the opponent's head and shoulders toward their hips by pulling with your clasped grip while maintaining the leg anchor. Apply pressure gradually over 5-7 seconds minimum, never jerking or spiking. The rotation should come from your entire body working as a unit—hips driving away, arms pulling the head toward the hips. Monitor for tap signals continuously throughout application. (Timing: 5-7 seconds minimum, NEVER rush)
-7. **Complete finish and monitor for tap**: Maintain steady rotational pressure until the opponent taps verbally, physically, or shows any sign of distress. The twister finishes when the rotational force on the spine exceeds the opponent's tolerance. Release immediately upon any tap signal. Do not apply additional force once you feel the submission is locked—the structural mechanics provide sufficient pressure without cranking. (Timing: Continuous until tap, release instantly)
+6. **Apply progressive spinal rotation**: Begin rotating the opponent's head and shoulders toward their hips by pulling with your clasped grip while maintaining the leg anchor. Apply pressure gradually over 5-7 seconds minimum, never jerking or spiking. The rotation should come from your entire body working as a unit—hips driving away, arms bringing head and shoulders together toward the hips, never the head alone. If the trunk already resists here, stop and hold. Monitor for tap signals continuously throughout application. (Timing: 5-7 seconds minimum, NEVER rush)
+7. **Complete finish and monitor for tap**: As soon as their trunk resists, hold there and wait for a verbal or physical tap. If none comes, or they show any sign of distress, let go: the spine gives no reliable warning before it is injured. Release immediately upon any tap signal. Do not apply additional force once you feel the submission is locked—the structural mechanics provide sufficient pressure without cranking. (Timing: Continuous until tap, release instantly)
 
 
 </section>
@@ -324,7 +324,7 @@ Attacking with the Twister from Twister Side Control requires methodical control
 ### 2. Applying explosive or jerking force to the spinal rotation instead of progressive pressure
 
 - **Consequence**: Extreme risk of permanent cervical spine injury to training partner, and in competition may result in disqualification for dangerous technique application
-- **Correction**: Always apply rotation over 5-7 seconds minimum. The structural mechanics provide sufficient force—explosive application adds injury risk without improving effectiveness.
+- **Correction**: Always apply rotation over 5-7 seconds minimum, and stop where the trunk first resists. The structural mechanics provide sufficient force—explosive application adds injury risk without improving effectiveness.
 
 ### 3. Neglecting the leg entanglement while focused on upper body grip work
 
@@ -360,13 +360,13 @@ Attacking with the Twister from Twister Side Control requires methodical control
 Partner allows full positioning with zero resistance. Practice establishing twister side control, driving the shoulder flat, and threading the arm under the head repeatedly. Focus on smooth mechanics and correct grip placement behind the crown. No finishing pressure applied—drill the entry and grip connection only.
 
 **Phase 2: Controlled Finishing** - Progressive pressure application with cooperative partner
-Partner remains still while you practice the complete finishing sequence at 30% speed. Emphasis on gradual spinal rotation, maintaining leg entanglement throughout, and monitoring for tap signals. Partner provides verbal feedback on pressure levels. Build sensitivity to the submission's effect before adding any resistance.
+Partner remains still while you practice the complete finishing sequence at 30% speed. Emphasis on gradual spinal rotation, maintaining leg entanglement throughout, and monitoring for tap signals. Stop where the trunk first resists, hold there, and let go at the tap. Do this cleanly before adding any resistance.
 
 **Phase 3: Defensive Response Integration** - Maintaining control against common defensive reactions
 Partner applies specific defenses on command: chin tuck, arm thread block, bridge, turn-in. Practice recognizing each defense and applying the correct response. Alternate between re-securing the twister and transitioning to alternative submissions when the twister is effectively defended.
 
 **Phase 4: Live Positional Sparring** - Full sequence from entry to finish against progressive resistance
-Start from truck or twister side control with partner at 50-70% resistance. Practice the full chain: establish position, attempt twister, handle defenses, finish or transition. Track success rate and identify which defensive responses give you the most trouble. Never exceed 50% finishing speed even under full positional resistance.
+Start from truck or twister side control with partner at 50-70% resistance. Practice the full chain: establish position, attempt twister, handle defenses, finish or transition. Track success rate and identify which defensive responses give you the most trouble. Turn slowly every time, stop where the trunk first resists, and let go at once when they bridge or scramble.
 
 
 

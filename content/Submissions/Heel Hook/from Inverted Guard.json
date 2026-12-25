@@ -1,7 +1,7 @@
 {
   "name": "Heel Hook from Inverted Guard",
   "summary": "The Heel Hook from Inverted Guard is an inverted leg-lock entry where the bottom player threads their legs around a standing passer's lead leg, secures heel control, and rotates into ashi garami to attack the knee ligaments through lateral rotation.",
-  "description": "Master the heel hook from inverted guard with inverted entry mechanics, leg entanglement transitions, finishing details, and essential safety protocols.",
+  "description": "The Heel Hook from Inverted Guard starts up on your shoulders. Thread your legs around the standing passer's lead leg, catch the heel and turn to finish.",
   "tags": [
     "bjj",
     "submission",
@@ -53,7 +53,7 @@
         "recovery_time": "3-6 months, potential permanent mobility issues"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to maximum force in training. NEVER apply sudden rotational force.",
+    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to the point where the slack is gone. NEVER apply sudden rotational force.",
     "tap_signals": [
       "Verbal tap (primary signal)",
       "Physical hand tap on opponent or mat",
@@ -158,7 +158,7 @@
   ],
   "attacker": {
     "name": "from Inverted Guard Attacker",
-    "description": "Learn to execute the heel hook from inverted guard. Step-by-step inverted entry mechanics, grip techniques, finishing details, and competition strategies.",
+    "description": "The Heel Hook from Inverted Guard depends on holding the heel before you leave the inversion. Cup it with both hands, then switch hips into Ashi Garami.",
     "overview": "Attacking with the heel hook from inverted guard requires precise timing of the inversion-to-entanglement transition. The key advantage is that your inverted positioning gives you access to the opponent's heel from angles they rarely train to defend. Your primary challenge is maintaining heel control during the transition from inverted guard to a stable ashi garami finishing position while preventing the opponent from disengaging or stacking. Success depends on treating the entire sequence from inversion to finish as one continuous motion rather than discrete steps, because any pause between phases allows the opponent to initiate defensive reactions.",
     "key_principles": [
       "Secure heel control before transitioning from inversion - premature rotation without grip leads to scrambles and lost position",
@@ -197,7 +197,7 @@
       {
         "step_number": 4,
         "action": "Hip switch to ashi garami",
-        "description": "Rotate your hips from the inverted inverted position into an inside ashi garami configuration, clamping the opponent's trapped leg between your thighs. This transition must flow as one continuous motion that maintains heel control throughout. Your outside leg crosses over their hip to prevent them from posturing away or creating distance.",
+        "description": "Rotate your hips from the inverted position into an inside ashi garami configuration, clamping the opponent's trapped leg between your thighs. This transition must flow as one continuous motion that maintains heel control throughout. Your outside leg crosses over their hip to prevent them from posturing away or creating distance.",
         "timing": "1-2 seconds"
       },
       {
@@ -209,14 +209,14 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
-        "description": "Bridge your hips upward while simultaneously rotating the heel laterally using your entire body, not just your arms. The rotation should come from your hip bridge and torso twist working together as a unified system. Apply pressure progressively over several seconds, never jerking or snapping. Monitor your partner's reactions continuously throughout.",
+        "description": "Bridge your hips upward while simultaneously rotating the heel laterally using your entire body, not just your arms. The rotation should come from your hip bridge and torso twist working together as a unified system. Turn slowly over several seconds, never jerking or snapping, and only until the slack is gone: then hold there and wait for the tap. Monitor your partner's reactions continuously throughout.",
         "timing": "3-5 seconds progressive application"
       },
       {
         "step_number": 7,
         "action": "Complete the finish or transition",
-        "description": "If the opponent does not tap, maintain steady pressure and micro-adjust your knee pinch and heel grip. If they begin escaping, be prepared to transition to alternative leg attacks such as a straight ankle lock or kneebar rather than forcing a deteriorating heel hook. Never increase application speed to compensate for positional deterioration. Stop immediately upon any tap signal.",
-        "timing": "Ongoing until tap or transition"
+        "description": "If the opponent does not tap, hold without adding rotation, and check that your knee pinch and heel grip still hold. If they begin escaping, be prepared to transition to alternative leg attacks such as a straight ankle lock or kneebar rather than forcing a deteriorating heel hook. Never increase application speed to compensate for positional deterioration. Stop immediately upon any tap signal.",
+        "timing": "Hold without adding rotation until the tap or a transition"
       }
     ],
     "common_counters": [
@@ -291,7 +291,7 @@
       {
         "phase": "Controlled Finishing Mechanics",
         "focus": "Rotational application and proprioceptive sensitivity development",
-        "description": "From pre-established ashi garami position, practice applying and releasing rotational pressure with extreme control. Partner provides feedback on speed and pressure levels. Build the proprioceptive sensitivity to feel the submission approaching the tap threshold without overshooting into dangerous force levels."
+        "description": "From pre-established ashi garami position, practice applying and releasing rotational pressure with extreme control. Partner provides feedback on speed and pressure levels. Learn to feel the first firm resistance, and stop there every time."
       },
       {
         "phase": "Chain Attacks from Inverted",
@@ -301,7 +301,7 @@
       {
         "phase": "Live Positional Sparring",
         "focus": "Full resistance application and competition readiness",
-        "description": "Begin from inverted guard with partner defending at full competition intensity. Work to complete the heel hook or transition to secondary attacks based on defensive reactions. Review each round for timing decisions, grip quality, and attack chain effectiveness."
+        "description": "Begin from inverted guard with partner defending at full competition intensity. Work to complete the heel hook or transition to secondary attacks based on defensive reactions. Review each round for timing decisions, grip quality, and attack chain effectiveness. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -322,9 +322,9 @@
       },
       {
         "question": "What physical indicators signal that you have reached the breaking point and should expect a tap?",
-        "answer": "The primary indicator is feeling the opponent's foot begin to rotate freely without muscular resistance, meaning their defensive tension has been overcome. You may also feel a slight give in the knee joint alignment or hear vocalization. At this point, stop increasing pressure immediately and wait for the tap, as the joint is at its structural limit and further force causes irreversible damage.",
+        "answer": "The sign to act on is the first resistance once the slack is gone: stop there, hold and wait for the tap. If the foot suddenly turns freely, or you feel a slight give in the knee, the joint is past its limit already: let go at once, because further force causes irreversible damage. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
-        "answer_line": "Foot rotates freely, no resistance",
+        "answer_line": "Slack gone, the heel resists",
         "distractors": {
           "plausible": [
             "Their breathing speeds up",
@@ -484,7 +484,7 @@
       "Recognize the heel hook setup before the heel grip is established - prevention is far more effective than late escape",
       "Keep your lead leg straight and your base wide to prevent leg threading from the inverted position",
       "Never attempt explosive extraction once the attacker has secured heel grip and locked their leg triangle",
-      "Match the direction of rotation rather than fighting against it when caught in the finishing position",
+      "Turn with the rotation, not against it, before the grip is locked; once the heel turns, tap",
       "Tap early and decisively - knee ligament damage occurs before pain signals arrive and is often career-altering",
       "Maintain awareness of your knee alignment relative to the attacker's body to gauge escape viability"
     ],
@@ -505,7 +505,7 @@
       },
       {
         "action": "Rotation matching - turn your body in the same direction as the attacker's torque to neutralize rotational differential",
-        "when_to_use": "Mid to late stage when the attacker has grip but before full rotation is applied",
+        "when_to_use": "As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once",
         "targets_outcome": "Inverted Guard/Bottom",
         "if_successful": "Nullifies the submission pressure and may create opening to extract the leg as the attacker readjusts",
         "risk": "Requires precise directional awareness and may lead to positional scramble"
@@ -520,7 +520,7 @@
     ],
     "escape_paths": [
       "Straighten the trapped leg and step backward to extract from the entanglement before heel grip is secured",
-      "Rotate your entire body in the direction of applied torque to neutralize the rotational differential on the knee",
+      "As soon as the grip closes and before the heel turns, rotate your entire body with the hold: one try. Once the heel turns, tap at once",
       "Drive forward to flatten the opponent's inversion and close guard around their torso to eliminate attack angles"
     ],
     "favorable_outcomes": [

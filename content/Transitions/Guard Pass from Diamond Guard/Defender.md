@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Diamond Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend your diamond guard against passing attempts in BJJ. Learn recognition cues, frame maintenance strategies, and sweep counters to retain your offensive position and submission threats."
+description: "A Guard Pass from Diamond Guard has to break your overhook and head control. Sink both again when they circle, hip bump as they posture or go to a triangle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend your diamond guard against passing attempts in BJJ. Learn r
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Diamond Guard Defender",
-  "description": "Defend your diamond guard against passing attempts in BJJ. Learn recognition cues, frame maintenance strategies, and sweep counters to retain your offensive position and submission threats.",
+  "description": "A Guard Pass from Diamond Guard has to break your overhook and head control. Sink both again when they circle, hip bump as they posture or go to a triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend your diamond guard against passing attempts in BJJ. Learn r
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

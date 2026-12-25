@@ -1,6 +1,6 @@
 {
   "name": "Buggy Choke from Bottom Side Control",
-  "description": "Set the Buggy Choke from under side control. Frame the near arm, trap it across the neck, throw your leg over the shoulder, and lock the figure for the self-arm strangle.",
+  "description": "The Buggy Choke from Bottom Side Control is a strangle from under a pin. The near arm goes across the top player's neck, then a leg over the shoulder locks it.",
   "tags": [
     "bjj",
     "transition",
@@ -85,7 +85,7 @@
   ],
   "attacker": {
     "name": "Buggy Choke from Bottom Side Control Attacker",
-    "description": "How to set the Buggy Choke from under side control. Attacking perspective with framing, leg-over-shoulder mechanics, locking the figure, and finishing the self-arm strangle.",
+    "description": "With the Buggy Choke from Bottom Side Control, pull their head down as your near forearm crosses the neck, swing a leg over and join both legs to strangle.",
     "overview": "The attacker in this transition is the bottom player held under side control, which is what makes the buggy choke so deceptive: the submission is launched from a position everyone is taught is losing. The core mechanism weaponizes the attacker's own near arm. Rather than fight to escape immediately, the attacker frames that near arm tight across the top player's neck, then throws the same-side leg over the top player's near shoulder to clamp the arm in place. Connecting the legs in a figure-four seals the figure, and turning the hips into the opponent drives the trapped arm and the opponent's head into the carotid for the strangle.\n\nThe entry's effectiveness comes from timing and the top player's own pressure. When the top player commits a heavy crossface or buries their head to flatten the bottom player, they feed their neck directly into the framing window. The attacker exploits this by trapping and clamping before the top player can posture up and clear the head. Because the legs do the sealing work, this attack is exceptionally efficient for smaller or fatigued grapplers who cannot out-muscle a top-side pin, letting them threaten a high-value submission from the worst pinning position in jiu-jitsu.\n\nTechnically, the buggy entry teaches the principle that defense and offense are not separate phases. The same near-arm frame that protects the neck under side control becomes the choking limb when paired with a leg over the shoulder. Attackers learn to read when the top player commits their head forward, to clamp the figure fast, and to branch to the back, crucifix, or a return to bottom side control when the entry is defended rather than burning out on a single attempt. Mastering this entry converts a defensive nightmare into a legitimate attacking hub.",
     "key_principles": [
       "Frame the near arm tight across the top player's neck before they can posture up and clear their head",
@@ -337,7 +337,7 @@
   },
   "defender": {
     "name": "Buggy Choke from Bottom Side Control Defender",
-    "description": "How to defend the Buggy Choke from top side control. Recognition cues, posture management, arm clearing, and passing options before the bottom player locks the figure.",
+    "description": "Deny the Buggy Choke from Bottom Side Control with your head high and their near arm controlled. If caught, pull your neck out or strip the arm down.",
     "overview": "The defender here is the top player in side control, which is exactly why this choke is so dangerous: the threat arrives from the position the top player believes is dominant. The bottom player uses their own near arm, fed by the top player's forward pressure, to build a strangle. The defender's entire job is to recognize that a strong pin is not automatically safe and to deny the framing window before the bottom player can thread their near arm across the neck and clamp a leg over the shoulder.\n\nThe critical defensive window exists before the bottom player connects their legs and locks the figure. The moment the top player feels the bottom player's near arm threading across their neck, the exchange has become a trap. Defense centers on managing the head and posture: keeping the head up and out of the framing line, basing wide rather than diving the head forward to flatten, and clearing the bottom player's near arm before a leg can come over the shoulder. Once the figure locks, escape percentages drop sharply and the defender must clear the leg and accept a transition rather than be strangled.\n\nAdvanced defense treats the buggy as a reason to pass with discipline rather than to crush forward recklessly. Heavy, head-down pressure that feels dominant is precisely what feeds the choke. The top player must learn to keep the head high, control the bottom player's near arm, and recognize the instant a leg starts traveling toward the shoulder so they can posture up and clear before the strangle is sealed. Understanding this attack makes the top player a safer, more methodical passer.",
     "key_principles": [
       "Recognize that heavy head-forward pressure from side control is exactly what feeds the buggy choke",

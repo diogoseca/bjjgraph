@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Armbar from Side Control in BJJ. Complete guide covering setup from top position, finishing mechanics, and defensive strategies for all levels."
+description: "From Side Control, the Armbar isolates their near arm before you step a leg over the head. Lay the arm across your hips, thumb up, and extend into it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar from Side Control in BJJ. Complete guide coverin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Side Control",
-  "description": "Master the Armbar from Side Control in BJJ. Complete guide covering setup from top position, finishing mechanics, and defensive strategies for all levels.",
+  "description": "From Side Control, the Armbar isolates their near arm before you step a leg over the head. Lay the arm across your hips, thumb up, and extend into it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Armbar from Side Control in BJJ. Complete guide coverin
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Armbar from Side Control", "item": "https://bjjgraph.org/Submissions/Armbar-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Armbar from Side Control", "item": "https://bjjgraph.org/Submissions/Armbar/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Armbar from Side Control in BJJ. Complete guide coverin
   "@type": "DefinedTerm",
   "name": "Armbar from Side Control",
   "description": "The Armbar from Side Control is a top-position joint lock that isolates the opponent's near arm, steps a leg over their head, and hyperextends the elbow across your hips to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -92,7 +92,7 @@ description: "Master the Armbar from Side Control in BJJ. Complete guide coverin
 
 <section id="overview" class="content-section">
 
-As one of the most reliable joint locks available to the top player, this armbar converts the positional dominance and control established in side control directly into a fight-ending attack on the elbow joint. It works by isolating the opponent's arm, typically the near arm, and creating a fulcrum across your hips while extending their elbow beyond its natural range of motion.
+As one of the most reliable joint locks available to the top player, this armbar converts the positional dominance and control established in side control directly into a fight-ending attack on the elbow joint. It works by isolating the opponent's arm, typically the near arm, and creating a fulcrum across your hips while straightening their elbow slowly to the end of its range.
 
 The effectiveness of this armbar lies in the combination of positional control and precise technical execution. Unlike the armbar from mount or guard, the side control variation requires careful attention to maintaining weight distribution and preventing the opponent from turning into you or escaping their hips. The transitional phase—stepping your leg over the opponent's head while maintaining arm isolation—is the most vulnerable moment and demands methodical setup.
 
@@ -226,7 +226,7 @@ The submission can be entered from various side control variations including sta
 
 - Control the attacker's leg crossing your face—if you can prevent the leg from settling, the armbar cannot be finished
 
-- Stack the attacker by driving your weight forward if caught in the finished position, closing the angle needed for hip extension
+- Stack the attacker by driving your weight forward if caught in the finished position with your elbow still bent, closing the angle needed for hip extension
 
 - Never allow both your arm to be isolated and your head to be controlled simultaneously—defend one to prevent the other
 
@@ -252,7 +252,7 @@ The submission can be entered from various side control variations including sta
 
 - Turn into the attacker during the step-over transition to prevent perpendicular positioning and recover to side control bottom or half guard
 
-- Stack forward and drive weight over the attacker to close the extension angle, then extract the arm and recover top position
+- While your elbow is still bent, stack forward and drive weight over the attacker to close the extension angle, then extract the arm and recover top position
 
 - Bridge explosively as the attacker commits to the step-over, using their transitional instability to create a scramble
 

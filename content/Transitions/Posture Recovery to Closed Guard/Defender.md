@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery to Closed Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Posture Recovery to Closed Guard (defender): Establish the first high leg and its hand support before adding the second leg. Reinforce the clinch without forcing the knees beyond a comfortable hip angle."
+description: "With Crackhead Control you resist Posture Recovery to Closed Guard by keeping them bent over. Set one high leg with a hand to support it, then add the second."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Posture Recovery to Closed Guard (defender): Establish the first h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery to Closed Guard Defender",
-  "description": "Posture Recovery to Closed Guard (defender): Establish the first high leg and its hand support before adding the second leg. Reinforce the clinch without forcing the knees beyond a comfortable hip angle.",
+  "description": "With Crackhead Control you resist Posture Recovery to Closed Guard by keeping them bent over. Set one high leg with a hand to support it, then add the second.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Posture Recovery to Closed Guard (defender): Establish the first h
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 
 /** NAMES ON THE MAP NEVER SIT ON EACH OTHER, ARE NEVER CUT BY THE SCREEN, NEVER RUN UNDER A CONTROL (v1.275.0).
  *
@@ -117,10 +117,29 @@ const inkHook = () => {
 }
 
 /** Seat the roll at `title`, side `role`, the way `land()` does (rigged start and draws), and let the camera settle. */
-async function seat(page: Page, title: string, role: "top" | "bottom", initialState?: Record<string, unknown>) {
+/** WHERE THE FRAME DRAWS A DOT (v1.427.0), put on the page as `__at(i)`: `{ x, y, R, hw, held }`, `R` half its bare width, `hw` with
+ *  its rings. A dot linked to the place and out of sight is held on the map's edge (`_pins`, edge-line.src.js): one alone is drawn at
+ *  its mark, at most `m.r0` in radius and with no rings; one of a number is not drawn at all (null). Every other one stands where the
+ *  graph has it, at the frame's own lift. That a mark is inked where `_pins` says is edge-line.spec.ts's claim, read as pixels. */
+const drawnAt = () => {
+  ;(window as W).__at = (i: number) => {
+    const a = (window as W).__neural, n = a.nodes[i], s = a.W / a.cam.vw, m = a._pins && a._pins.get(i)
+    if (m && m.of.length > 1) return null
+    const q = m ? { ...n, r: Math.min(n.r, m.r0) } : n, R = a._nodeHalfW(q, s, a._nodeK, a._lodK, true)
+    return { x: m ? m.x : (n.x - a.cam.cx) * s + a.W / 2, y: m ? m.y : (a._LY(n) - a.cam.cy) * s + a.H / 2, R, hw: m ? R : a._nodeHalfW(n, s, a._nodeK, a._lodK), held: !!m }
+  }
+}
+/** The map without its edge line (as where that file does not come): the dealt orbs lie where they fall, under a card too. What the
+ *  names ask of the controls is told apart there; with the line no dealt orb is ever under a card. Put on after the boot, whose own
+ *  route takes every address first; the file is fetched later, with the first hand. */
+const noEdgeLine = (page: Page) => page.route(/\/edge-line[^/]*\.js/, (r) => r.abort())
+
+async function seat(page: Page, title: string, role: "top" | "bottom", initialState?: Record<string, unknown>, edgeLine = true) {
   const j = journey(page)
   await page.addInitScript(inkHook)
+  await page.addInitScript(drawnAt)
   await j.boot("/", initialState ? { initialState } : {})
+  if (!edgeLine) await noEdgeLine(page)
   await j.rig("ai-skill", [0.5]); await j.rig("role", [role === "bottom" ? 0.9 : 0]); await j.rig("max-moves", [0.5])
   await page.evaluate((t) => { const a = (window as W).__neural; a.rigStart(a.nodes.findIndex((n: W) => n.ty === "positions" && n.t === t)) }, title)
   for (let i = 0; i < 16; i++) {
@@ -205,7 +224,9 @@ const audit = (page: Page) => page.evaluate((NO_GAP) => {
   }
   const walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT)
   for (let node: Node | null = walker.currentNode; node; node = walker.nextNode()) {
-    if (node === cv || node === root || node.contains(cv)) continue
+    // (MAPL1, v1.417.0: the lights' own canvas is glass over the map: it refuses every name's box itself, which map-lights.spec.ts
+    // reads off its pixels and tests/map_lights.test.mjs off its shapes)
+    if (node === cv || node === a._wayG?.canvas || node === root || node.contains(cv)) continue
     const el = (node.nodeType === 3 ? node.parentElement : node) as Element
     if (!el || el.compareDocumentPosition(cv) & Node.DOCUMENT_POSITION_FOLLOWING) continue   // before the canvas: under it
     if (node.nodeType === 3) {
@@ -247,12 +268,14 @@ const audit = (page: Page) => page.evaluate((NO_GAP) => {
   // `_nodeHalfW` (bare) with the frame's published `_nodeK` / `_lodK`, at `_LY`; a pair's twin counts once split (`_lodK` 0.5)
   const s = W_ / a.cam.vw, f = a.focusIdx, hand = new Set((a.optionIdxs || []).concat(f >= 0 ? [f, a.nodes[f].pi] : []))
   const orbs = [...hand].map((i: number) => a.nodes[i]).filter((n: W) => n && !(n.z && !n.rep && a._lodK < 0.5))
-    .map((n: W) => ({ i: n.idx, x: (n.x - a.cam.cx) * s + W_ / 2, y: (a._LY(n) - a.cam.cy) * s + H_ / 2, R: a._nodeHalfW(n, s, a._nodeK, a._lodK, true) }))
+    .map((n: W) => ({ i: n.idx, ...(window as W).__at(n.idx) })).filter((o: W) => o.R > 0)   // (a dot of a number is not drawn)
   const crossing: string[] = [], offOrb: string[] = [], hidOrb: string[] = [], inkOff: string[] = [], crowded: string[] = [], gaps: number[] = []
   let nameGap = 1e9   // v1.280.0: the closest any move's NAME comes to another dealt orb's silhouette (the keep-clear's room)
   const ink = (window as W).__mnInk || []
   for (const b of labels.filter((b: W) => b.w === "move" || b.w === "lit" || b.w === "point")) {
-    const node = a.nodes[b.i], x = (node.x - a.cam.cx) * s + W_ / 2, y = (a._LY(node) - a.cam.cy) * s + H_ / 2, R = a._nodeHalfW(node, s, a._nodeK, a._lodK, true)
+    const node = a.nodes[b.i], o0 = (window as W).__at(b.i)
+    if (!o0) { offOrb.push(name(b) + " (a dot of a number)"); continue }
+    const { x, y, R } = o0
     // R1 finding 5: a name only for an orb whose own silhouette is on the canvas
     if (x + R < 0 || x - R > W_ || y + R < 0 || y - R > H_) offOrb.push(name(b) + ` (orb at ${x.toFixed(0)}, ${y.toFixed(0)})`)
     // R2 D4: ...nor for an orb whose silhouette lies wholly under paint that hides it (an open drawer, a card; v1.278.1: a
@@ -293,6 +316,7 @@ const audit = (page: Page) => page.evaluate((NO_GAP) => {
       const shown = o.x + o.R > 0 && o.x - o.R < W_ && o.y + o.R > 0 && o.y - o.R < H_ && !hid(o)
       if (shown !== cands.includes(o.i)) seen.push(`${a.graphName(a.nodes[o.i])} (${o.x.toFixed(0)}, ${o.y.toFixed(0)}): ${shown ? "shown, not offered" : "hidden, offered"}`)
     }
+    for (const i of cands) if (!(window as W).__at(i)) seen.push(`${a.graphName(a.nodes[i])}: a dot of a number, offered`)
   }
   return { close, outside, under, crossing, offOrb, hidOrb, hidden, hiddenIdx, seen, thru, inkOff, crowded, gaps, nameGap, inked: ink.length, moves: labels.filter((b: W) => b.w === "move").length, position: labels.filter((b: W) => b.w === "position").length, W: W_, H: H_ }
 }, NO_GAP)
@@ -413,11 +437,12 @@ for (const vp of VPS) {
       for (const f of [1, 4]) {
         await pullBack(page, f, cam0)
         const bad = await page.evaluate(() => {
-          const a = (window as W).__neural, s = a.W / a.cam.vw, out: string[] = []
+          const a = (window as W).__neural, out: string[] = []
           let n = 0
           for (const b of (a._lastNameBoxes || []).filter((b: W) => b.w === "move")) {
-            const node = a.nodes[b.i], x = (node.x - a.cam.cx) * s + a.W / 2, y = (a._LY(node) - a.cam.cy) * s + a.H / 2
-            const hw = a._nodeHalfW(node, s, a._nodeK, a._lodK)   // the drawn width, rings included: what the name starts beyond
+            const node = a.nodes[b.i], o = (window as W).__at(b.i)   // `hw`, the drawn width, rings included: what the name starts beyond
+            if (!o) { out.push(`${a.graphName(node)}: a dot of a number`); continue }
+            const { x, y, hw } = o
             const d = Math.max(Math.max(b.l - x, 0, x - b.r), Math.max(b.t - y, 0, y - b.b))
             n++
             if (d < hw + 3 || d > hw + 10) out.push(`${a.graphName(node)}: ${d.toFixed(1)} px from its orb's centre, drawn ${hw.toFixed(1)} wide`)
@@ -484,8 +509,10 @@ for (const vp of VPS) {
       holdCheck(rec, `ease at ${Math.round(1000 / step)} Hz`)
       expect(rec[rec.length - 1].on.length, "names are dealt again once the camera rests").toBeGreaterThan(2)
       if (step === 1000 / 60) {
-        // held: the same camera, frame after frame, reuses the last plan (the same object)
-        const held = await page.evaluate(() => { const a = (window as W).__neural; a.advance(17); const p = a._nm && a._nm.move && a._nm.move.plan; let same = 0; for (let k = 0; k < 60; k++) { a.advance(17); if (a._nm.move.plan === p) same++ } return { same, cam: a.cam.vw } })
+        // held: the same camera, frame after frame, reuses the last plan (the same object). Put at the end of its ease first: the last
+        // tenths of a percent still carry a mark on the map's edge over a pixel now and then (v1.427.0), and a plan answers to every box
+        const held = await page.evaluate(() => { const a = (window as W).__neural, at = () => [a.cam.cx, a.cam.cy, a.cam.vw].join(), t = a.camTarget; Object.assign(a.cam, { cx: t.cx, cy: t.cy, vw: t.vw, lvw: Math.log(t.vw) }); for (let k = 0; k < 40; k++) a.advance(17); const c = at(), p = a._nm && a._nm.move && a._nm.move.plan; let same = 0; for (let k = 0; k < 60; k++) { a.advance(17); if (a._nm.move.plan === p) same++ } return { same, moved: c !== at() } })
+        expect(held.moved, "premise: the camera is held").toBe(false)
         expect(held.same, "60 held frames reuse one plan").toBe(60)
       }
     })
@@ -502,11 +529,11 @@ test.describe("what the pointer is on is named (1440x900)", () => {
     await pullBack(page, 4, cam0)
     // dealt moves whose orb is in the free map (above the row, inside the canvas) and whose name the full map refused
     const pick = (needCard: boolean) => page.evaluate((needCard) => {
-      const a = (window as W).__neural, s = a.W / a.cam.vw, written = new Set(a._lastOptLabels || []), out: W[] = []
+      const a = (window as W).__neural, written = new Set(a._lastOptLabels || []), out: W[] = []
       const rowTop = a.optionsRef.current.getBoundingClientRect().top
       for (const c of (a._optionCards || []).filter((c: W) => !c.opt.threat)) {
-        const n = a.nodes[c.opt.idx], x = (n.x - a.cam.cx) * s + a.W / 2, y = (a._LY(n) - a.cam.cy) * s + a.H / 2
-        const cr = c.card.getBoundingClientRect()
+        const n = a.nodes[c.opt.idx], o = (window as W).__at(n.idx); if (!o) continue
+        const { x, y } = o, cr = c.card.getBoundingClientRect()
         if (written.has(n.idx) || x < 40 || x > a.W - 40 || y < 80 || y > rowTop - 20) continue
         if (needCard && (cr.left < 0 || cr.right > a.W)) continue
         out.push({ idx: n.idx, x, y, card: { x: cr.left + cr.width / 2, y: cr.top + cr.height / 2 } })
@@ -605,9 +632,10 @@ test.describe("a card turned up by touch names its orb (390x631)", () => {
     expect((await page.evaluate(() => (window as W).__neural._lastOptLabels || [])).length, "face down: no move is named").toBe(0)
     // a face-down card whose orb is in the free map, the row swiped to it as a thumb would (the row scrolls sideways)
     const t = await page.evaluate(() => {
-      const a = (window as W).__neural, s = a.W / a.cam.vw, rowTop = a.optionsRef.current.getBoundingClientRect().top
+      const a = (window as W).__neural, rowTop = a.optionsRef.current.getBoundingClientRect().top
       for (const c of (a._optionCards || []).filter((c: W) => !c.opt.threat)) {
-        const n = a.nodes[c.opt.idx], x = (n.x - a.cam.cx) * s + a.W / 2, y = (a._LY(n) - a.cam.cy) * s + a.H / 2
+        const n = a.nodes[c.opt.idx], o = (window as W).__at(n.idx); if (!o) continue
+        const { x, y } = o
         if (!(x > 30 && x < a.W - 30 && y > 80 && y < rowTop - 20)) continue
         c.card.setAttribute("data-mn", "1"); c.card.scrollIntoView({ inline: "center", block: "nearest" })
         return { idx: n.idx }
@@ -615,7 +643,7 @@ test.describe("a card turned up by touch names its orb (390x631)", () => {
       return null
     })
     expect(t, "a face-down card whose orb is in the free map").not.toBeNull()
-    await journey(page).advance(300)
+    await journey(page).advance(300); await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
     const at = await page.evaluate(() => { const r = document.querySelector('[data-mn="1"]')!.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + 40, inView: r.left >= 0 && r.right <= innerWidth } })
     expect(at.inView, "the card is on screen").toBe(true)
     await page.touchscreen.tap(at.x, at.y)
@@ -686,7 +714,8 @@ test.describe("the cache of what hides an orb (CACHE414, 1440x900)", () => {
 
   test("a held camera reads no box and no style in _hides after its first frame; an answer older than half a second is asked again", async ({ page }) => {
     test.setTimeout(240_000)
-    await seat(page, "Standing Position Top", "top")
+    await seat(page, "Standing Position Top", "top", undefined, false)
+    expect(await page.evaluate(() => !!(window as W).__neural._edge), "premise: the map without its edge line").toBe(false)
     const r = await page.evaluate(() => {
       const a = (window as W).__neural, proto = Object.getPrototypeOf(a)
       let inH = false, n = 0, calls = 0
@@ -717,9 +746,10 @@ test.describe("the cache of what hides an orb (CACHE414, 1440x900)", () => {
     await journey(page).advance(34)
     // a dealt orb in the free map, offered, inside no control's box
     const o = await page.evaluate(() => {
-      const a = (window as W).__neural, s = a.W / a.cam.vw, B = a._nameBlocks().blocks, rowTop = a.optionsRef.current.getBoundingClientRect().top
+      const a = (window as W).__neural, B = a._nameBlocks().blocks, rowTop = a.optionsRef.current.getBoundingClientRect().top
       for (const i of a.__mnCands as number[]) {
-        const n = a.nodes[i], x = (n.x - a.cam.cx) * s + a.W / 2, y = (a._LY(n) - a.cam.cy) * s + a.H / 2, R = a._nodeHalfW(n, s, a._nodeK, a._lodK, true)
+        const n = a.nodes[i], at = (window as W).__at(i); if (!at || at.held) continue
+        const { x, y, R } = at
         if (x < 300 || x > a.W - 120 || y < 100 || y > rowTop - 80) continue
         if (B.some((q: W) => q.r > x - R - 8 && q.l < x + R + 8 && q.b > y - R - 8 && q.t < y + R + 8)) continue
         return { idx: i, x, y, R, name: a.graphName(n) }
@@ -752,7 +782,8 @@ test.describe("the cache follows the row's scroll (CACHE414, 390x631)", () => {
 
   test("scrolling the row: within two frames the planner is offered exactly the dealt orbs the browser shows", async ({ page }) => {
     test.setTimeout(240_000)
-    await seat(page, "Standing Position Top", "top")
+    await seat(page, "Standing Position Top", "top", undefined, false)
+    expect(await page.evaluate(() => !!(window as W).__neural._edge), "premise: the map without its edge line").toBe(false)
     await watchCands(page)
     await journey(page).advance(34)
     // THE CASE, PUT IN PLACE: a dealt orb under the middle of a card of the row (the camera held there), then the row

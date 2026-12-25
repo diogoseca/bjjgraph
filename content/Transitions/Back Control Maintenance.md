@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control Maintenance | BJJ Technique | BJJ Graph"
-description: "Master Back Control Maintenance in BJJ. Systematic approach to preserving dominant back position through hook control, grip adjustments, and threat cycling."
+description: "Back Control Maintenance is the work of staying on their back. Keep your hooks and chest close, switch grips and keep threatening chokes as they try to leave."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Back Control Maintenance in BJJ. Systematic approach to pre
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control Maintenance",
-  "description": "Master Back Control Maintenance in BJJ. Systematic approach to preserving dominant back position through hook control, grip adjustments, and threat cycling.",
+  "description": "Back Control Maintenance is the work of staying on their back. Keep your hooks and chest close, switch grips and keep threatening chokes as they try to leave.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Back Control Maintenance in BJJ. Systematic approach to pre
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Control Maintenance", "item": "https://bjjgraph.org/Transitions/Back-Control-Maintenance" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Back Control Maintenance in BJJ. Systematic approach to pre
   "@type": "DefinedTerm",
   "name": "Back Control Maintenance",
   "description": "Back Control Maintenance is the systematic preservation of back control achieved through continuous hook adjustments, cycling between seatbelt and collar grips, and constant submission threats that keep the opponent reactive and unable to establish any escape rhythm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -253,7 +253,7 @@ Advanced back control maintenance integrates threat cycling—the continuous rot
 ## Variations
 
 
-**Body Triangle Maintenance**: Transition from double hooks to body triangle by bringing top leg over opponent's hip and locking ankles in figure-four. Provides enhanced lower body control that is extremely difficult to remove while maintaining all upper body attacks. (When to use: When opponent's hook defense is strong or during long positional battles where hook fatigue becomes factor)
+**Body Triangle Maintenance**: Transition from double hooks to body triangle by bringing top leg over opponent's hip and locking its foot behind the other knee in a figure-four. Provides enhanced lower body control that is extremely difficult to remove while maintaining all upper body attacks. (When to use: When opponent's hook defense is strong or during long positional battles where hook fatigue becomes factor)
 
 
 **Gift Wrap Control Maintenance**: Capture opponent's near arm across their own throat and control their wrist behind their head. This eliminates their primary defensive tool while opening additional choking options and armbar setups. (When to use: When opponent successfully defends standard seatbelt attacks through persistent hand fighting)

@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Back Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Armbar from Back in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Armbar from Back grows out of choke defense. Take the arm they grip you with, swing your top leg over their head, pinch your knees and extend your hips."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute Armbar from Back in BJJ. Attacking perspective with
     {
       "@type": "HowToStep",
       "name": "Complete the finish with hip extension",
-      "text": "Pinch your knees together to prevent opponent from pulling their arm out. Keep your feet crossed or ankles locked for maximum control. Lift your hips upward in a controlled manner, creating extension at opponent's elbow joint. The pressure should be perpendicular to their arm, not pulling toward your head. Your lower back should arch upward while keeping the arm pinned to your chest. Apply pressure slowly and progressively until opponent taps.",
+      "text": "Pinch your knees together to prevent opponent from pulling their arm out. Keep your feet crossed or ankles locked for maximum control. Lift your hips upward in a controlled manner, creating extension at opponent's elbow joint. The pressure should be perpendicular to their arm, not pulling toward your head. Your lower back should arch upward while keeping the arm pinned to your chest. Apply pressure slowly; when the arm is straight or gives no more before that, hold there and wait for the tap.",
       "position": 6
     }
   ],
@@ -79,7 +79,7 @@ description: "How to execute Armbar from Back in BJJ. Attacking perspective with
       "name": "What is the minimum time you should take to apply an armbar from back in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should take a minimum of 3-5 seconds to apply the armbar progressively in training. This slow, controlled application allows your training partner sufficient time to recognize the submission, feel the pressure building, and tap safely before injury occurs. Explosive or fast armbars should only be used in competition, never in training, as they dramatically increase injury risk and violate training safety protocols."
+        "text": "You should take a minimum of 3-5 seconds to apply the armbar progressively, in training and in competition. This slow, controlled application allows your training partner sufficient time to recognize the submission, feel the pressure building, and tap safely before injury occurs. Explosive armbars dramatically increase injury risk."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Armbar from Back in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Back Attacker",
-  "description": "How to execute Armbar from Back in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Armbar from Back grows out of choke defense. Take the arm they grip you with, swing your top leg over their head, pinch your knees and extend your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Armbar from Back in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Back",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Back/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Back/Attacker"
     }
   ]
 }
@@ -311,7 +311,7 @@ The Armbar from Back Control represents one of the most devastating finishing se
 3. **Isolate the defending arm**: As opponent grips their hands together or grabs your choking arm, use your non-choking hand to grip their defending wrist. If they're using a grip break defense, wait for the moment when one arm extends slightly. Cup their wrist from underneath with your palm up, thumb on the inside of their wrist. Your choking arm wraps over their shoulder to help control the isolated arm. (Timing: 1-2 seconds to establish wrist control)
 4. **Transition leg position while maintaining back control**: Remove the top hook (the hook on the same side as the arm you're attacking) and swing that leg over opponent's head, placing the shin across their face and upper chest. Keep your bottom hook in and hip glued to opponent's back to prevent them from rolling away. Your body should rotate slightly, but your hips stay heavy on their back. (Timing: 2-3 seconds for smooth leg transition)
 5. **Secure arm position with both hands and proper alignment**: Grip opponent's wrist with both hands in a C-grip configuration (thumbs together, fingers wrapped around their wrist). Pull the arm tight to your chest, ensuring their thumb points upward toward the ceiling. This alignment is critical—if their thumb points down, the elbow won't properly extend. Keep the arm tight across your chest, with their tricep in contact with your sternum. (Timing: 1-2 seconds to establish two-handed wrist control)
-6. **Complete the finish with hip extension**: Pinch your knees together to prevent opponent from pulling their arm out. Keep your feet crossed or ankles locked for maximum control. Lift your hips upward in a controlled manner, creating extension at opponent's elbow joint. The pressure should be perpendicular to their arm, not pulling toward your head. Your lower back should arch upward while keeping the arm pinned to your chest. Apply pressure slowly and progressively until opponent taps. (Timing: 3-5 seconds minimum for safe application)
+6. **Complete the finish with hip extension**: Pinch your knees together to prevent opponent from pulling their arm out. Keep your feet crossed or ankles locked for maximum control. Lift your hips upward in a controlled manner, creating extension at opponent's elbow joint. The pressure should be perpendicular to their arm, not pulling toward your head. Your lower back should arch upward while keeping the arm pinned to your chest. Apply pressure slowly; when the arm is straight or gives no more before that, hold there and wait for the tap. (Timing: 3-5 seconds minimum for safe application)
 
 
 </section>
@@ -339,7 +339,7 @@ The Armbar from Back Control represents one of the most devastating finishing se
 - **Opponent tucks chin and hides both arms defensively** (Effectiveness: Low) - Your Response: Increase back control pressure and threaten bow and arrow choke or collar chokes. As they defend these attacks, their arms will extend, creating armbar opportunities. Be patient and cycle through submission threats. → Leads to [[Positions/Back Control]]
 - **Opponent tries to roll forward to escape as you swing leg over** (Effectiveness: High) - Your Response: Keep your bottom hook in and hip connection tight to opponent's back. Don't commit fully to the armbar until you feel you have complete control. If they start rolling, abandon the armbar and retake the back or transition to mount. → Leads to [[Positions/Closed Guard]]
 - **Opponent bends their arm and tries to pull elbow to chest** (Effectiveness: Medium) - Your Response: Use both hands to control their wrist and prevent elbow flexion. Pinch knees tighter together and ensure proper thumb-up alignment. Adjust angle of your hips to be more perpendicular to their arm, making it mechanically impossible for them to maintain the bend. → Leads to [[Positions/Back Control]]
-- **Opponent grabs their own collar or gi to create a frame** (Effectiveness: Low) - Your Response: This defense actually helps you by keeping their arm extended. Simply control the wrist and proceed with the armbar. Their grip on the collar won't prevent the elbow from hyperextending once you establish proper position. → Leads to [[game-over]]
+- **Opponent grabs their own collar or gi to create a frame** (Effectiveness: Low) - Your Response: This defense often keeps their arm half extended for you. Control the wrist, keep your hips still and peel the grip first: if it breaks under your hips, the arm shoots straight. Then extend slowly, until the arm is straight or gives no more. → Leads to [[game-over]]
 
 
 </section>
@@ -368,7 +368,7 @@ The Armbar from Back Control represents one of the most devastating finishing se
 ### 4. Jerking or spiking the armbar explosively in training
 
 - **Consequence**: CRITICAL INJURY RISK: Can cause immediate elbow dislocation, ligament rupture, or permanent joint damage to training partner
-- **Correction**: ALWAYS apply armbars slowly and progressively in training, taking minimum 3-5 seconds to reach full extension. Save explosive finishes for competition only. Your training partner's safety is paramount.
+- **Correction**: ALWAYS apply armbars slowly and progressively in training, taking minimum 3-5 seconds to reach full extension. In competition too, extend steadily and never with a jerk. Your training partner's safety is paramount.
 
 ### 5. Knees too far apart, allowing opponent to pull arm free
 

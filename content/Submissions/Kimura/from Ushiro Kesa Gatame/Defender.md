@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Kimura from Ushiro Kesa Gatame covering recognition cues, grip defense, and escape techniques."
+description: "Under Ushiro Kesa Gatame, the Kimura goes for your far arm, so keep it bent and close. Strip their wrist grip early, or bridge and hip escape as they switch."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Complete defensive guide against the Kimura from Ushiro Kesa Gatam
       "name": "What is the safest way to tap when caught in this Kimura?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap early and clearly using multiple signals simultaneously. Tap physically with your free hand on the attacker's body, the mat, or your own body using multiple rapid taps. Verbalize 'tap' loudly at the same time. If your free hand is trapped, tap with your feet or verbalize clearly. The shoulder joint can be damaged rapidly once rotation begins past the anatomical limit, so never wait to see if you can escape once significant rotational pressure is applied."
+        "text": "Tap early and clearly using multiple signals simultaneously. Tap physically with your free hand on the attacker's body, the mat, or your own body using multiple rapid taps. Verbalize 'tap' loudly at the same time. If your free hand is trapped, tap with your feet or verbalize clearly. The shoulder joint can be damaged rapidly once rotation begins past the anatomical limit, so never wait to see if you can escape once the arm begins to turn."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Complete defensive guide against the Kimura from Ushiro Kesa Gatam
       "name": "What defensive options exist once the figure-four grip is fully locked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the figure-four is locked, immediately grab your own thigh or shorts to anchor the arm and prevent rotation. Alternatively, attempt to straighten your arm forcefully to break the grip configuration. Your best option is an explosive bridge toward the Kimura side combined with a hip escape to disrupt the attacker's base. If rotation has already begun and you feel significant pressure on your shoulder, tap immediately rather than risking injury."
+        "text": "Once the figure-four is locked, immediately grab your own thigh or shorts to anchor the arm and prevent rotation. Alternatively, before they begin to rotate, straighten your arm steadily to break the grip configuration. Your best option is an explosive bridge toward the Kimura side combined with a hip escape to disrupt the attacker's base. Both only before they begin to rotate: once the arm turns, do not bridge, tap immediately."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the Kimura from Ushiro Kesa Gatam
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Ushiro Kesa Gatame Defender",
-  "description": "Complete defensive guide against the Kimura from Ushiro Kesa Gatame covering recognition cues, grip defense, and escape techniques.",
+  "description": "Under Ushiro Kesa Gatame, the Kimura goes for your far arm, so keep it bent and close. Strip their wrist grip early, or bridge and hip escape as they switch.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Complete defensive guide against the Kimura from Ushiro Kesa Gatam
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Ushiro Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Ushiro-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Ushiro-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Ushiro-Kesa-Gatame/Defender"
     }
   ]
 }
@@ -285,7 +285,7 @@ Defending the Kimura from Ushiro Kesa Gatame requires recognizing the grip trans
 
 - Bridge and hip escape during the attacker's grip transition to recover closed guard or half guard before the figure-four is established
 - Straighten the trapped arm and circle it toward your body to break the figure-four configuration, then immediately frame and shrimp to recover guard
-- Turn into the attacker during an explosive bridge to recover turtle position, then work standard turtle escapes to standing or guard
+- Before the figure-four is locked, turn into the attacker during an explosive bridge to recover turtle position, then work standard turtle escapes to standing or guard
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg Entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Single Leg Entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Single Leg Entry starts with hand fighting or grips. You change levels, step deep, wrap their thigh, press your head in and rise to drive them down."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Single Leg Entry in BJJ. Attacking perspective with
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg Entry Attacker",
-  "description": "How to execute Single Leg Entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Single Leg Entry starts with hand fighting or grips. You change levels, step deep, wrap their thigh, press your head in and rise to drive them down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Single Leg Entry in BJJ. Attacking perspective with
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -307,7 +307,7 @@ From a strategic perspective, the single leg entry represents a crucial bridge b
 <p class="section-subtitle">How might your opponent counter Single Leg Entry?</p>
 
 - **Sprawl defense - opponent drops hips back and spreads legs to prevent penetration and leg capture** (Effectiveness: High) - Your Response: Switch to double leg by bringing back leg forward and capturing both legs, or transition to ankle pick by releasing and attacking the far ankle as they sprawl backward → Leads to [[Positions/Standing Position]]
-- **Whizzer control - opponent secures overhook on your far arm and drives downward pressure to prevent you from standing** (Effectiveness: Medium) - Your Response: Use the whizzer against them by transitioning to outside position, switching to far side trip or dump, or converting to guard pull if standing finish is prevented → Leads to [[Positions/Standing Position]]
+- **Whizzer control - opponent secures overhook on your near arm and drives downward pressure to prevent you from standing** (Effectiveness: Medium) - Your Response: Use the whizzer against them by transitioning to outside position, switching to far side trip or dump, or converting to guard pull if standing finish is prevented → Leads to [[Positions/Standing Position]]
 - **Guillotine attack - opponent wraps your neck as you shoot in, threatening front headlock choke** (Effectiveness: Medium) - Your Response: Keep head position tight to hip rather than centerline, complete takedown despite guillotine grip, or hand fight the choking arm while maintaining leg control and adjusting position → Leads to [[Positions/Front Headlock]]
 - **Hop away - opponent hops backward on standing leg to create distance and prevent finish** (Effectiveness: Low) - Your Response: Follow their movement by continuing to drive forward, elevate captured leg higher to further compromise balance, or switch to inside trip or outside trip on the standing leg → Leads to [[Positions/Standing Position]]
 - **Crossface and underhook - opponent uses upper body frames to control your head and create separation** (Effectiveness: Medium) - Your Response: Circle away from the crossface pressure, maintain tight grip on captured leg, transition to different angle or finish, or accept guard pull to single leg X if takedown becomes too defended → Leads to [[Positions/Front Headlock]]

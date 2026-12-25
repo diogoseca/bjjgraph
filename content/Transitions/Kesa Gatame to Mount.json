@@ -1,6 +1,6 @@
 {
   "name": "Kesa Gatame to Mount",
-  "description": "Master the Kesa Gatame to Mount transition in BJJ. Complete guide covering step-over mechanics, timing windows, and pressure maintenance for kesa gatame advancement.",
+  "description": "From Kesa Gatame to Mount, you pin with hip pressure, take hold of the far hip and swing your far leg over their body while staying hip to hip.",
   "summary": "Kesa Gatame to Mount is a top-position advancement where you step or slide a leg across a supine opponent to move from the perpendicular scarf hold (kesa gatame) directly into full mount, the highest-scoring control in BJJ.",
   "tags": [
     "bjj",
@@ -107,7 +107,7 @@
   ],
   "attacker": {
     "name": "Kesa Gatame to Mount Attacker",
-    "description": "Master the offensive mechanics of transitioning from Kesa Gatame to Mount. Learn step-over timing, hip pressure maintenance, and submission-to-transition chains for converting kesa gatame into full mount control.",
+    "description": "Kesa Gatame to Mount is your step from the scarf hold to sitting on top. Press your hip in, control the far hip before you free the head, then step over.",
     "overview": "Executing the Kesa Gatame to Mount transition requires precise coordination between pressure maintenance, grip management, and leg movement. The attacker must maintain constant hip connection throughout the step-over while managing the momentary vulnerability created by releasing head control. The transition works best as part of a sequential attack system where submission threats from scarf hold force defensive reactions that expose the far hip and create mounting opportunities. Understanding the mechanical requirements of each entry variation—step-over, slide-through, and walk-around—allows the attacker to select the appropriate method based on the defender's positioning, energy level, and defensive focus.",
     "key_principles": [
       "Maintain unbroken hip-to-hip contact throughout the entire transition to eliminate escape space",
@@ -403,7 +403,7 @@
   },
   "defender": {
     "name": "Kesa Gatame to Mount Defender",
-    "description": "Learn to defend and counter the Kesa Gatame to Mount transition in BJJ. Recognition cues, knee insertion timing, bridge counters, and half guard recovery techniques for preventing mount establishment.",
+    "description": "Defending Kesa Gatame to Mount, you watch for their head control letting go. Wedge your far knee in, or bridge toward the stepping side as the leg lifts.",
     "overview": "Defending the Kesa Gatame to Mount transition requires recognition of the specific preparatory movements that signal the mounting attempt, combined with decisive action during the narrow window when the top player is most vulnerable. The defender must balance immediate escape attempts with energy conservation, understanding that the transition moment itself offers the highest-percentage defensive opportunities. Successful defense prioritizes knee insertion to recover half guard over explosive bridge attempts that risk back exposure, and integrates frame-based prevention with tactical counter-timing to disrupt the mounting sequence at its most mechanically weak point. The key defensive insight is that the attacker must sacrifice some control to complete the transition, and this sacrifice is your primary opportunity.",
     "key_principles": [
       "Recognize preparatory grip changes—far hip control and head control release—as the earliest signals of the mount transition",

@@ -4,7 +4,7 @@
 
 ---
 title: "Shrimp Escape | BJJ Technique | BJJ Graph"
-description: "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Control Bottom to Guard Recovery. Success: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Shrimp Escape gets you out from under Side Control. Frame first, bridge a little, turn onto your hip and slide away until a knee fits in."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shrimp Escape",
-  "description": "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Control Bottom to Guard Recovery. Success: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Shrimp Escape gets you out from under Side Control. Frame first, bridge a little, turn onto your hip and slide away until a knee fits in.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Contr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Shrimp Escape", "item": "https://bjjgraph.org/Transitions/Shrimp-Escape" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Shrimp Escape in BJJ. Step-by-step execution from Side Contr
   "@type": "DefinedTerm",
   "name": "Shrimp Escape",
   "description": "The Shrimp Escape is a foundational side control escape where the bottom player establishes frames, bridges to unweight the hips, then drives the hips away at an angle to create space and recover guard from underneath a pinning opponent.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -290,7 +290,7 @@ The Shrimp Escape, also known as the hip escape, is one of the most fundamental 
 
 ## Position Integration
 
-The shrimp escape is the foundational defensive technique that connects multiple positions within the BJJ positional hierarchy. From bottom side control (a highly disadvantageous position worth -3 points in IBJJF competition for the opponent who achieved it), the shrimp escape allows recovery to guard positions (neutral to slightly advantageous). This escape is not merely a single technique but represents a fundamental movement principle that appears throughout defensive jiu-jitsu. The hip escape mechanism learned in the shrimp transfers directly to mount escapes (upa escape and elbow escape both incorporate shrimping elements), back escape scenarios (using shrimp motion to clear the bottom hook), and guard retention situations (shrimping to maintain distance and prevent guard passing). Within your defensive hierarchy, the shrimp escape from side control is a primary response that should be attempted before more desperate measures like turtling or giving up back control. The technique also integrates with offensive guard play—the same hip mobility and space creation mechanics used in the shrimp escape translate to guard attacks, sweeps, and submission setups where creating angles and space is essential. Mastery of shrimping fundamentally improves your entire bottom game, making it one of the highest-value techniques to drill regularly throughout your BJJ journey from white belt through black belt.
+The shrimp escape is the foundational defensive technique that connects multiple positions within the BJJ positional hierarchy. From bottom side control (a highly disadvantageous position, worth 3 points in IBJJF competition to an opponent who passed your guard to reach it), the shrimp escape allows recovery to guard positions (neutral to slightly advantageous). This escape is not merely a single technique but represents a fundamental movement principle that appears throughout defensive jiu-jitsu. The hip escape mechanism learned in the shrimp transfers directly to mount escapes (upa escape and elbow escape both incorporate shrimping elements), back escape scenarios (using shrimp motion to clear the bottom hook), and guard retention situations (shrimping to maintain distance and prevent guard passing). Within your defensive hierarchy, the shrimp escape from side control is a primary response that should be attempted before more desperate measures like turtling or giving up back control. The technique also integrates with offensive guard play—the same hip mobility and space creation mechanics used in the shrimp escape translate to guard attacks, sweeps, and submission setups where creating angles and space is essential. Mastery of shrimping fundamentally improves your entire bottom game, making it one of the highest-value techniques to drill regularly throughout your BJJ journey from white belt through black belt.
 
 </section>
 

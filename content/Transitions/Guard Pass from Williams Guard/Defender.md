@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Williams Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against guard passes from Williams Guard bottom position. Learn to recognize extraction attempts, maintain shoulder lock control, and counter with sweeps and submissions."
+description: "Against the Guard Pass from Williams Guard, keep your figure four tight and turn your hips as they circle. If the arm slips out, close your guard at once."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against guard passes from Williams Guard bottom position. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Williams Guard Defender",
-  "description": "Defend against guard passes from Williams Guard bottom position. Learn to recognize extraction attempts, maintain shoulder lock control, and counter with sweeps and submissions.",
+  "description": "Against the Guard Pass from Williams Guard, keep your figure four tight and turn your hips as they circle. If the arm slips out, close your guard at once.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against guard passes from Williams Guard bottom position. L
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

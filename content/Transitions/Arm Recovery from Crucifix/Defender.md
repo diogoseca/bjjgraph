@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Recovery from Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent arm recovery escapes from crucifix in BJJ. Maintain dominant arm-trapping control, counter extraction attempts, and capitalize on escape movements to advance position or finish submissions."
+description: "As the top player, you meet the Arm Recovery from Crucifix with a steady leg squeeze. Follow their hips, and choke when the free arm leaves the neck."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Prevent arm recovery escapes from crucifix in BJJ. Maintain domina
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Recovery from Crucifix Defender",
-  "description": "Prevent arm recovery escapes from crucifix in BJJ. Maintain dominant arm-trapping control, counter extraction attempts, and capitalize on escape movements to advance position or finish submissions.",
+  "description": "As the top player, you meet the Arm Recovery from Crucifix with a steady leg squeeze. Follow their hips, and choke when the free arm leaves the neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Prevent arm recovery escapes from crucifix in BJJ. Maintain domina
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

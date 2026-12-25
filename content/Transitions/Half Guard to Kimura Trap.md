@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Kimura Trap | BJJ Technique | BJJ Graph"
-description: "Learn Half Guard to Kimura Trap in BJJ. Thread the inside arm, lock the figure-four grip, and enter the Kimura Trap control system from half guard bottom."
+description: "Half Guard to Kimura Trap waits for their arm to commit. Stay on your side, thread your inside arm under their tricep and grip your own wrist to trap it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Half Guard to Kimura Trap in BJJ. Thread the inside arm, loc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Kimura Trap",
-  "description": "Learn Half Guard to Kimura Trap in BJJ. Thread the inside arm, lock the figure-four grip, and enter the Kimura Trap control system from half guard bottom.",
+  "description": "Half Guard to Kimura Trap waits for their arm to commit. Stay on your side, thread your inside arm under their tricep and grip your own wrist to trap it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Half Guard to Kimura Trap in BJJ. Thread the inside arm, loc
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Kimura Trap", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Kimura-Trap" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Half Guard to Kimura Trap in BJJ. Thread the inside arm, loc
   "@type": "DefinedTerm",
   "name": "Half Guard to Kimura Trap",
   "description": "Half Guard to Kimura Trap is a bottom-side control entry that threads the inside arm under the opponent's exposed tricep to lock a figure-four grip, converting half guard retention into the Kimura Trap control system.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

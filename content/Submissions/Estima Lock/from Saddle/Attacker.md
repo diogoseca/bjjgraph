@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock from Saddle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Master the Estima Lock attack from Saddle with step-by-step execution, grip mechanics, common counters, and progressive training drills for competition."
+description: "A Saddle Estima Lock begins with a real heel hook threat. When they turn the knee in and flex the ankle, reach over the foot and trap it under your arm."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Master the Estima Lock attack from Saddle with step-by-step execut
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "With the foot sealed in the armpit and your legs maintaining Saddle entanglement, extend your back slowly and deliberately to force dorsiflexion of the opponent's foot. The pressure drives the top of the foot toward the shin, attacking the tarsometatarsal joint and ankle ligaments. Apply pressure over a minimum of five seconds, increasing gradually. Use your free hand to control the toes for additional leverage if needed.",
+      "text": "With the foot sealed in the armpit and your legs maintaining Saddle entanglement, extend your back slowly and deliberately to force dorsiflexion of the opponent's foot. The pressure drives the top of the foot toward the shin, attacking the tarsometatarsal joint and ankle ligaments. Apply pressure over a minimum of five seconds, and at firm resistance hold there and wait for the tap. Use your free hand to control the toes, not to add force.",
       "position": 6
     },
     {
@@ -85,7 +85,7 @@ description: "Master the Estima Lock attack from Saddle with step-by-step execut
       "name": "Their foot resistance drops in your Estima Lock with no tap — what signs mean a break is near?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Decreasing resistance often indicates ligament fatigue or the beginning of partial tearing rather than voluntary relaxation. Key indicators include the foot becoming progressively more compliant to dorsiflexion pressure, subtle popping or crepitus sensations transmitted through your grip, and the opponent's body language shifting from active technical defense to distress signals. At this point, slow application speed dramatically and verbally check with your training partner. In competition, maintain controlled pressure without jerking to allow adequate tap opportunity."
+        "text": "Decreasing resistance often indicates ligament fatigue or the beginning of partial tearing rather than voluntary relaxation. Key indicators include the foot becoming progressively more compliant to dorsiflexion pressure, subtle popping or crepitus sensations transmitted through your grip, and the opponent's body language shifting from active technical defense to distress signals. At this point, take the pressure off and check with your training partner. In competition too, never add pressure once the resistance drops."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Master the Estima Lock attack from Saddle with step-by-step execut
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock from Saddle Attacker",
-  "description": "Master the Estima Lock attack from Saddle with step-by-step execution, grip mechanics, common counters, and progressive training drills for competition.",
+  "description": "A Saddle Estima Lock begins with a real heel hook threat. When they turn the knee in and flex the ankle, reach over the foot and trap it under your arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Master the Estima Lock attack from Saddle with step-by-step execut
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Estima Lock from Saddle",
-      "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Saddle"
+      "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Saddle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Saddle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Saddle/Attacker"
     }
   ]
 }
@@ -297,7 +297,7 @@ Attacking with the Estima Lock from Saddle requires precise transition from heel
 3. **Recognize foot exposure**: As the opponent rotates their knee inward and flexes their ankle to hide the heel, the dorsal surface of the foot rotates upward and toward your body. This is your trigger—the top of the foot and toes are now accessible while the heel is protected. Do not hesitate at this recognition point; the window is time-sensitive. (Timing: Immediate recognition—less than 1 second decision)
 4. **Capture the foot**: Release the heel hook grip and reach over the top of the opponent's foot with your near-side arm. Thread your arm over the dorsal foot surface so the foot seats into the crook of your elbow and armpit. Your other hand maintains ankle control throughout this transition to prevent the opponent from retracting the foot during the grip change. (Timing: 1-2 seconds—smooth continuous motion, not a grab)
 5. **Seal the armpit trap**: Close your elbow tight against your ribs to eliminate all space between your arm and body, locking the foot in the armpit. The foot should be completely immobilized with the toes pointing toward your chest and the sole of the foot facing upward. Squeeze your lat and pectoral muscles to create a structural clamp rather than relying on grip strength alone. (Timing: 1 second to close and verify the seal)
-6. **Apply finishing pressure**: With the foot sealed in the armpit and your legs maintaining Saddle entanglement, extend your back slowly and deliberately to force dorsiflexion of the opponent's foot. The pressure drives the top of the foot toward the shin, attacking the tarsometatarsal joint and ankle ligaments. Apply pressure over a minimum of five seconds, increasing gradually. Use your free hand to control the toes for additional leverage if needed. (Timing: 5-7 seconds minimum—NEVER rush the finish)
+6. **Apply finishing pressure**: With the foot sealed in the armpit and your legs maintaining Saddle entanglement, extend your back slowly and deliberately to force dorsiflexion of the opponent's foot. The pressure drives the top of the foot toward the shin, attacking the tarsometatarsal joint and ankle ligaments. Apply pressure over a minimum of five seconds, and at firm resistance hold there and wait for the tap. Use your free hand to control the toes, not to add force. (Timing: 5-7 seconds minimum—NEVER rush the finish)
 7. **Monitor and adjust**: Throughout the finishing sequence, maintain awareness of your opponent's tap signals and defensive reactions. If the opponent begins rotating the foot within the trap, tighten the armpit seal and adjust your body angle to realign pressure. If they attempt to straighten their leg, use your Saddle entanglement to maintain the bend. Release immediately upon any tap signal. (Timing: Continuous monitoring until tap or release)
 
 

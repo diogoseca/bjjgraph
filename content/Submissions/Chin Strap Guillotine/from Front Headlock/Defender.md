@@ -4,7 +4,7 @@
 
 ---
 title: "Chin Strap Guillotine from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Chin Strap Guillotine in BJJ. Recognition, escape paths, and defensive strategies from front headlock bottom position."
+description: "Stop the Chin Strap Guillotine by tucking your chin and fighting the wrist before the figure four locks. Frame on hip or shoulder to make room at your neck."
 ---
 
 
@@ -39,7 +39,7 @@ description: "How to defend against Chin Strap Guillotine in BJJ. Recognition, e
     {
       "@type": "HowToStep",
       "name": "Roll through toward the choking arm side to invert the position and relieve choking pressure",
-      "text": "As a last resort when the chin strap is fully locked and other defenses have failed - the roll changes the angle and can create momentary space to extract If successful: You end up in a scramble or guard position where the chin strap angle is disrupted and the attacker must re-establish control",
+      "text": "As a last resort while the chin strap is closing and other defenses have failed - the roll changes the angle and can create momentary space to extract; once the choke is sealed, tap If successful: You end up in a scramble or guard position where the chin strap angle is disrupted and the attacker must re-establish control",
       "position": 4
     }
   ],
@@ -91,7 +91,7 @@ description: "How to defend against Chin Strap Guillotine in BJJ. Recognition, e
       "name": "With the chin strap fully locked including leg control, what is your last-resort escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the chin strap is fully locked with figure-four grip and leg control established, your last-resort option is to roll through toward the choking arm side. This roll disrupts the choking angle by inverting the spatial relationship between your neck and the attacker's arms. As you roll, the shoulder drive loses its compression angle, creating a brief window where the choke loosens. Use this moment to fight the grip with both hands and extract your chin. This is high-risk because the attacker may follow the roll and finish from mount, but it is preferable to remaining in a fully locked choke where the finish is inevitable. You must also tap immediately if the choke tightens during the roll attempt rather than continuing to fight a lost position."
+        "text": "When the chin strap is fully locked with figure-four grip and leg control established, your last-resort option is to roll through toward the choking arm side. This roll disrupts the choking angle by inverting the spatial relationship between your neck and the attacker's arms. As you roll, the shoulder drive loses its compression angle, creating a brief window where the choke loosens. Use this moment to fight the grip with both hands and extract your chin. This is high-risk: the attacker may follow the roll and finish from mount. Try it only while the grip still gives; if the choke is sealed, or does not loosen at once as you roll, tap immediately."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "How to defend against Chin Strap Guillotine in BJJ. Recognition, e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chin Strap Guillotine from Front Headlock Defender",
-  "description": "How to defend against Chin Strap Guillotine in BJJ. Recognition, escape paths, and defensive strategies from front headlock bottom position.",
+  "description": "Stop the Chin Strap Guillotine by tucking your chin and fighting the wrist before the figure four locks. Frame on hip or shoulder to make room at your neck.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "How to defend against Chin Strap Guillotine in BJJ. Recognition, e
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Chin Strap Guillotine from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Chin-Strap-Guillotine-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Chin-Strap-Guillotine/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Chin-Strap-Guillotine-from-Front-Headlock/Defender"
+      "item": "https://bjjgraph.org/Submissions/Chin-Strap-Guillotine/from-Front-Headlock/Defender"
     }
   ]
 }
@@ -203,7 +203,7 @@ The defensive hierarchy follows three priorities: first, protect the neck by tuc
 - Create space between your neck and the attacker's shoulder by framing against their hip or chest to neutralize the shoulder drive component of the compression
 - Address hip control by fighting to free your legs or turning your body to create angles that reduce the attacker's ability to maintain both choke and positional control
 - Never pull straight back against the choking arm as this tightens the choke - instead move perpendicular to the force by circling, turning, or rolling
-- Recognize the difference between early-stage defense (preventing the grip) and late-stage defense (surviving the locked choke) and adjust your response accordingly
+- Recognize the difference between early-stage defense (preventing the grip) and late-stage defense (loosening a grip that is closing) and adjust your response accordingly; once the choke is sealed, tap
 - Stay calm under pressure and work systematically rather than panicking, as explosive uncontrolled movements often accelerate the choke and waste energy
 
 
@@ -236,11 +236,11 @@ The defensive hierarchy follows three priorities: first, protect the neck by tuc
 - **When to use**: When you still have base and the attacker's leg control is not fully established - requires timing the posture attempt before they lock their legs around your hips
 - **Targets**: [[Positions/Front Headlock]]
 - **If successful**: You create enough space to extract your head from the chin strap configuration and recover to a standing or neutral position
-- **Risk**: If their grip is deep, posturing can actually tighten the choke temporarily before you clear it, and you may lose balance if they have leg control
+- **Risk**: If their grip is deep, posturing can actually tighten the choke temporarily before you clear it, and you may lose balance if they have leg control; if both sides of your neck are pressed, tap
 
 ### 4. Roll through toward the choking arm side to invert the position and relieve choking pressure
 
-- **When to use**: As a last resort when the chin strap is fully locked and other defenses have failed - the roll changes the angle and can create momentary space to extract
+- **When to use**: As a last resort while the chin strap is closing and other defenses have failed - the roll changes the angle and can create momentary space to extract; once the choke is sealed, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You end up in a scramble or guard position where the chin strap angle is disrupted and the attacker must re-establish control
 - **Risk**: The attacker may follow the roll and maintain the grip, finishing from a mounted or side position - this is a desperation defense
@@ -258,7 +258,7 @@ The defensive hierarchy follows three priorities: first, protect the neck by tuc
 - Strip the choking arm grip at the wrist before the figure-four is secured, then tuck chin and work standard front headlock escapes including circling away, standing up, or shooting for a single leg
 - Turn into the attacker while framing on their hip to close the shoulder drive angle, then drive forward to scramble and recover closed guard or half guard
 - Posture up with explosive hip extension while using both hands to peel the choking arm off your chin, then immediately create distance and recover standing position
-- Roll through toward the choking arm side to disrupt the choking angle, then use the momentum to recover guard or create a scramble
+- Before the choke is sealed, roll through toward the choking arm side to disrupt the choking angle, then use the momentum to recover guard or create a scramble
 
 
 </section>
@@ -305,12 +305,12 @@ Turn into the attacker and drive forward to neutralize the shoulder drive angle,
 ### 4. Panicking and making explosive random movements when the choke begins to tighten
 
 - **Consequence**: Explosive uncontrolled movements burn energy rapidly and often tighten the choke rather than loosening it. Panic responses typically open space in the wrong direction, helping the attacker finish.
-- **Correction**: Stay calm and work systematically through your defensive options. Controlled movements with specific tactical goals are far more effective than explosive struggling. If the choke is tightening, focus on the specific defensive action most likely to succeed rather than moving in all directions.
+- **Correction**: Stay calm and work systematically through your defensive options. Controlled movements with specific tactical goals are far more effective than explosive struggling. If the choke is tightening, make one try with the action most likely to succeed. If both sides of your neck are pressed, tap.
 
 ### 5. Extending the neck and lifting the chin to try to breathe during the choke
 
 - **Consequence**: Lifting the chin opens more space for the attacker's forearm to sink deeper under the jaw, dramatically increasing choking pressure on both carotid arteries and accelerating unconsciousness.
-- **Correction**: Keep the chin tucked to your chest at all times regardless of how uncomfortable the position becomes. Breathing will be restricted but the choke will not finish as quickly with the chin tucked. The chin tuck buys you time to work your escape.
+- **Correction**: Keep the chin tucked to your chest from the start; it gives you the time for one try. If breathing becomes hard, something presses on your windpipe: tap, do not hold out.
 
 
 
@@ -329,10 +329,10 @@ Partner establishes front headlock and slowly begins threading the choking arm u
 Partner attempts to establish the full chin strap grip at moderate speed. Practice using both hands to fight the choking arm at the wrist while maintaining the chin tuck. Work on the timing window between threading and locking. Partner increases speed progressively across rounds. Include scenarios from standing, turtle, and guard positions.
 
 **Phase 3: Positional Escapes** - Executing full escape sequences after disrupting the choke
-Partner establishes partial chin strap control and you work complete escape sequences - turning in to closed guard, posturing up and extracting, or rolling through. Partner provides progressive resistance. Focus on the transition from grip fighting to positional escape without creating gaps where the choke retightens. Practice chaining defensive options when the first escape attempt fails.
+Partner establishes partial chin strap control and you work complete escape sequences - turning in to closed guard, posturing up and extracting, or rolling through. Partner provides progressive resistance, but does not squeeze while you move. Focus on the transition from grip fighting to positional escape without creating gaps where the choke retightens. Practice chaining defensive options when the first escape attempt fails.
 
 **Phase 4: Live Defense and Tapping Discipline** - Defending against chin strap attempts in live rolling with appropriate safety awareness
-Positional sparring starting from front headlock with partner attacking the chin strap at full speed. Practice implementing the full defensive hierarchy under realistic conditions. Emphasize tapping early and often when the choke is locked rather than fighting lost positions. Develop judgment for when to defend versus when to tap, prioritizing safety over ego in training.
+Positional sparring starting from front headlock with partner attacking the chin strap at full speed up to the grip and closing the choke slowly. Practice implementing the full defensive hierarchy under realistic conditions. Emphasize tapping early and often when the choke is locked rather than fighting lost positions. Develop judgment for when to defend versus when to tap, prioritizing safety over ego.
 
 
 

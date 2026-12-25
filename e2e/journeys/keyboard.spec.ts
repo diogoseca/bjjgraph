@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { barTakes, journey } from "../dsl"
 
 /**
  * THE KEYBOARD, AS A PRODUCT SURFACE.
@@ -247,9 +247,11 @@ test("keys never reach a deck on the tab you left", async ({ page }) => {
   await page.mouse.click(spot!.x, spot!.y)
   expect(await page.evaluate(() => document.activeElement === document.body), "premise: the focus is on no control").toBe(true)
   await expect(page.locator("[data-drawer-explore]"), "premise: the drawer still shows its list").toBeVisible()
-  await page.keyboard.press("ArrowRight")
-  await page.keyboard.press("Space")
-  await page.keyboard.press("Enter")
+  // (each key once the hidden card's bar would take one: back to back, a fault that let the first act would have the next two dropped
+  // by the bar's 400 ms hold, v1.416.2, and pass unseen)
+  await barTakes(page); await page.keyboard.press("ArrowRight")
+  await barTakes(page); await page.keyboard.press("Space")
+  await barTakes(page); await page.keyboard.press("Enter")
 
   const after = await page.evaluate((key: string) => {
     const app = (window as any).__neural

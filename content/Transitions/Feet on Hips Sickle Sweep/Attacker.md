@@ -4,7 +4,7 @@
 
 ---
 title: "Feet on Hips Sickle Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Feet on Hips Sickle Sweep with precision. Step-by-step guide covering grip setup, hip mechanics, timing windows, and combination chains for this essential open guard sweep."
+description: "For the Feet on Hips Sickle Sweep, take a collar grip and keep a foot on the hip bone. Hook behind the far ankle at calf level, push and reap, then crossface."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Execute the Feet on Hips Sickle Sweep with precision. Step-by-step
     {
       "@type": "HowToStep",
       "name": "Consolidate Side Control",
-      "text": "Immediately establish crossface pressure with your forearm across their neck and drop your hips against their near hip to prevent guard recovery. Transition your grips from the sweep configuration to standard side control control points: crossface on the far side, hip block on the near side. Secure the position before the opponent can insert a knee or re-establish any guard frames.",
+      "text": "Immediately establish crossface pressure with your forearm across their neck and drop your hips against their near hip to prevent guard recovery. Transition your grips from the sweep configuration to standard side control points: crossface on the far side, hip block on the near side. Secure the position before the opponent can insert a knee or re-establish any guard frames.",
       "position": 7
     }
   ],
@@ -130,7 +130,7 @@ description: "Execute the Feet on Hips Sickle Sweep with precision. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Feet on Hips Sickle Sweep Attacker",
-  "description": "Execute the Feet on Hips Sickle Sweep with precision. Step-by-step guide covering grip setup, hip mechanics, timing windows, and combination chains for this essential open guard sweep.",
+  "description": "For the Feet on Hips Sickle Sweep, take a collar grip and keep a foot on the hip bone. Hook behind the far ankle at calf level, push and reap, then crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Feet on Hips Sickle Sweep with precision. Step-by-step
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -294,7 +294,7 @@ The Feet on Hips Sickle Sweep Attacker perspective focuses on executing one of t
 4. **Initiate the Off-Balance**: Begin the sweep by extending your left leg forcefully into the opponent's right hip while simultaneously pulling their upper body toward your right side with the collar grip. This combined push-pull creates a rotational force that shifts their weight over their left foot, loading the side you are about to sweep and compromising their ability to resist.
 5. **Execute the Sickle Motion**: Drive your right hooking leg through in a powerful sickle motion, sweeping the opponent's left foot out from under them in the direction you are pulling with your collar grip. The motion should travel laterally and slightly backward, removing their base on the far side while your pushing foot continues driving their mass over the swept leg to complete the off-balance.
 6. **Follow Through to Top Position**: As the opponent falls, maintain your collar grip and immediately begin coming up to your knees by driving your hips forward. Follow their falling body by transitioning your weight over them as they land. Release the hook once they are falling and use that leg to base as you move into top position with your chest aimed at their torso.
-7. **Consolidate Side Control**: Immediately establish crossface pressure with your forearm across their neck and drop your hips against their near hip to prevent guard recovery. Transition your grips from the sweep configuration to standard side control control points: crossface on the far side, hip block on the near side. Secure the position before the opponent can insert a knee or re-establish any guard frames.
+7. **Consolidate Side Control**: Immediately establish crossface pressure with your forearm across their neck and drop your hips against their near hip to prevent guard recovery. Transition your grips from the sweep configuration to standard side control points: crossface on the far side, hip block on the near side. Secure the position before the opponent can insert a knee or re-establish any guard frames.
 
 
 </section>

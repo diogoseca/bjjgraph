@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Half Butterfly Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Reguard from Half Butterfly as the top player. Recognition cues, prevention strategies, and counter-passing techniques to stop butterfly guard recovery."
+description: "Reguard from Half Butterfly needs a hip angle, so take it away from on top. Put heavy shoulder weight on them as they shrimp and drive your hips forward."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Reguard from Half Butterfly as the top player. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Half Butterfly Defender",
-  "description": "Defend against the Reguard from Half Butterfly as the top player. Recognition cues, prevention strategies, and counter-passing techniques to stop butterfly guard recovery.",
+  "description": "Reguard from Half Butterfly needs a hip angle, so take it away from on top. Put heavy shoulder weight on them as they shrimp and drive your hips forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the Reguard from Half Butterfly as the top player. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -129,19 +129,19 @@ description: "Defend the Inside Heel Hook from Honey Hole in BJJ. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Heel Hook from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Honey-Hole/Defender"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Honey-Hole/Defender"
     }
   ]
 }
@@ -352,7 +352,7 @@ Partner slowly establishes Honey Hole while you practice instant heel hiding upo
 Partner establishes Honey Hole and slowly reaches for heel. Practice systematic grip stripping at the thumb while maintaining heel hiding. Build pattern recognition for when to strip vs. when to accept position and escape. 50% resistance progressing to 75%.
 
 **Phase 3: Escape Timing and Execution** - Identifying and exploiting escape windows during opponent's grip transitions
-Partner establishes Honey Hole and alternates between positional control and reaching for heel. Practice explosive escapes (counter-entangle to 50-50, hip escape, inversion) during the windows created by their transitions. Build timing sense for when escape is possible versus when grip defense is the priority.
+Partner establishes Honey Hole and alternates between positional control and reaching for heel. Practice explosive escapes (counter-entangle to 50-50, hip escape, inversion) during the windows created by their transitions, while no hand holds your heel. Build timing sense for when escape is possible versus when grip defense is the priority.
 
 **Phase 4: Live Defensive Sparring** - Full-speed defense from Honey Hole bottom with progressive resistance
 Positional sparring starting from Honey Hole bottom. Defender works to escape or survive, attacker works to finish. Full resistance with strict safety protocols—tap early when submission is locked. Reset on escape or submission. Build realistic defensive timing, composure under pressure, and appropriate tap recognition.

@@ -83,7 +83,7 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
       "name": "Seat belt back, forearm slips under chin: what do you do first?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately two-on-one the choking wrist and pull it down and across your body toward your far hip with maximum urgency. Simultaneously re-tuck your chin as hard as possible, trying to slip the jawline back over the forearm to re-establish the chin barrier. Turn your head toward the bicep of the choking arm rather than away from it — this closes the remaining space. If these actions do not dislodge the forearm within 2-3 seconds and you feel the attacker establishing the figure-four behind your head, tap immediately. This is not a position where continued resistance is safe."
+        "text": "Immediately two-on-one the choking wrist and pull it down and across your body toward your far hip with maximum urgency. Simultaneously re-tuck your chin as hard as possible, trying to slip the jawline back over the forearm to re-establish the chin barrier. Turn your head toward the bicep of the choking arm rather than away from it — this closes the remaining space. If these actions do not dislodge the forearm and you feel the attacker establishing the figure-four behind your head, tap immediately. This is not a position where continued resistance is safe."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend the Rear Naked Choke from Seat Belt Control Back. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Seat Belt Control Back",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Seat-Belt-Control-Back"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Seat-Belt-Control-Back"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Seat-Belt-Control-Back/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Seat-Belt-Control-Back/Defender"
     }
   ]
 }
@@ -323,14 +323,14 @@ Defending the Rear Naked Choke from Seat Belt Control Back requires immediate re
 - **When to use**: When the attacker's hooks are shallow or one hook is cleared, and you have managed to weaken the seat belt grip through hand fighting. Do not attempt this with both hooks deep.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Converts back control into a guard position where the choke threat is eliminated and you can work to recover a neutral or advantageous position
-- **Risk**: If hooks remain deep, the turn stalls and you expose your neck at a worse angle. The attacker may transition to mount if they release hooks to follow your rotation.
+- **Risk**: If hooks remain deep, the turn stalls and you expose your neck at a worse angle. The attacker may transition to mount if they release hooks to follow your rotation. If the figure-four locks, tap.
 
 ### 4. Strip the bottom hook while maintaining neck defense — use your legs to clear the attacker's lower hook to create hip mobility for escape
 
 - **When to use**: When the attacker is focused on upper body choke mechanics and their bottom hook is relatively shallow. Clearing the bottom hook enables hip escape sequences.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Removes the lower body anchor that prevents hip rotation, enabling you to complete the turn and face the attacker for guard recovery
-- **Risk**: Moving your hands to fight hooks exposes the neck to the choking arm. Only address hooks when neck defense is momentarily secure.
+- **Risk**: Moving your hands to fight hooks exposes the neck to the choking arm. Only address hooks when neck defense is momentarily secure. If the figure-four locks, tap.
 
 
 
@@ -407,13 +407,13 @@ Successfully defend the choke attempt through two-on-one grip fighting and chin 
 Partner telegraphs choke attempts at slow speed from established seat belt position while you practice chin tuck reflex, hand positioning on the collar line, and two-on-one grip on the threatening wrist. Build automatic defensive reactions that require no conscious decision-making. Gradually increase speed of choke attempts as reflexes develop.
 
 **Grips Under Pressure** - Breaking seat belt and choking grips systematically
-Partner applies progressive choke pressure from seat belt while you practice two-on-one wrist peel, seat belt grip breaking with hip movement, and strategic hand positioning. Develop the ability to maintain calm defensive grip work under increasing pressure without panicking or exhausting grip strength.
+Partner brings the choking arm forward step by step from seat belt, without squeezing, while you practice two-on-one wrist peel, seat belt grip breaking with hip movement, and strategic hand positioning. Develop the ability to maintain calm defensive grip work without panicking or exhausting grip strength.
 
 **Complete Escape Sequences** - Full escape from choke threat to guard recovery
 Execute complete defensive sequences from initial choke recognition through grip break to hook clearance and guard recovery against 50-75% resistance. Chain defensive priorities in correct order under realistic pressure. Track escape success rate across rounds and identify the specific stage where most failures occur to target improvement.
 
 **Live Survival Rounds** - Full resistance back defense with tap awareness
-Defend against full-speed back attacks from an experienced training partner. Focus on surviving for defined time periods — start with 30 seconds and build to 2 minutes. Develop awareness of when to continue defending versus when to tap. Build composure under maximum pressure.
+Defend against full-speed back attacks from an experienced training partner. Focus on keeping the forearm out from under your chin. When the figure-four locks, tap at once and start again: a tap costs nothing here. Build composure under maximum pressure.
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Z Guard to Carni Attacker | BJJ Technique Guide | BJJ Graph"
-description: "From bottom Z-Guard, the Carni entry passes through the Jersey shoulder connection, clears the high leg around the head, and establishes the upper-arm clamp before finishing."
+description: "Z Guard to Carni needs a steady knee shield and their shoulder in reach. Frame inside to give your high leg room past their head, then hold the triceps."
 ---
 
 
@@ -124,7 +124,7 @@ description: "From bottom Z-Guard, the Carni entry passes through the Jersey sho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z Guard to Carni Attacker",
-  "description": "From bottom Z-Guard, the Carni entry passes through the Jersey shoulder connection, clears the high leg around the head, and establishes the upper-arm clamp before finishing.",
+  "description": "Z Guard to Carni needs a steady knee shield and their shoulder in reach. Frame inside to give your high leg room past their head, then hold the triceps.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "From bottom Z-Guard, the Carni entry passes through the Jersey sho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

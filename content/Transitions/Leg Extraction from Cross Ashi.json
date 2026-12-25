@@ -1,7 +1,7 @@
 {
   "name": "Leg Extraction from Cross Ashi",
-  "summary": "Leg Extraction from Cross Ashi is a bottom escape that defeats cross ashi-garami by clearing the opponent's outside leg cross to collapse the wedge, stripping the heel grip, then withdrawing the trapped leg to recover open guard.",
-  "description": "Master Leg Extraction from Cross Ashi-Garami in BJJ. Systematic escape clearing crossed hooks, stripping heel grips, and recovering open guard safely.",
+  "summary": "Leg Extraction from Cross Ashi is a bottom escape that defeats cross ashi-garami by stripping the heel grip, clearing the opponent's outside leg cross to collapse the wedge, then withdrawing the trapped leg to recover open guard.",
+  "description": "Leg Extraction from Cross Ashi starts by straightening your trapped leg. Strip the heel grip, push down their crossing leg, clear the hook and pull free.",
   "tags": [
     "bjj",
     "transition",
@@ -116,7 +116,7 @@
   ],
   "attacker": {
     "name": "Leg Extraction from Cross Ashi Attacker",
-    "description": "Master Leg Extraction from Cross Ashi-Garami. Step-by-step guide to clearing the crossed leg structure, stripping heel grips, and recovering open guard safely.",
+    "description": "Leg Extraction from Cross Ashi undoes their crossed legs from outside in. Push the outside leg below your knee, keep it there, shift your hips and kick free.",
     "overview": "As the person executing the Leg Extraction from Cross Ashi, your objective is to systematically dismantle the opponent's crossed leg structure by clearing connection points in a specific sequence, then withdrawing your trapped leg to recover an active open guard. Cross ashi presents a unique extraction challenge because the crossed legs create a wedge effect that prevents simple linear withdrawal. The outside cross must be cleared first to break the geometric advantage, then the inside hook can be addressed. Throughout the escape, heel protection is paramount: cross ashi provides excellent finishing angles for heel hooks, and any extraction motion that bends the knee or exposes the heel creates a more dangerous situation than the original entanglement. Success requires recognizing the brief windows when the opponent adjusts their position or grip, then executing the clearing sequence decisively during that adjustment.",
     "key_principles": [
       "Clear the outside cross first to collapse the wedge geometry before addressing the inside hook or attempting withdrawal",
@@ -394,7 +394,7 @@
   },
   "defender": {
     "name": "Leg Extraction from Cross Ashi Defender",
-    "description": "Defend against Leg Extraction from your Cross Ashi-Garami control. Counter-strategies for maintaining the cross, preventing hook clearing, and advancing position.",
+    "description": "During Leg Extraction from Cross Ashi your crossed outside leg holds it all together. Keep it tight, or step it over their hip to go on to the Saddle.",
     "overview": "As the defender (the person maintaining cross ashi-garami control while the opponent attempts leg extraction), your objective is to preserve the crossed leg structure that gives this position its mechanical advantage. The cross is the keystone of your control: if the opponent clears your outside crossing leg, the entanglement degrades to loose standard ashi with dramatically reduced retention. Your defensive strategy combines maintaining the cross through active re-crossing when cleared, following the opponent's hip movement to prevent gap creation, and opportunistically advancing to saddle during the windows created by their grip-fighting focus. Understanding that the opponent must clear the outside cross before extraction becomes viable tells you exactly what to protect: keep that cross tight and re-establish it immediately whenever partially cleared.",
     "key_principles": [
       "Maintain constant tension on the outside cross by actively pressing your shin against the trapped leg rather than passively resting it",

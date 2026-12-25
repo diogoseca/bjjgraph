@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Side Control | BJJ Technique | BJJ Graph"
-description: "Master the hip escape from consolidated side control. Learn shrimping mechanics, frame timing, and knee insertion to recover half guard under top pressure."
+description: "Hip Escape from Side Control answers a settled pin. Frame with your far forearm, turn to your side, bridge, shrimp your hips out and slide in a knee shield."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the hip escape from consolidated side control. Learn shrimp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Side Control",
-  "description": "Master the hip escape from consolidated side control. Learn shrimping mechanics, frame timing, and knee insertion to recover half guard under top pressure.",
+  "description": "Hip Escape from Side Control answers a settled pin. Frame with your far forearm, turn to your side, bridge, shrimp your hips out and slide in a knee shield.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the hip escape from consolidated side control. Learn shrimp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hip Escape from Side Control", "item": "https://bjjgraph.org/Transitions/Hip-Escape-from-Side-Control" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master the hip escape from consolidated side control. Learn shrimp
   "@type": "DefinedTerm",
   "name": "Hip Escape from Side Control",
   "description": "The hip escape from side control is a bottom escape that frames, bridges, and laterally shrimps to create space under a consolidated pin, then inserts a knee shield to recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

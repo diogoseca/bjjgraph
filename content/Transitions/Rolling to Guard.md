@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling to Guard | BJJ Technique | BJJ Graph"
-description: "Master Rolling to Guard in BJJ. Defensive recovery from turtle using rotational hip mechanics to reestablish guard position against top control."
+description: "Rolling to Guard takes you from bottom Turtle back to facing them. Frame for space, roll diagonally over a shoulder and land with your legs in between."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Rolling to Guard in BJJ. Defensive recovery from turtle usi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling to Guard",
-  "description": "Master Rolling to Guard in BJJ. Defensive recovery from turtle using rotational hip mechanics to reestablish guard position against top control.",
+  "description": "Rolling to Guard takes you from bottom Turtle back to facing them. Frame for space, roll diagonally over a shoulder and land with your legs in between.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Rolling to Guard in BJJ. Defensive recovery from turtle usi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rolling to Guard", "item": "https://bjjgraph.org/Transitions/Rolling-to-Guard" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Rolling to Guard in BJJ. Defensive recovery from turtle usi
   "@type": "DefinedTerm",
   "name": "Rolling to Guard",
   "description": "Rolling to Guard is a turtle-bottom escape where the practitioner frames for space, then rolls diagonally over one shoulder while driving the hips overhead to reorient facing the opponent and reestablish a guard barrier.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

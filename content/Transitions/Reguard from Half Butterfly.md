@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard from Half Butterfly | BJJ Technique | BJJ Graph"
-description: "Master the Reguard from Half Butterfly in BJJ. Learn to recover full butterfly guard through precise hook insertion, hip escape mechanics, and guard retention."
+description: "Reguard from Half Butterfly is for when your single hook has stalled. Frame, lift with that hook, shrimp away and circle your trapped knee out to add a second."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Reguard from Half Butterfly in BJJ. Learn to recover fu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard from Half Butterfly",
-  "description": "Master the Reguard from Half Butterfly in BJJ. Learn to recover full butterfly guard through precise hook insertion, hip escape mechanics, and guard retention.",
+  "description": "Reguard from Half Butterfly is for when your single hook has stalled. Frame, lift with that hook, shrimp away and circle your trapped knee out to add a second.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Reguard from Half Butterfly in BJJ. Learn to recover fu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reguard from Half Butterfly", "item": "https://bjjgraph.org/Transitions/Reguard-from-Half-Butterfly" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Reguard from Half Butterfly in BJJ. Learn to recover fu
   "@type": "DefinedTerm",
   "name": "Reguard from Half Butterfly",
   "description": "Reguard from Half Butterfly is a guard-recovery transition where the bottom player frees the trapped half-guard leg and inserts it as a second butterfly hook, upgrading the asymmetric half butterfly into a fully active butterfly guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

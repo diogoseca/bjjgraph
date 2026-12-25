@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Back Control Entry | BJJ Technique | BJJ Graph"
-description: "Master the Standing Back Control Entry in BJJ. Learn to follow opponents to standing while maintaining hooks, seatbelt grip, and chest-to-back connection."
+description: "Standing Back Control Entry follows their stand-up. You cinch the seatbelt, drive your hooks deeper and rise with them, chest on their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Standing Back Control Entry in BJJ. Learn to follow opp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Back Control Entry",
-  "description": "Master the Standing Back Control Entry in BJJ. Learn to follow opponents to standing while maintaining hooks, seatbelt grip, and chest-to-back connection.",
+  "description": "Standing Back Control Entry follows their stand-up. You cinch the seatbelt, drive your hooks deeper and rise with them, chest on their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Standing Back Control Entry in BJJ. Learn to follow opp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Back Control Entry", "item": "https://bjjgraph.org/Transitions/Standing-Back-Control-Entry" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Standing Back Control Entry in BJJ. Learn to follow opp
   "@type": "DefinedTerm",
   "name": "Standing Back Control Entry",
   "description": "Standing Back Control Entry is the technique of riding an opponent's stand-up escape to transition from grounded back control into standing back control while keeping both hooks, the seatbelt grip, and chest-to-back connection intact through the vertical plane change.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -229,7 +229,7 @@ This transition integrates into the broader back attack system as a critical ret
 
 ## Position Integration
 
-Standing Back Control Entry occupies a crucial role in the back attack system as a positional retention tool that prevents opponents from using stand-up as an escape route. It bridges grounded back control with standing back control, maintaining the attacker's four-point positional advantage through the transition. This technique connects directly to the mat return system, standing rear naked choke attacks, and body lock takedown sequences, while its mastery eliminates one of the bottom player's primary escape pathways. Within the broader positional hierarchy, it reinforces the principle that back control is the most dominant position regardless of whether the engagement is on the ground or standing, and forces opponents to seek alternative, often lower-percentage escape routes that the back control top player can more easily predict and counter.
+Standing Back Control Entry occupies a crucial role in the back attack system as a positional retention tool that prevents opponents from using stand-up as an escape route. It bridges grounded back control with standing back control, maintaining the attacker's positional advantage through the transition. This technique connects directly to the mat return system, standing rear naked choke attacks, and body lock takedown sequences, while its mastery eliminates one of the bottom player's primary escape pathways. Within the broader positional hierarchy, it reinforces the principle that back control is the most dominant position regardless of whether the engagement is on the ground or standing, and forces opponents to seek alternative, often lower-percentage escape routes that the back control top player can more easily predict and counter.
 
 </section>
 

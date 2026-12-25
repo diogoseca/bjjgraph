@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In from Ushiro Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the Turn In escape from Ushiro Kesa Gatame. Master the framing, bridge timing, hip rotation, and knee insertion mechanics for reliable half guard recovery."
+description: "Turn In from Ushiro Kesa Gatame plants your far foot and bridges to lift their weight. Rotate into them, thread your near knee across and chase the underhook."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the Turn In escape from Ushiro Kesa Ga
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In from Ushiro Kesa Gatame Attacker",
-  "description": "Complete guide to executing the Turn In escape from Ushiro Kesa Gatame. Master the framing, bridge timing, hip rotation, and knee insertion mechanics for reliable half guard recovery.",
+  "description": "Turn In from Ushiro Kesa Gatame plants your far foot and bridges to lift their weight. Rotate into them, thread your near knee across and chase the underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the Turn In escape from Ushiro Kesa Ga
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -340,7 +340,7 @@ Start in Ushiro Kesa Gatame with full resistance. Bottom player works all availa
 
 <p class="section-subtitle">What are the safety concerns for Turn In from Ushiro Kesa Gatame?</p>
 
-The Turn In from Ushiro Kesa Gatame-Gatame is a relatively low-risk escape technique with no joint manipulation involved. The primary safety concern is neck strain during the bridge-and-rotate sequence, particularly if the top player maintains heavy pressure on the chest during the rotation. Practitioners should avoid forcing the rotation against fully locked-down pressure, as this can create cervical spine compression. Train the bridge timing to create space before rotating. During drilling, the top player should reduce resistance if the bottom player signals discomfort in the neck or upper spine during the turning motion. Always warm up the neck and thoracic spine before practicing this escape repetitively.
+The Turn In from Ushiro Kesa Gatame is a relatively low-risk escape technique with no joint manipulation involved. The primary safety concern is neck strain during the bridge-and-rotate sequence, particularly if the top player maintains heavy pressure on the chest during the rotation. Practitioners should avoid forcing the rotation against fully locked-down pressure, as this can create cervical spine compression. Train the bridge timing to create space before rotating. During drilling, the top player should reduce resistance if the bottom player signals discomfort in the neck or upper spine during the turning motion. Always warm up the neck and thoracic spine before practicing this escape repetitively.
 
 </section>
 

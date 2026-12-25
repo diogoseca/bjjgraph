@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount Bottom | BJJ Position Guide | BJJ Graph"
-description: "Defend against S Mount attacks in BJJ. Critical escape techniques, arm protection strategies, and survival principles when trapped in this dangerous submission position."
+description: "S Mount Bottom means saving the isolated arm first. Keep it bent, hold their near leg with your free hand and hip escape toward their legs to recover guard."
 ---
 
 
@@ -82,7 +82,7 @@ description: "Defend against S Mount attacks in BJJ. Critical escape techniques,
       "name": "What happens if you attempting to sit up or crunch toward opponent while arm is trapped?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Feeds arm deeper into opponent's control, makes armbar completion easier by removing defensive space The correct approach is: Stay flat or slightly turned away, create frames with free arm, escape hips away from opponent"
+        "text": "Feeds arm deeper into opponent's control, makes armbar completion easier by removing defensive space The correct approach is: Stay flat with square shoulders, create frames with free arm, escape hips away from opponent"
       }
     },
     {
@@ -103,7 +103,7 @@ description: "Defend against S Mount attacks in BJJ. Critical escape techniques,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount Bottom",
-  "description": "Defend against S Mount attacks in BJJ. Critical escape techniques, arm protection strategies, and survival principles when trapped in this dangerous submission position.",
+  "description": "S Mount Bottom means saving the isolated arm first. Keep it bent, hold their near leg with your free hand and hip escape toward their legs to recover guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -128,13 +128,13 @@ description: "Defend against S Mount attacks in BJJ. Critical escape techniques,
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "S Mount Bottom",
-      "item": "https://bjjgraph.org/Positions/S-Mount-Bottom"
+      "item": "https://bjjgraph.org/Positions/Mount/S-Mount/Bottom"
     }
   ]
 }
@@ -240,7 +240,7 @@ Mental composure under pressure is perhaps the most critical factor in S Mount b
 <p class="section-subtitle">What are the key principles for defending S Mount?</p>
 
 - Protect the isolated arm first - never allow full extension as this guarantees submission
-- Keep trapped arm bent at 90 degrees or greater - straightened arms are indefensible against armbar
+- Keep trapped arm bent at a right angle or tighter - straightened arms are indefensible against armbar
 - Use free hand to control opponent's near leg preventing full step-over to complete armbar
 - Create frames against opponent's hips with free arm to generate space for escape timing
 - Hip escape toward opponent's legs while maintaining arm protection to recover guard position
@@ -308,7 +308,7 @@ Mental composure under pressure is perhaps the most critical factor in S Mount b
 ### 4. Attempting to sit up or crunch toward opponent while arm is trapped
 
 - ❌ **Consequence**: Feeds arm deeper into opponent's control, makes armbar completion easier by removing defensive space
-- ✅ **Correction**: Stay flat or slightly turned away, create frames with free arm, escape hips away from opponent
+- ✅ **Correction**: Stay flat with square shoulders, create frames with free arm, escape hips away from opponent
 
 ### 5. Failing to control opponent's near leg with free hand during escape attempts
 
@@ -346,7 +346,7 @@ Partner attacks armbar from S Mount position repeatedly while you practice defen
 
 ### Survival Sparring from S Mount
 
-Start in S Mount bottom with opponent actively attacking submissions. Your only goal is to survive without tapping for specified time period. Focus on defensive principles, maintaining calm under pressure, and recognizing escape opportunities. Partner uses 70-80% intensity.
+Start in S Mount bottom with opponent actively attacking submissions. Defend for the specified time; whenever a submission is locked and you cannot undo it at once, tap, reset and go on. Focus on defensive principles, maintaining calm under pressure, and recognizing escape opportunities. Partner uses 70-80% intensity.
 
 **Duration**: 2 minutes
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Rotate to Carni Defender | BJJ Defense Guide | BJJ Graph"
-description: "Rotate to Carni (defender): A leg clearing the head with an overhook is an upper-body trap, even if a butterfly hook remains below. Avoid reaching away while the opponent sets the triceps control."
+description: "A leg clearing your head with an overhook means Rotate to Carni is coming. Keep your elbow close, your base balanced and a safe frame inside before the clamp."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Rotate to Carni (defender): A leg clearing the head with an overho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rotate to Carni Defender",
-  "description": "Rotate to Carni (defender): A leg clearing the head with an overhook is an upper-body trap, even if a butterfly hook remains below. Avoid reaching away while the opponent sets the triceps control.",
+  "description": "A leg clearing your head with an overhook means Rotate to Carni is coming. Keep your elbow close, your base balanced and a safe frame inside before the clamp.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Rotate to Carni (defender): A leg clearing the head with an overho
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

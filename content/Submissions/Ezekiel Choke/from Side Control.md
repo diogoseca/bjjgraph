@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Ezekiel Choke from Side Control with this complete BJJ guide covering sleeve grip setup, finishing mechanics, defense, and training drills."
+description: "From Side Control, the Ezekiel Choke hides its sleeve grip inside your crossface. Keep your hips heavy, slide the free forearm under the chin and squeeze."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ezekiel Choke from Side Control with this complete BJJ 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Side Control",
-  "description": "Master the Ezekiel Choke from Side Control with this complete BJJ guide covering sleeve grip setup, finishing mechanics, defense, and training drills.",
+  "description": "From Side Control, the Ezekiel Choke hides its sleeve grip inside your crossface. Keep your hips heavy, slide the free forearm under the chin and squeeze.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Ezekiel Choke from Side Control with this complete BJJ 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Ezekiel Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Ezekiel Choke from Side Control with this complete BJJ 
   "@type": "DefinedTerm",
   "name": "Ezekiel Choke from Side Control",
   "description": "The Ezekiel Choke from Side Control is a gi-dependent blood choke in which the top player threads a sleeve grip behind the opponent's neck and scissors both forearms across the carotid arteries to force a tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -158,7 +158,7 @@ At the advanced level, the side control Ezekiel becomes a powerful chain-attack 
 
 - Disguise the sleeve grip entry within normal crossface adjustments so the setup appears identical to routine side control pressure changes
 
-- Commit chest weight forward through the choking structure rather than relying on arm squeeze alone to generate the bilateral carotid compression needed for a clean finish
+- Let your chest weight settle slowly through the choking structure rather than relying on arm squeeze alone to generate the bilateral carotid compression needed for a clean finish
 
 - Maintain heavy hip pressure on the opponent throughout the attack to prevent hip escapes and guard recovery during your momentary grip transition
 
@@ -180,11 +180,11 @@ At the advanced level, the side control Ezekiel becomes a powerful chain-attack 
 
 - **Drive hips heavy to anchor the position**: Once the sleeve grip is established, drive your hips heavier into the opponent's hips to eliminate a...
 
-- **Position the blade forearm across the throat**: Slide the knife edge of your free forearm across the opponent's throat, threading it underneath thei...
+- **Slide the blade forearm under the chin**: Slide the knife edge of your free forearm underneath the opponent's chin from the near side, past th...
 
 - **Close the choking loop and eliminate slack**: Drive the blade forearm through while pulling with the sleeve grip to create a closed circuit around...
 
-- **Commit weight through the choking structure**: Drop your chest weight forward and downward through the choking structure, using your entire upper b...
+- **Commit weight through the choking structure**: Let your chest weight settle slowly forward and downward through the choking structure, using your e...
 
 - **Apply progressive finishing pressure**: Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while ...
 
@@ -200,11 +200,11 @@ At the advanced level, the side control Ezekiel becomes a powerful chain-attack 
 
 - **Attempting to finish with arm squeeze alone without committing upper body weight through the choking structure**
   - Consequence: Forearm squeeze alone from the perpendicular side control angle lacks sufficient force to compress both carotid arteries simultaneously, producing a painful but ineffective neck crank the opponent can endure while working escape sequences
-  - Correction: Drop your chest and head into the choking structure, driving your entire upper body weight forward through the forearms. The choke finishes through body weight mechanics amplified by the scissoring forearm frame, not through an arm squeeze that fatigues quickly from the side angle.
+  - Correction: Lower your chest and head behind the choking structure slowly, and let your upper body weight settle through the forearms. The choke finishes through body weight mechanics amplified by the scissoring forearm frame, not through an arm squeeze that fatigues quickly from the side angle.
 
 - **Lifting hips off the opponent during the choke attempt to generate more upper body pressure**
   - Consequence: Removing hip pressure creates immediate space for hip escapes and guard recovery, which is the opponent's primary counter-strategy against all side control submissions including the Ezekiel
-  - Correction: Maintain hip-to-hip contact throughout the entire attack sequence. Generate finishing pressure by shifting weight through the chest and shoulders into the choke while keeping hips anchored heavy against the opponent's hips. Think of your hips as the foundation that the upper body choke is built upon.
+  - Correction: Maintain hip-to-hip contact throughout the entire attack sequence. Generate finishing pressure by letting the weight of chest and shoulders settle slowly into the choke while keeping hips anchored heavy against the opponent's hips. Think of your hips as the foundation that the upper body choke is built upon.
 
 
 </section>
@@ -265,7 +265,7 @@ At the advanced level, the side control Ezekiel becomes a powerful chain-attack 
 ## Variations
 
 
-**Standard Crossface Sleeve Entry**: From established side control with a crossface, thread the crossface arm's hand deep into the opposite gi sleeve cuff while maintaining head control pressure. The blade forearm then crosses the exposed throat from the near side. This is the fundamental entry that leverages the crossface position already in place during normal side control maintenance. (When to use: Default setup when the opponent is focused on framing for hip escapes rather than monitoring your hand positioning near their neck)
+**Standard Crossface Sleeve Entry**: From established side control with a crossface, thread the crossface arm's hand deep into the opposite gi sleeve cuff while maintaining head control pressure. The blade forearm then goes under the chin from the near side. This is the fundamental entry that leverages the crossface position already in place during normal side control maintenance. (When to use: Default setup when the opponent is focused on framing for hip escapes rather than monitoring your hand positioning near their neck)
 
 
 **Americana Feint to Ezekiel**: Begin attacking an americana by isolating the near arm and driving it toward the mat. When the opponent commits both hands to defending the americana grip, abandon the shoulder lock and immediately thread the sleeve grip. The opponent's hands are now occupied defending an attack that no longer exists, leaving the neck completely undefended for the blade forearm entry. (When to use: When the opponent has strong neck awareness and you need a distraction to establish the sleeve grip undetected)

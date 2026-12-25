@@ -4,7 +4,7 @@
 
 ---
 title: "New York Pass to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the New York pass to side control. Learn systematic posture recovery, grip fighting sequences, and pressure passing mechanics to escape rubber guard and achieve dominant side control."
+description: "New York Pass to Side Control builds a base, then posture, then frees the arm. Attack their shin grip, corkscrew your elbow to your hip and drive a knee in."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the New York pass to side control. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Pass to Side Control Attacker",
-  "description": "Complete guide to executing the New York pass to side control. Learn systematic posture recovery, grip fighting sequences, and pressure passing mechanics to escape rubber guard and achieve dominant side control.",
+  "description": "New York Pass to Side Control builds a base, then posture, then frees the arm. Attack their shin grip, corkscrew your elbow to your hip and drive a knee in.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the New York pass to side control. Lea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

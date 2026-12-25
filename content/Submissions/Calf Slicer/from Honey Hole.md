@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the calf slicer from Honey Hole position in BJJ. Complete guide covering compression mechanics, setup sequences, defensive counters, and training safety."
+description: "From Honey Hole, the Calf Slicer trades the heel hook for foot control. Keep your leg triangle tight, pull their foot to the buttock and press forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the calf slicer from Honey Hole position in BJJ. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Honey Hole",
-  "description": "Master the calf slicer from Honey Hole position in BJJ. Complete guide covering compression mechanics, setup sequences, defensive counters, and training safety.",
+  "description": "From Honey Hole, the Calf Slicer trades the heel hook for foot control. Keep your leg triangle tight, pull their foot to the buttock and press forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the calf slicer from Honey Hole position in BJJ. Complete g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Honey Hole", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Honey Hole", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Honey-Hole" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the calf slicer from Honey Hole position in BJJ. Complete g
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Honey Hole",
   "description": "The calf slicer from Honey Hole is a leg compression submission that folds the trapped foot toward the glute while your shin acts as a fulcrum behind the knee, crushing the calf muscle and loading the Achilles tendon.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -222,7 +222,7 @@ Strategically, the calf slicer adds a compression dimension to the rotational at
 
 - **Drive hips forward for compression**: Extend your hips forward and slightly upward, driving your shin deeper across the back of their knee...
 
-- **Apply progressive finishing pressure**: Maintain steady, increasing compression by continuing to fold the foot while driving hips forward. T...
+- **Apply progressive finishing pressure**: Go on folding the foot slowly while driving your hips forward; at firm resistance add nothing, hold ...
 
 
 ### Common Mistakes
@@ -262,7 +262,7 @@ Strategically, the calf slicer adds a compression dimension to the rotational at
 
 - Use your free leg to push against the attacker's hip and create space for leg extraction
 
-- Never fight through significant compression pain, as calf tears occur before peak pain is reached
+- Never wait for pain: the calf tears before the pain peaks
 
 
 ### Recognition Cues
@@ -300,10 +300,10 @@ Strategically, the calf slicer adds a compression dimension to the rotational at
 **Heel Defense Transition**: When opponent hides their heel to defend the heel hook, shift your grip from cupping the heel to controlling the top of the foot and ankle. Thread your near arm under their ankle to capture the foot, then fold it toward their buttock while maintaining triangle pressure. (When to use: When opponent successfully defends heel hook by hiding heel deep behind their body or in their armpit)
 
 
-**Hip Drive Power Finish**: After securing the foot fold, drive your hips explosively forward and slightly upward to maximize compression across the shin fulcrum. This variation uses hip extension as the primary force generator rather than relying on arm strength to fold the foot. (When to use: When opponent has strong leg straightening defense and arm-based folding alone is insufficient to complete the compression)
+**Hip Drive Power Finish**: After securing the foot fold, drive your hips slowly forward and slightly upward to build compression across the shin fulcrum. This variation uses hip extension as the primary force generator rather than relying on arm strength to fold the foot. Stop at the first firm resistance and hold. (When to use: When opponent has strong leg straightening defense and arm-based folding alone is insufficient to complete the compression)
 
 
-**Triangle Squeeze Assist**: Tighten the inside leg triangle aggressively while simultaneously folding the foot. The combined triangle compression and foot fold creates dual pressure points on the calf and behind the knee, overwhelming the opponent's ability to resist on a single axis. (When to use: Against larger or stronger opponents where single-axis compression is insufficient for the finish)
+**Triangle Squeeze Assist**: Tighten the inside leg triangle gradually while folding the foot. The combined triangle compression and foot fold presses on the calf and behind the knee at once, so go even more slowly, stop at the first firm resistance, and hold there. (When to use: Against larger or stronger opponents, when the fold alone does not take up the slack)
 
 
 

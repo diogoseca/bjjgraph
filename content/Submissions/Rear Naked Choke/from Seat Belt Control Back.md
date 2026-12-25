@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Seat Belt Control Back | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Seat Belt Control Back. Complete guide covering grip transitions, choking mechanics, defense, and training progressions."
+description: "The Rear Naked Choke from Seat Belt Control Back starts with your choking arm already over the shoulder. Unclasp, strip their hands and drive under the chin."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Seat Belt Control Back. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Seat Belt Control Back",
-  "description": "Master the Rear Naked Choke from Seat Belt Control Back. Complete guide covering grip transitions, choking mechanics, defense, and training progressions.",
+  "description": "The Rear Naked Choke from Seat Belt Control Back starts with your choking arm already over the shoulder. Unclasp, strip their hands and drive under the chin.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Rear Naked Choke from Seat Belt Control Back. Complete 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Seat Belt Control Back", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Seat-Belt-Control-Back" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Seat Belt Control Back", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Seat-Belt-Control-Back" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Rear Naked Choke from Seat Belt Control Back. Complete 
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Seat Belt Control Back",
   "description": "The Rear Naked Choke from Seat Belt Control Back is the highest-percentage finish in BJJ, threading the over-arm forearm from the seat belt grip under the chin to compress both carotid arteries in a figure-four lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -218,7 +218,7 @@ Finishing mechanics require precise bilateral compression of both carotid arteri
 
 - **Control opponent's defending hands**: Use the under-arm hand to strip or pin the opponent's near-side defending hand away from their neck....
 
-- **Thread choking forearm under the chin**: Drive the forearm blade diagonally across the anterior neck, sliding under the chin from the choking...
+- **Thread choking forearm under the chin**: Slide the forearm blade under the chin from the choking side, past the windpipe to the far side of t...
 
 - **Sink forearm blade to proper depth**: Continue threading the choking arm until the crook of your elbow is centered directly under the oppo...
 
@@ -234,7 +234,7 @@ Finishing mechanics require precise bilateral compression of both carotid arteri
 
 - **Squeezing the choke with arm muscles instead of chest expansion and elbow retraction**
   - Consequence: Rapid forearm and bicep fatigue within 10-15 seconds, resulting in failed finish and exhausted grips that compromise seat belt re-establishment and subsequent control
-  - Correction: Generate pressure by expanding the ribcage and pulling elbows back toward your own body using back muscles. The arms maintain position while the torso generates force, allowing sustained squeeze for 30+ seconds without grip fatigue.
+  - Correction: Generate pressure by expanding the ribcage and pulling elbows back toward your own body using back muscles. The arms maintain position while the torso generates force, so a small, steady squeeze is enough and your grips stay fresh.
 
 - **Placing the forearm across the trachea instead of the carotid arteries**
   - Consequence: Creates a painful windpipe crush rather than a blood choke, causing unnecessary injury risk and giving the opponent significantly more time to defend since air chokes take longer than blood chokes to produce unconsciousness
@@ -311,7 +311,7 @@ Finishing mechanics require precise bilateral compression of both carotid arteri
 **Short Choke with Gable Grip**: A direct finish where the choking arm threads under the chin and the hands clasp in a gable grip against the side of the opponent's neck rather than threading behind the head. Generates pressure through squeezing the grip tight against the neck while expanding the chest. (When to use: When the opponent defends the hand going behind their head by tucking their chin to their chest or trapping your locking arm. The short choke bypasses the need for head access entirely.)
 
 
-**Palm-to-Palm Pressure Variation**: Both hands clasp directly in front of the opponent's throat in a palm-to-palm or S-grip without completing the full figure-four. Used as transitional pressure that forces the opponent to address the choking threat, often opening the pathway to establish the full figure-four. (When to use: As an intermediate step when the opponent is actively defending but you have partial arm depth under the chin. Apply pressure to force a reaction, then upgrade to the full figure-four when their hands move to address the squeeze.)
+**Palm-to-Palm Pressure Variation**: Both hands clasp beside the opponent's neck in a palm-to-palm or S-grip, with the elbow crook under the chin and nothing on the windpipe, without completing the full figure-four. It holds the place until the way to the full figure-four opens. (When to use: As an intermediate step when the opponent is actively defending but you have partial arm depth under the chin. Hold it without squeezing, then upgrade to the full figure-four when their hands move to address the squeeze.)
 
 
 

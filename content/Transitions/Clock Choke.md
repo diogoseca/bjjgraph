@@ -4,7 +4,7 @@
 
 ---
 title: "Clock Choke | BJJ Technique | BJJ Graph"
-description: "Master the Clock Choke in BJJ. Step-by-step gi choke from Turtle top using rotational pressure and body weight for a high-percentage blood choke finish."
+description: "The Clock Choke takes a deep collar grip on a turtled opponent. Control their far hip, walk around toward their head and sprawl to tighten the choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Clock Choke in BJJ. Step-by-step gi choke from Turtle t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clock Choke",
-  "description": "Master the Clock Choke in BJJ. Step-by-step gi choke from Turtle top using rotational pressure and body weight for a high-percentage blood choke finish.",
+  "description": "The Clock Choke takes a deep collar grip on a turtled opponent. Control their far hip, walk around toward their head and sprawl to tighten the choke.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Clock Choke in BJJ. Step-by-step gi choke from Turtle t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Clock Choke", "item": "https://bjjgraph.org/Transitions/Clock-Choke" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Clock Choke in BJJ. Step-by-step gi choke from Turtle t
   "@type": "DefinedTerm",
   "name": "Clock Choke",
   "description": "The Clock Choke is a gi blood choke applied from turtle top, using a deep collar grip and a rotational walk around the opponent's head with a sprawling finish to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

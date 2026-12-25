@@ -4,7 +4,7 @@
 
 ---
 title: "Sweep from Chill Dog Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Sweep from Chill Dog (attacker): Keep the opposing hand on the mat and hug the knee before changing the head-side grip. Determine which arm can prevent the intended reversal; do not assume an isolated arm removes every post."
+description: "The Sweep from Chill Dog begins with posture control: opposing hand on the mat, knee hugged. Find the arm that can post, control it and test their base gently."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Sweep from Chill Dog (attacker): Keep the opposing hand on the mat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sweep from Chill Dog Attacker",
-  "description": "Sweep from Chill Dog (attacker): Keep the opposing hand on the mat and hug the knee before changing the head-side grip. Determine which arm can prevent the intended reversal; do not assume an isolated arm removes every post.",
+  "description": "The Sweep from Chill Dog begins with posture control: opposing hand on the mat, knee hugged. Find the arm that can post, control it and test their base gently.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Sweep from Chill Dog (attacker): Keep the opposing hand on the mat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

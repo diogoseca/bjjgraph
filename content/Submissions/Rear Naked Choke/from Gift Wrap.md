@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Gift Wrap | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Gift Wrap in BJJ. Learn how the arm trap eliminates neck defense, creating a high-percentage blood choke finish."
+description: "The Rear Naked Choke from Gift Wrap leaves them with a single hand to guard the neck. Clear the chin with your free arm before you let go of the trapped one."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Gift Wrap in BJJ. Learn how the a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Gift Wrap",
-  "description": "Master the Rear Naked Choke from Gift Wrap in BJJ. Learn how the arm trap eliminates neck defense, creating a high-percentage blood choke finish.",
+  "description": "The Rear Naked Choke from Gift Wrap leaves them with a single hand to guard the neck. Clear the chin with your free arm before you let go of the trapped one.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Rear Naked Choke from Gift Wrap in BJJ. Learn how the a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Gift-Wrap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Gift-Wrap" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Rear Naked Choke from Gift Wrap in BJJ. Learn how the a
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Gift Wrap",
   "description": "Rear Naked Choke from Gift Wrap is a blood choke finished from back control where the defender's pre-trapped arm removes their two-handed neck defense, converting a normally contested strangle into a high-percentage, methodical finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -201,7 +201,7 @@ From a systems perspective, the Gift Wrap RNC sits at the apex of the back attac
   - Correction: Align the crook of your elbow with the center of the throat so the radial bone compresses one carotid and the bicep compresses the other—no bone should press on the trachea
 
 - **Squeezing the choke with bicep strength instead of chest and back mechanics**
-  - Consequence: Arms fatigue rapidly, choke lacks sufficient pressure to produce unconsciousness, and opponent has time to escape
+  - Consequence: Arms fatigue rapidly, choke stays loose, and opponent has time to escape
   - Correction: Expand your chest, retract your shoulder blades, and pull elbows together using your lats and back muscles. The arms create the structure but the torso generates the force
 
 
@@ -228,7 +228,7 @@ From a systems perspective, the Gift Wrap RNC sits at the apex of the back attac
 
 - If the choking arm clears your chin, immediately grip fight the forearm before it seats fully
 
-- Tap early in training—the choke can produce unconsciousness in seconds once locked
+- Tap early—the choke can produce unconsciousness in seconds once locked
 
 
 ### Recognition Cues

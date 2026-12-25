@@ -4,7 +4,7 @@
 
 ---
 title: "Escape from Russian Cowboy Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Step-by-step guide to escaping Russian Cowboy position in BJJ. Learn frame creation, hook extraction, hip escape mechanics, and reversal techniques from this back control variant."
+description: "The Escape from Russian Cowboy posts your near elbow as a frame once the seatbelt is stripped. Push the hooking ankle off, shrimp away and turn to face them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Step-by-step guide to escaping Russian Cowboy position in BJJ. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape from Russian Cowboy Attacker",
-  "description": "Step-by-step guide to escaping Russian Cowboy position in BJJ. Learn frame creation, hook extraction, hip escape mechanics, and reversal techniques from this back control variant.",
+  "description": "The Escape from Russian Cowboy posts your near elbow as a frame once the seatbelt is stripped. Push the hooking ankle off, shrimp away and turn to face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Step-by-step guide to escaping Russian Cowboy position in BJJ. Lea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

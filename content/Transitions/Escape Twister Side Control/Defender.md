@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Twister Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent the escape from twister side control by maintaining leg entanglement, shoulder pressure, and recognizing escape patterns to retain top position or advance to back control."
+description: "Against the Escape Twister Side Control, sink your knee deeper behind theirs and squeeze. Flatten each frame with your shoulder and follow a turn to the back."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Prevent the escape from twister side control by maintaining leg en
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Twister Side Control Defender",
-  "description": "Prevent the escape from twister side control by maintaining leg entanglement, shoulder pressure, and recognizing escape patterns to retain top position or advance to back control.",
+  "description": "Against the Escape Twister Side Control, sink your knee deeper behind theirs and squeeze. Flatten each frame with your shoulder and follow a turn to the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Prevent the escape from twister side control by maintaining leg en
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

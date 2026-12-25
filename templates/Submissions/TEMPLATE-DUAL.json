@@ -31,9 +31,9 @@
     },
     "description": {
       "type": "string",
-      "description": "SEO meta description 150-160 characters",
+      "description": "SEO meta description 140-160 characters",
       "minLength": 140,
-      "maxLength": 180
+      "maxLength": 160
     },
     "tags": {
       "type": "array",
@@ -396,7 +396,8 @@
         },
         "description": {
           "type": "string",
-          "description": "SEO meta description for attacker page"
+          "description": "SEO meta description for attacker page, 140-160 characters",
+          "maxLength": 160
         },
         "overview": {
           "type": "string",
@@ -629,7 +630,8 @@
         },
         "description": {
           "type": "string",
-          "description": "SEO meta description for defender page"
+          "description": "SEO meta description for defender page, 140-160 characters",
+          "maxLength": 160
         },
         "overview": {
           "type": "string",

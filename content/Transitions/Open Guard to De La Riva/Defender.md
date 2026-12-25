@@ -4,7 +4,7 @@
 
 ---
 title: "Open Guard to De La Riva Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Open Guard to De La Riva transition as the top player. Recognition cues, hook denial techniques, and counter-passing strategies to prevent DLR establishment."
+description: "Deny the hook in Open Guard to De La Riva by keeping your lead leg moving. Step it back when you feel a foot wind around, and strip the ankle grip at once."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Open Guard to De La Riva transition as the top 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Open Guard to De La Riva Defender",
-  "description": "Defend against the Open Guard to De La Riva transition as the top player. Recognition cues, hook denial techniques, and counter-passing strategies to prevent DLR establishment.",
+  "description": "Deny the hook in Open Guard to De La Riva by keeping your lead leg moving. Step it back when you feel a foot wind around, and strip the ankle grip at once.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the Open Guard to De La Riva transition as the top 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

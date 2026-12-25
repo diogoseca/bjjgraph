@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Shoulder of Justice Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the Arm Triangle from Shoulder of Justice. Learn grip transitions, finishing angles, and how to capitalize on jaw pressure defense."
+description: "Jaw pressure sets up the Arm Triangle from Shoulder of Justice. Keep it on while you switch grips, lock your hands and walk your hips out to the angle."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Shoulder of 
     {
       "@type": "HowToStep",
       "name": "Drop hip, seal position, and apply progressive squeeze",
-      "text": "Drop your hip closest to the trapped arm to the mat, sprawling your weight onto the opponent. Place your head on the mat on the far side of their head to seal the space. Expand your chest while pulling your elbows toward your own centerline. The opponent's trapped shoulder compresses one carotid while your forearm compresses the other. Apply slow, steady, progressive pressure and wait for the tap.",
+      "text": "Drop your hip closest to the trapped arm to the mat, sprawling your weight onto the opponent. Place your head on the mat on the far side of their head to seal the space. Expand your chest while pulling your elbows toward your own centerline. The opponent's trapped shoulder compresses one carotid while your forearm compresses the other. Apply slow, steady, progressive pressure until their shoulder and your forearm close both sides, then add nothing and wait for the tap. With your head on the mat you do not see their face, so feel for their free hand and their breathing: open the grip at once at the tap, or if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -117,7 +117,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Shoulder of 
       "name": "With the arm triangle locked from Shoulder of Justice, what shows escape is no longer possible?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with zero space between your chest and their body. Their face may begin changing color as blood flow restricts. Their defensive movements become weaker and less coordinated. If they cannot create any frame with their free hand and cannot bridge effectively to disrupt your angle, they have passed the point of no escape and the finish is imminent."
+        "text": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with zero space between your chest and their body. Their face may begin changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out. If they cannot create any frame with their free hand and cannot bridge effectively to disrupt your angle, they have passed the point of no escape and the finish is imminent."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Shoulder of 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Shoulder of Justice Attacker",
-  "description": "Step-by-step guide to finishing the Arm Triangle from Shoulder of Justice. Learn grip transitions, finishing angles, and how to capitalize on jaw pressure defense.",
+  "description": "Jaw pressure sets up the Arm Triangle from Shoulder of Justice. Keep it on while you switch grips, lock your hands and walk your hips out to the angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Step-by-step guide to finishing the Arm Triangle from Shoulder of 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Shoulder of Justice",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Shoulder-of-Justice"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Shoulder-of-Justice/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Shoulder-of-Justice/Attacker"
     }
   ]
 }
@@ -335,7 +335,7 @@ Executing the Arm Triangle from Shoulder of Justice requires recognizing when th
 4. **Swim to head-and-arm control**: Release your cross-face grip and immediately thread your choking arm over the opponent's trapped far arm and behind the back of their neck. Your forearm blade crosses behind their neck with the bone pressing against the far-side carotid. Move smoothly and maintain chest pressure throughout to prevent the arm from escaping during the transition. (Timing: 1-2 seconds, must be fluid)
 5. **Lock the figure-four or gable grip**: Connect your hands by gripping your own bicep with the choking hand while your free hand cups behind the opponent's head, creating a figure-four lock. Alternatively, use a tight gable grip with palms together. The grip must lock the opponent's head and trapped arm together as a single unit with no slack in the configuration. (Timing: 1 second)
 6. **Walk to the finishing angle**: Disengage your hips from the side control position and walk them around toward the opponent's trapped-arm side until you are perpendicular to their body. Your chest should end up directly over their face. Each step tightens the choke by removing available space and improving the compression angle. Keep the grip locked throughout the movement. (Timing: 2-4 seconds)
-7. **Drop hip, seal position, and apply progressive squeeze**: Drop your hip closest to the trapped arm to the mat, sprawling your weight onto the opponent. Place your head on the mat on the far side of their head to seal the space. Expand your chest while pulling your elbows toward your own centerline. The opponent's trapped shoulder compresses one carotid while your forearm compresses the other. Apply slow, steady, progressive pressure and wait for the tap. (Timing: 3-8 seconds to finish)
+7. **Drop hip, seal position, and apply progressive squeeze**: Drop your hip closest to the trapped arm to the mat, sprawling your weight onto the opponent. Place your head on the mat on the far side of their head to seal the space. Expand your chest while pulling your elbows toward your own centerline. The opponent's trapped shoulder compresses one carotid while your forearm compresses the other. Apply slow, steady, progressive pressure until their shoulder and your forearm close both sides, then add nothing and wait for the tap. With your head on the mat you do not see their face, so feel for their free hand and their breathing: open the grip at once at the tap, or if they go limp or quiet. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>
@@ -360,7 +360,7 @@ Executing the Arm Triangle from Shoulder of Justice requires recognizing when th
 <p class="section-subtitle">How might your opponent defend against Arm Triangle from Shoulder of Justice?</p>
 
 - **Opponent retracts far arm before the grip is locked** (Effectiveness: High) - Your Response: If the arm clears during your transition, immediately re-establish Shoulder of Justice pressure with your shoulder back in their jaw. The arm retraction removes their own defense against jaw pressure. Resume the pressure cycle and wait for the reaction to reappear. → Leads to [[Positions/Shoulder of Justice]]
-- **Opponent bridges toward the choking arm side to disrupt the finishing angle** (Effectiveness: Medium) - Your Response: Post your far-side hand and widen your base on the rolling side to absorb the bridge. If rolled, maintain the head-and-arm grip and finish from bottom using guard arm triangle configuration. A failed bridge wastes the opponent's energy and creates a tighter choke when they settle. → Leads to [[Positions/Shoulder of Justice]]
+- **Opponent bridges toward the choking arm side to disrupt the finishing angle** (Effectiveness: Medium) - Your Response: Post your far-side hand and widen your base on the rolling side to absorb the bridge. If rolled, keep the head-and-arm grip without squeezing and finish slowly from bottom using guard arm triangle configuration. A failed bridge wastes the opponent's energy; do not add to the choke while they move. → Leads to [[Positions/Shoulder of Justice]]
 - **Opponent frames with near arm against your hip to prevent the walk-around** (Effectiveness: Medium) - Your Response: Use your free hand to strip their near-side hip frame by swimming inside their elbow. Walk further toward their head to collapse the space their frame creates. Alternatively, transition to mount while maintaining the arm triangle grip to bypass the hip frame entirely. → Leads to [[Positions/Shoulder of Justice]]
 - **Opponent shrimps away and recovers closed guard during the transition** (Effectiveness: Low) - Your Response: If they recover guard before the grip is locked, disengage and work to pass the guard back to side control. If the arm triangle grip is already locked when they pull guard, maintain the grip and work to open their guard to resume walking to the finishing angle. → Leads to [[Positions/Closed Guard]]
 
@@ -385,7 +385,7 @@ Executing the Arm Triangle from Shoulder of Justice requires recognizing when th
 
 ### 3. Leaving space between your chest and the opponent's trapped shoulder
 
-- **Consequence**: The opponent can breathe through the choke, relieve carotid pressure, and create incremental space to extract their arm or build defensive frames
+- **Consequence**: The choke does not close: the opponent can relieve carotid pressure and create incremental space to extract their arm or build defensive frames
 - **Correction**: Drop your weight directly onto the opponent's face and trapped shoulder. Your chest must be flush against their body with zero gap. Think about melting your weight through them rather than hovering above.
 
 ### 4. Failing to walk hips to perpendicular angle before squeezing

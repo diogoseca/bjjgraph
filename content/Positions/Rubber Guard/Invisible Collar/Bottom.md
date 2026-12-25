@@ -4,7 +4,7 @@
 
 ---
 title: "Invisible Collar Bottom | BJJ Position Guide | BJJ Graph"
-description: "Invisible Collar bottom perspective: Keep the elbow separated from an inside frame before closing the second leg. Maintain the cleared hand position and knee hug as the free leg comes higher."
+description: "In Invisible Collar Bottom, stop their elbow from returning to an inside frame, then bring your free leg high with the hips. Watch their free arm for frames."
 ---
 
 
@@ -103,7 +103,7 @@ description: "Invisible Collar bottom perspective: Keep the elbow separated from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invisible Collar Bottom",
-  "description": "Invisible Collar bottom perspective: Keep the elbow separated from an inside frame before closing the second leg. Maintain the cleared hand position and knee hug as the free leg comes higher.",
+  "description": "In Invisible Collar Bottom, stop their elbow from returning to an inside frame, then bring your free leg high with the hips. Watch their free arm for frames.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -128,13 +128,13 @@ description: "Invisible Collar bottom perspective: Keep the elbow separated from
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Invisible Collar Bottom",
-      "item": "https://bjjgraph.org/Positions/Invisible-Collar-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Invisible-Collar/Bottom"
     }
   ]
 }

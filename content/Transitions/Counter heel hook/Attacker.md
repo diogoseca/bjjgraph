@@ -4,7 +4,7 @@
 
 ---
 title: "Counter heel hook Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Counter heel hook in BJJ. Attacking perspective with setup, execution steps, and counters from 50-50 Guard Bottom."
+description: "Counter heel hook is used from the bottom of 50-50 Guard: turn your knee in, cup their heel with your outside hand and bring the inside arm under their leg."
 ---
 
 
@@ -50,8 +50,8 @@ description: "How to execute Counter heel hook in BJJ. Attacking perspective wit
     },
     {
       "@type": "HowToStep",
-      "name": "Apply breaking pressure",
-      "text": "Drive your wrist blade into the Achilles while pulling the heel toward your hip and rotating opponent's toes outward. Apply controlled, progressive pressure while monitoring for tap.",
+      "name": "Apply slow finishing pressure",
+      "text": "Drive your wrist blade into the Achilles while pulling the heel toward your hip and rotating opponent's toes outward. Turn very slowly and stop when the slack is gone: hold, wait for the tap, and let go at once.",
       "position": 6
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute Counter heel hook in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter heel hook Attacker",
-  "description": "How to execute Counter heel hook in BJJ. Attacking perspective with setup, execution steps, and counters from 50-50 Guard Bottom.",
+  "description": "Counter heel hook is used from the bottom of 50-50 Guard: turn your knee in, cup their heel with your outside hand and bring the inside arm under their leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Counter heel hook in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -239,7 +239,7 @@ Strategically, the Counter Heel Hook represents the highest-level defensive opti
 3. **Secure heel grip**: Reach with your outside hand to cup opponent's heel, placing your palm on the back of their heel with fingers wrapping around the Achilles tendon area. This is your primary controlling grip.
 4. **Establish second grip**: Bring your inside arm under opponent's leg to create a figure-four or gable grip configuration, clasping your hands together with opponent's heel trapped between your wrist and forearm.
 5. **Create breaking angle**: Rotate your hips and torso to angle opponent's toes toward the ceiling while their heel points toward your opposite hip. This creates the rotational force necessary for the heel hook finish.
-6. **Apply breaking pressure**: Drive your wrist blade into the Achilles while pulling the heel toward your hip and rotating opponent's toes outward. Apply controlled, progressive pressure while monitoring for tap.
+6. **Apply slow finishing pressure**: Drive your wrist blade into the Achilles while pulling the heel toward your hip and rotating opponent's toes outward. Turn very slowly and stop when the slack is gone: hold, wait for the tap, and let go at once.
 7. **Monitor and adjust**: If opponent defends by extracting their heel or rotating their knee, immediately assess whether to pursue the finish, transition to alternative attack, or disengage to safer position.
 
 

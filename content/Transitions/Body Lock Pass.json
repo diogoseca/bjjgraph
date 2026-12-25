@@ -1,7 +1,7 @@
 {
   "name": "Body Lock Pass",
   "summary": "The Body Lock Pass is a pressure-passing technique from half guard top in which the passer clasps both hands behind the opponent's back to eliminate framing space, flattens them, then clears the trapped leg to reach side control.",
-  "description": "Master the Body Lock Pass in BJJ. Step-by-step pressure passing from Half Guard Top to Side Control with systematic connection and leg clearing mechanics.",
+  "description": "With the Body Lock Pass you clasp your hands behind their back in Half Guard, flatten them, then free your trapped leg and arrive in Side Control.",
   "tags": [
     "bjj",
     "guard passing",
@@ -89,7 +89,7 @@
   ],
   "attacker": {
     "name": "Body Lock Pass Attacker",
-    "description": "How to execute Body Lock Pass in BJJ. Attacking perspective with setup, execution steps, pressure mechanics, and counter responses.",
+    "description": "For the Body Lock Pass, plant your head opposite your stuck leg, press them flat and walk your hips until the knee clears. Then free the foot.",
     "overview": "The Body Lock Pass from top half guard is a systematic pressure passing technique built on the principle that tight upper body connection eliminates the bottom player's ability to create defensive frames. The passer secures a clasped-hands body lock behind the opponent's back, drives head pressure to create a crossface effect, then methodically flattens the opponent before clearing the trapped leg. This pass rewards patience and proper sequencing over athleticism, making it accessible to practitioners of all body types.\n\nThe technique's effectiveness stems from removing the bottom player's primary defensive tools in sequence: the body lock prevents framing, head pressure prevents turning, flattening prevents hip movement, and systematic leg clearing completes the pass. Each phase creates the conditions necessary for the next, and rushing any step exposes the passer to sweeps and guard recoveries. Against skilled half guard players who chain multiple defensive reactions, the body lock's constant connection means every failed defense leaves them in a progressively worse position.",
     "key_principles": [
       "Establish completely tight chest-to-chest connection before attempting any passing action",
@@ -398,7 +398,7 @@
   },
   "defender": {
     "name": "Body Lock Pass Defender",
-    "description": "How to defend against Body Lock Pass in BJJ. Recognition cues, frame creation, guard retention, and escape strategies from bottom half guard.",
+    "description": "Beat the Body Lock Pass before their hands meet. Wedge a knee shield, catch a wrist to stop the clasp or turn in for an underhook so you stay on your side.",
     "overview": "Defending the body lock pass from bottom half guard requires early recognition and proactive frame management before the passer can establish a tight connection. The body lock pass is designed to systematically remove your defensive tools in sequence - first your frames, then your ability to turn, then your hip mobility - so your defensive strategy must disrupt this sequence at the earliest possible stage. Once the body lock is fully secured and you are flattened, escape becomes extremely difficult, making prevention and early intervention far more effective than late-stage escape attempts.\n\nThe defensive framework prioritizes three objectives in order: prevent the body lock from being established, prevent being flattened if the lock is secured, and recover guard through hip movement if flattened. Each defensive phase has distinct techniques and timing windows. Understanding what the passer needs at each stage allows you to deny those specific requirements and force them to abandon the pass or chain to a different technique where your defenses may be stronger.",
     "key_principles": [
       "Prevent chest-to-chest contact through proactive knee shield and forearm frames before the body lock is established",

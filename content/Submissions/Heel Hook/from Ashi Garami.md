@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Ashi Garami | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Ashi Garami with systematic grip mechanics, rotational finishing details, and hierarchy-based attack strategy for no-gi grappling."
+description: "The Heel Hook from Ashi Garami uses the outside entanglement. Capture the heel, lock a figure four, clamp the foot to your chest and turn your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Ashi Garami with systematic grip mechani
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Ashi Garami",
-  "description": "Master the heel hook from Ashi Garami with systematic grip mechanics, rotational finishing details, and hierarchy-based attack strategy for no-gi grappling.",
+  "description": "The Heel Hook from Ashi Garami uses the outside entanglement. Capture the heel, lock a figure four, clamp the foot to your chest and turn your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the heel hook from Ashi Garami with systematic grip mechani
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Ashi Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Ashi Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ashi-Garami" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the heel hook from Ashi Garami with systematic grip mechani
   "@type": "DefinedTerm",
   "name": "Heel Hook from Ashi Garami",
   "description": "The heel hook from Ashi Garami is a rotational leg-lock submission from the standard outside leg entanglement that twists the captured heel to stress the knee's cruciate and collateral ligaments, forcing a tap or opening advances up the leg-lock hierarchy.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -227,7 +227,7 @@ Strategically, the heel hook from outside Ashi serves a dual purpose. As a direc
 
 - **Initiate progressive hip rotation**: Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped ...
 
-- **Follow through to finish or advance**: Continue progressive rotation until the opponent taps, or if they successfully defend by straighteni...
+- **Follow through to finish or advance**: When the slack is gone, stop the rotation, hold, and wait for the tap. If they successfully defend b...
 
 
 ### Common Mistakes
@@ -289,9 +289,9 @@ Strategically, the heel hook from outside Ashi serves a dual purpose. As a direc
 
 - Two-hand grip strip on the attacker's wrist followed by leg straightening and systematic extraction through hip escape and connection point clearing
 
-- Boot defense to neutralize immediate rotation, then backstep to clear the inside hook and recover standing base position
+- Boot defense before the heel turns, then backstep to clear the inside hook and recover standing base position
 
-- Roll with the rotation direction to relieve ligament pressure, then scramble to standing while stripping the remaining entanglement grips
+- Before the heel turns, roll in the direction they will turn it to relieve ligament pressure, then scramble to standing while stripping the remaining entanglement grips
 
 
 </section>
@@ -305,7 +305,7 @@ Strategically, the heel hook from outside Ashi serves a dual purpose. As a direc
 **Standard hip rotation finish**: The fundamental heel hook finish where the attacker secures a figure-four grip on the heel, clamps the foot to the chest, and generates rotation by turning the hips and shoulders away from the trapped knee while maintaining knee line control through pinched knees. (When to use: When you have established secure Ashi Garami control with proper heel exposure and the opponent has not yet initiated strong defensive measures)
 
 
-**Belly-down heel hook transition**: From outside Ashi Garami with heel grip secured, roll to a belly-down position by turning over the trapped leg to generate enhanced rotational torque. The belly-down configuration uses bodyweight and gravity to augment hip rotation, creating significantly more finishing pressure than the supine version. (When to use: When the opponent is successfully resisting the standard hip rotation finish or when they begin rolling to relieve pressure, allowing you to follow their momentum into a belly-down configuration)
+**Belly-down heel hook transition**: From outside Ashi Garami with heel grip secured, roll to a belly-down position by turning over the trapped leg, without turning the heel while you roll. Belly down, your whole weight stands behind the turn, so a very small and slow movement reaches the end: stop at the first resistance. (When to use: When the opponent is successfully resisting the standard hip rotation finish or when they begin rolling to relieve pressure, allowing you to follow their roll, without turning the heel, into a belly-down configuration)
 
 
 

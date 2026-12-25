@@ -1,7 +1,7 @@
 {
   "name": "Belly Down Armbar from Kesa Gatame",
-  "summary": "The belly down armbar from Kesa Gatame is a prone elbow-hyperextension finish where the attacker steps the far leg over the opponent's head from scarf hold, isolates the trapped near arm between the thighs, and arches the hips to break the elbow.",
-  "description": "Master the belly down armbar finish from Kesa Gatame. Learn the step-over transition, prone finishing mechanics, and defenses for this high-percentage arm lock.",
+  "summary": "The belly down armbar from Kesa Gatame is a prone elbow-hyperextension finish where the attacker steps the far leg over the opponent's head from scarf hold, isolates the trapped near arm between the thighs, and presses the hips slowly until the arm is straight.",
+  "description": "The Belly Down Armbar from Kesa Gatame starts with their near arm under your armpit. Take the wrist in both hands, step over the head and turn prone.",
   "tags": [
     "bjj",
     "submission",
@@ -145,7 +145,7 @@
   ],
   "attacker": {
     "name": "Belly Down Armbar from Kesa Gatame Attacker",
-    "description": "Learn to attack with the belly down armbar from Kesa Gatame. Step-by-step guide covering setup, rotation mechanics, and finishing details for the prone armbar.",
+    "description": "The Belly Down Armbar from Kesa Gatame turns scarf hold into a face down finish. Bring your far leg over their head, then squeeze knees and arch down.",
     "overview": "Attacking with the belly down armbar from Kesa Gatame requires precise sequencing of the step-over transition while maintaining continuous wrist control throughout the rotation. The key advantage of initiating this finish from scarf hold is that the arm is already trapped and the perpendicular angle provides natural momentum for the prone rotation. Success depends on smooth transition mechanics rather than raw power—the attacker must clear the opponent's head with their leg, establish the belly-down position, and apply progressive hip extension to finish. Understanding when to initiate the transition based on the opponent's defensive posture separates reliable finishers from those who lose position during the rotation.",
     "key_principles": [
       "Maintain continuous wrist control with both hands throughout the entire rotation—losing grip during transition forfeits the submission and may surrender position",
@@ -202,7 +202,7 @@
       {
         "step_number": 7,
         "action": "Monitor for tap and release",
-        "description": "Maintain awareness of all tap signals throughout the finishing sequence—verbal, hand tap, or foot tap on the mat. If you feel the arm straightening under control, slow your extension and give your partner time to submit. If they attempt last-second hitchhiker escapes by rotating their thumb, follow their rotation with your body rather than cranking against it to maintain safe pressure angles on the joint.",
+        "description": "Maintain awareness of all tap signals throughout the finishing sequence—verbal, hand tap, or foot tap on the mat. As the arm straightens, slow your extension; when it is straight or gives no more before that, hold there and wait for the tap. If they attempt last-second hitchhiker escapes by rotating their thumb, follow their rotation with your body rather than cranking against it to maintain safe pressure angles on the joint.",
         "timing": "Continuous monitoring throughout finish"
       }
     ],
@@ -210,7 +210,7 @@
       {
         "counter": "Opponent clasps hands together in Gable grip or S-grip to prevent arm isolation during transition",
         "effectiveness": "High",
-        "your_response": "Drive your hips into their clasped hands to create separation, or wedge your knee between their forearms to pry the grip apart. If the grip holds, switch to a kimura attack on the top arm or control the clasped unit for an americana variation.",
+        "your_response": "Before you turn, wedge your knee between their forearms and pry the grip apart slowly. The moment it opens, stop: the arm must not shoot straight. If the grip holds, switch to a kimura attack on the top arm or control the clasped unit for an americana variation.",
         "targets_outcome": "Kesa Gatame/Top"
       },
       {
@@ -222,7 +222,7 @@
       {
         "counter": "Opponent bridges explosively during the step-over phase to disrupt base and create space for arm extraction",
         "effectiveness": "Medium",
-        "your_response": "Stay heavy on their chest during the transition. If the bridge is strong, either re-establish Kesa Gatame or use their upward momentum to complete your rotation faster by timing the step-over with their bridge.",
+        "your_response": "Stay heavy on their chest during the transition. If the bridge is strong, either re-establish Kesa Gatame or step over in time with their bridge and press the hips only once you lie still.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -324,9 +324,9 @@
       },
       {
         "question": "Your opponent clasps their hands together during the transition—what adjustment prevents escape?",
-        "answer": "Drive your hips forward into their clasped hands to create separation force on the grip. You can also wedge your knee between their forearms to pry the grip apart mechanically. If the grip remains locked, consider switching to a kimura attack on the top arm or controlling the clasped unit for an americana. Do not try to simply overpower a locked Gable grip with arm strength alone as this wastes energy.",
+        "answer": "Do not turn yet: wedge your knee between their forearms and pry the grip apart slowly. The moment it opens, stop: the arm must not shoot straight. If the grip remains locked, consider switching to a kimura attack on the top arm or controlling the clasped unit for an americana. Do not try to simply overpower a locked Gable grip with arm strength alone as this wastes energy.",
         "safety_critical": false,
-        "answer_line": "Hip drive plus knee wedge to pry",
+        "answer_line": "Knee wedge, pry slowly, then turn",
         "distractors": {
           "plausible": [
             "Yank both hands straight upward",
@@ -360,7 +360,7 @@
         "distractors": {
           "plausible": [
             "Release knee squeeze first",
-            "Let go of everything at once"
+            "Ease the wrist off little by little"
           ],
           "trap": [
             "Hold briefly to check the tap"

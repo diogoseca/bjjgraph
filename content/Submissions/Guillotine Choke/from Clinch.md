@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Clinch | BJJ Submission | BJJ Graph"
-description: "Master the Guillotine Choke from Clinch in BJJ. Complete guide to the standing guillotine variation covering grip mechanics, finishing details, and defensive strategies."
+description: "The Guillotine Choke from Clinch takes a head that drops while you both stand. Lock your hands, close the space with your chest and drive a hip forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guillotine Choke from Clinch in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Clinch",
-  "description": "Master the Guillotine Choke from Clinch in BJJ. Complete guide to the standing guillotine variation covering grip mechanics, finishing details, and defensive strategies.",
+  "description": "The Guillotine Choke from Clinch takes a head that drops while you both stand. Lock your hands, close the space with your chest and drive a hip forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Guillotine Choke from Clinch in BJJ. Complete guide to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Clinch", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Clinch" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Clinch", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Clinch" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Guillotine Choke from Clinch in BJJ. Complete guide to 
   "@type": "DefinedTerm",
   "name": "Guillotine Choke from Clinch",
   "description": "The Guillotine Choke from Clinch is a standing front-headlock blood choke applied when an opponent's head drops during clinch exchanges, wrapping the forearm under the chin to compress the carotid arteries while chest pressure folds their posture downward.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -181,7 +181,7 @@ In competition, the standing guillotine creates a compelling strategic dilemma. 
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute and finish | Escape and survive |
-| **Key Principles** | Grip depth determines everything: the wrist bone must sit di... | Tuck chin immediately upon feeling the arm wrap around your ... |
+| **Key Principles** | Grip depth determines everything: the wrist bone must go und... | Tuck chin immediately upon feeling the arm wrap around your ... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -195,7 +195,7 @@ In competition, the standing guillotine creates a compelling strategic dilemma. 
 ### Key Principles
 
 
-- Grip depth determines everything: the wrist bone must sit directly under the chin, not on the chest or throat, before you commit to the squeeze
+- Grip depth determines everything: the wrist bone must go under the chin and past the windpipe to the side of the neck, not stay on the chest or throat, before you commit to the squeeze
 
 - Close all space between your chest and the crown of the opponent's head to eliminate their ability to posture or create defensive angles
 
@@ -225,7 +225,7 @@ In competition, the standing guillotine creates a compelling strategic dilemma. 
 
 - **Arch and drive for the finish**: Extend your hips forward and arch your upper body slightly backward, driving the opponent's head dow...
 
-- **Transition to guard if standing finish stalls**: If the opponent survives the initial standing pressure beyond three to four seconds, immediately sit...
+- **Transition to guard if standing finish stalls**: If no tap comes within three to four seconds, ease the squeeze, keep the grip closed and sit to guar...
 
 
 ### Common Mistakes
@@ -233,7 +233,7 @@ In competition, the standing guillotine creates a compelling strategic dilemma. 
 
 - **Gripping too low on the chest or upper throat instead of seating the wrist directly under the chin**
   - Consequence: The choke becomes a neck crank rather than a blood choke, requiring significantly more force to finish and allowing the opponent more time to defend. The trachea bears unnecessary pressure, increasing injury risk without improving submission effectiveness.
-  - Correction: Before committing to the squeeze, verify that your wrist bone is positioned directly under the opponent's jawline. Use your free hand to adjust the choking arm's depth by pulling it deeper before locking the grip. If the grip is too shallow, re-grip rather than squeezing harder from a poor position.
+  - Correction: Before committing to the squeeze, check that your wrist bone has gone under the opponent's jaw and past the windpipe to the side of the neck. Use your free hand to adjust the choking arm's depth by pulling it deeper before locking the grip. If the grip is too shallow, re-grip rather than squeezing harder from a poor position.
 
 - **Leaving space between chest and the crown of opponent's head during the finish attempt**
   - Consequence: The opponent can lift their head, create breathing room, and begin posture recovery. The space eliminates the downward component of the choke and allows them to hand-fight effectively to strip the grip.
@@ -263,7 +263,7 @@ In competition, the standing guillotine creates a compelling strategic dilemma. 
 
 - Keep your posture as upright as possible—every degree your head drops below your shoulders increases the choking pressure exponentially
 
-- If the choke is locked and you cannot strip the grip, commit fully to driving forward to side control rather than staying in the danger zone
+- If the choke is locked and you cannot strip the grip, drive forward to side control once; if the pressure does not ease at once, tap
 
 - Never stop moving in the standing guillotine—static defense guarantees the finish as the attacker adjusts and tightens
 

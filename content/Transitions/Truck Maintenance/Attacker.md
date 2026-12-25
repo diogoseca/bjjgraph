@@ -4,7 +4,7 @@
 
 ---
 title: "Truck Maintenance Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to maintain the Truck position in BJJ with boot pressure retention, leg entanglement control, and systematic adjustment of control points against escaping opponents."
+description: "Truck Maintenance holds you on top through boot pressure, a figure four and chest contact. Tighten loose legs and reset the boot as they try to clear it."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to maintain the Truck position in BJJ with boot pressure ret
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck Maintenance Attacker",
-  "description": "Learn to maintain the Truck position in BJJ with boot pressure retention, leg entanglement control, and systematic adjustment of control points against escaping opponents.",
+  "description": "Truck Maintenance holds you on top through boot pressure, a figure four and chest contact. Tighten loose legs and reset the boot as they try to clear it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to maintain the Truck position in BJJ with boot pressure ret
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -308,7 +308,7 @@ Maintaining the Truck from the top requires continuous management of three inter
 
 - **Opponent clears boot pressure through persistent hand fighting and hip rotation** (Effectiveness: High) - Your Response: Immediately re-angle boot deeper into hip crease before opponent capitalizes; if boot is fully cleared, transition to back control by inserting hooks before they can re-turtle → Leads to [[Positions/Turtle]]
 - **Opponent executes granby roll using forward momentum to break leg entanglement** (Effectiveness: Medium) - Your Response: Follow the direction of the roll and transition to back control by inserting hooks during their rotation, or catch the far arm for crucifix as they turn → Leads to [[Positions/Half Guard]]
-- **Opponent straightens trapped leg explosively to extract from entanglement** (Effectiveness: Medium) - Your Response: Attack the straightening leg immediately with calf slicer pressure using their extension against them, or deepen your hook behind the knee before full extension is achieved → Leads to [[Positions/Turtle]]
+- **Opponent straightens trapped leg explosively to extract from entanglement** (Effectiveness: Medium) - Your Response: Deepen your hook behind the knee before full extension is achieved, or switch to the twister or the banana split, which a straight leg opens → Leads to [[Positions/Turtle]]
 - **Opponent creates strong upper body frames to prevent chest pressure and submission setups** (Effectiveness: Low) - Your Response: Collapse the frame by driving chest pressure down while simultaneously tightening leg entanglement; the frame only addresses upper body and leaves lower body submissions open → Leads to [[Positions/Twister Control/Truck]]
 
 

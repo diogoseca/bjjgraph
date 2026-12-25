@@ -1,7 +1,7 @@
 {
   "name": "Reverse Half Guard",
   "slug": "reverse-half-guard",
-  "description": "Master Reverse Half Guard in BJJ. Strategic guide covering inverted half guard control, sweeps, back takes, and passing strategies with complete perspective analysis.",
+  "description": "Reverse Half Guard is an inverted half guard: one player faces away while a leg stays trapped, which opens odd sweep angles and rolling back takes.",
   "variant_uniqueness": "Inverted orientation creates unique sweep angles",
   "summary": "Reverse Half Guard is an inverted half guard variation in which the practitioner faces away from the opponent while trapping one of their legs, opening unconventional sweep angles, rolling back-take entries, and reverse-angle passing dilemmas.",
   "overview": "Sitting at the unorthodox end of the half guard family, Reverse Half Guard trades the familiar chest-to-chest battle for an inverted, momentum-driven game that most opponents have rarely had to defend. This position occurs during scrambles, failed sweep attempts, or as a deliberate entry for specialized techniques. The inverted geometry creates unique offensive opportunities through unexpected angles and leverage points that are unavailable from standard half guard positions.\n\nThe reverse orientation fundamentally changes the mechanical dynamics of half guard. From bottom, the inverted configuration creates momentum-based sweep opportunities and direct pathways to back control. From top, the reverse angle provides dominant passing positions and back take opportunities. Because most practitioners train primarily with standard half guard orientations, the reverse configuration disrupts familiar defensive patterns and creates strategic advantages.\n\nThis position appears more frequently in advanced BJJ and no-gi grappling where dynamic movement and scrambling are emphasized. The position serves dual purposes: as a transitional state during scrambles and as a deliberate attacking platform. Understanding both perspectives—bottom and top—is essential for developing complete half guard mastery. While riskier than standard configurations due to back exposure concerns, reverse half guard offers surprising offensive potential when executed with proper timing and technical precision.",
@@ -53,7 +53,7 @@
   ],
   "top": {
     "name": "Reverse Half Guard Top",
-    "description": "Master Reverse Half Guard Top in BJJ. Complete guide covering control, passing strategies, and transitions. Success rates: Beginner 55%, Intermediate 70%, Advanced 85%.",
+    "description": "Reverse Half Guard Top means you have circled behind the legs. Press your chest toward the hips so they cannot turn back, then pass or take the back.",
     "tags": [
       "bjj",
       "position",
@@ -444,7 +444,7 @@
   },
   "bottom": {
     "name": "Reverse Half Guard Bottom",
-    "description": "Master Reverse Half Guard Bottom in BJJ. Inverted half guard position with unique sweeps and back takes. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%.",
+    "description": "Reverse Half Guard Bottom faces away from the opponent while holding a leg. Keep that leg tight, and sweeps, deep half and the back stay open.",
     "tags": [
       "bjj",
       "position",

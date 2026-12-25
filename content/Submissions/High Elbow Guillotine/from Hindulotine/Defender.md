@@ -4,7 +4,7 @@
 
 ---
 title: "High Elbow Guillotine from Hindulotine Defender | BJJ Defense Guide | BJJ Graph"
-description: "High Elbow Guillotine from Hindulotine (defender): A support elbow traveling above the shoulder signals the high-elbow variation. Hand fight before the support hand locks into place."
+description: "A support elbow rising over your shoulder signals the High Elbow Guillotine from Hindulotine. Fight that hand before it locks and keep your neck aligned."
 ---
 
 
@@ -96,7 +96,7 @@ description: "High Elbow Guillotine from Hindulotine (defender): A support elbow
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Elbow Guillotine from Hindulotine Defender",
-  "description": "High Elbow Guillotine from Hindulotine (defender): A support elbow traveling above the shoulder signals the high-elbow variation. Hand fight before the support hand locks into place.",
+  "description": "A support elbow rising over your shoulder signals the High Elbow Guillotine from Hindulotine. Fight that hand before it locks and keep your neck aligned.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "High Elbow Guillotine from Hindulotine (defender): A support elbow
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "High Elbow Guillotine from Hindulotine",
-      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Hindulotine"
+      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Hindulotine/Defender"
+      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Hindulotine/Defender"
     }
   ]
 }

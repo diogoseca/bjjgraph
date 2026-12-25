@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Armbar | BJJ Submission Family | BJJ Graph"
-description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm isolation finishing mechanics, step-by-step execution, escape defense, and safety protocols."
+description: "The Mounted Crucifix Armbar attacks an arm your legs have already trapped. Their frames are weak, so you skip the usual armbar fight and extend the elbow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm i
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Mounted Crucifix Armbar",
-  "description": "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm isolation finishing mechanics, step-by-step execution, escape defense, and safety protocols.",
+  "description": "The Mounted Crucifix Armbar attacks an arm your legs have already trapped. Their frames are weak, so you skip the usual armbar fight and extend the elbow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm i
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Mounted Crucifix Armbar", "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Mounted Crucifix Armbar in BJJ. Complete guide to arm i
   "@type": "DefinedTerm",
   "name": "Mounted Crucifix Armbar",
   "description": "An elbow-hyperextension submission that capitalizes on the mounted crucifix's leg-trapped arm, the Mounted Crucifix Armbar finishes the pre-isolated limb directly while the defender's compromised frames make standard armbar escapes unavailable.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

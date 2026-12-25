@@ -4,7 +4,7 @@
 
 ---
 title: "Sumi Gaeshi | BJJ Technique | BJJ Graph"
-description: "Master Sumi Gaeshi sacrifice throw in BJJ. Learn proper entry, execution, and sweep mechanics from standing or seated guard with complete attacker and defender guides."
+description: "Sumi Gaeshi is a sacrifice throw from Judo. Grip, step offline, bring your lifting leg to their inner thigh, drop to your back and roll them over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Sumi Gaeshi sacrifice throw in BJJ. Learn proper entry, exe
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Sumi Gaeshi",
-  "description": "Master Sumi Gaeshi sacrifice throw in BJJ. Learn proper entry, execution, and sweep mechanics from standing or seated guard with complete attacker and defender guides.",
+  "description": "Sumi Gaeshi is a sacrifice throw from Judo. Grip, step offline, bring your lifting leg to their inner thigh, drop to your back and roll them over into Mount.",
   "alternateName": ["Corner Throw", "Corner Reversal"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master Sumi Gaeshi sacrifice throw in BJJ. Learn proper entry, exe
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Sumi Gaeshi", "item": "https://bjjgraph.org/Transitions/Sumi-Gaeshi" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Master Sumi Gaeshi sacrifice throw in BJJ. Learn proper entry, exe
   "@type": "DefinedTerm",
   "name": "Sumi Gaeshi",
   "description": "Sumi Gaeshi is a Judo-derived sacrifice throw in which you drop to your back and drive a lifting leg into the opponent's hip to wheel them overhead, turning a standing engagement or seated guard into a dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

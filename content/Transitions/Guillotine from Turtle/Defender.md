@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine from Turtle Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Guillotine from Turtle in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Turtle leaves your neck open to the Guillotine from Turtle. Tuck your chin, pull their choking wrist with both hands, or sit through or roll to guard."
 ---
 
 
@@ -33,7 +33,7 @@ description: "How to defend against Guillotine from Turtle in BJJ. Recognition c
     {
       "@type": "HowToStep",
       "name": "Explosive granby roll away from the choking arm to invert and recover guard position",
-      "text": "When attacker's weight is committed forward and high on your back during the base-breaking phase. Their forward commitment makes it difficult to follow your roll, and their grip may loosen during the inversion. If successful: You escape the guillotine grip entirely and recover to closed guard or half guard, reversing the positional dynamic and potentially catching the attacker in your guard",
+      "text": "When attacker's weight is committed forward and high on your back during the base-breaking phase and their grip is not locked. Their forward commitment makes it difficult to follow your roll, and their grip may loosen during the inversion. If successful: You escape the guillotine grip entirely and recover to closed guard or half guard, reversing the positional dynamic and potentially catching the attacker in your guard",
       "position": 3
     },
     {
@@ -83,7 +83,7 @@ description: "How to defend against Guillotine from Turtle in BJJ. Recognition c
       "name": "When is a granby roll right against the turtle guillotine, and when is it dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The granby roll is appropriate when the attacker's weight is committed forward and high on your back during the base-breaking phase, because their forward commitment prevents them from following your rotation. It becomes dangerous when the attacker has a deep, consolidated grip and is not committed forward, because rolling while a tight grip is locked feeds your neck directly into the choke. The test is whether you feel their weight driving forward or whether they are sitting back and squeezing. Forward weight means roll; sitting back means hand fight the grip instead."
+        "text": "The granby roll is appropriate when the attacker's weight is committed forward and high on your back during the base-breaking phase, because their forward commitment prevents them from following your rotation. It becomes dangerous when the attacker has a deep, consolidated grip and is not committed forward, because rolling while a tight grip is locked feeds your neck directly into the choke. The test is whether you feel their weight driving forward or whether they are sitting back and squeezing. Forward weight and a loose grip mean roll; a locked grip or sitting back means hand fight, and tap if the grip does not open."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Guillotine from Turtle in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine from Turtle Defender",
-  "description": "How to defend against Guillotine from Turtle in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Turtle leaves your neck open to the Guillotine from Turtle. Tuck your chin, pull their choking wrist with both hands, or sit through or roll to guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Guillotine from Turtle in BJJ. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -191,7 +191,7 @@ description: "How to defend against Guillotine from Turtle in BJJ. Recognition c
 
 Defending the guillotine from turtle is one of the most critical survival skills for any grappler who uses turtle as a recovery position. The danger of this attack stems from the fact that turtle defense naturally focuses on preventing back takes and hook insertion, which leaves the front of the neck exposed to front headlock entries. The defender must develop the ability to recognize the early stages of guillotine setup before the grip is fully locked, because defensive options decrease dramatically once a deep grip is secured. Prevention is far more effective than escape with this technique.
 
-The defensive framework operates on a timeline: early recognition allows posture-based prevention, mid-stage recognition requires active grip fighting and rotation, and late-stage defense demands explosive movement to create space or reverse position. The defender's primary weapons are chin protection, shoulder rotation toward the choking arm, active hand fighting to prevent grip consolidation, and explosive movement to change the positional dynamic before the attacker can settle into a finishing configuration. Understanding this timeline and drilling responses at each stage transforms the guillotine from a high-percentage threat into a manageable position with clear escape pathways.
+The defensive framework operates on a timeline: early recognition allows posture-based prevention, mid-stage recognition requires active grip fighting and rotation, and late-stage defense means one try at the grip with both hands, and then the tap. The defender's primary weapons are chin protection, shoulder rotation toward the choking arm, active hand fighting to prevent grip consolidation, and quick movement before the grip is locked. Understanding this timeline and drilling responses at each stage transforms the guillotine from a high-percentage threat into a manageable position with clear escape pathways.
 
 **Opponent's Starting Position**: [[Positions/Turtle]] (Top)
 
@@ -280,7 +280,7 @@ The defensive framework operates on a timeline: early recognition allows posture
 
 ### 3. Explosive granby roll away from the choking arm to invert and recover guard position
 
-- **When to use**: When attacker's weight is committed forward and high on your back during the base-breaking phase. Their forward commitment makes it difficult to follow your roll, and their grip may loosen during the inversion.
+- **When to use**: When attacker's weight is committed forward and high on your back during the base-breaking phase and their grip is not locked. Their forward commitment makes it difficult to follow your roll, and their grip may loosen during the inversion.
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: You escape the guillotine grip entirely and recover to closed guard or half guard, reversing the positional dynamic and potentially catching the attacker in your guard
 - **Risk**: If attacker follows the roll while maintaining grip, they end up in top guillotine control with superior finishing position. Poorly timed granby rolls can accelerate the choke.
@@ -308,7 +308,7 @@ Prevent the guillotine from being established through early chin tuck and should
 
 ### → [[Positions/Turtle]]
 
-Execute a well-timed granby roll when attacker commits weight forward for the base-breaking phase. Use their forward momentum against them by inverting away from the choking arm, clearing your head through the gap as you rotate. Land in guard recovery position facing the attacker. This requires precise timing and commitment to the roll.
+Execute a well-timed granby roll when attacker commits weight forward for the base-breaking phase and the grip is not locked. Use their forward momentum against them by inverting away from the choking arm, clearing your head through the gap as you rotate. Land in guard recovery position facing the attacker. This requires precise timing and commitment to the roll.
 
 
 
@@ -338,7 +338,7 @@ Execute a well-timed granby roll when attacker commits weight forward for the ba
 ### 4. Attempting to stand up when the attacker already has a deep, locked guillotine grip
 
 - **Consequence**: Standing with a locked guillotine dramatically increases the choking pressure because your body weight works against you. Many guillotine finishes occur when defenders stand into a locked choke.
-- **Correction**: Only attempt standup in the early phase before grip is consolidated. If grip is already locked, prioritize hand fighting to break the grip or granby roll to create scramble rather than standing into the choke.
+- **Correction**: Only attempt standup in the early phase before grip is consolidated. If grip is already locked, fight the hands to break the grip. Do not stand up into the choke and do not roll against a tight grip; if it does not open, tap.
 
 
 
@@ -357,7 +357,7 @@ Partner starts in turtle top and slowly initiates guillotine setup at 30% speed.
 Partner establishes front headlock control and begins threading for guillotine at 50% speed. Defender practices two-on-one grip strip on the choking wrist, focusing on the timing window between arm threading and hand connection. Partner provides moderate grip resistance. Add the head drive-through motion after grip strip. Alternate between successful strips and scenarios where strip fails to build decision-making.
 
 **Phase 3: Escape Chaining (Weeks 5-8)** - Combining defensive options into fluid escape sequences against increasing resistance
-Partner attacks guillotine from turtle at 70-80% intensity, using different setups and timing. Defender chains together chin tuck, grip strip, granby roll, and standup based on what the attacker presents. If first defense fails, immediately flow to second option. Partner varies their responses to build the defender's ability to read and react in real time. Track success rates across different defensive options.
+Partner attacks guillotine from turtle at 70-80% intensity, using different setups and timing. Defender chains together chin tuck, grip strip, granby roll, and standup based on what the attacker presents. If first defense fails, immediately flow to second option; a locked choke ends the round with a tap. Partner varies their responses to build the defender's ability to read and react in real time. Track success rates across different defensive options.
 
 **Phase 4: Live Positional Sparring (Weeks 9+)** - Applying defensive skills under full resistance in realistic scenarios
 Positional sparring starting from turtle with partner hunting guillotine as primary attack. Defender wins by escaping to guard or standing. Attacker wins by establishing guillotine control or submitting. Full resistance with progressive intensity increases. Develop ability to recognize and defend guillotine attempts while simultaneously working other turtle escape sequences. Review and refine weak points after each round.

@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Gift Wrap Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to survive and escape the Rear Naked Choke from Gift Wrap. Learn to protect the neck with one hand, recover the trapped arm, and escape to guard."
+description: "Held in Gift Wrap, protect your neck from the Rear Naked Choke first and free the trapped arm second. Keep your chin tucked, stay on your side and hip escape."
 ---
 
 
@@ -69,7 +69,7 @@ description: "How to survive and escape the Rear Naked Choke from Gift Wrap. Lea
       "name": "Gift Wrap RNC, arm past your chin, no figure-four: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This is a narrow but critical window. Use your free hand to grip the choking forearm and pull it toward the crook-of-elbow side to prevent full seating. Simultaneously turn your chin aggressively toward the elbow crook to relieve carotid pressure. Attempt to strip one hook with your legs while turning your hips to face the attacker. If you can prevent the support hand from locking behind your head, the choke cannot achieve full bilateral compression."
+        "text": "This is a narrow but critical window. Use your free hand to grip the choking forearm and pull it toward the crook-of-elbow side to prevent full seating. Simultaneously turn your chin aggressively toward the elbow crook to relieve carotid pressure. Attempt to strip one hook with your legs while turning your hips to face the attacker. If you can prevent the support hand from locking behind your head, the choke cannot achieve full bilateral compression. If it does lock, tap."
       }
     },
     {
@@ -90,7 +90,7 @@ description: "How to survive and escape the Rear Naked Choke from Gift Wrap. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Gift Wrap Defender",
-  "description": "How to survive and escape the Rear Naked Choke from Gift Wrap. Learn to protect the neck with one hand, recover the trapped arm, and escape to guard.",
+  "description": "Held in Gift Wrap, protect your neck from the Rear Naked Choke first and free the trapped arm second. Keep your chin tucked, stay on your side and hip escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,19 +115,19 @@ description: "How to survive and escape the Rear Naked Choke from Gift Wrap. Lea
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Gift-Wrap/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Gift-Wrap/Defender"
     }
   ]
 }
@@ -179,7 +179,7 @@ Defending the Rear Naked Choke from Gift Wrap is among the most difficult defens
 - Use hip escapes and shoulder rotation to create arm recovery space rather than pulling with strength
 - Time escape attempts to the attacker's grip transitions rather than fighting settled control
 - If the choking arm clears your chin, immediately grip fight the forearm before it seats fully
-- Tap early in training—the choke can produce unconsciousness in seconds once locked
+- Tap early—the choke can produce unconsciousness in seconds once locked
 
 
 </section>
@@ -211,7 +211,7 @@ Defending the Rear Naked Choke from Gift Wrap is among the most difficult defens
 - **When to use**: When the attacker commits both hands to the choke and reduces hook pressure, creating a window to turn the hips
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Escapes back control entirely and recovers to closed guard, a dramatically safer position
-- **Risk**: Turning into the attacker while the choking arm is under the chin can accelerate the choke finish
+- **Risk**: Turning into the attacker while the choking arm is under the chin can accelerate the choke finish; once the figure-four locks, tap
 
 
 
@@ -267,12 +267,12 @@ Time a hip escape to the attacker's grip transition moment and turn into them wh
 ### 3. Pulling the choking forearm down toward the chest instead of turning the chin toward the elbow crook
 
 - **Consequence**: Pulling downward has minimal mechanical advantage against the attacker's full arm strength and back expansion, exhausting your one free arm quickly
-- **Correction**: Turn your chin toward the crook of the attacker's elbow to relieve arterial pressure. This requires neck rotation, not arm strength, and is mechanically more effective than pulling the forearm away
+- **Correction**: Turn your chin toward the crook of the attacker's elbow to relieve arterial pressure. This requires neck rotation, not arm strength, and is mechanically more effective than pulling the forearm away. If the pressure on both sides stays, tap
 
 ### 4. Waiting too long to tap when the figure-four is locked and pressure is building
 
 - **Consequence**: Blood chokes can produce unconsciousness within 6-10 seconds of a locked configuration, making delayed taps dangerous
-- **Correction**: Tap immediately when you feel the figure-four lock and bilateral pressure on both sides of the neck. In training, there is no benefit to testing your resistance to unconsciousness
+- **Correction**: Tap immediately when you feel the figure-four lock and bilateral pressure on both sides of the neck. There is no benefit to testing your resistance to unconsciousness
 
 
 
@@ -291,10 +291,10 @@ Partner simulates the Gift Wrap arm trap by holding one of your arms across your
 Partner holds the Gift Wrap and practices the release-to-choke transition at slow speed. Your goal is to identify the moment the arm trap releases and immediately recover the trapped arm using hip and shoulder movement. Practice the timing of when the attacker's control is weakest during the grip change.
 
 **Phase 3: Full Escape Sequences** - Combining neck defense, arm recovery, and guard recovery
-Partner attacks the full Gift Wrap to RNC sequence at 70% resistance. Practice the complete defensive flow: defend the chin, attempt arm recovery during transition, and if the choke begins to lock, turn into the attacker to recover guard. Develop decision-making for which escape to attempt based on how far the choke has progressed.
+Partner attacks the full Gift Wrap to RNC sequence at 70% resistance. Practice the complete defensive flow: defend the chin, attempt arm recovery during transition, turn into the attacker to recover guard while the arm is not yet under your chin, and tap when the choke locks. Develop decision-making for which escape to attempt based on how far the choke has progressed.
 
 **Phase 4: Live Positional Defense** - Surviving and escaping under full resistance
-Start from Gift Wrap Bottom with full resistance. Goal is to either prevent the choke finish and recover guard, or survive long enough to force a positional reset. Develop comfort under pressure and refine tap timing—learning when continued defense is viable versus when tapping is the correct decision.
+Start from Gift Wrap Bottom with full resistance. Goal is to either prevent the choke finish and recover guard, or defend the neck long enough to force a positional reset. Develop calm under pressure and tap when the figure-four locks.
 
 
 

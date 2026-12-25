@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Escape Mounted Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the frame and escape from mounted triangle. Techniques for maintaining triangle control, recognizing escape patterns, and transitioning to armbar or remount when escape is attempted."
+description: "Against Frame and Escape Mounted Triangle, squeeze your legs and pull their head with your free hand. If the framing arm stretches out, turn it into an armbar."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Counter the frame and escape from mounted triangle. Techniques for
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Escape Mounted Triangle Defender",
-  "description": "Counter the frame and escape from mounted triangle. Techniques for maintaining triangle control, recognizing escape patterns, and transitioning to armbar or remount when escape is attempted.",
+  "description": "Against Frame and Escape Mounted Triangle, squeeze your legs and pull their head with your free hand. If the framing arm stretches out, turn it into an armbar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Counter the frame and escape from mounted triangle. Techniques for
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

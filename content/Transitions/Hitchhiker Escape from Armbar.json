@@ -1,7 +1,7 @@
 {
   "name": "Hitchhiker Escape from Armbar",
   "summary": "Hitchhiker Escape from Armbar is a rotational armbar defense where the trapped arm's thumb turns toward your own head and a committed full-body spin in that direction slides the elbow free perpendicular to the armbar's finishing plane, recovering guard.",
-  "description": "Master the Hitchhiker Escape from Armbar in BJJ. Learn the rotational escape mechanics, thumb positioning, and body rotation to safely free your arm and recover guard.",
+  "description": "Hitchhiker Escape from Armbar turns your thumb toward your head. Hold their top leg, bridge and roll that way until your elbow slides free of the lock.",
   "tags": [
     "bjj",
     "transition",
@@ -42,7 +42,7 @@
     "gi": 40,
     "nogi": 40
   },
-  "overview": "The Hitchhiker Escape is one of the most reliable armbar defense techniques in Brazilian Jiu-Jitsu, named for the distinctive thumb-up hand position that initiates the escape sequence. When caught in an armbar from the bottom position, the defender rotates their trapped arm so the thumb points toward their own head, then uses a coordinated bridge and body rotation to spin their entire body in the direction of the thumb. This rotational movement exploits a fundamental weakness in armbar mechanics: the armbar controls extension in one plane, but rotation perpendicular to that plane creates an escape vector that is extremely difficult to counter with simple squeezing.\n\nThe technique demands precise timing and full commitment. Initiating the escape too early, before the opponent has committed to the finish, wastes the element of surprise. Starting too late, after the arm is fully extended, risks joint injury. The optimal window opens when the opponent begins to elevate their hips for the finish but has not yet achieved full extension. At this moment, the defender's arm retains enough bend to generate rotational force, and the opponent's commitment to the finish creates predictable pressure that can be redirected through the rotation.\n\nStrategically, the hitchhiker escape integrates into a layered armbar defense system. It works best when combined with initial hand-clasping defense and stacking attempts that force the opponent to readjust. When those primary defenses are exhausted, the hitchhiker provides a secondary escape route that can catch even experienced armbar attackers off guard. The escape typically recovers to open guard or turtle position, requiring immediate follow-up guard recovery to prevent the opponent from re-establishing dominant position.",
+  "overview": "The Hitchhiker Escape is one of the most reliable armbar defense techniques in Brazilian Jiu-Jitsu, named for the hitchhiker's thumb, turned toward your own head, that initiates the escape sequence. When caught in an armbar from the bottom position, the defender rotates their trapped arm so the thumb points toward their own head, then uses a coordinated bridge and body rotation to spin their entire body in the direction of the thumb. This rotational movement exploits a fundamental weakness in armbar mechanics: the armbar controls extension in one plane, but rotation perpendicular to that plane creates an escape vector that is extremely difficult to counter with simple squeezing.\n\nThe technique demands precise timing and full commitment. Initiating the escape too early, before the opponent has committed to the finish, wastes the element of surprise. Starting too late, after the arm is fully extended, risks joint injury. The optimal window opens when the opponent begins to elevate their hips for the finish but has not yet achieved full extension. At this moment, the defender's arm retains enough bend to generate rotational force, and the opponent's commitment to the finish creates predictable pressure that can be redirected through the rotation.\n\nStrategically, the hitchhiker escape integrates into a layered armbar defense system. It works best when combined with initial hand-clasping defense and stacking attempts that force the opponent to readjust. When those primary defenses are exhausted, the hitchhiker provides a secondary escape route that can catch even experienced armbar attackers off guard. The escape typically recovers to open guard or turtle position, requiring immediate follow-up guard recovery to prevent the opponent from re-establishing dominant position.",
   "conditions": [
     "Opponent has established armbar control with legs across torso and face",
     "Defender's arm is not yet fully extended and elbow retains bend",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Hitchhiker Escape from Armbar Attacker",
-    "description": "Execute the Hitchhiker Escape from Armbar in BJJ. Step-by-step rotational escape mechanics covering thumb positioning, bridge timing, body rotation, and guard recovery from armbar control.",
+    "description": "The Hitchhiker Escape from Armbar takes a full turn of the body, not part of one. Keep your elbow bent, spin toward your thumb, free the arm and face them.",
     "overview": "As the attacker executing the Hitchhiker Escape, your objective is to exploit the single-plane limitation of the armbar by introducing rotation perpendicular to the extension force. The escape begins with rotating the trapped arm so the thumb points toward your own head, then committing to a full-body rotation in that direction using a coordinated hip bridge. Every element of the escape works together: the thumb rotation changes the angle of the elbow joint relative to the opponent's hips, the bridge creates momentum, the free hand controls the opponent's leg to create space, and the body rotation carries you past the danger zone where the armbar is effective. Success requires understanding that this is a whole-body movement, not merely an arm escape. Your hips, core, and legs must drive the rotation while the arm position facilitates extraction through the rotational path you create.",
     "key_principles": [
       "Thumb rotation toward your own head initiates the escape by changing the elbow joint's orientation relative to the opponent's extension plane",
@@ -449,12 +449,12 @@
       },
       {
         "question": "When should you tap instead of attempting the Hitchhiker Escape?",
-        "answer": "You should tap immediately if: the arm is already fully extended, opponent has secured strong shoulder control in addition to the armbar, you lack the necessary shoulder flexibility, or you feel sharp pain during the rotation attempt. The escape is a last resort and should never be forced if the timing window has closed or if you feel unsafe.",
-        "answer_line": "Arm fully extended or sharp pain",
+        "answer": "You should tap immediately if: the arm is already straight and you cannot bend it, opponent has secured strong shoulder control in addition to the armbar, you lack the necessary shoulder flexibility, or the turn does not take the pressure off your elbow at once. Do not wait for sharp pain. The escape is a last resort and should never be forced if the timing window has closed or if you feel unsafe.",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
-            "Whenever opponent tightens knees",
-            "As soon as rotation stalls"
+            "After the turn has failed twice",
+            "When your arm goes numb"
           ],
           "trap": [
             "Only tap after shoulder pops"
@@ -583,7 +583,7 @@
   },
   "defender": {
     "name": "Hitchhiker Escape from Armbar Defender",
-    "description": "Prevent the Hitchhiker Escape from your armbar in BJJ. Learn to recognize the thumb rotation, counter with knee squeeze and hip adjustments, and transition to belly-down armbar or mount.",
+    "description": "A Hitchhiker Escape from Armbar begins when their thumb turns to their head. Squeeze your knees and raise your hips, or follow them to a belly-down armbar.",
     "overview": "As the defender maintaining the armbar against a hitchhiker escape attempt, your objective is to prevent the rotational extraction of the trapped arm while either maintaining submission control or transitioning to an equally dominant position. The hitchhiker escape exploits the single-plane nature of the armbar by introducing perpendicular rotation, so your defensive strategy must address this rotational threat directly. This means maintaining tight knee control to prevent the body turn, keeping hips connected to the shoulder to preserve leverage, and being prepared to follow the rotation into a belly-down armbar if the escape gains momentum. Understanding the escape's mechanics from the defender's perspective allows you to recognize the attempt early and shut it down before the rotation generates enough momentum to succeed.",
     "key_principles": [
       "Maintain tight knee squeeze throughout the armbar to create friction against any rotational attempt",

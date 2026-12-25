@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Pass from Leg Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Guard Pass from Leg Entanglement in BJJ. Recognition cues, hook re-pummeling, sweep timing, and counter-attacks for the bottom player maintaining leg entanglement control."
+description: "To stop the Guard Pass from Leg Entanglement, circle your foot back in each time a hook is stripped. Follow their hips with yours and attack an exposed foot."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend the Guard Pass from Leg Entanglement in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Pass from Leg Entanglement Defender",
-  "description": "Defend the Guard Pass from Leg Entanglement in BJJ. Recognition cues, hook re-pummeling, sweep timing, and counter-attacks for the bottom player maintaining leg entanglement control.",
+  "description": "To stop the Guard Pass from Leg Entanglement, circle your foot back in each time a hook is stripped. Follow their hips with yours and attack an exposed foot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend the Guard Pass from Leg Entanglement in BJJ. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

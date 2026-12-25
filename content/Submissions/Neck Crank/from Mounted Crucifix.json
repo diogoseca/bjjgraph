@@ -1,7 +1,7 @@
 {
   "name": "Neck Crank from Mounted Crucifix",
   "summary": "The Neck Crank from Mounted Crucifix is a cervical-spine compression finish applied from mount with both of the opponent's arms leg-trapped, freeing the attacker's hands to crank the head against a pinned, frame-less torso.",
-  "description": "Master the Neck Crank from Mounted Crucifix in BJJ. Learn the cervical spine compression finish using arm-trapped control for high-percentage taps.",
+  "description": "The Neck Crank from Mounted Crucifix uses your free hands while your legs hold both their arms. Cup the skull and chin, pin your elbows and bend the neck.",
   "tags": [
     "bjj",
     "submission",
@@ -55,7 +55,7 @@
     ],
     "training_restrictions": [
       "Prohibited for white and blue belts in most academies; purple belt and above with instructor supervision recommended",
-      "Never apply full force in training—use controlled progressive pressure at 50-70% intensity maximum",
+      "Never apply full force, neither in training nor in competition: press slowly and stop at the first resistance of the neck",
       "Do not drill on partners with pre-existing cervical spine injuries, neck surgery history, or active neck pain"
     ]
   },
@@ -124,7 +124,7 @@
   ],
   "attacker": {
     "name": "from Mounted Crucifix Attacker",
-    "description": "Learn to finish the Neck Crank from Mounted Crucifix. Step-by-step head control, grip mechanics, and progressive force application for safe taps.",
+    "description": "The Neck Crank from Mounted Crucifix starts by checking both arm traps. Put your weight on their chest, anchor your elbows and draw the head to one side.",
     "overview": "Attacking the neck crank from mounted crucifix gives you a finishing option that exploits the position's defining advantage: total elimination of defensive frames. With both of the opponent's arms trapped by your legs, your hands are free to control and manipulate the head without interference. The finish requires securing a strong head grip—typically a gable grip behind the skull or a chin cup with interlocked fingers—then applying lateral flexion or forward compression against the opponent's pinned torso. The key attacking insight is that you do not need explosive force; the position's mechanical advantage means slow, steady pressure produces the tap. Your primary challenge is grip placement precision, not strength.",
     "key_principles": [
       "Secure mount stability and arm traps completely before initiating any head control for the crank",
@@ -173,16 +173,16 @@
       },
       {
         "step_number": 6,
-        "action": "Increase pressure to finish",
-        "description": "Maintain the lateral or forward drive while simultaneously sinking your hips lower to add body weight into the crank. The combination of hand pressure directing the head and hip weight pinning the torso creates a shearing force on the cervical vertebrae that produces the tap. Hold steady pressure rather than pulsing. Release immediately upon any tap signal.",
-        "timing": "2-4 seconds to tap"
+        "action": "Stop at the first resistance",
+        "description": "Maintain the lateral or forward drive while slowly sinking your hips lower to keep their chest pinned. The combination of hand pressure directing the head and hip weight pinning the torso bends the neck, and a neck gives almost no warning: at the first resistance stop, hold there and wait for the tap. If none comes, let go. Release immediately upon any tap signal.",
+        "timing": "Slowly, then hold; let go at once at the tap"
       }
     ],
     "common_counters": [
       {
         "counter": "Chin tuck and shoulder shrug to block head grip access",
         "effectiveness": "High",
-        "your_response": "Use your forearm to pry under the chin or switch to an over-the-crown grip that attacks forward flexion instead of rotation. Alternatively, threaten the armbar to force hands away from the chin.",
+        "your_response": "Do not pry at a tucked chin; switch to an over-the-crown grip and bring the head forward slowly, only to its first resistance. Alternatively, threaten the armbar to force hands away from the chin.",
         "targets_outcome": "Mounted Crucifix/Top"
       },
       {
@@ -200,7 +200,7 @@
       {
         "counter": "Head rotation to align spine with direction of force, neutralizing the crank angle",
         "effectiveness": "Low",
-        "your_response": "Switch the direction of your crank to the opposite side, or transition to forward compression by curling the chin toward the chest. The opponent cannot rotate their head faster than you can redirect grip pressure.",
+        "your_response": "Take the pressure off the neck first. Then change slowly to the opposite side, or to forward compression by curling the chin toward the chest. Never pull against a head that is turning.",
         "targets_outcome": "Mounted Crucifix/Top"
       }
     ],
@@ -213,7 +213,7 @@
       {
         "error": "Applying explosive jerking force instead of progressive pressure",
         "consequence": "Risk of catastrophic cervical spine injury to training partner, potential career-ending damage with no warning window for the tap",
-        "correction": "Apply pressure slowly over 3-5 seconds. The position's mechanical advantage means steady force produces the tap without any need for speed or violence."
+        "correction": "Apply pressure slowly over 3-5 seconds, and stop at the first resistance of the neck. The position's mechanical advantage means steady force produces the tap without any need for speed or violence."
       },
       {
         "error": "Gripping only the chin without controlling behind the skull",
@@ -245,23 +245,23 @@
       {
         "phase": "Phase 2: Controlled Pressure",
         "focus": "Progressive force application and tap recognition",
-        "description": "With partner's consent, apply light progressive pressure (30-40% intensity) to feel how the crank engages the cervical spine. Partner taps early to communicate when pressure becomes real. Develop sensitivity for the engagement point where skeletal resistance begins."
+        "description": "With partner's consent, move the head slowly and only until the neck first resists, stop there and let go. Partner taps as soon as the head begins to move. Nobody looks for the point where the bones resist."
       },
       {
         "phase": "Phase 3: Counter Recognition and Chains",
         "focus": "Responding to defensive reactions with submission chains",
-        "description": "Partner applies specific defenses (chin tuck, bridge, head rotation) at 60-70% resistance. Practice switching between neck crank, armbar, and back take based on defensive responses. Build the decision tree through live pattern recognition."
+        "description": "Partner applies specific defenses (chin tuck, bridge, head rotation) at 60-70% resistance. Practice switching between neck crank, armbar, and back take based on defensive responses, and let go of the head whenever they bridge or turn it. Build the decision tree through live pattern recognition."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",
-        "focus": "Full application from mounted crucifix at competition intensity",
-        "description": "Start from established mounted crucifix. Top player works to finish the crank or any chained submission. Bottom player defends and escapes with full resistance. Emphasize safety protocols—slow application speed remains mandatory even under competitive pressure."
+        "focus": "Full application from mounted crucifix with full resistance, the crank itself still slow",
+        "description": "Start from established mounted crucifix. Top player works toward the crank or any chained submission, stops at the first resistance of the neck, and lets go of the head whenever they bridge. Bottom player defends and escapes with full resistance. Emphasize safety protocols—slow application speed remains mandatory even under competitive pressure."
       }
     ],
     "flashcards": [
       {
         "question": "What anatomical structure does the neck crank from mounted crucifix primarily attack?",
-        "answer": "The cervical spine—specifically the intervertebral discs and facet joints between C1-C7 vertebrae. The crank applies lateral flexion or rotational force that compresses disc material on one side while stretching ligaments on the opposite side, creating pain through mechanical deformation of spinal structures. Secondary targets include the surrounding neck musculature (sternocleidomastoid, scalenes, trapezius) which are forced beyond their normal range of motion.",
+        "answer": "The cervical spine—specifically the intervertebral discs and facet joints between C1-C7 vertebrae. The crank applies lateral flexion or rotational force that compresses disc material on one side while stretching ligaments on the opposite side, creating pain through mechanical deformation of spinal structures. Secondary targets include the surrounding neck musculature (sternocleidomastoid, scalenes, trapezius) which are stretched with it.",
         "safety_critical": false,
         "answer_line": "Cervical spine discs & joints",
         "distractors": {
@@ -321,7 +321,7 @@
       },
       {
         "question": "How fast should neck crank force be applied, and why is that speed critical for safety?",
-        "answer": "Force must be applied slowly and progressively over 3-5 seconds minimum, never with explosive or jerking movements. This is critical because the cervical spine provides minimal proprioceptive warning before catastrophic failure—unlike a joint lock where the defender feels increasing pain along a gradient, spinal compression can transition from uncomfortable to structurally damaging in a fraction of a second. Slow application gives the defender adequate time to recognize the submission and tap before the injury threshold is reached.",
+        "answer": "Force must be applied slowly and progressively over 3-5 seconds minimum, never with explosive or jerking movements. This is critical because the cervical spine provides minimal proprioceptive warning before catastrophic failure: spinal compression can transition from uncomfortable to structurally damaging in a fraction of a second. Slow application gives the defender adequate time to recognize the submission and tap before the injury threshold is reached.",
         "safety_critical": true,
         "answer_line": "Slow, progressive, 3-5+ seconds",
         "distractors": {
@@ -351,7 +351,7 @@
       },
       {
         "question": "Your opponent bridges explosively as you lock the head grip in mounted crucifix—what do you do?",
-        "answer": "Post one hand briefly on the mat to ride the bridge while dropping your hips heavier onto their torso. Because their arms are trapped, the bridge lacks the structural support of a normal mount escape—they cannot post or frame. Wait for the bridge to peak and collapse, then re-secure your gable grip as they settle. The failed explosive effort actually fatigues them and creates a brief window of reduced resistance immediately after, which is the ideal moment to re-apply the crank.",
+        "answer": "Post one hand briefly on the mat to ride the bridge while dropping your hips heavier onto their torso. Because their arms are trapped, the bridge lacks the structural support of a normal mount escape—they cannot post or frame. Wait for the bridge to peak and collapse, then re-secure your gable grip as they settle. The failed explosive effort actually fatigues them and creates a brief window of reduced resistance immediately after, which is the ideal moment to take up the crank again, slowly.",
         "safety_critical": false,
         "answer_line": "Post hand, ride bridge, drop hips",
         "distractors": {
@@ -405,7 +405,7 @@
             "To save energy over the choke"
           ],
           "trap": [
-            "Never, chokes are always safer"
+            "When you want a faster finish"
           ]
         }
       }
@@ -437,8 +437,8 @@
       "Tuck your chin to your chest aggressively and shrug your shoulders to your ears—this is your only neck defense without arms",
       "Prioritize arm extraction over escaping mount; one free arm transforms your defensive options completely",
       "Time explosive hip movements to the attacker's grip transitions when their weight shifts momentarily",
-      "Never stop moving your hips—constant subtle movement prevents the attacker from settling the head grip",
-      "Tap early and without hesitation when cervical pressure engages, as the spine gives minimal warning before injury",
+      "Never stop moving your hips—constant subtle movement prevents the attacker from settling the head grip; once your head is held, hold still and tap",
+      "Tap early and without hesitation once your head is held, as the spine gives minimal warning before injury",
       "Accept transitional positions like half guard or turtle if they result in arm extraction and neck safety"
     ],
     "recognition_cues": [
@@ -457,14 +457,14 @@
       },
       {
         "action": "Explosive bridge timed with attacker's grip transition to disrupt balance and loosen arm traps",
-        "when_to_use": "When attacker shifts weight forward to reach for your head, momentarily compromising their base",
+        "when_to_use": "When attacker shifts weight forward to reach for your head, momentarily compromising their base; once your head is held, do not bridge: tap",
         "targets_outcome": "Mounted Crucifix/Top",
         "if_successful": "Disrupts the grip attempt and may create enough space to begin arm extraction from loosened leg control",
         "risk": "Failed bridge expends significant energy and may result in deeper control if attacker rides the movement"
       },
       {
         "action": "Hip escape toward one side to extract the nearer trapped arm while disrupting mount base",
-        "when_to_use": "After a bridge disrupts balance, or when attacker commits both hands to head control leaving no post",
+        "when_to_use": "After a bridge disrupts balance, or as the hands leave the mat to reach for your head. Once the head is held, hold still and tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Extracted arm can frame against the neck crank, and continued hip escaping leads to half guard or closed guard recovery",
         "risk": "Partial extraction may expose the arm to armbar if attacker switches targets mid-escape"
@@ -472,7 +472,7 @@
     ],
     "escape_paths": [
       "Extract one arm through hip movement, use it to frame against attacker's head grip, then shrimp to recover half guard or closed guard",
-      "Explosive bridge to create space, turn to turtle position with arms freed during the scramble, then rebuild guard from turtle"
+      "While no grip holds your head: explosive bridge to create space, turn to turtle position with arms freed during the scramble, then rebuild guard from turtle"
     ],
     "favorable_outcomes": [
       {
@@ -489,7 +489,7 @@
       {
         "error": "Panicking and burning energy with continuous uncontrolled bridging",
         "consequence": "Rapid energy depletion leaves you exhausted and unable to mount effective defense when a real escape opportunity arises, making the eventual submission inevitable",
-        "correction": "Conserve energy between explosive attempts. Use constant subtle hip movement to prevent settling, but save full bridges for moments when the attacker's weight shifts during grip transitions."
+        "correction": "Conserve energy between explosive attempts. Use constant subtle hip movement to prevent settling, but save full bridges for moments when the attacker's weight shifts and nobody holds your head."
       },
       {
         "error": "Extending the neck or lifting the chin away from the crank direction instead of tucking",
@@ -499,7 +499,7 @@
       {
         "error": "Failing to tap early when cervical pressure engages during training",
         "consequence": "The cervical spine transitions from uncomfortable to structurally damaged with almost no warning gradient, risking disc herniation or worse",
-        "correction": "Tap immediately when you feel any real cervical pressure. There is no 'fighting through' a neck crank safely—the risk-reward ratio makes early tapping the only intelligent choice in training."
+        "correction": "Tap immediately at the first pressure on the neck. There is no 'fighting through' a neck crank safely—the risk-reward ratio makes early tapping the only intelligent choice."
       }
     ],
     "flashcards": [
@@ -520,9 +520,9 @@
       },
       {
         "question": "When should you tap to a neck crank, and why is early tapping essential for this submission?",
-        "answer": "Tap immediately when you feel any real compressive or rotational pressure on your cervical spine—do not attempt to endure or escape once the crank engages. Unlike joint locks that provide a pain gradient before damage occurs, the cervical spine can transition from moderate discomfort to disc herniation or vertebral injury with almost no warning. The proprioceptive feedback from neck structures is poor compared to limbs, meaning by the time you feel real pain, structural damage may already be occurring. Early tapping is the only safe choice.",
+        "answer": "Tap immediately at the first pressure on your neck—do not attempt to endure or escape once the crank engages. The cervical spine can transition from moderate discomfort to disc herniation or vertebral injury with almost no warning. The proprioceptive feedback from neck structures is poor compared to limbs, meaning by the time you feel real pain, structural damage may already be occurring. Early tapping is the only safe choice.",
         "safety_critical": true,
-        "answer_line": "Immediately, no pain gradient warns",
+        "answer_line": "At the first pressure, not at pain",
         "distractors": {
           "plausible": [
             "Wait for sharp pain to appear",
@@ -550,13 +550,13 @@
       },
       {
         "question": "Your attacker has locked a gable grip behind your head—what is your best remaining defensive option?",
-        "answer": "With the grip established, your priority shifts to disrupting the finish rather than preventing the setup. Execute an explosive bridge timed to the moment the attacker begins applying cranking pressure, as their weight commitment to the finish compromises their base. Simultaneously drive your hips toward the side opposite the crank direction to create a twisting angle that reduces cervical compression. If you feel genuine spinal pressure at any point, tap immediately—once the grip is locked, the margin between defense and injury narrows rapidly.",
+        "answer": "Tap. A locked grip holds your head, and a bridge or a turn of your hips would now twist your own neck against it. Hold still and tap at once; your arms are trapped, so tap with a foot or say it. The bridge and the arm escape belong earlier, while their hands are still reaching for your head. The margin between defense and injury is too narrow.",
         "safety_critical": true,
-        "answer_line": "Bridge hard, hips away from crank",
+        "answer_line": "Hold still and tap at once",
         "distractors": {
           "plausible": [
             "Stay still and wait it out",
-            "Push attacker's chest away"
+            "Bridge hard before they crank"
           ],
           "trap": [
             "Yank your head free by force"
@@ -573,12 +573,12 @@
       {
         "phase": "Phase 2: Arm Extraction Under Pressure",
         "focus": "Hip movement timing for freeing trapped arms",
-        "description": "Partner holds mounted crucifix with moderate resistance while threatening the head grip. Defender practices timing explosive hip escapes to loosen arm traps and extract one arm. Build the coordination between bridge timing and arm extraction. Progress from 50% to 75% resistance."
+        "description": "Partner holds mounted crucifix with moderate resistance while reaching for the head without gripping it. Defender practices timing explosive hip escapes to loosen arm traps and extract one arm. Build the coordination between bridge timing and arm extraction. Progress from 50% to 75% resistance."
       },
       {
         "phase": "Phase 3: Full Defensive Sequence",
         "focus": "Connecting defense to escape under competition conditions",
-        "description": "Partner attacks the neck crank with full technical execution. Defender works the complete sequence: recognize, chin tuck, bridge to disrupt, extract arm, frame, escape to guard. Emphasize tap discipline—tap immediately when cervical pressure engages. Build comfort with the worst-case position."
+        "description": "Partner goes for the head grip with full technical execution. Until the grip is closed, defender works the complete sequence: recognize, chin tuck, bridge to disrupt, extract arm, frame, escape to guard. Once the head is held, no more bridging: tap. Build comfort with the worst-case position."
       }
     ],
     "clips": []

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Up from Ashi Garami | BJJ Technique | BJJ Graph"
-description: "Learn how to stand up from Ashi Garami in BJJ. Complete guide to disengaging leg entanglements, recovering standing position, and strategic repositioning."
+description: "Standing Up from Ashi Garami releases your lesser hooks, frames on the mat or body, drives your hips up and back and steps out of the leg exchange."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn how to stand up from Ashi Garami in BJJ. Complete guide to d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Up from Ashi Garami",
-  "description": "Learn how to stand up from Ashi Garami in BJJ. Complete guide to disengaging leg entanglements, recovering standing position, and strategic repositioning.",
+  "description": "Standing Up from Ashi Garami releases your lesser hooks, frames on the mat or body, drives your hips up and back and steps out of the leg exchange.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn how to stand up from Ashi Garami in BJJ. Complete guide to d
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Up from Ashi Garami", "item": "https://bjjgraph.org/Transitions/Standing-Up-from-Ashi-Garami" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn how to stand up from Ashi Garami in BJJ. Complete guide to d
   "@type": "DefinedTerm",
   "name": "Standing Up from Ashi Garami",
   "description": "Standing Up from Ashi Garami is a disengagement transition where the bottom leg-entanglement player systematically clears hooks, frames against the opponent, and drives the hips up and back to escape the leg-lock exchange and return to neutral standing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

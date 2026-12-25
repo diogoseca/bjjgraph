@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Squid Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent guard recovery from Squid Guard as the top player in BJJ. Guide to capitalizing on the lapel strip to advance passing position through pressure, leg redirection, and guard closure prevention."
+description: "Once the lapel is stripped, Guard Recovery from Squid Guard has to draw a leg out. Push that leg aside for a leg drag, or stand so they cannot close."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Prevent guard recovery from Squid Guard as the top player in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Squid Guard Defender",
-  "description": "Prevent guard recovery from Squid Guard as the top player in BJJ. Guide to capitalizing on the lapel strip to advance passing position through pressure, leg redirection, and guard closure prevention.",
+  "description": "Once the lapel is stripped, Guard Recovery from Squid Guard has to draw a leg out. Push that leg aside for a leg drag, or stand so they cannot close.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "Prevent guard recovery from Squid Guard as the top player in BJJ. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

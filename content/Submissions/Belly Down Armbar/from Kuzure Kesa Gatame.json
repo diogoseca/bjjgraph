@@ -1,6 +1,6 @@
 {
   "name": "Belly Down Armbar from Kuzure Kesa Gatame",
-  "description": "Master the belly down armbar finish from Kuzure Kesa Gatame. Expert guide to arm isolation, prone rotation technique, and high-percentage finishing mechanics.",
+  "description": "The Belly Down Armbar from Kuzure Kesa Gatame moves your armpit trap to both hands on the wrist. Then you swing a leg over their face and flatten out.",
   "tags": [
     "bjj",
     "submission",
@@ -22,7 +22,7 @@
     "nogi": 50
   },
   "summary": "The belly down armbar from Kuzure Kesa Gatame is a prone elbow-hyperextension finish that converts the modified scarf hold's pre-trapped arm into a submission by switching to two-on-one wrist control, stepping over the head, and rotating face-down to lever the elbow with hip drive.",
-  "overview": "The belly down armbar finish from Kuzure Kesa Gatame exploits the arm isolation inherent in the modified scarf hold to create one of the most mechanically powerful armbar finishes in grappling. Unlike belly down armbars initiated from mount or guard, the Kuzure Kesa Gatame entry provides a pre-trapped arm that eliminates the most difficult phase of armbar attacks—securing initial arm control. The practitioner transitions from the sitting scarf hold position to a prone armbar by rotating over the opponent's head while maintaining continuous wrist control, creating an exceptionally tight finishing position.\n\nThe technique's effectiveness stems from the belly down position's mechanical advantage. Once prone with the opponent's arm isolated between the knees and hips, the attacker generates extension force through hip drive rather than arm strength. This creates significantly more breaking pressure than a standard supine armbar while making the hold nearly impossible to stack or roll out of. The opponent's defensive options narrow dramatically once the belly down position is established, making early recognition and prevention the defender's primary strategy.\n\nFrom a strategic perspective, this finish serves as a high-percentage completion to the arm isolation game that begins in Kuzure Kesa Gatame. When opponents successfully defend the americana and kimura threats from the scarf hold, the belly down armbar provides a third submission pathway that uses completely different mechanics. This creates a three-way dilemma where defending one attack opens vulnerability to the others, making the Kuzure Kesa Gatame position increasingly dangerous as the attacker develops proficiency across all three finishes.",
+  "overview": "The belly down armbar finish from Kuzure Kesa Gatame exploits the arm isolation inherent in the modified scarf hold to create one of the most mechanically powerful armbar finishes in grappling. Unlike belly down armbars initiated from mount or guard, the Kuzure Kesa Gatame entry provides a pre-trapped arm that eliminates the most difficult phase of armbar attacks—securing initial arm control. The practitioner transitions from the sitting scarf hold position to a prone armbar by rotating over the opponent's head while maintaining continuous wrist control, creating an exceptionally tight finishing position.\n\nThe technique's effectiveness stems from the belly down position's mechanical advantage. Once prone with the opponent's arm isolated between the knees and hips, the attacker generates extension force through hip drive rather than arm strength. This creates significantly more pressure than a standard supine armbar while making the hold nearly impossible to stack or roll out of. The opponent's defensive options narrow dramatically once the belly down position is established, making early recognition and prevention the defender's primary strategy.\n\nFrom a strategic perspective, this finish serves as a high-percentage completion to the arm isolation game that begins in Kuzure Kesa Gatame. When opponents successfully defend the americana and kimura threats from the scarf hold, the belly down armbar provides a third submission pathway that uses completely different mechanics. This creates a three-way dilemma where defending one attack opens vulnerability to the others, making the Kuzure Kesa Gatame position increasingly dangerous as the attacker develops proficiency across all three finishes.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -128,7 +128,7 @@
   ],
   "attacker": {
     "name": "Belly Down Armbar from Kuzure Kesa Gatame Attacker",
-    "description": "How to attack with the belly down armbar from Kuzure Kesa Gatame. Step-by-step rotation, grip transitions, and finishing pressure for this prone armbar.",
+    "description": "Switching from the armpit trap to the wrist is the delicate part of the Belly Down Armbar from Kuzure Kesa Gatame. Never let the arm go as you turn.",
     "overview": "Attacking with the belly down armbar from Kuzure Kesa Gatame requires mastering the grip transition and rotation sequence that converts the scarf hold arm trap into a prone armbar finish. The key challenge lies in maintaining continuous arm control while changing your body position from sitting beside the opponent to lying face-down perpendicular to their body. Success depends on precise timing of the grip switch from armpit control to two-on-one wrist control, followed by a committed rotation that denies the opponent any window to recover their arm. The belly down position generates finishing pressure through hip extension rather than arm strength, creating a mechanically superior breaking angle that most opponents cannot resist once fully locked.",
     "key_principles": [
       "Maintain unbroken arm control throughout the entire transition from scarf hold to belly down - any gap allows arm recovery",
@@ -178,7 +178,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing extension",
-        "description": "Drive your hips forward and downward into the mat while simultaneously pulling the opponent's wrist toward your chest. This creates a lever action with your hips as the fulcrum against the back of their elbow. Apply pressure progressively - the mechanical advantage in this position is enormous and the elbow can be damaged very quickly. Keep your knees squeezed tight to prevent any arm rotation that would relieve the hyperextension angle. Maintain the finish until you receive a clear tap signal.",
+        "description": "Drive your hips forward and downward into the mat while simultaneously pulling the opponent's wrist toward your chest. This creates a lever action with your hips as the fulcrum against the back of their elbow. Apply pressure progressively - the mechanical advantage in this position is enormous and the elbow can be damaged very quickly. Keep your knees squeezed tight to prevent any arm rotation that would relieve the hyperextension angle. When the arm is straight or gives no more before that, hold there and wait for the tap.",
         "timing": "Slow and progressive, 2-4 seconds of gradual pressure increase"
       },
       {
@@ -192,13 +192,13 @@
       {
         "counter": "Opponent clasps hands together in Gable grip or S-grip to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Walk your grip down to their wrist rather than fighting the clasp directly. Use your knees to squeeze their upper arm while extending your hips to break the grip through leverage. Alternatively, peel the bottom hand by inserting your fingers under their grip and rotating it open.",
+        "your_response": "Walk your grip down to their wrist rather than fighting the clasp directly. Keep their upper arm between your knees and your hips still, and peel the bottom hand by inserting your fingers under their grip and rotating it open. The moment it opens, stop: the arm must not shoot straight.",
         "targets_outcome": "Kuzure Kesa Gatame/Top"
       },
       {
         "counter": "Opponent turns into you during the rotation phase to prevent belly down establishment",
         "effectiveness": "Medium",
-        "your_response": "If they turn before your leg clears their head, abort and return to Kuzure Kesa Gatame with improved arm control. If they turn after your leg crosses, use their turning momentum to accelerate your rotation and drop into belly down faster. Their turn actually helps complete the technique if your timing is correct.",
+        "your_response": "If they turn before your leg clears their head, abort and return to Kuzure Kesa Gatame with improved arm control. If they turn after your leg crosses, go on with your rotation in time with their turn and lower yourself to belly down slowly; press the hips only once you lie still. Their turn actually helps complete the technique if your timing is correct.",
         "targets_outcome": "Kuzure Kesa Gatame/Top"
       },
       {
@@ -210,7 +210,7 @@
       {
         "counter": "Opponent bridges explosively during the step-over phase to create a scramble",
         "effectiveness": "Low",
-        "your_response": "The bridge is poorly timed if you have committed to the rotation - your weight is already transitioning over their head. Ride the bridge by continuing your rotation and using their upward momentum to accelerate your drop to belly down. If the bridge disrupts your balance, maintain wrist control and settle into whatever top position is available.",
+        "your_response": "The bridge is poorly timed if you have committed to the rotation - your weight is already transitioning over their head. Ride the bridge by continuing your rotation, and lower yourself to belly down slowly, never dropping onto the elbow. If the bridge disrupts your balance, maintain wrist control and settle into whatever top position is available.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -233,7 +233,7 @@
       {
         "error": "Applying extension force through arm strength rather than hip drive",
         "consequence": "Insufficient breaking pressure that the opponent can resist with bicep strength, leading to a stalemate and eventual position loss from fatigue",
-        "correction": "Drive your hips forward and into the mat as the primary force generator. Your arms hold the wrist in position while your entire body weight creates the extension through hip mechanics"
+        "correction": "Drive your hips forward and into the mat as the primary force generator. Your arms hold the wrist in position while your hips create the extension slowly, without your weight on the elbow"
       },
       {
         "error": "Allowing the opponent's thumb to rotate toward the floor during the finish",
@@ -276,7 +276,7 @@
     "flashcards": [
       {
         "question": "What does the belly down armbar attack, and how does the prone position change the force?",
-        "answer": "The belly down armbar attacks the elbow joint by hyperextending it beyond its natural range, specifically stressing the ulnar collateral ligament and the joint capsule. The prone position changes force application dramatically because hip extension drives the fulcrum forward against the back of the elbow while gravity assists the extension. Unlike a supine armbar where the attacker lifts their hips upward against gravity, the belly down position uses bodyweight and hip drive in the same direction as gravity, generating substantially more breaking force with less effort.",
+        "answer": "The belly down armbar attacks the elbow joint by hyperextension: past straight it stresses the ulnar collateral ligament and the joint capsule. The prone position changes force application dramatically because hip extension drives the fulcrum forward against the back of the elbow while gravity assists the extension. Unlike a supine armbar where the attacker lifts their hips upward against gravity, the belly down position uses bodyweight and hip drive in the same direction as gravity, generating substantially more pressure with less effort, so close it slowly.",
         "safety_critical": false,
         "answer_line": "Hip drive plus gravity extend elbow",
         "distractors": {
@@ -291,7 +291,7 @@
       },
       {
         "question": "How do you know enough breaking pressure is on the elbow in the belly down finish?",
-        "answer": "Sufficient pressure indicators include feeling the opponent's arm reaching full extension with no remaining bend at the elbow, sensing the resistance transition from muscular tension to structural resistance of the ligaments, and the opponent showing clear distress signals such as tapping, vocalizing, or tensing their entire body. In training, you should never push to these structural limits. Apply pressure progressively until you feel the arm straighten and then hold position, allowing the opponent time to tap before any ligament engagement occurs.",
+        "answer": "Sufficient pressure indicators include feeling the opponent's arm reaching full extension with no remaining bend at the elbow, sensing the resistance transition from muscular tension to structural resistance of the ligaments, and the opponent showing clear distress signals such as tapping, vocalizing, or tensing their entire body. Never push to these structural limits. Apply pressure progressively until the arm is straight or gives no more before that, then hold and wait for the tap. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Arm straight, springy ligament stop",
         "distractors": {
@@ -409,7 +409,7 @@
   },
   "defender": {
     "name": "Belly Down Armbar from Kuzure Kesa Gatame Defender",
-    "description": "How to defend the belly down armbar from Kuzure Kesa Gatame. Recognition cues, early prevention, grip defense, and escape techniques for this prone armbar.",
+    "description": "Under Kuzure Kesa Gatame, the grip change is your cue against the Belly Down Armbar. Pull your elbow back, turn into them or join your hands.",
     "overview": "Defending the belly down armbar from Kuzure Kesa Gatame requires recognizing the attack during the critical transition phase when the attacker switches from scarf hold control to armbar rotation. Once the belly down position is fully established, defensive options become extremely limited due to the mechanical advantage of the prone position. The defender must identify the grip switch and rotation attempt early, then act decisively to either recover the trapped arm, turn into the attacker to prevent the rotation, or bridge to disrupt the transition. Understanding the timeline of this attack—from initial grip change through rotation to finished position—is essential for choosing the correct defensive response at each phase.",
     "key_principles": [
       "Defend the grip transition before it completes - once two-on-one wrist control is established, your defensive options decrease dramatically",
@@ -449,7 +449,7 @@
       },
       {
         "action": "Hitchhiker escape - rotate thumb toward the floor and spin your body to follow the arm, removing the hyperextension angle",
-        "when_to_use": "Late phase - when belly down is established and grip defense is failing, as a last-resort escape before the arm fully extends",
+        "when_to_use": "Late phase - belly down is established but your elbow is still bent; one try, and once the arm straightens, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Removes the hyperextension angle and allows you to spin through to a position where you can recover guard",
         "risk": "Requires precise timing and mobility - if the attacker has tight knee squeeze, the rotation may be blocked, leaving you in a worse position with an extended arm"
@@ -458,12 +458,12 @@
     "escape_paths": [
       "Retract the trapped arm during the grip transition phase before the attacker establishes two-on-one wrist control, then work standard Kuzure Kesa Gatame escapes",
       "Turn into the attacker during the step-over to prevent belly down establishment, scramble to turtle or recover closed guard",
-      "Hitchhiker escape by rotating the thumb toward the floor and spinning the body to follow the arm, removing the hyperextension angle and recovering guard"
+      "While your elbow is still bent, hitchhiker escape by rotating the thumb toward the floor and spinning the body to follow the arm, removing the hyperextension angle and recovering guard"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Execute the hitchhiker escape during the late transition phase by rotating your thumb toward the floor and spinning your entire body to follow the arm rotation. This removes the hyperextension angle and creates enough space to pull your arm free and recover closed guard as the attacker's position collapses."
+        "how": "Execute the hitchhiker escape while your elbow is still bent by rotating your thumb toward the floor and spinning your entire body to follow the arm rotation. This removes the hyperextension angle and creates enough space to pull your arm free and recover closed guard as the attacker's position collapses."
       },
       {
         "outcome": "Kuzure Kesa Gatame/Top",
@@ -525,7 +525,7 @@
       },
       {
         "question": "What defenses are available at each phase of the belly down armbar from kuzure kesa gatame?",
-        "answer": "In the early phase during grip transition, retract your trapped arm by bending the elbow sharply when armpit pressure decreases. In the mid phase during the step-over, turn aggressively into the attacker to prevent belly down establishment. In the late phase after belly down is reached, clasp hands in a Gable grip and work the hitchhiker escape by rotating your thumb toward the floor and spinning your body to follow. Each phase offers progressively fewer options, making early recognition and response essential.",
+        "answer": "In the early phase during grip transition, retract your trapped arm by bending the elbow sharply when armpit pressure decreases. In the mid phase during the step-over, turn aggressively into the attacker to prevent belly down establishment. In the late phase after belly down is reached, clasp hands in a Gable grip and work the hitchhiker escape by rotating your thumb toward the floor and spinning your body to follow. That last one works only while the elbow is still bent: once the arm straightens, tap. Each phase offers fewer options, so respond early.",
         "safety_critical": false,
         "answer_line": "Retract, turn in, then hitchhiker",
         "distractors": {
@@ -583,7 +583,7 @@
       {
         "phase": "Phase 3: Late Phase Grip Defense and Escape",
         "focus": "Clasped-hand defense and hitchhiker escape",
-        "description": "Start with belly down already established. Practice Gable grip defense under progressive extension pressure, then work the hitchhiker escape with thumb rotation and body spin. Partner applies slow, controlled pressure. Focus on tap awareness - practice tapping at appropriate thresholds before attempting escape at higher resistance levels."
+        "description": "Start with belly down already established. Practice Gable grip defense while the partner extends slowly, then the hitchhiker escape with thumb rotation and body spin, only while the elbow is bent. Partner stops the moment the arm is straight. Partner applies slow, controlled pressure. Focus on tap awareness - practice tapping at appropriate thresholds before attempting escape at higher resistance levels."
       },
       {
         "phase": "Phase 4: Full Sequence Live Defense",

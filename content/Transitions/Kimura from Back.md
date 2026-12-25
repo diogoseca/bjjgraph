@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Back | BJJ Technique | BJJ Graph"
-description: "Learn Kimura from Back in BJJ. Attack opponent's shoulder from rear triangle position with systematic grip sequences, finishing mechanics, and defensive strategies."
+description: "From Rear Triangle, the Kimura from Back takes the trapped wrist, threads your top arm for a figure four and turns their hand toward the spine."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Kimura from Back in BJJ. Attack opponent's shoulder from rea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Back",
-  "description": "Learn Kimura from Back in BJJ. Attack opponent\u0027s shoulder from rear triangle position with systematic grip sequences, finishing mechanics, and defensive strategies.",
+  "description": "From Rear Triangle, the Kimura from Back takes the trapped wrist, threads your top arm for a figure four and turns their hand toward the spine.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Kimura from Back in BJJ. Attack opponent's shoulder from rea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kimura from Back", "item": "https://bjjgraph.org/Transitions/Kimura-from-Back" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Learn Kimura from Back in BJJ. Attack opponent's shoulder from rea
   "@type": "DefinedTerm",
   "name": "Kimura from Back",
   "description": "Kimura from Back is a figure-four shoulder lock attacked from the rear triangle, isolating the opponent's already-trapped arm and rotating it toward their spine while the triangle structure denies the torso rotation and self-grips that normally defend a kimura.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -197,7 +197,7 @@ The technique exemplifies the principle of systematic attack chains from back co
 
 - **Apply rotational pressure**: Rotate the opponent's wrist toward their spine while keeping their elbow pinned to their ribcage. Mo...
 
-- **Complete submission or transition**: Continue rotating until opponent taps, or if they defend by creating space, immediately transition b...
+- **Complete submission or transition**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. If ...
 
 
 ### Common Mistakes

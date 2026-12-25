@@ -4,7 +4,7 @@
 
 ---
 title: "Turtle from Side Control Bottom Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the turtle turn execution from side control bottom. Learn frame establishment, turning mechanics, elbow-knee connection, and timing for successful positional escape."
+description: "With Turtle from Side Control Bottom, your frame makes space before any turn. Bridge, roll to your side, rise to hands and knees and start the next escape."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the turtle turn execution from side control bottom. Learn f
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turtle from Side Control Bottom Attacker",
-  "description": "Master the turtle turn execution from side control bottom. Learn frame establishment, turning mechanics, elbow-knee connection, and timing for successful positional escape.",
+  "description": "With Turtle from Side Control Bottom, your frame makes space before any turn. Bridge, roll to your side, rise to hands and knees and start the next escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the turtle turn execution from side control bottom. Learn f
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

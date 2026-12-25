@@ -4,7 +4,7 @@
 
 ---
 title: "Single Leg X to Estima Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Estima Lock entry from Single Leg X-Guard in BJJ. Recognition cues, foot extraction, knee-circle defense, and counter passing for the top player."
+description: "Single Leg X to Estima Lock targets your foot. The moment your heel is cupped, boot free or circle your knee to the mat, before your calf is clamped."
 ---
 
 
@@ -69,7 +69,7 @@ description: "How to defend the Estima Lock entry from Single Leg X-Guard in BJJ
       "name": "When should you stop trying to extract your foot and instead respect the lock by tapping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the figure-four is set, the calf is clamped, and rotational pressure is being applied to a heel that is firmly anchored, the inversion is consolidated and the ankle and Achilles are loaded. At that point further struggle risks injury with little chance of escape - tap to the rotational pressure before the joint is compromised."
+        "text": "Once the figure-four is set and the calf is clamped so that you cannot pull the heel out, tap. Do not wait until rotational pressure loads the ankle and Achilles: from there further struggle risks injury with little chance of escape."
       }
     }
   ]
@@ -82,7 +82,7 @@ description: "How to defend the Estima Lock entry from Single Leg X-Guard in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Single Leg X to Estima Lock Defender",
-  "description": "How to defend the Estima Lock entry from Single Leg X-Guard in BJJ. Recognition cues, foot extraction, knee-circle defense, and counter passing for the top player.",
+  "description": "Single Leg X to Estima Lock targets your foot. The moment your heel is cupped, boot free or circle your knee to the mat, before your calf is clamped.",
   "alternateName": ["SLX to Estima Lock", "Single Leg X Estima Entry"],
   "isPartOf": {
     "@type": "WebSite",
@@ -108,7 +108,7 @@ description: "How to defend the Estima Lock entry from Single Leg X-Guard in BJJ
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Standing Escape from Reverse X-Guard",
   "summary": "The Standing Escape from Reverse X-Guard is a top-player disengagement that breaks the bottom player's grips, strips both hooks in sequence, and extracts the trapped leg to return safely to neutral standing rather than risk a sweep or leg-lock entry.",
-  "description": "Master the Standing Escape from Reverse X-Guard in BJJ. Complete guide to extracting your legs, regaining base, and returning to neutral standing safely.",
+  "description": "The Standing Escape from Reverse X-Guard controls their arms, widens your free leg and strips each hook before your caught leg steps out and away.",
   "tags": [
     "bjj",
     "transition",
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Standing Escape from Reverse X-Guard Attacker",
-    "description": "Execute the Standing Escape from Reverse X-Guard as the top player. Step-by-step guide covering grip breaks, hook removal, base recovery, and safe disengagement from inverted guard.",
+    "description": "Do not yank the leg in the Standing Escape from Reverse X-Guard. Press your hips forward, push the hook off your knee by hand, then the one at the hip.",
     "overview": "Executing the Standing Escape from Reverse X-Guard requires systematic dismantling of the bottom player's control structure through grip breaking, hook neutralization, and base recovery. The top player must resist the temptation to simply yank their legs free, as this typically results in off-balancing and sweep completion. Instead, success comes from methodical pressure application that progressively weakens the guard player's hooks and control points, followed by decisive leg extraction when the structure collapses. Understanding the bottom player's sweeping mechanics is essential for timing the escape during their vulnerable moments between attack chains.",
     "key_principles": [
       "Break controlling grips before addressing hooks—grip control enables the bottom player's entire sweeping structure",
@@ -372,7 +372,7 @@
   },
   "defender": {
     "name": "Standing Escape from Reverse X-Guard Defender",
-    "description": "Defend against the Standing Escape from Reverse X-Guard as the bottom player. Recognition cues, guard retention strategies, sweep counters, and transition options to maintain leg control.",
+    "description": "As they stand, the Standing Escape from Reverse X-Guard strips your hooks. Lift your hips and sweep toward their free leg, or curl your heels in deeper.",
     "overview": "When defending against the Standing Escape from Reverse X-Guard, the bottom player must maintain their hook connection and grip control while actively disrupting the top player's attempts to widen their base and extract their legs. The primary goal is to keep the top player locked in the guard position long enough to execute sweeps or transition to leg entanglement attacks. Recognizing the escape attempt early allows the defender to increase hook pressure, adjust grip placement, and time counter-attacks that capitalize on the top player's transitional vulnerability during the extraction sequence. Passive defense will fail—the defender must threaten sweeps and transitions constantly to prevent methodical hook removal.",
     "key_principles": [
       "Maintain constant elevating pressure through both hooks to prevent the top player from establishing a stable platform for extraction",

@@ -4,7 +4,7 @@
 
 ---
 title: "Hindulotine to Anaconda Choke | BJJ Technique | BJJ Graph"
-description: "This exploratory Hindu Control continuation retains New York while seeking deeper foot-and-armpit alignment; the controller-seat label does not establish a physical sweep."
+description: "Hindulotine to Anaconda Choke is exploratory, reported by a single practitioner. It keeps New York and seeks a deeper foot and armpit line; no sweep is shown."
 ---
 
 
@@ -16,7 +16,7 @@ description: "This exploratory Hindu Control continuation retains New York while
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindulotine to Anaconda Choke",
-  "description": "This exploratory Hindu Control continuation retains New York while seeking deeper foot-and-armpit alignment; the controller-seat label does not establish a physical sweep.",
+  "description": "Hindulotine to Anaconda Choke is exploratory, reported by a single practitioner. It keeps New York and seeks a deeper foot and armpit line; no sweep is shown.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "This exploratory Hindu Control continuation retains New York while
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Hindulotine to Anaconda Choke", "item": "https://bjjgraph.org/Transitions/Hindulotine-to-Anaconda-Choke" }
   ]
 }
@@ -44,7 +44,7 @@ description: "This exploratory Hindu Control continuation retains New York while
   "@type": "DefinedTerm",
   "name": "Hindulotine to Anaconda Choke",
   "description": "This exploratory Hindu Control continuation retains New York while seeking deeper foot-and-armpit alignment; the controller-seat label does not establish a physical sweep.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

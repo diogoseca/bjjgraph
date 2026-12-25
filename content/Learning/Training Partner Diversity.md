@@ -22,7 +22,7 @@ tags: ["bjj", "learning", "training", "training-partner-diversity"]
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Learn from different partners", "item": "https://bjjgraph.org/Learning/Training-Partner-Diversity"}
   ]
 }
@@ -48,7 +48,7 @@ tags: ["bjj", "learning", "training", "training-partner-diversity"]
   "@type": "DefinedTerm",
   "name": "Learn from different partners",
   "description": "Different partners reveal which parts of your technique depend on a familiar reaction, reach, or pace.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

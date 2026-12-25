@@ -1,6 +1,6 @@
 {
   "name": "Spine Lock",
-  "description": "Master the Spine Lock submission in BJJ. Learn advanced spinal compression techniques from truck and twister control positions targeting the lumbar spine.",
+  "description": "The Spine Lock is a family of submissions from the Truck and Twister positions. It slowly bends or twists the whole spine rather than attacking one joint.",
   "summary": "The Spine Lock is a compression submission family from the 10th Planet truck and twister positions that bends or torques the opponent's spine beyond its safe range, forcing a tap through whole-column pressure rather than isolating a single joint.",
   "tags": [
     "bjj",
@@ -91,7 +91,7 @@
     },
     {
       "variation_name": "Calf Slicer to Spine Lock combination",
-      "description": "Begin with calf slicer pressure on trapped leg from Truck. If opponent is flexible or tough and doesn't tap to leg compression, maintain position and transition to spine lock by shifting hip pressure to their lower back while keeping leg secured.",
+      "description": "Begin with calf slicer pressure on trapped leg from Truck. If the leg compression brings no tap, add nothing to it: take the pressure off the calf, keep the leg secured, and move your hip pressure slowly to their lower back for the spine lock.",
       "when_to_use": "Against flexible opponents who can tolerate calf compression but are vulnerable to spinal pressure"
     },
     {

@@ -4,7 +4,7 @@
 
 ---
 title: "Recover Full Guard from Quarter Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to prevent guard recovery when passing quarter guard. Understand how to maintain pressure, block hip escapes, and capitalize on recovery attempts to complete the pass."
+description: "On top of Quarter Guard, act when they frame and turn to hip escape: drive the crossface, pin the inside knee to the mat and finish the pass to Side Control."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Learn to prevent guard recovery when passing quarter guard. Unders
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Recover Full Guard from Quarter Guard Defender",
-  "description": "Learn to prevent guard recovery when passing quarter guard. Understand how to maintain pressure, block hip escapes, and capitalize on recovery attempts to complete the pass.",
+  "description": "On top of Quarter Guard, act when they frame and turn to hip escape: drive the crossface, pin the inside knee to the mat and finish the pass to Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -113,7 +113,7 @@ description: "Learn to prevent guard recovery when passing quarter guard. Unders
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

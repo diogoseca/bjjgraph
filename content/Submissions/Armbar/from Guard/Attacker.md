@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Armbar from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Armbar from Guard attacks the elbow from your back: pull the arm across your middle, open your guard, turn sideways and raise your hips."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute Armbar from Guard in BJJ. Attacking perspective wit
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure through hip extension",
-      "text": "Keeping your hips elevated and tight to their shoulder, create pressure by gently extending your hips upward (like a small pelvic thrust) while pulling their wrist down toward your chest. The extension comes from hip movement, not from yanking the arm. The pressure should be slow, controlled, and progressive. Stop immediately at tap signal. The elbow should hyperextend over your hips as the fulcrum point.",
+      "text": "Keeping your hips elevated and tight to their shoulder, create pressure by gently extending your hips upward (like a small pelvic thrust) while pulling their wrist down toward your chest. The extension comes from hip movement, not from yanking the arm. The pressure should be slow, controlled, and progressive. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Let go immediately at the tap signal.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "How to execute Armbar from Guard in BJJ. Attacking perspective wit
       "name": "Armbar from Guard: why finish slowly and progressively in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Slow, progressive application allows your training partner adequate time to recognize the danger and tap before injury occurs. Elbow joints can be damaged in fractions of a second with explosive pressure, potentially requiring surgery and months of recovery. The elbow joint has less sensory feedback than other joints, so partners may not feel pain until structural damage is already occurring. Training is about learning and improvement, not injury, so controlled application is essential for long-term training partner relationships and safety culture."
+        "text": "Slow, progressive application allows your training partner adequate time to recognize the danger and tap before injury occurs. Elbow joints can be damaged in fractions of a second with explosive pressure, potentially requiring surgery and months of recovery. Your partner may not feel pain until structural damage is already occurring, so do not wait for a sign of pain. Training is about learning and improvement, not injury, so controlled application is essential for long-term training partner relationships and safety culture."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Armbar from Guard in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Guard Attacker",
-  "description": "How to execute Armbar from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Armbar from Guard attacks the elbow from your back: pull the arm across your middle, open your guard, turn sideways and raise your hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Armbar from Guard in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Guard",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Guard/Attacker"
     }
   ]
 }
@@ -293,7 +293,7 @@ The armbar from guard is one of the most fundamental and highest-percentage subm
 3. **Create angle and position attacking leg**: Open your guard and immediately place your left leg (opposite side to attacking arm) across the back of opponent's head and neck. Simultaneously shift your hips out at approximately 45-90 degrees to create the perpendicular angle. This leg prevents them from posturing up and escapes, while the angle gives you mechanical advantage. (Timing: Explosive transition - 1 second)
 4. **Swing second leg over and lock position**: Swing your right leg over opponent's face and lock your ankles or squeeze your knees together. Your right leg should rest on their chest or throat area while your left leg pins their head. Ensure your hips are now perpendicular to opponent's body and elevated off the mat. This configuration maximizes control and leverage. (Timing: Quick transition - 1 second)
 5. **Secure proper arm position and hip placement**: Ensure opponent's arm is between your legs with their thumb pointing up toward the ceiling. Your hips should be tight to their shoulder—imagine trying to touch your tailbone to their shoulder. Both hands should grip their wrist or forearm to prevent any arm extraction. Your knees must be squeezed together to prevent them from rotating their elbow away from danger. (Timing: Adjustment phase - 2-3 seconds)
-6. **Apply finishing pressure through hip extension**: Keeping your hips elevated and tight to their shoulder, create pressure by gently extending your hips upward (like a small pelvic thrust) while pulling their wrist down toward your chest. The extension comes from hip movement, not from yanking the arm. The pressure should be slow, controlled, and progressive. Stop immediately at tap signal. The elbow should hyperextend over your hips as the fulcrum point. (Timing: SLOW application - 3-5 seconds minimum)
+6. **Apply finishing pressure through hip extension**: Keeping your hips elevated and tight to their shoulder, create pressure by gently extending your hips upward (like a small pelvic thrust) while pulling their wrist down toward your chest. The extension comes from hip movement, not from yanking the arm. The pressure should be slow, controlled, and progressive. When the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Let go immediately at the tap signal. (Timing: SLOW application - 3-5 seconds minimum)
 
 
 </section>
@@ -321,7 +321,7 @@ The armbar from guard is one of the most fundamental and highest-percentage subm
 - **Opponent pulls elbow back toward their body before you establish angle** (Effectiveness: High) - Your Response: Maintain overhook grip on their arm and use your legs to prevent posture recovery. Consider switching to omoplata or triangle as they defend the arm, or use the pulling motion to sweep them forward. → Leads to [[Positions/Closed Guard]]
 - **Opponent stacks you by driving forward and standing up** (Effectiveness: Medium) - Your Response: Immediately shift angle further (toward their back) to prevent stacking pressure. If they complete the stack, transition to omoplata sweep or release and reguard rather than fighting from compromised position. → Leads to [[Positions/Side Control]]
 - **Opponent rotates their arm so thumb points down (hitchhiker escape)** (Effectiveness: Medium) - Your Response: Squeeze knees tighter together to prevent rotation. If they complete rotation, transition to wristlock or triangle rather than forcing compromised armbar. Can also follow their rotation and adjust to belly-down armbar. → Leads to [[Positions/Closed Guard]]
-- **Opponent locks their hands together in defensive grip** (Effectiveness: Low) - Your Response: Apply progressive hip pressure to break the grip—most grips will break under sustained pressure. Can also peel the defensive hand away by attacking the thumb, or transition to triangle while they focus on grip defense. → Leads to [[game-over]]
+- **Opponent locks their hands together in defensive grip** (Effectiveness: Low) - Your Response: Peel the defensive hand away by attacking the thumb, with your hips still. If you use hip pressure, keep it slow and stop the moment the grip opens, or transition to triangle while they focus on grip defense. → Leads to [[game-over]]
 
 
 </section>
@@ -384,7 +384,7 @@ Drill the full armbar sequence on a fully compliant partner at zero resistance. 
 Practice armbar entries from posture break, hip bump feint, triangle-to-armbar transition, and omoplata-to-armbar flow. Partner provides 30-50% resistance on posture recovery and arm extraction only. Emphasize maintaining continuous arm control through each transition and recognizing which entry to use based on partner's defensive reaction.
 
 **Phase 3: Live Finishing Under Resistance** - Finishing against active defensive responses
-Begin from established armbar position with partner defending at 70-80% using hitchhiker escape, hand clasping, stacking, and arm extraction. Focus on reading their specific defense and selecting the correct counter: knee squeeze for rotation, hip pressure for grip breaks, angle adjustment for stacking. Develop finishing sensitivity to apply progressive pressure safely under realistic conditions.
+Begin from established armbar position with partner defending at 70-80% using hitchhiker escape, hand clasping, stacking, and arm extraction. Focus on reading their specific defense and selecting the correct counter: knee squeeze for rotation, peeling with the hips still for grip breaks, angle adjustment for stacking. Develop finishing sensitivity to apply progressive pressure safely under realistic conditions.
 
 **Phase 4: Full Positional Sparring** - Complete attack cycle from guard to submission at competition intensity
 Start in closed guard with full resistance. Work the entire sequence: posture break, arm isolation, angle creation, leg positioning, and finish. Include transition options when armbar is defended: switch to triangle, omoplata, or sweep. Rounds of 5 minutes focusing on creating and capitalizing on armbar opportunities within live rolling.

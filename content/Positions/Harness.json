@@ -1,7 +1,7 @@
 {
   "name": "Harness",
   "slug": "harness",
-  "description": "Master Harness Position in BJJ - back control with seat belt grip. Complete strategic guide covering defensive escape strategies and dominant submission paths.",
+  "description": "The Harness, or seat belt, puts one arm over the shoulder and one under the far armpit with hands clasped at the chest. Back attacks are built on it.",
   "aliases": [
     "Seatbelt",
     "Seat Belt",
@@ -68,7 +68,7 @@
   ],
   "top": {
     "name": "Harness Top",
-    "description": "Master Harness Top Position in BJJ - dominant back control with seat belt grip. Learn retention strategies, submission paths, and counter-escapes with 85% advanced retention rate.",
+    "description": "Harness Top holds the back with the seat belt grip. Stay chest to back with no space between you, and the Rear Naked Choke or an armbar comes next.",
     "tags": [
       "bjj",
       "position",
@@ -80,7 +80,7 @@
       "controlling",
       "submission-platform"
     ],
-    "overview": "Harness Top Position, also known as the seat belt grip from back control, represents one of the most dominant controlling positions in Brazilian Jiu-Jitsu. This position is characterized by the top practitioner having their body positioned behind their opponent with both hooks in (or at least one hook), while maintaining a seat belt grip configuration - one arm over the shoulder and one arm under the opposite armpit, with hands clasped together on the opponent's chest or sternum. The harness grip is the fundamental control mechanism for maintaining back control and is the foundation from which elite grapplers launch their most devastating submission attacks.\n\nThe position derives its name from the seat belt-like configuration of the arms, which creates a powerful connection that is extremely difficult for the bottom player to break. Unlike other forms of back control where the grips might vary, the harness specifically refers to this over-under grip pattern that provides superior control while maintaining offensive options. The top player's chest is typically pressed against the opponent's back, with hips positioned close to maintain the hooks and prevent the opponent from turning into guard or escaping to their knees.\n\nStrategically, Harness Top Position is considered a premium scoring position (4 points in IBJJF competition) and offers the highest percentage submissions in BJJ, particularly the rear naked choke. The position allows the top player to control the opponent's upper body completely while using the hooks to prevent hip escape and control the lower body. Advanced practitioners can maintain this position almost indefinitely against lower-skilled opponents while methodically working toward submissions. The harness grip creates a dilemma for the defender - defending the choke typically opens armbar opportunities, while defending armbars often exposes the neck. This makes Harness Top Position not just a controlling position, but a true submission platform where elite competitors regularly finish matches.",
+    "overview": "Harness Top Position, also known as the seat belt grip from back control, represents one of the most dominant controlling positions in Brazilian Jiu-Jitsu. This position is characterized by the top practitioner having their body positioned behind their opponent with both hooks in (or at least one hook), while maintaining a seat belt grip configuration - one arm over the shoulder and one arm under the opposite armpit, with hands clasped together on the opponent's chest or sternum. The harness grip is the fundamental control mechanism for maintaining back control and is the foundation from which elite grapplers launch their most devastating submission attacks.\n\nThe position derives its name from the seat belt-like configuration of the arms, which creates a powerful connection that is extremely difficult for the bottom player to break. Unlike other forms of back control where the grips might vary, the harness specifically refers to this over-under grip pattern that provides superior control while maintaining offensive options. The top player's chest is typically pressed against the opponent's back, with hips positioned close to maintain the hooks and prevent the opponent from turning into guard or escaping to their knees.\n\nStrategically, Harness Top Position is considered a premium position (4 points in IBJJF competition once both hooks are in) and offers the highest percentage submissions in BJJ, particularly the rear naked choke. The position allows the top player to control the opponent's upper body completely while using the hooks to prevent hip escape and control the lower body. Advanced practitioners can maintain this position almost indefinitely against lower-skilled opponents while methodically working toward submissions. The harness grip creates a dilemma for the defender - defending the choke typically opens armbar opportunities, while defending armbars often exposes the neck. This makes Harness Top Position not just a controlling position, but a true submission platform where elite competitors regularly finish matches.",
     "state_properties": {
       "point_value": 4,
       "position_type": "Offensive/Controlling",
@@ -343,7 +343,7 @@
       },
       {
         "error": "Attacking submissions prematurely without establishing solid positional control first",
-        "consequence": "Gives opponent escape opportunities during transition, potentially losing a dominant 4-point position while attempting low-percentage submissions",
+        "consequence": "Gives opponent escape opportunities during transition, potentially losing a dominant position while attempting low-percentage submissions",
         "correction": "First secure all control elements - both hooks in, tight seat belt grip, chest connection, proper head position - before initiating submission attacks"
       }
     ],
@@ -532,7 +532,7 @@
   },
   "bottom": {
     "name": "Harness Bottom",
-    "description": "Master defensive strategies from Harness Bottom Position in BJJ. Learn systematic escapes, hand fighting techniques, and survival protocols against back control with 40-65% escape rates.",
+    "description": "Harness Bottom has an opponent on the back with an arm over the shoulder. Hold the choking wrist, keep the chin down and keep the hooks out.",
     "tags": [
       "bjj",
       "position",

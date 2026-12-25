@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Side Control to Mount in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "To block Side Control to Mount, turn your hips in and bring a knee shield across, bridge toward the side their leg leaves, or turn away with elbow tight."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Mount Defender",
-  "description": "How to defend against Side Control to Mount in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "To block Side Control to Mount, turn your hips in and bring a knee shield across, bridge toward the side their leg leaves, or turn away with elbow tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Side Control to Mount in BJJ. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -288,7 +288,7 @@ Disrupt the mount transition early by maintaining active frames, bridging during
 
 ### → [[Positions/Half Guard]]
 
-Insert your near-side knee between your bodies as the top player's first leg steps over, catching their second leg between yours before they can complete the mount. This requires timing the knee insertion during the brief window between first and second leg crossing. Even if you cannot prevent the first leg from clearing, trapping the second leg in half guard is a significant defensive success that returns you to a guard position.
+Insert your near-side knee between your bodies as the top player's first leg steps over, catching their second leg between yours before they can complete the mount. This requires timing the knee insertion during the brief window between the first leg crossing and the second knee closing in. Even if you cannot prevent the first leg from clearing, trapping the second leg in half guard is a significant defensive success that returns you to a guard position.
 
 
 

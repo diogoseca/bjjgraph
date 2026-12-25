@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Clear from Demi Guard | BJJ Technique | BJJ Graph"
-description: "Lapel Clear from Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange."
+description: "Lapel Clear from Demi Guard takes the foot off the lapel and frees the top player's knee. It leads back to a plain Open Guard, not to a finished pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Lapel Clear from Demi Guard in gi BJJ: learn the starting controls
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Clear from Demi Guard",
-  "description": "Lapel Clear from Demi Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.",
+  "description": "Lapel Clear from Demi Guard takes the foot off the lapel and frees the top player\u0027s knee. It leads back to a plain Open Guard, not to a finished pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Lapel Clear from Demi Guard in gi BJJ: learn the starting controls
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Lapel Clear from Demi Guard", "item": "https://bjjgraph.org/Transitions/Lapel-Clear-from-Demi-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Lapel Clear from Demi Guard in gi BJJ: learn the starting controls
   "@type": "DefinedTerm",
   "name": "Lapel Clear from Demi Guard",
   "description": "A lapel clear from Demi Guard removes the foot-supported fabric connection while preserving top balance, returning the exchange to ordinary open guard without claiming a completed pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 
 /**
  * THE WIN/LOSE BAR IS RETIRED (WINBAR3, v1.415.0). The owner, 2026-12-22, on "The win/lose bar during a roll": "Retire the bar
@@ -8,11 +8,12 @@ import { journey } from "../dsl"
  * the state's own Win % (V(s)), stays on the cards: under max-win the suggested card's Win % IS it (game-value-live.spec.ts), and the
  * film's seat row prints it (`currentWinView`, state-win.spec.ts).
  * This file was winbar-states.spec.ts (WINPRAC, PR #551: the bar away in every practice state and with the drawer open); its state
- * drivers are kept, and each state's claim is now "there is no bar".
+ * drivers are kept, and each state's claim is now "there is no bar". (One was dropped in v1.415.0 without being named, "a landing with
+ * its card and its moves put away"; the independent reader of PR #576 found it, and WINBAR-F, v1.416.1, brought it back.)
  *
  * ONE TEST PER STATE, at 1440x900 by mouse and 390x631 by touch (a state one size does not have is named where it is skipped). The
  * states the brief names: a roll before its first hand (the opening), when a number is due (a landing, every card's Win % worked
- * out), across a move and after its end; the free map (free roam); a reference page; every practice state (Master the game's card,
+ * out), with its card and its moves put away, across a move and after its end; the free map (free roam); a reference page; every practice state (Master the game's card,
  * its "Show article" and its article, a cloze and its look, a checkpoint, a deck, a list's drill); the side panel open and shut; and
  * opponent Off. Each state's premises are read from the screen (the drawer, the article's box, the pill's box), never from the app's
  * own answer (§6.3), and each logs a `[winbar3]` line.
@@ -208,7 +209,7 @@ async function openMaster(page: Page, j: J, touch: boolean, cloze = false) {
   await expect(page.locator(ask), "its first ask opens with no further press").toBeVisible({ timeout: 30_000 })
   await j.planSettled()
   await expect(page.locator(ask)).toBeVisible({ timeout: 30_000 })
-  for (let i = 0; i < 4 && (await page.locator("[data-reward-close]").isVisible()); i++) { await press(page, "[data-reward-close]", "put the reward away", touch); await page.waitForTimeout(150) }
+  for (let i = 0; i < 4 && (await heldReward(page)); i++) { await press(page, "[data-reward-close]", "put the reward away", touch); await page.waitForTimeout(150) }
   await j.advance(200)
 }
 
@@ -236,6 +237,19 @@ for (const V of SIZES) {
       expect({ drawer: s.drawer, alone: s.alone, article: s.article, off: s.off }, "premise: a Normal roll's landing, its page on screen, the drawer shut").toEqual({ drawer: false, alone: false, article: true, off: false })
       await noBar(page, j, "a roll, a number due")
       await winOnCards(page, j, "a landing, 3.5 s on")
+    })
+
+    test(`a roll, a landing with its card and its moves put away: no bar (${V.width})`, async ({ page }) => {
+      const j = journey(page)
+      await landed(page, j)
+      await winOnCards(page, j, "a landing, before its parts are put away")
+      if (await page.locator("[data-land-close]").isVisible()) await press(page, "[data-land-close]", "the card's ✕", V.touch)
+      await settle(j)
+      if (await page.locator("[data-hand-close]").isVisible()) await press(page, "[data-hand-close]", "the moves' ✕", V.touch)
+      await settle(j)
+      const s = await read(page)
+      expect({ card: s.card, hand: s.hand, drawer: s.drawer, article: s.article }, "premise: the card and the moves put away, the article on screen, the drawer shut").toEqual({ card: false, hand: false, drawer: false, article: true })
+      await noBar(page, j, "a landing, its card and moves put away")
     })
 
     test(`a roll, a move to the next place: no bar on any frame, and the new decision's Win % on every card (${V.width})`, async ({ page }) => {

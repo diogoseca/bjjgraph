@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle Setup | BJJ Technique | BJJ Graph"
-description: "Learn the Arm Triangle Setup from North-South in BJJ. Step-by-step head-arm configuration, hip walk mechanics, and submission chain integration."
+description: "The Arm Triangle Setup begins in North-South. You fold their near arm across the neck, slide your arm under, lock your hands and walk round to the side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Arm Triangle Setup from North-South in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle Setup",
-  "description": "Learn the Arm Triangle Setup from North-South in BJJ. Step-by-step head-arm configuration, hip walk mechanics, and submission chain integration.",
+  "description": "The Arm Triangle Setup begins in North-South. You fold their near arm across the neck, slide your arm under, lock your hands and walk round to the side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Arm Triangle Setup from North-South in BJJ. Step-by-step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Triangle Setup", "item": "https://bjjgraph.org/Transitions/Arm-Triangle-Setup" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn the Arm Triangle Setup from North-South in BJJ. Step-by-step
   "@type": "DefinedTerm",
   "name": "Arm Triangle Setup",
   "description": "The Arm Triangle Setup is a North-South top attack that isolates the opponent's near-side arm across their own neck, threads the choking arm underneath, then walks the hips to side control where the head-and-arm choke finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -188,7 +188,7 @@ The technique rewards patience and systematic grip progression. Rushing the arm 
 
 - You feel the attacker's choking-side arm sliding under your neck from the far side, threading past your jawline with their bicep contacting the side of your neck
 
-- The attacker begins walking their hips laterally toward one side while maintaining the head-and-arm grip, transitioning from perpendicular North-South toward a side control angle
+- The attacker begins walking their hips laterally toward one side while maintaining the head-and-arm grip, transitioning from in-line North-South toward a side control angle
 
 - Increased shoulder pressure driving into the side of your jaw and neck combined with a sensation of your own arm being pinned against your neck by the attacker's chest
 

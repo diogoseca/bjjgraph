@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey, masterListSeam } from "../dsl"
+import { heldReward, barTakes, journey, masterListSeam } from "../dsl"
 import { boxes, place, tapAt } from "../beside-x"
 
 /**
@@ -63,6 +63,7 @@ const SEAT = "Mount|Bottom"
 const PLACES = ["Mount|Bottom", "Side Control|Bottom", "Closed Guard|Bottom"]
 
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
+  await barTakes(page)
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
@@ -126,7 +127,7 @@ async function setup(page: Page, opts: { at?: string; live?: string; cards?: boo
   return j
 }
 async function dismissReward(page: Page, touch: boolean) {
-  for (let i = 0; i < 4 && (await page.locator("[data-reward-close]").isVisible()); i++) {
+  for (let i = 0; i < 4 && (await heldReward(page)); i++) {
     await press(page, "[data-reward-close]", "put the earned reward away", touch, false)
     await page.waitForTimeout(150)
   }

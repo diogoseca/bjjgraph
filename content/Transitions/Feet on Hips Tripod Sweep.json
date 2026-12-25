@@ -1,7 +1,7 @@
 {
   "name": "Feet on Hips Tripod Sweep",
   "summary": "The Feet on Hips Tripod Sweep is an open-guard sweep where the bottom player pushes one hip with a foot, hooks the near ankle, and pulls the far ankle to collapse the standing opponent's base backward.",
-  "description": "Master the Feet on Hips Tripod Sweep in BJJ. Learn setup, execution, timing, and counter strategies for this foundational high-percentage open guard sweep.",
+  "description": "The Feet on Hips Tripod Sweep pushes their hip with one foot, hooks the near ankle with the other and pulls the far ankle so they fall backward.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Feet on Hips Tripod Sweep Attacker",
-    "description": "Complete attacker's guide to the Feet on Hips Tripod Sweep. Step-by-step execution, timing windows, grip details, and combination strategies for this essential open guard sweep.",
+    "description": "For the Feet on Hips Tripod Sweep, grip the far ankle, slide your foot on that side down to hook the near one, and straighten the leg still on their hip.",
     "overview": "The Feet on Hips Tripod Sweep is executed from bottom position with both feet on the opponent's hips, using a three-point base destruction system to topple the standing or kneeling opponent backward. As the attacker, your goal is to coordinate three simultaneous forces—pushing one hip with your foot, hooking behind the near ankle with your other foot, and pulling the far ankle with your hand—to create an irrecoverable collapse of your opponent's base. Success depends on precise timing, explosive hip extension, and immediate follow-through to secure top position before the opponent can recover guard. The technique rewards patience in the setup phase and explosiveness in the execution phase, and becomes significantly more dangerous when combined with the sickle sweep as a paired system.",
     "key_principles": [
       "Three-point base destruction: simultaneously attack the opponent's hip and both ankles to eliminate all recovery options",
@@ -382,7 +382,7 @@
   },
   "defender": {
     "name": "Feet on Hips Tripod Sweep Defender",
-    "description": "Defend against the Feet on Hips Tripod Sweep with recognition cues, defensive responses, and counter-offense strategies. Complete guide to neutralizing this common open guard sweep.",
+    "description": "Against the Feet on Hips Tripod Sweep, stand wide and low with bent knees. Step the hooked ankle back before they push, or strip the grip on the far one.",
     "overview": "When facing the tripod sweep from feet-on-hips guard, the defender must recognize the setup early—specifically the transition of one foot from hip contact to ankle hooking position—and respond before the three-point base attack is fully established. Defensive success requires maintaining a wide, low base that resists backward toppling, active ankle mobility to deny the hook, and the awareness to convert successful defense into guard passing opportunities. Understanding the sweep mechanics helps you predict the attack timeline and react within the narrow defensive window. The tripod sweep becomes far less dangerous when the defender reads the cues early and addresses the threat proactively rather than reacting after all three contact points are established.",
     "key_principles": [
       "Maintain a wide, low base with bent knees to lower your center of gravity below the sweep's effective threshold",

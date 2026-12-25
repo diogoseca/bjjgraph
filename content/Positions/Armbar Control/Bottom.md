@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master defensive armbar control from bottom position in BJJ. Learn escape mechanics, defense strategies, and survival tactics from submission control."
+description: "Armbar Control Bottom means your arm is under attack. Keep it bent, pull your own wrist to your chest with the free hand, stay calm and stack their hips."
 ---
 
 
@@ -70,15 +70,15 @@ description: "Master defensive armbar control from bottom position in BJJ. Learn
       "name": "What happens if you straightening the attacked arm in attempt to pull out?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Creates optimal finishing angle for opponent and dramatically increases submission success rate The correct approach is: Keep elbow bent at 90 degrees or more, pull wrist toward shoulder with free hand to maintain flexion"
+        "text": "Creates optimal finishing angle for opponent and dramatically increases submission success rate The correct approach is: Keep elbow bent at a right angle or tighter, pull wrist toward shoulder with free hand to maintain flexion"
       }
     },
     {
       "@type": "Question",
-      "name": "What happens if you turning thumb downward toward the mat?",
+      "name": "What happens if you trusting a thumb turned to the ceiling to protect the elbow?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Weakens elbow joint structure making it more vulnerable to hyperextension and increasing injury risk The correct approach is: Rotate forearm so thumb points toward ceiling, creating stronger anatomical position for the elbow joint"
+        "text": "With the thumb up the elbow lies in the line of the attacker's hips, where it is most vulnerable to hyperextension The correct approach is: Keep the elbow bent and the hands connected; turn the thumb toward your own head only when you turn your whole body in the hitchhiker escape"
       }
     },
     {
@@ -86,7 +86,7 @@ description: "Master defensive armbar control from bottom position in BJJ. Learn
       "name": "What happens if you panicking and using explosive muscular effort without technique?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Depletes energy rapidly, increases injury risk, and often results in tighter opponent control The correct approach is: Stay calm, focus on systematic defensive steps: bend arm, thumb up, connect to body, then escape"
+        "text": "Depletes energy rapidly, increases injury risk, and often results in tighter opponent control The correct approach is: Stay calm, focus on systematic defensive steps: bend arm, connect to body, then escape"
       }
     },
     {
@@ -115,7 +115,7 @@ description: "Master defensive armbar control from bottom position in BJJ. Learn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Control Bottom",
-  "description": "Master defensive armbar control from bottom position in BJJ. Learn escape mechanics, defense strategies, and survival tactics from submission control.",
+  "description": "Armbar Control Bottom means your arm is under attack. Keep it bent, pull your own wrist to your chest with the free hand, stay calm and stack their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master defensive armbar control from bottom position in BJJ. Learn
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Armbar-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Armbar-Control/Bottom"
     }
   ]
 }
@@ -288,7 +288,7 @@ Mastery of armbar defense is essential for all practitioners, as the armbar is o
 <p class="section-subtitle">What are the key principles for defending Armbar Control?</p>
 
 - Keep attacked arm bent at all costs - prevent full extension of the elbow joint through constant flexion pressure
-- Thumb position toward ceiling - rotate arm so thumb points upward to strengthen elbow joint structure against hyperextension
+- Hands connected - clasp your hands or grip your own wrist to hold the bend; a thumb turned to the ceiling does not protect the elbow
 - Create connection between arm and body - use free hand to grip attacked arm's wrist and pull toward torso
 - Stack opponent's hips - drive hips forward and upward to create pressure on opponent's lower back and compromise their finishing angle
 - Control opponent's leg with free hand - grip the leg across your face to prevent them from dropping back for the finish
@@ -337,17 +337,17 @@ Mastery of armbar defense is essential for all practitioners, as the armbar is o
 ### 1. Straightening the attacked arm in attempt to pull out
 
 - ❌ **Consequence**: Creates optimal finishing angle for opponent and dramatically increases submission success rate
-- ✅ **Correction**: Keep elbow bent at 90 degrees or more, pull wrist toward shoulder with free hand to maintain flexion
+- ✅ **Correction**: Keep elbow bent at a right angle or tighter, pull wrist toward shoulder with free hand to maintain flexion
 
-### 2. Turning thumb downward toward the mat
+### 2. Trusting a thumb turned to the ceiling to protect the elbow
 
-- ❌ **Consequence**: Weakens elbow joint structure making it more vulnerable to hyperextension and increasing injury risk
-- ✅ **Correction**: Rotate forearm so thumb points toward ceiling, creating stronger anatomical position for the elbow joint
+- ❌ **Consequence**: With the thumb up the elbow lies in the line of the attacker's hips, where it is most vulnerable to hyperextension
+- ✅ **Correction**: Keep the elbow bent and the hands connected; turn the thumb toward your own head only when you turn your whole body in the hitchhiker escape
 
 ### 3. Panicking and using explosive muscular effort without technique
 
 - ❌ **Consequence**: Depletes energy rapidly, increases injury risk, and often results in tighter opponent control
-- ✅ **Correction**: Stay calm, focus on systematic defensive steps: bend arm, thumb up, connect to body, then escape
+- ✅ **Correction**: Stay calm, focus on systematic defensive steps: bend arm, connect to body, then escape
 
 ### 4. Ignoring opponent's leg across the face
 
@@ -376,14 +376,14 @@ Mastery of armbar defense is essential for all practitioners, as the armbar is o
 
 ### Progressive Armbar Escape Drill
 
-Partner applies armbar with increasing pressure levels (25%, 50%, 75%, 90%) while defender practices escape sequence. Start with arm bent, thumb up, connect hands, then execute chosen escape. Reset and repeat 5 times per pressure level. Focus on maintaining calm breathing and systematic technique application.
+Partner applies armbar with increasing pressure levels (25%, 50%, 75%, 90%) while defender practices escape sequence. Start with arm bent, connect hands, then execute chosen escape. Reset and repeat 5 times per pressure level. Focus on maintaining calm breathing and systematic technique application.
 
 **Duration**: 3 rounds of 5 minutes
 
 
 ### Armbar Defense Reaction Drill
 
-Start in various positions (mount bottom, closed guard bottom, side control bottom). Partner suddenly attacks armbar. Defender must immediately apply defensive principles: bend arm, thumb to ceiling, connect hands, control leg. Partner provides feedback on reaction speed and technical accuracy. Perform 10-15 repetitions per starting position.
+Start in various positions (mount bottom, closed guard bottom, side control bottom). Partner suddenly attacks armbar. Defender must immediately apply defensive principles: bend arm, connect hands, control leg. Partner provides feedback on reaction speed and technical accuracy. Perform 10-15 repetitions per starting position.
 
 **Duration**: 4 rounds of 4 minutes
 

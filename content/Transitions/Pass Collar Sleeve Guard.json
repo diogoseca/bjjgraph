@@ -1,6 +1,6 @@
 {
   "name": "Pass Collar Sleeve Guard",
-  "description": "Learn to pass collar sleeve guard in BJJ. Complete guide covering grip breaks, posture control, and systematic passing strategies against open guard grips.",
+  "description": "Pass Collar Sleeve Guard removes their grips one at a time, collar first. Pin the freed hand, strip the sleeve grip and drive your chest through the middle.",
   "tags": [
     "guard passing",
     "collar sleeve guard",
@@ -128,7 +128,7 @@
   ],
   "attacker": {
     "name": "Pass Collar Sleeve Guard Attacker",
-    "description": "Master the systematic approach to passing collar sleeve guard. Learn grip-breaking sequences, forward pressure timing, and centerline passing mechanics to reach side control.",
+    "description": "Pass Collar Sleeve Guard breaks the collar grip with both hands on their wrist. Stop the re-grip, strip the sleeve while driving in and clear the legs.",
     "overview": "From the passer's perspective, defeating collar sleeve guard requires a systematic approach that prioritizes grip elimination before positional advancement. The core challenge lies in breaking two interconnected grips that work together to control your posture and base while the guard player threatens sweeps and submissions. Success demands patience to complete the full grip-breaking sequence rather than rushing into passing attempts while grips remain active, which is the most common reason passes against collar sleeve guard fail at every level of competition.",
     "key_principles": [
       "Break the collar grip first since it provides the opponent's primary posture control and sweeping leverage",
@@ -417,7 +417,7 @@
   },
   "defender": {
     "name": "Pass Collar Sleeve Guard Defender",
-    "description": "Defend against collar sleeve guard passes in BJJ. Learn grip retention, re-gripping windows, counter-sweeps, and guard recovery techniques to maintain your collar sleeve guard.",
+    "description": "When a passer works to Pass Collar Sleeve Guard, take each broken grip back at once. Keep feet on hips and biceps, or close your legs around the waist.",
     "overview": "From the guard player's perspective, defending against a direct collar sleeve guard pass requires maintaining active grip fighting, recognizing passing patterns early, and having multiple contingency responses when grips are broken. The primary defensive strategy centers on re-establishing broken grips before the passer can capitalize on the momentary structural advantage. When re-gripping is not possible, the defender must transition smoothly to alternative guard positions or execute counter-attacks during the narrow timing windows created by the passer's forward commitment. Understanding the passer's sequential approach allows you to identify the most effective intervention point in their passing chain.",
     "key_principles": [
       "Grip retention through active re-gripping whenever the passer breaks your collar or sleeve control",

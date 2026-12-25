@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke from Half Guard | BJJ Submission | BJJ Graph"
-description: "Master the Buggy Choke in BJJ. Powerful half guard compression choke targeting the carotid arteries from bottom position with detailed attack and defense."
+description: "The Buggy Choke from Half Guard comes from underneath: turn into them, trap their arm against their neck, lock your grip around both and squeeze with your core."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Buggy Choke in BJJ. Powerful half guard compression cho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke from Half Guard",
-  "description": "Master the Buggy Choke in BJJ. Powerful half guard compression choke targeting the carotid arteries from bottom position with detailed attack and defense.",
+  "description": "The Buggy Choke from Half Guard comes from underneath: turn into them, trap their arm against their neck, lock your grip around both and squeeze with your core.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Buggy Choke in BJJ. Powerful half guard compression cho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Buggy Choke from Half Guard", "item": "https://bjjgraph.org/Submissions/Buggy-Choke-from-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Buggy Choke from Half Guard", "item": "https://bjjgraph.org/Submissions/Buggy-Choke/from-Half-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Buggy Choke in BJJ. Powerful half guard compression cho
   "@type": "DefinedTerm",
   "name": "Buggy Choke from Half Guard",
   "description": "The Buggy Choke from Half Guard is a bottom-position blood choke in which the attacker traps the opponent's own arm against their neck and uses shoulder and core compression to seal the carotid arteries from underneath.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -156,7 +156,7 @@ Modern no-gi competition transformed bottom half guard from a survival position 
 
 - Trap the opponent's arm to prevent defensive hand fighting and neck protection
 
-- Drive shoulder pressure into the neck while pulling with the choking arm
+- Bring the shoulder slowly against the side of the neck while pulling with the choking arm
 
 - Use your legs to control opponent's posture and prevent escape routes
 
@@ -180,9 +180,9 @@ Modern no-gi competition transformed bottom half guard from a survival position 
 
 - **Adjust Head Position**: Position your head to the opposite side of where you're choking (if choking from the right, your hea...
 
-- **Drive Shoulder and Hip Pressure**: Begin applying the choke by driving your shoulder into the side of their neck while simultaneously p...
+- **Drive Shoulder and Hip Pressure**: Begin applying the choke by bringing your shoulder slowly against the side of their neck while pulli...
 
-- **Finish with Core Engagement**: Tighten the choke by squeezing your entire core, engaging your lats, and driving continuous pressure...
+- **Finish with Core Engagement**: Tighten the choke slowly with your whole core, your lats and the shoulder at the side of their neck....
 
 
 ### Common Mistakes
@@ -270,7 +270,7 @@ Modern no-gi competition transformed bottom half guard from a survival position 
 **Buggy Choke to Electric Chair Combination**: If opponent defends the choke by freeing their trapped arm, immediately transition to the electric chair position by controlling their far leg and extending your lockdown. This creates a devastating submission chain. (When to use: When opponent successfully defends the initial choke attempt but remains in your half guard)
 
 
-**Rolling Buggy Choke**: If opponent attempts to roll away from the pressure, maintain all your grips and follow them through the roll. Often the submission actually tightens during the roll, or you can take the back if they complete the rotation. (When to use: Against explosive opponents who try to scramble out of bad positions)
+**Rolling Buggy Choke**: If opponent attempts to roll away from the pressure, keep your grips closed without squeezing and follow them through the roll: it tightens the choke by itself. Close it slowly when you both lie still, or take the back if they complete the rotation. (When to use: Against explosive opponents who try to scramble out of bad positions)
 
 
 

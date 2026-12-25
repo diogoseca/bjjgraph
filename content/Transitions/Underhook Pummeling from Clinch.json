@@ -1,7 +1,7 @@
 {
   "name": "Underhook Pummeling from Clinch",
   "summary": "Underhook pummeling from the clinch is the systematic arm-swimming battle to recover inside position, threading your forearm beneath the opponent's controlling arm to establish an underhook that grants head control, takedown entries, and back-take access.",
-  "description": "Master underhook pummeling from the clinch in BJJ. Complete guide to pummel sequences, timing windows, and hand fighting for dominant inside position control.",
+  "description": "Underhook pummeling from the clinch swims your arm back inside theirs. Make an opening, drop your elbow tight, thread through and drive your head in.",
   "tags": [
     "bjj",
     "transition",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Underhook Pummeling from Clinch Attacker",
-    "description": "Master the attacking mechanics of underhook pummeling from the disadvantaged clinch. Learn swim motion technique, timing, consolidation, and follow-up chains.",
+    "description": "Underhook Pummeling from Clinch reads their grips first, then uses a push or feint to open a lane. Once your arm is through, put your forehead on that side.",
     "overview": "Executing underhook pummeling from the disadvantaged clinch requires a systematic approach to inside position recovery. The attacker must combine precise arm mechanics with strategic pressure creation to swim underneath the opponent's controlling arms and establish dominant underhooks. Success depends on a tight elbow path, immediate consolidation through head position and hip drive, and the ability to chain follow-up techniques before the opponent can re-pummel. The attacker's goal is to transform the disadvantaged clinch position into an offensive launching pad for takedowns and positional advancement through methodical inside position recovery.",
     "key_principles": [
       "Keep the elbow tight to the ribs throughout the swim motion, threading in a compact arc that minimizes telegraph and reaction time for the opponent",
@@ -400,7 +400,7 @@
   },
   "defender": {
     "name": "Underhook Pummeling from Clinch Defender",
-    "description": "Learn to defend against underhook pummeling in the clinch. Recognition cues, counter-pummeling, overhook defense, and capitalizing on failed pummel attempts.",
+    "description": "Facing Underhook Pummeling from Clinch, hold your advantage: elbows tight, weight down on the swimming arm. Whizzer it or counter pummel at the first thread.",
     "overview": "Defending against underhook pummeling requires maintaining your established grip advantages and dominant clinch positioning. When holding the superior position through overhooks, head control, or inside ties, your primary objective is preventing the opponent from swimming underneath your controlling arms to establish underhooks that would transfer positional dominance. Effective defense combines active grip maintenance with constant downward pressure, immediate counter-pummeling when you feel the swim beginning, and the ability to capitalize on the opponent's openings during their swim attempts to advance your own position through body lock establishment or takedown entries.",
     "key_principles": [
       "Maintain active overhook pressure that loads weight downward onto the opponent's swimming arm, making the swim mechanically difficult",

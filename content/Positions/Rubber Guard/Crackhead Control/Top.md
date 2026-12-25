@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control Top | BJJ Position Guide | BJJ Graph"
-description: "Crackhead Control top perspective: Avoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem."
+description: "Crackhead Control Top feels a second leg climb behind your head. Keep your elbows compact, frame early at the hip and undo the high legs before you stand."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Crackhead Control top perspective: Avoid extending an arm between 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control Top",
-  "description": "Crackhead Control top perspective: Avoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem.",
+  "description": "Crackhead Control Top feels a second leg climb behind your head. Keep your elbows compact, frame early at the hip and undo the high legs before you stand.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -116,13 +116,13 @@ description: "Crackhead Control top perspective: Avoid extending an arm between 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Crackhead Control Top",
-      "item": "https://bjjgraph.org/Positions/Crackhead-Control-Top"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Crackhead-Control/Top"
     }
   ]
 }

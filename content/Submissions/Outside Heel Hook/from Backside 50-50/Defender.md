@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Backside 50-50 Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Outside Heel Hook from Backside 50-50 in BJJ. Complete guide covering recognition cues, heel protection, grip stripping, escape paths, and survival strategies."
+description: "The Outside Heel Hook from Backside 50-50 finds you turned away from them. Turn the knee inward to hide the heel, keep your hips moving and face them."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Defend the Outside Heel Hook from Backside 50-50 in BJJ. Complete 
       "name": "Why is turning away from the attacker during a heel hook attempt the most dangerous defensive error?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Turning away from the attacker adds your own body's rotational momentum to the attacker's heel hook rotation. This compounds the rotational force on your knee ligaments, potentially doubling or tripling the torque applied. Because knee ligaments fail without adequate pain warning, this amplified force can cause instant structural damage. Always rotate toward the attacker to reduce the rotational differential, or remain stationary while working grip defense."
+        "text": "Turning away from the attacker adds your own body's rotational momentum to the attacker's heel hook rotation. This compounds the rotational force on your knee ligaments, potentially doubling or tripling the torque applied. Because knee ligaments fail without adequate pain warning, this amplified force can cause instant structural damage. Before the heel turns, rotate toward the attacker or stay still and work on the grips; once it turns, do not move, tap."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defend the Outside Heel Hook from Backside 50-50 in BJJ. Complete 
       "name": "At what point should you tap to an Outside Heel Hook in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately upon feeling any rotational pressure on your knee joint during training. Do not wait for pain, as heel hooks can cause ligament tears before pain signals reach your brain. The moment you feel your knee being twisted against its natural range of motion, or the moment you recognize that the attacker has a secured reinforced grip with their elbow inside your thigh and rotation has begun, you should tap. Protecting your knees for decades of training is more valuable than any single training exchange."
+        "text": "Tap immediately upon feeling any rotational pressure on your knee joint, in competition too. Do not wait for pain, as heel hooks can cause ligament tears before pain signals reach your brain. The moment you feel your knee being twisted against its natural range of motion, or the moment you recognize that the attacker has a secured reinforced grip with their elbow inside your thigh and rotation has begun, you should tap. Protecting your knees for decades of training is more valuable than any single training exchange."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend the Outside Heel Hook from Backside 50-50 in BJJ. Complete 
       "name": "When is it appropriate to attempt a counter heel hook on the attacker's leg as a defensive strategy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Counter-attacking the attacker's heel is appropriate only when they have committed both hands heavily to your heel and their own legs become exposed within your entanglement. This typically happens when they are so focused on finishing your heel that they neglect their own leg defense. However, this is a high-risk strategy—if you reach for their heel while yours is exposed, you may get finished first. Only attempt the counter when your own heel is hidden and the attacker's heel is clearly accessible."
+        "text": "Counter-attacking the attacker's heel is appropriate only while your own heel is hidden and their hands do not hold it, and their legs are exposed within your entanglement. This typically happens when they are so focused on reaching for your heel that they neglect their own leg defense. However, this is a high-risk strategy: once their hands hold your heel, do not race them, defend it first, and tap as soon as it turns."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "Defend the Outside Heel Hook from Backside 50-50 in BJJ. Complete 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Backside 50-50 Defender",
-  "description": "Defend the Outside Heel Hook from Backside 50-50 in BJJ. Complete guide covering recognition cues, heel protection, grip stripping, escape paths, and survival strategies.",
+  "description": "The Outside Heel Hook from Backside 50-50 finds you turned away from them. Turn the knee inward to hide the heel, keep your hips moving and face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Defend the Outside Heel Hook from Backside 50-50 in BJJ. Complete 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Backside-50-50/Defender"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Backside-50-50/Defender"
     }
   ]
 }
@@ -178,7 +178,7 @@ description: "Defend the Outside Heel Hook from Backside 50-50 in BJJ. Complete 
 
 <section id="overview" class="content-section">
 
-Defending the Outside Heel Hook from Backside 50-50 is one of the most challenging defensive scenarios in modern leg lock grappling. The defender faces the dual threat of a high-percentage submission combined with significant positional disadvantage—they are turned away with their trapped knee line controlled with limited visual feedback on the attacker's grip progression. Survival depends on early recognition of the attack sequence, immediate heel protection through internal knee rotation, aggressive grip fighting to prevent the attacker from establishing the finishing configuration, and systematic work toward position improvement or leg extraction. The window for successful defense narrows rapidly once the attacker secures a clean two-handed heel grip, making preemptive defensive habits and early recognition essential. Defenders must accept that tapping early to heel hooks in training is not weakness but intelligent self-preservation, given the minimal pain warning these submissions provide before catastrophic knee injury.
+Defending the Outside Heel Hook from Backside 50-50 is one of the most challenging defensive scenarios in modern leg lock grappling. The defender faces the dual threat of a high-percentage submission combined with significant positional disadvantage—they are turned away with their trapped knee line controlled with limited visual feedback on the attacker's grip progression. Survival depends on early recognition of the attack sequence, immediate heel protection through internal knee rotation, aggressive grip fighting to prevent the attacker from establishing the finishing configuration, and systematic work toward position improvement or leg extraction. The window for successful defense narrows rapidly once the attacker secures a clean two-handed heel grip, making preemptive defensive habits and early recognition essential. Defenders must accept that tapping early to heel hooks is not weakness but intelligent self-preservation, given the minimal pain warning these submissions provide before catastrophic knee injury.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] (Top)
 
@@ -232,8 +232,8 @@ Defending the Outside Heel Hook from Backside 50-50 is one of the most challengi
 - Grip prevention over grip breaking: Invest energy in preventing the attacker from establishing the initial heel cup grip rather than trying to break an already-established reinforced grip configuration
 - Hip mobility maintenance: Constant hip movement prevents the attacker from settling into optimal finishing position and creates opportunities for rotation or extraction escapes
 - Early recognition saves ligaments: Detect the heel hook setup during the attacker's grip establishment phase when defense is still viable, not during the rotation phase when structural damage may already be occurring
-- Tap early and protect your training career: Heel hooks provide minimal proprioceptive warning before ligament failure, making early tapping in training essential for long-term joint health
-- Rotate toward the attack direction: Turn your body toward the attacker to neutralize rotational pressure on the knee rather than turning away, which amplifies the rotational force
+- Tap early and protect your training career: Heel hooks provide minimal proprioceptive warning before ligament failure, so tap as soon as the heel turns, in training and in competition alike
+- Rotate toward the attack direction: As the grip closes, before the heel turns, turn your body toward the attacker and never away, which adds to the force; once the heel turns, tap
 
 
 </section>
@@ -286,7 +286,7 @@ Defending the Outside Heel Hook from Backside 50-50 is one of the most challengi
 
 - Rotate entire body toward the attacker during the grip establishment phase, converting the asymmetric backside 50-50 to standard 50-50 where defensive options are significantly better and the positional hierarchy is more neutral
 - Extract trapped leg through internal hip rotation combined with explosive bridging and framing against attacker's hips, recovering to open guard or standing when attacker's knee-line control is momentarily reduced
-- Counter-attack the attacker's own heel when they overcommit both hands to your heel, creating a mutual threat that forces them to release your heel to defend their own knee
+- Counter-attack the attacker's own heel only while yours is still hidden and they reach for it with both hands, creating a mutual threat; once they hold your heel, do not race them
 
 
 </section>
@@ -323,12 +323,12 @@ Bridge explosively when the attacker lightens knee-line control to transition ha
 ### 2. Turning away from the attacker during the heel hook attempt, rotating the body in the direction that amplifies rotational force
 
 - **Consequence**: Turning away from the attacker adds your own rotational movement to their heel hook rotation, dramatically accelerating the torque on your knee ligaments. This is the single most dangerous defensive error as it can cause instant ligament damage.
-- **Correction**: Always rotate toward the attacker, not away. Turning toward them reduces the rotational differential between your body and your trapped heel. If you must move, turn into the direction of the attack to neutralize rotational pressure rather than amplify it.
+- **Correction**: Always rotate toward the attacker, not away. Turning toward them reduces the rotational differential between your body and your trapped heel. All of this belongs before the heel turns; once it turns, do not move: tap.
 
 ### 3. Waiting too long to tap, attempting to tough out the pressure or escape during active rotation
 
 - **Consequence**: Heel hooks damage knee ligaments before significant pain signals are generated. By the time you feel sharp pain, structural damage to the LCL, ACL, or meniscus may have already occurred, potentially requiring months of rehabilitation or surgical reconstruction.
-- **Correction**: Tap immediately upon feeling rotational pressure on your knee joint during training. There is no benefit to enduring heel hook pressure in practice. In competition, the decision to continue defending is personal, but understand the risk of catastrophic and potentially career-ending knee injury.
+- **Correction**: Tap immediately upon feeling rotational pressure on your knee joint, in training and in competition alike. The knee tears before it hurts, and no match is worth that.
 
 ### 4. Using both hands for grip fighting without maintaining any frame against the attacker's body
 

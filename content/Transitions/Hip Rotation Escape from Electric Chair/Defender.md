@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Rotation Escape from Electric Chair Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the hip rotation escape from Electric Chair in BJJ. Learn to recognize, prevent, and capitalize on failed electric chair bail-out attempts for positional advancement."
+description: "The Hip Rotation Escape from Electric Chair shows when the lockdown loosens. Crossface and pin the hips to block the spin, or backstep to pass before turtle."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Defend against the hip rotation escape from Electric Chair in BJJ.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Rotation Escape from Electric Chair Defender",
-  "description": "Defend against the hip rotation escape from Electric Chair in BJJ. Learn to recognize, prevent, and capitalize on failed electric chair bail-out attempts for positional advancement.",
+  "description": "The Hip Rotation Escape from Electric Chair shows when the lockdown loosens. Crossface and pin the hips to block the spin, or backstep to pass before turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "Defend against the hip rotation escape from Electric Chair in BJJ.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

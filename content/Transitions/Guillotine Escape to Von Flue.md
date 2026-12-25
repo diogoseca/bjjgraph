@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Escape to Von Flue | BJJ Technique | BJJ Graph"
-description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete guide to countering bottom guillotine attempts with shoulder pressure from side control."
+description: "The Guillotine Escape to Von Flue turns their own grip on them: pass their guard while they hold on, then drive your shoulder into the side of their neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Escape to Von Flue",
-  "description": "Master the Guillotine Escape to Von Flue choke in BJJ. Complete guide to countering bottom guillotine attempts with shoulder pressure from side control.",
+  "description": "The Guillotine Escape to Von Flue turns their own grip on them: pass their guard while they hold on, then drive your shoulder into the side of their neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete gu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Guillotine Escape to Von Flue", "item": "https://bjjgraph.org/Transitions/Guillotine-Escape-to-Von-Flue" }
   ]
 }
@@ -76,8 +76,8 @@ description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete gu
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Guillotine Escape to Von Flue",
-  "description": "The Guillotine Escape to Von Flue is a counter to a bottom-guard guillotine in which the trapped top player passes toward the choking-arm side and drives shoulder pressure into the exposed carotid, weaponizing the opponent's own grip into a Von Flue choke.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "The Guillotine Escape to Von Flue is a counter to a bottom-guard guillotine in which the trapped top player passes away from the choking arm and drives shoulder pressure into the exposed carotid, weaponizing the opponent's own grip into a Von Flue choke.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -94,9 +94,9 @@ description: "Master the Guillotine Escape to Von Flue choke in BJJ. Complete gu
 
 <section id="overview" class="content-section">
 
-**The Guillotine Escape to Von Flue is a counter to a bottom-guard guillotine in which the trapped top player passes toward the choking-arm side and drives shoulder pressure into the exposed carotid, weaponizing the opponent's own grip into a Von Flue choke.**
+**The Guillotine Escape to Von Flue is a counter to a bottom-guard guillotine in which the trapped top player passes away from the choking arm and drives shoulder pressure into the exposed carotid, weaponizing the opponent's own grip into a Von Flue choke.**
 
-The Guillotine Escape to Von Flue is one of the most elegant counter-techniques in Brazilian Jiu-Jitsu, transforming a defensive survival situation into an offensive submission opportunity. When caught in a guillotine from the bottom player's guard, the top player methodically passes to side control on the choking arm side. If the bottom player stubbornly maintains their guillotine grip after the pass is completed, they inadvertently create the conditions for their own demise—the Von Flue choke. The top player drives shoulder pressure directly into the carotid artery on the side held open by the opponent's extended neck, using their own grip structure against them.
+The Guillotine Escape to Von Flue is one of the most elegant counter-techniques in Brazilian Jiu-Jitsu, transforming a defensive survival situation into an offensive submission opportunity. When caught in a guillotine from the bottom player's guard, the top player methodically passes to side control on the side away from the choking arm. If the bottom player stubbornly maintains their guillotine grip after the pass is completed, they inadvertently create the conditions for their own demise—the Von Flue choke. The top player drives shoulder pressure directly into the carotid artery on the side held open by the opponent's extended neck, using their own grip structure against them.
 
 This technique exemplifies the principle of turning defensive liability into offensive advantage. Rather than fighting to strip the guillotine grip—which burns energy and often fails—the practitioner accepts the grip and redirects the engagement into a passing sequence. The Von Flue choke works precisely because the opponent maintains their guillotine hold: their own arm compresses one side of the neck while your shoulder compresses the other. This bilateral compression creates a blood choke that can render opponents unconscious in seconds. The technique has become a staple counter at all competitive levels after numerous high-profile finishes demonstrated its reliability.
 
@@ -155,7 +155,7 @@ Strategically, the mere threat of the Von Flue forces guillotine players to reco
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute technique | Prevent or counter |
-| **Key Principles** | Pass to the choking arm side exclusively—this is the only si... | Recognize when your opponent begins passing toward your chok... |
+| **Key Principles** | Pass to the side away from the choking arm, opposite your tr... | Recognize when your opponent begins passing to the side away... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -169,7 +169,7 @@ Strategically, the mere threat of the Von Flue forces guillotine players to reco
 ### Key Principles
 
 
-- Pass to the choking arm side exclusively—this is the only side where Von Flue choke mechanics function, as your shoulder must compress the carotid opposite the opponent's forearm
+- Pass to the side away from the choking arm, opposite your trapped head—this is the only side where Von Flue choke mechanics function, as your shoulder must compress the carotid opposite the opponent's forearm
 
 - Maintain forward pressure throughout the guard pass to prevent opponent from adjusting their grip, switching variations, or re-establishing guard structure
 
@@ -187,7 +187,7 @@ Strategically, the mere threat of the Von Flue forces guillotine players to reco
 
 - **Tuck chin and protect airway**: Tuck your chin tightly against the opponent's chest to reduce choking pressure on your trachea. Crea...
 
-- **Walk hips toward the choking arm side**: Begin lateral movement by walking your hips and feet toward the side where the opponent's choking ar...
+- **Walk hips away from the choking arm**: Begin lateral movement by walking your hips and feet to the side away from the opponent's choking ar...
 
 - **Clear opponent's legs and pass guard**: Use your nearside arm to control the opponent's hip and prevent guard retention while your hips driv...
 
@@ -203,9 +203,9 @@ Strategically, the mere threat of the Von Flue forces guillotine players to reco
 ### Common Mistakes
 
 
-- **Passing to the wrong side, away from the choking arm**
+- **Passing to the wrong side, toward the choking arm**
   - Consequence: Von Flue mechanics cannot work because your shoulder is on the wrong side of their neck—you end up in side control with no submission threat while having endured the guillotine choke during the entire passing sequence
-  - Correction: Always identify which arm is the choking arm before initiating the pass. Your shoulder must press into the side of the neck opposite from where the opponent's forearm compresses—this requires passing toward the choking arm.
+  - Correction: Always identify which arm is the choking arm before initiating the pass. Your shoulder must press into the side of the neck opposite from where the opponent's forearm compresses—this requires passing away from the choking arm.
 
 - **Attempting to strip the guillotine grip before passing guard**
   - Consequence: Burns significant energy fighting their grip while remaining trapped in their guard, allowing them to adjust grip depth and increase choking pressure or transition to more dangerous variations
@@ -227,11 +227,11 @@ Strategically, the mere threat of the Von Flue forces guillotine players to reco
 ### Key Principles
 
 
-- Recognize when your opponent begins passing toward your choking arm side—this directional change is the critical signal that Von Flue is being set up
+- Recognize when your opponent begins passing to the side away from your choking arm—this directional change is the critical signal that Von Flue is being set up
 
 - Release the guillotine grip proactively when the guard pass becomes imminent rather than stubbornly holding and exposing yourself to bilateral neck compression
 
-- Use your legs actively to prevent the guard pass—close your guard, establish butterfly hooks, or create shin frames specifically on the choking arm side
+- Use your legs actively to prevent the guard pass—close your guard, establish butterfly hooks, or create shin frames specifically on your free-arm side, away from the choking arm
 
 - If maintaining the guillotine, adjust to high elbow variation which offers better finishing mechanics and makes the opponent's lateral pass more difficult to complete
 
@@ -243,7 +243,7 @@ Strategically, the mere threat of the Von Flue forces guillotine players to reco
 ### Recognition Cues
 
 
-- Opponent tucks chin and begins walking hips laterally toward your choking arm side instead of trying to posture up or strip your grip
+- Opponent tucks chin and begins walking hips laterally away from your choking arm instead of trying to posture up or strip your grip
 
 - Opponent stops attempting to break your guillotine grip and instead redirects all effort toward passing your guard laterally
 
@@ -257,7 +257,7 @@ Strategically, the mere threat of the Von Flue forces guillotine players to reco
 ### Defensive Options
 
 
-- **Release guillotine grip immediately and frame for guard recovery using both arms** - When: As soon as opponent begins clearing your guard legs while passing to the choking arm side and you cannot prevent the pass
+- **Release guillotine grip immediately and frame for guard recovery using both arms** - When: As soon as opponent begins clearing your guard legs while passing away from your choking arm and you cannot prevent the pass
 
 - **Close guard tightly around opponent's waist and increase guillotine pressure to finish before pass completes** - When: When you detect the pass attempt early and still have your legs wrapped around the opponent's waist with full guard closure
 

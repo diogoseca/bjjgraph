@@ -5,6 +5,10 @@
 // until then (U229 c). neural/src/practice-queue.src.js (`ngPracticeValue`, `ngPracticeVisits({value})`,
 // `ngPracticeOrder({flow, mastery})`), the planner's words (neural/src/gameplan.src.js) and the app's join (`planSummary`).
 //
+// Since v1.423.0 (THE DEEPER PLAN) a new thing's price is that gain PLUS half its share of the game, and what the player has met
+// comes first among near equals: tests/plan_deeper.test.mjs pins both. What this file says of FLOW's gain alone asks for it
+// (`share: 0`).
+//
 // Part 1 pins the law on worlds priced by hand. Part 2 pins the value against FLOW itself on the real wire. Part 3 pins the
 // app's join and its seven sample players (PLAN2's six and the owner's "chink in your armor"): what is due never moves, a cold
 // FLOW is today's order named, and their first 20 new things are frozen in tests/artifacts/plan_value_first20.json (content
@@ -23,7 +27,7 @@
 //   V6  the value also reorders what is due (owed worth × value)             → "what is due never moves"
 //   V7  the opponent's finish ignores your defence (ngFlowOppP returns p0)    → "your defence of a finish is priced in FLOW…" and
 //                                                                             "the chink in your armor…"
-//   V8  greedy off (the value function priced once, never again)            → "greedy: the value is asked again after every new thing…"
+//   V8  greedy off (the value function priced once, never again)            → "greedy: the value is asked again after every position's new things…"
 //   V9  the app's plan solved in the call (not lazy)                         → "lazy: no plan solves in the call that asked…"
 //   V10 the memo ignores mastery (an old value served after an answer)       → the same
 //   V11 the value priced up front, before the day is known to reach new material
@@ -124,21 +128,22 @@ test("what is due never moves", () => {
   assert.deepEqual(off.visits.slice(-2).map((x) => x.seat), ["S|Top", "Q|Top"]);
 });
 
-test("greedy: the value is asked again after every new thing, as if it were learned", () => {
-  // three positions, one new card each. Learning a1 makes b1 worth nothing more (say, the same deck reaches its cap) and c1
-  // worth more; a value read once asks b1 second, the greedy one c1
-  const items = [card("a1", "A|Top", 1), card("b1", "B|Top", 1), card("c1", "C|Top", 1)];
+test("greedy: the value is asked again after every position's new things, as if they were learned", () => {
+  // three positions, two new cards at the first. Learning them makes b1 worth nothing more (say, the same deck reaches its cap) and
+  // c1 worth more; a value read once asks b1 third, the greedy one c1. (Until v1.423.0 this ran the switch the app never set, priced
+  // again after every single thing.)
+  const items = [card("a1", "A|Top", 1), card("a2", "A|Top", 1), card("b1", "B|Top", 1), card("c1", "C|Top", 1)];
   const calls = [];
   const value = (asked) => {
     calls.push(asked.slice());
     const learnedA1 = asked.includes("a1");
-    return new Map([["a1", 0.9], ["b1", learnedA1 ? 0 : 0.5], ["c1", learnedA1 ? 0.8 : 0.3]]);
+    return new Map([["a1", 0.9], ["a2", 0.8], ["b1", learnedA1 ? 0 : 0.5], ["c1", learnedA1 ? 0.8 : 0.3]]);
   };
-  const greedy = ngPracticeVisits({ items, day: D, goal: 20, value, perItem: true });
-  assert.deepEqual(greedy.asked, ["a1", "c1", "b1"], "priced again after a1: c1 before b1");
-  assert.deepEqual(calls.map((c) => c.length).slice(0, 3), [0, 1, 2], "asked once before the first new thing, then after each");
+  const greedy = ngPracticeVisits({ items, day: D, goal: 20, value });
+  assert.deepEqual(greedy.asked, ["a1", "a2", "c1", "b1"], "priced again after the first position: c1 before b1");
+  assert.deepEqual(calls.map((c) => c.length).slice(0, 3), [0, 2, 3], "asked once before the first new thing, then after each position, never between a1 and a2");
   const once = ngPracticeVisits({ items: items.map((it) => ({ ...it, g: value([]).get(it.id) })), day: D, goal: 20, value: true });
-  assert.deepEqual(once.asked, ["a1", "b1", "c1"], "a value read once keeps its first order");
+  assert.deepEqual(once.asked, ["a1", "a2", "b1", "c1"], "a value read once keeps its first order");
 });
 
 // ── the real wire: an app built the way flow.test.mjs builds it, with the curriculum (the rating's weights) ──────────
@@ -162,7 +167,7 @@ function app(frame, rec = {}) {
 // after (setTimeout here: no frames in node). `settled` asks again until they are in, as the page's `ready` does.
 async function settled(a) {
   let p = a.planSummary();
-  for (let i = 0; i < 2000 && p && p.value && p.value.status === "pending"; i++) {
+  for (let i = 0; i < 2000 && p && p.value && (p.value.status === "pending" || p.value.status === "first"); i++) {
     await new Promise((r) => setTimeout(r, 0));
     if (!gameplanRuntime.ngPracticeCounts().pending) p = a.planSummary();
   }
@@ -204,7 +209,7 @@ test("a card's value is FLOW's gain from standing, at its λ", () => {
   const items = decks.map((dk) => ({ id: dk + "#0", kind: "card", deck: dk, seat: dk, row: null }));
   const d0 = ngFlowStart(K, { posId: NG_PQ_START }).d0, m = new Float64Array(K.deckKeys.length);
   for (const lam of [0, NG_PQ_LOSS]) {
-    const v = ngPracticeValue({ items, flow: F, mastery: (k) => a.mastery(k), game, lam });
+    const v = ngPracticeValue({ items, flow: F, mastery: (k) => a.mastery(k), game, lam, share: 0 });
     assert.equal(v.status, "ok");
     const grad = ngFlowAdjoint(K, m, lam, NG_FLOW_H, null, d0).grad;
     for (const it of items) assert.equal(v.g.get(it.id), grad[K.deckIdx.get(it.deck)] * 0.03, `λ ${lam}: ${it.deck}`);
@@ -213,16 +218,16 @@ test("a card's value is FLOW's gain from standing, at its λ", () => {
   // (the chance to lose), FLOW at λ 1; a roll that runs out counts 0. Until v1.402.0 it was the win alone (λ 0, U267 a, 7 Dec), and
   // until v1.382.0 a loss counted 3 (U229 c); LOSS1's setting never shipped, and U281's Settings row is not made
   assert.equal(NG_PQ_LOSS, 1, "no setting: \"a loss is like -1 and a win is +1\"");
-  const vd = ngPracticeValue({ items, flow: F, mastery: (k) => a.mastery(k), game }), g1 = ngFlowAdjoint(K, m, 1, NG_FLOW_H, null, d0).grad;
+  const vd = ngPracticeValue({ items, flow: F, mastery: (k) => a.mastery(k), game, share: 0 }), g1 = ngFlowAdjoint(K, m, 1, NG_FLOW_H, null, d0).grad;
   assert.equal(vd.status, "ok");
   for (const it of items) assert.equal(vd.g.get(it.id), g1[K.deckIdx.get(it.deck)] * 0.03, `a win +1, a loss -1, no λ given: ${it.deck}`);
   assert.equal(NG_PQ_START, "standing-position", "the value is measured from standing (his note; U80 b)");
   // the start and the weight are each read: another start or another weight prices the same card differently
-  const at = (o) => ngPracticeValue({ items, flow: F, mastery: () => 0, game, ...o }).g.get(items[2].id);
+  const at = (o) => ngPracticeValue({ items, flow: F, mastery: () => 0, game, share: 0, ...o }).g.get(items[2].id);
   assert.notEqual(at({}), at({ lam: 0 }), "the loss weight moves the value");
   assert.notEqual(at({}), at({ start: "mount" }) ?? null, "the start moves the value");
   // a card past the cap is worth nothing to winning; a cold FLOW prices nothing and says why
-  assert.equal(ngPracticeValue({ items, flow: F, mastery: () => NG_FLOW_MCAP, game }).g.get(items[0].id), 0);
+  assert.equal(ngPracticeValue({ items, flow: F, mastery: () => NG_FLOW_MCAP, game, share: 0 }).g.get(items[0].id), 0);
   assert.deepEqual(ngPracticeValue({ items, flow: null, mastery: () => 0, game }).status, "no-flow");
   assert.deepEqual(ngPracticeValue({ items, flow: F, mastery: () => 0, game, start: "no-such-place" }).status, "no-start");
 });
@@ -250,10 +255,11 @@ test("the app prices new things by value, and says so; a cold FLOW is today's or
   assert.deepEqual([plan.value.lam, plan.value.start], [1, "standing-position"], "a win +1, a loss -1 (LOSS4), from standing");
   const fresh = plan.fresh.filter((r) => r.kind === "new");
   assert.ok(fresh.length > 0);
-  for (const r of fresh) assert.equal(r.reason, "New cards, picked for how much they raise your chance of winning a roll from standing.");
+  for (const r of fresh) assert.equal(r.reason, "New cards, picked for how much they help you win and how often they come up in rolls.");
   // no loss weight is named (until v1.382.0 ", a loss counting as 3 wins" followed "the way you play")
   // v1.402.0 (LOSS4, the reader's M1): the clause says the rule as it is, a win +1 and a loss -1 ("raise your chance of winning" was false)
-  assert.match(plan.why, /first what most improves a roll from standing, the way you play: more wins, fewer losses; a card due in a deck/);
+  // v1.423.0 (THE DEEPER PLAN): winning and how often it comes up, and of near equals what he has met
+  assert.match(plan.why, /first what helps you win and comes up most, and of two close ones the one you have met; a card due in a deck/);
   assert.doesNotMatch(plan.why, /loss counting|counting as/);
   // FLOW cold (a boot before the payload): the order is the traffic order, field for field, and the plan says why
   const b = app("gi", players(app("gi")).one); b.flowScore = () => null;
@@ -293,7 +299,7 @@ test("the six players' first 20 new things are frozen; what is due never moves",
   for (const f of ["gi", "nogi"]) assert.deepEqual([got[f + " fresh"].order, got[f + " fresh"].value], ["worth", "ok"], `${f}: day one comes by value from standing`);
   assert.equal(got["gi returning"].value, "unused", "a day of reviews never prices anything");
   if (process.env.PLAN_VALUE_UPDATE) writeFileSync(FIRST20, JSON.stringify({
-    note: "BLEND1 (v1.340.0): the first 20 things Master the game asks PLAN2's six sample players and the owner's chink player, gi and no-gi, under the value order. " +
+    note: "BLEND1 (v1.340.0): the first 20 things Master the game asks PLAN2's six sample players and the owner's chink player, gi and no-gi, under the value order; since v1.423.0 a new thing's price takes in half its share of the game, and of near equals what the player has met comes first. " +
       "Content edits move it: regenerate with PLAN_VALUE_UPDATE=1 node --test tests/plan_blend.test.mjs and say what moved.", players: got }, null, 1) + "\n");
   // a deleted fixture is a red test, never a fresh one written to pass (BLEND1's reader)
   assert.ok(existsSync(FIRST20), "tests/artifacts/plan_value_first20.json is missing: regenerate with PLAN_VALUE_UPDATE=1 and say why");
@@ -556,7 +562,7 @@ test("More new cards on the worth plan: every row brings a card no earlier row b
 // from FLOW's own pricer (`ngPracticeValue`), never read off the plan. Mutant P2 (the pool back to the weak spots) turns it red.
 // Round 2 (PR #523's reader): every row says the value's own sentence, never a weak spot's tier (M3; mutant M3R: the weak spots'
 // reasons back); with 100 rows, why the button stops (L9)
-const WORTH_WHY = "New cards, picked for how much they raise your chance of winning a roll from standing.";
+const WORTH_WHY = "New cards, picked for how much they help you win and how often they come up in rolls.";
 test("More new cards come by value from standing (on a day of reviews, after the press), unless the player ran a comparison", async () => {
   let capped = 0;
   for (const frame of ["gi", "nogi"]) for (const who of ["fresh", "one", "white"]) {
@@ -576,7 +582,7 @@ test("More new cards come by value from standing (on a day of reviews, after the
       assert.equal(r.reason, WORTH_WHY, `${frame} ${who}: ${r.key} says why it is here in the value's words (round 2, M3)`);
     }
     if (p.more.length === 100) { capped++; assert.equal(p.moreEnd, "A session adds at most 100 new techniques", `${frame} ${who}: why it stops (L9)`); }
-    assert.match(p.why, /More new cards\u201d adds whole new techniques, first what most improves a roll from standing: more wins, fewer losses\.$/, `${frame} ${who}: the plan says it`);
+    assert.match(p.why, /More new cards\u201d adds whole new techniques, first what helps you win and comes up most\.$/, `${frame} ${who}: the plan says it`);
   }
   assert.ok(capped >= 2, `the 100-row list met (${capped} of 6)`);
   // A DAY OF REVIEWS prices nothing at its open (v1.340.0's rule, kept), yet its button promises the roll from standing; the app
@@ -640,7 +646,7 @@ test("a deck whose cards land after the value was priced is priced when read, ne
     moveSeats: a._practiceSeatsAt.mseats, flow: a.flowScore(), mastery: (k) => a.mastery(k) };
   const settle = async (decks, flow = base.flow) => {
     let o = ngPracticeOrder({ ...base, flow, decks, lazy: 1 });
-    for (let i = 0; i < 4000 && o.value && o.value.status === "pending"; i++) {
+    for (let i = 0; i < 4000 && o.value && (o.value.status === "pending" || o.value.status === "first"); i++) {   // until all of it is in
       await new Promise((r) => setTimeout(r, 0));
       if (!ngPracticeCounts().pending) o = ngPracticeOrder({ ...base, flow, decks, lazy: 1 });
     }
@@ -711,14 +717,17 @@ test("the chink in your armor: a strong player who cannot escape mount or side c
     assert.equal(plan.value && plan.value.status, "ok", frame);
     // the first positions are the two it cannot escape, each taking every new thing a position may take in a day (2 moves and
     // cards to 4: U171 a's rule); only then does the day go on, to deeper cards that add nothing more to winning (by traffic)
-    const v0 = plan.visits.slice(0, 2), rowsAt = (v) => plan.due.concat(plan.fresh).filter((r) => v.keys.includes(r.key));
+    // since v1.423.0 (THE DEEPER PLAN) a deeper card has its share of the game, so one question many places hold can come between the
+    // two (no-gi: Butterfly Half Guard's, then Mount): the first place is one of them, and both are among the first three
+    const at = plan.visits.map((v, i) => (C.CH.has(v.seat) ? i : -1)).filter((i) => i >= 0), v0 = at.map((i) => plan.visits[i]), rowsAt = (v) => plan.due.concat(plan.fresh).filter((r) => v.keys.includes(r.key));
     assert.deepEqual(v0.map((v) => v.seat).sort(), [...C.CH].sort(), `${frame}: first ${plan.visits.slice(0, 4).map((v) => v.seat).join(", ")}`);
+    assert.ok(at[0] === 0 && at[1] <= 2, `${frame}: places ${at.map((i) => i + 1).join(" and ")}`);
     for (const v of v0) {
       const n = (v.moves || []).length + rowsAt(v).reduce((x, r) => x + r.count, 0);
       assert.equal(n, 4, `${frame} ${v.seat}: a position's new things for the day`);
       for (const r of rowsAt(v)) assert.ok(C.weak(r.key), `${frame}: ${r.key} is an escape from there`);
     }
-    for (const v of plan.visits.slice(2)) for (const r of rowsAt(v)) assert.equal(a.mastery(r.key), 0.15, `${frame}: ${r.key} after them is a deck past the cap`);
+    for (const v of plan.visits.filter((v) => !v0.includes(v))) for (const r of rowsAt(v)) assert.equal(a.mastery(r.key), 0.15, `${frame}: ${r.key}, elsewhere, is a deck past the cap`);
     // and the VALUE says so on its own: of every new thing this player has, the twenty worth most to winning from standing are
     // all escapes from there, a defence of a finish among them (traffic alone would also start there, because only those two
     // positions have moves left to learn; it is the value that ranks the defence)
@@ -726,7 +735,7 @@ test("the chink in your armor: a strong player who cannot escape mount or side c
     const items = ngPracticeItems({ day: a._epochDay(), srs: a.srs, stage: a.stage, decks: a._gameplanDecks(true), game,
       seats: a._practiceSeats(game), moves: a.moves, moveSeats: a._practiceSeatsAt.mseats }).items.filter((it) => it.row == null);
     assert.ok(items.length > 1000, `${frame}: ${items.length} new things`);
-    const val = ngPracticeValue({ items, flow: F, mastery: (k) => a.mastery(k), game });
+    const val = ngPracticeValue({ items, flow: F, mastery: (k) => a.mastery(k), game, share: 0 });
     const byId = new Map(items.map((it) => [it.id, it]));
     const top = [...val.g.entries()].sort((x, y) => y[1] - x[1]).slice(0, 20).map(([id]) => byId.get(id));
     assert.ok(top.length === 20 && top.every((it) => (it.kind === "move" ? C.CH.has(it.seat) : C.weak(it.deck))),

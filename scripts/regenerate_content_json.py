@@ -681,7 +681,7 @@ REFERENCES:
 - related_content[] -> Array of objects with name/content_type/relationship (3-15 items, any type)
 
 KEY FIELDS:
-- description: One plain sentence describing the principle (70-180 characters), without promotional copy.
+- description: One plain sentence describing the principle (70-160 characters), without promotional copy.
 - summary: ONE self-contained definition sentence (~15-35 words, at most 260 characters). Explain what the principle means directly.
 - overview: 1-2 practical sentences (40-320 characters). Add an application cue; do not repeat the summary, introduce history, or praise the principle.
 - key_principles: 3-5 distinct actionable points, at most 160 characters each. Put the most useful first.
@@ -1456,7 +1456,7 @@ def create_transition_stub(name: str, from_position: str, to_position: str = Non
     failure_pos = from_position if '/' in from_position else f"{from_position}/Top"
     return {
         "name": name,
-        "description": f"TODO: Add description for {name} - must be 140-180 characters for SEO meta description validation requirements here.",
+        "description": f"TODO: Add description for {name} - must be 140-160 characters for SEO meta description validation requirements here.",
         "tags": ["bjj", "technique", "TODO"],
         "from_position": from_position,
         "outcomes": [
@@ -1473,7 +1473,7 @@ def create_transition_stub(name: str, from_position: str, to_position: str = Non
         ],
         "attacker": {
             "name": f"{name} Attacker",
-            "description": f"How to execute {name} in BJJ. Attacking perspective with setup, execution steps, and counters.",
+            "description": f"TODO: Add attacker description for {name}, 140-160 characters: what you do and how it works, from this page's own steps",
             "overview": "TODO - attacker overview must be at least 200 characters describing the technique from the perspective of the person executing it.",
             "key_principles": ["TODO", "TODO", "TODO", "TODO", "TODO"],
             "setup_requirements": ["TODO", "TODO", "TODO", "TODO"],
@@ -1514,7 +1514,7 @@ def create_transition_stub(name: str, from_position: str, to_position: str = Non
         },
         "defender": {
             "name": f"{name} Defender",
-            "description": f"How to defend against {name} in BJJ. Recognition cues, defensive options, and escape strategies.",
+            "description": f"TODO: Add defender description for {name}, 140-160 characters: how you see it coming and what stops it",
             "overview": "TODO - defender overview must be at least 200 characters describing the technique from the perspective of the person defending against it.",
             "key_principles": ["TODO", "TODO", "TODO", "TODO", "TODO"],
             "recognition_cues": ["TODO", "TODO", "TODO"],

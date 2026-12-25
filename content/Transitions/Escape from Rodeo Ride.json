@@ -1,7 +1,7 @@
 {
   "name": "Escape from Rodeo Ride",
   "summary": "The Escape from Rodeo Ride is a dynamic turtle-defense transition where the bottom player strips the rider's near-arm control and exploits weight shifts to collapse their base, rotating underneath into side control top.",
-  "description": "Master the Escape from Rodeo Ride in BJJ. Complete guide covering grip disruption, weight shift exploitation, and systematic transition to side control top.",
+  "description": "The Escape from Rodeo Ride fights their grip on your near arm, knocks out their posted base and rotates you under them until you come out on top.",
   "tags": [
     "bjj",
     "transition",
@@ -104,7 +104,7 @@
   ],
   "attacker": {
     "name": "Escape from Rodeo Ride Attacker",
-    "description": "Execute the Escape from Rodeo Ride in BJJ. Step-by-step guide to disrupting rider control, creating escape windows, and transitioning to side control top from turtle defense.",
+    "description": "The Escape from Rodeo Ride starts in turtle. Free your near arm, hip escape a little, drive into their posted leg and rotate under them to Side Control.",
     "overview": "As the bottom practitioner trapped in Rodeo Ride, your primary objective is to systematically dismantle the rider's control and transition to a dominant top position. The escape requires precise timing, active grip fighting, and explosive movement at the right moment. You must first address the near-arm control that limits your posting ability, then exploit the rider's weight shifts to collapse their base and rotate into side control. The attacker's mindset should be one of controlled aggression—patient enough to wait for the right moment but decisive enough to commit fully when the window appears. Every movement should serve the dual purpose of improving your defensive structure while degrading the rider's control mechanisms.",
     "key_principles": [
       "Fight grips constantly to prevent the rider from establishing settled control and creating submission angles",
@@ -390,7 +390,7 @@
   },
   "defender": {
     "name": "Escape from Rodeo Ride Defender",
-    "description": "Defend against the Escape from Rodeo Ride in BJJ. Learn to recognize escape attempts, maintain rider control, and counter with back control transitions from Rodeo Ride top.",
+    "description": "To stop the Escape from Rodeo Ride, regrip the near arm as soon as it slips and keep your hips tight. The space they make to get out is room for your hooks.",
     "overview": "As the rider in Rodeo Ride, your objective when the bottom practitioner attempts to escape is to either maintain your controlling position or capitalize on their movement to advance to full back control. The escape attempt actually creates opportunities because the bottom practitioner must generate space and movement to escape, and that same space and movement can be redirected into hook insertion or seat belt establishment. Your defensive strategy should focus on maintaining at least one primary control point throughout the escape attempt while staying ready to transition your control mechanism from riding position to back hooks when the bottom practitioner commits to their escape direction. Reading the escape early and choosing the correct response—maintain position or advance to back control—is the central skill of defending this transition.",
     "key_principles": [
       "Maintain at least one anchor point of control throughout the escape attempt—never release all grips simultaneously during adjustments",

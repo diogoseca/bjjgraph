@@ -4,7 +4,7 @@
 
 ---
 title: "Forward Roll | BJJ Technique | BJJ Graph"
-description: "Master the Forward Roll escape from Turtle in BJJ. Complete guide to rolling mechanics, guard recovery, and defensive repositioning with attacker and defender perspectives."
+description: "The Forward Roll gets you out of Turtle: tuck your chin, push off both feet and roll diagonally over one shoulder to come up sitting in guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Forward Roll escape from Turtle in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Forward Roll",
-  "description": "Master the Forward Roll escape from Turtle in BJJ. Complete guide to rolling mechanics, guard recovery, and defensive repositioning with attacker and defender perspectives.",
+  "description": "The Forward Roll gets you out of Turtle: tuck your chin, push off both feet and roll diagonally over one shoulder to come up sitting in guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Forward Roll escape from Turtle in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Forward Roll", "item": "https://bjjgraph.org/Transitions/Forward-Roll" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Forward Roll escape from Turtle in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Forward Roll",
   "description": "The Forward Roll is a defensive rolling escape in which the bottom player tucks the chin and rolls diagonally across one shoulder to clear the opponent's back control and recover an upright seated guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Far Side Armbar | BJJ Submission Family | BJJ Graph"
-description: "Master Far Side Armbar from top positions. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Far Side Armbar attacks the arm furthest from you, from side control, mount or north-south, often when the opponent stretches it out as a frame."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Far Side Armbar from top positions. Complete guide with saf
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Far Side Armbar",
-  "description": "Master Far Side Armbar from top positions. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Far Side Armbar attacks the arm furthest from you, from side control, mount or north-south, often when the opponent stretches it out as a frame.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Far Side Armbar from top positions. Complete guide with saf
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Far Side Armbar", "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Far Side Armbar from top positions. Complete guide with saf
   "@type": "DefinedTerm",
   "name": "Far Side Armbar",
   "description": "The Far Side Armbar is a family of straight-arm elbow locks that isolate and hyperextend the opponent's far (top-side) arm from dominant pins such as side control, mount, knee-on-belly, and north-south.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -170,7 +170,7 @@ This submission appears frequently in both gi and no-gi competition at all level
 - **Far Side Armbar from Mount**: From high mount, bait opponent to push with their far arm, catch it, then lean back and rotate your hips to apply the armbar without dismounting fully. (When to use: When mounted opponent tries to push you away or create frames with extended arms)
 - **Far Side Armbar from North-South**: From north-south position, control opponent's far arm and slide your body toward the trapped arm side, using your legs to control their body while establishing the armbar. (When to use: When transitioning through north-south or when opponent turns away from traditional side control attacks)
 - **Step-Over Far Side Armbar**: After isolating the arm, step your near leg completely over opponent's head to establish traditional armbar position with better control and leverage. (When to use: When you have excellent control and opponent is not defending hand position; provides maximum finishing power)
-- **Belly-Down Far Side Armbar**: Instead of sitting back, rotate to your belly while maintaining arm control, using your body weight to apply downward pressure on the shoulder while extending the elbow. (When to use: When opponent is defending the traditional armbar finish or when in no-gi where sliding into position is difficult)
+- **Belly-Down Far Side Armbar**: Instead of sitting back, rotate to your belly while maintaining arm control, with the arm bent during the turn. Extend the elbow slowly only once you both lie still. (When to use: When opponent is defending the traditional armbar finish or when in no-gi where sliding into position is difficult)
 
 
 </details>

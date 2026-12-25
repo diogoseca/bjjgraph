@@ -4,7 +4,7 @@
 
 ---
 title: "Pass K-Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the K-Guard pass from the bottom player perspective. Retain guard structure, counter pass attempts with sweeps and back takes, and maintain offensive threats from K-Guard."
+description: "Defend against Pass K-Guard by keeping both hooks tense and your head off the mat. Lift their weight with the butterfly hook or recover your angle."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to defend the K-Guard pass from the bottom player perspectiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Pass K-Guard Defender",
-  "description": "Learn to defend the K-Guard pass from the bottom player perspective. Retain guard structure, counter pass attempts with sweeps and back takes, and maintain offensive threats from K-Guard.",
+  "description": "Defend against Pass K-Guard by keeping both hooks tense and your head off the mat. Lift their weight with the butterfly hook or recover your angle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to defend the K-Guard pass from the bottom player perspectiv
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Rear Naked Choke from Standing Back Control",
   "summary": "The rear naked choke from standing back control is a figure-four blood choke applied to a standing opponent, compressing both carotid arteries from harness control while threatening a simultaneous mat return to grounded back control.",
-  "description": "Master the rear naked choke from standing back control in BJJ. Complete guide covering grip mechanics, finishing sequences, and defensive counters for all levels.",
+  "description": "The Rear Naked Choke from Standing Back Control is done while you both stay on your feet. If they drop their weight, you may follow them down to the mat.",
   "tags": [
     "bjj",
     "submission",
@@ -25,7 +25,7 @@
     "gi": 65,
     "nogi": 65
   },
-  "overview": "The rear naked choke from standing back control exploits a unique window of vulnerability that exists when the attacker has back exposure while both practitioners remain on their feet. Unlike the grounded version where hooks and mat friction provide stability, the standing variant relies on chest-to-back pressure, dynamic weight management, and the psychological pressure of vertical grappling to create finishing opportunities. The choking mechanics remain identical — compressing the carotid arteries through a figure-four arm configuration — but the setup pathway and positional management differ substantially from seated or supine back control.\n\nFrom a strategic standpoint, this submission thrives on the inherent instability of standing back control. The defender must simultaneously manage balance, protect the neck, fight grips, and prevent being taken down, which overloads their defensive capacity. Skilled attackers exploit this cognitive burden by threatening the takedown to open the neck, or threatening the choke to force a defensive posture that enables the mat return. The choke can be finished standing, during the transition to the ground, or immediately after establishing grounded back control, making it a versatile weapon across the full spectrum of the standing-to-ground continuum.\n\nAt the competition level, standing back control finishes appear frequently in both gi and no-gi contexts, particularly following successful takedown entries, scramble back takes, and clinch-to-back transitions. The position rewards practitioners who understand timing windows — recognizing when the defender's hands are occupied with balance rather than neck protection — and who can thread the choking arm with precision under dynamic conditions.",
+  "overview": "The rear naked choke from standing back control exploits a unique window of vulnerability that exists when the attacker has back exposure while both practitioners remain on their feet. Unlike the grounded version where hooks and mat friction provide stability, the standing variant relies on chest-to-back pressure, dynamic weight management, and the psychological pressure of vertical grappling to create finishing opportunities. The choking mechanics remain identical — compressing the carotid arteries through a figure-four arm configuration — but the setup pathway and positional management differ substantially from seated or supine back control.\n\nFrom a strategic standpoint, this submission thrives on the inherent instability of standing back control. The defender must simultaneously manage balance, protect the neck, fight grips, and prevent being taken down, which overloads their defensive capacity. Skilled attackers exploit this cognitive burden by threatening the takedown to open the neck, or threatening the choke to force a defensive posture that enables the mat return. The choke can be finished standing or after establishing grounded back control, never on the way down, making it a versatile weapon across the full spectrum of the standing-to-ground continuum.\n\nAt the competition level, standing back control finishes appear frequently in both gi and no-gi contexts, particularly following successful takedown entries, scramble back takes, and clinch-to-back transitions. The position rewards practitioners who understand timing windows — recognizing when the defender's hands are occupied with balance rather than neck protection — and who can thread the choking arm with precision under dynamic conditions.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -152,13 +152,13 @@
     },
     {
       "variation_name": "Transition Finish During Mat Return",
-      "description": "Initiate a controlled takedown while simultaneously threading the choking arm. The opponent's defensive focus splits between the falling sensation and the choke threat, creating an opening to lock the figure-four during the descent to the ground.",
+      "description": "Bring them down in a controlled way by the body, with the choking arm close to the neck. The opponent's hands go to the mat, which opens the neck: thread the arm and lock the figure-four once you both have landed.",
       "when_to_use": "When standing finish proves difficult and opponent is defending the neck well while upright"
     }
   ],
   "attacker": {
     "name": "from Standing Back Control Attacker",
-    "description": "Learn to finish the rear naked choke from standing back control. Step-by-step guide covering arm threading, grip sequences, squeeze mechanics, and standing-to-ground transitions.",
+    "description": "Your Rear Naked Choke from Standing Back Control needs chest on back at all times. Clear their hands, slide under the chin and lock behind the head.",
     "overview": "Attacking the rear naked choke from standing back control requires coordinating upper body choking mechanics with dynamic balance management. Unlike the grounded version where you can settle into position, the standing variant demands that you create and exploit brief defensive windows while maintaining chest-to-back pressure against a mobile opponent. The key insight is that the standing position actually generates more finishing opportunities than most practitioners realize — the opponent must divide their attention between balance, grip defense, and fall prevention, creating gaps in neck protection that a prepared attacker can exploit with decisive arm threading and immediate structural compression.",
     "key_principles": [
       "Maintain constant chest-to-back pressure throughout the entire choking sequence — separation kills the attack",
@@ -166,7 +166,7 @@
       "Thread the choking arm blade-first across the carotid arteries, never against the trachea",
       "Time the choke entry to moments when the opponent's hands leave their neck — level changes, grip breaks, and balance corrections all create windows",
       "Lock the figure-four behind the head, not behind the neck — head position creates the structural compression that finishes the choke",
-      "Be prepared to finish during the transition to ground — the descent often creates the best finishing window"
+      "Be prepared to go to the ground — keep the grip without squeezing on the way down, and finish there"
     ],
     "setup_requirements": [
       "Secure seat belt or harness control with dominant chest-to-back connection established",
@@ -202,13 +202,13 @@
       {
         "step_number": 5,
         "action": "Apply progressive structural squeeze",
-        "description": "Expand your chest and squeeze your elbows together using your back muscles rather than pulling with arm strength. The compression comes from the structural closing of the figure-four. Keep your hips tight against the opponent to prevent them from creating downward space to escape.",
+        "description": "Expand your chest and squeeze your elbows together using your back muscles rather than pulling with arm strength. The compression comes from the structural closing of the figure-four. Keep your hips tight against the opponent to prevent them from creating downward space to escape. Once both sides of the neck are closed, add nothing and wait for the tap; open your arms at once when it comes, and also if they go limp or quiet, and hold their body so that they do not fall.",
         "timing": "2-4 seconds progressive"
       },
       {
         "step_number": 6,
         "action": "Manage the descent and finish",
-        "description": "If the opponent drops their weight or the finish is not immediate, follow them to the ground while maintaining the choking grip. Establish hooks during the descent and continue the squeeze from grounded back control. The transition often tightens the choke as the opponent's defensive options decrease with the mat behind them.",
+        "description": "If the opponent drops their weight or the finish is not immediate, ease the squeeze and follow them to the ground with the grip closed. The fall tightens the choke by itself, so squeeze again only from grounded back control with your hooks in, and slowly. If their whole weight suddenly hangs in your arms, they may have passed out: open the choke at once, just as you do at the tap, and lower them to the mat.",
         "timing": "1-3 seconds"
       }
     ],
@@ -234,7 +234,7 @@
       {
         "counter": "Drop to knees and turtle defense",
         "effectiveness": "Low",
-        "your_response": "Follow them to the ground maintaining the choking grip. The descent typically creates a tighter squeeze as the opponent compresses downward. Establish hooks immediately and finish from grounded back control where their escape options are reduced.",
+        "your_response": "Follow them to the ground with the grip closed but not squeezed: the descent tightens it by itself. Establish hooks first, then finish slowly from grounded back control where their escape options are reduced.",
         "targets_outcome": "game-over"
       }
     ],
@@ -267,7 +267,7 @@
       {
         "error": "Fighting to keep the opponent standing when they actively drop their weight",
         "consequence": "You fight against gravity while the opponent uses the descent to create separation, often ending with lost back control or an uncontrolled scramble",
-        "correction": "Follow the descent and maintain your grips. The transition to ground typically tightens the choke. Fighting to keep them standing wastes energy and risks losing the position entirely."
+        "correction": "Follow the descent with your grips closed but not squeezed: the way down tightens the choke by itself. Fighting to keep them standing wastes energy and risks losing the position entirely."
       }
     ],
     "training_progressions": [
@@ -289,7 +289,7 @@
       {
         "phase": "Phase 4: Standing to Ground Transition",
         "focus": "Finishing during the descent",
-        "description": "Partner actively resists standing and drops to ground. Practice maintaining the choking grip during the transition, establishing hooks on landing, and completing the finish from grounded back control. Full resistance flow drilling. 5-minute rounds alternating partners."
+        "description": "Partner actively resists standing and drops to ground. Practice keeping the grip closed without squeezing during the transition, establishing hooks on landing, and only then finishing slowly from grounded back control. Full resistance flow drilling. 5-minute rounds alternating partners."
       },
       {
         "phase": "Phase 5: Live Positional Sparring",
@@ -330,9 +330,9 @@
       },
       {
         "question": "How does finishing the RNC standing differ from following your opponent to the ground?",
-        "answer": "Standing finishes rely on dynamic balance management and exploiting brief defensive windows while the opponent's hands are occupied with balance. Ground finishes provide stability through mat friction and hooks, allowing a more patient squeeze. The standing position gives less time but more defensive overload opportunities. Most high-level finishes occur during the transition — the descent splits the opponent's attention between fall protection and choke defense, creating the best window to complete the lock.",
+        "answer": "Standing finishes rely on dynamic balance management and exploiting brief defensive windows while the opponent's hands are occupied with balance. Ground finishes provide stability through mat friction and hooks, allowing a more patient squeeze. The standing position gives less time but more defensive overload opportunities. The descent splits the opponent's attention between fall protection and choke defense, which opens the neck. But never squeeze on the way down: the fall would land on their neck. Close the choke once you both are on the mat.",
         "safety_critical": false,
-        "answer_line": "Best window is the descent",
+        "answer_line": "Descent opens the neck; finish below",
         "distractors": {
           "plausible": [
             "Ground squeeze is always faster",
@@ -345,9 +345,9 @@
       },
       {
         "question": "What tells you the standing RNC is on the carotids rather than the trachea?",
-        "answer": "A properly positioned blood choke produces steady bilateral pressure without significant pain complaints from the training partner. The opponent will feel lightheaded and their vision may narrow before feeling unable to breathe. If the opponent reports sharp pain in the throat, coughs, or gags, the forearm is likely on the trachea. The elbow should be centered on the sternum with the forearm blade sitting in the soft tissue lateral to the windpipe on the choking side.",
+        "answer": "A properly positioned blood choke produces steady bilateral pressure without significant pain complaints from the training partner. Do not wait for them to feel lightheaded: that comes late, just before they pass out. If the opponent reports sharp pain in the throat, coughs, or gags, the forearm is likely on the trachea. The elbow should be centered on the sternum with the forearm blade sitting in the soft tissue lateral to the windpipe on the choking side.",
         "safety_critical": true,
-        "answer_line": "Lightheaded, no throat pain",
+        "answer_line": "Both sides pressed, no throat pain",
         "distractors": {
           "plausible": [
             "Opponent gasping loudly",
@@ -420,7 +420,7 @@
       },
       {
         "question": "At what point during the standing RNC sequence does the opponent reach the point of no escape?",
-        "answer": "The point of no escape occurs when the figure-four is locked behind the head with the choking forearm correctly positioned across both carotid arteries. Before the lock is completed, the defender can still strip the choking arm with two-on-one grip fighting. Once the hand is placed behind the head and the structural triangle is closed, the defender's only realistic option is to tap. The window between threading the arm under the chin and completing the figure-four lock is the critical race — attackers must minimize this transition time while defenders must exploit it.",
+        "answer": "The point of no escape occurs when the figure-four is locked behind the head with the choking forearm correctly positioned across both carotid arteries. Before the lock is completed, the defender can still strip the choking arm with two-on-one grip fighting. Once the hand is placed behind the head and the structural triangle is closed, the defender's only realistic option is to tap. The window between threading the arm under the chin and completing the figure-four lock is the last one for the defender. The squeeze after it stays slow, so that they have the time to tap.",
         "safety_critical": false,
         "answer_line": "Figure-four locked behind head",
         "distractors": {
@@ -450,7 +450,7 @@
       },
       {
         "question": "In competition, when do you finish the standing RNC versus taking them down first?",
-        "answer": "Commit to the standing finish when you have the figure-four locked or nearly locked and the opponent's defensive hands are already defeated. Take them down first when you have strong harness control but cannot clear the defending hands, or when the opponent's base is compromised and a controlled descent will tighten your existing grips. The worst competition decision is attempting a standing finish with an unlocked choke against an opponent with active hand defense — this burns time and energy. Use the takedown as a submission setup rather than treating standing and ground finishes as separate strategies.",
+        "answer": "Commit to the standing finish when you have the figure-four locked or nearly locked and the opponent's defensive hands are already defeated. Take them down first when you have strong harness control but cannot clear the defending hands, or when the opponent's base is compromised and a controlled descent is safe. Do not squeeze on the way down. The worst competition decision is attempting a standing finish with an unlocked choke against an opponent with active hand defense — this burns time and energy. Use the takedown as a submission setup rather than treating standing and ground finishes as separate strategies.",
         "safety_critical": false,
         "answer_line": "Commit when figure-four is set",
         "distractors": {
@@ -478,7 +478,7 @@
   },
   "defender": {
     "name": "from Standing Back Control Defender",
-    "description": "Learn to defend and escape the rear naked choke from standing back control. Covers recognition cues, grip fighting, escape sequences, and safe tapping protocols.",
+    "description": "Defending the Rear Naked Choke from Standing Back Control means holding your balance as you guard the neck. Put both hands up, tuck your chin and turn to them.",
     "overview": "Defending the rear naked choke from standing back control is one of the most urgent defensive scenarios in grappling. The standing position compounds the danger because you must simultaneously protect your neck, maintain balance, and prevent forceful takedowns while your attacker has structural advantages behind you. The primary survival principle is straightforward — your hands must stay on your neck until the immediate choke threat is neutralized. Every other defensive action is secondary to preventing the choking arm from threading under your chin and locking the figure-four configuration that produces bilateral carotid compression.",
     "key_principles": [
       "Protect the neck first and always — both hands create a defensive shell before any escape attempt begins",
@@ -486,7 +486,7 @@
       "Fight the choking arm with two-on-one grip control, never let it slide under your chin unchallenged",
       "Create space through hip movement and direction changes that exploit the inherent instability of standing",
       "Address the harness grip systematically — reduce control points before attempting major positional escapes",
-      "If escape is not immediately available, control the descent to turtle or guard rather than being taken down on the attacker's terms"
+      "If escape is not immediately available and the choke is not yet locked, control the descent to turtle or guard rather than being taken down on the attacker's terms"
     ],
     "recognition_cues": [
       "Opponent transitions their overhook arm from shoulder control toward your chin or jawline — the choking arm is being positioned for the thread",
@@ -514,11 +514,11 @@
         "when_to_use": "When the attacker's lower body control is weak — no hooks or only one hook engaged",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Eliminates back exposure entirely, transitions to clinch or guard position",
-        "risk": "If harness grip is still strong, the turn can tighten the choke rather than create escape"
+        "risk": "If harness grip is still strong, the turn can tighten the choke rather than create escape; once the figure-four locks, tap"
       },
       {
         "action": "Controlled drop to turtle position",
-        "when_to_use": "When standing defense is failing and the choke is partially locked — change the angle to buy time",
+        "when_to_use": "When standing defense is failing and the figure-four is not locked yet — change the angle. Once the choke is sealed, tap where you stand",
         "targets_outcome": "Standing Back Control/Top",
         "if_successful": "Changes the angle of attack, provides the mat as a defensive surface, and opens turtle escape sequences",
         "risk": "Opponent may follow to grounded back control with stronger finishing position"
@@ -575,7 +575,7 @@
       },
       {
         "question": "When should you tap to a rear naked choke rather than continuing to fight the escape?",
-        "answer": "Tap immediately when you feel the figure-four locked behind your head and bilateral pressure on both carotid arteries, or when you notice any vision changes such as tunnel vision or darkening. In training, there is no benefit to fighting a fully locked blood choke — loss of consciousness occurs within 4-10 seconds and continuing to fight risks going unconscious without tapping. Tap early, learn from the positional failure, and drill the earlier defensive windows.",
+        "answer": "Tap immediately when you feel the figure-four locked behind your head and pressure on both sides of your neck. Tunnel vision or darkening mean you are already late. There is no benefit to fighting a fully locked blood choke — loss of consciousness occurs within 4-10 seconds and continuing to fight risks going unconscious without tapping. Tap early, learn from the positional failure, and drill the earlier defensive windows.",
         "safety_critical": true,
         "answer_line": "Tap once figure-four is locked",
         "distractors": {
@@ -635,7 +635,7 @@
       },
       {
         "question": "Standing RNC: their arm is deep and reaching for the bicep, what is your last defensive window?",
-        "answer": "This is the final critical window before the choke becomes structurally locked. Use both hands to attack the wrist of the choking arm, pulling it away from the bicep connection point. Simultaneously shrug your near shoulder up into the crook of the choking arm elbow to create space and reduce arterial compression. If you cannot prevent the hand-to-bicep connection within 1-2 seconds, immediately initiate a controlled drop while continuing to fight the grip — the angle change during descent may create enough slack to prevent the full lock.",
+        "answer": "This is the final critical window before the choke becomes structurally locked. Use both hands to attack the wrist of the choking arm, pulling it away from the bicep connection point. Simultaneously shrug your near shoulder up into the crook of the choking arm elbow to create space and reduce arterial compression. If you cannot prevent the hand-to-bicep connection within 1-2 seconds, tap where you stand. Do not drop now: your own weight would hang on the choke.",
         "safety_critical": true,
         "answer_line": "Attack wrist, shrug shoulder up",
         "distractors": {
@@ -665,9 +665,9 @@
       },
       {
         "question": "How do you tell a blood choke needing an immediate tap from a jaw or neck crank?",
-        "answer": "A properly applied blood choke produces a sensation of lightheadedness, visual narrowing or tunnel vision, and a feeling of fading consciousness without necessarily causing sharp pain. A jaw crank or neck crank produces localized pain in the jaw, teeth, or cervical spine without the lightheadedness. However, in training you should tap to both — a crank can cause injury and a choke can render you unconscious within seconds. The distinction matters for defensive positioning: against a blood choke, immediate grip stripping is paramount; against a crank, adjusting head angle can relieve pressure while you work the escape.",
+        "answer": "A blood choke squeezes both sides of the neck, often without sharp pain; lightheadedness and tunnel vision come late, so do not wait for them. A jaw crank or neck crank presses on one place: the jaw, the teeth or the cervical spine. However, you should tap to both — a crank can cause injury and a choke can render you unconscious within seconds. The distinction matters for defensive positioning: against a blood choke, immediate grip stripping is paramount; against a crank, adjusting head angle can relieve pressure while you work the escape.",
         "safety_critical": true,
-        "answer_line": "Lightheaded vs localized pain",
+        "answer_line": "Both neck sides vs one sore spot",
         "distractors": {
           "plausible": [
             "Both cause identical pain",
@@ -683,7 +683,7 @@
       {
         "phase": "Phase 1: Shell Defense and Tap Recognition",
         "focus": "Building the defensive hand position and recognizing when to tap",
-        "description": "Partner slowly applies the RNC from standing back control. Practice maintaining the defensive shell, identifying when the choke is locked versus when it can still be defended. Tap at appropriate moments. Focus on calm breathing and pressure awareness rather than escape. 20 slow repetitions."
+        "description": "Partner slowly sets the RNC from standing back control, without squeezing. Practice maintaining the defensive shell, and tap at the moment the figure-four locks. Focus on calm breathing and on that moment rather than on escape. 20 slow repetitions."
       },
       {
         "phase": "Phase 2: Grips and Arm Stripping",
@@ -693,12 +693,12 @@
       {
         "phase": "Phase 3: Escape Sequences Under Resistance",
         "focus": "Full escape paths from grip strip to positional recovery",
-        "description": "Partner applies standing back control with RNC intent at 50-75% resistance. Practice full escape chains: shell defense to grip strip to hip turn and face, and shell defense to controlled descent to turtle to guard recovery. 10 repetitions of each pathway with increasing resistance."
+        "description": "Partner holds standing back control at 50-75% resistance and sets the RNC without squeezing. Practice full escape chains: shell defense to grip strip to hip turn and face, and shell defense to controlled descent to turtle to guard recovery. 10 repetitions of each pathway with increasing resistance."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",
         "focus": "Real-time defensive decision making under full pressure",
-        "description": "Full resistance positional rounds starting from standing back control. Defender works to escape or neutralize the choke, attacker works for the finish. 2-minute rounds resetting on submission or complete escape. Focus on applying the defensive sequence under genuine pressure while maintaining composure and recognizing tap moments."
+        "description": "Full resistance positional rounds starting from standing back control. Defender works to escape or neutralize the choke, attacker works for the finish and closes the choke slowly. 2-minute rounds resetting on submission or complete escape. Focus on applying the defensive sequence under genuine pressure while staying calm, and tap when the figure-four locks."
       }
     ],
     "clips": [

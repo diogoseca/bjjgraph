@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata | BJJ Submission Family | BJJ Graph"
-description: "Master the Omoplata shoulder lock in BJJ. Complete guide covering setup, execution, safety protocols, and variations from guard positions with sweep options."
+description: "The Omoplata traps an arm with your legs and turns the shoulder as you sit up and drive your chest forward. It also opens sweeps and chances to take the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Omoplata shoulder lock in BJJ. Complete guide covering 
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Omoplata",
-  "description": "Master the Omoplata shoulder lock in BJJ. Complete guide covering setup, execution, safety protocols, and variations from guard positions with sweep options.",
+  "description": "The Omoplata traps an arm with your legs and turns the shoulder as you sit up and drive your chest forward. It also opens sweeps and chances to take the back.",
   "alternateName": ["Omo Plata", "Coil Lock"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Omoplata shoulder lock in BJJ. Complete guide covering 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Omoplata", "item": "https://bjjgraph.org/Submissions/Omoplata" }
   ]
 }
@@ -100,7 +100,7 @@ description: "Master the Omoplata shoulder lock in BJJ. Complete guide covering 
   "@type": "DefinedTerm",
   "name": "Omoplata",
   "description": "The Omoplata is a guard-based shoulder lock that traps the opponent's arm with the legs and rotates the shoulder by sitting up and driving the chest forward, doubling as a control hub with sweep and back-take options when the finish is defended.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -137,7 +137,7 @@ description: "Master the Omoplata shoulder lock in BJJ. Complete guide covering 
 </aside>
 <section id="overview" class="content-section">
 
-The Omoplata is a sophisticated shoulder lock that attacks the opponent's shoulder joint through controlled rotation and leverage. This technique involves trapping the opponent's arm with your legs while controlling their posture, then rotating their shoulder beyond its natural range of motion. The Omoplata is unique among submissions because it functions as both a finishing technique and a powerful positional control system, offering numerous sweep and transition opportunities even when the submission itself is defended.
+The Omoplata is a sophisticated shoulder lock that attacks the opponent's shoulder joint through controlled rotation and leverage. This technique involves trapping the opponent's arm with your legs while controlling their posture, then rotating their shoulder to the end of its range of motion. The Omoplata is unique among submissions because it functions as both a finishing technique and a powerful positional control system, offering numerous sweep and transition opportunities even when the submission itself is defended.
 
 The technique is particularly effective from guard positions, where the bottom player can use their legs to control distance and angle while isolating the opponent's arm. The finishing mechanics rely on sitting up tall, establishing a perpendicular angle to the opponent's body, and progressively driving your chest forward over their trapped shoulder to create internal rotation. Far-side control of the opponent's hip or collar prevents the two primary escapes: posturing up and rolling forward.
 

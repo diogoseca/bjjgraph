@@ -4,7 +4,7 @@
 
 ---
 title: "Invisible Collar Guard Reset | BJJ Technique | BJJ Graph"
-description: "The Invisible Collar holder unloads the neck, opens the high-leg clinch, and restores a facing bottom guard with inside frames before selecting another attack."
+description: "The Invisible Collar Guard Reset gives up the high-leg clinch for a plain guard. Neck pressure goes first, then the legs open and lower to Closed Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invisible Collar Guard Reset",
-  "description": "The Invisible Collar holder unloads the neck, opens the high-leg clinch, and restores a facing bottom guard with inside frames before selecting another attack.",
+  "description": "The Invisible Collar Guard Reset gives up the high-leg clinch for a plain guard. Neck pressure goes first, then the legs open and lower to Closed Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Invisible Collar Guard Reset", "item": "https://bjjgraph.org/Transitions/Invisible-Collar-Guard-Reset" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The Invisible Collar holder unloads the neck, opens the high-leg c
   "@type": "DefinedTerm",
   "name": "Invisible Collar Guard Reset",
   "description": "The Invisible Collar holder unloads the neck, opens the high-leg clinch, and restores a facing bottom guard with inside frames before selecting another attack.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

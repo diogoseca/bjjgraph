@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Twister Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the frame escape from twister side control with pressure maintenance and frame collapse techniques. Systematic approach to maintaining control against bottom player escape attempts."
+description: "Against the Frame from Twister Side Control, drive your chest into each frame before it sets and hook deeper if the legs slip. Attack an arm that straightens."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Counter the frame escape from twister side control with pressure m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Twister Side Control Defender",
-  "description": "Counter the frame escape from twister side control with pressure maintenance and frame collapse techniques. Systematic approach to maintaining control against bottom player escape attempts.",
+  "description": "Against the Frame from Twister Side Control, drive your chest into each frame before it sets and hook deeper if the legs slip. Attack an arm that straightens.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "Counter the frame escape from twister side control with pressure m
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

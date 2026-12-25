@@ -4,7 +4,7 @@
 
 ---
 title: "Electric Chair from Deep Half Guard | BJJ Submission | BJJ Graph"
-description: "Master the Electric Chair from lockdown. Complete guide with compression mechanics, setup, and safety. Success: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "The Electric Chair from Deep Half Guard works on the lockdown. Dig the underhook, break the posture, make the angle and stretch the leg out slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Electric Chair from lockdown. Complete guide with compr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Electric Chair from Deep Half Guard",
-  "description": "Master the Electric Chair from lockdown. Complete guide with compression mechanics, setup, and safety. Success: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "The Electric Chair from Deep Half Guard works on the lockdown. Dig the underhook, break the posture, make the angle and stretch the leg out slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Electric Chair from lockdown. Complete guide with compr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Electric Chair from Deep Half Guard", "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Deep-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Electric Chair from Deep Half Guard", "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Deep-Half-Guard" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Electric Chair from lockdown. Complete guide with compr
   "@type": "DefinedTerm",
   "name": "Electric Chair from Deep Half Guard",
   "description": "The Electric Chair from Deep Half Guard is a 10th Planet compression submission where the bottom player hyperextends the opponent's trapped leg by fusing lockdown control, hip extension, and spinal rotation to attack the knee, hip flexors, and groin at once.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -186,7 +186,7 @@ Historically developed and refined within the 10th Planet system, the Electric C
 
 - **Add rotational torque**: While maintaining hip extension, increase your spinal rotation by continuing to turn your shoulders ...
 
-- **Maximize extension and control finish**: Continue progressive hip extension while maintaining all controls. Your body should be nearly invert...
+- **Extend slowly and control the finish**: Continue progressive hip extension while maintaining all controls. Your body is nearly inverted, and...
 
 - **Release safely upon tap or transition to sweep**: Upon receiving tap signal, immediately cease all extension pressure and begin controlled release of ...
 
@@ -230,7 +230,7 @@ Historically developed and refined within the 10th Planet system, the Electric C
 
 - When the attacker begins inversion, immediately address their rotation by turning into them rather than allowing them to create the finishing angle
 
-- Tap early when compression reaches significant intensity - the Electric Chair attacks multiple structures simultaneously and injury can occur rapidly once past the threshold
+- Tap early, as soon as the stretch begins and you cannot stop it - the Electric Chair attacks multiple structures simultaneously and injury can occur rapidly once past the threshold
 
 
 ### Recognition Cues
@@ -256,9 +256,9 @@ Historically developed and refined within the 10th Planet system, the Electric C
 
 - Drive forward aggressively to compress opponent's space and prevent hip extension, then work to strip underhook and flatten them back to standard half guard position
 
-- Turn into opponent's rotation to neutralize the rotational torque component, then work to re-establish half guard top position with crossface control
+- Before their hips extend, turn into opponent's rotation to neutralize the rotational torque component, then work to re-establish half guard top position with crossface control
 
-- If inversion is complete but extension not yet maximum, bridge explosively toward opponent while pulling your leg back to create enough slack to extract from lockdown before compression reaches finishing threshold
+- If inversion is complete but the extension has only begun, bridge once toward the opponent, without a jerk, while you pull your leg back to create slack; if that does not free the leg, tap
 
 
 </section>
@@ -269,7 +269,7 @@ Historically developed and refined within the 10th Planet system, the Electric C
 ## Variations
 
 
-**Electric Chair from Old School Position**: Instead of full inversion, achieve Electric Chair finish while sitting up with opponent's leg trapped across your body. Sit up into Old School position, establish underhook, and create compression by driving your hips forward while pulling opponent's upper body toward you. This variation provides more control over finishing angle and integrates seamlessly with Old School sweep. (When to use: When opponent successfully prevents your full inversion but you maintain lockdown control; effective against opponents who defend well against inverted attacks)
+**Electric Chair from Old School Position**: Instead of full inversion, achieve Electric Chair finish while sitting up with opponent's leg trapped across your body. Sit up into Old School position, establish underhook, and create compression by driving your hips forward while pulling opponent's upper body toward you. Press slowly and stop at the first firm resistance. This variation provides more control over finishing angle and integrates seamlessly with Old School sweep. (When to use: When opponent successfully prevents your full inversion but you maintain lockdown control; effective against opponents who defend well against inverted attacks)
 
 
 **Electric Chair to Back Take Transition**: If opponent defends Electric Chair by turning away from pressure, use their defensive rotation to facilitate back take. Maintain lockdown on their leg while using your underhook to climb onto their back as they turn. This creates seamless transition from submission threat to dominant position. (When to use: When opponent's primary defense involves turning their shoulders away from the pressure; creates high-percentage path to back control)
@@ -278,7 +278,7 @@ Historically developed and refined within the 10th Planet system, the Electric C
 **Twister Integration from Electric Chair**: From inverted Electric Chair position with opponent defending submission, transition lockdown to truck position and pursue Twister finish. Release bottom leg from lockdown while maintaining top leg control, then hook opponent's far leg and establish twister configuration. Advanced combination that flows naturally from Electric Chair defense patterns. (When to use: Against opponents who defend Electric Chair by maintaining rigid posture and pulling trapped leg back; requires high-level position transitions)
 
 
-**Electric Chair with Calf Slicer Combination**: As opponent defends Electric Chair by attempting to unlock your lockdown, transition your bottom leg to create calf slicer pressure across their calf muscle while maintaining hip extension. Creates double attack that punishes lockdown break attempts. (When to use: When opponent attempts to pry your feet apart or attacks your lockdown configuration; effective counter to common defensive strategy)
+**Electric Chair with Calf Slicer Combination**: As opponent defends Electric Chair by attempting to unlock your lockdown, transition your bottom leg to create calf slicer pressure across their calf muscle while maintaining hip extension. Two parts of the leg are loaded at once here, so stop the hip extension while you fold the calf, go slowly, and hold at the first firm resistance. (When to use: When opponent attempts to pry your feet apart or attacks your lockdown configuration; effective counter to common defensive strategy)
 
 
 **Banana Split Transition**: If opponent successfully defends Electric Chair by pulling their leg back toward centerline, transition to Banana Split by controlling both legs and creating hip adductor pressure. Switch from single-leg attack to double-leg compression submission. (When to use: When opponent's defensive posture prevents effective Electric Chair finish but creates opportunity for Banana Split configuration)

@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Zombie Defender | BJJ Defense Guide | BJJ Graph"
-description: "Posture Recovery from Zombie (defender): Maintain posture control while freeing the other arm for the pummel. Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward."
+description: "During Posture Recovery from Zombie you hold their posture down and free your other arm to pummel. Use the gap near the hand, and do not force the elbow out."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Posture Recovery from Zombie (defender): Maintain posture control 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Zombie Defender",
-  "description": "Posture Recovery from Zombie (defender): Maintain posture control while freeing the other arm for the pummel. Work through the opening near the hand rather than forcing a tightly clamped elbow straight outward.",
+  "description": "During Posture Recovery from Zombie you hold their posture down and free your other arm to pummel. Use the gap near the hand, and do not force the elbow out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Posture Recovery from Zombie (defender): Maintain posture control 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

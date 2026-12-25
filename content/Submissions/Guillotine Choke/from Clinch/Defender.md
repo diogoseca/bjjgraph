@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Clinch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the Guillotine Choke from Clinch in BJJ. Recognition cues, grip-stripping techniques, posture recovery, and counter-attacks to survive this standing choke."
+description: "Caught standing in the Guillotine Choke from Clinch, tuck your chin and peel the choking wrist away. Drive forward into them instead of pulling back."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Defend and escape the Guillotine Choke from Clinch in BJJ. Recogni
     {
       "@type": "HowToStep",
       "name": "Forward drive to side control: Drop your level, drive your shoulder into the attacker's hip, and bulldoze them backward while stepping past their hip to achieve side control",
-      "text": "When the guillotine grip is deep and locked, posture recovery has failed, and you need to change the dynamics before the choke finishes. Commit fully to the forward drive. If successful: You pass to side control where the guillotine becomes extremely difficult to maintain, and the attacker risks a Von Flue choke counter",
+      "text": "When the guillotine grip is deep and locked, posture recovery has failed, and you need to change the dynamics before the choke finishes. Commit fully to the forward drive, once; if the pressure on your neck does not ease, tap. If successful: You pass to side control where the guillotine becomes extremely difficult to maintain, and the attacker risks a Von Flue choke counter",
       "position": 3
     },
     {
@@ -67,7 +67,7 @@ description: "Defend and escape the Guillotine Choke from Clinch in BJJ. Recogni
       "name": "Why is driving forward better than pulling straight back to escape a standing guillotine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pulling backward moves your neck directly across the choking forearm, actually increasing pressure on the carotids and tightening the choke. It also shifts your weight behind your center of gravity, compromising your base. Driving forward collapses the attacker's structure, eliminates the hip fulcrum they need for finishing pressure, and moves you toward side control where the guillotine becomes nearly impossible to maintain. The forward drive changes the angle of force from perpendicular to the neck (choking) to parallel with the body (passing), fundamentally altering the submission mechanics in the defender's favor."
+        "text": "Pulling backward moves your neck directly across the choking forearm, actually increasing pressure on the carotids and tightening the choke. It also shifts your weight behind your center of gravity, compromising your base. Driving forward collapses the attacker's structure, eliminates the hip fulcrum they need for finishing pressure, and moves you toward side control where the guillotine becomes nearly impossible to maintain. The forward drive changes the angle of force from perpendicular to the neck (choking) to parallel with the body (passing), fundamentally altering the submission mechanics in the defender's favor. One drive: if the choke does not ease, tap."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defend and escape the Guillotine Choke from Clinch in BJJ. Recogni
       "name": "Their hands are locked and the standing guillotine is tightening — what is your first priority?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your immediate priority is tucking your chin as tightly as possible to your chest to prevent the forearm from seating fully under the jawline. Simultaneously, use your near-side hand to fight the choking wrist, pulling it toward your chest to create even millimeters of space between the forearm and your neck. These defensive actions buy you critical seconds. Once you have basic airway protection, commit to a full forward drive to side control. Do not attempt to slowly work an escape—with a locked grip and tightening pressure, you have a narrow window of three to five seconds before the choke becomes inescapable."
+        "text": "Your immediate priority is tucking your chin as tightly as possible to your chest to prevent the forearm from seating fully under the jawline. Simultaneously, use your near-side hand to fight the choking wrist, pulling it toward your chest to create even millimeters of space between the forearm and your neck. These defensive actions buy you critical seconds. Once you have basic airway protection, commit to a full forward drive to side control. Do not attempt to slowly work an escape—with a locked grip and tightening pressure, you have one try. If the pressure does not ease at once, tap."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend and escape the Guillotine Choke from Clinch in BJJ. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Clinch Defender",
-  "description": "Defend and escape the Guillotine Choke from Clinch in BJJ. Recognition cues, grip-stripping techniques, posture recovery, and counter-attacks to survive this standing choke.",
+  "description": "Caught standing in the Guillotine Choke from Clinch, tuck your chin and peel the choking wrist away. Drive forward into them instead of pulling back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Defend and escape the Guillotine Choke from Clinch in BJJ. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Clinch",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Clinch"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Clinch/Defender"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Clinch/Defender"
     }
   ]
 }
@@ -191,7 +191,7 @@ description: "Defend and escape the Guillotine Choke from Clinch in BJJ. Recogni
 
 Defending the standing guillotine from clinch requires immediate recognition and decisive action within a narrow time window. The standing position amplifies the urgency because the attacker can generate substantial force through body mechanics without needing guard control, and the defender's body weight contributes to the choking pressure when their head is trapped below the attacker's chest. Unlike ground-based guillotine defense where guard passing or posture recovery can methodically address the threat, the standing defender must act within seconds before unconsciousness sets in.
 
-The defensive hierarchy follows three priorities in strict order: first, protect the airway and create breathing room by tucking the chin and fighting the choking grip; second, address the positional threat by either posturing up to break the choke or driving forward to change the dynamics; and third, counter-attack to establish your own dominant position. Many practitioners invert these priorities by immediately trying to escape or counter without first securing their breathing, which leads to panicked movement and faster submission. The key insight for effective defense is that surviving the first three seconds of a well-set guillotine creates exponential improvement in escape probability as the attacker's grip begins to fatigue in the demanding standing position.
+The defensive hierarchy follows three priorities in strict order: first, protect the airway and create breathing room by tucking the chin and fighting the choking grip; second, address the positional threat by either posturing up to break the choke or driving forward to change the dynamics; and third, counter-attack to establish your own dominant position. Many practitioners invert these priorities by immediately trying to escape or counter without first securing their breathing, which leads to panicked movement and faster submission. The key insight for effective defense is to act in the first seconds, while the attacker is still seating the grip. Once it is closed and one escape does not open it, tap at once: do not wait for their grip to tire.
 
 **Opponent's Starting Position**: [[Positions/Clinch]] (Top)
 
@@ -253,7 +253,7 @@ The defensive hierarchy follows three priorities in strict order: first, protect
 - Fight the choking hand with your near-side hand at the wrist, creating space between the forearm and your neck rather than trying to pull your head straight out
 - Drive forward into the attacker rather than pulling backward, as forward pressure collapses their structure and neutralizes the hip fulcrum they need to finish
 - Keep your posture as upright as possible—every degree your head drops below your shoulders increases the choking pressure exponentially
-- If the choke is locked and you cannot strip the grip, commit fully to driving forward to side control rather than staying in the danger zone
+- If the choke is locked and you cannot strip the grip, drive forward to side control once; if the pressure does not ease at once, tap
 - Never stop moving in the standing guillotine—static defense guarantees the finish as the attacker adjusts and tightens
 
 
@@ -283,7 +283,7 @@ The defensive hierarchy follows three priorities in strict order: first, protect
 
 ### 3. Forward drive to side control: Drop your level, drive your shoulder into the attacker's hip, and bulldoze them backward while stepping past their hip to achieve side control
 
-- **When to use**: When the guillotine grip is deep and locked, posture recovery has failed, and you need to change the dynamics before the choke finishes. Commit fully to the forward drive.
+- **When to use**: When the guillotine grip is deep and locked, posture recovery has failed, and you need to change the dynamics before the choke finishes. Commit fully to the forward drive, once; if the pressure on your neck does not ease, tap.
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: You pass to side control where the guillotine becomes extremely difficult to maintain, and the attacker risks a Von Flue choke counter
 - **Risk**: The forward drive temporarily tightens the choke as you move into it. If you stall mid-drive without completing the pass, you end up in a worse position with more choking pressure.
@@ -344,12 +344,12 @@ Strip the choking grip early using posture recovery and two-on-one hand fighting
 ### 2. Panicking and making wild, explosive movements without protecting the airway first
 
 - **Consequence**: Uncontrolled movement burns oxygen rapidly when breathing is already compromised, accelerates unconsciousness, and often exposes the neck further as the chin lifts during explosive escape attempts.
-- **Correction**: Tuck your chin first. Then fight the choking wrist with your near hand. Only after establishing these defensive priorities should you commit to an escape direction. Controlled, purposeful movement survives guillotines; panicked thrashing does not.
+- **Correction**: Tuck your chin first. Then fight the choking wrist with your near hand. Only after establishing these defensive priorities should you commit to an escape direction. Controlled, purposeful movement survives guillotines; panicked thrashing does not. If the grip is locked and one try does not ease it, tap.
 
 ### 3. Attempting a half-committed forward drive that stalls before passing to side control
 
 - **Consequence**: A stalled forward drive puts your body weight directly into the choke without achieving the positional change needed to neutralize it. You end up in the worst possible position—compressed into the choke with no escape angle.
-- **Correction**: If you commit to the forward drive, commit fully. Drop your level, drive your shoulder into their hip, and step completely past to side control in one continuous motion. A half-hearted drive is worse than no drive at all.
+- **Correction**: If you commit to the forward drive, commit fully. Drop your level, drive your shoulder into their hip, and step completely past to side control in one continuous motion. A half-hearted drive is worse than no drive at all. If it stalls or the choke does not ease, tap.
 
 ### 4. Ignoring the choking arm and only pushing on the attacker's body with both hands
 
@@ -370,13 +370,13 @@ Strip the choking grip early using posture recovery and two-on-one hand fighting
 Partner establishes various clinch grips and intermittently attempts the guillotine entry. Defender practices recognizing the arm wrap and immediately tucking chin before the grip locks. No escape attempts—focus purely on recognition speed and protective reflex development. Drill until the chin tuck becomes automatic upon feeling the arm contact the neck.
 
 **Phase 2: Grips Defense** - Wrist control and grip stripping mechanics
-Partner establishes the guillotine grip at moderate pressure. Defender practices near-side wrist control, two-on-one grip stripping, and creating space between the forearm and neck. Partner holds grip at consistent pressure while defender works the strip techniques. Progress from slow deliberate stripping to faster execution under increasing pressure.
+Partner establishes the guillotine grip without squeezing. Defender practices near-side wrist control, two-on-one grip stripping, and creating space between the forearm and neck. Partner keeps the grip closed but does not choke while defender works the strip techniques. Progress from slow deliberate stripping to faster execution against a firmer grip.
 
 **Phase 3: Forward Drive to Side Control** - Committing to the forward drive escape under pressure
-Partner locks a standing guillotine at realistic pressure. Defender practices the full forward drive—level drop, shoulder drive into hip, stepping past to side control. Partner provides progressive resistance. Emphasize completing the drive in one continuous motion without stalling. Include Von Flue choke positioning after passing to reinforce the counter-attack.
+Partner closes a standing guillotine without squeezing: the drive itself tightens it. Defender practices the full forward drive—level drop, shoulder drive into hip, stepping past to side control. Partner provides progressive resistance. Emphasize completing the drive in one continuous motion without stalling. Include Von Flue choke positioning after passing to reinforce the counter-attack.
 
 **Phase 4: Live Defense Sparring** - Full-speed defense against committed guillotine attacks
-Positional sparring starting from clinch. Attacker attempts standing guillotine at full speed and resistance. Defender uses all defensive tools—chin tuck, grip fighting, posture recovery, forward drive—in combination based on the attacker's execution. Reset after each escape or submission. Track success rate to measure improvement.
+Positional sparring starting from clinch. Attacker attempts standing guillotine at full speed and resistance, closing the choke slowly. Defender uses all defensive tools—chin tuck, grip fighting, posture recovery, forward drive—in combination based on the attacker's execution. Reset after each escape or submission. Track success rate to measure improvement.
 
 
 

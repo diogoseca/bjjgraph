@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Meathook Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Stack Pass from Meathook as the top player. Step-by-step guide to escaping Rubber Guard arm isolation through stacking pressure and systematic passing."
+description: "The Stack Pass from Meathook cannot stop halfway. Post your free arm wide, press a shoulder into their hip crease and walk sideways as the arm slips out."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Stack Pass from Meathook as the top player. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Meathook Attacker",
-  "description": "Execute the Stack Pass from Meathook as the top player. Step-by-step guide to escaping Rubber Guard arm isolation through stacking pressure and systematic passing.",
+  "description": "The Stack Pass from Meathook cannot stop halfway. Post your free arm wide, press a shoulder into their hip crease and walk sideways as the arm slips out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Stack Pass from Meathook as the top player. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

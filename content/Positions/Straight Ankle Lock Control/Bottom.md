@@ -4,7 +4,7 @@
 
 ---
 title: "Straight Ankle Lock Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master the attacking perspective of straight ankle lock control. Complete guide to securing ankle control, finishing mechanics, transition options, and systematically advancing through defensive reactions."
+description: "Straight ankle lock control Bottom means securing ankle and leg before you finish. Set your hips square to the leg, then arch and pull the heel together."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master the attacking perspective of straight ankle lock control. C
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Straight Ankle Lock Control Bottom",
-  "description": "Master the attacking perspective of straight ankle lock control. Complete guide to securing ankle control, finishing mechanics, transition options, and systematically advancing through defensive reactions.",
+  "description": "Straight ankle lock control Bottom means securing ankle and leg before you finish. Set your hips square to the leg, then arch and pull the heel together.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master the attacking perspective of straight ankle lock control. C
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Straight Ankle Lock Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Straight-Ankle-Lock-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Straight-Ankle-Lock-Control/Bottom"
     }
   ]
 }
@@ -369,7 +369,7 @@ Start from straight ankle lock control and flow through all major transitions ba
 
 ### Submission Finishing Mechanics
 
-With fully compliant partner in straight ankle lock control, practice proper breaking mechanics with emphasis on hip extension, back arch, heel pull, and ankle dorsiflexion coordination. Partner provides feedback on pressure application and tap timing. STOP at first sign of discomfort.
+With fully compliant partner in straight ankle lock control, practice proper breaking mechanics with emphasis on hip extension, back arch, heel pull, and ankle extension coordination. Partner provides feedback on pressure application and tap timing. STOP at first sign of discomfort.
 
 **Duration**: 3 minutes
 

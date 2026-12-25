@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Mounted Triangle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the belly down armbar finish from mounted triangle. Step-by-step rotation mechanics, arm control, and high-percentage finishing details."
+description: "Your triangle guides the arm while you turn prone in the Belly Down Armbar from Mounted Triangle. Set your hips over the elbow and pull the wrist up."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Learn to execute the belly down armbar finish from mounted triangl
     {
       "@type": "HowToStep",
       "name": "Apply progressive extension pressure",
-      "text": "Lift the wrist slowly upward toward the ceiling while driving your hips down into the elbow joint. The extension should be gradual and controlled, creating steady pressure that allows the defender time to recognize the submission and tap. Monitor continuously for any tap signal and release immediately upon recognition.",
+      "text": "Lift the wrist slowly upward toward the ceiling while pressing your hips down gently. Extend gradually; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Monitor continuously for any tap signal and release immediately upon recognition.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "Learn to execute the belly down armbar finish from mounted triangl
       "name": "What anatomical structure does the belly down armbar from mounted triangle primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The technique primarily attacks the elbow joint through hyperextension, specifically targeting the ulnar collateral ligament and the joint capsule. The belly-down position creates a fulcrum at the elbow with the attacker's hips while the wrist is lifted upward, forcing the elbow past its natural range of extension. Secondary stress affects the biceps tendon as it resists the forced extension."
+        "text": "The technique primarily attacks the elbow joint through hyperextension, specifically targeting the ulnar collateral ligament and the joint capsule. The belly-down position creates a fulcrum at the elbow with the attacker's hips while the wrist is lifted upward, which straightens the arm; past straight the elbow is hyperextended. Secondary stress affects the biceps tendon as it resists the forced extension."
       }
     },
     {
@@ -87,7 +87,7 @@ description: "Learn to execute the belly down armbar finish from mounted triangl
       "name": "They clasp their hands once you are belly down from mounted triangle — how do you break it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Wedge your forearm between their interlocked hands while maintaining constant hip pressure on the elbow. Push your forearm through the gap and peel their hands apart. Alternatively, apply slow progressive pressure through the locked grip by lifting your hips while controlling the wrist. The sustained pressure on the elbow typically forces grip separation within several seconds as the defender must release to tap before the joint is compromised."
+        "text": "Wedge your forearm between their interlocked hands while your hips stay still on the elbow. Push your forearm through the gap and peel their hands apart. Alternatively, hold the position with your hips still and the wrist controlled until their grip tires. The moment the hands come apart, stop, so that the arm does not shoot straight under your weight."
       }
     },
     {
@@ -103,7 +103,7 @@ description: "Learn to execute the belly down armbar finish from mounted triangl
       "name": "How should you apply extension pressure to allow adequate time for the defender to tap safely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Extension must be applied progressively over 3-5 seconds. Lift the wrist slowly toward the ceiling while sinking your hips into the elbow joint. Never jerk, spike, or rapidly accelerate the extension. The belly-down position creates enormous mechanical advantage that can hyperextend the elbow faster than the defender can process and signal the tap if applied too quickly. Monitor for all tap signals continuously during application."
+        "text": "Extension must be applied progressively over 3-5 seconds. Lift the wrist slowly toward the ceiling while sinking your hips into the elbow joint. When the arm is straight or gives no more before that, stop and hold there for the tap. Never jerk, spike, or rapidly accelerate the extension. The belly-down position creates enormous mechanical advantage that can hyperextend the elbow faster than the defender can process and signal the tap if applied too quickly. Monitor for all tap signals continuously during application."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "Learn to execute the belly down armbar finish from mounted triangl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Mounted Triangle Attacker",
-  "description": "Learn to execute the belly down armbar finish from mounted triangle. Step-by-step rotation mechanics, arm control, and high-percentage finishing details.",
+  "description": "Your triangle guides the arm while you turn prone in the Belly Down Armbar from Mounted Triangle. Set your hips over the elbow and pull the wrist up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to execute the belly down armbar finish from mounted triangl
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Mounted Triangle",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Triangle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Triangle/Attacker"
     }
   ]
 }
@@ -272,7 +272,7 @@ Attacking with the belly down armbar from mounted triangle requires mastering th
 3. **Initiate rotation over the trapped arm**: Begin rotating your body over the trapped arm by leading with your head and shoulders toward the mat on the far side of the arm. Keep the wrist pulled tight to your chest throughout the rotation. Your legs guide and control the upper arm as you transition from upright to prone orientation. (Timing: 2-3 seconds for controlled rotation)
 4. **Establish belly-down position with hip placement**: Complete the rotation until your chest and stomach are flat on the mat. Position your hips directly over the defender's elbow joint so that your pelvis creates the primary fulcrum for hyperextension. The arm should be sandwiched between your thighs with the thumb pointing upward toward the ceiling. (Timing: 1-2 seconds to settle hips)
 5. **Pinch knees and anchor position**: Squeeze your knees tightly together around the upper arm just above the elbow to prevent any lateral movement or rotation of the limb. Press your chest into the mat to create a heavy base that prevents the defender from rolling or bridging you off. Post toes on the mat for additional stability. (Timing: 1 second to consolidate control)
-6. **Apply progressive extension pressure**: Lift the wrist slowly upward toward the ceiling while driving your hips down into the elbow joint. The extension should be gradual and controlled, creating steady pressure that allows the defender time to recognize the submission and tap. Monitor continuously for any tap signal and release immediately upon recognition. (Timing: 3-5 seconds of progressive application)
+6. **Apply progressive extension pressure**: Lift the wrist slowly upward toward the ceiling while pressing your hips down gently. Extend gradually; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Monitor continuously for any tap signal and release immediately upon recognition. (Timing: 3-5 seconds of progressive application)
 
 
 </section>
@@ -299,7 +299,7 @@ Attacking with the belly down armbar from mounted triangle requires mastering th
 - **Defender retracts elbow and curls arm tight to body before rotation completes** (Effectiveness: High) - Your Response: Abandon the belly down transition and return to mounted triangle. Re-establish the triangle choke threat to force the defender to address the neck, then reattempt the arm when they extend to defend the choke. → Leads to [[Positions/Mount/Mounted Triangle]]
 - **Defender bridges explosively during the rotation phase to disrupt attacker's base** (Effectiveness: Medium) - Your Response: Post your free hand on the mat during rotation to maintain base. If the bridge is strong enough to disrupt position, abort the belly down attempt and re-establish mounted triangle or transition to standard armbar control. → Leads to [[Positions/Mount/Mounted Triangle]]
 - **Defender turns into the attacker and recovers guard during or after the rotation** (Effectiveness: Medium) - Your Response: If you lose hip position but still have wrist control, immediately transition to a standard armbar finish from guard or release and work to pass the guard back to a dominant position. → Leads to [[Positions/Closed Guard]]
-- **Defender grips own wrist or interlocks hands to prevent arm extension once belly down** (Effectiveness: Low) - Your Response: Peel the grip by wedging your forearm between their clasped hands while maintaining hip pressure on the elbow. Alternatively, apply slow constant pressure through the grip, which typically forces separation within seconds. → Leads to [[Positions/Mount/Mounted Triangle]]
+- **Defender grips own wrist or interlocks hands to prevent arm extension once belly down** (Effectiveness: Low) - Your Response: Peel the grip by wedging your forearm between their clasped hands while maintaining hip pressure on the elbow. Alternatively, apply slow constant pressure through the grip, which typically opens it within seconds. The moment it opens, stop, so that the arm does not shoot straight. → Leads to [[Positions/Mount/Mounted Triangle]]
 
 
 </section>
@@ -328,12 +328,12 @@ Attacking with the belly down armbar from mounted triangle requires mastering th
 ### 4. Failing to keep chest heavy on the mat once belly down
 
 - **Consequence**: The defender bridges or rolls the attacker, creating space to extract the arm or reverse the position entirely
-- **Correction**: Once prone, drive your sternum into the mat and spread your base with toes posted wide. Your body weight should feel like dead weight anchoring the position.
+- **Correction**: Once prone, drive your sternum into the mat and spread your base with toes posted wide. Let your knees and feet carry your weight, not the trapped arm.
 
 ### 5. Jerking or spiking the arm extension rather than applying progressive pressure
 
 - **Consequence**: Serious risk of elbow injury to training partner, potential ligament or joint damage before they can tap
-- **Correction**: Always apply extension slowly and steadily. Lift the wrist gradually while sinking hips. Allow 3-5 seconds of progressive pressure so the defender has time to recognize and signal the tap.
+- **Correction**: Always apply extension slowly and steadily. Lift the wrist gradually while sinking hips. Stop when the arm is straight or gives no more, and hold there, so the defender has time to signal the tap.
 
 ### 6. Leaving the thumb rotated downward instead of ensuring it points toward the ceiling
 

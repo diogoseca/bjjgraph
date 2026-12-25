@@ -4,7 +4,7 @@
 
 ---
 title: "Hindulotine to Anaconda Choke Attacker | BJJ Technique Guide | BJJ Graph"
-description: "This exploratory Hindu Control continuation retains New York while seeking deeper foot-and-armpit alignment; the controller-seat label does not establish a physical sweep."
+description: "In Hindulotine to Anaconda Choke you hold Hindu Control from the bottom. Keep New York and support your raised knee as you seek a deeper foot and armpit line."
 ---
 
 
@@ -124,7 +124,7 @@ description: "This exploratory Hindu Control continuation retains New York while
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hindulotine to Anaconda Choke Attacker",
-  "description": "This exploratory Hindu Control continuation retains New York while seeking deeper foot-and-armpit alignment; the controller-seat label does not establish a physical sweep.",
+  "description": "In Hindulotine to Anaconda Choke you hold Hindu Control from the bottom. Keep New York and support your raised knee as you seek a deeper foot and armpit line.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "This exploratory Hindu Control continuation retains New York while
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

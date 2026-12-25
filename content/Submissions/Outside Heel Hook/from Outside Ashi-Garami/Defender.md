@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Outside Ashi-Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the outside heel hook from outside ashi-garami covering recognition, escape timing, boot defense, and safe tapping protocols."
+description: "Defending the Outside Heel Hook from Outside Ashi-Garami goes in order: hide your heel behind the other knee, stop their rotation, then work to pull free."
 ---
 
 
@@ -27,13 +27,13 @@ description: "Complete defensive guide against the outside heel hook from outsid
     {
       "@type": "HowToStep",
       "name": "Grip strip and leg extraction - fight the heel cup grip while straightening leg to pull free from figure-four",
-      "text": "When attacker has partial but not fully locked grip on your heel, and their leg triangle has some looseness If successful: Complete escape from leg entanglement returning to neutral or advantageous position",
+      "text": "As the hand reaches your heel, before the grip closes, and their leg triangle has some looseness. Once the heel turns, do not pull: tap at once If successful: Complete escape from leg entanglement returning to neutral or advantageous position",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Roll with rotation and counter-entangle - roll in the direction of the heel hook rotation while establishing your own leg control",
-      "text": "When the attacker has established grip and begun rotation, as a last resort before tapping If successful: Reduces rotational pressure on knee and may create a scramble or mutual leg entanglement situation",
+      "text": "As the attacker takes the grip, before the rotation reaches your knee; once your knee is being turned, tap If successful: Reduces rotational pressure on knee and may create a scramble or mutual leg entanglement situation",
       "position": 3
     },
     {
@@ -67,7 +67,7 @@ description: "Complete defensive guide against the outside heel hook from outsid
       "name": "When is the correct time to tap to an outside heel hook and why is early tapping critical?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately at the first sensation of rotational pressure on your knee joint. Unlike other submissions where increasing pain provides a gradual warning before structural damage, heel hooks can tear knee ligaments faster than the nervous system can register pain. By the time you feel significant pain, the ACL or other ligaments may already be compromised. Develop the habit of tapping as soon as you feel rotational engagement on the knee, not when pain becomes severe."
+        "text": "Tap immediately at the first sensation of rotational pressure on your knee joint. Heel hooks can tear knee ligaments faster than the nervous system can register pain. By the time you feel significant pain, the ACL or other ligaments may already be compromised. Develop the habit of tapping as soon as you feel rotational engagement on the knee, not when pain becomes severe."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Complete defensive guide against the outside heel hook from outsid
       "name": "What defensive options are available against the outside heel hook from outside ashi-garami?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary defense is the boot defense, hiding your heel behind your opposite knee before the attacker can grip it. If they have a partial grip, strip it while straightening your leg to extract from the entanglement. If they have begun rotation, you can attempt to roll with the direction of rotation to reduce pressure, but if significant rotational force is engaged, the only safe option is an immediate tap. Standing posture escape works when the leg triangle is loose enough to allow upward movement."
+        "text": "The primary defense is the boot defense, hiding your heel behind your opposite knee before the attacker can grip it. If they have a partial grip, strip it while straightening your leg to extract from the entanglement. You can roll with the direction of the rotation before it reaches your knee; once your knee is being turned, the only safe option is an immediate tap. Standing posture escape works when the leg triangle is loose enough to allow upward movement."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the outside heel hook from outsid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Outside Ashi-Garami Defender",
-  "description": "Complete defensive guide against the outside heel hook from outside ashi-garami covering recognition, escape timing, boot defense, and safe tapping protocols.",
+  "description": "Defending the Outside Heel Hook from Outside Ashi-Garami goes in order: hide your heel behind the other knee, stop their rotation, then work to pull free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Complete defensive guide against the outside heel hook from outsid
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Outside Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Outside-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Outside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Outside-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Outside-Ashi-Garami/Defender"
     }
   ]
 }
@@ -256,17 +256,17 @@ Defending the outside heel hook from outside ashi-garami requires immediate reco
 
 ### 2. Grip strip and leg extraction - fight the heel cup grip while straightening leg to pull free from figure-four
 
-- **When to use**: When attacker has partial but not fully locked grip on your heel, and their leg triangle has some looseness
+- **When to use**: As the hand reaches your heel, before the grip closes, and their leg triangle has some looseness. Once the heel turns, do not pull: tap at once
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Complete escape from leg entanglement returning to neutral or advantageous position
 - **Risk**: If the leg triangle tightens during extraction attempt, you may accelerate the submission by straightening into their extension pressure
 
 ### 3. Roll with rotation and counter-entangle - roll in the direction of the heel hook rotation while establishing your own leg control
 
-- **When to use**: When the attacker has established grip and begun rotation, as a last resort before tapping
+- **When to use**: As the attacker takes the grip, before the rotation reaches your knee; once your knee is being turned, tap
 - **Targets**: [[Positions/Ashi Garami/Outside Ashi-Garami]]
 - **If successful**: Reduces rotational pressure on knee and may create a scramble or mutual leg entanglement situation
-- **Risk**: If rotation has already engaged the ligaments significantly, rolling may not relieve enough pressure and you should tap instead
+- **Risk**: If the rotation is already on your knee, rolling may not relieve enough pressure: tap instead
 
 ### 4. Standing posture escape - post on free leg and drive upward to create height advantage and extraction angle
 
@@ -287,7 +287,7 @@ Defending the outside heel hook from outside ashi-garami requires immediate reco
 
 - Boot defense to heel hide, followed by standing posture and leg extraction through internal hip rotation while controlling the attacker's gripping hand
 - Grip strip on partially established heel cup, immediate leg straightening and extraction before the attacker can re-establish the figure-four lock
-- Counter-entangle by establishing your own leg control on the attacker's exposed leg while rolling to neutralize rotational pressure
+- Before the heel turns, counter-entangle by establishing your own leg control on the attacker's exposed leg while rolling with the hold
 
 
 </section>

@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey, masterListSeam } from "../dsl"
+import { barTakes, journey, masterListSeam } from "../dsl"
 
 /**
  * A CLOZE'S PLACE ON THE MAP (L2b S2, v1.296.0). The orchestrator's ruling (d) on L2b Part A, 19 Nov 2026: "When a place's
@@ -60,6 +60,7 @@ const SEAT = "Mount|Bottom"
 const PLACES = ["Mount|Bottom", "Side Control|Bottom", "Closed Guard|Bottom"]
 
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
+  await barTakes(page)
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)

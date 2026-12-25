@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the bridge escape from Ushiro Kesa Gatame. Learn to recognize bridge attempts, maintain pin pressure, and capitalize on failed escapes to advance position."
+description: "To stop the Bridge from Ushiro Kesa Gatame, rest your chest on their upper body and stretch the far leg out. Keep the arm, and step over to Mount as they lift."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Defend against the bridge escape from Ushiro Kesa Gatame. Learn to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Ushiro Kesa Gatame Defender",
-  "description": "Defend against the bridge escape from Ushiro Kesa Gatame. Learn to recognize bridge attempts, maintain pin pressure, and capitalize on failed escapes to advance position.",
+  "description": "To stop the Bridge from Ushiro Kesa Gatame, rest your chest on their upper body and stretch the far leg out. Keep the arm, and step over to Mount as they lift.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "Defend against the bridge escape from Ushiro Kesa Gatame. Learn to
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

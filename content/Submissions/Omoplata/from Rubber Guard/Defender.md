@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Rubber Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the omoplata from Rubber Guard with early recognition, escape timing, and recovery protocols. Covers posture recovery, forward roll defense, and arm extraction techniques."
+description: "Against the Omoplata from Rubber Guard, act before their leg clears your shoulder. Posture up and free the arm, or roll forward before they hold your waist."
 ---
 
 
@@ -39,7 +39,7 @@ description: "Defend the omoplata from Rubber Guard with early recognition, esca
     {
       "@type": "HowToStep",
       "name": "Limp arm defense to reduce rotation angle",
-      "text": "Last resort when omoplata is nearly locked—relax the trapped shoulder completely and circle your body toward the opponent If successful: Reduce the shoulder rotation angle enough to create space for arm extraction or guard recovery",
+      "text": "Last resort when omoplata is nearly locked—one try: relax the trapped shoulder and circle your body toward the opponent; once your shoulder is turned, tap If successful: Reduce the shoulder rotation angle enough to create space for arm extraction or guard recovery",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defend the omoplata from Rubber Guard with early recognition, esca
       "name": "What is the safest approach to tapping when caught in the omoplata from Rubber Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap early and clearly using your free hand on the opponent's body or the mat as soon as you feel significant shoulder rotation pressure. If your free hand is controlled, use an immediate verbal tap. The shoulder joint reaches its breaking point rapidly once the attacker applies forward lean pressure—do not wait to test your escape options once the submission is fully locked with waist control."
+        "text": "Tap early and clearly using your free hand on the opponent's body or the mat as soon as you feel shoulder rotation pressure that you cannot stop at once. If your free hand is controlled, use an immediate verbal tap. The shoulder joint reaches its breaking point rapidly once the attacker applies forward lean pressure—do not wait to test your escape options once the submission is fully locked with waist control."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defend the omoplata from Rubber Guard with early recognition, esca
       "name": "What defensive options remain once the omoplata is fully established with waist control secured?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once waist control is secured, options are extremely limited. The forward roll requires first breaking the waist grip which is difficult under finishing pressure. Posturing becomes nearly impossible with the leg across your shoulder and perpendicular hip alignment. The most viable remaining option is a limp arm defense—relaxing the trapped shoulder while circling your body toward the opponent—but this has a low success rate, making early recognition and intervention essential."
+        "text": "Once waist control is secured, options are extremely limited. The forward roll requires first breaking the waist grip which is difficult under finishing pressure. Posturing becomes nearly impossible with the leg across your shoulder and perpendicular hip alignment. The most viable remaining option is a limp arm defense—relaxing the trapped shoulder while circling your body toward the opponent—but this has a low success rate: try it once, before the pressure comes, and tap as soon as your shoulder is turned. Early recognition and intervention are essential."
       }
     }
   ]
@@ -96,7 +96,7 @@ description: "Defend the omoplata from Rubber Guard with early recognition, esca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Rubber Guard Defender",
-  "description": "Defend the omoplata from Rubber Guard with early recognition, escape timing, and recovery protocols. Covers posture recovery, forward roll defense, and arm extraction techniques.",
+  "description": "Against the Omoplata from Rubber Guard, act before their leg clears your shoulder. Posture up and free the arm, or roll forward before they hold your waist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Defend the omoplata from Rubber Guard with early recognition, esca
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Rubber Guard",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Rubber-Guard"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Rubber-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Rubber-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Rubber-Guard/Defender"
     }
   ]
 }
@@ -260,7 +260,7 @@ Defending the omoplata from Rubber Guard requires early recognition and interven
 
 ### 4. Limp arm defense to reduce rotation angle
 
-- **When to use**: Last resort when omoplata is nearly locked—relax the trapped shoulder completely and circle your body toward the opponent
+- **When to use**: Last resort when omoplata is nearly locked—one try: relax the trapped shoulder and circle your body toward the opponent; once your shoulder is turned, tap
 - **Targets**: [[Positions/Rubber Guard]]
 - **If successful**: Reduce the shoulder rotation angle enough to create space for arm extraction or guard recovery
 - **Risk**: Low success rate against experienced attackers who maintain tight perpendicular alignment and waist control
@@ -315,7 +315,7 @@ Stack the opponent during their early hip rotation, drive forward to flatten the
 ### 3. Rolling forward without first breaking the opponent's waist grip
 
 - **Consequence**: Opponent follows the roll maintaining wrist control and transitions to mount while keeping the shoulder lock threat active
-- **Correction**: Address the waist grip before rolling by posting with your free hand and hip switching to create separation, then execute the forward roll with your arm protected
+- **Correction**: Address the waist grip before rolling by posting with your free hand and hip switching to create separation, then execute the forward roll with your arm protected; only before your shoulder is loaded, after that tap
 
 ### 4. Panicking and jerking the trapped arm forcefully to escape
 
@@ -339,7 +339,7 @@ Partner works through Mission Control to New York to omoplata sequence at varyin
 Partner attempts omoplata from Rubber Guard at 50% speed and resistance. Defender practices the coordinated posture-up and arm extraction during the optimal defensive window between New York and full omoplata establishment. Perform 15-20 repetitions per side.
 
 **Escape Mechanics** - Forward roll timing, limp arm defense, and grip breaking
-Start in established omoplata position with varying levels of waist control. Defender works on grip breaking sequences, forward roll timing and direction, and limp arm body rotation technique against progressively increasing resistance.
+Start in established omoplata position with varying levels of waist control; the partner holds it still and does not lean forward. Defender works on grip breaking sequences, forward roll timing and direction, and limp arm body rotation technique against progressively increasing resistance. Tap as soon as your shoulder is loaded.
 
 **Full Defensive Sparring** - Complete defensive protocol under live conditions
 Start in opponent's established Rubber Guard. Defender applies the complete defensive protocol from early recognition through escape execution against full resistance. Rotate partners to experience different body types and finishing styles.

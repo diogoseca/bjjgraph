@@ -4,7 +4,7 @@
 
 ---
 title: "Bull Pass from Collar Sleeve Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Bull Pass from Collar Sleeve Guard. Recognition cues, grip retention strategies, hip escape timing, and guard recovery techniques for BJJ practitioners."
+description: "Against the Bull Pass from Collar Sleeve, curl your wrist and pull the elbow to your ribs to save the sleeve grip. Follow their sidestep with a hip escape."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Bull Pass from Collar Sleeve Guard. Recognition cues, g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bull Pass from Collar Sleeve Defender",
-  "description": "Defend the Bull Pass from Collar Sleeve Guard. Recognition cues, grip retention strategies, hip escape timing, and guard recovery techniques for BJJ practitioners.",
+  "description": "Against the Bull Pass from Collar Sleeve, curl your wrist and pull the elbow to your ribs to save the sleeve grip. Follow their sidestep with a hip escape.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend the Bull Pass from Collar Sleeve Guard. Recognition cues, g
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

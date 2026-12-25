@@ -1,7 +1,7 @@
 {
   "name": "Technical Stand Up from Ground",
   "summary": "The Technical Stand Up from Ground is BJJ's foundational method for safely returning to standing from the ground, posting a hand behind the hip and kicking a leg through while maintaining a defensive frame against the opponent.",
-  "description": "Master the Technical Stand Up from Ground in BJJ. Essential guide covering safe standing mechanics, proper base, hand posting, and maintaining distance.",
+  "description": "The Technical Stand Up from Ground begins with frames for distance. Post a hand behind your hip, push off your planted foot and pull the other leg through.",
   "tags": [
     "bjj",
     "transition",
@@ -107,7 +107,7 @@
   ],
   "attacker": {
     "name": "Technical Stand Up from Ground Attacker",
-    "description": "Learn to execute the Technical Stand Up from Ground. Step-by-step mechanics covering hand posting, kick-through, defensive framing, and safe return to standing in BJJ.",
+    "description": "With the Technical Stand Up from Ground, post a hand behind your hip, lift on your support foot and kick a leg through, keeping your other arm as a frame.",
     "overview": "From the attacker's perspective, the Technical Stand Up from Ground requires precise coordination of hand posting, hip elevation, and leg positioning to create a safe pathway from ground to standing. The movement demands constant awareness of the opponent's position and potential offensive reactions throughout every phase. Success depends on creating sufficient distance before initiating the stand up, maintaining a defensive frame with the non-posting hand throughout the transition, and immediately establishing proper distance and stance upon reaching standing. The attacker must sequence the movement efficiently while remaining prepared to abort and recover guard if the opponent closes distance or establishes controlling grips during the transition.",
     "key_principles": [
       "Post the hand behind the hip close to the body for maximum structural support during elevation",
@@ -139,12 +139,12 @@
       {
         "step_number": 3,
         "action": "Position Support Foot Flat on Mat",
-        "description": "Plant the foot on the same side as your posting hand flat on the mat with the knee bent at approximately ninety degrees. This foot and your posting hand form the two-point base that will support your body weight during the transition. Ensure the foot is positioned close enough to your hip to generate upward drive when you begin the elevation phase of the movement."
+        "description": "Plant the foot opposite your posting hand flat on the mat with the knee bent at approximately ninety degrees. This foot and your posting hand form the two-point base that will support your body weight during the transition. Ensure the foot is positioned close enough to your hip to generate upward drive when you begin the elevation phase of the movement."
       },
       {
         "step_number": 4,
         "action": "Execute Hip Lift and Leg Kick-Through",
-        "description": "Drive your hips upward using the support foot while simultaneously kicking your opposite leg through underneath your body toward the rear. This kick-through motion is the primary movement that transitions your body from seated to a base position. Maintain your defensive frame with your free hand pointed toward the opponent throughout this entire phase to protect against them rushing forward into the opening."
+        "description": "Drive your hips upward using the support foot while simultaneously kicking your other leg through underneath your body toward the rear. This kick-through motion is the primary movement that transitions your body from seated to a base position. Maintain your defensive frame with your free hand pointed toward the opponent throughout this entire phase to protect against them rushing forward into the opening."
       },
       {
         "step_number": 5,
@@ -398,7 +398,7 @@
   },
   "defender": {
     "name": "Technical Stand Up from Ground Defender",
-    "description": "Defend against the Technical Stand Up from Ground in BJJ. Recognition cues, counter-timing, and pressure strategies to prevent your opponent from returning to standing.",
+    "description": "Space is what the Technical Stand Up from Ground needs. Stay low, keep a grip on collar, sleeve or pants and drive in, or grab the ankle on the posting side.",
     "overview": "From the defender's perspective, preventing the Technical Stand Up from Ground requires maintaining constant forward pressure and grip control to deny the bottom player the space needed to initiate the movement. The defender must recognize the early preparatory cues that signal an imminent stand up attempt and time their response to catch the opponent during the most vulnerable phase of the transition. Effective defense involves either preventing the initial distance creation through pressure maintenance, attacking the posting structures during the transition, or timing offensive entries like takedowns to capitalize on the opponent's compromised balance during the stand up sequence. Understanding the stand up mechanics allows the defender to predict each phase and apply targeted counters at the optimal moment.",
     "key_principles": [
       "Maintain consistent forward pressure to deny the space needed for framing and posting",

@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Inside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the kneebar from inside ashi-garami. Learn hip positioning, foot control mechanics, and progressive finishing techniques for this powerful leg lock."
+description: "The Kneebar from Inside Ashi-Garami comes when they straighten the leg to get away. Hold the foot, pivot until your hips cover the knee line and extend."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the kneebar from inside ashi-garami. Learn hip positioning,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Inside Ashi-Garami",
-  "description": "Master the kneebar from inside ashi-garami. Learn hip positioning, foot control mechanics, and progressive finishing techniques for this powerful leg lock.",
+  "description": "The Kneebar from Inside Ashi-Garami comes when they straighten the leg to get away. Hold the foot, pivot until your hips cover the knee line and extend.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the kneebar from inside ashi-garami. Learn hip positioning,
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kneebar from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kneebar from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Ashi-Garami" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the kneebar from inside ashi-garami. Learn hip positioning,
   "@type": "DefinedTerm",
   "name": "Kneebar from Inside Ashi-Garami",
   "description": "The kneebar from inside ashi-garami is a leg lock that hyperextends the opponent's knee by trapping their foot against your chest and driving your hips over their knee line while your inside leg pins their hip.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -92,11 +92,11 @@ description: "Master the kneebar from inside ashi-garami. Learn hip positioning,
 
 <section id="overview" class="content-section">
 
-Inside ashi-garami offers one of the most reliable pathways to the kneebar because the opponent's own escape attempts hand you the finish: when they extend their trapped leg to create distance or scramble to stand, they straighten the knee and expose the joint to a hyperextension attack. The existing control over their lower leg, with the inside leg across the near hip and the outside leg hooking behind the knee, gives you the structural foundation to transition into the kneebar without ever releasing the entanglement. Because the breaking force comes from driving extension against the knee's natural bending direction rather than from grip strength, the finish is both powerful and energy-efficient once your hips are seated over the knee line.
+Inside ashi-garami offers one of the most reliable pathways to the kneebar because the opponent's own escape attempts hand you the finish: when they extend their trapped leg to create distance or scramble to stand, they straighten the knee and expose the joint to a hyperextension attack. The existing control over their lower leg, with the inside leg across the near hip and the outside leg hooking behind the knee, gives you the structural foundation to transition into the kneebar without ever releasing the entanglement. Because the force comes from driving extension against the knee's natural bending direction rather than from grip strength, the finish is both powerful and energy-efficient once your hips are seated over the knee line.
 
 Unlike kneebars attempted from other entanglements, the inside ashi-garami entry allows the attacker to maintain continuous leg control throughout the entire transition. The attacker pivots their hips over the opponent's knee while keeping the foot trapped against their torso, creating a fulcrum point at the knee joint. This configuration generates tremendous hyperextension pressure through hip extension rather than arm strength, making the finish both powerful and energy-efficient. The inside leg position across the opponent's hip serves double duty: controlling distance during the ashi position and then becoming the primary wedge that prevents the opponent from retracting their knee during kneebar application.
 
-Competition data shows the kneebar from inside ashi-garami succeeds at approximately 60% when properly secured, with the primary defensive response being foot extraction before full hip engagement. Training this technique requires strict adherence to progressive pressure application and immediate release upon tap, as the hyperextension mechanism can damage the posterior cruciate ligament and surrounding knee structures with minimal warning to the defender.
+The primary defensive response is foot extraction before full hip engagement. Training this technique requires strict adherence to progressive pressure application and immediate release upon tap, as the hyperextension mechanism can damage the posterior cruciate ligament and surrounding knee structures with minimal warning to the defender.
 
 **Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] · **From**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
@@ -182,11 +182,11 @@ Competition data shows the kneebar from inside ashi-garami succeeds at approxima
 
 - **Clamp legs around thigh**: Squeeze both legs tightly around the opponent's thigh just above the knee. Your legs act as a vise p...
 
-- **Align foot for maximum pressure**: Ensure the opponent's toes point toward the ceiling with the sole of their foot pressed flat against...
+- **Align the foot**: Ensure the opponent's toes point toward the ceiling with the sole of their foot pressed flat against...
 
-- **Drive progressive hip extension**: Slowly extend your hips forward and upward, pushing your pelvis into the back of their knee while th...
+- **Drive progressive hip extension**: Slowly extend your hips forward and upward, pushing your pelvis into the front of their knee while t...
 
-- **Maintain control through completion**: Continue controlled hip extension until the opponent taps or verbally submits. Keep legs clamped and...
+- **Maintain control through completion**: When the leg is straight (if they straightened it themselves, do not push at all), or the knee gives...
 
 
 ### Common Mistakes
@@ -198,7 +198,7 @@ Competition data shows the kneebar from inside ashi-garami succeeds at approxima
 
 - **Positioning hips too far above or below the opponent's actual knee line**
   - Consequence: Hyperextension force disperses across the thigh or shin rather than concentrating on the knee joint, resulting in a compression-style pressure that is painful but unlikely to produce a tap against experienced opponents
-  - Correction: Feel for the opponent's kneecap and position your hip crease directly over the joint line. Your belly button should roughly align with the back of their knee. Adjust position before applying finishing pressure.
+  - Correction: Feel for the opponent's kneecap and position your hip crease directly over the joint line. Your belly button should roughly align with the front of their knee. Adjust position before applying finishing pressure.
 
 - **Failing to clamp legs tightly around the thigh before extending hips**
   - Consequence: Opponent pulls their knee free during the hip extension phase, escaping the submission and potentially achieving a scramble to top position
@@ -222,7 +222,7 @@ Competition data shows the kneebar from inside ashi-garami succeeds at approxima
 
 - Bend your knee actively to deny the attacker the extended leg position they need for the hyperextension fulcrum
 
-- Rotate your knee inward toward the attacker to misalign the hyperextension angle and reduce pressure on ligaments
+- While it is still bent, rotate your knee inward toward the attacker to misalign the hyperextension angle and reduce pressure on ligaments
 
 - Recognize the point of no return and tap rather than fighting a fully locked kneebar to avoid catastrophic knee injury
 

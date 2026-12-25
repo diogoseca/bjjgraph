@@ -4,7 +4,7 @@
 
 ---
 title: "Break Overhook Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defender guide for Break Overhook Guard. Learn to maintain overhook control, recognize stripping attempts, and counter with sweeps and submissions from guard bottom."
+description: "Keep your overhook when they try to Break Overhook Guard. Pull your elbow to your hip and break their posture again, sweep them or shoot up for a triangle."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Complete defender guide for Break Overhook Guard. Learn to maintai
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Break Overhook Guard Defender",
-  "description": "Complete defender guide for Break Overhook Guard. Learn to maintain overhook control, recognize stripping attempts, and counter with sweeps and submissions from guard bottom.",
+  "description": "Keep your overhook when they try to Break Overhook Guard. Pull your elbow to your hip and break their posture again, sweep them or shoot up for a triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Complete defender guide for Break Overhook Guard. Learn to maintai
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,5 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
-import { journey } from '../dsl'
+import { handSettled, journey } from '../dsl'
 
 // Sections are a view of the served article, not a second content pipeline.
 // U65 b (owner, 2026-10-29) changes the occlusion claim: the current node stays stationary while
@@ -115,6 +115,9 @@ for (const width of [1366, 390]) {
     const j = journey(page)
     await j.boot(LOOP)
     await expect(page.locator(READY)).toBeVisible()
+    // An untouched hand sorts itself once, when its win chances land, and the article can be ready before that. So the cards are
+    // kept once no sort is to come: any other order, or another element, at the end is then a hand that was built again.
+    await handSettled(page)
     const snapshot = await page.evaluate(() => {
       const a = (window as any).__neural; (window as any).__sectionsHand = a.optionsRef.current;
       (window as any).__sectionsCards = [...a.optionsRef.current.querySelectorAll('.ngchoice-title')]
@@ -199,6 +202,14 @@ for (const width of [1366, 390]) {
     expect(await state(page)).toMatchObject({ paused: true, played: false, misses: 0 })
   })
 }
+
+/** Is a reward's screen up? It goes by itself, 4.8 s of WALL clock after it came, which can fall between this look and the press on its ✕:
+ * the look that finds it stops that timer (as readingOtherHalf in the DSL does). */
+const rewardStays = (page: Page) => page.evaluate(() => {
+  const el = document.querySelector('[data-reward-close]')
+  if (el) clearTimeout((window as any).__neural._challengeRewardTimer)
+  return !!el
+})
 
 test('optional chrome frame preserves the node band and every flow gap', async ({ page }) => {
   await page.setViewportSize({ width: 1366, height: 1600 })
@@ -439,7 +450,7 @@ test('current node stays centred while the native article crosses it at every wi
     await j.advance(3000); await page.evaluate(() => document.body.offsetHeight); await j.advance(3000)
     // Repeated reading can mint White Foundations. Its deliberate phone overlay
     // covers the node band; dismiss it natively before testing article occlusion.
-    if (await page.locator('[data-reward-close]').isVisible()) await j.clickByMouse('[data-reward-close]')
+    if (await rewardStays(page)) await j.clickByMouse('[data-reward-close]')
     if (width >= 1350) await expect(page.locator('.ng-reader-toc')).toBeVisible() // U97 b
     else await expect(page.locator('.ng-reader-toc')).toBeHidden()
     const board = await tocCanvasGeometry(page)
@@ -599,7 +610,7 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
     // The fixture can earn White Foundations while toggling the sections. Its
     // temporary reward screen deliberately covers the phone map; close it by
     // mouse, then retain the unchanged orb reachability assertion below.
-    if (await page.locator('[data-reward-close]').isVisible()) await j.clickByMouse('[data-reward-close]')
+    if (await rewardStays(page)) await j.clickByMouse('[data-reward-close]')
     const other = await page.evaluate(() => {
       const a = (window as any).__neural, n = a.nodes[a.nodes[a.focusIdx].pi], scale = a.W / a.cam.vw
       const x = a.W / 2 + (n.x - a.cam.cx) * scale, y = a.H / 2 + (a._LY(n) - a.cam.cy) * scale
@@ -912,11 +923,14 @@ test('D-352: at arrival Home and PageUp never move the reader down, and Moves pr
 // retry it. When the hand published after the last of those, the Win chance never started. Publication
 // now starts it. (choice-value.spec.ts refuses a mutated bundle, so the gate lives here.) Mount Top's role page is held past the 800ms ceiling, so the activation meets the held
 // hand; the claim reads the publication frame itself, before any later refresh could rescue it.
+// FROM A PAGE WITHOUT AN OPENING (v1.422.0; it was the front page's first landing): an opening keeps its board out of sight past the
+// publication and asks for the values itself the frame it shows, which would hide the very fault this holds.
 test('D-354: a hand the reader held starts its Win chance once it publishes', async ({ page }) => {
   const requested: string[] = []
   page.on('request', request => { if (/\/app\/game-values\.js(?:\?|$)/.test(request.url())) requested.push(request.url()) })
   const j = journey(page)
-  await j.boot('/')
+  await j.boot('/Principles/Frames')
+  await expect(page.locator(READY)).toBeVisible()
   const held: string[] = []
   await page.route(url => url.pathname === '/Positions/Mount/Top', async route => {
     if (route.request().resourceType() === 'fetch') { held.push(route.request().url()); await new Promise(r => setTimeout(r, 1500)) }
@@ -933,7 +947,10 @@ test('D-354: a hand the reader held starts its Win chance once it publishes', as
     requestAnimationFrame(tick)
   })
   const before = requested.length
-  await j.land('Mount Top')
+  await j.rig('ai-skill', [0.5]); await j.rig('max-moves', [0.5])
+  await page.evaluate(() => { const a = (window as any).__neural; a.rollFromPosition(a.nodes.findIndex((n: any) => n.ty === 'positions' && n.t === 'Mount Top'), 'top') })
+  for (let i = 0; i < 100 && !(await page.evaluate(() => ((window as any).__neural.optionIdxs || []).length > 0)); i++) await j.advance(100)
+  expect(await page.evaluate(() => (window as any).__neural._camOpen), 'premise: no opening holds this hand').toBeNull()
   await expect.poll(() => page.evaluate(() => { const t = (window as any).__d354gv as any[]; return t.some(x => x.pending) && !t[t.length - 1].pending }),
     { message: 'premise: the hand was held pending, then published', timeout: 10_000 }).toBe(true)
   const S: any[] = await page.evaluate(() => (window as any).__d354gv)

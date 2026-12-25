@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Rotation from Toe Hold Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Counter Rotation from Toe Hold. Step-by-step guide covering rotational mechanics, timing, and safe transition from toe hold danger into 50-50 Guard."
+description: "Counter Rotation from Toe Hold starts with you on the bottom: post on an elbow, turn your hips the way the foot is twisted and end in 50-50 Guard."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Learn to execute the Counter Rotation from Toe Hold. Step-by-step 
       "name": "With a deep toe hold building pressure, what decides between counter rotation and tapping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The determining factor is whether the submission has reached maximum locked torque. Counter rotation must be initiated before the toe hold is fully locked at peak pressure. If you feel the joint is at or near its rotational limit with significant pain and no room for movement, tap immediately. The technique requires anticipatory timing during the pressure build-up phase, not reactive movement through an already-locked submission."
+        "text": "The determining factor is whether the toe hold is already locked. Counter rotation must be initiated before the toe hold is fully locked at peak pressure. If it is locked, if the joint is near its rotational limit or if you have no room for movement, tap immediately; do not wait for pain. The technique requires anticipatory timing during the pressure build-up phase, not reactive movement through an already-locked submission."
       }
     },
     {
@@ -136,7 +136,7 @@ description: "Learn to execute the Counter Rotation from Toe Hold. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Rotation from Toe Hold Attacker",
-  "description": "Learn to execute the Counter Rotation from Toe Hold. Step-by-step guide covering rotational mechanics, timing, and safe transition from toe hold danger into 50-50 Guard.",
+  "description": "Counter Rotation from Toe Hold starts with you on the bottom: post on an elbow, turn your hips the way the foot is twisted and end in 50-50 Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the Counter Rotation from Toe Hold. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -206,7 +206,7 @@ As the attacker executing this transition, you are the practitioner caught in To
 
 - Rotate with the force rather than against it, eliminating the rotational differential between your foot and body to neutralize ankle torque immediately
 - Maintain constant leg-to-leg contact throughout the rotation to prevent the opponent from disengaging and re-engaging from a superior angle
-- Time the rotation before maximum torque is applied but after committing to a direction, using the opponent's rotational energy to assist your movement
+- Time the rotation before the toe hold is locked but after committing to a direction, using the opponent's rotational energy to assist your movement
 - Use your free leg as an active hooking tool during rotation, threading it around the opponent's leg to establish 50-50 entanglement as you rotate
 - Control the speed of rotation to prevent overshooting the 50-50 position, which would expose your back or create worse entanglement
 - Immediately establish grip control on the opponent's ankle or heel upon completing rotation to secure offensive options from the new position
@@ -266,9 +266,9 @@ As the attacker executing this transition, you are the practitioner caught in To
 
 <p class="section-subtitle">How might your opponent counter Counter Rotation from Toe Hold?</p>
 
-- **Opponent follows the rotation maintaining toe hold grip throughout the movement** (Effectiveness: High) - Your Response: Accelerate the rotation speed to outpace their adjustment. If they follow completely, switch to a rolling counter rotation that covers more distance. The key is creating enough rotational velocity that their grip loosens during the dynamic movement. → Leads to [[Positions/Toe Hold Control]]
+- **Opponent follows the rotation maintaining toe hold grip throughout the movement** (Effectiveness: High) - Your Response: Go on turning only while the ankle is free of pressure; a full roll then covers more distance than a partial one. If the pressure grows although you turn, stop and tap. Turning faster does not loosen a grip that follows you, it adds your own weight to it. → Leads to [[Positions/Toe Hold Control]]
 - **Opponent releases toe hold during rotation and transitions to saddle by threading their leg through** (Effectiveness: High) - Your Response: Immediately stop the rotation when you feel the toe hold grip release and check your leg positioning. If they are threading into saddle, use your free leg to block the far hook and work inside position to prevent full saddle establishment. Prioritize preventing the second hook over completing your rotation. → Leads to [[Positions/Ashi Garami/Saddle]]
-- **Opponent tightens grip explosively before rotation can neutralize the torque** (Effectiveness: Medium) - Your Response: If the grip tightens to submission-level torque before your rotation takes effect, tap immediately. Do not force a rotation through locked submission mechanics. If the grip tightens but is not yet at finishing intensity, increase your rotation speed and bridge simultaneously to create the space needed for the rotation to relieve pressure. → Leads to [[Positions/Toe Hold Control]]
+- **Opponent tightens grip explosively before rotation can neutralize the torque** (Effectiveness: Medium) - Your Response: Tap immediately if the ankle is held tight before your rotation takes effect. Do not force a rotation through a locked toe hold. Only while the ankle is still free of pressure can you go on: bridge to make space and keep turning the same way. → Leads to [[Positions/Toe Hold Control]]
 - **Opponent uses free hand to block your hip rotation by posting on your hip or knee** (Effectiveness: Medium) - Your Response: Use your near-side hand to strip the blocking grip from your hip before recommitting to the rotation. If stripping fails, redirect your rotation through a different vector by bridging over your opposite shoulder instead of rotating flat. The hip block only works against one rotational plane. → Leads to [[Positions/Toe Hold Control]]
 
 
@@ -293,7 +293,7 @@ As the attacker executing this transition, you are the practitioner caught in To
 ### 3. Attempting counter rotation when the toe hold is already fully locked at maximum torque
 
 - **Consequence**: Rotating through a locked submission creates severe injury risk to the ankle ligaments as the rotation can actually increase force vectors on the joint through different planes
-- **Correction**: The counter rotation must be initiated before maximum torque. If the toe hold is fully locked and applying significant pressure, tap rather than attempting a dynamic escape. This technique requires anticipatory timing, not reactive desperation.
+- **Correction**: The counter rotation must begin before the toe hold is locked. If it is locked, tap rather than attempting a dynamic escape. This technique requires anticipatory timing, not reactive desperation.
 
 ### 4. Rotating too quickly and overshooting past the 50-50 position
 
@@ -327,10 +327,10 @@ Practice the rotational movement pattern solo on the mat. Lie in simulated toe h
 Partner establishes toe hold grip at zero pressure. Practice identifying rotational direction, initiating hip rotation, hooking with the free leg, and completing the transition into 50-50. Partner allows the rotation without resistance. Focus on proper timing of each phase and clean arrival in 50-50 position. Perform 8 repetitions per side with partner providing feedback on leg hook quality and rotation speed.
 
 **Phase 3: Progressive Resistance** - Timing under increasing toe hold pressure
-Partner applies toe hold with graduated pressure levels starting at 20% and increasing to 60% over multiple rounds. Practice initiating counter rotation before pressure reaches dangerous levels. Partner provides realistic grip retention, following the rotation at light resistance to force the practitioner to manage opponent connection. Reset if rotation fails and analyze what went wrong before repeating.
+Partner closes the toe hold grip a little tighter from round to round, but never turns the foot. Practice initiating counter rotation before the grip is closed. Partner provides realistic grip retention, following the rotation at light resistance to force the practitioner to manage opponent connection. Reset if rotation fails and analyze what went wrong before repeating.
 
 **Phase 4: Situational Sparring** - Live application from toe hold scenarios
-Begin from established toe hold control with partner at 70-80% resistance. Bottom player works all defensive options including counter rotation, boot defense, and angle change escape. Top player works toe hold finish and transitions. The counter rotation becomes one tool in the defensive toolkit rather than the only option. Emphasis on correct technique selection based on the specific scenario presented.
+Begin from established toe hold control with partner at 70-80% resistance. Bottom player works all defensive options including counter rotation, boot defense, and angle change escape. Top player works the toe hold grip and transitions, and stops as soon as the ankle is held tight. The counter rotation becomes one tool in the defensive toolkit rather than the only option. Emphasis on correct technique selection based on the specific scenario presented.
 
 **Phase 5: Competition Integration** - Counter rotation within full leg lock exchanges
 Full sparring rounds starting from leg entanglement entries. Practice recognizing when counter rotation is the optimal defensive choice versus other options. Track success rate and failure patterns to identify personal timing and mechanical weaknesses. Integrate the resulting 50-50 position with immediate offensive follow-ups rather than settling passively after the escape.

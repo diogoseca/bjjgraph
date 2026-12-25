@@ -4,7 +4,7 @@
 
 ---
 title: "Baseball Bat Choke from Knee on Belly | BJJ Submission | BJJ Graph"
-description: "Master the Baseball Bat Choke from Knee on Belly in BJJ. Learn gi collar grip mechanics, spinning finish details, and pressure-based setups unique to KOB."
+description: "The Baseball Bat Choke from Knee on Belly grips both sides of their collar, one palm up and one down. Clamp your elbows and spin around to the far side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Baseball Bat Choke from Knee on Belly in BJJ. Learn gi 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Baseball Bat Choke from Knee on Belly",
-  "description": "Master the Baseball Bat Choke from Knee on Belly in BJJ. Learn gi collar grip mechanics, spinning finish details, and pressure-based setups unique to KOB.",
+  "description": "The Baseball Bat Choke from Knee on Belly grips both sides of their collar, one palm up and one down. Clamp your elbows and spin around to the far side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Baseball Bat Choke from Knee on Belly in BJJ. Learn gi 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Baseball Bat Choke from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke-from-Knee-on-Belly" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Baseball Bat Choke from Knee on Belly", "item": "https://bjjgraph.org/Submissions/Baseball-Bat-Choke/from-Knee-on-Belly" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Baseball Bat Choke from Knee on Belly in BJJ. Learn gi 
   "@type": "DefinedTerm",
   "name": "Baseball Bat Choke from Knee on Belly",
   "description": "The Baseball Bat Choke from Knee on Belly is a gi blood choke that uses a same-direction double-collar grip and a spinning finish, weaponizing the position's diaphragm pressure to open the collar and compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -188,7 +188,7 @@ The finishing mechanic involves a controlled spin away from the opponent after s
 
 - **Complete spin and drop chest to mat**: Finish the rotation by landing on the far side of the opponent with your chest pressed to the mat. Y...
 
-- **Fine-tune finish pressure**: If the choke is not immediately producing a tap, make micro-adjustments: walk your hips slightly awa...
+- **Fine-tune finish pressure**: If they are still fighting, the choke is not closed yet. Make small adjustments: walk your hips slig...
 
 
 ### Common Mistakes

@@ -4,7 +4,7 @@
 
 ---
 title: "Push Sweep from Feet on Hips Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the push sweep from feet on hips guard. Step-by-step guide covering timing, grip coordination, leg extension mechanics, and follow-up transitions to top position."
+description: "Push Sweep from Feet on Hips starts with your feet on their hip bones and a grip up top. Wait for them to lean in, then kick them off balance and rise."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Learn to execute the push sweep from feet on hips guard. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Push Sweep from Feet on Hips Attacker",
-  "description": "Learn to execute the push sweep from feet on hips guard. Step-by-step guide covering timing, grip coordination, leg extension mechanics, and follow-up transitions to top position.",
+  "description": "Push Sweep from Feet on Hips starts with your feet on their hip bones and a grip up top. Wait for them to lean in, then kick them off balance and rise.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Learn to execute the push sweep from feet on hips guard. Step-by-s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -308,7 +308,7 @@ The push sweep from feet on hips guard requires the attacking guard player to co
 
 - **Opponent widens base and drops hips backward to resist the push direction** (Effectiveness: High) - Your Response: Switch to asymmetric push directing force to one side to collapse half their base, or transition to tripod sweep which specifically targets wide stances by attacking the lateral base → Leads to [[Positions/Feet on Hips Guard]]
 - **Opponent grabs both ankles during leg extension to strip feet off hips** (Effectiveness: Medium) - Your Response: Retract legs immediately before full ankle control is established by bending knees sharply, then reset feet on hips or transition to butterfly guard with hooks inside their thighs → Leads to [[Positions/Open Guard]]
-- **Opponent posts one hand behind them to catch backward fall and prevent full sweep completion** (Effectiveness: High) - Your Response: Redirect additional force toward the posting side to collapse the post, or immediately switch push angle to the opposite side where they have no support structure → Leads to [[Positions/Feet on Hips Guard]]
+- **Opponent posts one hand behind them to catch backward fall and prevent full sweep completion** (Effectiveness: High) - Your Response: Do not push against the arm. Turn the push slowly to the opposite side, where they have no support, or come up while they sit half up → Leads to [[Positions/Feet on Hips Guard]]
 - **Opponent steps laterally to avoid the push vector rather than resisting straight backward** (Effectiveness: Medium) - Your Response: Track their lateral movement with hip rotation and redirect the push angle to follow them, or transition to sickle sweep targeting the side they are stepping toward → Leads to [[Positions/Feet on Hips Guard]]
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Toe Hold Control | BJJ Submission | BJJ Graph"
-description: "Master the toe hold finish from Toe Hold Control. Complete guide to figure-four grip mechanics, progressive rotational pressure, and safe application."
+description: "The Toe Hold from Toe Hold Control starts with the hold already set. Close the grip, angle off the trapped leg, turn your wrists in and add chest weight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold finish from Toe Hold Control. Complete guide t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Toe Hold Control",
-  "description": "Master the toe hold finish from Toe Hold Control. Complete guide to figure-four grip mechanics, progressive rotational pressure, and safe application.",
+  "description": "The Toe Hold from Toe Hold Control starts with the hold already set. Close the grip, angle off the trapped leg, turn your wrists in and add chest weight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the toe hold finish from Toe Hold Control. Complete guide t
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Toe Hold Control", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Toe-Hold-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Toe Hold Control", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Toe-Hold-Control" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the toe hold finish from Toe Hold Control. Complete guide t
   "@type": "DefinedTerm",
   "name": "Toe Hold from Toe Hold Control",
   "description": "The toe hold from Toe Hold Control is a rotational ankle lock finished from an established leg entanglement by figure-fouring the opponent's trapped foot and turning it inward while chest pressure pins the shin against escape.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -201,7 +201,7 @@ Within the modern leg lock hierarchy, the toe hold from Toe Hold Control functio
 
 - **Begin Progressive Rotation**: Initiate the toe hold finish by slowly turning your wrists inward while simultaneously applying mild...
 
-- **Layer Chest Compression**: As wrist rotation continues, layer additional finishing pressure by dropping your chest weight onto ...
+- **Layer Chest Compression**: As wrist rotation continues, layer additional finishing pressure by letting your chest weight sink s...
 
 - **Monitor Defensive Reactions and Adjust**: Watch for defensive reactions throughout the finishing sequence and adjust accordingly. If the oppon...
 
@@ -267,7 +267,7 @@ Within the modern leg lock hierarchy, the toe hold from Toe Hold Control functio
 
 - Break figure-four grip with two-on-one wrist control, extract leg through angular movement circling the knee toward your chest, and immediately recover closed guard to prevent re-entry to leg entanglement
 
-- Counter-rotate body to neutralize the ankle torque angle, transition into 50-50 Guard to create a symmetrical entanglement where the toe hold threat is neutralized
+- Before the foot turns, turn your body with the hold, never against it, and transition into 50-50 Guard to create a symmetrical entanglement where the toe hold threat is neutralized
 
 - Use free leg to frame on opponent's hips and push to create distance, pull endangered leg free with controlled angular extraction, recover to open guard with defensive hooks in place
 
@@ -286,7 +286,7 @@ Within the modern leg lock hierarchy, the toe hold from Toe Hold Control functio
 **Gable Grip Toe Hold**: Alternative finish using a palm-to-palm gable grip around the opponent's foot instead of the figure-four configuration. Provides stronger initial grip strength and is faster to establish, though it offers slightly less rotational control than the figure-four. (When to use: When transitioning quickly from another leg lock attempt and the figure-four cannot be established before the opponent begins defensive movement)
 
 
-**Chest Compression Toe Hold**: Variation emphasizing downward chest pressure on the opponent's shin as the primary finishing mechanism rather than pure wrist rotation. The chest weight pins the lower leg while relatively minimal wrist rotation creates the breaking angle on the ankle. (When to use: Against opponents with strong grip-fighting ability who can resist pure rotational finishes, or when your wrist rotation angle is compromised)
+**Chest Compression Toe Hold**: Variation emphasizing downward chest pressure on the opponent's shin as the primary finishing mechanism rather than pure wrist rotation. The chest weight pins the lower leg while relatively minimal wrist rotation takes up the slack in the ankle and stops there. (When to use: Against opponents with strong grip-fighting ability who can resist pure rotational finishes, or when your wrist rotation angle is compromised)
 
 
 

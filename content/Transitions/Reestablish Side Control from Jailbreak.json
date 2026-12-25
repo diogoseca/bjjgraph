@@ -1,7 +1,7 @@
 {
   "name": "Reestablish Side Control from Jailbreak",
   "summary": "Reestablishing Side Control from Jailbreak is the top player's counter to the 10th Planet jailbreak escape, killing the bottom player's underhook-driven inversion with crossface pressure and underhook neutralization to walk the hips back to a perpendicular side-control pin.",
-  "description": "Master reestablishing Side Control from Jailbreak in BJJ. Systematic approach to countering explosive escapes with pressure control and weight redistribution.",
+  "description": "Reestablishing Side Control from Jailbreak stops their roll early. Drive the crossface, whizzer the underhook, drop your chest and walk your hips to square.",
   "tags": [
     "side-control",
     "jailbreak",
@@ -103,7 +103,7 @@
   ],
   "attacker": {
     "name": "Reestablish Side Control from Jailbreak Attacker",
-    "description": "Master reestablishing Side Control from Jailbreak as the top player. Complete guide covering crossface pressure, underhook neutralization, and systematic hip repositioning to counter explosive escape attempts.",
+    "description": "Reestablish Side Control from Jailbreak answers their underhook and inversion. Press the head down, wrap the underhook arm and circle back to a side angle.",
     "overview": "As the top player in Jailbreak, your objective is to recognize and shut down the bottom player's explosive jailbreak escape attempt before they generate sufficient momentum to complete the inversion. The reestablishment to Side Control requires immediate reaction through crossface reinforcement, underhook neutralization, and systematic hip repositioning. Your advantage lies in reading the escape early and responding with overwhelming forward pressure that collapses the escape mechanism before it develops. Success depends on understanding that the jailbreak's power comes from the underhook and rotational momentum—eliminate either element and the escape fails.",
     "key_principles": [
       "React immediately when you detect underhook establishment or beginning of inversion—delay allows momentum to build past the recovery threshold",
@@ -341,7 +341,7 @@
   },
   "defender": {
     "name": "Reestablish Side Control from Jailbreak Defender",
-    "description": "Defend against Side Control reestablishment from Jailbreak. Complete guide to maintaining jailbreak escape momentum, countering top pressure, and recovering guard when the escape is shut down.",
+    "description": "Reestablish Side Control from Jailbreak is the top player's answer to your roll. Keep the underhook, push off with your free leg and go as they lean forward.",
     "overview": "As the bottom player attempting the jailbreak escape, your opponent's attempt to reestablish side control represents the critical counter you must overcome. The top player will drive crossface pressure, neutralize your underhook, and walk their hips to perpendicular alignment to restore side control. Your defense focuses on maintaining the underhook connection, generating sufficient rotational momentum before they can shut it down, and having contingency plans when the primary escape is disrupted. Understanding the top player's recovery sequence allows you to time your explosive commitment for the moments when their counter is weakest and to switch to alternative escapes when the jailbreak window closes.",
     "key_principles": [
       "Maintain underhook connection at all costs—it is the structural prerequisite for all jailbreak escape variations and contingency transitions",

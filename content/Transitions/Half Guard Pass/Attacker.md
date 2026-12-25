@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Half Guard Pass in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Half Guard Pass handles the knee shield after you win the underhook. Then work your leg loose, control their hips and settle into Side Control."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Half Guard Pass in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard Pass Attacker",
-  "description": "How to execute Half Guard Pass in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Half Guard Pass handles the knee shield after you win the underhook. Then work your leg loose, control their hips and settle into Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Half Guard Pass in BJJ. Attacking perspective with 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

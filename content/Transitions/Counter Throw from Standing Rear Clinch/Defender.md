@@ -4,7 +4,7 @@
 
 ---
 title: "Counter Throw from Standing Rear Clinch Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against counter throws from standing rear clinch in BJJ. Learn recognition cues, base maintenance, and counter strategies to maintain back control against throw attempts."
+description: "A level change warns of the Counter Throw from Standing Rear Clinch. Stay offset behind them, sit your hips back, and keep one hand free to post on the mat."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against counter throws from standing rear clinch in BJJ. Le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter Throw from Standing Rear Clinch Defender",
-  "description": "Defend against counter throws from standing rear clinch in BJJ. Learn recognition cues, base maintenance, and counter strategies to maintain back control against throw attempts.",
+  "description": "A level change warns of the Counter Throw from Standing Rear Clinch. Stay offset behind them, sit your hips back, and keep one hand free to post on the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against counter throws from standing rear clinch in BJJ. Le
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

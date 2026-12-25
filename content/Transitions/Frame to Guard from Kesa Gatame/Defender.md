@@ -4,7 +4,7 @@
 
 ---
 title: "Frame to Guard from Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the frame to guard escape from Kesa Gatame top. Guide covering frame neutralization, pressure maintenance, and positional advancement against escape attempts."
+description: "Against Frame to Guard from Kesa Gatame, pin their far arm to the body, as it is their main frame. Keep your chest heavy, and step over to mount if they shrimp."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Counter the frame to guard escape from Kesa Gatame top. Guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame to Guard from Kesa Gatame Defender",
-  "description": "Counter the frame to guard escape from Kesa Gatame top. Guide covering frame neutralization, pressure maintenance, and positional advancement against escape attempts.",
+  "description": "Against Frame to Guard from Kesa Gatame, pin their far arm to the body, as it is their main frame. Keep your chest heavy, and step over to mount if they shrimp.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "Counter the frame to guard escape from Kesa Gatame top. Guide cove
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

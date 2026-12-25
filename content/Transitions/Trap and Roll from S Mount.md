@@ -4,7 +4,7 @@
 
 ---
 title: "Trap and Roll from S Mount | BJJ Technique | BJJ Graph"
-description: "Master the Trap and Roll from S Mount in BJJ. Complete guide to bridging mechanics, arm trapping, and escape timing from this dominant submission position."
+description: "Escaping S Mount with the Trap and Roll means guarding your near arm, controlling their wrist, hooking their far leg and bridging toward the posted foot."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Trap and Roll from S Mount in BJJ. Complete guide to br
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Trap and Roll from S Mount",
-  "description": "Master the Trap and Roll from S Mount in BJJ. Complete guide to bridging mechanics, arm trapping, and escape timing from this dominant submission position.",
+  "description": "Escaping S Mount with the Trap and Roll means guarding your near arm, controlling their wrist, hooking their far leg and bridging toward the posted foot.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Trap and Roll from S Mount in BJJ. Complete guide to br
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Trap and Roll from S Mount", "item": "https://bjjgraph.org/Transitions/Trap-and-Roll-from-S-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Trap and Roll from S Mount in BJJ. Complete guide to br
   "@type": "DefinedTerm",
   "name": "Trap and Roll from S Mount",
   "description": "The Trap and Roll from S Mount is an explosive bottom escape that traps the opponent's controlling arm and bridges diagonally toward their posted foot to off-balance the perpendicular S Mount and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -130,7 +130,7 @@ This technique carries inherent risk because the bridging motion can inadvertent
 
 - **Control opponent's wrist with free hand**: Use your free hand to grab the opponent's wrist or sleeve on the arm that controls your trapped arm....
 
-- **Hook the near leg**: Thread your near-side foot behind the opponent's far leg — the one crossing your torso — hooking at ...
+- **Hook the far leg**: Thread your near-side foot behind the opponent's far leg — the one crossing your torso — hooking at ...
 
 - **Plant feet and load hips**: Position both feet flat on the mat with knees bent, loading your hips for maximum bridging power. He...
 

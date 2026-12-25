@@ -1,6 +1,6 @@
 {
   "name": "Truck Entry",
-  "description": "Master Truck Entry in BJJ. Step-by-step guide to transitioning from Turtle to Truck position with leg hook control, upper body connection, and roll mechanics.",
+  "description": "The Truck Entry works from the side of a Turtle. Lift their far hip, thread your inside leg under it, secure the upper body and roll them into the Truck.",
   "summary": "The Truck Entry is a no-gi transition from Turtle Top that threads a leg hook under the opponent's hips and secures upper-body control, then rolls them into the Truck to open Twister, calf slicer, and back-attack threats.",
   "tags": [
     "bjj",
@@ -98,7 +98,7 @@
   ],
   "attacker": {
     "name": "Truck Entry Attacker",
-    "description": "How to execute Truck Entry in BJJ. Attacking perspective with setup, execution steps, and counters from turtle top position.",
+    "description": "The Truck Entry, from Turtle Top, builds a butterfly hook on their far thigh and takes upper body control. Your hooked leg then drives the roll to the Truck.",
     "overview": "The Truck Entry from an attacking perspective requires systematic control establishment before committing to the leg hook and roll. As the attacker, you must maintain constant chest pressure on the turtled opponent while creating space under their hips to thread your leg. The sequence demands coordination between your upper body connection (seatbelt or arm control) and lower body mechanics (leg hook threading and roll initiation). Success depends on reading the opponent's defensive reactions in real time and adjusting your entry angle, hook depth, and roll timing accordingly. The position rewards patience over explosiveness: establishing each control point methodically before advancing to the next phase prevents the scrambles that result from rushing the entry. Once the hook is deep and upper body control is locked, the roll to Truck becomes a high-percentage completion that opens the entire Twister system attack chain.",
     "key_principles": [
       "Maintain constant chest-to-back pressure on turtle to prevent guard recovery or standup",
@@ -402,7 +402,7 @@
   },
   "defender": {
     "name": "Truck Entry Defender",
-    "description": "How to defend against Truck Entry in BJJ. Recognition cues, defensive options, and escape strategies from turtle bottom.",
+    "description": "To shut down the Truck Entry from turtle, keep your hips flat or low, fight the seatbelt early and keep moving. A granby roll goes away from the hook side.",
     "overview": "Defending the Truck Entry requires early recognition and immediate hip management from turtle bottom. The defender must prevent the attacker from threading their leg hook under the hips while simultaneously protecting against the upper body control that makes the roll to Truck possible. The critical defensive window is narrow: once the hook is deep and the seatbelt is locked, the roll to Truck becomes very difficult to stop. Effective defense therefore focuses on denying the entry conditions rather than escaping after the Truck is established. The defender should prioritize keeping hips low and tight to deny threading space, fighting hand grips before they consolidate into seatbelt control, and creating motion that disrupts the attacker's perpendicular angle. Understanding the attacker's sequencing allows you to identify and exploit the moments of vulnerability during their entry attempt.",
     "key_principles": [
       "Deny hip space by keeping hips low and tight to prevent leg hook threading",

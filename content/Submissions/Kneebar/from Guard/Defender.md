@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kneebar from Guard in BJJ. Recognition, escape paths, and defensive strategies."
+description: "On top of their guard, stop the Kneebar by keeping posture as their hips pivot. Grab your knee or shin, or drive in and strip the grip on your heel."
 ---
 
 
@@ -53,7 +53,7 @@ description: "How to defend against Kneebar from Guard in BJJ. Recognition, esca
       "name": "Kneebar finish starting: why tap right away instead of escaping late?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Unlike chokes where unconsciousness provides a gradual warning, knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk. The cost of tapping is restarting the roll; the cost of a late escape attempt is potentially 6-12 months of surgical recovery."
+        "text": "The knee joint has minimal tolerance for hyperextension compared to other joints, and the transition from controlled pressure to catastrophic ligament damage can occur in less than one second. Knee hyperextension can cause immediate PCL tears, MCL ruptures, and meniscus damage before you have time to execute an escape. Attempting explosive escapes under finishing pressure adds dangerous rotational forces that compound the injury risk. The cost of tapping is restarting the roll; the cost of a late escape attempt is potentially 6-12 months of surgical recovery."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "How to defend against Kneebar from Guard in BJJ. Recognition, esca
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Guard Defender",
-  "description": "How to defend against Kneebar from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "On top of their guard, stop the Kneebar by keeping posture as their hips pivot. Grab your knee or shin, or drive in and strip the grip on your heel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "How to defend against Kneebar from Guard in BJJ. Recognition, esca
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Guard",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Guard/Defender"
     }
   ]
 }
@@ -362,13 +362,13 @@ Step your free leg over the attacker's head to establish a defensive hook, rotat
 Partner initiates slow-motion kneebar entries from various guard positions while you practice recognizing the hip pivot cue and responding with forward pressure, base maintenance, and space denial. No finishing pressure applied. Focus on developing the instinct to drive forward rather than pull away when the kneebar is initiated. Perform 20-30 repetitions per round.
 
 **Phase 2: Grip Defense and Leg Extraction** - Defensive grip fighting and escaping partial leg isolation
-Partner achieves the perpendicular position at 50% speed and you practice the defensive grip sequence: grabbing your own knee, maintaining grip integrity against two-on-one breaks, and working to extract your leg while posturing up. Include the free leg step-over defense. Partner gradually increases resistance from 40% to 70% over multiple sessions.
+Partner achieves the perpendicular position at 50% speed and you practice the defensive grip sequence: grabbing your own knee, maintaining grip integrity against two-on-one breaks, and working to extract your leg while posturing up. Include the free leg step-over defense. Partner opens the grip only with the hands and keeps the hips still, so that the leg never snaps straight. Resistance goes from 40% to 70% over multiple sessions.
 
 **Phase 3: Late Defense and Safety Awareness** - Recognizing the point of no return and developing tap discipline
-Partner achieves full kneebar control including leg triangle and heel grip, then applies VERY slow progressive finishing pressure. Practice identifying the moment when escape is no longer viable and tapping cleanly. Develop the discipline to tap early rather than fighting through dangerous positions. Discuss and review the safety protocols after each repetition. This phase builds the critical safety awareness that prevents training injuries.
+Partner achieves full kneebar control including leg triangle and heel grip, with your knee still bent, and then straightens the leg VERY slowly. Tap as soon as you cannot bend the knee again at once. Partner stops at that tap: nobody waits until the leg is straight and pressed. Discuss and review the safety protocols after each repetition. This phase builds the critical safety awareness that prevents training injuries.
 
 **Phase 4: Live Defensive Sparring** - Integrating kneebar defense into live guard passing scenarios
-Positional sparring rounds where you work guard passing while your partner has the kneebar as their primary attack. Integrate recognition, early defense, grip fighting, and escape sequences into live rolling at progressive intensity. Track which defensive responses work at each stage of the kneebar entry and develop your personal defensive hierarchy based on your body type and flexibility.
+Positional sparring rounds where you work guard passing while your partner has the kneebar as their primary attack. Integrate recognition, early defense, grip fighting, and escape sequences into live rolling at progressive intensity. Track which defensive responses work at each stage of the kneebar entry and develop your personal defensive hierarchy based on your body type and flexibility. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses.
 
 
 

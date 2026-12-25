@@ -1,6 +1,6 @@
 {
   "name": "Fireman's Carry",
-  "description": "Master the Fireman's Carry takedown in BJJ. Complete guide covering setup from clinch, explosive lifting mechanics, and landing in side control.",
+  "description": "The Fireman's Carry traps one of their arms, drops you under their hips and loads them across your shoulders before you roll them down to the mat.",
   "tags": [
     "bjj",
     "transition",
@@ -106,7 +106,7 @@
   ],
   "attacker": {
     "name": "Fireman's Carry Attacker",
-    "description": "How to execute Fireman's Carry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Fireman's Carry starts from a clinch: drop, step deep between their legs, put your head under the held arm, lift them on your shoulders and roll them off.",
     "overview": "The Fireman's Carry is a classical wrestling takedown that has found valuable application in Brazilian Jiu-Jitsu, particularly in no-gi and MMA contexts. This technique involves using a combination of off-balancing, level change, and explosive lifting to elevate your opponent onto your shoulders before driving them to the mat. The Fireman's Carry is particularly effective against opponents who maintain an upright posture in the clinch, as it exploits their high center of gravity and creates a sudden positional reversal. Unlike many BJJ takedowns that rely on pulling or tripping, the Fireman's Carry demonstrates the principle of lifting and redirecting an opponent's weight, making it an excellent complement to guard pulling and other ground-focused entries. The technique requires precise timing, proper body mechanics, and the ability to coordinate multiple movements simultaneously - the level change, arm control, penetration step, and lifting motion must all flow together seamlessly. When executed correctly, the Fireman's Carry not only achieves the takedown but also places you in an advantageous top position, often side control or modified mount, allowing for immediate passing or submission attempts. This makes it a high-percentage technique for competitors who want to establish top control early in a match.",
     "key_principles": [
       "Deep penetration step to get underneath opponent's center of gravity",
@@ -179,7 +179,7 @@
       {
         "counter": "Opponent posts their free hand on the ground",
         "effectiveness": "Medium",
-        "your_response": "If they post during the descent phase, maintain control of their other arm and leg, then circle away from the posted hand while driving your shoulder into them. You can also attack the posted arm with a kimura grip as they try to base.",
+        "your_response": "If they post during the descent phase, maintain control of their other arm and leg, then circle away from the posted hand and set them down slowly on the side without one. You can also attack the posted arm with a kimura grip as they try to base.",
         "targets_outcome": "Clinch/Top"
       },
       {
@@ -427,11 +427,11 @@
       },
       {
         "question": "They post their free hand during the descent of your Fireman's Carry — how do you finish it?",
-        "answer": "When the opponent posts their free hand during the descent phase, you must address the post while maintaining your existing controls. Circle your body away from the posted hand so their arm has to support increasing bodyweight at a worsening angle. Simultaneously drive your shoulder hard into their midsection to collapse the post. If the post is too strong to overcome, transition your grip from their leg to the posted arm and attack a kimura grip, which converts the defensive post into a submission vulnerability. Never release your original arm control during this adjustment - it remains your primary anchor throughout the recovery.",
-        "answer_line": "Circle away, collapse the post",
+        "answer": "When the opponent posts their free hand during the descent phase, you must address the post while maintaining your existing controls. Circle your body away from the posted hand and set them down slowly on the side without one. Do not drive your shoulder on over the posted arm: a straight arm that carries a falling body breaks at the wrist or the elbow. If the hand stays where it is, stop the roll, transition your grip from their leg to the posted arm and attack a kimura grip, which converts the defensive post into a submission vulnerability. Never release your original arm control during this adjustment - it remains your primary anchor throughout the recovery.",
+        "answer_line": "Circle away, set them down slowly",
         "distractors": {
           "plausible": [
-            "Release grip to grab the post",
+            "Drive the shoulder in harder",
             "Pull straight through the post"
           ],
           "trap": [
@@ -463,7 +463,7 @@
   },
   "defender": {
     "name": "Fireman's Carry Defender",
-    "description": "How to defend against Fireman's Carry in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending the Fireman's Carry means reading the level change early. Sprawl your weight onto their shoulders, widen your base or whizzer and circle.",
     "overview": "Defending the Fireman's Carry requires understanding the technique's sequential mechanics so you can disrupt it at the earliest possible stage. The Fireman's Carry follows a predictable chain - grip establishment, level change, penetration step, carry position, lift, rotation, and landing - and your defensive effectiveness decreases dramatically the further the attacker progresses through this sequence. The most effective defenses occur during the initial level change and penetration phases, where a well-timed sprawl or hip drop can completely shut down the technique before the attacker establishes the carry position. Once the attacker has you across their shoulders, your defensive options narrow significantly and the technique becomes much harder to stop. Developing sensitivity to the early recognition cues - the sudden level drop, the arm pull across the body, the head driving toward your far hip - allows you to react before the attacker commits to the lift. The defender must maintain constant awareness of their own posture, weight distribution, and arm positioning in the clinch, as these factors determine vulnerability to the Fireman's Carry. A low, defensive stance with bent knees and hips back makes the carry nearly impossible, while an upright posture with weight forward creates the ideal conditions for the attacker. Understanding these dynamics transforms your clinch game from reactive to proactive, allowing you to dictate terms rather than simply responding to the attacker's initiative.",
     "key_principles": [
       "Maintain low hip position and bent knees in the clinch to eliminate the height differential the attacker needs for penetration",

@@ -4,7 +4,7 @@
 
 ---
 title: "Can Opener from Closed Guard | BJJ Submission | BJJ Graph"
-description: "Understand Can Opener neck crank in BJJ: safety risks, legal status, defensive counters. Success rates: Beginner 15%, Intermediate 25%, Advanced 35%."
+description: "The Can Opener from Closed Guard pulls the head down with laced fingers until the guard opens. It is a neck crank: know the risk and the rules."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Understand Can Opener neck crank in BJJ: safety risks, legal statu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Can Opener from Closed Guard",
-  "description": "Understand Can Opener neck crank in BJJ: safety risks, legal status, defensive counters. Success rates: Beginner 15%, Intermediate 25%, Advanced 35%.",
+  "description": "The Can Opener from Closed Guard pulls the head down with laced fingers until the guard opens. It is a neck crank: know the risk and the rules.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Understand Can Opener neck crank in BJJ: safety risks, legal statu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Can Opener from Closed Guard", "item": "https://bjjgraph.org/Submissions/Can-Opener-from-Closed-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Can Opener from Closed Guard", "item": "https://bjjgraph.org/Submissions/Can-Opener/from-Closed-Guard" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Understand Can Opener neck crank in BJJ: safety risks, legal statu
   "@type": "DefinedTerm",
   "name": "Can Opener from Closed Guard",
   "description": "The Can Opener from Closed Guard is a banned cervical neck crank where the top player clasps both hands behind the trapped opponent's head and curls it forward, compressing the spine to force a guard opening or tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -214,13 +214,13 @@ The Can Opener is a neck crank technique applied from within an opponent's close
 
 - **Interlace fingers**: Lock your fingers together behind opponent's head creating a strong structural frame with your arms....
 
-- **Position forearms against neck**: Adjust your arm position so the bony portions of your forearms contact the sides and front of oppone...
+- **Position forearms against neck**: Adjust your arm position so the bony portions of your forearms contact the sides of opponent's neck,...
 
 - **Pull head forward and down**: Using your interlaced hands, pull opponent's head toward your chest while simultaneously driving you...
 
 - **Drive elbows together**: Narrow your elbow position while maintaining the pull, creating a pinching effect that concentrates ...
 
-- **Maintain pressure until guard opens**: Continue the compression until opponent opens their guard to relieve neck pressure. The moment guard...
+- **Hold briefly, then let go**: Add nothing past that first resistance: hold there, and let go at a tap, at any sound, or if the gua...
 
 
 ### Common Mistakes
@@ -288,7 +288,7 @@ The Can Opener is a neck crank technique applied from within an opponent's close
 
 - Break attacker's posture completely by pulling them forward with collar grips while driving heels into their lower back, collapsing the space needed for the technique and returning to standard closed guard offense
 
-- Hip escape to an angle while framing against the attacker's shoulder, changing the compression vector so that the straight-down force is redirected off-axis, then re-establish guard from the new angle
+- Before they pull, hip escape to an angle while framing against the attacker's shoulder, changing the compression vector so that the straight-down force is redirected off-axis, then re-establish guard from the new angle
 
 
 </section>
@@ -299,7 +299,7 @@ The Can Opener is a neck crank technique applied from within an opponent's close
 ## Variations
 
 
-**Single Arm Can Opener**: One arm behind head with forearm pressure while other arm posts for base. Less effective compression but more stable position. (When to use: When you cannot secure both hands behind head due to opponent's grip fighting. Still carries same safety risks and legal prohibitions as standard version.)
+**Single Arm Can Opener**: One arm behind head with forearm pressure while other arm posts for base. Less effective compression but more stable position. Pull slowly here too, and stop at the first resistance in the neck. (When to use: When you cannot secure both hands behind head due to opponent's grip fighting. Still carries same safety risks and legal prohibitions as standard version.)
 
 
 **Can Opener from Half Guard**: Applied when trapped in opponent's half guard with similar mechanics but adjusted angles due to one leg being controlled. (When to use: When stuck in bottom half guard and seeking to create space. Even more dangerous due to restricted escape options for defender. Should be avoided.)

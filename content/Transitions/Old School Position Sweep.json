@@ -1,7 +1,7 @@
 {
   "name": "Old School Position Sweep",
   "summary": "The Old School Position Sweep is the 10th Planet half guard's signature reversal, where the bottom player chains lockdown leg control, a deep underhook, and head control to rotate the opponent over and land directly in mount.",
-  "description": "Master the Old School Position Sweep from half guard lockdown. Expert guide to sweep mechanics, timing, counters, and drilling progressions for BJJ athletes.",
+  "description": "The Old School Position Sweep is done from your side with Lockdown, underhook and head wrap. Stretch their trapped leg, drive in a circle and roll up to Mount.",
   "tags": [
     "bjj",
     "transition",
@@ -109,7 +109,7 @@
   ],
   "attacker": {
     "name": "Old School Position Sweep Attacker",
-    "description": "Execute the Old School Position Sweep from half guard lockdown. Step-by-step guide covering underhook mechanics, lockdown extension, sweep timing, and chain attacks when defended.",
+    "description": "In the Old School Position Sweep your shoulder goes under their center of gravity. Time it as they lean forward or fight the Lockdown, and stay chest to chest.",
     "overview": "As the attacker executing the Old School Position Sweep, your objective is to convert the lockdown half guard bottom position into mount through a powerful circular sweep. The technique requires simultaneous management of three control points: lockdown immobilization of the opponent's trapped leg, deep underhook leverage on their far side, and head control pulling their posture down. Success depends on precise timing rather than brute force, capitalizing on the opponent's forward weight shift or lockdown clearing attempt to initiate the sweep when their base is most compromised. The sweep follows a circular arc from your side position through to mount, maintaining chest-to-chest connection throughout the rotation to prevent the opponent from recovering base or creating defensive space.",
     "key_principles": [
       "Maintain three-point control simultaneously: lockdown extension, deep underhook, and head wrap must all be active before initiating the sweep",
@@ -402,7 +402,7 @@
   },
   "defender": {
     "name": "Old School Position Sweep Defender",
-    "description": "Defend the Old School Position Sweep from half guard top. Recognition cues, counter-techniques, and systematic approaches to maintaining top position against lockdown sweeps.",
+    "description": "On top against the Old School Position Sweep, wrap a deep whizzer on the underhook. Crossface them flat, post your free leg wide and sprawl your hips back.",
     "overview": "As the defender against the Old School Position Sweep, you are the top player caught in the opponent's lockdown half guard with their underhook and head control threatening a powerful rotational sweep. Your primary objective is to neutralize the three-point control system that powers the sweep: the lockdown on your trapped leg, the deep underhook under your arm, and the head control pulling your posture down. Success requires immediate defensive structure through whizzer control and crossface pressure, combined with systematic base management that prevents the opponent from generating the rotational force needed to complete the sweep. Understanding the sweep's mechanics allows you to predict timing and exploit the specific moments when the attacker is most vulnerable to counter-attacks.",
     "key_principles": [
       "Establish whizzer control immediately upon recognizing the underhook to deny sweeping leverage before it develops",

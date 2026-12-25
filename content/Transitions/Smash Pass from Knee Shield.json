@@ -1,6 +1,6 @@
 {
   "name": "Smash Pass from Knee Shield",
-  "description": "Master the Smash Pass from Knee Shield in BJJ. Step-by-step guide covering pressure mechanics, hip switching, and shield collapse to reach side control.",
+  "description": "A Smash Pass from Knee Shield angles your torso, drives their shin across their own body and pins it with a hip switch before your legs walk past.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Smash Pass from Knee Shield Attacker",
-    "description": "Complete attacker guide to the Smash Pass from Knee Shield. Learn pressure mechanics, grip strategy, hip switching, and how to systematically collapse the knee shield to advance to side control.",
+    "description": "With the Smash Pass from Knee Shield you set a crossface, angle your torso, collapse the shield across their body, switch hips and walk past the legs.",
     "overview": "As the attacker executing the Smash Pass from Knee Shield, your objective is to systematically collapse the bottom player's knee shield barrier using shoulder pressure, grip control, and hip switching rather than explosive speed. The technique rewards patience and methodical pressure application. You must first establish controlling grips—crossface on the far side and control of the knee shield leg—before initiating the collapse. The pass succeeds when you drive the shield knee across the opponent's body to the far side, pin it with your hip pressure, and advance past the legs into side control. Throughout the sequence, maintaining heavy shoulder pressure prevents the bottom player from re-establishing the shield or creating offensive threats. The smash pass is a grinding, weight-based technique that becomes more effective the more you commit your body weight into the opponent.",
     "key_principles": [
       "Drive the knee shield across the opponent's body at an angle rather than pushing it straight down—angled pressure exploits the shield's structural weakness",
@@ -375,7 +375,7 @@
   },
   "defender": {
     "name": "Smash Pass from Knee Shield Defender",
-    "description": "Defend against the Smash Pass from Knee Shield in BJJ. Recognition cues, defensive frames, underhook counters, and sweep opportunities when your opponent attempts to collapse your knee shield.",
+    "description": "Keep the Smash Pass from Knee Shield off by pushing out with your shin. Never let your hips go flat. Frame on the shoulder, or thread an underhook and come up.",
     "overview": "As the defender against the Smash Pass from Knee Shield, your objective is to prevent the top player from collapsing your knee shield barrier and advancing to side control. Your defensive strategy operates on three levels: first, maintain the structural integrity of the knee shield through active frame management and hip mobility; second, threaten offensive counters like underhook sweeps and deep half transitions that force the passer to respect your guard; and third, recognize the critical moments in the pass sequence where defensive interventions are most effective. The smash pass is a grinding, pressure-based technique, so your defense must be equally systematic—explosive bursts of energy without strategic purpose will exhaust you while barely slowing the passer. Instead, combine skeletal frames with timed hip escapes and grip fighting to deny the passer the control points they need to complete the sequence.",
     "key_principles": [
       "Maintain active outward pressure with the knee shield—passive shields collapse under sustained pressure, while active shields constantly readjust angle and height",

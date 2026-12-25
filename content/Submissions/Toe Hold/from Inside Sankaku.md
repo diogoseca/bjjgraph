@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Inside Sankaku | BJJ Submission | BJJ Graph"
-description: "Master the toe hold from Inside Sankaku. Learn grip mechanics, rotational finishing details, defensive counters, and safety protocols for this leg lock."
+description: "For the Toe Hold from Inside Sankaku, keep your hips close, cup the toes with your near hand and thread the far one under the foot. Then pull it to your chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold from Inside Sankaku. Learn grip mechanics, rot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Inside Sankaku",
-  "description": "Master the toe hold from Inside Sankaku. Learn grip mechanics, rotational finishing details, defensive counters, and safety protocols for this leg lock.",
+  "description": "For the Toe Hold from Inside Sankaku, keep your hips close, cup the toes with your near hand and thread the far one under the foot. Then pull it to your chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the toe hold from Inside Sankaku. Learn grip mechanics, rot
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Inside-Sankaku" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Inside Sankaku", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Inside-Sankaku" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the toe hold from Inside Sankaku. Learn grip mechanics, rot
   "@type": "DefinedTerm",
   "name": "Toe Hold from Inside Sankaku",
   "description": "The toe hold from Inside Sankaku is a figure-four footlock that rotates the trapped foot medially to torque the ankle and midfoot, functioning as the primary chain attack when the opponent hides their heel to defend the inside heel hook.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -161,7 +161,7 @@ Strategically, the toe hold from Inside Sankaku functions as part of a dilemma s
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute and finish | Escape and survive |
-| **Key Principles** | Maintain Inside Sankaku leg entanglement throughout the enti... | Deny the figure-four grip by curling toes and pointing your ... |
+| **Key Principles** | Maintain Inside Sankaku leg entanglement throughout the enti... | Deny the figure-four grip by curling your toes and pulling t... |
 | **Options** | 7 execution steps | 3 defensive options |
 
 </section>
@@ -203,9 +203,9 @@ Strategically, the toe hold from Inside Sankaku functions as part of a dilemma s
 
 - **Tighten core connection**: Pull the captured foot tight against your chest and abdomen, eliminating all slack in the grip chain...
 
-- **Apply rotational pressure**: Slowly twist the foot toward the opponent's same-side hip using your entire body rotation rather tha...
+- **Apply rotational pressure**: Slowly twist the foot toward the opponent's opposite hip using your entire body rotation rather than...
 
-- **Increase pressure incrementally**: Gradually increase rotational pressure over five to seven seconds minimum, allowing the opponent cle...
+- **Take up the slack, then hold**: Gradually increase rotational pressure over five to seven seconds minimum, only until the slack is g...
 
 
 ### Common Mistakes
@@ -235,17 +235,17 @@ Strategically, the toe hold from Inside Sankaku functions as part of a dilemma s
 ### Key Principles
 
 
-- Deny the figure-four grip by curling toes and pointing your foot downward before the opponent can wrap your forefoot
+- Deny the figure-four grip by curling your toes and pulling the foot up toward your shin before the opponent can wrap your forefoot
 
 - Address the grip early - stripping hands during initial contact is far easier than breaking a locked figure-four
 
-- Rotate your body in the direction of the toe hold pressure to neutralize rotational force on the ankle
+- Rotate your body in the direction of the toe hold as the grip closes: one try, before the foot turns. Once it turns, tap at once
 
 - Maintain awareness of both heel hook and toe hold threats simultaneously to avoid defending one and exposing the other
 
-- Prioritize grip fighting over positional escape when the toe hold is being applied to prevent ankle damage
+- Prioritize grip fighting over positional escape as soon as a hand takes your foot, and tap once the foot turns
 
-- Tap early when rotational pressure reaches your ankle in training - toe holds cause rapid multi-joint damage with minimal warning
+- Tap early when rotational pressure reaches your ankle - toe holds cause rapid multi-joint damage with minimal warning
 
 
 ### Recognition Cues
@@ -267,7 +267,7 @@ Strategically, the toe hold from Inside Sankaku functions as part of a dilemma s
 
 - Strip the figure-four grip early using both hands, then immediately work Inside Sankaku escape protocols before opponent reattacks
 
-- Rotate body with the toe hold pressure to neutralize force, then use the momentum to create space and extract the trapped leg
+- Before the foot turns, rotate your body with the hold to take the force away, then create space and extract the trapped leg
 
 - Push opponent's hips away with free leg to break Inside Sankaku connection, then retract trapped leg once entanglement loosens
 

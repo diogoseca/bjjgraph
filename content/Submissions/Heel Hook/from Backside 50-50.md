@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Backside 50-50 | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Backside 50-50 in BJJ. Complete guide to opportunistic leg lock finishing from disadvantaged entanglement with expert breakdowns."
+description: "The Heel Hook from Backside 50-50 is a counter from underneath. When the top player commits to a pass or back control, you take the heel and twist the knee."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Backside 50-50 in BJJ. Complete guide to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Backside 50-50",
-  "description": "Master the heel hook from Backside 50-50 in BJJ. Complete guide to opportunistic leg lock finishing from disadvantaged entanglement with expert breakdowns.",
+  "description": "The Heel Hook from Backside 50-50 is a counter from underneath. When the top player commits to a pass or back control, you take the heel and twist the knee.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the heel hook from Backside 50-50 in BJJ. Complete guide to
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Backside-50-50" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Backside 50-50", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Backside-50-50" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the heel hook from Backside 50-50 in BJJ. Complete guide to
   "@type": "DefinedTerm",
   "name": "Heel Hook from Backside 50-50",
   "description": "The heel hook from Backside 50-50 is an opportunistic inside heel hook attacked from the disadvantaged bottom of the entanglement, exploiting moments when the top player commits to passing or back control to rotationally break the knee.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -118,7 +118,7 @@ The heel hook from Backside 50-50 bottom represents one of the most tactically s
 
 The mechanics of this heel hook rely on the same fundamental rotational breaking principles as any heel hook finish, but the execution demands heightened awareness of positional vulnerability. Because you are attacking from the bottom, every second spent committing hands to the heel is a second your frames and back defense are compromised. This creates a high-stakes timing puzzle where attacking too early means insufficient heel exposure and attacking too late means the top player has already advanced past your leg entanglement.
 
-Competition analysis reveals that this attack succeeds most often as a counter-attack rather than a proactive offense. When the top player shifts weight to pursue back control or commits to their own leg attack, their heel becomes momentarily accessible and their defensive posture toward their own legs weakens. The attempt probability is low but the finish rate is meaningful when conditions align, making it a critical deterrent that prevents top players from attacking with impunity. Recognizing these windows and executing with precision separates the opportunistic finisher from the practitioner who simply absorbs pressure from bottom.
+This attack works best as a counter-attack rather than a proactive offense. When the top player shifts weight to pursue back control or commits to their own leg attack, their heel becomes momentarily accessible and their defensive posture toward their own legs weakens. The attempt probability is low but the finish rate is meaningful when conditions align, making it a critical deterrent that prevents top players from attacking with impunity. Recognizing these windows and executing with precision separates the opportunistic finisher from the practitioner who simply absorbs pressure from bottom.
 
 **Starting Position**: [[Positions/Ashi Garami/Backside 50-50]] · **From**: [[Positions/Ashi Garami/Backside 50-50]] (Bottom)
 
@@ -222,7 +222,7 @@ Competition analysis reveals that this attack succeeds most often as a counter-a
 
 - **Apply Controlled Rotational Force**: With grips secured and body properly aligned, begin applying rotational force to the heel by arching...
 
-- **Control the Finish and Monitor for Tap**: Maintain constant progressive pressure while monitoring for verbal or physical tap signals. If the o...
+- **Control the Finish and Monitor for Tap**: Once the slack is gone, add nothing: hold there and wait for a verbal or physical tap. If the oppone...
 
 - **Manage Post-Attempt Recovery**: If the counterattack fails or you abandon it, immediately protect your own heel and address the cont...
 
@@ -260,9 +260,9 @@ Competition analysis reveals that this attack succeeds most often as a counter-a
 
 - Grip fighting priority - break their initial heel contact before they establish the figure-four because the window for effective grip stripping closes rapidly
 
-- Capitalize on commitment - when opponent commits both hands to heel hook their frames disappear creating ideal conditions to advance to back control
+- Use the moment of the grip change - when their hands leave your hips to reach for the heel, their frames disappear and you can advance to back control; once a hand holds your heel, free it first
 
-- Rotational defense - if caught in finishing position rotate in the direction of the heel hook to relieve pressure on knee ligaments while working to free the heel
+- Rotational defense - as the grip closes, before the heel turns, rotate in the direction of the heel hook while working to free the heel; once the heel turns, tap
 
 - Frame disruption - prevent opponent from establishing the perpendicular body angle needed for effective finishing mechanics by driving pressure and collapsing their structure
 
@@ -290,7 +290,7 @@ Competition analysis reveals that this attack succeeds most often as a counter-a
 
 - Abandon the leg entanglement entirely by walking hips up the opponent's body and transitioning to back control while their hands are committed to the heel hook instead of framing
 
-- Counter-rotate in the direction of the heel hook to neutralize breaking force, strip the figure-four grip during the rotation, then re-engage with dominant top pressure
+- Before the heel turns, rotate in the direction of the heel hook, strip the figure-four grip during the rotation, then re-engage with dominant top pressure
 
 
 </section>

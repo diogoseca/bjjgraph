@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke from Bottom Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Buggy Choke from top side control. Recognition cues, posture management, arm clearing, and passing options before the bottom player locks the figure."
+description: "Deny the Buggy Choke from Bottom Side Control with your head high and their near arm controlled. If caught, pull your neck out or strip the arm down."
 ---
 
 
@@ -82,7 +82,7 @@ description: "How to defend the Buggy Choke from top side control. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke from Bottom Side Control Defender",
-  "description": "How to defend the Buggy Choke from top side control. Recognition cues, posture management, arm clearing, and passing options before the bottom player locks the figure.",
+  "description": "Deny the Buggy Choke from Bottom Side Control with your head high and their near arm controlled. If caught, pull your neck out or strip the arm down.",
   "alternateName": ["Buggy Choke Entry from Side Control Bottom", "Bottom Side Control Buggy Choke"],
   "isPartOf": {
     "@type": "WebSite",
@@ -108,7 +108,7 @@ description: "How to defend the Buggy Choke from top side control. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

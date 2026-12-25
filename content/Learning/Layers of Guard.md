@@ -1,6 +1,6 @@
 ---
 title: "Keep a barrier between you | BJJ Learning | BJJ Graph"
-description: "Understand how feet, knees, and arm frames protect your guard at different distances, then practice replacing a lost barrier before the passer controls your torso."
+description: "The Layers of Guard are the barriers between a passer and your torso: feet and shins, knees and arm frames. When a foot is cleared, use what still works."
 tags: ["bjj", "strategy", "guard", "guard-layers", "defense-in-depth", "guard-retention", "passing", "bottom-game"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["bjj", "strategy", "guard", "guard-layers", "defense-in-depth", "guard-re
   "@context": "https://schema.org",
   "@type": "Article",
   "name": "Keep a barrier between you",
-  "description": "Understand how feet, knees, and arm frames protect your guard at different distances, then practice replacing a lost barrier before the passer controls your torso.",
+  "description": "The Layers of Guard are the barriers between a passer and your torso: feet and shins, knees and arm frames. When a foot is cleared, use what still works.",
   "articleSection": "Strategy",
   "url": "https://bjjgraph.org/Learning/Layers-of-Guard",
   "isPartOf": {"@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org"}
@@ -22,7 +22,7 @@ tags: ["bjj", "strategy", "guard", "guard-layers", "defense-in-depth", "guard-re
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning/"},
+    {"@type": "ListItem", "position": 2, "name": "Learning", "item": "https://bjjgraph.org/Learning"},
     {"@type": "ListItem", "position": 3, "name": "Keep a barrier between you", "item": "https://bjjgraph.org/Learning/Layers-of-Guard"}
   ]
 }
@@ -50,7 +50,7 @@ tags: ["bjj", "strategy", "guard", "guard-layers", "defense-in-depth", "guard-re
   "@type": "DefinedTerm",
   "name": "Keep a barrier between you",
   "description": "Think of guard layers as the barriers still separating a passer from your torso: feet and shins, knees, and arm frames.",
-  "inDefinedTermSet": "https://bjjgraph.org/Learning/"
+  "inDefinedTermSet": "https://bjjgraph.org/Learning"
 }
 </script>
 

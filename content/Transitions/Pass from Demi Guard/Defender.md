@@ -107,7 +107,7 @@ description: "Recognize and respond to Pass from Demi Guard while protecting bal
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

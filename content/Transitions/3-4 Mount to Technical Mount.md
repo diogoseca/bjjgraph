@@ -4,7 +4,7 @@
 
 ---
 title: "3-4 Mount to Technical Mount | BJJ Technique | BJJ Graph"
-description: "Master the 3-4 Mount to Technical Mount transition in BJJ. Complete execution guide with leg posting mechanics, back exposure reads, and drill progressions."
+description: "Moving from 3-4 Mount to Technical Mount starts when they turn or frame. Secure the near arm, lean that way and slide your posted knee up toward the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the 3-4 Mount to Technical Mount transition in BJJ. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3-4 Mount to Technical Mount",
-  "description": "Master the 3-4 Mount to Technical Mount transition in BJJ. Complete execution guide with leg posting mechanics, back exposure reads, and drill progressions.",
+  "description": "Moving from 3-4 Mount to Technical Mount starts when they turn or frame. Secure the near arm, lean that way and slide your posted knee up toward the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the 3-4 Mount to Technical Mount transition in BJJ. Complet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "3-4 Mount to Technical Mount", "item": "https://bjjgraph.org/Transitions/3-4-Mount-to-Technical-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the 3-4 Mount to Technical Mount transition in BJJ. Complet
   "@type": "DefinedTerm",
   "name": "3-4 Mount to Technical Mount",
   "description": "The 3-4 Mount to Technical Mount transition advances from asymmetric mount control into a stepped-leg position by isolating the opponent's near arm and sliding the posted knee toward their head as they turn or frame, unlocking high-percentage armbar and back-take threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -67,7 +67,7 @@ The 3-4 Mount to Technical Mount transition capitalizes on the bottom player's n
 
 The mechanical sequence involves reading the opponent's shoulder rotation or arm extension, securing wrist-and-elbow control on the near-side arm, then sliding the posted knee up toward the head while reconfiguring the inside leg into a tucked hook underneath the opponent's body. Timing is critical—initiating too early before arm control is established risks losing mount entirely, while waiting too long allows the bottom player to settle into defensive frames that block the knee advancement. The transition window typically lasts two to three seconds once the bottom player commits to turning.
 
-Strategically, this transition converts a positional control advantage into an immediate submission threat platform. Practitioners who master this read-and-react pattern maintain continuous offensive pressure from mount, preventing the bottom player from settling into predictable escape sequences. The transition feeds directly into armbar finishes, triangle setups, and back takes from Technical Mount, creating cascading offensive dilemmas that overwhelm even technically proficient defenders. Competition footage consistently shows that mount players who chain 3-4 Mount into Technical Mount achieve significantly higher finishing rates than those who remain in static mount configurations.
+Strategically, this transition converts a positional control advantage into an immediate submission threat platform. Practitioners who master this read-and-react pattern maintain continuous offensive pressure from mount, preventing the bottom player from settling into predictable escape sequences. The transition feeds directly into armbar finishes, triangle setups, and back takes from Technical Mount, creating cascading offensive dilemmas that overwhelm even technically proficient defenders. Mount players who chain 3-4 Mount into Technical Mount have more ways to finish than those who remain in static mount configurations.
 
 **From Position**: [[Positions/Mount/3-4 Mount]] (Top)
 **Success Rate**: 55%

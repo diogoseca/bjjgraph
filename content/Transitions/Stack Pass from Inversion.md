@@ -4,7 +4,7 @@
 
 ---
 title: "Stack Pass from Inversion | BJJ Technique | BJJ Graph"
-description: "Master the Stack Pass from Inversion in BJJ. Defeat inverted guards like inverted guard by driving the hips over the shoulders to compress the spine and kill leg mobility."
+description: "The Stack Pass from Inversion folds an inverted guard player's hips over their own shoulders. Pin their legs, drive forward and slide past to Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Stack Pass from Inversion in BJJ. Defeat inverted guard
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Stack Pass from Inversion",
-  "description": "Master the Stack Pass from Inversion in BJJ. Defeat inverted guards like inverted guard by driving the hips over the shoulders to compress the spine and kill leg mobility.",
+  "description": "The Stack Pass from Inversion folds an inverted guard player\u0027s hips over their own shoulders. Pin their legs, drive forward and slide past to Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Stack Pass from Inversion in BJJ. Defeat inverted guard
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Stack Pass from Inversion", "item": "https://bjjgraph.org/Transitions/Stack-Pass-from-Inversion" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Stack Pass from Inversion in BJJ. Defeat inverted guard
   "@type": "DefinedTerm",
   "name": "Stack Pass from Inversion",
   "description": "The Stack Pass from Inversion is a pressure-passing technique that defeats inverted guards like inverted guard by folding the opponent's hips back over their own shoulders, compressing the spine to kill leg mobility and clear a path to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

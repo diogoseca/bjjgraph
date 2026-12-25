@@ -1,7 +1,7 @@
 {
   "name": "Rolling Omoplata from Omoplata Control",
   "summary": "The Rolling Omoplata is a dynamic shoulder lock finished by inverting into your opponent's posted arm during scrambles or failed sweeps, isolating the shoulder and driving rotational torque through hip extension while pinning their head with your leg.",
-  "description": "Master the Rolling Omoplata in BJJ. Dynamic shoulder lock from failed sweeps or scrambles. Complete guide with finishing mechanics and safety protocols.",
+  "description": "The Rolling Omoplata from Omoplata Control rolls backward over your own shoulder to catch a posted arm, then drives your hips into the trapped joint.",
   "tags": [
     "bjj",
     "submission",
@@ -188,7 +188,7 @@
   ],
   "attacker": {
     "name": "Rolling Omoplata Attacker",
-    "description": "How to execute Rolling Omoplata in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "The Rolling Omoplata from Omoplata Control turns a scramble or failed sweep into a shoulder lock. Control their arm first, roll backward and drive your hips.",
     "overview": "The Rolling Omoplata is a dynamic shoulder lock submission that capitalizes on momentum and transition phases during scrambles, failed sweeps, or guard recovery situations. Unlike the traditional static omoplata from closed or open guard, this variation involves a rolling motion that allows the practitioner to capture the opponent's shoulder joint while both grapplers are in movement. This technique is particularly effective when transitioning from failed sweep attempts, inverting under pressure, or recovering guard against aggressive passing attempts. The rolling motion generates unexpected leverage on the shoulder while simultaneously off-balancing the opponent, making it difficult to defend once initiated. The technique requires excellent timing, spatial awareness, and flexibility, as the practitioner must coordinate their hip rotation with leg positioning while maintaining control of the opponent's trapped arm throughout the roll. The Rolling Omoplata represents modern BJJ's evolution toward dynamic, flow-based submissions that blur the lines between offense and defense, making it a favorite among competitors who emphasize movement-based games.",
     "key_principles": [
       "Momentum conversion - transform failed sweeps or transitions into submission opportunities",
@@ -242,7 +242,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled shoulder pressure",
-        "description": "Drive your hips forward and slightly downward into the opponent's shoulder joint while simultaneously pulling their wrist or controlling their arm extension. The pressure should be gradual and progressive, applied through hip extension rather than jerking movements. Watch for the tap signal carefully as the opponent may have limited ability to tap with the trapped arm. Maintain control of their head with your leg to prevent them from turning into the submission and escaping.",
+        "description": "Drive your hips forward and slightly downward into the opponent's shoulder joint while simultaneously pulling their wrist or controlling their arm extension. The pressure should be gradual and progressive, applied through hip extension rather than jerking movements. At firm resistance, hold there and watch carefully for the tap, as the opponent may have limited ability to tap with the trapped arm. Maintain control of their head with your leg to prevent them from turning into the submission and escaping.",
         "timing": "2-4 seconds - gradual pressure application"
       }
     ],
@@ -250,13 +250,13 @@
       {
         "counter": "Rolling through to escape (forward roll)",
         "effectiveness": "Medium",
-        "your_response": "Immediately post your outside hand on the mat and distribute your weight to block their forward momentum. Follow their roll by adjusting your leg position and maintaining hip pressure on the shoulder. Transition to back control if they complete the roll.",
+        "your_response": "Immediately post your outside hand on the mat and distribute your weight to block their forward momentum. Follow their roll by adjusting your leg position, without hip pressure on the shoulder. Transition to back control if they complete the roll.",
         "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Grabbing their own belt or gi pants to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Use your leg across their head to break their posture and prevent them from maintaining the defensive grip. Alternatively, transition to a triangle choke or switch to back-take as they defend. Apply pressure with your hips to make the defensive position uncomfortable.",
+        "your_response": "Use your leg across their head to break their posture and prevent them from maintaining the defensive grip. Alternatively, transition to a triangle choke or switch to back-take as they defend. Keep your hips still while they hold the grip, and go on slowly only once it is open.",
         "targets_outcome": "Open Guard/Bottom"
       },
       {
@@ -307,7 +307,7 @@
       {
         "error": "Applying the submission with cranking or jerking motions",
         "consequence": "Sudden shoulder dislocation, rotator cuff tear, or other severe injuries requiring medical intervention",
-        "correction": "Always apply pressure gradually through hip extension, never through jerking or explosive movements. In training, aim for 4-6 seconds of progressive pressure application. Develop sensitivity to feel resistance and stop immediately if partner shows distress."
+        "correction": "Always apply pressure gradually through hip extension, never through jerking or explosive movements. Aim for 4-6 seconds of progressive pressure application. Develop sensitivity to feel resistance and stop immediately if partner shows distress."
       },
       {
         "error": "Attempting the technique without sufficient hip mobility",
@@ -445,7 +445,7 @@
       },
       {
         "question": "What anatomical structures does the Rolling Omoplata attack, and what is the breaking mechanism?",
-        "answer": "The Rolling Omoplata primarily attacks the shoulder joint through external rotation of the humerus while the shoulder is internally rotated and abducted. The primary targets are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The breaking mechanism works by pinning the opponent's torso with your leg across their head while driving your hips forward into their shoulder, creating rotational torque that hyperextends the shoulder joint. The arm acts as a lever, and your hip pressure multiplies the force applied to the shoulder structures. This is why gradual pressure is essential - the ligaments and tendons can be damaged rapidly once the breaking point is approached.",
+        "answer": "The Rolling Omoplata primarily attacks the shoulder joint through internal rotation of the humerus while the shoulder is abducted. The primary targets are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The breaking mechanism works by pinning the opponent's torso with your leg across their head while driving your hips forward into their shoulder, creating rotational torque that hyperextends the shoulder joint. The arm acts as a lever, and your hip pressure multiplies the force applied to the shoulder structures. This is why gradual pressure is essential - the ligaments and tendons can be damaged rapidly once the breaking point is approached.",
         "safety_critical": true,
         "answer_line": "Shoulder joint, rotator cuff",
         "distractors": {
@@ -544,7 +544,7 @@
   },
   "defender": {
     "name": "Rolling Omoplata Defender",
-    "description": "How to defend against Rolling Omoplata in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Defending the Rolling Omoplata from Omoplata Control starts when you feel the roll begin. Pull your elbow tight to your body and keep your head and spine up.",
     "overview": "Defending the Rolling Omoplata requires understanding that this submission develops through a rapid sequence of rolling momentum followed by shoulder isolation, making early recognition the single most important defensive skill. Unlike defending a traditional omoplata where you have clear visual cues from a static guard position, the rolling version emerges from scrambles and transitions with minimal warning. Your defensive priorities shift based on the stage of the attack: during the rolling phase, your goal is to prevent arm isolation and deny the roll completion; once the roll is completed and your shoulder is captured, your goal shifts to preventing the perpendicular angle and creating space to extract your arm or roll through to a neutral position. The dynamic nature of this attack means that timing-based defenses are more effective than strength-based resistance - understanding when to posture, when to turn, and when to roll through is critical for survival. Experienced defenders treat the rolling omoplata as a transitional problem rather than a static one, using the attacker's momentum against them to create scramble opportunities rather than fighting from a locked defensive position.",
     "key_principles": [
       "Early recognition - identify the rolling entry before the attacker completes the motion and isolates your shoulder",
@@ -620,7 +620,7 @@
       {
         "error": "Remaining flat on your stomach after the attacker completes the roll instead of immediately working an escape",
         "consequence": "Allows the attacker to achieve the perpendicular angle, lock their legs, and begin applying finishing pressure with maximum leverage on your shoulder",
-        "correction": "The moment you feel the roll complete and legs positioning around your shoulder, immediately begin your escape sequence - either turning in, rolling forward, or posturing up. Static defense from a flat position is the worst-case scenario against this submission."
+        "correction": "The moment you feel the roll complete and legs positioning around your shoulder, immediately begin your escape sequence - either turning in, rolling forward, or posturing up. Once your shoulder is under pressure and it does not go at once, tap. Static defense from a flat position is the worst-case scenario against this submission."
       },
       {
         "error": "Attempting to roll forward without controlling the direction or timing of the roll",
@@ -661,13 +661,13 @@
       },
       {
         "question": "At what stage of the rolling omoplata is tapping safer than continuing to defend?",
-        "answer": "Tapping becomes the safest option once the attacker has achieved all three finishing criteria: their hips are perpendicular to your spine with direct pressure on your shoulder joint, your arm is fully extended and you cannot retract it or grip your clothing, and their leg across your head prevents you from turning or posturing. At this point, continued resistance primarily risks shoulder injury rather than creating viable escape opportunities. The shoulder joint can fail catastrophically with minimal additional pressure once these conditions are met. In training, tapping at this stage preserves your training longevity - no technique is worth a torn rotator cuff or dislocated shoulder. In competition, the same calculation applies unless the match stakes justify the injury risk.",
+        "answer": "Tapping becomes the safest option as soon as you feel pressure on your shoulder joint that you cannot relieve. At the latest: your arm is extended, you cannot retract it or grip your clothing, and their leg across your head keeps you from turning. At this point, continued resistance primarily risks shoulder injury rather than creating viable escape opportunities. The shoulder joint can fail catastrophically with minimal additional pressure once these conditions are met. In training, tapping at this stage preserves your training longevity - no technique is worth a torn rotator cuff or dislocated shoulder. In competition, the same applies.",
         "safety_critical": true,
         "answer_line": "Shoulder loaded, arm extended, stuck",
         "distractors": {
           "plausible": [
-            "When they first grab your wrist",
-            "As their leg crosses your head"
+            "After you hear the shoulder pop",
+            "After one more try to roll out"
           ],
           "trap": [
             "Wait until it starts to hurt"
@@ -719,7 +719,7 @@
       {
         "phase": "Phase 3: Late-Stage Escape Drilling",
         "focus": "Escaping from completed rolling omoplata positions",
-        "description": "Start from the position where the attacker has completed the roll and positioned their legs around your shoulder. Practice forward roll escapes, turn-in escapes, and grip defense (grabbing your own belt or pants). Partner applies progressive resistance from 30% to 70%. Emphasize safe escape mechanics that protect the shoulder joint during the escape attempt."
+        "description": "Start from the position where the attacker has completed the roll and positioned their legs around your shoulder. Practice forward roll escapes, turn-in escapes, and grip defense (grabbing your own belt or pants). Partner applies progressive resistance from 30% to 70%. Emphasize safe escape mechanics that protect the shoulder joint during the escape attempt. Roll only before your shoulder is under pressure; once it is, tap."
       },
       {
         "phase": "Phase 4: Live Defensive Integration",

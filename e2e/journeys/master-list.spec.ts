@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey, masterListSeam, foldPractice } from "../dsl"
+import { barTakes, journey, masterListSeam, foldPractice } from "../dsl"
 
 /** (PUX1, v1.353.0: the page now opens on its first card, and this list is behind ≡ in the navigation: `openMaster` reaches it
  * the way a player does, and a list target pressed while a card is open goes through ≡ first, `press`. The card-first page
@@ -105,6 +105,7 @@ const dot = (seat: string) => seat.replace("|", " · ")
 const GONE = "Gone Position|Top"
 
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
+  await barTakes(page)
   // PUX1: while an ask is open the list (the places' rows, its button, Belt lessons, More new cards, the details) waits behind ≡
   // in the navigation; a target of the list not on screen then is reached the way a player reaches it, ≡ first
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await masterListSeam(page)
@@ -513,6 +514,7 @@ for (const touch of [true, false]) {
       // shows. ≡ cancels the walk itself (L1-R2k, pinned below), so L1-R2l ("a place the player opens cancels the pending
       // walk", `_masterGo`) has no route left on this page and is NOT killed here any more: recorded, not covered.
       await press(page, `${bar} [data-mini-reveal]`, "Reveal", touch, false)
+      await barTakes(page)   // (a raw tap, so it waits here for the bar's own 400 ms, F6; the row after it is no control of the bar)
       const got = await point(`${bar} [data-mini-got]`, "Got it")
       await tap(got)
       await masterListSeam(page)   // (no ≡ since v1.400.0, the owner's lab #43: the list through the seam the app's doors use)
@@ -541,6 +543,7 @@ for (const touch of [true, false]) {
         }
         // THE PLACE'S LAST OWED CARD, AND AT ONCE ≡: the list shows, and nothing opens by itself (the walk to the next
         // unfinished deck was still pending, and a card opened from the list 520 ms later)
+        await barTakes(page)
         const last = await point(`${bar} [data-mini-got]`, "Got it")
         await tap(last); await masterListSeam(page)   // (no ≡ since v1.400.0, #43: the seam, at once)
         left--

@@ -33,7 +33,7 @@ description: "Defend against the Bow and Arrow Choke from Rear Triangle. Recogni
     {
       "@type": "HowToStep",
       "name": "Roll toward the collar grip side to reduce extension leverage and work toward guard recovery",
-      "text": "When the collar grip is already established and the attacker begins the extension finish - this is a last-resort escape when grip fighting has failed If successful: Reduces the choking pressure by shortening the extension distance and may allow you to invert and recover to closed guard or half guard",
+      "text": "When the collar grip is already in but the leg is not held yet - a last-resort escape when grip fighting has failed; once both grips are set, tap If successful: Reduces the choking pressure by shortening the extension distance and may allow you to invert and recover to closed guard or half guard",
       "position": 3
     }
   ],
@@ -61,7 +61,7 @@ description: "Defend against the Bow and Arrow Choke from Rear Triangle. Recogni
       "name": "When should you tap to the Bow and Arrow Choke from Rear Triangle and what signals should you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the collar grip is deep on your neck and the extension begins with both grips established. Use any available tap signal: verbal tap, physical hand tap on the attacker's body or the mat, or foot tap on the mat. If you feel lightheadedness, vision changes, or tingling, tap immediately regardless of your defensive position. In training, always err on the side of tapping early since this blood choke can produce unconsciousness in seconds."
+        "text": "Tap immediately when you feel the collar grip is deep on your neck and the extension begins with both grips established. Use any available tap signal: verbal tap, physical hand tap on the attacker's body or the mat, or foot tap on the mat. Lightheadedness, vision changes or tingling mean you are already late: tap at once. Always err on the side of tapping early since this blood choke can produce unconsciousness in seconds."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Defend against the Bow and Arrow Choke from Rear Triangle. Recogni
       "name": "What escape from a partial bow and arrow gives the best chance of reaching closed guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Roll toward the collar grip side while controlling the attacker's collar wrist with your free hand to prevent them from maintaining tension. Use the rolling momentum to invert under the attacker and work your legs around their waist to establish closed guard. This must be timed during the extension phase when the attacker is committing their weight backward, making it harder for them to follow your rotation forward."
+        "text": "Roll toward the collar grip side while controlling the attacker's collar wrist with your free hand to prevent them from maintaining tension. Use the rolling momentum to invert under the attacker and work your legs around their waist to establish closed guard. Do it before the extension, while they are still reaching for the leg. Once both grips are set and they stretch you, tap: rolling then pulls the collar tighter."
       }
     },
     {
@@ -123,19 +123,19 @@ description: "Defend against the Bow and Arrow Choke from Rear Triangle. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Rear Triangle",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rear-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rear-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rear-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rear-Triangle/Defender"
     }
   ]
 }
@@ -245,7 +245,7 @@ Defending the Bow and Arrow Choke from Rear Triangle requires addressing two sim
 - Tuck your chin tightly to your chest and turn your face toward the non-choking side to create a structural barrier against the collar feed
 - Control the attacker's choking wrist or sleeve with your free hand using a two-on-one grip to prevent the collar from threading deeper
 - Create rotation toward the collar grip side to reduce the extension angle and prevent the attacker from achieving full bow and arrow leverage
-- Manage breathing and stay calm despite restricted airway - panicked explosive movements accelerate oxygen depletion and expose you to the finish
+- Breathe and stay calm while the grips are not both set yet - panicked explosive movements tire you and expose you to the finish
 - Recognize that the pants grip establishment is the final defensive window - once both grips are set, tap immediately rather than risk unconsciousness
 
 
@@ -275,7 +275,7 @@ Defending the Bow and Arrow Choke from Rear Triangle requires addressing two sim
 
 ### 3. Roll toward the collar grip side to reduce extension leverage and work toward guard recovery
 
-- **When to use**: When the collar grip is already established and the attacker begins the extension finish - this is a last-resort escape when grip fighting has failed
+- **When to use**: When the collar grip is already in but the leg is not held yet - a last-resort escape when grip fighting has failed; once both grips are set, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Reduces the choking pressure by shortening the extension distance and may allow you to invert and recover to closed guard or half guard
 - **Risk**: If the roll is incomplete, the attacker follows and may finish from an even more dominant angle with the collar grip still intact
@@ -291,7 +291,7 @@ Defending the Bow and Arrow Choke from Rear Triangle requires addressing two sim
 <p class="section-subtitle">How do you escape Bow and Arrow Choke from Rear Triangle?</p>
 
 - Strip the collar grip with two-on-one defense and return to rear triangle survival position with active hand fighting to prevent re-establishment
-- Roll toward the collar grip side during the extension phase while controlling the attacker's wrist to prevent re-gripping, working to recover closed guard
+- Roll toward the collar grip side before the extension begins, while controlling the attacker's wrist to prevent re-gripping, working to recover closed guard
 - Extract the trapped arm from the triangle structure to eliminate both the positional control and the collar choke threat simultaneously
 
 
@@ -305,7 +305,7 @@ Defending the Bow and Arrow Choke from Rear Triangle requires addressing two sim
 
 ### → [[Positions/Closed Guard]]
 
-Roll toward the collar grip side during the extension phase to reduce leverage, continue the rotation to invert under the attacker, and use the momentum to recover closed guard with your legs around their waist
+Roll toward the collar grip side before the extension begins, to reduce leverage, continue the rotation to invert under the attacker, and use the momentum to recover closed guard with your legs around their waist
 
 ### → [[Positions/Triangle Control/Rear Triangle]]
 
@@ -355,7 +355,7 @@ Successfully strip the collar grip with two-on-one defense before the attacker c
 Partner establishes rear triangle and slowly initiates the collar feed at 30% speed. Practice recognizing the collar hand entry and responding with immediate two-on-one grip strips. Drill 20 repetitions focusing on reaction time between feeling the collar feed and engaging the defensive grip. Partner provides feedback on defensive timing.
 
 **Phase 2: Escape Sequences Under Controlled Pressure** - Rolling escapes and guard recovery mechanics
-Partner applies the bow and arrow at 50-60% intensity with the collar grip established. Practice the rolling escape toward the collar grip side and guard recovery sequence. Focus on timing the roll during the extension phase and maintaining wrist control throughout. Partner allows the escape if technique is correct but maintains pressure if form breaks down.
+Partner holds the collar grip without pulling it and has not taken the leg yet. Practice the rolling escape toward the collar grip side and guard recovery sequence. Roll before the extension begins and keep wrist control throughout. If the collar tightens on both sides of your neck, tap.
 
 **Phase 3: Live Positional Defense** - Full resistance defensive application and tap timing
 Start in rear triangle with partner working full-speed bow and arrow attempts. Defend using all available options including grip fighting, chin defense, and rolling escapes. Practice recognizing when to tap rather than continuing to defend a fully locked submission. 2-minute rounds with reset after finish or successful escape to guard. Track defensive success rate to measure improvement.

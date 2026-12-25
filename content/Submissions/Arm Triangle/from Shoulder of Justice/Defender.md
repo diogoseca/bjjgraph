@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Shoulder of Justice Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Arm Triangle from Shoulder of Justice. Recognize the transition from jaw pressure, prevent the head-and-arm lock, and escape to safe positions."
+description: "Caught in Shoulder of Justice, do not let your far arm cross your face to ease the jaw pain. That reach is what gives them the Arm Triangle on you."
 ---
 
 
@@ -83,7 +83,7 @@ description: "Learn to defend the Arm Triangle from Shoulder of Justice. Recogni
       "name": "Head-and-arm locked from Shoulder of Justice, angle not yet walked — what escapes remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees. Simultaneously frame against their hips with your free arm to prevent them from walking to the perpendicular angle. If you can get your knees under you and face into the attacker, they cannot generate the chest compression needed to finish. Alternatively, bridge toward the trapped-arm side and pull them into closed guard to disrupt the angle."
+        "text": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees. Simultaneously frame against their hips with your free arm to prevent them from walking to the perpendicular angle. If you can get your knees under you and face into the attacker, they cannot generate the chest compression needed to finish. Alternatively, bridge toward the trapped-arm side and pull them into closed guard to disrupt the angle. If both sides of your neck are already pressed, tap instead."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Learn to defend the Arm Triangle from Shoulder of Justice. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Shoulder of Justice Defender",
-  "description": "Learn to defend the Arm Triangle from Shoulder of Justice. Recognize the transition from jaw pressure, prevent the head-and-arm lock, and escape to safe positions.",
+  "description": "Caught in Shoulder of Justice, do not let your far arm cross your face to ease the jaw pain. That reach is what gives them the Arm Triangle on you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Learn to defend the Arm Triangle from Shoulder of Justice. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Shoulder of Justice",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Shoulder-of-Justice"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Shoulder-of-Justice/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Shoulder-of-Justice/Defender"
     }
   ]
 }
@@ -387,10 +387,10 @@ Bridge powerfully toward the trapped arm side while pulling the attacker into yo
 Partner performs the Shoulder of Justice to arm triangle transition at 25% speed. Practice recognizing each step: chest pressure on far arm, grip release, arm swim, grip lock, hip walk. Call out each step as you feel it. No resistance, focus purely on building pattern recognition. 10 repetitions per side.
 
 **Phase 2: Early defense timing** - Retracting the far arm during the transition window
-Partner attempts the grip switch at 50% speed from Shoulder of Justice. Practice retracting your far arm the moment you feel the cross-face grip release. Alternate between successful retractions and intentional failures where partner locks the arm triangle to build escape pattern recognition from the locked position. 3-minute rounds.
+Partner attempts the grip switch at 50% speed from Shoulder of Justice. Practice retracting your far arm the moment you feel the cross-face grip release. Alternate between successful retractions and intentional failures where partner closes the arm triangle grip without squeezing, to build escape pattern recognition from the locked position. 3-minute rounds.
 
 **Phase 3: Escape from locked position** - Turning into the attacker and disrupting the finishing angle when caught
-Start with the arm triangle already locked from side control but not finished. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips, and working to recover guard or get to knees. Build the timing for when to bridge versus when to turn in. 3-minute rounds.
+Start with the arm triangle grip already closed from side control, but not squeezed, and tap as soon as both sides of your neck are pressed. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips, and working to recover guard or get to knees. Build the timing for when to bridge versus when to turn in. 3-minute rounds.
 
 **Phase 4: Live defensive sparring** - Full-speed defense from Shoulder of Justice bottom
 Partner starts in Shoulder of Justice top with full offensive options including the arm triangle transition. Defend all attacks with focus on far arm positioning awareness to prevent the arm triangle setup while still managing jaw pressure. 5-minute rounds, reset on escape or submission.

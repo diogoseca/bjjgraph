@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Turtle | BJJ Submission | BJJ Graph"
-description: "Learn to execute and defend the belly down armbar from turtle in BJJ. Covers arm isolation, step-over transition, prone finishing, and escape paths."
+description: "From Turtle top, the Belly Down Armbar catches a posted or reaching arm. Hold its wrist with both hands, step over their back and flatten your chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn to execute and defend the belly down armbar from turtle in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Turtle",
-  "description": "Learn to execute and defend the belly down armbar from turtle in BJJ. Covers arm isolation, step-over transition, prone finishing, and escape paths.",
+  "description": "From Turtle top, the Belly Down Armbar catches a posted or reaching arm. Hold its wrist with both hands, step over their back and flatten your chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn to execute and defend the belly down armbar from turtle in B
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Turtle", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Turtle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Turtle", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Turtle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Learn to execute and defend the belly down armbar from turtle in B
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Turtle",
   "description": "The belly down armbar from turtle is a prone elbow lock where the top player isolates a turtled opponent's exposed arm, steps over their back, and settles belly-down to hyperextend the trapped elbow under body weight.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -162,7 +162,7 @@ The belly down armbar from turtle exploits arm exposure that naturally occurs wh
 
 - Pinch knees together in belly-down position to create a vice that prevents arm extraction even against strong retraction attempts
 
-- Finish with controlled back arching and wrist pull rather than explosive jerking — body weight provides the primary force vector
+- Finish with controlled back arching and wrist pull rather than explosive jerking — the arch gives all the force you need, not your weight on the arm
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -178,7 +178,7 @@ The belly down armbar from turtle exploits arm exposure that naturally occurs wh
 
 - **Execute the step-over transition**: Step your far leg (the one farthest from the trapped arm) up and over the opponent's back to the opp...
 
-- **Settle into belly-down position**: As both legs clear the opponent's body, flatten your chest toward the mat and settle your entire bod...
+- **Settle into belly-down position**: As both legs clear the opponent's body, flatten your chest toward the mat and carry your weight on y...
 
 - **Confirm finishing alignment**: Pull the opponent's wrist tight to your chest centerline with both hands, elbows tucked close to you...
 

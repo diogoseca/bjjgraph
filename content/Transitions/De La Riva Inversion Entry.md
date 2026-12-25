@@ -4,7 +4,7 @@
 
 ---
 title: "De La Riva Inversion Entry | BJJ Technique | BJJ Graph"
-description: "Invert from De La Riva Guard into the inverted Inverted Guard to chase a backstepping or circling passer's legs. Setup, execution, and counters for BJJ."
+description: "Invert from De La Riva Guard into the Inverted Guard to chase a backstepping or circling passer's legs. Setup, execution, and counters for BJJ."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Invert from De La Riva Guard into the inverted Inverted Guard to c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "De La Riva Inversion Entry",
-  "description": "Invert from De La Riva Guard into the inverted Inverted Guard to chase a backstepping or circling passer\u0027s legs. Setup, execution, and counters for BJJ.",
+  "description": "Invert from De La Riva Guard into the Inverted Guard to chase a backstepping or circling passer\u0027s legs. Setup, execution, and counters for BJJ.",
   "alternateName": ["DLR Inversion to Inverted", "De La Riva Granby to Inverted Guard"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Invert from De La Riva Guard into the inverted Inverted Guard to c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "De La Riva Inversion Entry", "item": "https://bjjgraph.org/Transitions/De-La-Riva-Inversion-Entry" }
   ]
 }
@@ -77,8 +77,8 @@ description: "Invert from De La Riva Guard into the inverted Inverted Guard to c
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "De La Riva Inversion Entry",
-  "description": "De La Riva Inversion Entry is an inverting transition in which the bottom player keeps their De La Riva hook, drops their head under the passer, and rolls onto their shoulders to elevate the hips into the inverted Inverted Guard for leg attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "De La Riva Inversion Entry is an inverting transition in which the bottom player keeps their De La Riva hook, drops their head under the passer, and rolls onto their shoulders to elevate the hips into the Inverted Guard for leg attacks.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -98,7 +98,7 @@ description: "Invert from De La Riva Guard into the inverted Inverted Guard to c
 
 <section id="overview" class="content-section">
 
-**De La Riva Inversion Entry is an inverting transition in which the bottom player keeps their De La Riva hook, drops their head under the passer, and rolls onto their shoulders to elevate the hips into the inverted Inverted Guard for leg attacks.**
+**De La Riva Inversion Entry is an inverting transition in which the bottom player keeps their De La Riva hook, drops their head under the passer, and rolls onto their shoulders to elevate the hips into the Inverted Guard for leg attacks.**
 
 De La Riva Inversion Entry is the standard inversion used to follow a passer who back-steps or circles away from a De La Riva hook, converting an upright open guard into the inverted, shoulder-based Inverted Guard. Rather than chasing the disengaging leg with the upper body, the bottom player keeps the De La Riva hook live, drops their head beneath the opponent's hip line, and rolls onto their shoulders so the hips elevate and the legs thread toward the passer's base.
 

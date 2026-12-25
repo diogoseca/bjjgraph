@@ -1,6 +1,6 @@
 {
   "name": "Collar Drag",
-  "description": "Master the Collar Drag in BJJ. Essential standing technique for creating angles and transitioning to back control through collar and arm manipulation.",
+  "description": "The Collar Drag from standing yanks their collar across their body as you hold the arm and step outside, turning them until you can reach their back.",
   "summary": "The Collar Drag is a standing BJJ technique where you pull an opponent's collar or neck across their centerline while controlling their opposite arm, rotating them off-balance to open a path to back control.",
   "tags": [
     "bjj",
@@ -92,7 +92,7 @@
   ],
   "attacker": {
     "name": "Collar Drag Attacker",
-    "description": "How to execute Collar Drag in BJJ. Attacking perspective with setup, execution steps, and counters for back take from standing.",
+    "description": "The Collar Drag pulls their collar or neck across their centerline while you hold the opposite arm. Step offline and circle around to their back.",
     "overview": "The Collar Drag from the attacker's perspective is about converting grip advantages into dominant angles. Your objective is to use the collar or neck grip as a steering wheel that rotates the opponent's upper body while your footwork carries you past their defensive structure to their exposed back. The technique demands commitment—half-measures result in neutral resets or worse. The attacker must coordinate grip pull, hip rotation, and lateral footwork into a single explosive action that overwhelms the opponent's ability to square up and face you. Success depends on disguising your intention through grip fighting, loading tension before the drag, and immediately chaining to back control, single leg, or guard pull based on the opponent's defensive reaction. The collar drag rewards practitioners who understand that standing grappling is about angles, not strength.",
     "key_principles": [
       "Control opposite-side collar/neck while securing sleeve or wrist on same side to create two points of rotational control",
@@ -115,7 +115,7 @@
       {
         "step_number": 1,
         "action": "Establish collar and sleeve grips",
-        "description": "Secure a deep collar grip with your right hand (thumb inside collar, four fingers outside), reaching across to their left collar. Simultaneously grip their right sleeve at the wrist or triceps with your left hand. In no-gi, replace collar grip with cupping the back of their neck or head."
+        "description": "Secure a deep collar grip with your right hand (thumb inside collar, four fingers outside), reaching across to their right collar. Simultaneously grip their right sleeve at the wrist or triceps with your left hand. In no-gi, replace collar grip with cupping the back of their neck or head."
       },
       {
         "step_number": 2,
@@ -125,7 +125,7 @@
       {
         "step_number": 3,
         "action": "Explosive collar pull across centerline",
-        "description": "Violently pull the collar grip across their body toward your left hip while simultaneously pushing or pulling their right arm in the opposite direction. The collar should move in a diagonal arc across their chest, rotating their upper body. Use your hips and core, not just your arms, to generate force."
+        "description": "Violently pull the collar grip across their body toward your right hip while simultaneously pushing or pulling their right arm in the opposite direction. The collar should move in a diagonal arc across their chest, rotating their upper body. Use your hips and core, not just your arms, to generate force."
       },
       {
         "step_number": 4,
@@ -135,7 +135,7 @@
       {
         "step_number": 5,
         "action": "Clear the arm and circle to back",
-        "description": "Continue pulling the collar while releasing or redirecting their controlled arm downward and away. This clears the arm out of your path to their back. Circle your feet clockwise (if dragging to your left) while maintaining collar control, moving your chest toward their back. Your left hand can transition to gripping their far shoulder or lat."
+        "description": "Continue pulling the collar while releasing or redirecting their controlled arm downward and away. This clears the arm out of your path to their back. Circle your feet clockwise (when you step to your left) while maintaining collar control, moving your chest toward their back. Your left hand can transition to gripping their far shoulder or lat."
       },
       {
         "step_number": 6,
@@ -178,7 +178,7 @@
       {
         "error": "Failing to step offline at proper 45-degree angle, instead pulling straight back",
         "consequence": "Opponent maintains ability to face you and counter; you end up in neutral position or worse, exposing yourself to their takedown attempts",
-        "correction": "Drill footwork separately: as you pull collar to your left, step your left foot past their right foot in a circular arc. Your feet should trace a quarter-circle around them, not a straight line backward."
+        "correction": "Drill footwork separately: as you pull collar to your right, step your left foot past their right foot in a circular arc. Your feet should trace a quarter-circle around them, not a straight line backward."
       },
       {
         "error": "Releasing grips too early before securing back position or follow-up control",
@@ -385,7 +385,7 @@
   },
   "defender": {
     "name": "Collar Drag Defender",
-    "description": "How to defend against Collar Drag in BJJ. Recognition cues, defensive options, and escape strategies for maintaining standing position.",
+    "description": "Stopping the Collar Drag means denying the grips on your collar and opposite arm. Peel the hand off, or keep your elbow in, widen your base and stay square.",
     "overview": "Defending the Collar Drag requires understanding that the technique's power comes from the combination of collar/neck control, arm manipulation, and lateral footwork. As the defender, your primary objective is to prevent the attacker from establishing the two-point control (collar plus opposite arm) needed to generate rotational torque. If grips are established, your defense shifts to neutralizing the pull by squaring your hips, anchoring your elbow, and matching their lateral movement with your own footwork. The collar drag is most dangerous when it catches you mid-action or stationary, so maintaining active movement and grip fighting awareness is your best preventive defense.\n\nSuccessful collar drag defense operates on three timelines: prevention (denying grips before the drag begins), interruption (shutting down the drag during execution by squaring up and anchoring), and recovery (re-establishing neutral position if the drag partially succeeds and the attacker gains an angle). Each timeline requires different tools and reactions. At the highest levels, defenders who understand collar drag mechanics can actually bait the attempt and counter with their own attacks, turning the attacker's commitment against them.",
     "key_principles": [
       "Deny the two-point grip establishment through active hand fighting—strip collar grips immediately before attacker can coordinate the pull",

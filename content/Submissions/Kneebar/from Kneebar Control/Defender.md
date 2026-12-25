@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Kneebar Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the kneebar from kneebar control position. Recognition cues, bent-knee defense, hip rotation escapes, and safe tap protocols for all practitioners."
+description: "Facing the Kneebar from Kneebar Control, keep your knee bent with the hamstrings. Turn your hips toward them and push with the free leg to pull out."
 ---
 
 
@@ -27,13 +27,13 @@ description: "Defend against the kneebar from kneebar control position. Recognit
     {
       "@type": "HowToStep",
       "name": "Rotate hips toward the attacker to change the extension angle and reduce hyperextension pressure on the knee",
-      "text": "When bent-knee defense is weakening or attacker is making progress toward straightening your leg through rhythmic pressure If successful: Disrupts attacker's finishing angle and may create enough space to begin leg extraction or transition to a more neutral position",
+      "text": "Between their pulses, while your knee is still bent; once they straighten the leg, tap If successful: Disrupts attacker's finishing angle and may create enough space to begin leg extraction or transition to a more neutral position",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Explosive leg extraction using hip movement and free leg push to pull captured leg from attacker's grip",
-      "text": "When attacker's grip is compromised or during transitions between grip configurations when momentary looseness occurs If successful: Complete escape from kneebar control, returning to closed guard or open guard position",
+      "text": "While the knee is still bent, when their grip loosens or changes. Once the leg is straight, do not pull: tap If successful: Complete escape from kneebar control, returning to closed guard or open guard position",
       "position": 3
     }
   ],
@@ -53,7 +53,7 @@ description: "Defend against the kneebar from kneebar control position. Recognit
       "name": "Kneebar Control: what cues show the kneebar is being set up?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key recognition cues include the opponent wrapping both arms around your lower leg near the ankle with elbows squeezed tight, feeling their hips driving into contact with the back of your knee joint, and sensing their legs tightening around your body to restrict hip rotation. The earlier you recognize these cues, the more defensive options remain available. Once the grip is consolidated and hip pressure established, defensive difficulty increases dramatically."
+        "text": "Key recognition cues include the opponent wrapping both arms around your lower leg near the ankle with elbows squeezed tight, feeling their hips driving into contact just above your kneecap, and sensing their legs tightening around your body to restrict hip rotation. The earlier you recognize these cues, the more defensive options remain available. Once the grip is consolidated and hip pressure established, defensive difficulty increases dramatically."
       }
     },
     {
@@ -61,7 +61,7 @@ description: "Defend against the kneebar from kneebar control position. Recognit
       "name": "What is the safest way to tap to a kneebar to prevent knee injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately using any available signal: verbal tap by clearly saying 'tap,' physical hand tap on the opponent's body or mat, foot tap if hands are trapped, or any clear vocalization of distress. Tap before you feel sharp pain in the knee—the sensation of increasing pressure near your tolerance threshold should trigger the tap, not acute pain. The knee joint can sustain permanent damage within fractions of a second once the hyperextension threshold is breached. Never try to 'tough it out' against a locked kneebar in training."
+        "text": "Tap immediately using any available signal: verbal tap by clearly saying 'tap,' physical hand tap on the opponent's body or mat, foot tap if hands are trapped, or any clear vocalization of distress. Tap before you feel sharp pain in the knee—a leg you can no longer keep bent should trigger the tap, not the first pain. The knee joint can sustain permanent damage within fractions of a second once the hyperextension threshold is breached. Never try to 'tough it out' against a locked kneebar."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Defend against the kneebar from kneebar control position. Recognit
       "name": "Kneebar Control, bent knee, they pulse their hips: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Counter rhythmic hip pulses by timing your hip rotation with their pulses—as they drive forward, rotate your hips toward them to redirect the force away from direct hyperextension. Simultaneously, use your free leg to push against their hip during each pulse to create incremental separation. If their pulses are weakening your defense over time, prioritize immediate escape attempts during the brief relaxation phase between pulses rather than waiting until your hamstring endurance fails completely."
+        "text": "Keep the knee bent through each pulse and move only between the pulses: rotate your hips toward them when the pressure eases, never while they press. Simultaneously, use your free leg to push against their hip during each pulse to create incremental separation. If their pulses are weakening your defense over time, prioritize immediate escape attempts during the brief relaxation phase between pulses and tap as soon as they straighten the leg."
       }
     }
   ]
@@ -98,7 +98,7 @@ description: "Defend against the kneebar from kneebar control position. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Kneebar Control Defender",
-  "description": "Defend against the kneebar from kneebar control position. Recognition cues, bent-knee defense, hip rotation escapes, and safe tap protocols for all practitioners.",
+  "description": "Facing the Kneebar from Kneebar Control, keep your knee bent with the hamstrings. Turn your hips toward them and push with the free leg to pull out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "Defend against the kneebar from kneebar control position. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Kneebar Control",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Kneebar-Control"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Kneebar-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Kneebar-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Kneebar-Control/Defender"
     }
   ]
 }
@@ -227,7 +227,7 @@ Defending against the kneebar from kneebar control demands immediate recognition
 <p class="section-subtitle">How do you know when someone is attempting Kneebar from Kneebar Control?</p>
 
 - Opponent secures both arms around your lower leg in a tight grip configuration near your ankle with elbows squeezed together
-- You feel increasing hip pressure against the back of your knee joint as attacker drives their hips forward into contact
+- You feel increasing hip pressure on the front of your leg, just above the kneecap, as attacker drives their hips forward into contact
 - Your leg entanglement tightens as the attacker consolidates their legs around your body, restricting your hip rotation
 - Attacker begins pulling your leg toward their chest while extending their body to straighten your captured leg
 
@@ -267,14 +267,14 @@ Defending against the kneebar from kneebar control demands immediate recognition
 
 ### 2. Rotate hips toward the attacker to change the extension angle and reduce hyperextension pressure on the knee
 
-- **When to use**: When bent-knee defense is weakening or attacker is making progress toward straightening your leg through rhythmic pressure
+- **When to use**: Between their pulses, while your knee is still bent; once they straighten the leg, tap
 - **Targets**: [[Positions/Kneebar Control]]
 - **If successful**: Disrupts attacker's finishing angle and may create enough space to begin leg extraction or transition to a more neutral position
 - **Risk**: Rotation may expose heel for heel hook if attacker reads the movement; must be combined with grip fighting
 
 ### 3. Explosive leg extraction using hip movement and free leg push to pull captured leg from attacker's grip
 
-- **When to use**: When attacker's grip is compromised or during transitions between grip configurations when momentary looseness occurs
+- **When to use**: While the knee is still bent, when their grip loosens or changes. Once the leg is straight, do not pull: tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Complete escape from kneebar control, returning to closed guard or open guard position
 - **Risk**: If extraction attempt fails, you may lose your bent-knee defense and be caught in full extension with depleted energy
@@ -318,7 +318,7 @@ Successfully extract captured leg through combination of hip rotation, free leg 
 ### 1. Straightening the captured leg under pressure instead of actively maintaining bent-knee defense
 
 - **Consequence**: Immediate hyperextension of the knee joint once the leg straightens, potentially causing PCL or MCL damage before there is time to tap
-- **Correction**: Actively engage hamstrings to maintain bent-knee position from the moment you recognize kneebar control. Fight to keep the knee bent at all costs until escape opportunity presents itself.
+- **Correction**: Actively engage hamstrings to maintain bent-knee position from the moment you recognize kneebar control. Keep the knee bent while you work free. If it is straightened and you cannot bend it again at once, tap.
 
 ### 2. Attempting to forcefully rip the leg free without first disrupting attacker's grip or entanglement
 
@@ -328,7 +328,7 @@ Successfully extract captured leg through combination of hip rotation, free leg 
 ### 3. Refusing to tap when extension has passed the point of safe defense out of pride or competitive instinct
 
 - **Consequence**: Catastrophic knee injury including PCL tear, MCL rupture, or meniscus damage requiring surgery and months of recovery
-- **Correction**: Establish a clear personal threshold for tapping and honor it absolutely. When your leg reaches approximately 160 degrees of extension against resisted force, tap immediately. Training injuries are never worth the risk.
+- **Correction**: Decide before the round when you tap, and keep to it: as soon as you cannot bend the knee again at once. Training injuries are never worth the risk.
 
 ### 4. Leaving the free leg passive instead of using it to push, frame, and create escape angles
 
@@ -346,10 +346,10 @@ Successfully extract captured leg through combination of hip rotation, free leg 
 <p class="section-subtitle">How do you train defense against Kneebar from Kneebar Control?</p>
 
 **Phase 1: Recognition and Tap Awareness** - Identifying kneebar control setup and developing safe tap habits
-Partner establishes kneebar control at varying speeds while defender practices recognizing each stage of the setup. Drill tapping at appropriate thresholds with partner providing slow, progressive pressure. Build the habit of early recognition and unhesitating tap response before developing escape skills.
+Partner establishes kneebar control at varying speeds while defender practices recognizing each stage of the setup. Drill the tap as well: as soon as you cannot bend the knee again at once, tap, before partner presses. Build the habit of early recognition and unhesitating tap response before developing escape skills.
 
 **Phase 2: Static Defense Drilling** - Bent-knee defense and hip rotation mechanics
-From established kneebar control, practice maintaining bent-knee defense against progressive resistance. Partner applies increasing pressure while defender works on hamstring engagement, hip rotation, and free leg posting. Focus on defense duration and energy efficiency without attempting full escapes.
+From established kneebar control, practice maintaining bent-knee defense against progressive resistance. Partner holds the leg with the hips still and does not press, while defender works on hamstring engagement, hip rotation, and free leg posting. Tap as soon as the leg begins to straighten: a tired hamstring gives all at once.
 
 **Phase 3: Escape Integration** - Combining defensive layers with escape attempts
 Full defensive sequence from recognition through escape attempt. Partner attacks with realistic timing and pressure while defender chains recognition, bent-knee defense, hip rotation, and leg extraction into a cohesive escape. Progress to full positional sparring where defender starts in kneebar control and must escape or tap safely.

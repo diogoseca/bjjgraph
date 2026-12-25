@@ -1,7 +1,7 @@
 {
   "name": "Stack Pass Over Lapel Barrier",
   "summary": "Stack Pass Over Lapel Barrier is a high-pressure gi guard pass that defeats lapel guard by driving the opponent's knees toward their face, compressing their spine to nullify the fabric entanglement and complete the pass to side control.",
-  "description": "Master the Stack Pass Over Lapel Barrier in BJJ. Defeat lapel guard by driving forward pressure to fold opponent and pass despite fabric entanglement.",
+  "description": "Stack Pass Over Lapel Barrier folds them instead of clearing the lapel. You drive a shoulder into their thighs, push the knees toward their face and walk past.",
   "tags": [
     "bjj",
     "guard-passing",
@@ -86,7 +86,7 @@
   ],
   "attacker": {
     "name": "Stack Pass Over Lapel Barrier Attacker",
-    "description": "How to execute Stack Pass Over Lapel Barrier in BJJ. Attacking perspective with setup, execution steps, and counters for defeating lapel guard configurations.",
+    "description": "Stack Pass Over Lapel Barrier leaves the lapel wrap alone. Grip the collar deep, drive a shoulder into their thigh, walk in until they fold, then go around.",
     "overview": "The Stack Pass Over Lapel Barrier is a high-pressure passing technique designed to neutralize lapel guard configurations by driving the opponent's knees toward their face, compressing their spine and eliminating the mechanical advantages created by the lapel wrap. Unlike techniques that attempt to clear the lapel configuration first, this pass embraces direct confrontation by using superior pressure and body positioning to pass despite the fabric entanglement.\n\nThis technique becomes particularly effective when the opponent has established a worm guard or similar lapel configuration around your leg. Rather than spending energy fighting the grip, you accept the entanglement temporarily while using forward pressure to fold the opponent, making their lapel control irrelevant. The compressed position prevents them from using hip movement or angle changes that make lapel guard dangerous.\n\nStrategically, the stack pass works best against opponents who rely heavily on the technical advantages of their lapel configuration without adequate upper body frames. The forward drive nullifies the pull of the lapel while your weight distribution prevents sweep attempts. Success requires committing fully to the pressure rather than hesitating in a compromised standing position where the lapel player has maximum leverage.",
     "key_principles": [
       "Commit fully to forward pressure rather than attempting to clear lapel configuration first",
@@ -363,7 +363,7 @@
   },
   "defender": {
     "name": "Stack Pass Over Lapel Barrier Defender",
-    "description": "How to defend against Stack Pass Over Lapel Barrier in BJJ. Recognition cues, defensive options, and escape strategies for lapel guard players facing stack pressure.",
+    "description": "Your lapel wrap alone will not stop Stack Pass Over Lapel Barrier. Frame the shoulder and angle your hips, sit up to the back or close your guard.",
     "overview": "Defending the Stack Pass Over Lapel Barrier requires understanding that your lapel configuration alone will not save you once the passer commits to forward pressure. The stack pass specifically targets the weakness of lapel guard systems—the reliance on distance and hip mobility that compression eliminates. Your defensive strategy must address the pass in its early stages before full compression removes your options, or transition to alternative guard systems that function under pressure.\n\nThe critical defensive window exists before the passer achieves full spinal compression. During this phase, your frames and hip angle determine whether the pass succeeds or stalls. Strong shoulder frames against the passer's driving shoulder combined with aggressive hip rotation to create angles are your primary tools. Once compression is achieved, defensive options narrow dramatically—the folded position eliminates the hip movement and distance that make lapel guard effective.\n\nSuccessful defense requires recognizing the stack attempt early through tactile cues—the passer lowering their level, shoulder contact on your thighs, and the forward walking motion that signals committed pressure. Early recognition allows proactive frame establishment before the compression wave arrives, rather than reactive defense under full weight. The defender who waits until they are folded to begin defending has already lost the critical window.",
     "key_principles": [
       "Establish shoulder frames before the passer achieves full compression—frames under pressure are exponentially harder to create than proactive frames",

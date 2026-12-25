@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
-import { journey } from "../dsl";
+import { heldReward, journey } from "../dsl";
 
 type Any = any;
 
@@ -140,9 +140,9 @@ const profile = (
   );
 
 /** Park the camera on a node without the follow-cam stealing it back. */
-const parkOn = async (page: Page, idx: number, vwFrac: number) =>
+const parkOn = async (page: Page, idx: number, vwFrac: number, inView = false) =>
   page.evaluate(
-    ({ idx, vwFrac }) => {
+    ({ idx, vwFrac, inView }) => {
       const a = (window as Any).__neural;
       const n = a.nodes[idx];
       if (!a.paused) a.setPaused(true); // pausing suppresses updateCamera's auto-retarget
@@ -153,15 +153,23 @@ const parkOn = async (page: Page, idx: number, vwFrac: number) =>
       // back as "nothing is drawn here" rather than as the thing it is checking. `_LY` is the
       // renderer's own published lift (one definition, the frame's own); it is the identity on an
       // unpaired node, so the legacy graph is untouched.
-      const cy = a._LY ? a._LY(n) : n.y;
-      a.cam.cx = n.x;
+      let cx = n.x;
+      let cy = a._LY ? a._LY(n) : n.y;
+      // `inView`: in the middle of the map that shows, not of the canvas, where the cards lie over
+      // it (v1.427.0: a move of the hand out of sight is held on the map's edge, with no rings).
+      if (inView) {
+        const R = a._viewRect();
+        cx += (((a.W - R.left - R.right) / 2) * vw) / a.W;
+        cy += (((a.H - R.top - R.bottom) / 2) * vw) / a.W;
+      }
+      a.cam.cx = cx;
       a.cam.cy = cy;
       a.cam.vw = vw;
       a.cam.lvw = Math.log(vw);
-      a.camTarget = { cx: n.x, cy: cy, vw };
+      a.camTarget = { cx, cy, vw };
       a.holdCamera();
     },
-    { idx, vwFrac },
+    { idx, vwFrac, inView },
   );
 
 test("nothing is written inside a node, however far you zoom in", async ({
@@ -337,7 +345,7 @@ test("the hand's rings are a multiple of the orb they ring, not of a stale radiu
     "the hand is dealt and has a card to inspect",
   ).toBeGreaterThanOrEqual(0);
 
-  await parkOn(page, opt, 0.085); // ROLL_ZOOM again — where nodeK is 0.4 and the drift is worst
+  await parkOn(page, opt, 0.085, true); // ROLL_ZOOM again — where nodeK is 0.4 and the drift is worst
   await j.advance(260);
   const withRing = await profile(page, opt, 10, 32);
 
@@ -575,7 +583,7 @@ test("no position label the graph draws carries its role", async ({ page }) => {
   // whichever way the timer fell. The pick (below) still keeps clear of every control. MUTANT (TOCR1-REDS, on the built bundle):
   // the hover label drawn with the raw title (its `main` from `splitName`, " … Top" kept) → red at "nothing is drawn where
   // " Top" would be" ({"name":513,"role":112}), 2 of 2.
-  for (let i = 0; i < 6 && (await page.locator("[data-reward-close]").isVisible()); i++) {
+  for (let i = 0; i < 6 && (await heldReward(page)); i++) {
     await j.clickByMouse("[data-reward-close]", "dismiss the harness visitor's patch")
   }
   expect(await page.evaluate(() => {
@@ -969,6 +977,7 @@ test("a qualified focus keeps a compact subtitle stack when zooming out", async 
     a.activeMove = null
     a._hover = null
     a._arriveLabelT = null
+    a._camOpen = null // the page's opening is over: while it zooms its label keeps one layout, the pair's (v1.422.0)
     a.alpha = 1
     a.now = 10
     a.startTime = 0

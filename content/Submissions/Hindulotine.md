@@ -4,7 +4,7 @@
 
 ---
 title: "Hindulotine | BJJ Submission Family | BJJ Graph"
-description: "The Hindulotine is a leg-in guillotine from Hindu Control, using an arm loop over the raised rubber-guard foot and around the shoulder to close a neck enclosure."
+description: "The Hindulotine is a guillotine with the bottom player's own leg in the loop. An elbow goes over the raised foot and the hand wraps the opponent's shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Hindulotine is a leg-in guillotine from Hindu Control, using a
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Hindulotine",
-  "description": "The Hindulotine is a leg-in guillotine from Hindu Control, using an arm loop over the raised rubber-guard foot and around the shoulder to close a neck enclosure.",
+  "description": "The Hindulotine is a guillotine with the bottom player\u0027s own leg in the loop. An elbow goes over the raised foot and the hand wraps the opponent\u0027s shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "The Hindulotine is a leg-in guillotine from Hindu Control, using a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Hindulotine", "item": "https://bjjgraph.org/Submissions/Hindulotine" }
   ]
 }
@@ -88,7 +88,7 @@ description: "The Hindulotine is a leg-in guillotine from Hindu Control, using a
   "@type": "DefinedTerm",
   "name": "Hindulotine",
   "description": "The Hindulotine is a leg-in guillotine from Hindu Control, using an arm loop over the raised rubber-guard foot and around the shoulder to close a neck enclosure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

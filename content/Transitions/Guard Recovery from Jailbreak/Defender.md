@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Jailbreak Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent guard recovery from Jailbreak as the top player in BJJ. Guide to consolidating position after defending a Jailbreak attempt through pressure application, underhook establishment, and side control advancement."
+description: "When a Jailbreak stalls, Guard Recovery needs a hip escape. Press a crossface in while they are twisted, take the near underhook and pin the near hip."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Prevent guard recovery from Jailbreak as the top player in BJJ. Gu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Jailbreak Defender",
-  "description": "Prevent guard recovery from Jailbreak as the top player in BJJ. Guide to consolidating position after defending a Jailbreak attempt through pressure application, underhook establishment, and side control advancement.",
+  "description": "When a Jailbreak stalls, Guard Recovery needs a hip escape. Press a crossface in while they are twisted, take the near underhook and pin the near hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "Prevent guard recovery from Jailbreak as the top player in BJJ. Gu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

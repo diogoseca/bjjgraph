@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from High Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Execute the Americana shoulder lock from High Mount. Attacking guide covering wrist isolation, figure-four grip establishment, paint stroke finishing, and countering defensive responses."
+description: "High Mount pins their shoulder blade with your weight for the Americana. Pick the arm within reach, lock the figure four and turn it slowly to the hip."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Execute the Americana shoulder lock from High Mount. Attacking gui
     {
       "@type": "HowToStep",
       "name": "Apply Finishing Pressure",
-      "text": "As the wrist reaches the midpoint of the arc (roughly beside their ear), increase downward pressure through your figure-four while continuing the rotational arc toward the hip. The shoulder should now be at its end range of external rotation. Maintain steady pressure and wait for the tap—do not jerk or spike. If the opponent has not tapped, hold position and apply incremental pressure.",
+      "text": "As the wrist reaches the midpoint of the arc (roughly beside their ear), increase downward pressure through your figure-four while continuing the rotational arc toward the hip. Stop where the shoulder first resists: that is its end, wherever the wrist is. Maintain steady pressure and wait for the tap—do not jerk or spike. If the opponent has not tapped, hold and add nothing: ask them, or let go.",
       "position": 6
     },
     {
@@ -77,7 +77,7 @@ description: "Execute the Americana shoulder lock from High Mount. Attacking gui
       "name": "What anatomical structure does the Americana from High Mount primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Americana primarily attacks the glenohumeral (shoulder) joint by forcing external rotation beyond its natural range of motion. The rotational pressure stresses the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the labrum. Secondary stress is placed on the AC joint and biceps tendon. The mechanism is a forced external rotation with the elbow pinned as a fulcrum, creating a lever that amplifies rotational force on the shoulder joint."
+        "text": "The Americana primarily attacks the glenohumeral (shoulder) joint by turning it outward to the end of its range. The rotational pressure stresses the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the labrum. Secondary stress is placed on the AC joint and biceps tendon. The mechanism is a forced external rotation with the elbow pinned as a fulcrum, creating a lever that amplifies rotational force on the shoulder joint."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Execute the Americana shoulder lock from High Mount. Attacking gui
       "name": "From High Mount, they straighten the arm as you set the Americana figure-four—what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A straightened arm is actually an invitation to armbar rather than a failed Americana attempt. Immediately transition by stepping your leg over their head, controlling the straightened arm at the wrist with both hands, and falling back for the armbar finish. The key is recognizing that the opponent's defensive reaction to the Americana creates the exact arm position needed for the armbar. This is why the Americana-to-armbar chain is one of the highest-percentage sequences from high mount."
+        "text": "A straightened arm is actually an invitation to armbar rather than a failed Americana attempt. Immediately transition by stepping your leg over their head, controlling the straightened arm at the wrist with both hands, and sitting back slowly, without lifting: the arm is straight already. The key is recognizing that the opponent's defensive reaction to the Americana creates the exact arm position needed for the armbar. This is why the Americana-to-armbar chain is one of the highest-percentage sequences from high mount."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Execute the Americana shoulder lock from High Mount. Attacking gui
       "name": "Your opponent begins bridging as you have the figure-four locked - how do you maintain the attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drive your hips down into their chest and widen your base slightly by spreading your knees. If they bridge toward the attacked arm side, use the bridge momentum to transition to technical mount while maintaining the figure-four grip if possible—the Americana can often be finished from technical mount with a modified angle. If they bridge away from the attacked arm, their bridge actually increases rotational pressure on the shoulder, potentially accelerating the tap. The key is staying heavy and using their movement rather than fighting it."
+        "text": "Drive your hips down into their chest and widen your base slightly by spreading your knees. If they bridge toward the attacked arm side, use the bridge momentum to transition to technical mount while maintaining the figure-four grip if possible—the Americana can often be finished from technical mount with a modified angle. If they bridge away from the attacked arm, their bridge turns the shoulder by itself: turn it no further until they lie flat again. The key is staying heavy and using their movement rather than fighting it."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Execute the Americana shoulder lock from High Mount. Attacking gui
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from High Mount Attacker",
-  "description": "Execute the Americana shoulder lock from High Mount. Attacking guide covering wrist isolation, figure-four grip establishment, paint stroke finishing, and countering defensive responses.",
+  "description": "High Mount pins their shoulder blade with your weight for the Americana. Pick the arm within reach, lock the figure four and turn it slowly to the hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Execute the Americana shoulder lock from High Mount. Attacking gui
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-High-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-High-Mount/Attacker"
     }
   ]
 }
@@ -296,7 +296,7 @@ Attacking the Americana from high mount gives you a structural advantage unmatch
 3. **Establish the Figure-Four Grip**: With the wrist pinned securely, slide your free hand under the opponent's tricep from the outside, threading between their elbow and their body. Grab your own wrist to complete the figure-four configuration. Your grip hand should be palm-down on their wrist while your threading hand grabs your wrist from below with palm facing up. (Timing: 2-4 seconds to thread and lock the grip cleanly)
 4. **Set the Elbow Fulcrum**: Squeeze your elbows together to clamp the opponent's upper arm between your forearms. Their elbow must remain pinned to the mat—this is the fixed point around which the shoulder rotation occurs. If their elbow lifts off the mat, the rotational pressure dissipates and they can resist. Use your chest weight to help pin the elbow down. (Timing: 1-2 seconds to verify the fulcrum is locked)
 5. **Execute the Paint Stroke**: Begin dragging the opponent's wrist in a slow arc away from their head and toward their hip, keeping the elbow pinned to the mat as the pivot point. The motion resembles painting a wall—smooth, continuous, and controlled. Your hands move as a unit along the mat surface. The rotation should create external rotation pressure on the glenohumeral joint. (Timing: 3-5 seconds of slow progressive pressure)
-6. **Apply Finishing Pressure**: As the wrist reaches the midpoint of the arc (roughly beside their ear), increase downward pressure through your figure-four while continuing the rotational arc toward the hip. The shoulder should now be at its end range of external rotation. Maintain steady pressure and wait for the tap—do not jerk or spike. If the opponent has not tapped, hold position and apply incremental pressure. (Timing: 2-3 seconds of sustained finishing pressure before tap)
+6. **Apply Finishing Pressure**: As the wrist reaches the midpoint of the arc (roughly beside their ear), increase downward pressure through your figure-four while continuing the rotational arc toward the hip. Stop where the shoulder first resists: that is its end, wherever the wrist is. Maintain steady pressure and wait for the tap—do not jerk or spike. If the opponent has not tapped, hold and add nothing: ask them, or let go. (Timing: 3-5 seconds, slowly, then hold)
 7. **Secure the Tap and Release Safely**: The moment you feel or hear a tap signal, immediately stop all rotational pressure. Release the figure-four grip and carefully lower the arm back to a neutral position beside their body. Do not drop the arm or release suddenly. Maintain mount position while checking verbally that your partner is okay. Release mount control only after confirming they are uninjured. (Timing: Immediate release upon tap recognition)
 
 
@@ -321,7 +321,7 @@ Attacking the Americana from high mount gives you a structural advantage unmatch
 
 <p class="section-subtitle">How might your opponent defend against Americana from High Mount?</p>
 
-- **Straightening the arm to prevent figure-four grip establishment** (Effectiveness: High) - Your Response: Immediately transition to armbar—the straightened arm is the exact position you need for the armbar finish. Step over the head and fall back for the armbar, using their defensive reaction as your setup. → Leads to [[Positions/Mount/High Mount]]
+- **Straightening the arm to prevent figure-four grip establishment** (Effectiveness: High) - Your Response: Immediately transition to armbar—the straightened arm is the exact position you need for the armbar finish. Step over the head and sit back slowly for the armbar, without lifting, using their defensive reaction as your setup. → Leads to [[Positions/Mount/High Mount]]
 - **Bridging and turning toward the attacked arm to relieve rotational pressure** (Effectiveness: Medium) - Your Response: Use the turn to transition to technical mount on the side they are turning toward. Maintain the grip if possible and finish from technical mount, or release and establish back control as they expose their back. → Leads to [[Positions/Closed Guard]]
 - **Grabbing own lapel, belt, or pants to anchor the arm and resist rotation** (Effectiveness: Low) - Your Response: Peel the grip by inserting your fingers under their grip hand and stripping it away. Alternatively, switch to attacking the other arm while they commit both hands to defense on one side, or transition to a cross collar choke while their hands are occupied below. → Leads to [[Positions/Mount/High Mount]]
 - **Clasping hands together to create a two-arm defense against wrist isolation** (Effectiveness: Medium) - Your Response: Use both hands to isolate one wrist, applying two-on-one grip strength. Drive their clasped hands to the mat and work to separate them by attacking the weaker grip. Alternatively, use the clasped hands as leverage to set up a mounted triangle by swimming one leg over the defending arm. → Leads to [[Positions/Mount/High Mount]]

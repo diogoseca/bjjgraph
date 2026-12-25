@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Inside Ashi-Garami Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent guard recovery from Inside Ashi-Garami as the top player in BJJ. Guide to capitalizing on leg disengagement by advancing position through counter-entanglement, standing, or pressure passing."
+description: "Guard Recovery from Inside Ashi-Garami releases your leg, so act at once. Stand up, press in as their hips turn, or step over a leg and entangle them."
 ---
 
 
@@ -88,7 +88,7 @@ description: "Prevent guard recovery from Inside Ashi-Garami as the top player i
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Inside Ashi-Garami Defender",
-  "description": "Prevent guard recovery from Inside Ashi-Garami as the top player in BJJ. Guide to capitalizing on leg disengagement by advancing position through counter-entanglement, standing, or pressure passing.",
+  "description": "Guard Recovery from Inside Ashi-Garami releases your leg, so act at once. Stand up, press in as their hips turn, or step over a leg and entangle them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -113,7 +113,7 @@ description: "Prevent guard recovery from Inside Ashi-Garami as the top player i
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

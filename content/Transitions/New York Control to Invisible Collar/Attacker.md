@@ -4,7 +4,7 @@
 
 ---
 title: "New York Control to Invisible Collar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "New York Control to Invisible Collar (attacker): Keep the elbow separated from an inside frame before closing the second leg. Maintain the cleared hand position and knee hug as the free leg comes higher."
+description: "New York Control to Invisible Collar adds your free leg to the high clinch. Hold the knee hug, close by moving your hips and do not twist the knee."
 ---
 
 
@@ -124,7 +124,7 @@ description: "New York Control to Invisible Collar (attacker): Keep the elbow se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Control to Invisible Collar Attacker",
-  "description": "New York Control to Invisible Collar (attacker): Keep the elbow separated from an inside frame before closing the second leg. Maintain the cleared hand position and knee hug as the free leg comes higher.",
+  "description": "New York Control to Invisible Collar adds your free leg to the high clinch. Hold the knee hug, close by moving your hips and do not twist the knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "New York Control to Invisible Collar (attacker): Keep the elbow se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

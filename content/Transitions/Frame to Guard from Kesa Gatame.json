@@ -1,6 +1,6 @@
 {
   "name": "Frame to Guard from Kesa Gatame",
-  "description": "Master the frame to guard escape from Kesa Gatame in BJJ. Complete guide covering frame placement, hip escape mechanics, and guard recovery techniques.",
+  "description": "Frame to Guard from Kesa Gatame lays your far forearm across their jaw, frees the near arm and pushes out space to thread a knee shield inside.",
   "tags": [
     "escape",
     "kesa-gatame",
@@ -119,7 +119,7 @@
   ],
   "attacker": {
     "name": "Frame to Guard from Kesa Gatame Attacker",
-    "description": "Master the frame to guard escape from Kesa Gatame bottom. Step-by-step guide covering frame placement, hip escape timing, and guard recovery for BJJ practitioners.",
+    "description": "Frame to Guard from Kesa Gatame begins with your far forearm on their jaw and neck. Free your near arm, shrimp, thread a knee shield and set your grips.",
     "overview": "As the bottom player in Kesa Gatame, your primary objective with the frame to guard escape is to create structural barriers using your forearms against the opponent's neck and shoulder, generate enough space through hip escape mechanics, and insert your knee shield to recover a guard position. This escape prioritizes methodical space creation over explosive movement, making it sustainable even against larger opponents who apply heavy chest pressure. The technique requires understanding skeletal frame alignment where bone structure resists force rather than muscles, timing your hip escape with the opponent's weight shifts or submission attempts, and committing decisively to the guard recovery once space exists rather than retreating to a flat defensive position.",
     "key_principles": [
       "Establish bone-on-bone frames using forearm against opponent's jawline and shoulder before attempting any hip movement",
@@ -381,7 +381,7 @@
   },
   "defender": {
     "name": "Frame to Guard from Kesa Gatame Defender",
-    "description": "Counter the frame to guard escape from Kesa Gatame top. Guide covering frame neutralization, pressure maintenance, and positional advancement against escape attempts.",
+    "description": "Against Frame to Guard from Kesa Gatame, pin their far arm to the body, as it is their main frame. Keep your chest heavy, and step over to mount if they shrimp.",
     "overview": "As the top player maintaining Kesa Gatame when your opponent attempts the frame to guard escape, your objective is to neutralize their frames before they create sufficient space for hip escape and knee insertion. This defensive scenario requires understanding the mechanics of frame creation, recognizing early escape attempts through specific physical cues, and applying appropriate counter-pressure to maintain your dominant position or transition to an even better one. The critical principle is that frames must be defeated before they achieve skeletal alignment. Once the bottom player establishes bone-on-bone structural alignment, their frames become exponentially harder to collapse regardless of your weight advantage. Early recognition and immediate response to framing attempts is the primary factor determining whether you maintain position or face guard recovery.",
     "key_principles": [
       "Recognize frame attempts early and neutralize them before skeletal alignment is established",

@@ -4,7 +4,7 @@
 
 ---
 title: "Mount Escape to Half Guard Back Take | BJJ Technique | BJJ Graph"
-description: "Master Mount Escape to Half Guard Back Take in BJJ. Multi-step escape combining bridge, half guard recovery, and back take during opponent's leg extraction."
+description: "Mount Escape to Half Guard Back Take recovers Half Guard with an underhook from under Mount. As they pull their leg out, you come up and take the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Mount Escape to Half Guard Back Take in BJJ. Multi-step esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mount Escape to Half Guard Back Take",
-  "description": "Master Mount Escape to Half Guard Back Take in BJJ. Multi-step escape combining bridge, half guard recovery, and back take during opponent\u0027s leg extraction.",
+  "description": "Mount Escape to Half Guard Back Take recovers Half Guard with an underhook from under Mount. As they pull their leg out, you come up and take the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Mount Escape to Half Guard Back Take in BJJ. Multi-step esc
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Mount Escape to Half Guard Back Take", "item": "https://bjjgraph.org/Transitions/Mount-Escape-to-Half-Guard-Back-Take" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master Mount Escape to Half Guard Back Take in BJJ. Multi-step esc
   "@type": "DefinedTerm",
   "name": "Mount Escape to Half Guard Back Take",
   "description": "Mount Escape to Half Guard Back Take is a chained counter from mount bottom where you recover half guard with an underhook, then exploit the opponent's leg-extraction attempt to climb onto their back and lock in seat-belt control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

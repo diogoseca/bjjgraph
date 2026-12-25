@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Leg Drag to Mount in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Stopping Leg Drag to Mount happens during the step over. Put your near knee in as a shield, frame and hip away, or turn in and fight for the underhook."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Leg Drag to Mount in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to Mount Defender",
-  "description": "How to defend against Leg Drag to Mount in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Stopping Leg Drag to Mount happens during the step over. Put your near knee in as a shield, frame and hip away, or turn in and fight for the underhook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Leg Drag to Mount in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -211,7 +211,7 @@ From a strategic perspective, your best defense against the leg drag to mount ac
 - **When to use**: The moment you feel the opponent release leg control or begin lifting their far leg to step over—timing is critical, act on the first cue
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: You recover half guard with knee shield established, completely nullifying the mount attempt and returning to a playable guard position
-- **Risk**: If timed too late, the passer's near knee is already across your belly and your knee shield gets trapped underneath, worsening your position
+- **Risk**: If timed too late, the passer's far leg is already across your belly and your knee shield gets trapped underneath, worsening your position
 
 ### 2. Frame on the passer's shoulder and hip with both arms while hip escaping away to create distance and prevent them from completing the step-over
 

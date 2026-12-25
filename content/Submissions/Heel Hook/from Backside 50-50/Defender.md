@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Backside 50-50 Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the heel hook from Backside 50-50 bottom. Learn recognition cues, heel defense mechanics, grip stripping, and how to capitalize on opponent's commitment to advance your position."
+description: "On top in Backside 50-50, you stop the Heel Hook by hiding your heel and breaking their grip early. You can also leave the tangle and take the back."
 ---
 
 
@@ -32,14 +32,14 @@ description: "Complete defensive guide against the heel hook from Backside 50-50
     },
     {
       "@type": "HowToStep",
-      "name": "Abandon leg entanglement and advance to back control while opponent has both hands committed to heel grip instead of framing",
-      "text": "When opponent has committed both hands to the heel hook leaving no defensive frames available against back control advancement If successful: You escape the leg entanglement entirely and secure back control with seat belt grip, gaining four points and dominant submission position",
+      "name": "Abandon leg entanglement and advance to back control as opponent's hands leave your hips to reach for the heel",
+      "text": "When opponent's hands leave your hips to reach for the heel, before they hold it. Once the heel is held, free it first; once it turns, tap at once If successful: You escape the leg entanglement entirely and secure back control with seat belt grip, gaining four points and dominant submission position",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Counter-rotate your entire body in the direction of the heel hook to neutralize rotational force on the knee while working to free the heel",
-      "text": "When opponent has established a locked figure-four grip and is beginning to apply finishing force with no time for grip stripping or positional advancement If successful: Rotational pressure on the knee is relieved and you buy time to strip grips or reposition while the breaking mechanism is neutralized",
+      "text": "As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once If successful: Rotational pressure on the knee is relieved and you buy time to strip grips or reposition while the breaking mechanism is neutralized",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Complete defensive guide against the heel hook from Backside 50-50
       "name": "They have a figure-four locked on your heel and start rotating—what is your response sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First, counter-rotate your entire body in the direction of the heel hook rotation to relieve pressure on the knee joint immediately. Second, while rotating, use your free hand to attack their grip by peeling at the wrist-to-wrist connection. Third, if grip stripping fails, continue the rotation and work to extract your heel from the elbow crook by pulling your toes toward your shin. Fourth, if extraction fails, tap rather than risk catastrophic knee injury. The tap threshold should be lower in training than in competition. Never try to tough out a locked heel hook with finishing mechanics applied."
+        "text": "Tap at once: the figure-four is locked, the heel already turns, and the knee gives before it hurts. The defenses belong before that. As the grip closes, turn your whole body in the direction they will turn the heel, never against it, peel at the wrist-to-wrist connection with your free hand, and pull your heel out of the elbow crook. Once the heel turns, none of them is worth your knee, in competition either."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Complete defensive guide against the heel hook from Backside 50-50
       "name": "When is it appropriate to tap to a heel hook from Backside 50-50 rather than continue defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately if you feel the rotational mechanism lock in with proper body angle and grip configuration. Heel hooks provide minimal warning pain before causing structural knee damage to the MCL, LCL, and meniscus. In training, tap when the grip is locked and body angle is configured for finishing even before full force is applied. In competition, tap when you feel the breaking pressure engage and your counter-rotation is insufficient to relieve it. There is no benefit to defending a fully locked heel hook past the point where the mechanism has engaged. Protecting your knee for long-term training is more valuable than any single round or match outcome."
+        "text": "Tap immediately if you feel the rotational mechanism lock in with proper body angle and grip configuration. Heel hooks provide minimal warning pain before causing structural knee damage to the MCL, LCL, and meniscus. Tap when the grip is locked and body angle is configured for finishing even before full force is applied. In competition too: once the heel turns, tap at once. There is no benefit to defending a fully locked heel hook past the point where the mechanism has engaged. Protecting your knee for long-term training is more valuable than any single round or match outcome."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Complete defensive guide against the heel hook from Backside 50-50
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Backside 50-50 Defender",
-  "description": "Complete defensive guide against the heel hook from Backside 50-50 bottom. Learn recognition cues, heel defense mechanics, grip stripping, and how to capitalize on opponent's commitment to advance your position.",
+  "description": "On top in Backside 50-50, you stop the Heel Hook by hiding your heel and breaking their grip early. You can also leave the tangle and take the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Complete defensive guide against the heel hook from Backside 50-50
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Backside-50-50/Defender"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Backside-50-50/Defender"
     }
   ]
 }
@@ -191,8 +191,8 @@ Defending the heel hook from Backside 50-50 top requires recognizing the attack 
 - Heel awareness maintenance - always know where your heel is relative to opponent's hands even while executing your own offensive actions
 - Proactive heel hiding - keep ankle dorsiflexed and toes pointed toward shin as default positioning to deny easy grip access
 - Grip fighting priority - break their initial heel contact before they establish the figure-four because the window for effective grip stripping closes rapidly
-- Capitalize on commitment - when opponent commits both hands to heel hook their frames disappear creating ideal conditions to advance to back control
-- Rotational defense - if caught in finishing position rotate in the direction of the heel hook to relieve pressure on knee ligaments while working to free the heel
+- Use the moment of the grip change - when their hands leave your hips to reach for the heel, their frames disappear and you can advance to back control; once a hand holds your heel, free it first
+- Rotational defense - as the grip closes, before the heel turns, rotate in the direction of the heel hook while working to free the heel; once the heel turns, tap
 - Frame disruption - prevent opponent from establishing the perpendicular body angle needed for effective finishing mechanics by driving pressure and collapsing their structure
 
 
@@ -220,16 +220,16 @@ Defending the heel hook from Backside 50-50 top requires recognizing the attack 
 - **If successful**: Heel hook attempt is neutralized at the grip stage and you maintain top position with opponent forced to return to defensive frames
 - **Risk**: Committing both hands to grip stripping temporarily reduces your own offensive pressure and may open alternative attacks if opponent adjusts
 
-### 3. Abandon leg entanglement and advance to back control while opponent has both hands committed to heel grip instead of framing
+### 3. Abandon leg entanglement and advance to back control as opponent's hands leave your hips to reach for the heel
 
-- **When to use**: When opponent has committed both hands to the heel hook leaving no defensive frames available against back control advancement
+- **When to use**: When opponent's hands leave your hips to reach for the heel, before they hold it. Once the heel is held, free it first; once it turns, tap at once
 - **Targets**: [[Positions/Back Control]]
 - **If successful**: You escape the leg entanglement entirely and secure back control with seat belt grip, gaining four points and dominant submission position
 - **Risk**: If you fail to fully clear the leg entanglement during the transition, opponent may retain the heel grip while you are in a compromised transitional position
 
 ### 4. Counter-rotate your entire body in the direction of the heel hook to neutralize rotational force on the knee while working to free the heel
 
-- **When to use**: When opponent has established a locked figure-four grip and is beginning to apply finishing force with no time for grip stripping or positional advancement
+- **When to use**: As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once
 - **Targets**: [[Positions/Ashi Garami/Backside 50-50]]
 - **If successful**: Rotational pressure on the knee is relieved and you buy time to strip grips or reposition while the breaking mechanism is neutralized
 - **Risk**: Rotation may improve opponent's body angle or create new entanglement configurations that offer different submission opportunities
@@ -246,7 +246,7 @@ Defending the heel hook from Backside 50-50 top requires recognizing the attack 
 
 - Boot the heel proactively and strip any initial grip contact before figure-four is established, then re-establish dominant knee-line and hip control to maintain top control in Backside 50-50
 - Abandon the leg entanglement entirely by walking hips up the opponent's body and transitioning to back control while their hands are committed to the heel hook instead of framing
-- Counter-rotate in the direction of the heel hook to neutralize breaking force, strip the figure-four grip during the rotation, then re-engage with dominant top pressure
+- Before the heel turns, rotate in the direction of the heel hook, strip the figure-four grip during the rotation, then re-engage with dominant top pressure
 
 
 </section>
@@ -283,7 +283,7 @@ Defend the heel hook through early recognition, proactive heel booting, and aggr
 ### 2. Panicking and pulling the caught leg straight backward when a heel hook grip is established
 
 - **Consequence**: Pulling straight back actually increases the rotational force on the knee by straightening the leg and removing slack. This is the worst possible defensive instinct because it accelerates the very mechanism you need to neutralize and can cause immediate injury.
-- **Correction**: Counter-rotate your body in the direction of the heel hook rotation. This relieves pressure on the knee by turning with the force rather than against it. Simultaneously work to strip grips or extract your heel. Never straighten or pull the leg when caught in a heel hook. The correct movement is rotational, not linear.
+- **Correction**: As the grip closes, before the heel turns, rotate your body in the direction of the heel hook, with the force rather than against it. Once the heel turns, tap. Simultaneously work to strip grips or extract your heel. Never straighten or pull the leg when caught in a heel hook. The correct movement is rotational, not linear.
 
 ### 3. Failing to capitalize on opponent's frame abandonment when they commit to the heel hook
 

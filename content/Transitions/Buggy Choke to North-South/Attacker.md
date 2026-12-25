@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke to North-South Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Buggy Choke to North-South (attacker): Watch for an arm reaching past your head and connecting to the same-side leg. Avoid lifting, dropping, or twisting the partner's trapped leg to force an escape."
+description: "Buggy Choke to North-South is no escape by itself. Keep a stable base without lifting them, open the loop of arm and leg, and move on once your head is free."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Buggy Choke to North-South (attacker): Watch for an arm reaching p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke to North-South Attacker",
-  "description": "Buggy Choke to North-South (attacker): Watch for an arm reaching past your head and connecting to the same-side leg. Avoid lifting, dropping, or twisting the partner's trapped leg to force an escape.",
+  "description": "Buggy Choke to North-South is no escape by itself. Keep a stable base without lifting them, open the loop of arm and leg, and move on once your head is free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Buggy Choke to North-South (attacker): Watch for an arm reaching p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

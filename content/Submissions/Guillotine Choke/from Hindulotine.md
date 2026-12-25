@@ -27,8 +27,8 @@ description: "Guillotine Choke from Hindulotine changes the neck enclosure. Clea
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Hindulotine", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Hindulotine" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Guillotine Choke from Hindulotine", "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Hindulotine" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Guillotine Choke from Hindulotine changes the neck enclosure. Clea
   "@type": "DefinedTerm",
   "name": "Guillotine Choke from Hindulotine",
   "description": "The Guillotine Choke encloses the neck from the front with a choking arm and supporting hand, using head control and body position to remove space before pressure is applied.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -222,9 +222,9 @@ Instructional sources: [Rob Biernacki and Stephan Kesting — guillotine control
 
 - **Control the body relationship**: Use a stable base or guard connection so the opponent cannot freely circle around the choke....
 
-- **Close space gradually**: Use the torso and elbows to remove slack; reset if the pressure becomes a neck crank....
+- **Close space gradually**: Use the torso and elbows to remove slack; reset if the pressure becomes a neck crank. When the space...
 
-- **Release the neck**: Open both hands and remove body pressure immediately on a tap....
+- **Release the neck**: Open both hands and remove body pressure immediately at a tap, or if they go limp or quiet....
 
 
 ### Common Mistakes

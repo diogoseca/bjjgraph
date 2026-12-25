@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Truck Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the hip escape from truck position to recover half guard. Systematic guide covering boot clearing, framing sequences, and leg extraction mechanics for escaping the truck."
+description: "The Hip Escape from Truck works under threat of the twister and calf slicer. Tuck your chin, push off the free foot and circle the leg out into Half Guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the hip escape from truck position to recover half guard. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Truck Attacker",
-  "description": "Execute the hip escape from truck position to recover half guard. Systematic guide covering boot clearing, framing sequences, and leg extraction mechanics for escaping the truck.",
+  "description": "The Hip Escape from Truck works under threat of the twister and calf slicer. Tuck your chin, push off the free foot and circle the leg out into Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the hip escape from truck position to recover half guard. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -268,7 +268,7 @@ As the person executing the hip escape from truck, your objective is to systemat
 
 - **Opponent increases boot pressure and leg entanglement tightness during escape attempt** (Effectiveness: High) - Your Response: Switch to incremental micro-shrimps rather than large movements. Address boot pressure more aggressively with hand fighting before attempting subsequent hip escapes. Consider transitioning to granby roll if boot pressure makes shrimping ineffective. → Leads to [[Positions/Twister Control/Truck]]
 - **Opponent transitions to back control by inserting hooks during hip escape movement** (Effectiveness: High) - Your Response: If you feel hooks being inserted, immediately address the hooks using standard back control escape mechanics. The hip escape has partially weakened their truck control, so even if they achieve back control, the transition may leave their hooks shallow and escapable. → Leads to [[Positions/Back Control]]
-- **Opponent attacks calf slicer on trapped leg during extraction attempt** (Effectiveness: Medium) - Your Response: Bend the trapped knee sharply to reduce calf slicer pressure while continuing the circular extraction motion. The extraction movement itself can relieve calf slicer pressure by changing the angle of compression. If slicer is locked, tap immediately to prevent knee injury. → Leads to [[Positions/Twister Control/Truck]]
+- **Opponent attacks calf slicer on trapped leg during extraction attempt** (Effectiveness: Medium) - Your Response: Straighten the trapped leg at once, chin tucked and far arm tight, then continue the circular extraction motion. If the slicer is locked and you cannot straighten the leg, tap immediately to prevent knee injury. → Leads to [[Positions/Twister Control/Truck]]
 - **Opponent follows hip escape movement with matching pressure to close distance** (Effectiveness: Medium) - Your Response: Maintain frames actively and immediately execute second hip escape before opponent can settle their weight. Chain hip escapes rapidly when opponent is in motion rather than allowing them to re-establish static pressure. Use their forward movement momentum against them. → Leads to [[Positions/Twister Control/Truck]]
 
 

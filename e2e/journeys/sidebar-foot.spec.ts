@@ -1,7 +1,7 @@
 import { test, expect, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { handTakes, journey } from "../dsl"
 import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk"
 
 /**
@@ -9,11 +9,11 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  * the terms, privacy, stars, and feedback should be a final line under the user card in side bar or something". The badge's menu
  * (v1.94.0 to v1.408.x; this file was account-menu.spec.ts and pinned it) is GONE. The cog opens Settings on General, the badge
  * opens Settings on Account (a new group, second), the card under the name says what you know, and the last line under it holds
- * Feedback, Terms, Privacy and GitHub ★ N.
+ * Feedback, Terms, Privacy, Contact and GitHub's ★ N.
  *
  * THE CAPABILITY CHECKLIST IS THIS SPEC (the design report's §1): every row the menu held has a home, one claim a row, for a guest
  * and for an account, at 1440x900 by mouse and 390x631 by a real touch (claim 1; each row is a `test.step` named for it):
- *   Settings · Feedback · Terms · Privacy · GitHub ★ N · Mastered N (the card) · Mastered's share X% (Account) · Mastered's list
+ *   Settings · Feedback · Terms · Privacy · Contact · GitHub's ★ N · Mastered N (the card) · Mastered's share X% (Account) · Mastered's list
  *   (Account's Show them) · Moves known N (the card) · Moves known "of M" (Account) · Create account and Log in (a guest: Account,
  *   and the card's own link, "Log in" before progress, "Save" after) · the address (an account: Account, inside the no-capture mark)
  *   · Sign out (an account: Account's own button; the real path is claim 5) · the storage error (the card's "Not saving on this
@@ -22,6 +22,11 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  * wrapped (claim 13), and an account with no address its name. A guest with nothing yet sees no "Mastered 0" or "Moves known 0"
  * unless they open Account (the card stays empty until a number is above 0), and the event `neural_account_menu_opened` ended;
  * `neural_settings_opened` carries the group (`tab`: "account" from the badge, "app" from the cog) and where (`from`, claim 12).
+ *
+ * v1.418.0: A GUEST'S FOOT IS ITS OWN (guest-foot.spec.ts): the button "Create account" with "Log in" beside it and the goal in the
+ * place of the name. What a guest had on the card is said elsewhere, each still a claim here: Mastered N and Moves known N in
+ * Settings, Account; the storage error under the goal; Save is the button. The claims about the card's own words (3, 4, 6, 11), and
+ * the last line under the name (7) and the rest boxes under the practice card (8), are the signed-in foot's: they run signed in.
  *
  * WHAT THE PROTOTYPE DID NOT COVER (the orchestrator's ruling 5), each a claim here:
  *   2. OFFLINE (the account's session check fails on a reload, so this device's copy plays unverified): the card says Offline, and
@@ -153,7 +158,7 @@ for (const who of ["guest", "signed in"] as const) {
             expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "...and leaves the drawer").toBe(true)
           } else await shut(page)
         })
-        for (const [item, what, opened] of [["feedback", "Feedback", "[data-feedback-title]"], ["terms", "Terms", '.ng-legal[data-legal="terms"] [data-legal-short]'], ["privacy", "Privacy", '.ng-legal[data-legal="privacy"] [data-legal-short]']] as const) {
+        for (const [item, what, opened] of [["feedback", "Feedback", "[data-feedback-title]"], ["terms", "Terms", '.ng-legal[data-legal="terms"] [data-legal-short]'], ["privacy", "Privacy", '.ng-legal[data-legal="privacy"] [data-legal-short]'], ["contact", "Contact", '.ng-legal[data-legal="contact"] [data-legal-short]']] as const) {
           await test.step(`${what}: the last line's ${what} opens it, one press`, async () => {
             await expect(page.locator(`.ng-last [data-last="${item}"]`)).toHaveText(what)
             await press(page, `[data-last="${item}"]`, what, touch)
@@ -162,19 +167,21 @@ for (const who of ["guest", "signed in"] as const) {
             await shut(page)
           })
         }
-        await test.step("GitHub ★ N: the last line's link to the repository, in a new tab; 'GitHub ★' while no count has landed", async () => {
+        await test.step("★ N: the last line's link to the repository, in a new tab; '★' while no count has landed, GitHub its tooltip", async () => {
           const gh = page.locator(".ng-last [data-gh-chip]")
           await expect(gh).toHaveAttribute("href", "https://github.com/diogoseca/bjjgraph")
           await expect(gh).toHaveAttribute("target", "_blank")
-          await expect(gh, "the harness answers no request: the word and the star, no count").toHaveText("GitHub ★")
+          await expect(gh, "the harness answers no request: the star, no count").toHaveText("★")
+          await expect(gh, "where it goes, for a pointer").toHaveAttribute("title", "GitHub")
         })
         expect(await seedKnown(page), "premise: one deck mastered and one move known").toEqual({ mastered: 1, known: 1 })
-        await test.step("Mastered N and Moves known N: on the card, each once above 0", async () => {
+        if (who === "signed in") await test.step("Mastered N and Moves known N: on the card, each once above 0", async () => {
           expect(await card(page)).toMatchObject({ text: "1 mastered · 1 move", shown: true, err: false })
         })
-        if (who === "guest") await test.step("Create account: the card's link says Save once there is progress, and opens the form", async () => {
-          await expect(page.locator(".ngSignupCta")).toHaveAttribute("data-cta", "save")
-          await press(page, ".ngSignupCta", "Save on the card", touch)
+        else await test.step("Create account: the foot's button, with where the progress is kept once there is some; it opens the form", async () => {
+          await expect(page.locator("[data-goal-kept]"), "a guest's foot says where it is kept, in the place of the card's figures (Account has those, below)").toHaveText("Kept in this browser only")
+          expect(await page.locator(".ng-badge-who").evaluate((e) => Math.round(e.getBoundingClientRect().width)), "the card's words are not drawn for a guest").toBe(0)
+          await press(page, ".ng-join", "Create account on the foot", touch)
           await expect(page.locator("body")).toContainText("Create your account")
           await shut(page)
         })
@@ -220,7 +227,11 @@ for (const who of ["guest", "signed in"] as const) {
         })
         await test.step("the storage error: the card says Not saving on this device, in amber; Account says why", async () => {
           await page.evaluate(() => { const a = (window as W).__neural; a._progressStorageError = "storage-unwritable"; a._paintBadge() })
-          expect(await card(page)).toMatchObject({ text: "Not saving on this device", shown: true, err: true, color: "rgb(233, 189, 112)" })
+          if (who === "signed in") expect(await card(page)).toMatchObject({ text: "Not saving on this device", shown: true, err: true, color: "rgb(233, 189, 112)" })
+          else {
+            await expect(page.locator("[data-goal-kept]"), "a guest's, under the goal").toHaveText("Not saving on this device")
+            await expect(page.locator("[data-goal-kept]")).toHaveCSS("color", "rgb(233, 189, 112)")
+          }
           await account(page, touch)
           await expect(page.locator(`${ACCT} p[role="status"]`)).toHaveText("Progress could not be saved on this device. Keep this page open and free some browser storage.")
           await shut(page)
@@ -263,7 +274,7 @@ for (const [label, viewport, touch] of SIZES) {
 test.describe("a hand that cannot be dealt, 1440x900", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
   test("a known seat whose hand fails to deal: the card leaves the moves out and Account prints no moves row, never a false 0", async ({ page }) => {
-    await guest(page)
+    await signedIn(page)
     await openDrawer(page, false)
     expect(await seedKnown(page), "premise").toEqual({ mastered: 1, known: 1 })
     expect((await card(page)).text, "premise: the card counts the move").toBe("1 mastered · 1 move")
@@ -285,7 +296,7 @@ test.describe("a hand that cannot be dealt, 1440x900", () => {
 test.describe("a gi / no-gi flip with the sidebar open, 1440x900", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
   test("the flip, made in Settings over the open drawer, repaints the card and Account for the new ruleset at once", async ({ page }) => {
-    await guest(page)
+    await signedIn(page)
     await openDrawer(page, false)
     // a move known in gi that no no-gi hand deals: a seat dealt in gi, and a technique of its hand that no-gi does not have
     const seeded = await page.evaluate((day) => {
@@ -366,8 +377,10 @@ test.describe("the card's count, 1440x900", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
   test("the card counts what you know without the corpus total: M is counted only when Account asks for it", async ({ page }) => {
     await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
-    await journey(page).boot("/", { initialState: { v: 2, rec: { "Mount|Top": 3 }, moves: { [SEAT]: { [MOVE]: [DAY - 1, 3, DAY - 4, 1] } } } })
-    await page.waitForFunction(() => !!(window as W).__neural?._progressLoaded && !!(window as W).__neural?.nodes?.length)
+    // the record is the guest's, and the account receives it at the sign-in (v1.418.0: the card's words are the signed-in foot's)
+    await journey(page).boot("/", { beforeNavigate: beforeNeuralAuthNavigate, initialState: { v: 2, rec: { "Mount|Top": 3 }, moves: { [SEAT]: { [MOVE]: [DAY - 1, 3, DAY - 4, 1] } } } })
+    await waitNeuralAuthOwner(page, null)
+    await signInNeuralAuthSDK(page, PLAYER.id, { email: PLAYER.email, name: PLAYER.name })
     await openDrawer(page, false)
     await expect.poll(async () => (await card(page)).text, { message: "the card says what the record holds" }).toBe("1 mastered · 1 move")
     // shut and opened again: the card repaints on every open, and still never asks for M
@@ -383,26 +396,30 @@ test.describe("the card's count, 1440x900", () => {
 for (const [label, viewport] of [["1440x900", { width: 1440, height: 900 }], ["390x631", { width: 390, height: 631 }], ["360x640", { width: 360, height: 640 }]] as const) {
   test.describe(`the last line's targets, ${label}`, () => {
     test.use({ viewport })
-    test(`every word of the last line is its own target at nine points, under the name's column, inside the drawer (${label})`, async ({ page }) => {
-      await guest(page)
+    for (const who of ["guest", "signed in"] as const) test(`every word of the last line is its own target at nine points, ${who === "guest" ? "under the goal's column" : "under the name's column"}, inside the drawer (${who}, ${label})`, async ({ page }) => {
+      if (who === "guest") await guest(page); else await signedIn(page)
       await openDrawer(page, false)
       // BOTH TARGETS AT THEIR EDGES, ON THE REAL FOOT (the orchestrator's ruling, SIDE2): the line's words, and over them the guest's
       // link (`[data-badge-save]`), a whole 44 px target that ends before the line's begins (the 12 px of air above the line; until
-      // the ruling the line stood flush and took the link's bottom 7.5 px, and save-lines.spec.ts went red). Read as "Log in" (nothing
-      // kept) and again as "Save" (something kept: the card's figures beside it).
+      // the ruling the line stood flush and took the link's bottom 7.5 px, and save-lines.spec.ts went red). Read with nothing kept and
+      // again with something kept (signed in: the card's figures beside it). v1.418.0: a guest's link is "Log in" both times and
+      // stands beside "Create account", its target ending before that button; the line starts under the goal,
+      // which stands where the name did. Signed in there is no link, and the line starts under the name, as it did for everyone.
       for (const stake of [false, true]) {
-        if (stake) await seedKnown(page)
+        // ...and the second time with a star count of the longest kind drawn ("★ 1.2k"), the line at its fullest
+        if (stake) { await seedKnown(page); await page.evaluate(() => { const a = (window as W).__neural; a._ghStars = 1234; a._refreshGhChip() }) }
+        await expect(page.locator("[data-gh-label]"), "premise: the star's count").toHaveText(stake ? "★ 1.2k" : "★")
         const read = await page.evaluate(() => {
           const own = (el: Element, pts: [number, number][]) => pts.filter(([x, y]) => { const t = document.elementFromPoint(x, y); return !!t && (t === el || el.contains(t)) }).length
-          const line = document.querySelector(".ng-last") as HTMLElement, name = (document.querySelector(".ngAcctChip b") as HTMLElement).getBoundingClientRect()
+          const line = document.querySelector(".ng-last") as HTMLElement, name = (document.querySelector(document.querySelector("[data-guest]") ? "[data-goal-line]" : ".ngAcctChip b") as HTMLElement).getBoundingClientRect()
           const L = line.getBoundingClientRect(), D = (document.querySelector(".ng-drill") as HTMLElement).getBoundingClientRect()
           const items = [...line.children].map((el) => {
-            // the target is the word and 6 px either side, down to the foot's edge (`.ng-last>:after`, inset 0 -6px -12px); a point 1 px in
-            const r = el.getBoundingClientRect(), x0 = r.left - 6 + 1, x1 = r.right + 6 - 1, y0 = r.top + 1, y1 = r.bottom + 12 - 1
+            // the target is the word and 6 px either side, 3 under 380 px, down to the foot's edge (`.ng-last>:after`, inset 0 -6px
+            // -12px); a point 1 px in
+            const side = innerWidth < 380 ? 3 : 6, r = el.getBoundingClientRect(), x0 = r.left - side + 1, x1 = r.right + side - 1, y0 = r.top + 1, y1 = r.bottom + 12 - 1
             const pts: [number, number][] = []
             for (const fx of [0, 0.5, 1]) for (const fy of [0, 0.5, 1]) pts.push([x0 + (x1 - x0) * fx, y0 + (y1 - y0) * fy])
-            const word = el.querySelector("i")
-            return { what: el.getAttribute("data-last") || "github", own: own(el, pts), h: Math.round(r.height + 12), word: word ? getComputedStyle(word).display !== "none" : null }
+            return { what: el.getAttribute("data-last") || "github", own: own(el, pts), h: Math.round(r.height + 12), l: r.left - side, r: r.right + side }
           })
           // the link's target: its box's middle, max(its width + 8, 44) wide, 44 tall (`.ngSignupCta::after`); a point 1 px in
           const cta = document.querySelector("[data-badge-save]") as HTMLElement, c = cta.getBoundingClientRect()
@@ -411,17 +428,20 @@ for (const [label, viewport] of [["1440x900", { width: 1440, height: 900 }], ["3
           for (const x of [cx - hw + 1, cx, cx + hw - 1]) for (const y of [cy - 21, cy, cy + 21]) pts.push([x, y])
           return {
             items, left: Math.round(L.left - name.left), inside: L.left >= D.left && L.right <= D.right + 0.5 && L.bottom + 12 <= Math.min(D.bottom, innerHeight) + 0.5,
+            join: (document.querySelector(".ng-join") as HTMLElement).getBoundingClientRect().right, ctaLeft: cx - hw,
             cta: { kind: cta.getAttribute("data-cta"), text: (cta.textContent || "").trim(), shown: c.width > 0, own: own(cta, pts), air: Math.round((L.top - (cy + 22)) * 10) / 10 },
           }
         })
         const when = stake ? "with something kept" : "with nothing kept"
-        expect(read.items.map((i) => i.what), "Feedback, Terms, Privacy, GitHub").toEqual(["feedback", "terms", "privacy", "github"])
+        expect(read.items.map((i) => i.what), "Feedback, Terms, Privacy, Contact, GitHub").toEqual(["feedback", "terms", "privacy", "contact", "github"])
         for (const i of read.items) expect(i.own, `${when}: ${i.what}: all nine points of its target are its own`).toBe(9)
         for (const i of read.items) expect(i.h, `${i.what}: a 36 px target (24 of line, 12 under it)`).toBe(36)
-        expect(read.left, "the line starts under the name").toBe(0)
+        expect(read.left, who === "guest" ? "the line starts under the goal" : "the line starts under the name").toBe(0)
         expect(read.inside, "whole inside the drawer and the screen").toBe(true)
-        expect(read.items[3].word, viewport.width < 380 ? "under 380 px the word GitHub goes, its star stays" : "the word GitHub shows").toBe(viewport.width >= 380)
-        expect([read.cta.kind, read.cta.shown], `premise (${when}): the guest's link is ${stake ? "Save" : "Log in"}`).toEqual([stake ? "save" : "login", true])
+        for (const [i, x] of read.items.slice(1).entries()) expect(x.l - read.items[i].r, `${when}: ${read.items[i].what} and ${x.what}: their targets do not meet`).toBeGreaterThanOrEqual(0)
+        if (who === "signed in") { expect(read.cta.shown, "signed in: no link").toBe(false); continue }
+        expect([read.cta.kind, read.cta.shown], `premise (${when}): the guest's link is Log in`).toEqual(["login", true])
+        expect(read.ctaLeft, `${when}: its target begins after the button ends`).toBeGreaterThanOrEqual(read.join)
         expect(read.cta.own, `${when}: the guest's ${read.cta.text}: all nine points of its 44 px target are its own`).toBe(9)
         expect(read.cta.air, `${when}: and its target ends before the line's begins`).toBeGreaterThanOrEqual(0)
       }
@@ -434,26 +454,26 @@ for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, hei
   test.describe(`the account row under the card, ${label}`, () => {
     test.use(touch ? { viewport, hasTouch: true, isMobile: true } : { viewport })
     test(`the account row keeps its rest boxes with Master the game's card open from the slab (${label})`, async ({ page }) => {
-      await journey(page).boot("/")
-      await page.waitForFunction(() => !!(window as W).__neural?._progressLoaded)
-      /** the row's boxes to a tenth of a pixel: the badge, the guest's link and its text (a range over it), the cog, the last line's four */
+      // SIGNED IN SINCE v1.418.0: a guest's row changes when the card opens, by design (guest-foot.spec.ts claim 3 has it coming back to
+      // the pixel). So the link's own boxes left this claim with the guest: its text is measured nowhere else under the card
+      await signedIn(page)
+      /** the row's boxes to a tenth of a pixel: the badge, the name and its text (a range over it), the cog, the last line's five */
       const row = () => page.evaluate(() => {
         const b = (r: DOMRect) => [r.left, r.top, r.width, r.height].map((v) => Math.round(v * 10) / 10)
-        const cta = document.querySelector(".ngSignupCta") as HTMLElement, rg = document.createRange(); rg.selectNodeContents(cta)
-        return { badge: b(document.querySelector(".ngAcctChip")!.getBoundingClientRect()), link: b(cta.getBoundingClientRect()), text: b(rg.getBoundingClientRect()),
+        const name = document.querySelector(".ngAcctChip b") as HTMLElement, rg = document.createRange(); rg.selectNodeContents(name)
+        return { badge: b(document.querySelector(".ngAcctChip")!.getBoundingClientRect()), name: b(name.getBoundingClientRect()), text: b(rg.getBoundingClientRect()),
           cog: b(document.querySelector(".ng-you-cog")!.getBoundingClientRect()), last: [...document.querySelectorAll(".ng-last>*")].map((e) => b(e.getBoundingClientRect())) }
       })
       await press(page, ".ng-logo", "the drawer icon", touch)
       await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "premise: the drawer is open" }).toBe(true)
-      await expect(page.locator(".ngSignupCta"), "premise: a guest's link in the account row").toBeVisible()
+      await expect(page.locator(".ngAcctChip b"), "premise: the account's name in the row").toHaveText(PLAYER.name)
       const rest = await row()
-      expect([rest.link[3], rest.cog[3], ...rest.last.map((l) => l[3])], "premise: at rest the link is 16 px tall, the cog 34, the last line's words 24").toEqual([16, 34, 24, 24, 24, 24])
+      expect([rest.cog[3], ...rest.last.map((l) => l[3])], "premise: at rest the cog is 34 px tall, the last line's words 24").toEqual([34, 24, 24, 24, 24, 24])
       await press(page, '[data-goal-slab] [data-b="due"]', "the goal slab", touch)
       await expect(page.locator(".ng-drill[data-practice-page]"), "premise: the slab opened Master the game").toHaveCount(1)
-      await expect(page.locator(".ngSignupCta"), "premise: the link is still there").toBeVisible()
       const open = await row()
       test.info().annotations.push({ type: "measured", description: JSON.stringify({ rest, open }) })
-      expect(open, "the badge, the link, its text, the cog and the last line where they were at rest").toEqual(rest)
+      expect(open, "the badge, the name, its text, the cog and the last line where they were at rest").toEqual(rest)
       expect(Math.max(...open.last.map((l) => l[1] + l[3])), "the last line inside the screen").toBeLessThanOrEqual(viewport.height)
     })
   })
@@ -462,7 +482,7 @@ for (const [label, viewport, touch] of [["1440x900 by mouse", { width: 1440, hei
 // ── 9. AT 390x631 THE OPEN SIDEBAR HOLDS EVERYTHING AT FULL SIZE (the orchestrator's ruling on the 12 px above the last line) ──────
 // The foot is 48 px of bottom padding since that ruling (4 x the foot's 12 px inset; 36 in the design, 12 on dev). What pays for it is
 // the one part of the drawer that scrolls, the list; nothing else gives way. Claimed, at a real short phone (390x631) by touch, as a
-// guest with something kept (the link reads Save, the card its figures) and signed in: the head, the search and the foot are each
+// guest with something kept (its own foot since v1.418.0, 4 px taller) and signed in: the head, the search and the foot are each
 // their full height (nothing clipped: client height >= scroll height), every control in them is whole on the screen and its own at
 // its middle (elementFromPoint), and the list still shows the Explore group whole, its heading and all six kinds, unscrolled.
 for (const who of ["guest", "signed in"] as const) {
@@ -534,7 +554,7 @@ test.describe("the same account reported again, 1440x900 by mouse", () => {
 test.describe("a write that fails, 1440x900 by mouse", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
   test("a write that fails says so on the card at once, and the next that succeeds clears it", async ({ page }) => {
-    await guest(page)
+    await signedIn(page)   // a guest's says it under the goal: guest-foot.spec.ts claim 2
     await openDrawer(page, false)
     const read = await page.evaluate(() => {
       const a = (window as W).__neural, t = document.querySelector("[data-you-known]") as HTMLElement, put = Storage.prototype.setItem
@@ -545,7 +565,7 @@ test.describe("a write that fails, 1440x900 by mouse", () => {
       a._flushSave()
       return { before, failed, cleared: { text: t.textContent, err: t.hasAttribute("data-err") } }
     })
-    expect(read.before, "premise: a new guest's card says nothing").toBe("")
+    expect(read.before, "premise: a new account's card says nothing").toBe("")
     expect(read.failed, "the write refused: the card says so at once").toEqual({ text: "Not saving on this device", err: true, why: "storage-unwritable" })
     expect(read.cleared, "the next write stored: the card says nothing again").toEqual({ text: "", err: false })
   })
@@ -661,6 +681,7 @@ test.describe("a late sign-out failure, 1440x900 by mouse", () => {
       await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
       const m0 = await moves()
       await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur())
+      await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
       await page.keyboard.press("1")
       await j.advance(300)
       expect(await page.evaluate((m) => { const a = (window as W).__neural; return a.moveCount > m || !!a._execution || !!a.pulse }, m0), what).toBe(true)

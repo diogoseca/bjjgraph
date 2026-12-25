@@ -4,7 +4,7 @@
 
 ---
 title: "Harness Top | BJJ Position Guide | BJJ Graph"
-description: "Master Harness Top Position in BJJ - dominant back control with seat belt grip. Learn retention strategies, submission paths, and counter-escapes with 85% advanced retention rate."
+description: "Harness Top holds the back with the seat belt grip. Stay chest to back with no space between you, and the Rear Naked Choke or an armbar comes next."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Harness Top Position in BJJ - dominant back control with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness Top",
-  "description": "Master Harness Top Position in BJJ - dominant back control with seat belt grip. Learn retention strategies, submission paths, and counter-escapes with 85% advanced retention rate.",
+  "description": "Harness Top holds the back with the seat belt grip. Stay chest to back with no space between you, and the Rear Naked Choke or an armbar comes next.",
   "alternateName": ["Seatbelt", "Seat Belt", "Seatbelt Control", "Seat Belt Control"],
   "isPartOf": {
     "@type": "WebSite",
@@ -141,13 +141,13 @@ description: "Master Harness Top Position in BJJ - dominant back control with se
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Harness Top",
-      "item": "https://bjjgraph.org/Positions/Harness-Top"
+      "item": "https://bjjgraph.org/Positions/Harness/Top"
     }
   ]
 }
@@ -191,7 +191,7 @@ Harness Top Position, also known as the seat belt grip from back control, repres
 
 The position derives its name from the seat belt-like configuration of the arms, which creates a powerful connection that is extremely difficult for the bottom player to break. Unlike other forms of back control where the grips might vary, the harness specifically refers to this over-under grip pattern that provides superior control while maintaining offensive options. The top player's chest is typically pressed against the opponent's back, with hips positioned close to maintain the hooks and prevent the opponent from turning into guard or escaping to their knees.
 
-Strategically, Harness Top Position is considered a premium scoring position (4 points in IBJJF competition) and offers the highest percentage submissions in BJJ, particularly the rear naked choke. The position allows the top player to control the opponent's upper body completely while using the hooks to prevent hip escape and control the lower body. Advanced practitioners can maintain this position almost indefinitely against lower-skilled opponents while methodically working toward submissions. The harness grip creates a dilemma for the defender - defending the choke typically opens armbar opportunities, while defending armbars often exposes the neck. This makes Harness Top Position not just a controlling position, but a true submission platform where elite competitors regularly finish matches.
+Strategically, Harness Top Position is considered a premium position (4 points in IBJJF competition once both hooks are in) and offers the highest percentage submissions in BJJ, particularly the rear naked choke. The position allows the top player to control the opponent's upper body completely while using the hooks to prevent hip escape and control the lower body. Advanced practitioners can maintain this position almost indefinitely against lower-skilled opponents while methodically working toward submissions. The harness grip creates a dilemma for the defender - defending the choke typically opens armbar opportunities, while defending armbars often exposes the neck. This makes Harness Top Position not just a controlling position, but a true submission platform where elite competitors regularly finish matches.
 
 **Other side**: [[Positions/Harness/Bottom|Harness from the bottom]] · **Both sides**: [[Positions/Harness|Harness]]
 
@@ -338,7 +338,7 @@ Strategically, Harness Top Position is considered a premium scoring position (4 
 
 ### 7. Attacking submissions prematurely without establishing solid positional control first
 
-- ❌ **Consequence**: Gives opponent escape opportunities during transition, potentially losing a dominant 4-point position while attempting low-percentage submissions
+- ❌ **Consequence**: Gives opponent escape opportunities during transition, potentially losing a dominant position while attempting low-percentage submissions
 - ✅ **Correction**: First secure all control elements - both hooks in, tight seat belt grip, chest connection, proper head position - before initiating submission attacks
 
 

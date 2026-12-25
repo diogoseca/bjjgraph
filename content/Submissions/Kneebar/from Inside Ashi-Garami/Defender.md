@@ -61,7 +61,7 @@ description: "Defend and escape the kneebar from inside ashi-garami with early r
       "name": "Kneebar, fully locked: what is the safest way to tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately using the clearest available signal. Physical hand tap on the attacker's body or the mat is the most reliable signal. Verbal tap by saying 'tap' clearly is the fastest signal when your hands are occupied. If hands and voice are compromised, tap with your free foot on the mat or attacker. The critical point is to tap before the attacker reaches full hip extension, as knee ligament damage can occur rapidly once the hyperextension threshold is crossed. Never delay tapping to attempt a last-second escape from a fully locked position."
+        "text": "Tap immediately using the clearest available signal. Physical hand tap on the attacker's body or the mat is the most reliable signal. Verbal tap by saying 'tap' clearly is the fastest signal when your hands are occupied. If hands and voice are compromised, tap with your free foot on the mat or attacker. The critical point is to tap before the hips extend at all, as knee ligament damage can occur rapidly once the hyperextension threshold is crossed. Never delay tapping to attempt a last-second escape from a fully locked position."
       }
     },
     {
@@ -69,7 +69,7 @@ description: "Defend and escape the kneebar from inside ashi-garami with early r
       "name": "Kneebar from Inside Ashi-Garami: which defense fits each stage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During the early transition phase when the attacker is shifting grips and beginning to pivot, boot extraction is the highest-percentage defense with low risk. During the mid-transition when hips are moving but not fully engaged, knee retraction combined with active bending denies the extension. Once hips are partially over the knee, inward knee rotation can misalign the hyperextension angle but risks exposing the heel. Once the kneebar is fully locked with hips engaged, legs clamped, and extension beginning, the only safe response is to tap immediately."
+        "text": "During the early transition phase when the attacker is shifting grips and beginning to pivot, boot extraction is the highest-percentage defense with low risk. During the mid-transition when hips are moving but not fully engaged, knee retraction combined with active bending denies the extension. Once hips are partially over the knee, inward knee rotation can misalign the hyperextension angle but risks exposing the heel. Once the kneebar is fully locked with hips engaged, legs clamped and your foot secured, the only safe response is to tap immediately."
       }
     },
     {
@@ -115,19 +115,19 @@ description: "Defend and escape the kneebar from inside ashi-garami with early r
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Inside Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Inside-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Inside-Ashi-Garami/Defender"
     }
   ]
 }
@@ -216,7 +216,7 @@ Defending the kneebar from inside ashi-garami requires early recognition of the 
 - Defend early during the transition phase, not after the attacker's hips are fully engaged over your knee
 - Prioritize foot extraction above all other defensive responses since the foot is the anchor for the entire submission
 - Bend your knee actively to deny the attacker the extended leg position they need for the hyperextension fulcrum
-- Rotate your knee inward toward the attacker to misalign the hyperextension angle and reduce pressure on ligaments
+- While it is still bent, rotate your knee inward toward the attacker to misalign the hyperextension angle and reduce pressure on ligaments
 - Recognize the point of no return and tap rather than fighting a fully locked kneebar to avoid catastrophic knee injury
 - Use both hands to address the foot control problem rather than pushing on the attacker's hips
 
@@ -310,7 +310,7 @@ Rotate knee inward and hip escape simultaneously to create enough angle to extra
 ### 4. Ignoring the tap threshold and continuing to fight a fully locked kneebar
 
 - **Consequence**: Catastrophic knee injury including PCL tear, MCL damage, meniscus tears, and potential joint capsule damage requiring surgical intervention and 6-12 months of recovery
-- **Correction**: Recognize the point of no return: if the attacker's hips are engaged, legs clamped, foot secured, and hip extension has begun, tap immediately. No training round is worth a torn knee ligament. Develop clear personal thresholds for when to tap versus when to continue escaping.
+- **Correction**: Recognize the point of no return: if the attacker's hips are engaged, your leg is clamped and your foot is secured, tap at once. Do not wait for the hips to extend. No training round is worth a torn knee ligament. There is no personal threshold here: hips engaged, leg clamped and foot secured means tap.
 
 
 
@@ -329,10 +329,10 @@ Partner slowly demonstrates the kneebar transition from inside ashi multiple tim
 Partner performs the kneebar transition at 25% speed while you practice boot extraction and knee retraction defenses. Focus on directing both hands to the foot control problem rather than pushing on hips. Gradually increase partner's speed to 50% as your defensive reactions become automatic. 10 repetitions per defensive technique per side.
 
 **Phase 3: Tap threshold awareness** - Recognizing the point of no return and building safe tapping habits
-Partner applies the fully locked kneebar with very slow, controlled pressure while you practice recognizing when escape is no longer viable and tapping cleanly. Build the habit of tapping early from locked positions rather than fighting through. This phase is specifically about safety awareness and injury prevention in a controlled environment.
+Partner sets the fully locked kneebar without pressing, and you tap at once. Build the habit of tapping as soon as the hips are engaged, the leg is clamped and the foot is secured, before anything presses. This phase is specifically about safety awareness and injury prevention in a controlled environment.
 
 **Phase 4: Live defense integration** - Defending kneebar attempts in positional sparring
-Start from inside ashi-garami with partner at full resistance. Practice recognizing and defending kneebar transitions in real-time while also addressing other leg lock threats. Focus on early recognition and immediate defensive response. Debrief after each round on whether defensive timing was appropriate and whether tap decisions were correct.
+Start from inside ashi-garami with partner at full resistance. Practice recognizing and defending kneebar transitions in real-time while also addressing other leg lock threats. Focus on early recognition and immediate defensive response. Debrief after each round on whether defensive timing was appropriate and whether tap decisions were correct. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses.
 
 
 

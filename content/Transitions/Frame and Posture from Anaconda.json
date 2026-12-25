@@ -1,6 +1,6 @@
 {
   "name": "Frame and Posture from Anaconda",
-  "description": "Master the Frame and Posture escape from Anaconda Control in BJJ. Learn defensive framing, posture recovery, and space creation to transition to Front Headlock safely.",
+  "description": "Frame and Posture from Anaconda wedges your free forearm into their shoulder to ease the squeeze, so you can raise your posture and slide your head out.",
   "summary": "Frame and Posture from Anaconda is a defensive escape from anaconda control bottom that wedges a forearm frame against the opponent's body to break the chest-on-shoulder compression powering the choke, then recovers posture to extract the head into front headlock.",
   "tags": [
     "bjj",
@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "Frame and Posture from Anaconda Attacker",
-    "description": "Learn to execute the Frame and Posture escape from Anaconda Control. Systematic framing techniques and posture recovery for transitioning from anaconda bottom to front headlock defense.",
+    "description": "Frame and Posture from Anaconda begins with your chin tucked. Frame their shoulder, not the choking arm, shift your hips away and slide your head out.",
     "overview": "Executing the Frame and Posture escape demands immediate structural framing against the opponent's body to create the space needed for posture recovery. As the bottom player in anaconda control, your approach shifts from attacking the opponent's grip directly to building structural barriers between your bodies using your free arm. The technique requires understanding that the anaconda's power comes from chest-on-shoulder compression—not just the grip—and that disrupting this compression through frames is sufficient to escape even when the grip remains intact. Success depends on establishing frames before the position fully consolidates, coordinating hip movement with framing to create progressive space, and transitioning smoothly to front headlock defense once posture is recovered.",
     "key_principles": [
       "Frame against the opponent's body structure rather than their choking arm—target the shoulder and hip where bone-on-bone resistance is maximized",
@@ -373,12 +373,12 @@
         }
       }
     ],
-    "safety_considerations": "Frame and Posture from Anaconda involves defending against an active blood choke that can cause unconsciousness within seconds when fully locked. Always tap immediately if you experience lightheadedness, tunnel vision, or loss of cognitive clarity during the escape attempt. In training, start drilling from loosely established anaconda positions and progressively increase tightness across sessions. Partners holding anaconda control must release immediately upon any tap signal and monitor for signs of distress including facial color changes and loss of muscular tension. Never attempt to power through a fully consolidated anaconda choke to practice this escape—the technique is most effective and safest to drill from early-stage anaconda control before the choke reaches maximum compression depth.",
+    "safety_considerations": "Frame and Posture from Anaconda involves defending against an active blood choke that can cause unconsciousness within seconds when fully locked. Always tap as soon as the choke is locked and your frames do not relieve it. Lightheadedness, tunnel vision, or loss of cognitive clarity mean you are already late. In training, start drilling from loosely established anaconda positions and progressively increase tightness across sessions. Partners holding anaconda control must release immediately upon any tap signal and monitor for signs of distress including facial color changes and loss of muscular tension. Never attempt to power through a fully consolidated anaconda choke to practice this escape—the technique is most effective and safest to drill from early-stage anaconda control before the choke reaches maximum compression depth.",
     "clips": []
   },
   "defender": {
     "name": "Frame and Posture from Anaconda Defender",
-    "description": "Counter the Frame and Posture escape from Anaconda Control. Maintain submission pressure, defeat frames, and transition to alternative attacks when framing threatens control.",
+    "description": "Frame and Posture from Anaconda tries to take your chest off their shoulder. Press through it diagonally, or let go and flatten them for Side Control.",
     "overview": "As the anaconda control top player, defending against the Frame and Posture escape requires maintaining the chest-to-shoulder compression that the framing technique seeks to disrupt. Your primary challenge is keeping your body weight driving through the opponent's trapped shoulder while they attempt to wedge structural frames between your bodies. Understanding that frames derive their power from skeletal alignment rather than muscular effort helps you identify the correct counter-strategy: collapse frame angles through pressure adjustments and diagonal drives, change your angle to bypass established frames, and transition to alternative attacks when frames cannot be defeated through pressure alone. The frame escape is methodical rather than explosive, giving you time to read and counter each phase if you maintain positional awareness.",
     "key_principles": [
       "Maintain continuous chest-to-shoulder compression—this is the specific mechanism the frame escape seeks to disrupt, and its preservation defeats the technique at its core",

@@ -4,7 +4,7 @@
 
 ---
 title: "Shake Off Rodeo Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Shake Off escape from Rodeo Ride in BJJ. Learn to recognize explosive disruption attempts, maintain rider control, and capitalize on failed shake-offs."
+description: "Meet the Shake Off Rodeo Ride with low, heavy hips on their back. If they go still and gather their base, sink lower, and insert hooks when their hips pop up."
 ---
 
 
@@ -82,7 +82,7 @@ description: "Defend against the Shake Off escape from Rodeo Ride in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shake Off Rodeo Ride Defender",
-  "description": "Defend against the Shake Off escape from Rodeo Ride in BJJ. Learn to recognize explosive disruption attempts, maintain rider control, and capitalize on failed shake-offs.",
+  "description": "Meet the Shake Off Rodeo Ride with low, heavy hips on their back. If they go still and gather their base, sink lower, and insert hooks when their hips pop up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -107,7 +107,7 @@ description: "Defend against the Shake Off escape from Rodeo Ride in BJJ. Learn 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

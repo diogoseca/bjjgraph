@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar entry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Kneebar entry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Kneebar entry is your option in 50-50 Guard when they defend the heel. Grip the ankle, clamp the foot in your armpit and then bridge into the knee."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute Kneebar entry in BJJ. Attacking perspective with se
     {
       "@type": "HowToStep",
       "name": "Bridge for finish",
-      "text": "Drive your hips upward and forward into the back of opponent's knee while pulling their foot toward your chest, hyperextending the knee joint for submission",
+      "text": "Drive your hips upward and forward into the front of opponent's leg, just above the kneecap, while pulling their foot toward your chest, hyperextending the knee joint for submission",
       "position": 6
     }
   ],
@@ -111,7 +111,7 @@ description: "How to execute Kneebar entry in BJJ. Attacking perspective with se
       "name": "What is the correct direction of force when bridging to finish the kneebar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bridge your hips upward and forward into the back of opponent's knee joint while simultaneously pulling their trapped foot toward your chest. The hip extension creates the hyperextension pressure - drive through your pelvis, not your lower back."
+        "text": "Bridge your hips upward and forward into the front of opponent's leg, just above the kneecap, while simultaneously pulling their trapped foot toward your chest. The hip extension creates the hyperextension pressure - drive through your pelvis, not your lower back."
       }
     }
   ]
@@ -124,7 +124,7 @@ description: "How to execute Kneebar entry in BJJ. Attacking perspective with se
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar entry Attacker",
-  "description": "How to execute Kneebar entry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Kneebar entry is your option in 50-50 Guard when they defend the heel. Grip the ankle, clamp the foot in your armpit and then bridge into the knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Kneebar entry in BJJ. Attacking perspective with se
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -211,7 +211,7 @@ description: "How to execute Kneebar entry in BJJ. Attacking perspective with se
 
 As the top player in 50-50 Guard, the Kneebar entry is your strategic offensive option when heel hook attacks are defended or unavailable. This transition exploits the inherent vulnerability of your opponent's knee joint when their leg is already entangled in the 50-50 configuration. Rather than fighting for heel exposure against a savvy defender, the kneebar entry redirects your attack to target the hyperextension of the knee joint.
 
-From the top 50-50 position, you use hip movement and leg control to isolate the opponent's leg above the knee while transitioning your body perpendicular to their leg line. The key mechanical principle involves trapping their foot in your armpit or against your shoulder while creating hip pressure against the back of their knee. This forces the knee into hyperextension when you bridge your hips upward.
+From the top 50-50 position, you use hip movement and leg control to isolate the opponent's leg above the knee while transitioning your body perpendicular to their leg line. The key mechanical principle involves trapping their foot in your armpit or against your shoulder while creating hip pressure just above their kneecap. This forces the knee into hyperextension when you bridge your hips upward.
 
 This entry is particularly effective against opponents who focus entirely on heel defense by hiding their heel or rotating their knee inward. Their defensive posture actually facilitates the kneebar entry by presenting their leg in an extended position. The transition also serves as an excellent chain attack when heel hooks are stalled, creating offensive pressure that prevents opponents from establishing comfortable defensive positions.
 
@@ -256,10 +256,10 @@ This entry is particularly effective against opponents who focus entirely on hee
 <p class="section-subtitle">What are the key principles for executing Kneebar entry?</p>
 
 - Control above the knee before attempting to finish - secure the thigh with your legs to prevent opponent from simply pulling their leg free during the transition
-- Hip positioning perpendicular to opponent's leg creates optimal breaking angle - your hips drive against the back of their knee while their foot is trapped
+- Hip positioning perpendicular to opponent's leg creates optimal breaking angle - your hips drive in just above their kneecap while their foot is trapped
 - Trap the foot securely in your armpit or against your shoulder before bridging - loose foot control allows escape and removes finishing pressure
 - Use your inside leg as a hook behind their hip or across their body to prevent them from following your movement and countering
-- Bridge through your hips, not your lower back - the power comes from hip extension driving into the back of their knee joint
+- Bridge through your hips, not your lower back - the power comes from hip extension driving in just above their kneecap
 - Maintain constant connection throughout the transition - any space allows opponent to retract their leg or turn into you
 
 
@@ -291,7 +291,7 @@ This entry is particularly effective against opponents who focus entirely on hee
 3. **Thread inside leg**: Bring your inside leg across opponent's body or hook behind their far hip, establishing control point that prevents them from turning toward you during transition
 4. **Trap foot in armpit**: Pull opponent's foot deep into your armpit or clamp it against your shoulder and chest, securing their lower leg against your torso with elbow pressure
 5. **Position legs above knee**: Triangle your legs around opponent's thigh just above the knee joint, with your top leg hooking over their thigh and bottom leg closing the triangle underneath
-6. **Bridge for finish**: Drive your hips upward and forward into the back of opponent's knee while pulling their foot toward your chest, hyperextending the knee joint for submission
+6. **Bridge for finish**: Drive your hips upward and forward into the front of opponent's leg, just above the kneecap, while pulling their foot toward your chest, hyperextending the knee joint for submission
 
 
 </section>

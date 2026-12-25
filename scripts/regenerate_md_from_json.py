@@ -20,7 +20,7 @@ from pathlib import Path
 from jinja2 import Template, Environment, FileSystemLoader
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _slug import slugify, quartz_page_path  # shared slugify, and Quartz's page-path rule
+from _slug import slugify, quartz_page_path, page_url  # shared slugify, Quartz's page-path rule, a page's address
 from _ruleset import is_ruleset_map, present_rulesets  # the per-ruleset contract (calibration-v2)
 from _ruleset import cell as _ruleset_cell             # one frame's value, or None where it does not exist
 from _votes import migrate_entry, folded_rate  # published (folded-votes) rate for display (2.3)
@@ -359,6 +359,8 @@ _quartz_url_slug = quartz_page_path
 
 
 _JINJA_ENV.filters["quartz_url_slug"] = _quartz_url_slug
+# a content path -> the page's full address, for structured data; the path is the file's own (`content_path`)
+_JINJA_ENV.filters["page_url"] = page_url
 
 
 def _with_utm(url, system_name='', product_id=''):
@@ -691,6 +693,25 @@ def detect_transition_template_type(json_file, data=None):
     return 'SINGLE'
 
 
+# MADE ONCE A RUN, not once a file (v1.425.1): compiling the 13 templates again for each of 4,527 pages, and checking the
+# 10 schemas again for each of 1,665 files, was nearly all the time a full run took. Kept by TEXT, never by name: a template
+# or schema that changes, or one that `schema_for_reviewed_content` alters for one file, is another text and is made anew.
+_TEMPLATES = {}
+_VALIDATORS = {}
+
+
+def _validate(instance, schema):
+    """`jsonschema.validate`, with the schema's validator kept: the same best match is raised."""
+    key = json.dumps(schema)
+    if key not in _VALIDATORS:
+        cls = jsonschema.validators.validator_for(schema)
+        cls.check_schema(schema)
+        _VALIDATORS[key] = cls(schema)
+    error = jsonschema.exceptions.best_match(_VALIDATORS[key].iter_errors(instance))
+    if error is not None:
+        raise error
+
+
 def load_template(category, template_name):
     """Load Jinja2 template from templates/ using the shared environment.
 
@@ -713,12 +734,15 @@ def load_template(category, template_name):
 
     try:
         with open(template_path, 'r', encoding='utf-8') as f:
-            return _JINJA_ENV.from_string(f.read())
+            source = f.read()
+        if source not in _TEMPLATES:
+            _TEMPLATES[source] = _JINJA_ENV.from_string(source)
+        return _TEMPLATES[source]
     except Exception as e:
         raise Exception(f"Failed to load template {template_path}: {e}")
 
 
-def generate_markdown(json_data, template, resolve_fn=None):
+def generate_markdown(json_data, template, resolve_fn=None, content_path=None):
     """Generate markdown from JSON data using Jinja2 template.
 
     Raises:
@@ -737,6 +761,8 @@ def generate_markdown(json_data, template, resolve_fn=None):
             kwargs["reading_links"] = [link for link in links if link["url"] != own_url]
         if resolve_fn is not None:
             kwargs['resolve'] = resolve_fn
+        if content_path is not None:
+            kwargs['content_path'] = content_path
         return template.render(**kwargs)
     except Exception as e:
         raise RuntimeError(f"Template rendering failed: {e}")
@@ -951,6 +977,23 @@ def load_schema(category, json_path=None, data=None):
         raise ValueError(f"Invalid JSON in schema {schema_path}: {e}")
 
 
+def pages_written_for(category, json_path, data):
+    """Every page one source writes, its hub first. The ONE statement of that rule (v1.420.0): process_json_file
+    writes to these paths, and scripts/check_page_sources.py calls a page that no source names an orphan. This
+    script never deletes a page, so a renamed or removed source leaves its old pages behind."""
+    json_path = Path(json_path)
+    hub = json_path.with_suffix('.md')
+    if category in ("Transitions", "Submissions"):
+        if detect_transition_template_type(json_path, data) == 'DUAL':
+            folder = json_path.parent / json_path.stem
+            return [hub, folder / "Attacker.md", folder / "Defender.md"]
+    elif category == "Positions":
+        if detect_position_template_type(json_path, data) != 'SINGLE':
+            folder = json_path.parent / data.get('name', json_path.stem)  # the position's name, for clean URLs
+            return [hub, folder / "Bottom.md", folder / "Top.md"]
+    return [hub]
+
+
 def process_json_file(json_path, dry_run=False, resolve_fn=None):
     """Process a single JSON file: load data, render template(s), write MD.
 
@@ -1000,7 +1043,7 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
     schema = load_schema(category, json_path, raw)
     schema = schema_for_reviewed_content(json_path, raw, schema, category)
     try:
-        jsonschema.validate(instance=raw, schema=schema)
+        _validate(raw, schema)
     except jsonschema.ValidationError as e:
         raise ValueError(
             f"Schema validation failed for {json_path}: {e.message} "
@@ -1008,6 +1051,9 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
         )
 
     data = _frame_for_render(raw)
+
+    # This page's place in the site, from its file: role wikilinks and every address in its structured data
+    content_path = str(json_path.relative_to(Path('content')).with_suffix(''))
 
     # Handle Transitions and Submissions with attacker/defender structure
     if category in ("Transitions", "Submissions"):
@@ -1030,8 +1076,8 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             variants_comparison = aggregate_submission_variants(data, json_path)
             hub_data = {**data, 'variants_comparison': variants_comparison}
             hub_template = load_template(category, "TEMPLATE-FAMILY.md.jinja2")
-            hub_content = hub_template.render(**hub_data, resolve=resolve_fn)
-            hub_path = json_path.with_suffix('.md')
+            hub_content = hub_template.render(**hub_data, resolve=resolve_fn, content_path=content_path)
+            [hub_path] = pages_written_for(category, json_path, data)
             write_markdown_file(hub_path, hub_content, dry_run)
             return [hub_path]
 
@@ -1040,13 +1086,10 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             generated_files = []
             technique_name = data.get('name', json_path.stem)
 
-            # Compute content-relative path for role wikilinks
-            content_path = str(json_path.relative_to(Path('content')).with_suffix(''))
-
             # Render hub page
             hub_template = load_template(category, "TEMPLATE-DUAL.md.jinja2")
             hub_content = hub_template.render(**data, resolve=resolve_fn, content_path=content_path)
-            hub_path = json_path.with_suffix('.md')
+            hub_path, attacker_path, defender_path = pages_written_for(category, json_path, data)
             write_markdown_file(hub_path, hub_content, dry_run)
             generated_files.append(hub_path)
 
@@ -1071,7 +1114,6 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
                 resolve=resolve_fn,
                 **role_extras,
             )
-            attacker_path = json_path.parent / json_path.stem / "Attacker.md"
             attacker_path.parent.mkdir(parents=True, exist_ok=True)
             write_markdown_file(attacker_path, attacker_content, dry_run)
             generated_files.append(attacker_path)
@@ -1089,7 +1131,6 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
                 resolve=resolve_fn,
                 **role_extras,
             )
-            defender_path = json_path.parent / json_path.stem / "Defender.md"
             write_markdown_file(defender_path, defender_content, dry_run)
             generated_files.append(defender_path)
 
@@ -1097,16 +1138,16 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
         else:
             # Legacy SINGLE: render single file using old flat template
             template = load_template(category, f"{category}.md.jinja2")
-            markdown_content = generate_markdown(data, template, resolve_fn=resolve_fn)
-            md_path = json_path.with_suffix('.md')
+            markdown_content = generate_markdown(data, template, resolve_fn=resolve_fn, content_path=content_path)
+            [md_path] = pages_written_for(category, json_path, data)
             write_markdown_file(md_path, markdown_content, dry_run)
             return [md_path]
 
     # Handle other flat categories (Principles, Systems)
     if category not in ("Positions",):
         template = load_template(category, f"{category}.md.jinja2")
-        markdown_content = generate_markdown(data, template, resolve_fn=resolve_fn)
-        md_path = json_path.with_suffix('.md')
+        markdown_content = generate_markdown(data, template, resolve_fn=resolve_fn, content_path=content_path)
+        [md_path] = pages_written_for(category, json_path, data)
         write_markdown_file(md_path, markdown_content, dry_run)
         return [md_path]
 
@@ -1116,8 +1157,8 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
     if template_type == 'SINGLE':
         # Render single file
         template = load_template(category, "TEMPLATE-SINGLE.md.jinja2")
-        markdown_content = template.render(data=data, resolve=resolve_fn)
-        md_path = json_path.with_suffix('.md')
+        markdown_content = template.render(data=data, resolve=resolve_fn, content_path=content_path)
+        [md_path] = pages_written_for(category, json_path, data)
         write_markdown_file(md_path, markdown_content, dry_run)
         return [md_path]
 
@@ -1138,8 +1179,8 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             'top_summary': data['top'],
             'variants_comparison': variants_comparison
         }
-        hub_content = hub_template.render(**hub_data, resolve=resolve_fn)
-        hub_path = json_path.with_suffix('.md')
+        hub_content = hub_template.render(**hub_data, resolve=resolve_fn, content_path=content_path)
+        hub_path, bottom_path, top_path = pages_written_for(category, json_path, data)
         write_markdown_file(hub_path, hub_content, dry_run)
         generated_files.append(hub_path)
 
@@ -1153,7 +1194,6 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
 
         # Render bottom page
         position_name = data.get('name', json_path.stem)  # Use position name for clean URLs
-        content_path = str(json_path.relative_to(Path('content')).with_suffix(''))  # the hub's page, as techniques pass it
         bottom_template = load_template(category, "TEMPLATE-BOTTOM.md.jinja2")
         bottom_content = bottom_template.render(
             bottom=data['bottom'],
@@ -1162,7 +1202,6 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             resolve=resolve_fn,
             **position_extras,
         )
-        bottom_path = json_path.parent / position_name / "Bottom.md"
         bottom_path.parent.mkdir(parents=True, exist_ok=True)
         write_markdown_file(bottom_path, bottom_content, dry_run)
         generated_files.append(bottom_path)
@@ -1176,7 +1215,6 @@ def process_json_file(json_path, dry_run=False, resolve_fn=None):
             resolve=resolve_fn,
             **position_extras,
         )
-        top_path = json_path.parent / position_name / "Top.md"
         write_markdown_file(top_path, top_content, dry_run)
         generated_files.append(top_path)
 

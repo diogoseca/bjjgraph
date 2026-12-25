@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Short Choke from Back Control in BJJ. Recognition cues, grip stripping techniques, and escape sequences for this gi blood choke."
+description: "Defending the Short Choke from Back Control is about their first grip. As they reach, use two hands on the entering one, shrug and turn to the choking side."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Learn to defend and escape the Short Choke from Back Control in BJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Back Control Defender",
-  "description": "Learn to defend and escape the Short Choke from Back Control in BJJ. Recognition cues, grip stripping techniques, and escape sequences for this gi blood choke.",
+  "description": "Defending the Short Choke from Back Control is about their first grip. As they reach, use two hands on the entering one, shrug and turn to the choking side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "Learn to defend and escape the Short Choke from Back Control in BJ
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Back Control",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Back-Control"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Back-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Back-Control/Defender"
     }
   ]
 }
@@ -183,7 +183,7 @@ description: "Learn to defend and escape the Short Choke from Back Control in BJ
 
 <section id="overview" class="content-section">
 
-Defending the Short Choke from Back Control demands early recognition and immediate hand fighting to prevent collar grip establishment. The most critical defensive window occurs during the transition from seatbelt to collar grip, when the attacker temporarily reduces upper body control to reach for the collar. Your primary defense targets the entering hand before it achieves depth in the far-side collar, using two-on-one grip control to strip or block the insertion. Once both collar grips are set with proper depth past the neck centerline, defensive options narrow dramatically and tapping becomes the safest response. Systematic two-on-one grip stripping combined with chin protection and active escape attempts creates the foundation for survival against this tight gi choke. Understanding the attacker's grip sequence allows you to time defensive interventions at the moments of greatest vulnerability in their setup.
+Defending the Short Choke from Back Control demands early recognition and immediate hand fighting to prevent collar grip establishment. The most critical defensive window occurs during the transition from seatbelt to collar grip, when the attacker temporarily reduces upper body control to reach for the collar. Your primary defense targets the entering hand before it achieves depth in the far-side collar, using two-on-one grip control to strip or block the insertion. Once both collar grips are set with proper depth past the neck centerline, defensive options narrow dramatically and tapping becomes the safest response. Systematic two-on-one grip stripping combined with chin protection and active escape attempts creates the foundation for survival against this tight gi choke. Understanding the attacker's grip sequence allows you to time defensive interventions at the moments of greatest vulnerability in their setup. Once both sides of your neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
@@ -270,7 +270,7 @@ Defending the Short Choke from Back Control demands early recognition and immedi
 - **When to use**: When you feel collar pressure beginning but cannot immediately strip the grip with your hands
 - **Targets**: [[Positions/Back Control]]
 - **If successful**: Prevents first grip from achieving depth past centerline, keeping the choke ineffective and buying time for grip stripping
-- **Risk**: Only delays the choke rather than removing the threat; attacker can use finger-walking to slowly bypass chin defense
+- **Risk**: Only delays the choke rather than removing the threat; attacker can use finger-walking to slowly bypass chin defense; if both sides of your neck are pressed, tap
 
 ### 3. Turn toward choking side with hip escape to disrupt back control angle and create escape opportunity
 
@@ -352,7 +352,7 @@ Partner alternates between RNC attempts and Short Choke collar insertions from b
 Partner inserts collar grip at moderate speed with light resistance. Practice two-on-one wrist control to strip the grip before it achieves depth past centerline. Focus on finger peeling and wrist rotation mechanics. 15 repetitions per side, then switch roles.
 
 **Phase 3: Integrated Escape** - Combining grip defense with positional escape
-Partner attempts full Short Choke sequence at 50-75% resistance. Practice stripping collar grip and immediately initiating hip escape toward half guard recovery. Work the complete defensive chain: recognize, strip, escape. 3-minute positional rounds with progressive resistance.
+Partner attempts the full Short Choke sequence at 50-75% speed, closing it slowly. Practice stripping collar grip and immediately initiating hip escape toward half guard recovery. Work the complete defensive chain: recognize, strip, escape. 3-minute positional rounds with progressive resistance.
 
 **Phase 4: Live Defense** - Full resistance survival and escape from back control attacks
 Full resistance positional sparring starting from back control. Partner uses complete back attack system including RNC, Short Choke, and Bow and Arrow. Practice defensive threat identification and appropriate response selection under pressure. Track successful defenses and escapes across rounds.

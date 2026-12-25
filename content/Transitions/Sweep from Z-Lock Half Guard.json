@@ -1,7 +1,7 @@
 {
   "name": "Sweep from Z-Lock Half Guard",
   "summary": "The Sweep from Z-Lock Half Guard is an advanced lockdown sweep where the bottom player combines lockdown tension with butterfly-hook elevation to off-balance a pressuring opponent along two vectors at once and come up to side control top.",
-  "description": "Master the Sweep from Z-Lock Half Guard in BJJ. Combine lockdown tension with butterfly elevation to execute this advanced half guard sweep to side control.",
+  "description": "The Sweep from Z-Lock Half Guard waits for their weight to come forward: the lockdown leg whips down, the butterfly hook lifts and your underhook turns them.",
   "tags": [
     "bjj",
     "sweep",
@@ -116,7 +116,7 @@
   ],
   "attacker": {
     "name": "Sweep from Z-Lock Half Guard Attacker",
-    "description": "Complete guide to executing the Sweep from Z-Lock Half Guard. Step-by-step mechanics for coordinating lockdown tension with butterfly elevation to achieve side control.",
+    "description": "Set up the Sweep from Z-Lock Half Guard with a deep far arm underhook and a small hip escape. Both legs then fire together to break their base two ways.",
     "overview": "As the attacker executing the Sweep from Z-Lock Half Guard, your objective is to coordinate two simultaneous off-balancing forces - lockdown tension stretching the opponent's trapped leg and butterfly hook elevation lifting their opposite side - to create a rotational force that rolls them past you to achieve side control top. The technique requires precise timing, as you must wait for the opponent to commit weight forward before engaging the compound sweep mechanics. Your underhook provides the upper body control needed to direct the rotation while your hip angle determines whether the sweep generates sufficient mechanical advantage to overcome the opponent's base.\n\nSuccess depends on reading the opponent's weight distribution and selecting the appropriate moment to fire. The ideal window opens when the opponent drives forward to establish crossface pressure, loading their weight onto your chest. At this moment, the lockdown whip pulls their base out from under them while the butterfly hook provides the upward force needed to complete the rotation.",
     "key_principles": [
       "Coordinate lockdown tension and butterfly elevation simultaneously to create compound off-balancing that attacks two planes at once",
@@ -380,7 +380,7 @@
   },
   "defender": {
     "name": "Sweep from Z-Lock Half Guard Defender",
-    "description": "Complete guide to defending and countering the Sweep from Z-Lock Half Guard. Recognition cues, defensive options, and counter strategies for top players facing Z-Lock sweeps.",
+    "description": "Against the Sweep from Z-Lock Half Guard, you are on top. Post your far hand, flatten their shoulders or sit back on your heels and widen your base.",
     "overview": "As the defender against the Sweep from Z-Lock Half Guard, you are the top player attempting to maintain your dominant position while your opponent uses a compound dual-leg system to off-balance and sweep you. Your primary challenge is managing weight distribution - you need enough forward pressure to maintain control and threaten passes, but excessive forward commitment makes you vulnerable to the sweep's rotational mechanics. Understanding the sweep's triggers allows you to neutralize it before the compound off-balance fires, and recognizing the early motion cues gives you time to post, flatten your opponent, or disengage the Z-Lock configuration entirely.\n\nDefensive success requires active management of three variables: your base width, your weight placement, and your control over the opponent's underhook. When all three are addressed simultaneously, the sweep becomes extremely difficult to execute regardless of the bottom player's technical skill.",
     "key_principles": [
       "Maintain a wide base with your free leg posted outward to provide structural bracing against rotational sweep forces from any direction",

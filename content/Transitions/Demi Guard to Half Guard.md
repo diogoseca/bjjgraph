@@ -4,7 +4,7 @@
 
 ---
 title: "Demi Guard to Half Guard | BJJ Technique | BJJ Graph"
-description: "Demi Guard to Half Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange."
+description: "Demi Guard to Half Guard is the recovery when the foot on lapel barrier fails. The bottom player keeps the frames and traps the nearby leg with both legs."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Demi Guard to Half Guard in gi BJJ: learn the starting controls, m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Demi Guard to Half Guard",
-  "description": "Demi Guard to Half Guard in gi BJJ: learn the starting controls, movement sequence, defensive reactions and recovery options for a connected lapel-guard exchange.",
+  "description": "Demi Guard to Half Guard is the recovery when the foot on lapel barrier fails. The bottom player keeps the frames and traps the nearby leg with both legs.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Demi Guard to Half Guard in gi BJJ: learn the starting controls, m
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Demi Guard to Half Guard", "item": "https://bjjgraph.org/Transitions/Demi-Guard-to-Half-Guard" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Demi Guard to Half Guard in gi BJJ: learn the starting controls, m
   "@type": "DefinedTerm",
   "name": "Demi Guard to Half Guard",
   "description": "Demi Guard to Half Guard replaces a failing gi lapel-and-foot connection with a conventional one-leg trap while the bottom player keeps frames against the passer.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

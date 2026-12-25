@@ -1,6 +1,6 @@
 {
   "name": "Americana from Side Control",
-  "description": "Master the Americana from Side Control in BJJ. Complete guide to setup, execution, defense, and safety for this fundamental shoulder lock submission.",
+  "description": "From Side Control, the Americana isolates their near arm under a heavy cross-body pin. Bend it at a right angle, hold the elbow down and rotate the hand.",
   "tags": [
     "bjj",
     "submission",
@@ -19,7 +19,7 @@
     "gi": 68,
     "nogi": 68
   },
-  "summary": "The Americana from Side Control is a figure-four shoulder lock that pins the opponent's bent near arm to the mat and externally rotates the shoulder until they tap, while you maintain a heavy cross-body pin.",
+  "summary": "The Americana from Side Control is a figure-four shoulder lock that pins the opponent's bent near arm to the mat and externally rotates the shoulder to firm resistance, while you maintain a heavy cross-body pin.",
   "overview": "The Americana from Side Control is one of the most fundamental shoulder lock submissions in Brazilian Jiu-Jitsu, representing a cornerstone technique for controlling and finishing opponents from top positions. This submission attacks the shoulder joint through external rotation, creating tremendous pressure on the rotator cuff and surrounding ligaments when applied correctly. The technique's effectiveness stems from the superior control afforded by side control, where the practitioner can isolate the opponent's arm while maintaining heavy pressure and preventing escape.\n\nHistorically known as the \"key lock\" or \"bent armlock,\" the Americana earned its name from its prevalence in American catch wrestling before being integrated into Brazilian Jiu-Jitsu. From side control, the submission is particularly high-percentage because the top player can use their entire body weight to control the opponent's torso while simultaneously attacking the isolated arm. The position allows for excellent control of the opponent's hips and shoulders, making defensive movements extremely difficult once the lock is properly secured.\n\nThe Americana from Side Control exemplifies the principle of positional dominance before submission, as proper side control maintenance is essential for successful execution. The technique serves as both a finishing mechanism and a powerful tool for advancing position, as opponents often expose their backs or give up mount while defending the lock. Understanding this submission provides practitioners with a reliable pathway from control to finish while maintaining dominant position throughout the sequence.",
   "safety_considerations": {
     "injury_risks": [
@@ -178,7 +178,7 @@
   ],
   "attacker": {
     "name": "from Side Control Attacker",
-    "description": "How to execute Americana from Side Control in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "Your cross face and hip control come first in the Side Control Americana. Then take wrist and elbow and keep their elbow on the mat while the hand turns.",
     "overview": "The Americana from Side Control is one of the most fundamental shoulder lock submissions in Brazilian Jiu-Jitsu, representing a cornerstone technique for controlling and finishing opponents from top positions. This submission attacks the shoulder joint through external rotation, creating tremendous pressure on the rotator cuff and surrounding ligaments when applied correctly. The technique's effectiveness stems from the superior control afforded by side control, where the practitioner can isolate the opponent's arm while maintaining heavy pressure and preventing escape.\n\nHistorically known as the \"key lock\" or \"bent armlock,\" the Americana earned its name from its prevalence in American catch wrestling before being integrated into Brazilian Jiu-Jitsu. From side control, the submission is particularly high-percentage because the top player can use their entire body weight to control the opponent's torso while simultaneously attacking the isolated arm. The position allows for excellent control of the opponent's hips and shoulders, making defensive movements extremely difficult once the lock is properly secured.\n\nThe Americana from Side Control exemplifies the principle of positional dominance before submission, as proper side control maintenance is essential for successful execution. The technique serves as both a finishing mechanism and a powerful tool for advancing position, as opponents often expose their backs or give up mount while defending the lock. Understanding this submission provides practitioners with a reliable pathway from control to finish while maintaining dominant position throughout the sequence.",
     "key_principles": [
       "Control the opponent's torso with heavy cross-face pressure and hip control before attacking the arm",
@@ -214,7 +214,7 @@
       {
         "step_number": 3,
         "action": "Secure Wrist and Elbow Control",
-        "description": "Grip the opponent's wrist with your near-side hand using a palm-to-palm grip, with your thumb positioned on the back of their hand. Simultaneously bring your far-side arm over their arm and grip your own wrist, creating a figure-four configuration. Your forearm should slide under their elbow, capturing it securely. The opponent's elbow should now be trapped between your two arms.",
+        "description": "Grip the opponent's wrist with your near-side hand using a palm-to-palm grip, with your thumb positioned on the back of their hand. Simultaneously slide your far-side arm under their arm and grip your own wrist, creating a figure-four configuration. Your forearm should slide under their elbow, capturing it securely. The opponent's elbow should now be trapped between your two arms.",
         "timing": "Complete the grip connection within 1-2 seconds"
       },
       {
@@ -232,7 +232,7 @@
       {
         "step_number": 6,
         "action": "Complete the Shoulder Lock Rotation",
-        "description": "Continue rotating the opponent's hand toward their hip while keeping their elbow stationary near their shoulder. The rotation occurs at the shoulder joint through external rotation. Maintain steady, progressive pressure - NEVER jerk or spike the submission. Keep your chest pressure on their torso to prevent them from rolling with the lock. The submission is complete when their hand approaches their hip and the shoulder reaches maximum safe rotation.",
+        "description": "Continue rotating the opponent's hand toward their hip while keeping their elbow stationary near their shoulder. The rotation occurs at the shoulder joint through external rotation. Maintain steady, progressive pressure - NEVER jerk or spike the submission. Keep your chest pressure on their torso to prevent them from rolling with the lock. The submission is complete when the shoulder gives firm resistance, even if the hand is still away from the hip: hold there and wait for the tap.",
         "timing": "Apply final pressure over 3-5 seconds minimum, stopping immediately on tap"
       }
     ],
@@ -246,19 +246,19 @@
       {
         "counter": "Straightening the arm completely to prevent the elbow bend",
         "effectiveness": "Medium",
-        "your_response": "Use your body weight to collapse their straight arm by driving your chest forward. Alternatively, switch to a straight armbar or transition to mount while they're extended and vulnerable.",
+        "your_response": "Never put your weight on the straight arm: that breaks the elbow. Let the figure-four go and switch to a straight armbar, closed slowly, or transition to mount while they're extended and vulnerable.",
         "targets_outcome": "Side Control/Top"
       },
       {
         "counter": "Rolling toward you to relieve shoulder pressure",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll and transition to mount or take their back as they turn. Maintain the Americana grip throughout the transition and finish from the new position. Keep your weight heavy to make the roll difficult.",
+        "your_response": "Follow their roll and transition to mount or take their back as they turn. Keep the Americana grip without turning it while you both move, and finish slowly from the new position. Keep your weight heavy to make the roll difficult.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Bridging explosively to create space",
         "effectiveness": "Low",
-        "your_response": "Maintain low hips and wide base to counter the bridge. As they bridge, increase downward pressure and continue the rotation. Their bridge actually helps complete the submission by driving their shoulder into the lock.",
+        "your_response": "Maintain low hips and wide base to counter the bridge. As they bridge, stay heavy but do not turn the arm: their bridge drives the shoulder into the lock by itself. Go on slowly once they lie flat again.",
         "targets_outcome": "Side Control/Top"
       },
       {
@@ -410,7 +410,7 @@
       },
       {
         "question": "Americana: how do you counter the three common defenses?",
-        "answer": "The three most common defenses are grabbing their own belt or gi, straightening the arm completely, and rolling toward you to relieve shoulder pressure. Against the belt or gi grip that prevents arm isolation, counter by increasing cross-face pressure to break the grip or threatening mount to force them to release. Against the fully straightened arm that prevents the elbow bend, counter by using your body weight to collapse the straight arm or switching to a straight armbar. Against the roll toward you, counter by following their roll to mount or back control while maintaining your Americana grip, then finishing from the new position. Each defense requires you to maintain control while adapting to their movement rather than abandoning the attack.",
+        "answer": "The three most common defenses are grabbing their own belt or gi, straightening the arm completely, and rolling toward you to relieve shoulder pressure. Against the belt or gi grip that prevents arm isolation, counter by increasing cross-face pressure to break the grip or threatening mount to force them to release. Against the fully straightened arm that prevents the elbow bend, never put your weight on it; switch to a straight armbar and close it slowly. Against the roll toward you, counter by following their roll to mount or back control with your Americana grip closed but not turning, then finishing slowly from the new position. Each defense requires you to maintain control while adapting to their movement rather than abandoning the attack.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -458,7 +458,7 @@
       },
       {
         "question": "Americana: what do you feel, and where, near the breaking point?",
-        "answer": "The Americana primarily attacks the shoulder joint through external rotation, stressing the rotator cuff, shoulder capsule, and glenohumeral ligaments. Specifically it loads the rotator cuff muscles and tendons: supraspinatus, infraspinatus, subscapularis, and teres minor. The breaking point sensation is intense pressure deep in the shoulder joint accompanied by a feeling of the arm being twisted out of its socket. Training partners often describe a sharp, deep pain that differs from muscle fatigue - this is the point where tapping is essential to prevent injury. There is minimal warning before tissue damage occurs once this sensation begins.",
+        "answer": "The Americana primarily attacks the shoulder joint through external rotation, stressing the rotator cuff, shoulder capsule, and glenohumeral ligaments. Specifically it loads the rotator cuff muscles and tendons: supraspinatus, infraspinatus, subscapularis, and teres minor. The breaking point sensation is intense pressure deep in the shoulder joint accompanied by a feeling of the arm being twisted out of its socket. A sharp, deep pain means it is already late: there is minimal warning before tissue damage occurs. As the attacker, stop at the first firm resistance in the joint, hold, and wait for the tap.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -490,13 +490,13 @@
       },
       {
         "question": "Americana stalls in competition: what adjustments get the tap?",
-        "answer": "First, verify your weight distribution - shift more weight forward onto their chest to eliminate any space they're using to relieve pressure. Second, micro-adjust your elbow position by driving your elbows tighter to your own ribs, which increases the leverage on their shoulder. Third, try a slight hip switch where you drive your hip into their ribs while maintaining the grip - this added pressure often breaks defensive stalemates. Finally, consider the step-over variation where you bring your near leg over their head, eliminating their ability to roll and significantly increasing finishing pressure through the changed angle.",
+        "answer": "First, verify your weight distribution - shift more weight forward onto their chest to eliminate any space they're using to relieve pressure. Second, micro-adjust your elbow position by driving your elbows tighter to your own ribs, which increases the leverage on their shoulder. Third, try a slight hip switch where you drive your hip into their ribs while maintaining the grip - this added pressure often breaks defensive stalemates. Finally, consider the step-over variation where you bring your near leg over their head, eliminating their ability to roll and changing the angle. Once the shoulder gives firm resistance, add nothing: hold there and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Weight forward, tight elbows",
         "distractors": {
           "plausible": [
             "Sit up tall for more leverage",
-            "Hold still and wait them out"
+            "Let your elbows drift out wide"
           ],
           "trap": [
             "Rise onto your knees to crank"
@@ -506,7 +506,7 @@
       },
       {
         "question": "Americana: how does your grip differ in training and competition?",
-        "answer": "In training, the figure-four grip should be relaxed enough to allow immediate release upon tap, with your grip hand loosely holding your own wrist. The priority is control and safety over maximum pressure. In competition, the grip becomes significantly tighter - your bottom hand grips their wrist firmly with all fingers, and your top hand death-grips your own wrist with your thumb wrapped over. Your elbows squeeze together creating a locked structure. This tighter competition grip makes the finish more secure but also makes release slower, which is why it's inappropriate for training where partner safety requires instant release capability.",
+        "answer": "In training, the figure-four grip should be relaxed enough to allow immediate release upon tap, with your grip hand loosely holding your own wrist. The priority is control and safety over maximum pressure. In competition, the grip becomes significantly tighter - your bottom hand grips their wrist firmly with all fingers, and your top hand death-grips your own wrist with your thumb wrapped over. Your elbows squeeze together creating a locked structure. This tighter grip also makes the release slower, so it is not for training, and in competition too you must be ready to open it at the tap.",
         "safety_critical": true,
         "answer_line": "Training loose, comp grip tight",
         "distractors": {
@@ -542,7 +542,7 @@
   },
   "defender": {
     "name": "from Side Control Defender",
-    "description": "How to defend against Americana from Side Control in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Under Side Control, stop the Americana early by holding your own collar, belt or biceps with the near hand, and turn toward them if they reach for it.",
     "overview": "Defending the Americana from Side Control requires early recognition and disciplined arm positioning to prevent your opponent from isolating your near-side arm and establishing the figure-four grip. The primary defensive challenge is that you are already in a disadvantaged position under side control, meaning your opponent has weight advantage, control of your upper body through cross-face pressure, and the ability to attack your arm while maintaining positional dominance. Effective defense begins long before the submission is locked - it starts with proper arm placement and awareness of the isolation sequence.\n\nThe critical defensive window is during the grip establishment phase. Once your opponent secures the figure-four and achieves the 90-degree arm configuration, escape becomes exponentially more difficult and the risk of injury increases significantly. Your defensive strategy should focus on preventing the initial wrist capture, keeping your elbow tight to your body, and using your free arm and hip movement to disrupt the setup rather than simply resisting the rotation. Understanding that the Americana creates a dilemma between defending the submission and escaping the position is essential - the most effective defenses address both threats simultaneously by using the opponent's commitment to the submission as an opportunity to recover guard or reverse position.",
     "key_principles": [
       "Keep your near-side elbow glued to your ribs and your hand gripping your own collar, belt, or opposite shoulder to prevent wrist isolation",
@@ -554,7 +554,7 @@
     ],
     "recognition_cues": [
       "Opponent's near-side hand slides underneath your elbow or grabs your wrist while maintaining side control, indicating the beginning of arm isolation",
-      "Opponent shifts their weight forward and removes their cross-face to bring their far arm over your trapped arm, signaling figure-four grip establishment",
+      "Opponent shifts their weight forward and removes their cross-face to slide their far arm under your trapped arm, signaling figure-four grip establishment",
       "You feel your wrist being pinned to the mat while simultaneous pressure appears under your elbow from their forearm threading through",
       "Opponent begins walking their grip toward your head, repositioning your elbow in line with your shoulder to create the 90-degree angle"
     ],
@@ -568,7 +568,7 @@
       },
       {
         "action": "Bridge and turn into your opponent while they establish the figure-four, threading your trapped arm across their body",
-        "when_to_use": "During the grip transition phase when the opponent lifts their weight to bring their far arm over yours, creating a momentary base weakness",
+        "when_to_use": "During the grip transition phase when the opponent lifts their weight to slide their far arm under yours, creating a momentary base weakness",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You recover to closed guard or half guard by using their submission commitment to create space for hip escape",
         "risk": "If mistimed, the turn can accelerate the submission by placing your shoulder in a worse angle for the lock"
@@ -670,8 +670,8 @@
         "answer_line": "Shoulder torque you can't relieve",
         "distractors": {
           "plausible": [
-            "When your elbow leaves the mat",
-            "The moment the figure-four locks"
+            "When the shoulder pain turns sharp",
+            "After one more bridge attempt"
           ],
           "trap": [
             "Wait until you feel the pop"
@@ -681,7 +681,7 @@
       },
       {
         "question": "Americana, wrist caught but no figure-four yet: how do you stop it?",
-        "answer": "With only wrist control established, you have a critical window before the figure-four locks. First, immediately grip your own opposite bicep or collar with the captured hand, creating a two-on-one defensive structure they must break. Second, use your free arm to frame against their hip and begin a hip escape to create distance. Third, bridge toward them to prevent them from sliding their far arm over yours to complete the figure-four. The combination of defensive grip, hip movement, and closing the distance makes it extremely difficult for them to complete the grip configuration needed for the submission.",
+        "answer": "With only wrist control established, you have a critical window before the figure-four locks. First, immediately grip your own opposite bicep or collar with the captured hand, creating a two-on-one defensive structure they must break. Second, use your free arm to frame against their hip and begin a hip escape to create distance. Third, bridge toward them to prevent them from sliding their far arm under yours to complete the figure-four. The combination of defensive grip, hip movement, and closing the distance makes it extremely difficult for them to complete the grip configuration needed for the submission.",
         "safety_critical": false,
         "answer_line": "Grip bicep, frame, hip escape",
         "distractors": {
@@ -726,7 +726,7 @@
       {
         "phase": "Phase 3: Late-Stage Defense and Escape Integration",
         "focus": "Escaping partially locked submissions through body movement",
-        "description": "Partner establishes the figure-four grip but does not apply full rotation. Practice bridging toward the opponent, turning into them, and using hip escapes to recover guard while the grip is in place. Learn to combine submission defense with positional escape. Partner increases resistance to 70% progressively."
+        "description": "Partner establishes the figure-four grip, turns nothing, and lets go if your shoulder begins to turn. Practice bridging toward the opponent, turning into them, and using hip escapes to recover guard while the grip is in place. Learn to combine submission defense with positional escape. Partner increases resistance to 70% progressively."
       },
       {
         "phase": "Phase 4: Live Situational Defense",

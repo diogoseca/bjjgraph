@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Control | BJJ Position Guide | BJJ Graph"
-description: "Master Triangle Control in BJJ. Dominant submission platform with 75% finish rate at advanced levels. Complete guide to setup, control, and submission chains."
+description: "Triangle Control locks the legs around the neck and one arm. Knees together and the head pulled down keep the choke close, with the armbar and omoplata next."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle Control in BJJ. Dominant submission platform with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Control",
-  "description": "Master Triangle Control in BJJ. Dominant submission platform with 75% finish rate at advanced levels. Complete guide to setup, control, and submission chains.",
+  "description": "Triangle Control locks the legs around the neck and one arm. Knees together and the head pulled down keep the choke close, with the armbar and omoplata next.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Triangle Control in BJJ. Dominant submission platform with 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Triangle Control", "item": "https://bjjgraph.org/Positions/Triangle-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Triangle Control in BJJ. Dominant submission platform with 
   "@type": "DefinedTerm",
   "name": "Triangle Control",
   "description": "Triangle Control is a guard-based submission position where one leg traps the opponent's neck and the other locks over it in a figure-four, isolating one arm to compress the carotids and anchor a chain of chokes, armbars, and omoplatas.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 
@@ -80,7 +80,7 @@ The triangle choke has evolved significantly since its popularization in competi
 ## Key Principles
 
 
-- Maintain tight triangle lock with ankles crossed behind opponent's neck, squeezing knees together to compress carotid arteries while using full leg engagement rather than just ankle pressure
+- Maintain tight triangle lock, one shin across the back of opponent's neck and its ankle behind the other knee, squeezing knees together to compress carotid arteries while using full leg engagement rather than just ankle pressure
 
 - Create and maintain perpendicular angle (30-45 degrees off centerline) with choking leg's knee directed toward trapped shoulder to optimize arterial compression geometry
 
@@ -119,7 +119,7 @@ The triangle choke has evolved significantly since its popularization in competi
 ### Key Principles
 
 
-- Maintain tight triangle lock with ankles crossed behind opponent's neck, squeezing knees together to compress carotid arteries using full leg engagement
+- Maintain tight triangle lock, one shin across the back of opponent's neck and its ankle behind the other knee, squeezing knees together to compress carotid arteries using full leg engagement
 
 - Keep hips angled 30-45 degrees off centerline with choking leg's knee directed toward trapped shoulder for optimal compression geometry
 
@@ -161,7 +161,7 @@ The triangle choke has evolved significantly since its popularization in competi
 
 - ❌ **Crossing legs too low on opponent's back instead of high behind the neck**
   - Consequence: Reduces choking pressure significantly and allows opponent to posture up and begin escape sequences
-  - ✅ Correction: Lock triangle as high as possible behind opponent's neck, pulling their head down while crossing ankles tightly
+  - ✅ Correction: Lock triangle as high as possible behind opponent's neck, pulling their head down while tucking the ankle tight behind the other knee
 
 - ❌ **Maintaining body position parallel to opponent instead of angling off to the side**
   - Consequence: Creates weak choking angle that opponent can defend indefinitely through posture maintenance
@@ -239,7 +239,7 @@ The triangle choke has evolved significantly since its popularization in competi
   - ✅ Correction: Maintain facing toward opponent's hips and work escape sequences systematically—any rotation should be part of a complete escape technique, not a panic reaction
 
 - ❌ **Holding breath or creating tension in neck and shoulders due to panic response**
-  - Consequence: Accelerates fatigue, reduces problem-solving ability, and makes the choke feel tighter than it may actually be, leading to premature tapping
+  - Consequence: Accelerates fatigue, and reduces problem-solving ability
   - ✅ Correction: Practice controlled breathing even under pressure, relax shoulders while maintaining active defensive frames, and trust systematic escape progressions
 
 - ❌ **Allowing opponent to control the trapped arm and isolate it across their body**

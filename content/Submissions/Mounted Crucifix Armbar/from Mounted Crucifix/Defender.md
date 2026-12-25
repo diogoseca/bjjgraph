@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix Armbar from Mounted Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand clasp defense, bridge timing, escape strategies, and survival tactics from this dangerous position."
+description: "The Mounted Crucifix Armbar attacks an arm that is already trapped. Bend the elbow when they grip your wrist, and bridge toward them as their hips turn."
 ---
 
 
@@ -75,7 +75,7 @@ description: "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand 
       "name": "When should you tap to a Mounted Crucifix Armbar, and why does that differ from a standard armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap the instant you feel the arm reach full extension against the attacker's hips with their legs locked around the arm. The tap decision differs from standard armbar because: (1) your normal armbar escape techniques (hitchhiker, stack, turn) are unavailable due to crucifix arm traps, (2) the attacker needs less force to finish because your defensive resistance is mechanically compromised, and (3) your ability to tap physically may be limited since your primary hand is trapped—be prepared to use verbal tap or foot tap immediately. There is no ego-worthy reason to fight a fully locked armbar from mounted crucifix."
+        "text": "Tap the instant your arm is pulled straight and you cannot bend it again at once, with the attacker's legs locked around it. The tap decision differs from standard armbar because: (1) your normal armbar escape techniques (hitchhiker, stack, turn) are unavailable due to crucifix arm traps, (2) the attacker needs less force to finish because your defensive resistance is mechanically compromised, and (3) your ability to tap physically may be limited since your primary hand is trapped—be prepared to use verbal tap or foot tap immediately. There is no ego-worthy reason to fight a fully locked armbar from mounted crucifix."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix Armbar from Mounted Crucifix Defender",
-  "description": "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand clasp defense, bridge timing, escape strategies, and survival tactics from this dangerous position.",
+  "description": "The Mounted Crucifix Armbar attacks an arm that is already trapped. Bend the elbow when they grip your wrist, and bridge toward them as their hips turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Defend the Mounted Crucifix Armbar in BJJ. Recognition cues, hand 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Mounted Crucifix Armbar from Mounted Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar-from-Mounted-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar/from-Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar-from-Mounted-Crucifix/Defender"
+      "item": "https://bjjgraph.org/Submissions/Mounted-Crucifix-Armbar/from-Mounted-Crucifix/Defender"
     }
   ]
 }
@@ -352,7 +352,7 @@ Partner establishes mounted crucifix and slowly initiates the armbar sequence. P
 Partner initiates the armbar at moderate speed. Practice bending the elbow and clasping hands as soon as wrist control is felt, while keeping your free arm defending the neck. Focus on defensive positioning rather than escape. Partner provides enough pressure to test your defense but does not complete the submission.
 
 **Phase 3: Bridge Timing** - Explosive bridge execution during the hip pivot window
-Partner executes the full armbar sequence at realistic speed. Practice timing the explosive bridge to the exact moment of the hip pivot. Partner provides feedback on timing accuracy. Progress from telegraphed pivots to normal-speed pivots as timing improves.
+Partner executes the full armbar sequence at realistic speed. Practice timing the explosive bridge to the exact moment of the hip pivot. Partner provides feedback on timing accuracy. Progress from telegraphed pivots to normal-speed pivots as timing improves. Partner stops the moment the arm is straight; then tap.
 
 **Phase 4: Live Defense** - Full-speed defense with progressive resistance and escape completion
 Defend the mounted crucifix armbar in live sparring scenarios. Partner hunts the armbar with full technique while you integrate recognition, defensive positioning, and bridge timing into a complete defensive response. Emphasize tapping early when defense fails rather than fighting through locked submissions.

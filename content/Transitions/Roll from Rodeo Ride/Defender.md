@@ -4,7 +4,7 @@
 
 ---
 title: "Roll from Rodeo Ride Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Roll from Rodeo Ride in BJJ. Learn recognition cues, prevention strategies, and how to capitalize on rolling escape attempts from Rodeo Ride top position."
+description: "Roll from Rodeo Ride needs a posting arm, so control the near one from on top. Keep your hips heavy on their back and post your far leg wide to block the turn."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Roll from Rodeo Ride in BJJ. Learn recognition 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Roll from Rodeo Ride Defender",
-  "description": "Defend against the Roll from Rodeo Ride in BJJ. Learn recognition cues, prevention strategies, and how to capitalize on rolling escape attempts from Rodeo Ride top position.",
+  "description": "Roll from Rodeo Ride needs a posting arm, so control the near one from on top. Keep your hips heavy on their back and post your far leg wide to block the turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against the Roll from Rodeo Ride in BJJ. Learn recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

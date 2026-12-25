@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey, masterListSeam } from "../dsl"
+import { barTakes, journey, masterListSeam } from "../dsl"
 
 /** THE CARD'S HEADER IS A PLAIN ROW, AND NOTHING ON THE OPEN CARD LEADS TO THE LIST (U280 d, the owner, 10 Dec 2026: "There is
  * no way to the list or to Compare practice choices until the daily goal is met - there shouldnt ever be, those are now forgone
@@ -61,6 +61,7 @@ const TITLE = "[data-master-card] [data-master-row][data-on]"
 
 /** a press at the control's measured centre, which must be the control under the point (as practice-card-first.spec.ts) */
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  await barTakes(page)
   await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
     const el = document.querySelector(sel) as HTMLElement | null
@@ -289,17 +290,17 @@ for (const v of [{ w: 1440, h: 900 }, { w: 390, h: 844 }]) {
       const onCard = () => page.evaluate(() => ({ list: !!(window as W).__neural._session.list, card: document.querySelectorAll("[data-master-card]").length,
         dock: !!(document.querySelector("[data-master-dock]") as HTMLElement | null)?.offsetParent }))
       await page.locator("[data-master-dock] .mr").focus()
-      await page.keyboard.press("Enter")
+      await barTakes(page); await page.keyboard.press("Enter")
       await expect(page.locator("[data-master-dock] [data-mini-got]"), "R5: ⏎ on the card's Show shows its answer, as on a card").toBeVisible()
       expect(await onCard(), "R5: after ⏎ on the card, no list: the card is still open").toEqual({ list: false, card: 1, dock: true })
       expect(await listOnScreen(page), "R5: after ⏎ on the card, no control of the list is on screen").toEqual([])
-      await page.keyboard.press("Space")
+      await barTakes(page); await page.keyboard.press("Space")
       await page.waitForTimeout(300)
       expect(await onCard(), "R5: after Space on the card, no list: the card is still open").toEqual({ list: false, card: 1, dock: true })
       expect(await listOnScreen(page), "R5: after Space on the card, no control of the list is on screen").toEqual([])
       // the fold (the head's own press, by the keyboard) gives the sidebar back: no longer inert
       await page.locator(".ng-drawer-brand").focus()
-      await page.keyboard.press("Enter")
+      await barTakes(page); await page.keyboard.press("Enter")
       await expect(page.locator("[data-practice-page]"), "the head folds the card").toHaveCount(0)
       expect(await page.evaluate(() => (document.querySelector(".ng-learning-list") as HTMLElement).inert), "the sidebar is live again once the card folds").toBe(false)
     })
@@ -384,8 +385,8 @@ test.describe("a Guess the moves card at 390x631, its place a long one", () => {
   test("LAB PARITY (G8): \"from Standing Position Bottom?\" on one line, the line's whole width its own (U280 d)", async ({ page }) => {
     // moves due at Standing Position, bottom, itself (six of its dealt moves, no card answered): the day's first place on either
     // side of the price's race, so its cloze is the first ask whether the value is priced before the press (the page opens on the
-    // priced plan's first place, as the button does) or lands after the card opened (the late swap opens the same place since
-    // v1.400.0's landing fix); both sides forced, 3 of 3 each (14 Dec). Its line is 261 px at 18 px (measured 10 Dec, and 14 Dec)
+    // priced plan's first place, as the button does) or lands after the card opened (which stays, v1.424.4); both sides forced,
+    // 3 of 3 each (14 Dec). Its line is 261 px at 18 px (measured 10 Dec, and 14 Dec)
     const j = await moves(page, ["Standing Position|Bottom"])
     await open(page, j, true, true)
     const seat = await page.evaluate(() => (window as W).__neural._session.czOpen as string)

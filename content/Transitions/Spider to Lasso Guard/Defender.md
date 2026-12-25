@@ -4,7 +4,7 @@
 
 ---
 title: "Spider to Lasso Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Spider to Lasso Guard transition in BJJ. Learn recognition cues, counter timing, grip breaking, and passing strategies to prevent guard upgrades."
+description: "Spider to Lasso Guard shows itself when a foot leaves your bicep. Break the sleeve grip, or pull that elbow to your hip so no shin can thread under the arm."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the Spider to Lasso Guard transition in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider to Lasso Guard Defender",
-  "description": "Defend against the Spider to Lasso Guard transition in BJJ. Learn recognition cues, counter timing, grip breaking, and passing strategies to prevent guard upgrades.",
+  "description": "Spider to Lasso Guard shows itself when a foot leaves your bicep. Break the sleeve grip, or pull that elbow to your hip so no shin can thread under the arm.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against the Spider to Lasso Guard transition in BJJ. Learn 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

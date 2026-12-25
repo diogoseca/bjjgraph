@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Shrimp from S Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Frame and Shrimp escape from S Mount bottom. Master framing mechanics, hip escape timing, and half guard recovery to escape this dangerous submission position."
+description: "In Frame and Shrimp from S Mount, frame the hip bone, not the thigh. A short bridge starts the shrimps, then a knee goes in and both legs catch Half Guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Frame and Shrimp escape from S Mount bottom. Master fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Shrimp from S Mount Attacker",
-  "description": "Execute the Frame and Shrimp escape from S Mount bottom. Master framing mechanics, hip escape timing, and half guard recovery to escape this dangerous submission position.",
+  "description": "In Frame and Shrimp from S Mount, frame the hip bone, not the thigh. A short bridge starts the shrimps, then a knee goes in and both legs catch Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the Frame and Shrimp escape from S Mount bottom. Master fr
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

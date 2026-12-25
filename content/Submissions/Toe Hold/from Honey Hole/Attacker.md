@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Honey Hole Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the toe hold from Honey Hole position. Step-by-step finishing mechanics, grip transitions, counter responses, and progressive training drills."
+description: "The Toe Hold from Honey Hole starts as a heel attack, so keep threatening it. Your crossing leg pins the hip while you take the toes and turn the foot inward."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Learn to execute the toe hold from Honey Hole position. Step-by-st
     {
       "@type": "HowToStep",
       "name": "Apply controlled rotational pressure",
-      "text": "Begin slow, steady rotational pressure by driving your elbows toward your own ribs while twisting the foot inward. The pressure attacks the ankle ligaments, midfoot joints, and Lisfranc joint simultaneously. Apply pressure over 5-7 seconds minimum. Never jerk or snap.",
+      "text": "Begin slow, steady rotational pressure by driving your elbows toward your own ribs while twisting the foot inward. The pressure attacks the ankle ligaments, midfoot joints, and Lisfranc joint simultaneously. Take 5-7 seconds minimum, and turn only until the slack is gone. Never jerk or snap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish",
-      "text": "Continue steady pressure until the opponent taps. If resistance continues, increase pressure gradually while maintaining your leg triangle. Your body weight should assist the finish by settling your hips slightly forward. Be ready to release immediately upon any tap signal.",
+      "text": "Hold steady pressure and wait for the tap. If no tap comes, add nothing: keep your leg triangle and ask them, or let go. Let your body weight hold the pressure for you, with your hips settled slightly forward. Be ready to release immediately upon any tap signal.",
       "position": 7
     }
   ],
@@ -109,7 +109,7 @@ description: "Learn to execute the toe hold from Honey Hole position. Step-by-st
       "name": "What is the most common finishing error when applying the toe hold from Honey Hole?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common finishing error is applying rotational pressure too quickly. Practitioners accustomed to heel hooks apply sudden twisting force, but the smaller joints of the foot fail with less force and less warning than knee ligaments. The toe hold requires 5-7 seconds of gradual pressure. Rushing the finish risks serious injury to training partners and also reduces mechanical efficiency since the figure-four works best with steady progressive torque."
+        "text": "The most common finishing error is applying rotational pressure too quickly. Practitioners accustomed to heel hooks apply sudden twisting force, but the smaller joints of the foot fail with little force and almost no warning. The toe hold requires 5-7 seconds of gradual pressure. Rushing the finish risks serious injury to training partners and also reduces mechanical efficiency since the figure-four works best with steady progressive torque."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Learn to execute the toe hold from Honey Hole position. Step-by-st
       "name": "They straighten the trapped leg during your toe hold from honey hole—what do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A straightening leg actually improves your toe hold mechanics by removing the protective bend that absorbs rotational force. Maintain your figure-four grip and continue applying medial rotation. However, also recognize that leg straightening may indicate the opponent is attempting to push off your hip to create escape space. Counter by driving your crossing leg deeper across their hip and scooting your hips forward to close the distance before they can extend fully."
+        "text": "A straightening leg takes away the bend that absorbs the turn, so ankle and knee are loaded much sooner: stop turning. Leg straightening may also mean the opponent is about to push off your hip to create escape space. Drive your crossing leg deeper across their hip and scoot your hips forward to close the distance before they can extend fully. If the leg goes straight, let the toe hold go."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to execute the toe hold from Honey Hole position. Step-by-st
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Honey Hole Attacker",
-  "description": "Learn to execute the toe hold from Honey Hole position. Step-by-step finishing mechanics, grip transitions, counter responses, and progressive training drills.",
+  "description": "The Toe Hold from Honey Hole starts as a heel attack, so keep threatening it. Your crossing leg pins the hip while you take the toes and turn the foot inward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the toe hold from Honey Hole position. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Honey-Hole/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Honey-Hole/Attacker"
     }
   ]
 }
@@ -277,8 +277,8 @@ Executing the toe hold from Honey Hole requires maintaining your inside leg tria
 3. **Release heel grip and locate foot**: Release your heel hook grip and immediately reach for the opponent's toes and ball of foot with your primary hand. Wrap your fingers around the outside of the foot from the toe side, cupping across all five toes. This transition must be decisive—hesitation gives the defender time to extract their leg. (Timing: Under 1 second for grip transition)
 4. **Establish figure-four grip**: Secure the figure-four by grabbing your own wrist with your free hand, creating a kimura-style configuration on the foot. Your forearm crosses the sole of the foot with your wrist positioned at the ball. The figure-four multiplies your rotational force through mechanical advantage. (Timing: 1-2 seconds to lock the grip)
 5. **Align rotational angle**: Position your arms so the rotational force will twist the foot medially, toward the center of the opponent's body. Pull the toes toward your chest slightly to take up slack. Your elbows should be close to your ribs to maximize leverage through the figure-four configuration. (Timing: 1 second for alignment)
-6. **Apply controlled rotational pressure**: Begin slow, steady rotational pressure by driving your elbows toward your own ribs while twisting the foot inward. The pressure attacks the ankle ligaments, midfoot joints, and Lisfranc joint simultaneously. Apply pressure over 5-7 seconds minimum. Never jerk or snap. (Timing: 5-7 seconds minimum application)
-7. **Complete the finish**: Continue steady pressure until the opponent taps. If resistance continues, increase pressure gradually while maintaining your leg triangle. Your body weight should assist the finish by settling your hips slightly forward. Be ready to release immediately upon any tap signal. (Timing: 2-5 seconds to finish after pressure begins)
+6. **Apply controlled rotational pressure**: Begin slow, steady rotational pressure by driving your elbows toward your own ribs while twisting the foot inward. The pressure attacks the ankle ligaments, midfoot joints, and Lisfranc joint simultaneously. Take 5-7 seconds minimum, and turn only until the slack is gone. Never jerk or snap. (Timing: 5-7 seconds minimum application)
+7. **Complete the finish**: Hold steady pressure and wait for the tap. If no tap comes, add nothing: keep your leg triangle and ask them, or let go. Let your body weight hold the pressure for you, with your hips settled slightly forward. Be ready to release immediately upon any tap signal. (Timing: Hold without turning further; let go at once at the tap)
 
 
 </section>
@@ -329,7 +329,7 @@ Executing the toe hold from Honey Hole requires maintaining your inside leg tria
 ### 3. Applying rotational pressure too quickly or jerking the foot
 
 - **Consequence**: Sudden force causes immediate ligament tears or fractures before the opponent can tap, potentially causing serious injury to a training partner
-- **Correction**: Apply pressure over 5-7 seconds minimum. The toe hold should feel like steadily increasing torque, not a sudden twist. Your training partner needs time to recognize the pressure and tap.
+- **Correction**: Apply pressure over 5-7 seconds minimum. The toe hold should feel like one slow turn that ends where the slack is gone, not a sudden twist. Your training partner needs time to recognize the pressure and tap.
 
 ### 4. Telegraphing the transition by looking at the foot or adjusting body position before releasing heel grip
 
@@ -369,7 +369,7 @@ From established Honey Hole with figure-four grip already set, practice applying
 Partner alternates between hiding heel and exposing it. Practice reading their defense and transitioning between heel hook and toe hold seamlessly. 50% resistance, focusing on the attack chain rather than finishing. 3-minute rounds.
 
 **Live Application** - Positional sparring from Honey Hole with full submission chain
-Positional sparring starting from Honey Hole. Attacker works heel hook and toe hold chain. Defender works all escapes. 70-80% intensity. Focus on applying training-speed toe holds when the opening presents itself. Reset after submission or escape.
+Positional sparring starting from Honey Hole. Attacker works heel hook and toe hold chain. Defender works all escapes. 70-80% intensity. Focus on applying training-speed toe holds when the opening presents itself. Reset after submission or escape. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Loop Choke from Side Control in BJJ. Complete guide to gi collar setup, sprawl finishing mechanics, defensive strategies, and training drills."
+description: "The Loop Choke from Side Control turns your crossface into a grip deep in the far collar. Add the near lapel, then move your hips away to draw it tight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Loop Choke from Side Control in BJJ. Complete guide to 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Side Control",
-  "description": "Master the Loop Choke from Side Control in BJJ. Complete guide to gi collar setup, sprawl finishing mechanics, defensive strategies, and training drills.",
+  "description": "The Loop Choke from Side Control turns your crossface into a grip deep in the far collar. Add the near lapel, then move your hips away to draw it tight.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Loop Choke from Side Control in BJJ. Complete guide to 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Loop Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Loop Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Side-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Loop Choke from Side Control in BJJ. Complete guide to 
   "@type": "DefinedTerm",
   "name": "Loop Choke from Side Control",
   "description": "The Loop Choke from Side Control is a gi blood choke that converts the attacker's crossface into a deep far-collar grip, then sprawls the hips back to draw the lapel tight across both carotid arteries for the finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -188,7 +188,7 @@ Practitioners who develop this technique gain a powerful addition to their side 
 
 - **Create diagonal pulling vectors for bilateral compression**: Pull your deep collar grip toward your same-side hip while drawing the near lapel grip across their ...
 
-- **Apply controlled finishing pressure with shoulder drive**: Gradually increase choking pressure by continuing the hip sprawl while driving your shoulder into th...
+- **Apply controlled finishing pressure**: Gradually increase choking pressure by continuing the hip sprawl with your shoulder low beside their...
 
 
 ### Common Mistakes

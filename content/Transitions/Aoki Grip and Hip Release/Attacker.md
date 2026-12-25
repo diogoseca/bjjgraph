@@ -4,7 +4,7 @@
 
 ---
 title: "Aoki Grip and Hip Release Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The caught player releases the Aoki foot grip early, frees the hip connection, and confirms top Ashi Garami or facing open guard before attempting another action."
+description: "For the Aoki Grip and Hip Release, act while your foot and knee carry no load. Open their grip before you turn your hips, then see if the legs are free."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The caught player releases the Aoki foot grip early, frees the hip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Aoki Grip and Hip Release Attacker",
-  "description": "The caught player releases the Aoki foot grip early, frees the hip connection, and confirms top Ashi Garami or facing open guard before attempting another action.",
+  "description": "For the Aoki Grip and Hip Release, act while your foot and knee carry no load. Open their grip before you turn your hips, then see if the legs are free.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "The caught player releases the Aoki foot grip early, frees the hip
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

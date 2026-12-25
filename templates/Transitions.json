@@ -37,11 +37,11 @@
     },
     "description": {
       "type": "string",
-      "description": "SEO meta description 150-160 characters",
+      "description": "SEO meta description 140-160 characters",
       "minLength": 140,
-      "maxLength": 180,
+      "maxLength": 160,
       "examples": [
-        "Learn Hip Bump Sweep in BJJ. Step-by-step execution from Closed Guard to Mount. Success rates: Beginner 40%, Intermediate 55%, Advanced 70%."
+        "The Hip Bump Sweep goes from Closed Guard to Mount. Break the posture, post a hand, control the arm on the sweeping side and bump the hips at an angle."
       ]
     },
     "tags": {

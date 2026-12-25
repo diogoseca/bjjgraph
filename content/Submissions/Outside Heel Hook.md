@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook | BJJ Submission Family | BJJ Graph"
-description: "Master Outside Heel Hook in BJJ. Safety guide covering proper application, knee rotation mechanics, injury prevention, and defensive strategies from leg entanglements."
+description: "The Outside Heel Hook twists the heel sideways to torque the knee and its ligaments. You control the leg from its outer side, as you do in Outside Ashi-Garami."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Outside Heel Hook in BJJ. Safety guide covering proper appl
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Outside Heel Hook",
-  "description": "Master Outside Heel Hook in BJJ. Safety guide covering proper application, knee rotation mechanics, injury prevention, and defensive strategies from leg entanglements.",
+  "description": "The Outside Heel Hook twists the heel sideways to torque the knee and its ligaments. You control the leg from its outer side, as you do in Outside Ashi-Garami.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Outside Heel Hook in BJJ. Safety guide covering proper appl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master Outside Heel Hook in BJJ. Safety guide covering proper appl
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook",
   "description": "The Outside Heel Hook is a rotational leg-lock that twists the heel laterally to torque the knee, attacked from outside leg entanglements like outside ashi-garami, saddle, and 50-50 and threatening the ACL, MCL, and meniscus within seconds.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

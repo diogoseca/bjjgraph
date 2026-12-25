@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Arm Triangle from Kesa Gatame with step-by-step grip transitions, finishing angles, and chest compression mechanics. Complete attacker and defender guide."
+description: "Kesa Gatame already controls head and arm, so the Arm Triangle drives that trapped arm into their neck. Switch your grip behind the head and walk around."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Arm Triangle from Kesa Gatame with step-by-step grip tr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Kesa Gatame",
-  "description": "Master the Arm Triangle from Kesa Gatame with step-by-step grip transitions, finishing angles, and chest compression mechanics. Complete attacker and defender guide.",
+  "description": "Kesa Gatame already controls head and arm, so the Arm Triangle drives that trapped arm into their neck. Switch your grip behind the head and walk around.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Arm Triangle from Kesa Gatame with step-by-step grip tr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm Triangle from Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Kesa-Gatame" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Arm Triangle from Kesa Gatame with step-by-step grip tr
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Kesa Gatame",
   "description": "The Arm Triangle from Kesa Gatame is a head-and-arm blood choke that turns the scarf hold's existing head-and-arm control into bilateral carotid compression, the opponent's own trapped shoulder sealing one artery while your forearm crushes the other.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -269,7 +269,7 @@ What makes the Kesa Gatame entry particularly dangerous is the head and arm cont
 **Walk-around finish to perpendicular side control**: After establishing the head-and-arm lock from Kesa Gatame, you disengage your hips from the scarf hold angle and walk around to a perpendicular side control position before applying the final squeeze. This provides maximum chest compression and eliminates the space opponents use to breathe or create defensive frames. (When to use: Against larger or more flexible opponents who can create space when you attempt to finish from the initial Kesa Gatame angle)
 
 
-**In-place finish from Kesa Gatame angle**: Instead of walking to perpendicular angle, you finish the arm triangle directly from the Kesa Gatame position by dropping your weight onto the opponent's face and using the scarf hold's inherent chest-to-face pressure to generate the compression. Requires tighter grip and more precise shoulder alignment but preserves the existing control. (When to use: Against smaller opponents or when you have an exceptionally tight grip and do not want to risk losing position during the walk-around)
+**In-place finish from Kesa Gatame angle**: Instead of walking to perpendicular angle, you finish the arm triangle directly from the Kesa Gatame position by lowering your chest slowly onto the opponent's trapped shoulder and upper chest, never onto their face, until both sides of the neck are pressed. Requires tighter grip and more precise shoulder alignment but preserves the existing control. (When to use: Against smaller opponents or when you have an exceptionally tight grip and do not want to risk losing position during the walk-around)
 
 
 

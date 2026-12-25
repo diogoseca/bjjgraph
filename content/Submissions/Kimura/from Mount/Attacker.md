@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kimura from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "A Mount Kimura starts from High Mount. Once your figure four is on, shift toward the trapped arm, raise the elbow and circle the hand down to the hip."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute Kimura from Mount in BJJ. Attacking perspective wit
     {
       "@type": "HowToStep",
       "name": "Finish or Transition",
-      "text": "Continue the circular rotation until opponent taps. If they resist strongly or begin to roll, be prepared to transition: maintain your figure-four grip and follow their roll to take the back, or step over their head into an armbar position. Never release the grip prematurely - the Kimura control allows multiple submission and positional options even if the shoulder lock itself doesn't finish immediately.",
+      "text": "Continue the circular rotation slowly until you feel firm resistance in the joint, then hold there and wait for the tap. If they resist strongly or begin to roll, be prepared to transition: maintain your figure-four grip and follow their roll to take the back, or step over their head into an armbar position. Never release the grip prematurely - the Kimura control allows multiple submission and positional options even if the shoulder lock itself doesn't finish immediately.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "How to execute Kimura from Mount in BJJ. Attacking perspective wit
       "name": "Mounted Kimura in training: why go slow instead of explosive?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The shoulder joint contains multiple vulnerable structures including the rotator cuff tendons, labrum, and joint capsule that can tear or rupture without adequate warning if explosive force is applied. Slow, progressive application over 3-5 seconds allows the training partner to recognize the danger, assess their defense options, and tap safely before structural damage occurs. The shoulder joint's complex anatomy means injury can happen rapidly and without pain signals until damage is already done. Competition-speed application should only occur in competition where both athletes accept this risk."
+        "text": "The shoulder joint contains multiple vulnerable structures including the rotator cuff tendons, labrum, and joint capsule that can tear or rupture without adequate warning if explosive force is applied. Slow, progressive application over 3-5 seconds allows the training partner to recognize the danger, assess their defense options, and tap safely before structural damage occurs. The shoulder joint's complex anatomy means injury can happen rapidly and without pain signals until damage is already done. In competition too the turn stays slow and stops at the first firm resistance."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute Kimura from Mount in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Mount Attacker",
-  "description": "How to execute Kimura from Mount in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "A Mount Kimura starts from High Mount. Once your figure four is on, shift toward the trapped arm, raise the elbow and circle the hand down to the hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Kimura from Mount in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Mount",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Mount/Attacker"
     }
   ]
 }
@@ -293,7 +293,7 @@ The Kimura from Mount represents one of the highest-percentage shoulder lock att
 3. **Create Angle and Establish Base**: Shift your hips and upper body toward the trapped arm side, creating a perpendicular angle to their body. Your chest should now be oriented toward their head rather than directly down on their torso. Maintain one knee tight against their ribs on the trapped arm side while extending the other leg for base. This angle is critical - it aligns your body mechanics for optimal torque application. (Timing: 1-2 seconds for positional adjustment)
 4. **Lift the Elbow and Control Height**: Using your figure-four grip, lift their elbow off the mat while keeping their hand pinned toward their body or the mat. The elbow should rise to approximately the height of their ribcage or slightly higher. This creates the necessary leverage arm for the submission. Keep their wrist close to their body - if their hand moves too far from their torso, the submission loses effectiveness. (Timing: 1-2 seconds)
 5. **Walk Hands Toward Hip**: While maintaining elbow height and grip integrity, begin moving their hand in a circular arc down toward their hip and lower back, driving the wrist behind their body. The motion should be smooth and controlled, rotating the shoulder internally. Your hands move together as a unit - do not pull with one hand more than the other. The pressure increases progressively as you move through the arc. Watch for the tap, which typically comes as their hand passes the line of their hip. (Timing: 3-5 seconds progressive application)
-6. **Finish or Transition**: Continue the circular rotation until opponent taps. If they resist strongly or begin to roll, be prepared to transition: maintain your figure-four grip and follow their roll to take the back, or step over their head into an armbar position. Never release the grip prematurely - the Kimura control allows multiple submission and positional options even if the shoulder lock itself doesn't finish immediately. (Timing: Until tap or transition initiated)
+6. **Finish or Transition**: Continue the circular rotation slowly until you feel firm resistance in the joint, then hold there and wait for the tap. If they resist strongly or begin to roll, be prepared to transition: maintain your figure-four grip and follow their roll to take the back, or step over their head into an armbar position. Never release the grip prematurely - the Kimura control allows multiple submission and positional options even if the shoulder lock itself doesn't finish immediately. (Timing: Hold until the tap or a transition)
 
 
 </section>
@@ -317,10 +317,10 @@ The Kimura from Mount represents one of the highest-percentage shoulder lock att
 
 <p class="section-subtitle">How might your opponent defend against Kimura from Mount?</p>
 
-- **Grabbing their own gi pants or belt (defensive grip)** (Effectiveness: Medium) - Your Response: Maintain pressure and use your bodyweight to break the grip by continuing the circular motion. Alternatively, post your hand on their head and use leverage to force their hand away from their body, then complete the arc down toward their hip and lower back. → Leads to [[Positions/Mount]]
-- **Rolling toward the trapped arm to relieve pressure** (Effectiveness: Low) - Your Response: Follow the roll while maintaining figure-four grip. As they roll, transition your legs to take the back with seat belt control, or use the momentum to transition to a crucifix position. The Kimura grip remains secure throughout the transition. → Leads to [[Positions/Closed Guard]]
-- **Bridging explosively to disrupt base and mount control** (Effectiveness: Medium) - Your Response: Lower your hips and widen your base immediately when you feel the bridge. Post your head on the mat on the trapped arm side to prevent being swept. Keep the figure-four grip locked and maintain elbow height - even if mount is threatened, the submission pressure continues. → Leads to [[Positions/Closed Guard]]
-- **Straightening the trapped arm to prevent rotation** (Effectiveness: Low) - Your Response: If they straighten the arm, you gain access to a straight armbar. Simply adjust your angle, bring your leg over their face, and fall back for the armbar. The Kimura grip naturally transitions to armbar control when they extend. → Leads to [[Positions/Mount]]
+- **Grabbing their own gi pants or belt (defensive grip)** (Effectiveness: Medium) - Your Response: Keep the figure-four closed and open their grip first; do not break it by turning the shoulder harder, because the arm flies through when the grip opens. Alternatively, post your hand on their head and take their hand away from their body; stop when the grip opens, then complete the arc slowly down toward their hip and lower back. → Leads to [[Positions/Mount]]
+- **Rolling toward the trapped arm to relieve pressure** (Effectiveness: Low) - Your Response: Follow the roll while maintaining figure-four grip. As they roll, transition your legs to take the back with seat belt control, or use the momentum to transition to a crucifix position. Keep the Kimura grip without turning the shoulder while you both move. → Leads to [[Positions/Closed Guard]]
+- **Bridging explosively to disrupt base and mount control** (Effectiveness: Medium) - Your Response: Lower your hips and widen your base immediately when you feel the bridge. Post your head on the mat on the trapped arm side to prevent being swept. Keep the figure-four grip locked, but do not turn it while they bridge: the bridge itself loads the shoulder. Go on slowly once they lie flat again. → Leads to [[Positions/Closed Guard]]
+- **Straightening the trapped arm to prevent rotation** (Effectiveness: Low) - Your Response: If they straighten the arm, you gain access to a straight armbar. Simply adjust your angle, bring your leg over their face, and sit back slowly for the armbar, without lifting: the arm is straight already. The Kimura grip naturally transitions to armbar control when they extend. → Leads to [[Positions/Mount]]
 - **Using free hand to push your face or create distance** (Effectiveness: Low) - Your Response: Pin their pushing hand with your head pressure or trap it with your free knee. Alternatively, threaten to transition your attack to their free arm, forcing them to retract the defensive hand. Your mount control and figure-four grip remain primary throughout. → Leads to [[Positions/Mount]]
 
 
@@ -360,7 +360,7 @@ The Kimura from Mount represents one of the highest-percentage shoulder lock att
 ### 6. Applying explosive or jerking rotational pressure
 
 - **Consequence**: CRITICAL SAFETY VIOLATION: Can cause immediate rotator cuff tear, shoulder dislocation, or labrum damage without giving opponent time to tap safely
-- **Correction**: ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum in training. The submission should build gradually, allowing clear opportunity to tap. Save competition speed for competition only.
+- **Correction**: ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum. The submission should build gradually, allowing clear opportunity to tap. Stop at the first firm resistance and hold, in competition too.
 
 ### 7. Continuing pressure after hearing popping or clicking sounds from shoulder
 

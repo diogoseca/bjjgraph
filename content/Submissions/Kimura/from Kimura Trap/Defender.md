@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Kimura Trap Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Kimura from Kimura Trap. Recognition cues, grip defense techniques, and systematic escape pathways for BJJ practitioners at all levels."
+description: "Against a Kimura from Kimura Trap, keep your elbow on your ribs and clasp your hands before they find the angle, or straighten the arm and pull it out."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Learn to defend and escape the Kimura from Kimura Trap. Recognitio
     {
       "@type": "HowToStep",
       "name": "Bridge explosively toward the Kimura side to disrupt the attacker's angle and create positional scramble",
-      "text": "When the attacker commits weight forward to create finishing pressure, narrowing their base and becoming vulnerable to being rolled If successful: Relieves immediate shoulder pressure, disrupts the finishing angle, and may create opportunity to recover position or reverse",
+      "text": "When the attacker commits weight forward before the arm turns, narrowing their base and becoming vulnerable to being rolled; once it turns, do not bridge: tap If successful: Relieves immediate shoulder pressure, disrupts the finishing angle, and may create opportunity to recover position or reverse",
       "position": 3
     }
   ],
@@ -69,7 +69,7 @@ description: "Learn to defend and escape the Kimura from Kimura Trap. Recognitio
       "name": "At what point should you tap to a Kimura rather than continue defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel sharp pain in the shoulder, when your hand has been driven past your hip line and you cannot arrest the rotational force, or when you have lost your defensive grip and the attacker has full rotational control of your arm. In training, tap early and tap often—shoulder injuries from Kimura submissions are among the most devastating in BJJ, potentially requiring surgical repair with recovery periods of six to twelve months. There is no tactical advantage worth risking a shoulder reconstruction."
+        "text": "Tap immediately when you cannot arrest the rotational force, at the latest when your hand is driven past your hip line, or when you have lost your defensive grip and the attacker has full rotational control of your arm. Do not wait for sharp pain. Tap early and tap often—shoulder injuries from Kimura submissions are among the most devastating in BJJ, potentially requiring surgical repair with recovery periods of six to twelve months. There is no tactical advantage worth risking a shoulder reconstruction."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Learn to defend and escape the Kimura from Kimura Trap. Recognitio
       "name": "Your clasped grip is being peeled apart: what is your next defensive option?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before your grip is fully broken, transition to your next defensive layer. Bridge explosively toward the Kimura side to disrupt the attacker's angle while simultaneously attempting to straighten your trapped arm to slip through the figure-four. If the arm straightens, immediately pull it to your chest and begin guard recovery through knee shield insertion. If the bridge fails to create separation, tuck the elbow tight to your ribs and use body rotation to face the attacker."
+        "text": "Before your grip is fully broken, transition to your next defensive layer. Bridge explosively toward the Kimura side to disrupt the attacker's angle while simultaneously attempting to straighten your trapped arm to slip through the figure-four. If the arm straightens, immediately pull it to your chest and begin guard recovery through knee shield insertion. If the bridge fails to create separation, tuck the elbow tight to your ribs and use body rotation to face the attacker. Once the arm turns, stop all this and tap."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "Learn to defend and escape the Kimura from Kimura Trap. Recognitio
       "name": "Why roll toward the attacker rather than away when their north-south figure-four is locked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rolling toward the attacker (into the Kimura) follows the direction of rotational force, which reduces the angle of stress on your shoulder joint. Rolling away from the attacker moves your body in the same direction they are applying rotational pressure, which compounds the torque and accelerates the submission. By rolling into them, you effectively take away their leverage angle and may force them to release the grip to maintain position. Additionally, rolling toward the attacker can expose their back, creating a reversal opportunity. This is counterintuitive for many practitioners who instinctively try to move away from danger, but the biomechanics of the Kimura make rolling toward the attacker the safer and more effective defensive option."
+        "text": "Rolling toward the attacker (into the Kimura) follows the direction of rotational force, which reduces the angle of stress on your shoulder joint. Rolling away from the attacker moves your body in the same direction they are applying rotational pressure, which compounds the torque and accelerates the submission. By rolling into them, you effectively take away their leverage angle and may force them to release the grip to maintain position. Additionally, rolling toward the attacker can expose their back, creating a reversal opportunity. This is counterintuitive for many practitioners who instinctively try to move away from danger, but the biomechanics of the Kimura make rolling toward the attacker the safer and more effective defensive option. Do it before the arm turns; if the pressure on your shoulder stays, tap."
       }
     }
   ]
@@ -106,7 +106,7 @@ description: "Learn to defend and escape the Kimura from Kimura Trap. Recognitio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Kimura Trap Defender",
-  "description": "Learn to defend and escape the Kimura from Kimura Trap. Recognition cues, grip defense techniques, and systematic escape pathways for BJJ practitioners at all levels.",
+  "description": "Against a Kimura from Kimura Trap, keep your elbow on your ribs and clasp your hands before they find the angle, or straighten the arm and pull it out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -131,19 +131,19 @@ description: "Learn to defend and escape the Kimura from Kimura Trap. Recognitio
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Kimura Trap",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kimura-Trap"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kimura-Trap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kimura-Trap/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kimura-Trap/Defender"
     }
   ]
 }
@@ -233,7 +233,7 @@ Defending the Kimura from Kimura Trap requires early recognition that the attack
 - Keep the trapped elbow pinned to your ribcage as your primary structural defense—the finish requires the elbow to be separated from the body
 - Use strong clasping grips (gable grip or S-grip) as your first defensive layer to prevent arm rotation behind your back
 - Create counter-movement through bridging toward the Kimura side to disrupt the attacker's angle and pressure
-- Tap immediately when you feel sharp shoulder pain or when your hand has been driven past your hip line and you cannot stop the rotation
+- Tap immediately when you cannot stop the rotation, at the latest when your hand is driven past your hip line; do not wait for shoulder pain
 - Never sacrifice neck exposure or back position while defending the Kimura—compound problems are worse than a single submission threat
 
 
@@ -263,7 +263,7 @@ Defending the Kimura from Kimura Trap requires early recognition that the attack
 
 ### 3. Bridge explosively toward the Kimura side to disrupt the attacker's angle and create positional scramble
 
-- **When to use**: When the attacker commits weight forward to create finishing pressure, narrowing their base and becoming vulnerable to being rolled
+- **When to use**: When the attacker commits weight forward before the arm turns, narrowing their base and becoming vulnerable to being rolled; once it turns, do not bridge: tap
 - **Targets**: [[Positions/Kimura Trap]]
 - **If successful**: Relieves immediate shoulder pressure, disrupts the finishing angle, and may create opportunity to recover position or reverse
 - **Risk**: Attacker may follow the roll and transition to back control while maintaining the Kimura grip
@@ -279,7 +279,7 @@ Defending the Kimura from Kimura Trap requires early recognition that the attack
 <p class="section-subtitle">How do you escape Kimura from Kimura Trap?</p>
 
 - Straighten the trapped arm to break the figure-four grip configuration, then immediately pull the arm to your chest and recover half guard by inserting a knee shield between your body and the attacker
-- Bridge and roll toward the Kimura side while the attacker is focused on the finishing angle, using the momentum to create a scramble and recover to a neutral or guard position
+- Before the arm turns, bridge and roll toward the Kimura side while the attacker is focused on the finishing angle, using the momentum to create a scramble and recover to a neutral or guard position
 - Use your free arm to push the attacker's hip away while shrimping in the opposite direction, creating enough space to extract your trapped arm or insert your legs for guard recovery
 
 
@@ -323,7 +323,7 @@ Successfully extract the trapped arm by straightening through the figure-four gr
 ### 4. Fighting the submission with ego rather than tapping when the arm is past the point of muscular defense
 
 - **Consequence**: Shoulder dislocation, rotator cuff tear, or ligament damage requiring months of recovery and potentially surgery
-- **Correction**: Tap immediately when sharp pain occurs or when your hand has crossed behind your hip line and you cannot arrest the rotation—positions can be practiced again but shoulder reconstructions cannot be undone
+- **Correction**: Tap immediately when you cannot arrest the rotation, at the latest when your hand crosses behind your hip line, before it hurts—positions can be practiced again but shoulder reconstructions cannot be undone
 
 
 
@@ -342,7 +342,7 @@ Partner establishes Kimura Trap and slowly begins the finishing sequence. Defend
 Partner works the Kimura finish at moderate speed. Defender practices establishing clasping grips, pinning elbow to ribs, and maintaining structural connection between arm and body. Focus on timing the defensive grip establishment with the attacker's finishing attempt. Reset when grip is broken.
 
 **Phase 3: Escape Mechanics** - Extracting arm and recovering position
-Partner applies Kimura from various stages of the finish. Defender practices bridging to disrupt angle, straightening arm to extract from figure-four, and recovering half guard through knee shield insertion. Emphasize smooth transitions between defensive layers as each is overcome.
+Partner sets up the Kimura at various stages and turns nothing while you move. Defender practices bridging to disrupt angle, straightening arm to extract from figure-four, and recovering half guard through knee shield insertion. Emphasize smooth transitions between defensive layers as each is overcome. Then the partner turns slowly; tap as soon as you cannot stop the turn.
 
 **Phase 4: Live Defense** - Defending under progressive resistance
 Full positional sparring starting from Kimura Trap with attacker working genuine finish attempts. Defender applies all defensive layers in sequence: recognition, grip defense, escape mechanics, and appropriate tapping when defense fails. Develop realistic timing and defensive decision-making under pressure.

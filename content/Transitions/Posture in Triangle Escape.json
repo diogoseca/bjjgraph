@@ -1,7 +1,7 @@
 {
   "name": "Posture in Triangle Escape",
   "summary": "Posture in Triangle Escape is the foundational defensive transition where a grappler trapped in a triangle choke uses hip-driven spinal extension and forward stacking pressure to recover posture, relieve arterial compression, and clear into half guard top.",
-  "description": "Master posture recovery to escape triangle chokes in BJJ. Step-by-step guide covering spinal alignment, stacking pressure, and transitions to half guard top.",
+  "description": "Posture in Triangle Escape drives your hips up and forward to sit tall inside their triangle. Tuck your chin, pin your elbow in and hold their hip down.",
   "tags": [
     "triangle escape",
     "posture recovery",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Posture in Triangle Escape Attacker",
-    "description": "Execute posture recovery to escape triangle chokes in BJJ. Step-by-step guide to hip-driven spinal alignment, free hand placement, and systematic pressure against locked triangles.",
+    "description": "For Posture in Triangle Escape, put your free hand on their hip and walk your knees under you. Extend your spine with the hips, and tap if the choke stays on.",
     "overview": "As the practitioner caught in the triangle, your primary objective is recovering vertical spinal alignment to relieve arterial compression and create the structural foundation for subsequent escape techniques. The posture recovery phase is the single most important component of triangle defense because it directly addresses the choking mechanism while simultaneously enabling all follow-up escape pathways. Your success depends on generating upward force through hip extension rather than neck muscles, maintaining trapped arm protection against armbar transitions throughout the posture attempt, and controlling the opponent's hip with your free hand to prevent the angle optimization that transforms marginal triangles into fight-ending submissions. The technique requires disciplined sequential execution starting from immediate survival through breathing space preservation, progressing to structural posture through hip-driven extension, and culminating in sufficient positional disruption to clear into half guard top.",
     "key_principles": [
       "Drive posture through hip extension and posterior chain engagement rather than pulling upward with neck muscles, which generates insufficient force and worsens neck exposure",
@@ -127,7 +127,7 @@
       "Chin tucked to chest to reduce immediate choking pressure and protect carotid arteries during escape initiation",
       "Free arm available for posting on mat or controlling opponent's hip to establish base and prevent angle adjustment",
       "At least one knee or foot posted on mat providing a platform for hip-driven upward force generation",
-      "Sufficient consciousness and blood flow to execute sustained multi-step posture recovery sequence"
+      "The choke is not fully on: posture still relieves the pressure on your neck; if it does not, tap"
     ],
     "execution_steps": [
       {
@@ -357,7 +357,7 @@
       },
       {
         "question": "You gain partial posture in a triangle but they break it back down. Correct recovery approach?",
-        "answer": "Reset immediately to fundamental defensive configuration: re-pin your trapped arm elbow to ribs, re-post your free hand on their hip, re-tuck your chin, and re-establish your knee base. Take a controlled breath to stabilize before reinitiating the complete posture sequence from the beginning with emphasis on hip drive rather than continuing a broken sequence. Each recovery attempt must start from the fundamentals rather than trying to salvage a failed attempt. Build systematic pressure through repeated correct technique, as the opponent's grip fatigue from multiple re-breaking efforts progressively weakens their defense.",
+        "answer": "Reset immediately to fundamental defensive configuration: re-pin your trapped arm elbow to ribs, re-post your free hand on their hip, re-tuck your chin, and re-establish your knee base. Take a controlled breath to stabilize before reinitiating the complete posture sequence from the beginning with emphasis on hip drive rather than continuing a broken sequence. Each recovery attempt must start from the fundamentals rather than trying to salvage a failed attempt. Reset only while the choke is not fully on: once it presses on both sides of your neck and you cannot relieve it, tap.",
         "answer_line": "Reset fundamentals, restart sequence",
         "distractors": {
           "plausible": [
@@ -398,7 +398,7 @@
         }
       }
     ],
-    "safety_considerations": "Posture recovery during triangle escapes involves direct resistance against an active choking mechanism that compresses the carotid arteries and can cause unconsciousness within 4-8 seconds without warning. Never attempt to fight through a fully locked triangle past the point where you feel tunnel vision, lightheadedness, or bilateral neck pressure distortion. Tap immediately when consciousness is threatened rather than risking loss of consciousness during the posture attempt. The stacking component places compressive force on the opponent's cervical spine, so stack gradually rather than explosively during training to protect your partner. Training partners should communicate openly about pressure levels and release immediately upon tap. Never explosively jerk your head upward against locked triangle pressure, as this risks cervical vertebrae compression injuries.",
+    "safety_considerations": "Posture recovery during triangle escapes involves direct resistance against an active choking mechanism that compresses the carotid arteries and can cause unconsciousness within 4-8 seconds without warning. Never fight through a fully locked triangle: once it presses on both sides of your neck and posture does not relieve it, tap. Tunnel vision or lightheadedness mean you are late. The stacking component places compressive force on the opponent's cervical spine, so stack gradually rather than explosively during training to protect your partner. Training partners should communicate openly about pressure levels and release immediately upon tap. Never explosively jerk your head upward against locked triangle pressure, as this risks cervical vertebrae compression injuries.",
     "clips": [
       {
         "id": "HLWwfq8FNMI",
@@ -421,7 +421,7 @@
   },
   "defender": {
     "name": "Posture in Triangle Escape Defender",
-    "description": "Prevent posture recovery against your triangle choke in BJJ. Maintain choking pressure through hip extension, head control, and angle preservation to stop triangle escapes.",
+    "description": "Posture in Triangle Escape is your opponent trying to sit up in your triangle. Pull the head down with both hands, extend your hips and walk them sideways.",
     "overview": "As the triangle holder, your primary defensive objective against the posture recovery attempt is maintaining broken posture and preventing your opponent from recovering the vertical spinal alignment that enables escape. The posture-up is the most fundamental escape your opponent will attempt, and your ability to shut it down determines whether your triangle finishes or fails. Your defensive system relies on three interconnected mechanisms working simultaneously: active head control that resists the upward drive, hip extension that maintains choking pressure and leg compression, and angle preservation that ensures optimal choking geometry even as the opponent fights for posture. Understanding that the opponent's posture recovery is hip-driven rather than neck-driven is the critical insight that informs your defensive strategy, because you must address their hip movement and base positioning rather than simply pulling their head down. When the posture recovery does begin to succeed, recognizing the transition window to armbar on the trapped arm provides a secondary offensive pathway that maintains your submission threat throughout the exchange.",
     "key_principles": [
       "Maintain constant downward pull on opponent's head using grips behind their neck or on their collar to resist the hip-driven upward force of their posture attempt",

@@ -1,7 +1,7 @@
 {
   "name": "Buggy Choke",
   "slug": "buggy-choke",
-  "description": "Buggy Choke control is a bottom-side-control head-and-arm enclosure in which the bottom player connects an arm to the same-side leg and uses that loop to threaten a choke on the top player.",
+  "description": "The Buggy Choke comes from under side control. The bottom player joins an arm to the same-side leg and closes that loop around the top player's head and arm.",
   "variant_uniqueness": "Bottom player forms an arm-and-leg choke loop",
   "summary": "Buggy Choke control is a bottom-side-control head-and-arm enclosure in which the bottom player connects an arm to the same-side leg and uses that loop to threaten a choke on the top player.",
   "overview": "The top player is beside the bottom player in side-control geometry. The bottom player has turned partly toward the opponent and brought an arm past the head. That arm connects to the same-side raised leg, enclosing the top player's head and one arm. The controlling elbow stays near the knee so the loop does not depend on wrenching the foot.\n\nThe bottom player supplies the arm-and-leg loop around the opponent's head and one arm. It does not require a collar grip, a turtle ride, or trapping the opponent's arm alone across their own throat. Terminology: Buggy choke control.\n\nUse safe shoulder and hip frames to turn partly onto the side before reaching for the leg. Check that the loop contains the necessary upper-body configuration rather than merely hugging your leg. Shorten the connection through body position, not by pulling the foot hard toward the face.\n\nProtect both the defender's neck and the attacker's knee. Do not pull the foot against a fixed knee, use a slam, or remain attached when lifted. Open the whole loop on any stop signal.\n\nInstructional sources: [Kade and Tye Ruotolo — OG Buggy Choke](https://www.youtube.com/watch?v=zixbOyLpoOc); [Jay Rodriguez — three Buggy Choke mistakes](https://www.youtube.com/watch?v=MjKERx4N4mY).",
@@ -33,7 +33,7 @@
   ],
   "top": {
     "name": "Buggy Choke Top",
-    "description": "Buggy Choke top perspective: Watch for an arm reaching past your head and connecting to the same-side leg. Use balanced posture and safe inside frames before the loop closes.",
+    "description": "Buggy Choke Top defends while holding side control. Watch for an arm reaching past your head to the same-side leg, and frame inside before the loop closes.",
     "tags": [
       "bjj",
       "position",
@@ -339,7 +339,7 @@
   },
   "bottom": {
     "name": "Buggy Choke Bottom",
-    "description": "Buggy Choke bottom perspective: Use safe shoulder and hip frames to turn partly onto the side before reaching for the leg. Check that the loop contains the necessary upper-body configuration rather than merely hugging your leg.",
+    "description": "From Buggy Choke Bottom, frame and turn partly onto your side before you reach for your leg. Enclose their head and one arm, and keep your elbow near the knee.",
     "tags": [
       "bjj",
       "position",

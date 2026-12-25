@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge and Roll Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Bridge and Roll escape from mount in BJJ. Complete attacking guide with setup, trapping mechanics, bridging execution, and counter responses."
+description: "For the Bridge and Roll, frame on hips or biceps, pick the weaker side, pin that arm and foot, then drive off your other foot diagonally over the shoulder."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge and Roll Attacker",
-  "description": "How to execute the Bridge and Roll escape from mount in BJJ. Complete attacking guide with setup, trapping mechanics, bridging execution, and counter responses.",
+  "description": "For the Bridge and Roll, frame on hips or biceps, pick the weaker side, pin that arm and foot, then drive off your other foot diagonally over the shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -215,7 +215,7 @@ description: "How to execute the Bridge and Roll escape from mount in BJJ. Compl
 
 <section id="overview" class="content-section">
 
-The Bridge and Roll is executed by the bottom player trapped under mount, using explosive hip power combined with precise limb trapping to reverse the position entirely. As the attacker (the person executing the escape), your objective is to eliminate the mounted opponent's base on one side by simultaneously trapping their arm and same-side leg, then driving a powerful angled bridge that forces them to roll over their compromised shoulder. The technique rewards precise setup over raw athleticism—proper trapping mechanics and bridging angle matter far more than explosive strength. The escape creates a complete position reversal, typically landing you inside the opponent's closed guard as the top player, transforming a -4 point deficit into a neutral position. Understanding when to attempt the bridge and roll versus the elbow escape, and how to chain between them when one is defended, forms the core of systematic mount defense at every level of competition.
+The Bridge and Roll is executed by the bottom player trapped under mount, using explosive hip power combined with precise limb trapping to reverse the position entirely. As the attacker (the person executing the escape), your objective is to eliminate the mounted opponent's base on one side by simultaneously trapping their arm and same-side leg, then driving a powerful angled bridge that forces them to roll over their compromised shoulder. The technique rewards precise setup over raw athleticism—proper trapping mechanics and bridging angle matter far more than explosive strength. The escape creates a complete position reversal, typically landing you inside the opponent's closed guard as the top player, though the 4 points the mount earned them stay on the board. Understanding when to attempt the bridge and roll versus the elbow escape, and how to chain between them when one is defended, forms the core of systematic mount defense at every level of competition.
 
 **From Position**: [[Positions/Mount]] (Bottom)
 

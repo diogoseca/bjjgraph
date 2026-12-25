@@ -4,7 +4,7 @@
 
 ---
 title: "Double Leg Finish Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Double Leg Finish in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Double Leg Finish has your hands clasped behind their knees. Drive your hips, angle their hips back and shoulders over, then guide the fall to the mat."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Double Leg Finish in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Leg Finish Attacker",
-  "description": "How to execute Double Leg Finish in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Double Leg Finish has your hands clasped behind their knees. Drive your hips, angle their hips back and shoulders over, then guide the fall to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Double Leg Finish in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -307,7 +307,7 @@ Mastery of the double leg finish is essential for any grappler's takedown game, 
 
 - **Guillotine choke attempt during the drive phase** (Effectiveness: High) - Your Response: Keep your head positioned on the side away from their choking arm, maintain posture with chin tucked, and accelerate the finish to land them on their back before they can secure the choke. If the guillotine is locked, circle toward the choking arm side while maintaining your drive to reduce leverage. → Leads to [[Positions/Clinch]]
 - **Sprawl defense with hips pulled backward** (Effectiveness: High) - Your Response: If encountered during finish, run your feet forward explosively (running the pipe) to stay underneath their hips while maintaining your grip. Alternatively, switch to a single leg finish or ankle pick transition if the sprawl compromises your double leg structure. → Leads to [[Positions/Clinch]]
-- **Opponent posts hands on mat to prevent being taken down** (Effectiveness: Medium) - Your Response: Continue driving forward while lifting their legs higher to break their posted base. Alternatively, use their posted arm position to transition to a sweep single leg or adjust angle to dump them to the side away from their posting hand. → Leads to [[Positions/Clinch]]
+- **Opponent posts hands on mat to prevent being taken down** (Effectiveness: Medium) - Your Response: Do not drive on over the hand. Keep the legs, change the angle and set them down to the side away from their posting hand, or transition to a sweep single leg. → Leads to [[Positions/Clinch]]
 - **Wizard/whizzer overhook controlling your head** (Effectiveness: Medium) - Your Response: Address the whizzer by keeping your head tight to their body on the non-whizzer side, drive the angle away from the whizzer control, and accelerate the finish before they can establish full defensive structure. Consider transitioning to a power single or outside trip if the whizzer is too strong. → Leads to [[Positions/Clinch]]
 - **Opponent immediately establishes closed guard upon landing** (Effectiveness: Low) - Your Response: Prevent guard closure by stepping your legs wide as they land, maintaining your grip on their legs longer to control their hips, and immediately establishing heavy pressure to prevent ankle crossing. If guard does close, immediately begin guard opening sequence while maintaining dominant posture. → Leads to [[Positions/Clinch]]
 

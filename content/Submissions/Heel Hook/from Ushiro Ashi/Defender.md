@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Ushiro Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, escape timing, grip defense protocols, and counter-entanglement strategies for reversed leg locks."
+description: "The Heel Hook from Ushiro Ashi meets you halfway through an inversion. Keep the foot flexed toward the shin, strip the grip and finish the turn to turtle."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
     {
       "@type": "HowToStep",
       "name": "Complete inversion rotation to turtle position, clearing the leg entanglement entirely",
-      "text": "When attacker's leg control is shallow enough to clear through continued rotation, or when grip defense alone is insufficient to prevent the finish If successful: Complete escape from ushiro ashi-garami, arriving in turtle where you can recover to guard or standing",
+      "text": "When attacker's leg control is shallow enough to clear through continued rotation and your heel is still hidden; once the heel is held, do not roll against it If successful: Complete escape from ushiro ashi-garami, arriving in turtle where you can recover to guard or standing",
       "position": 3
     },
     {
@@ -44,8 +44,8 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
     },
     {
       "@type": "HowToStep",
-      "name": "Tap immediately and reset when rotational force is being applied and escape is not possible",
-      "text": "When the attacker has established a deep two-handed grip with body rotation initiated and your defensive options are exhausted If successful: Prevents catastrophic knee injury from a submission that provides minimal pain warning before ligament failure",
+      "name": "Tap immediately and reset as soon as rotational force is applied to a closed heel grip",
+      "text": "When the attacker has established a deep two-handed grip and the rotation begins; do not try one more defense first If successful: Prevents catastrophic knee injury from a submission that provides minimal pain warning before ligament failure",
       "position": 5
     }
   ],
@@ -81,7 +81,7 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
       "name": "Why is it critical to tap early rather than late when a heel hook from ushiro is fully locked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Heel hooks attack the knee ligaments through rotational force, and these ligaments provide minimal to no pain warning before catastrophic structural failure. Unlike arm locks where increasing pain signals approaching danger, the knee can transition from feeling manageable pressure to complete MCL, LCL, or meniscus tear in a fraction of a second. Once the attacker has a deep two-handed grip with body rotation initiated, the mechanical advantage favors the attacker overwhelmingly. Tapping early preserves your ability to train and compete long-term."
+        "text": "Heel hooks attack the knee ligaments through rotational force, and these ligaments provide minimal to no pain warning before catastrophic structural failure. The knee can transition from feeling manageable pressure to complete MCL, LCL, or meniscus tear in a fraction of a second. Once the attacker has a deep two-handed grip with body rotation initiated, the mechanical advantage favors the attacker overwhelmingly. Tapping early preserves your ability to train and compete long-term."
       }
     },
     {
@@ -89,7 +89,7 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
       "name": "When should you accept turtle instead of fighting to extract your leg from ushiro?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Accept turtle when the attacker's control is too deep to safely extract your leg with dorsiflexion alone, when their heel hook grip is established and continuing rotation is the only way to prevent the finish, when you have been defending for more than five seconds without measurable escape progress, or when your energy is depleting rapidly from grip fighting. Turtle is a significantly safer transitional position than remaining in deep ushiro entanglement with an active submission threat."
+        "text": "Accept turtle when the attacker's control is too deep to safely extract your leg with dorsiflexion alone, when their heel hook grip is established and continuing rotation is the only way to prevent the finish, when you have been defending for more than five seconds without measurable escape progress, or when your energy is depleting rapidly from grip fighting. Turtle is a significantly safer transitional position than remaining in deep ushiro entanglement. Go only while nothing turns your knee: once you feel rotational force on a closed grip, tap."
       }
     },
     {
@@ -97,7 +97,7 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
       "name": "What counter-attack opens when they shift grips to set the heel hook from ushiro?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the attacker releases their inside leg control or shifts both hands to establish heel grips, their own legs often become exposed for counter-entanglement. During this adjustment phase, the attacker's focus shifts from position maintenance to submission finishing, creating a window where you can enter your own outside ashi-garami on their free leg or establish 50-50 guard. This transforms the exchange from pure defense into a bilateral leg lock battle that favors whoever established superior position first."
+        "text": "When the attacker releases their inside leg control or shifts both hands to establish heel grips, their own legs often become exposed for counter-entanglement. During this adjustment phase, the attacker's focus shifts from position maintenance to submission finishing, creating a window where you can enter your own outside ashi-garami on their free leg or establish 50-50 guard. Do this only while your own heel is still free. Once they hold it, do not race them: free the heel first, and tap if it turns."
       }
     }
   ]
@@ -110,7 +110,7 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Ushiro Ashi Defender",
-  "description": "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, escape timing, grip defense protocols, and counter-entanglement strategies for reversed leg locks.",
+  "description": "The Heel Hook from Ushiro Ashi meets you halfway through an inversion. Keep the foot flexed toward the shin, strip the grip and finish the turn to turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -135,19 +135,19 @@ description: "Defend the Heel Hook from Ushiro Ashi-Garami. Recognition cues, es
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Ushiro Ashi",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ushiro-Ashi"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ushiro-Ashi"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Ushiro-Ashi/Defender"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Ushiro-Ashi/Defender"
     }
   ]
 }
@@ -287,7 +287,7 @@ Defending the heel hook from ushiro ashi-garami requires immediate recognition o
 
 ### 3. Complete inversion rotation to turtle position, clearing the leg entanglement entirely
 
-- **When to use**: When attacker's leg control is shallow enough to clear through continued rotation, or when grip defense alone is insufficient to prevent the finish
+- **When to use**: When attacker's leg control is shallow enough to clear through continued rotation and your heel is still hidden; once the heel is held, do not roll against it
 - **Targets**: [[Positions/Open Guard]]
 - **If successful**: Complete escape from ushiro ashi-garami, arriving in turtle where you can recover to guard or standing
 - **Risk**: Medium-high risk as rotation can momentarily expose heel if not combined with dorsiflexion protection
@@ -299,9 +299,9 @@ Defending the heel hook from ushiro ashi-garami requires immediate recognition o
 - **If successful**: Creates bilateral entanglement that forces attacker to defend their own leg, alleviating immediate submission pressure
 - **Risk**: High risk as counter-entanglement attempt delays escape and keeps you in leg lock exchange territory
 
-### 5. Tap immediately and reset when rotational force is being applied and escape is not possible
+### 5. Tap immediately and reset as soon as rotational force is applied to a closed heel grip
 
-- **When to use**: When the attacker has established a deep two-handed grip with body rotation initiated and your defensive options are exhausted
+- **When to use**: When the attacker has established a deep two-handed grip and the rotation begins; do not try one more defense first
 - **Targets**: [[game-over]]
 - **If successful**: Prevents catastrophic knee injury from a submission that provides minimal pain warning before ligament failure
 - **Risk**: No physical risk - this is the safest option when the submission is locked and represents intelligent defensive decision-making
@@ -355,7 +355,7 @@ When attacker's free leg becomes accessible during their grip transition, hook u
 ### 2. Stopping the inversion movement halfway and stalling in the reversed position
 
 - **Consequence**: Creates the worst-case scenario where defender is inverted but still fully entangled, maximizing submission vulnerability while minimizing escape options
-- **Correction**: Commit to completing the rotation to turtle or standing once inversion begins, never pausing in the reversed entanglement where the attacker has maximum finishing leverage
+- **Correction**: Commit to completing the rotation to turtle or standing once inversion begins, never pausing in the reversed entanglement where the attacker has maximum finishing leverage. If a closed grip already turns your heel, stop and tap
 
 ### 3. Extending the trapped leg toward the attacker in an attempt to push away
 

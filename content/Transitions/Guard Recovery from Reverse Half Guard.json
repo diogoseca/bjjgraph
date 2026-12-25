@@ -1,7 +1,7 @@
 {
   "name": "Guard Recovery from Reverse Half Guard",
   "summary": "Guard Recovery from Reverse Half Guard is a defensive transition in which the bottom player rotates to face the opponent—protecting the exposed back, keeping the half guard hook engaged, and securing an underhook and knee shield—to reclaim standard half guard from the compromised inverted position.",
-  "description": "Master guard recovery from Reverse Half Guard in BJJ. Complete guide covering hip rotation, back protection, and knee shield recomposition techniques.",
+  "description": "Guard Recovery from Reverse Half Guard keeps your leg hook while you bridge and turn to face them, put your head under their chin and win an underhook.",
   "tags": [
     "bjj",
     "transition",
@@ -119,7 +119,7 @@
   ],
   "attacker": {
     "name": "Guard Recovery from Reverse Half Guard Attacker",
-    "description": "Learn to recover standard half guard from Reverse Half Guard as the bottom player in BJJ. Complete guide covering hip rotation, back protection, and knee shield reestablishment from the inverted half guard position.",
+    "description": "Guard Recovery from Reverse Half Guard keeps your leg hook and far elbow tight. Frame, bridge toward them, take the underhook and add a knee shield.",
     "overview": "As the bottom player in Reverse Half Guard, you face a unique recovery challenge: your back is partially exposed to the opponent because you are facing away from them rather than toward them. Standard guard recovery concepts must be adapted to account for this back exposure—your first priority is protecting against back takes, not creating guard frames. The recovery sequence begins with securing your far-side elbow tight to prevent seatbelt control, then rotating your hips to face the opponent through a combination of hip escape and bridging, and finally establishing a knee shield with underhook once you have re-faced the opponent. The difficulty lies in rotating 180 degrees from facing away to facing toward the opponent while maintaining enough leg entanglement to prevent the top player from simply stepping over into mount or side control.",
     "key_principles": [
       "Protect your back first by keeping your far-side elbow tight to your body to deny seatbelt grip and back control entry",
@@ -372,7 +372,7 @@
   },
   "defender": {
     "name": "Guard Recovery from Reverse Half Guard Defender",
-    "description": "Prevent guard recovery from Reverse Half Guard as the top player in BJJ. Guide to maintaining the advantageous reverse half guard by denying rotation, threatening the back, and advancing past the half guard.",
+    "description": "Against Guard Recovery from Reverse Half Guard, press on the back of their head to stop the turn. If they bridge through, free your leg or take a seatbelt.",
     "overview": "As the top player in reverse half guard, you hold a significant positional advantage because the bottom player's back is partially exposed and their guard frames face the wrong direction. Your objective during their recovery attempt is to prevent the rotation that would allow them to face you and establish standard half guard. You have three primary strategies: maintain the reverse half guard by denying rotation through crossface and hip pressure, escalate to back control by establishing the seatbelt grip during their turning attempts, or advance past the half guard entirely by extracting your trapped leg and moving to side control or mount. The bottom player's rotation attempt often creates the movement that enables your own advancement—their bridge creates the space for your leg extraction, and their turning exposes gripping opportunities for back control.",
     "key_principles": [
       "Deny rotation by maintaining heavy crossface or shoulder pressure on the back of the bottom player's head, preventing them from turning to face you",

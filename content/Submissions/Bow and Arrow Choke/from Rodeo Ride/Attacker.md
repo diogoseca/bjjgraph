@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Rodeo Ride Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Bow and Arrow Choke from Rodeo Ride. Complete attacking guide with cross-collar grip setup, body extension mechanics, and step-by-step finishing sequence."
+description: "Rodeo Ride puts you across a turtled opponent. For the Bow and Arrow Choke, set the collar deep, shift your hips and take the far leg at the knee or pants."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Learn to execute the Bow and Arrow Choke from Rodeo Ride. Complete
     {
       "@type": "HowToStep",
       "name": "Complete the stretch and finish",
-      "text": "Drive your hips backward and arch slightly to create maximum extension between collar grip and leg control. Squeeze elbows together to tighten the collar across both carotid arteries. Apply pressure progressively over three to five seconds, allowing your training partner adequate time to recognize and signal the tap. The choking pressure comes from stretching force, not grip squeezing.",
+      "text": "Drive your hips backward and arch slightly to create maximum extension between collar grip and leg control. Squeeze elbows together to tighten the collar across both carotid arteries. Apply pressure progressively over three to five seconds, allowing your training partner adequate time to recognize and signal the tap. Once both sides of the neck are closed, hold and add nothing; at the tap, or if they go limp, let go at once. The choking pressure comes from stretching force, not grip squeezing.",
       "position": 6
     }
   ],
@@ -79,7 +79,7 @@ description: "Learn to execute the Bow and Arrow Choke from Rodeo Ride. Complete
       "name": "What signs indicate the choke is working and your opponent is close to tapping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include: the opponent's defensive grip fighting becomes weaker and less coordinated, their body begins to go limp or stops resisting the stretch, their breathing becomes audible or labored, and their face changes color visibly. If you feel the opponent stop actively defending and their muscle tension drops, the choke is effective and you should maintain steady pressure while watching for tap signals rather than increasing force."
+        "text": "Key indicators: no slack is left in the collar, the pressure sits on both sides of the neck, and their face changes color visibly. Hold there, add nothing and wait for the tap. If their grip fighting becomes weak, their breathing becomes labored, their body goes limp or they stop defending, let go at once, without waiting for a tap: they are passing out."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "Learn to execute the Bow and Arrow Choke from Rodeo Ride. Complete
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Rodeo Ride Attacker",
-  "description": "Learn to execute the Bow and Arrow Choke from Rodeo Ride. Complete attacking guide with cross-collar grip setup, body extension mechanics, and step-by-step finishing sequence.",
+  "description": "Rodeo Ride puts you across a turtled opponent. For the Bow and Arrow Choke, set the collar deep, shift your hips and take the far leg at the knee or pants.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to execute the Bow and Arrow Choke from Rodeo Ride. Complete
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Rodeo Ride",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rodeo-Ride"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rodeo-Ride/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rodeo-Ride/Attacker"
     }
   ]
 }
@@ -198,7 +198,7 @@ description: "Learn to execute the Bow and Arrow Choke from Rodeo Ride. Complete
 
 <section id="overview" class="content-section">
 
-Executing the Bow and Arrow Choke from Rodeo Ride requires converting your perpendicular turtle control into a devastating collar choke. The key advantage of this entry is that Rodeo Ride's inherent chest-to-back pressure and near-arm control provide a stable platform for establishing the deep cross-collar grip. You must transition smoothly from the dynamic Rodeo Ride control into the extended bow and arrow configuration, maintaining choking pressure throughout the positional shift. Success depends on recognizing when the opponent's collar defense lapses—typically when they prioritize defending back take or Clock Choke entries—and capitalizing on that window to thread the cross-collar grip before they can adjust.
+Executing the Bow and Arrow Choke from Rodeo Ride requires converting your perpendicular turtle control into a devastating collar choke. The key advantage of this entry is that Rodeo Ride's inherent chest-to-back pressure and near-arm control provide a stable platform for establishing the deep cross-collar grip. You must transition smoothly from the dynamic Rodeo Ride control into the extended bow and arrow configuration, keeping the collar grip, without pulling on it, through the positional shift. Success depends on recognizing when the opponent's collar defense lapses—typically when they prioritize defending back take or Clock Choke entries—and capitalizing on that window to thread the cross-collar grip before they can adjust.
 
 **From Position**: [[Positions/Rodeo Ride]] (Top)
 
@@ -270,7 +270,7 @@ Executing the Bow and Arrow Choke from Rodeo Ride requires converting your perpe
 3. **Transition hips to finishing side**: Shift your hips from the perpendicular Rodeo Ride position toward the side where your collar grip is pulling. This hip transition creates the angle needed to extend your body for the finishing stretch. Maintain collar grip tension throughout and keep your posted leg active for base as your body moves from beside the opponent to behind them. (Timing: 1-2 seconds)
 4. **Secure far leg control**: With your free hand, reach across and hook the opponent's far-side leg at the knee crease or pant leg. This leg grip serves as the anchor point for the bow and arrow stretch and prevents the opponent from rotating their hips to relieve choking pressure. Grip the pants firmly—losing this grip eliminates the extending force needed to finish. (Timing: 1-2 seconds)
 5. **Begin body extension**: Start extending your body away from the opponent while maintaining both grips—collar across the neck and far leg hooked. Pull the collar grip toward your hip while pushing the leg grip away. Your body begins to straighten as you create opposing forces: collar pulling the head one direction, leg control preventing the hips from following. (Timing: 2-3 seconds progressive application)
-6. **Complete the stretch and finish**: Drive your hips backward and arch slightly to create maximum extension between collar grip and leg control. Squeeze elbows together to tighten the collar across both carotid arteries. Apply pressure progressively over three to five seconds, allowing your training partner adequate time to recognize and signal the tap. The choking pressure comes from stretching force, not grip squeezing. (Timing: 3-5 seconds slow progressive finish)
+6. **Complete the stretch and finish**: Drive your hips backward and arch slightly to create maximum extension between collar grip and leg control. Squeeze elbows together to tighten the collar across both carotid arteries. Apply pressure progressively over three to five seconds, allowing your training partner adequate time to recognize and signal the tap. Once both sides of the neck are closed, hold and add nothing; at the tap, or if they go limp, let go at once. The choking pressure comes from stretching force, not grip squeezing. (Timing: 3-5 seconds slow progressive finish)
 
 
 </section>
@@ -295,9 +295,9 @@ Executing the Bow and Arrow Choke from Rodeo Ride requires converting your perpe
 <p class="section-subtitle">How might your opponent defend against Bow and Arrow Choke from Rodeo Ride?</p>
 
 - **Opponent strips collar grip early by turning chin toward the choking hand and using both hands to peel fingers from the lapel** (Effectiveness: High) - Your Response: Establish the grip deeper before committing—thread fingers past the collar seam so stripping requires lifting your entire forearm. If stripped, immediately transition to Clock Choke or re-establish Rodeo Ride control before reattempting. → Leads to [[Positions/Rodeo Ride]]
-- **Opponent sits back explosively to pull you into closed guard before you can establish the leg grip** (Effectiveness: Medium) - Your Response: Maintain your posted leg wide and heavy hips to resist the sit-back. If they commit to sitting through, follow them down and transition to a standard Bow and Arrow from back control as you end up behind them with the collar grip intact. → Leads to [[Positions/Closed Guard]]
+- **Opponent sits back explosively to pull you into closed guard before you can establish the leg grip** (Effectiveness: Medium) - Your Response: Maintain your posted leg wide and heavy hips to resist the sit-back. If they commit to sitting through, follow them down without pulling the collar and transition to a standard Bow and Arrow from back control as you end up behind them with the collar grip intact. → Leads to [[Positions/Closed Guard]]
 - **Opponent turtles tighter and brings elbows to knees to deny collar access entirely** (Effectiveness: Low) - Your Response: A tight turtle actually helps your control. Use your near-arm control to pry space between their elbow and knee, or switch to threatening the back take to force them to open their defensive posture. When they react to the back take threat, the collar becomes accessible again. → Leads to [[Positions/Rodeo Ride]]
-- **Opponent rolls toward you to invert and recover guard during the transition to the finishing position** (Effectiveness: Medium) - Your Response: If you maintain the collar grip during their roll, follow the roll and finish the Bow and Arrow from a supine position. If the grip loosens, release and re-establish Rodeo Ride control on the opposite side. Anticipate the roll by keeping your hips low and base wide. → Leads to [[Positions/Rodeo Ride]]
+- **Opponent rolls toward you to invert and recover guard during the transition to the finishing position** (Effectiveness: Medium) - Your Response: If you maintain the collar grip during their roll, follow the roll without pulling it, and finish the Bow and Arrow slowly from a supine position once you are both still. If the grip loosens, release and re-establish Rodeo Ride control on the opposite side. Anticipate the roll by keeping your hips low and base wide. → Leads to [[Positions/Rodeo Ride]]
 
 
 </section>

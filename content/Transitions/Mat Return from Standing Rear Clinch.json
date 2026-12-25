@@ -1,6 +1,6 @@
 {
   "name": "Mat Return from Standing Rear Clinch",
-  "description": "Master the mat return from standing rear clinch in BJJ. Complete guide to taking opponents down while maintaining dominant back control throughout the transition.",
+  "description": "Mat Return from Standing Rear Clinch takes a standing opponent down. You keep your chest on their back, sit your hip to the mat and put your hooks in.",
   "summary": "The mat return from standing rear clinch is a wrestling-based takedown that drags a standing opponent to the mat while preserving chest-to-back rear control, turning a low-scoring standing clinch into ground back control with hooks.",
   "tags": [
     "bjj",
@@ -131,7 +131,7 @@
   ],
   "attacker": {
     "name": "Mat Return from Standing Rear Clinch Attacker",
-    "description": "Learn to execute the mat return from standing rear clinch. Step-by-step guide covering grip configuration, hip mechanics, controlled descent, and hook insertion for establishing ground back control.",
+    "description": "The Mat Return from Standing Rear Clinch lands with your chest on their back. Lock a bodylock or seatbelt, bend them forward and put the bottom hook in first.",
     "overview": "As the attacker executing the mat return, your objective is to transition your opponent from standing to the ground while preserving the dominant rear control you have already established. The mat return converts a standing clinch position with limited submission potential into ground-based back control where the full arsenal of chokes, arm attacks, and positional transitions becomes available. Success depends on proper grip mechanics, hip positioning, controlled descent timing, and immediate hook establishment upon reaching the ground.\n\nThe key tactical advantage of the mat return over other takedown options from standing rear clinch is control preservation. Unlike throws or trips that create momentary separation, the mat return maintains continuous chest-to-back contact and grip integrity throughout the descent. This means you arrive on the ground already in dominant position rather than needing to re-establish control after landing. Your primary challenge is breaking the opponent's base sufficiently to initiate the descent while maintaining the grip structure that keeps you attached to their back throughout the entire movement.",
     "key_principles": [
       "Maintain unbroken chest-to-back connection throughout the entire descent from standing to ground position",
@@ -528,7 +528,7 @@
   },
   "defender": {
     "name": "Mat Return from Standing Rear Clinch Defender",
-    "description": "Defend against the mat return from standing rear clinch. Recognition cues, base defense, grip fighting strategies, and landing control techniques to prevent opponent establishing ground back control.",
+    "description": "Against the Mat Return from Standing Rear Clinch, stand wide with your hips forward. Fight their grip two hands on one, and turn to face them if you fall.",
     "overview": "As the defender against the mat return, your primary challenge is preventing the opponent from converting their standing rear clinch into the far more dangerous ground-based back control with hooks. The mat return is dangerous precisely because it maintains continuous control throughout the transition from standing to ground, meaning your defensive window is narrow and requires early recognition. Your best outcomes come from defending the takedown entirely and maintaining standing position, or from controlling the landing to prevent hook insertion if the descent cannot be stopped.\n\nThe defensive hierarchy follows a strict sequence: first, recognize the mat return attempt through grip tightening and hip positioning cues before the descent begins; second, widen your base and drive hips forward to resist being pulled down; third, if the descent begins, fight to turn and face the opponent during the fall; fourth, if you reach the ground, immediately address hook attempts by controlling leg placement and hip positioning. Each phase has progressively lower success probability, so early recognition and base defense are critical. The goal is not necessarily to escape the rear clinch entirely but to prevent the opponent from achieving the transition to ground back control, which dramatically increases their submission threat.",
     "key_principles": [
       "Recognize mat return preparation cues before the descent begins for maximum defensive advantage and reaction time",

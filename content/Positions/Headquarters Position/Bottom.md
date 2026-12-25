@@ -4,7 +4,7 @@
 
 ---
 title: "Headquarters Position Bottom | BJJ Position Guide | BJJ Graph"
-description: "Defend Headquarters Position from the bottom in BJJ. Guard recovery, sweeps, inversion, and shin-to-shin escapes for the player being passed before the passer consolidates."
+description: "Headquarters Position Bottom has one of your legs trapped between the passer's knees. Turn to your free leg's side and frame on the near hip and shoulder."
 ---
 
 
@@ -103,7 +103,7 @@ description: "Defend Headquarters Position from the bottom in BJJ. Guard recover
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Headquarters Position Bottom",
-  "description": "Defend Headquarters Position from the bottom in BJJ. Guard recovery, sweeps, inversion, and shin-to-shin escapes for the player being passed before the passer consolidates.",
+  "description": "Headquarters Position Bottom has one of your legs trapped between the passer's knees. Turn to your free leg's side and frame on the near hip and shoulder.",
   "alternateName": ["HQ", "Headquarters"],
   "isPartOf": {
     "@type": "WebSite",
@@ -129,13 +129,13 @@ description: "Defend Headquarters Position from the bottom in BJJ. Guard recover
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Headquarters Position Bottom",
-      "item": "https://bjjgraph.org/Positions/Headquarters-Position-Bottom"
+      "item": "https://bjjgraph.org/Positions/Headquarters-Position/Bottom"
     }
   ]
 }

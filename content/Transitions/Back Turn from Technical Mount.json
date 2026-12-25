@@ -1,7 +1,7 @@
 {
   "name": "Back Turn from Technical Mount",
   "summary": "Back Turn from Technical Mount is a deliberate defensive transition where the bottom player, facing an imminent armbar, rotates away to concede back control as a calculated trade rather than be submitted on the spot.",
-  "description": "Master the Back Turn from Technical Mount in BJJ. Learn timing, arm protection, and rotation mechanics for this calculated defensive escape from armbar threat.",
+  "description": "The Back Turn from Technical Mount trades your back for safety when an armbar is coming. Pin your elbow to your ribs, turn to your knees and tuck your chin.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Back Turn from Technical Mount Attacker",
-    "description": "Complete guide to executing the back turn from technical mount bottom. Learn optimal timing, arm protection mechanics, rotation technique, and immediate back defense transition.",
+    "description": "Use the Back Turn from Technical Mount when you cannot escape the armbar otherwise. Grip your own collar, post the free hand and roll fully to your knees.",
     "overview": "As the bottom player in technical mount, you execute the back turn when the armbar threat becomes unavoidable through conventional escapes. This transition requires treating position sacrifice as a tactical weapon—accepting back control exposure to eliminate the immediate submission danger. Your success depends entirely on the quality of your rotation mechanics, arm protection discipline, and the speed with which you transition from back turn completion to back control defense protocols. The turn itself is merely phase one of a multi-step defensive sequence that must be pre-planned before initiation. Executing without a follow-up plan simply trades one submission for another.",
     "key_principles": [
       "Time the turn to the opponent's forward weight shift during armbar setup—their commitment to the submission creates the window for rotation",
@@ -411,7 +411,7 @@
   },
   "defender": {
     "name": "Back Turn from Technical Mount Defender",
-    "description": "Guide to countering the back turn from technical mount top. Recognize the turn early, follow to back control, or catch the armbar mid-rotation for maximum positional advantage.",
+    "description": "You are on top when the Back Turn from Technical Mount comes. Watch the far shoulder, keep hold of the arm for the armbar or follow the turn to the back.",
     "overview": "As the top player in technical mount, your opponent's back turn is a defensive reaction that can be exploited to your advantage in multiple ways. The ideal response depends on your timing and positioning: you can follow the rotation directly into back control—the most dominant position in BJJ—or catch the armbar mid-turn if the opponent exposes their arm during rotation. Understanding both options and recognizing which is available in real-time separates good top players from great ones. Your worst-case scenario when the opponent turns is failing to follow quickly enough and allowing them to reach organized turtle defense, which still leaves you in a favorable attacking position but with more work required to finish.",
     "key_principles": [
       "Anticipate the turn by monitoring the opponent's far shoulder and hip movement—rotation always begins with shoulder drop before hips follow",

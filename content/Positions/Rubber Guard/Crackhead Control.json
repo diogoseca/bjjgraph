@@ -1,7 +1,7 @@
 {
   "name": "Crackhead Control",
   "slug": "crackhead-control",
-  "description": "Crackhead Control is a high rubber-guard clinch that reinforces Mission Control by bringing the second leg high behind the opponent's head, helping retain posture control while the arms remain inside.",
+  "description": "Crackhead Control adds a second high leg to Mission Control. It comes up behind the opponent's head to help keep their posture broken, with both arms inside.",
   "variant_uniqueness": "Two-leg reinforcement of Mission Control",
   "summary": "Crackhead Control is a high rubber-guard clinch that reinforces Mission Control by bringing the second leg high behind the opponent's head, helping retain posture control while the arms remain inside.",
   "overview": "The bottom player keeps the opponent close with a Mission Control leg and hand connection. The second leg rises high to reinforce the upper-body clinch behind the head. The opponent's arms remain inside and must still be managed before an arm-isolation attack. The bottom player adjusts from the hips while the top player works to recover posture and inside frames.\n\nThis is a facing guard configuration. Unlike the basic Invisible Collar path, it does not require first clearing an arm to the mat and clearing the neck; unlike Dead Orchard, it does not define a completed both-arm leg triangle. Terminology: Crackhead rubber-guard control.\n\nEstablish the first high leg and its hand support before adding the second leg. Reinforce the clinch without forcing the knees beyond a comfortable hip angle. Do not assume that high legs alone have isolated an arm or completed Dead Orchard.\n\nThe high clinch is optional: release if the knee is twisted, the neck is stacked, or either partner signals discomfort. Do not use high-leg closure as a neck crank.\n\nInstructional sources: [Eddie Bravo — MTS 169: the Pump](https://www.10thplanetjj.com/techniques/mts-169-rubber-guard-the-pump/); [10th Planet Costa Mesa — basic path with double bagger](https://www.youtube.com/watch?v=W2OFKidf9lE).",
@@ -33,7 +33,7 @@
   ],
   "top": {
     "name": "Crackhead Control Top",
-    "description": "Crackhead Control top perspective: Avoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem.",
+    "description": "Crackhead Control Top feels a second leg climb behind your head. Keep your elbows compact, frame early at the hip and undo the high legs before you stand.",
     "tags": [
       "bjj",
       "position",
@@ -306,7 +306,7 @@
   },
   "bottom": {
     "name": "Crackhead Control Bottom",
-    "description": "Crackhead Control bottom perspective: Establish the first high leg and its hand support before adding the second leg. Reinforce the clinch without forcing the knees beyond a comfortable hip angle.",
+    "description": "For Crackhead Control Bottom, set the first high leg with its hand support, then add the second. Keep your knees close and track both of their elbows.",
     "tags": [
       "bjj",
       "position",

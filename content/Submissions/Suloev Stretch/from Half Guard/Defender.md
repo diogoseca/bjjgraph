@@ -4,7 +4,7 @@
 
 ---
 title: "Suloev Stretch from Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Suloev Stretch from Rear Tripod (defender): A hand reaching from your back toward the ankle is an early cue to protect the leg. Use hand fighting before the ankle and torso are controlled together."
+description: "A hand reaching from your back to your ankle signals the Suloev Stretch. Fight it early, keep your base and clear their hold before you raise your hips."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Suloev Stretch from Rear Tripod (defender): A hand reaching from y
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Suloev Stretch from Half Guard Defender",
-  "description": "Suloev Stretch from Rear Tripod (defender): A hand reaching from your back toward the ankle is an early cue to protect the leg. Use hand fighting before the ankle and torso are controlled together.",
+  "description": "A hand reaching from your back to your ankle signals the Suloev Stretch. Fight it early, keep your base and clear their hold before you raise your hips.",
   "alternateName": ["Suloev Stretch from Rear Tripod"],
   "isPartOf": {
     "@type": "WebSite",
@@ -138,19 +138,19 @@ description: "Suloev Stretch from Rear Tripod (defender): A hand reaching from y
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Suloev Stretch from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Suloev-Stretch-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Suloev-Stretch/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Suloev-Stretch-from-Half-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Suloev-Stretch/from-Half-Guard/Defender"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Lasso Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defense guide for the Kimura from Lasso Guard. Learn early recognition cues, arm protection mechanics, escape paths, and safe recovery strategies."
+description: "Playing Lasso Guard, your free arm is the Kimura target. Keep that elbow on your hip, and if they take the wrist, pull back and grip your own lapel."
 ---
 
 
@@ -33,13 +33,13 @@ description: "Complete defense guide for the Kimura from Lasso Guard. Learn earl
     {
       "@type": "HowToStep",
       "name": "Release lasso grips entirely and use both hands to fight the figure-four grip while hip escaping",
-      "text": "When the Kimura is locked and rotational pressure is building beyond what single-hand defense can manage If successful: You break the grip configuration and can work to re-establish a guard position, though the lasso must be rebuilt",
+      "text": "At once when the Kimura is locked and one hand cannot hold it; if the arm turns against both hands, tap If successful: You break the grip configuration and can work to re-establish a guard position, though the lasso must be rebuilt",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Roll with the Kimura rotation toward the attacker to relieve pressure and create a scramble situation",
-      "text": "Last resort when rotation has begun and the submission is approaching the finishing range If successful: The roll disrupts the attacker's base and may create a scramble opportunity or transition to a less dangerous position",
+      "text": "Last resort at the first rotation; if the roll does not relieve the shoulder at once, tap If successful: The roll disrupts the attacker's base and may create a scramble opportunity or transition to a less dangerous position",
       "position": 4
     }
   ],
@@ -104,7 +104,7 @@ description: "Complete defense guide for the Kimura from Lasso Guard. Learn earl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Lasso Guard Defender",
-  "description": "Complete defense guide for the Kimura from Lasso Guard. Learn early recognition cues, arm protection mechanics, escape paths, and safe recovery strategies.",
+  "description": "Playing Lasso Guard, your free arm is the Kimura target. Keep that elbow on your hip, and if they take the wrist, pull back and grip your own lapel.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Complete defense guide for the Kimura from Lasso Guard. Learn earl
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Lasso Guard",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lasso-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Lasso-Guard/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Lasso-Guard/Defender"
     }
   ]
 }
@@ -261,14 +261,14 @@ Defending against the Kimura from Lasso Guard requires understanding the specifi
 
 ### 3. Release lasso grips entirely and use both hands to fight the figure-four grip while hip escaping
 
-- **When to use**: When the Kimura is locked and rotational pressure is building beyond what single-hand defense can manage
+- **When to use**: At once when the Kimura is locked and one hand cannot hold it; if the arm turns against both hands, tap
 - **Targets**: [[Positions/Lasso Guard]]
 - **If successful**: You break the grip configuration and can work to re-establish a guard position, though the lasso must be rebuilt
 - **Risk**: Abandoning the lasso means losing your primary guard structure and potentially facing immediate passing pressure if the grip strip fails
 
 ### 4. Roll with the Kimura rotation toward the attacker to relieve pressure and create a scramble situation
 
-- **When to use**: Last resort when rotation has begun and the submission is approaching the finishing range
+- **When to use**: Last resort at the first rotation; if the roll does not relieve the shoulder at once, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: The roll disrupts the attacker's base and may create a scramble opportunity or transition to a less dangerous position
 - **Risk**: If the attacker follows the roll while maintaining the grip, you may end up in a worse position with the Kimura still locked from mount or side control
@@ -302,7 +302,7 @@ Retract the targeted arm before the figure-four establishes, maintain lasso guar
 
 ### → [[Positions/Closed Guard]]
 
-Bridge toward the Kimura side and hip escape during the early rotation phase, pulling your arm free and immediately closing your guard around the attacker's waist before they can transition to passing
+Bridge toward the Kimura side and hip escape before the arm turns, pulling your arm free and immediately closing your guard around the attacker's waist before they can transition to passing
 
 
 
@@ -351,7 +351,7 @@ Partner plays Lasso Guard top and intermittently initiates Kimura attacks at slo
 Partner initiates Kimura at 40% speed. Practice the full early defense sequence: recognize wrist control, retract elbow to hip, establish anchor grip on belt or lapel. Partner gradually increases speed as your recognition and defensive reactions improve.
 
 **Phase 3: Escape from Locked Position** - Bridge, hip escape, and grip fighting under pressure
-Start with partner's figure-four already locked at 50% tightness with no rotation. Practice bridging toward the Kimura side, hip escaping to create space, and fighting the grip to extract your arm. Develops the defensive muscle memory needed when early prevention fails.
+Start with partner's figure-four already locked at 50% tightness with no rotation. Practice bridging toward the Kimura side, hip escaping to create space, and fighting the grip to extract your arm. Develops the defensive muscle memory needed when early prevention fails. Partner turns nothing; tap as soon as your shoulder begins to turn.
 
 **Phase 4: Live Defense Integration** - Full resistance defensive sparring
 Situational sparring from Lasso Guard where partner actively seeks Kimura opportunities at full intensity. Practice maintaining guard effectiveness while managing arm exposure. Develop the balance between offensive lasso guard play and defensive awareness of Kimura vulnerability.

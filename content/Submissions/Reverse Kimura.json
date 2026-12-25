@@ -1,6 +1,6 @@
 {
   "name": "Reverse Kimura",
-  "description": "Master Reverse Kimura in BJJ. Complete guide with safety protocols, setup from various positions, and execution. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Reverse Kimura takes its figure-four grip in front of the arm, not behind it. It fits scrambles where the usual Kimura grip is out of reach.",
   "tags": [
     "bjj",
     "submission",
@@ -112,7 +112,7 @@
     },
     {
       "variation_name": "Reverse Kimura to Back Take Transition",
-      "description": "As opponent defends by turning into the lock to relieve shoulder pressure, maintain your grip and follow their rotation to take the back. The reverse Kimura naturally creates back exposure during defensive movements. Use the grip to control their rotation and establish hooks as you transition.",
+      "description": "As opponent defends by turning into the lock to relieve shoulder pressure, keep your grip closed without turning the arm and follow their rotation to take the back. The reverse Kimura naturally creates back exposure during defensive movements. Use the grip to control their rotation and establish hooks as you transition.",
       "when_to_use": "When opponent successfully defends the submission by rotating toward you"
     },
     {

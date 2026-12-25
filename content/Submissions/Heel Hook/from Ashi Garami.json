@@ -1,7 +1,7 @@
 {
   "name": "Heel Hook from Ashi Garami",
   "family": "Heel Hook",
-  "description": "Master the heel hook from Ashi Garami with systematic grip mechanics, rotational finishing details, and hierarchy-based attack strategy for no-gi grappling.",
+  "description": "The Heel Hook from Ashi Garami uses the outside entanglement. Capture the heel, lock a figure four, clamp the foot to your chest and turn your hips.",
   "summary": "The heel hook from Ashi Garami is a rotational leg-lock submission from the standard outside leg entanglement that twists the captured heel to stress the knee's cruciate and collateral ligaments, forcing a tap or opening advances up the leg-lock hierarchy.",
   "tags": [
     "bjj",
@@ -53,7 +53,7 @@
         "recovery_time": "3-6 months, potential permanent mobility issues"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to maximum force in training. NEVER apply sudden rotational force.",
+    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to the point where the slack is gone. NEVER apply sudden rotational force.",
     "tap_signals": [
       "Verbal tap (primary signal)",
       "Physical hand tap on opponent or mat",
@@ -153,13 +153,13 @@
     },
     {
       "variation_name": "Belly-down heel hook transition",
-      "description": "From outside Ashi Garami with heel grip secured, roll to a belly-down position by turning over the trapped leg to generate enhanced rotational torque. The belly-down configuration uses bodyweight and gravity to augment hip rotation, creating significantly more finishing pressure than the supine version.",
-      "when_to_use": "When the opponent is successfully resisting the standard hip rotation finish or when they begin rolling to relieve pressure, allowing you to follow their momentum into a belly-down configuration"
+      "description": "From outside Ashi Garami with heel grip secured, roll to a belly-down position by turning over the trapped leg, without turning the heel while you roll. Belly down, your whole weight stands behind the turn, so a very small and slow movement reaches the end: stop at the first resistance.",
+      "when_to_use": "When the opponent is successfully resisting the standard hip rotation finish or when they begin rolling to relieve pressure, allowing you to follow their roll, without turning the heel, into a belly-down configuration"
     }
   ],
   "attacker": {
     "name": "Heel Hook from Ashi Garami Attacker",
-    "description": "Learn to attack the heel hook from outside Ashi Garami with proper grip configuration, knee line control, rotational finishing mechanics, and hierarchy advancement strategy.",
+    "description": "The Heel Hook from Ashi Garami is taken when a chance opens, not forced. Pinch your knees around their thigh, then turn the heel with hips and shoulders.",
     "overview": "Attacking the heel hook from outside Ashi Garami requires understanding that this represents an opportunistic finish from the base of the leg lock hierarchy. Your primary goal is securing heel exposure through proper grip fighting and angle management while maintaining enough positional control to either complete the submission or transition to a more dominant entanglement when the initial attack is defended. The grip configuration—figure-four with heel bone seated in the wrist crook—knee line management through pinching knees, and rotational mechanics through hip turning must coordinate precisely to generate finishing pressure from a position with inherent structural limitations compared to Saddle or Cross Ashi. Treat the heel hook threat as both a finishing tool and a forcing function that creates advancement opportunities when the opponent's defensive reactions open transitional pathways.",
     "key_principles": [
       "Control the knee line by pinching your knees together around the opponent's thigh before initiating any rotation to prevent force dissipation through free knee movement",
@@ -210,13 +210,13 @@
       {
         "step_number": 6,
         "action": "Initiate progressive hip rotation",
-        "description": "Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped knee while maintaining the foot clamped to your chest. The rotation must be gradual and progressive over five to seven seconds minimum in training, generating twisting force through the tibia into the knee ligaments.",
-        "timing": "5-7 seconds minimum in training"
+        "description": "Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped knee while maintaining the foot clamped to your chest. The rotation must be gradual and progressive over five to seven seconds minimum, in competition too, generating twisting force through the tibia into the knee ligaments.",
+        "timing": "At least 5-7 seconds, until the slack is gone"
       },
       {
         "step_number": 7,
         "action": "Follow through to finish or advance",
-        "description": "Continue progressive rotation until the opponent taps, or if they successfully defend by straightening or stripping, immediately transition the defensive reaction into a positional advancement by threading deeper for Inside Ashi or following their roll to establish Saddle control where finishing percentages increase dramatically.",
+        "description": "When the slack is gone, stop the rotation, hold, and wait for the tap. If they successfully defend by straightening or stripping, immediately transition the defensive reaction into a positional advancement by threading deeper for Inside Ashi or following their roll to establish Saddle control where finishing percentages increase dramatically.",
         "timing": "2-4 seconds"
       }
     ],
@@ -236,7 +236,7 @@
       {
         "counter": "Rolling with the rotation direction to relieve ligament stress and create scramble opportunity",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll with your hips to maintain relative position and use their rolling momentum to transition to a belly-down heel hook finish or advance to Saddle as they expose their back during the roll",
+        "your_response": "Follow the roll with your hips to maintain relative position and use their rolling momentum to transition to a belly-down heel hook finish or advance to Saddle as they expose their back during the roll. Do not turn the heel while you both roll",
         "targets_outcome": "Ashi Garami/Bottom"
       },
       {
@@ -323,7 +323,7 @@
       },
       {
         "question": "Why does the heel hook produce minimal pain before causing structural damage to the knee?",
-        "answer": "Knee ligaments have significantly fewer pain receptors compared to joint capsules and tendons targeted by other submissions like armbars or kimuras. The rotational stress on the ACL, MCL, and LCL can exceed their structural failure threshold before the defender experiences meaningful pain signals. This is why early tap recognition based on positional awareness rather than pain is critical for safe training and competition.",
+        "answer": "Knee ligaments have few pain receptors. The rotational stress on the ACL, MCL, and LCL can exceed their structural failure threshold before the defender experiences meaningful pain signals. This is why early tap recognition based on positional awareness rather than pain is critical for safe training and competition. The same holds for armbars and kimuras, where damage can also come before pain.",
         "safety_critical": true,
         "answer_line": "Knee ligaments have few pain nerves",
         "distractors": {
@@ -428,7 +428,7 @@
       },
       {
         "question": "What training restrictions apply to heel hook practice and what belt level considerations exist?",
-        "answer": "Heel hooks should only be trained with explicit partner agreement and under instructor supervision during initial learning phases. Most traditional academies restrict heel hooks to brown belt and above in gi training, though no-gi competition rulesets vary by organization. Never apply sudden or explosive rotational force in training. Always use progressive pressure with a minimum of five to seven seconds from initial contact to maximum force. Only train with partners experienced in heel hook defense who understand proper tap timing and positional danger recognition.",
+        "answer": "Heel hooks should only be trained with explicit partner agreement and under instructor supervision during initial learning phases. Most traditional academies restrict heel hooks to brown belt and above in gi training, though no-gi competition rulesets vary by organization. Never apply sudden or explosive rotational force. Always use progressive pressure with a minimum of five to seven seconds from initial contact to the point where the slack is gone. Only train with partners experienced in heel hook defense who understand proper tap timing and positional danger recognition.",
         "safety_critical": true,
         "answer_line": "Consent, supervision, slow pressure",
         "distractors": {
@@ -487,7 +487,7 @@
   },
   "defender": {
     "name": "Heel Hook from Ashi Garami Defender",
-    "description": "Defend against the heel hook from Ashi Garami with early recognition cues, grip stripping sequences, leg extraction mechanics, and counter-positioning strategies.",
+    "description": "Defending the Heel Hook from Ashi Garami, keep the leg straight and point your knee inward to hide the heel. Strip their wrist before the figure four locks.",
     "overview": "Defending the heel hook from Ashi Garami demands early recognition and immediate response before the attacker establishes a secure grip configuration. Once the heel is captured and the figure-four is locked, defensive options narrow dramatically and the timeline to tap shrinks with each second of applied rotation. The defender must prioritize preventing heel exposure through leg straightening and inward knee positioning, stripping grips before they solidify into figure-four configurations, and extracting the trapped leg through systematic clearing sequences rather than explosive ripping that creates worse exposure angles. Understanding the danger timeline—from initial heel capture through locked figure-four to progressive rotational pressure—determines which defensive response is appropriate at each stage and when tapping becomes the safest and most intelligent choice.",
     "key_principles": [
       "Tap early when rotational pressure is felt on the knee before pain signals arrive—knee ligament damage consistently precedes pain in heel hook submissions",
@@ -513,7 +513,7 @@
       },
       {
         "action": "Boot defense by straightening the trapped leg and pointing the knee inward toward the attacker",
-        "when_to_use": "When the attacker has established grip but has not yet generated significant rotational pressure on the knee",
+        "when_to_use": "When the attacker has established grip but has not yet begun to turn the heel",
         "targets_outcome": "Ashi Garami/Bottom",
         "if_successful": "Neutralizes rotational force by aligning the knee with the rotation direction, buying time for grip strip or systematic leg extraction",
         "risk": "Straightening the leg can expose the ankle for a straight ankle lock transition if the attacker reads the defense"
@@ -527,7 +527,7 @@
       },
       {
         "action": "Roll with the rotation direction to relieve ligament stress while simultaneously working grip strip",
-        "when_to_use": "When rotational pressure has already been applied to the knee and grip stripping alone is insufficient to neutralize the immediate threat",
+        "when_to_use": "As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once",
         "targets_outcome": "Ashi Garami/Bottom",
         "if_successful": "Relieves immediate danger on knee ligaments and creates a scramble opportunity to reset or escape",
         "risk": "Rolling can give the attacker back exposure and enable transition to a belly-down heel hook with enhanced finishing leverage"
@@ -535,8 +535,8 @@
     ],
     "escape_paths": [
       "Two-hand grip strip on the attacker's wrist followed by leg straightening and systematic extraction through hip escape and connection point clearing",
-      "Boot defense to neutralize immediate rotation, then backstep to clear the inside hook and recover standing base position",
-      "Roll with the rotation direction to relieve ligament pressure, then scramble to standing while stripping the remaining entanglement grips"
+      "Boot defense before the heel turns, then backstep to clear the inside hook and recover standing base position",
+      "Before the heel turns, roll in the direction they will turn it to relieve ligament pressure, then scramble to standing while stripping the remaining entanglement grips"
     ],
     "favorable_outcomes": [
       {
@@ -552,7 +552,7 @@
       {
         "error": "Waiting for pain signals before tapping to the heel hook",
         "consequence": "Knee ligament structural failure occurs before pain is felt due to low receptor density in the ACL, MCL, and LCL, resulting in tears that require surgical reconstruction and six to twelve months of rehabilitation",
-        "correction": "Tap immediately when rotational pressure is felt on the knee that cannot be neutralized through defensive positioning, regardless of current pain level—positional recognition must replace pain as the tap trigger"
+        "correction": "Tap immediately when rotational pressure is felt on the knee, regardless of current pain level—positional recognition must replace pain as the tap trigger"
       },
       {
         "error": "Explosively ripping the trapped leg out of the entanglement in a panic response",
@@ -603,7 +603,7 @@
       },
       {
         "question": "What defensive options are available at each stage of the heel hook attack from Ashi Garami?",
-        "answer": "During early heel capture, two-hand the attacker's wrist to strip the grip before the figure-four locks into place. Once the figure-four is established, use boot defense by straightening the leg and pointing the knee inward to neutralize rotation. If rotation has already begun, roll with the direction of force to relieve ligament stress while working to strip grips. If rotational pressure on the knee cannot be neutralized through any available defensive measure, tap immediately to prevent structural ligament damage.",
+        "answer": "During early heel capture, two-hand the attacker's wrist to strip the grip before the figure-four locks into place. Once the figure-four is established, use boot defense by straightening the leg and pointing the knee inward to neutralize rotation. You have one try, as the grip closes and before the heel turns: roll with them, never against the turn. Once the heel turns, tap immediately; do not go through every defense first.",
         "safety_critical": true,
         "answer_line": "Strip grip, boot defense, roll, tap",
         "distractors": {
@@ -651,7 +651,7 @@
       {
         "phase": "Phase 1: Recognition and Tap Timing",
         "focus": "Identifying heel hook attack stages and developing safe tap habits",
-        "description": "Partner walks through the heel hook sequence at slow speed while you practice identifying each stage: heel capture, figure-four establishment, foot clamping, knee line control, and rotation initiation. Practice tapping at the correct moment—when rotational pressure begins that you cannot immediately neutralize—rather than waiting for pain. Build the critical habit of early positional recognition and immediate tap response."
+        "description": "Partner walks through the heel hook sequence at slow speed while you practice identifying each stage: heel capture, figure-four establishment, foot clamping, knee line control, and rotation initiation. Practice tapping at the correct moment—as soon as the heel begins to turn—rather than waiting for pain. Build the critical habit of early positional recognition and immediate tap response."
       },
       {
         "phase": "Phase 2: Grip Stripping Under Pressure",
@@ -661,7 +661,7 @@
       {
         "phase": "Phase 3: Integrated Escape Sequences",
         "focus": "Chaining defensive responses with systematic leg extraction",
-        "description": "Partner attacks with full technique at controlled intensity. Practice chaining defensive responses in sequence: boot defense to neutralize immediate rotation, grip strip to break heel control, then systematic leg extraction through hip escape and connection point clearing. Build fluid multi-step defensive sequences rather than isolated individual techniques."
+        "description": "Partner attacks with full technique at controlled intensity. Practice chaining defensive responses in sequence: boot defense before the heel turns, grip strip to break heel control, then systematic leg extraction through hip escape and connection point clearing. Build fluid multi-step defensive sequences rather than isolated individual techniques."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",

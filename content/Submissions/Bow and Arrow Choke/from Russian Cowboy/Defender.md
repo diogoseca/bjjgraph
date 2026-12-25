@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Russian Cowboy Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defensive guide against the Bow and Arrow Choke from Russian Cowboy. Learn recognition cues, grip prevention, escape techniques, and recovery paths from this back control choke."
+description: "In Russian Cowboy, the Bow and Arrow Choke turns dangerous once the collar grip is deep. Hold the gripping wrist and turn into them as the collar is fed."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Defensive guide against the Bow and Arrow Choke from Russian Cowbo
     {
       "@type": "HowToStep",
       "name": "Strip the pant grip and shrimp hips into the attacker during the extension phase",
-      "text": "When the attacker has both grips but is in the process of falling to the finishing angle—last viable defensive window If successful: Prevents the full extension and collapses the stretch distance, buying time to address the collar grip",
+      "text": "When the attacker has both grips but is only beginning to fall to the finishing angle, before the collar is tight—the last window. Once it is tight, tap If successful: Prevents the full extension and collapses the stretch distance, buying time to address the collar grip",
       "position": 3
     }
   ],
@@ -69,7 +69,7 @@ description: "Defensive guide against the Bow and Arrow Choke from Russian Cowbo
       "name": "What defensive options are available against the Bow and Arrow Choke from Russian Cowboy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three primary options exist depending on the phase: early-phase, use two-on-one grip control to strip the collar grip before it is fully seated behind the neck. Mid-phase, if the collar grip is secure but the pant grip has not been obtained, turn explosively into the attacker to collapse the choking angle and recover closed guard. Late-phase, if both grips are established, strip the pant grip and shrimp your hips toward the attacker to collapse stretch distance, then work to rotate and face them. Each option has a narrow window of effectiveness—recognizing which phase you are in determines which defense to deploy."
+        "text": "Three primary options exist depending on the phase: early-phase, use two-on-one grip control to strip the collar grip before it is fully seated behind the neck. Mid-phase, if the collar grip is secure but the pant grip has not been obtained, turn explosively into the attacker to collapse the choking angle and recover closed guard. Late-phase, when the pant grip has just been taken and the stretch has not begun, make one try: strip the pant grip and shrimp your hips toward the attacker to collapse the stretch distance. Once they stretch you, tap at once. Each option has a narrow window of effectiveness—recognizing which phase you are in determines which defense to deploy."
       }
     },
     {
@@ -90,7 +90,7 @@ description: "Defensive guide against the Bow and Arrow Choke from Russian Cowbo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Russian Cowboy Defender",
-  "description": "Defensive guide against the Bow and Arrow Choke from Russian Cowboy. Learn recognition cues, grip prevention, escape techniques, and recovery paths from this back control choke.",
+  "description": "In Russian Cowboy, the Bow and Arrow Choke turns dangerous once the collar grip is deep. Hold the gripping wrist and turn into them as the collar is fed.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,19 +115,19 @@ description: "Defensive guide against the Bow and Arrow Choke from Russian Cowbo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Russian Cowboy",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Russian-Cowboy"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Russian-Cowboy/Defender"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Russian-Cowboy/Defender"
     }
   ]
 }
@@ -166,7 +166,7 @@ description: "Defensive guide against the Bow and Arrow Choke from Russian Cowbo
 
 Defending the Bow and Arrow Choke from Russian Cowboy requires understanding that the danger begins long before the choke is locked—the moment the attacker secures a deep cross-collar grip from Russian Cowboy, finishing probability increases dramatically. The defender's primary strategic goal is preventing that collar grip from reaching full depth behind the neck. Once established, the choke becomes progressively harder to escape with each step of the bow-and-arrow sequence. The asymmetric nature of Russian Cowboy makes this defense uniquely challenging because the pre-existing leg hook limits the hip mobility needed for traditional back escape methods, and the attacker has one fewer step to reach the finishing position compared to standard Bow and Arrow entries.
 
-Effective defense operates on a timeline: early-phase defense focuses on grip prevention and collar protection, mid-phase defense targets grip breaking and position recovery, and late-phase defense prioritizes immediate survival through rotation and guard recovery. Understanding where you are on this timeline determines which defensive tools are appropriate.
+Effective defense operates on a timeline: early-phase defense focuses on grip prevention and collar protection, mid-phase defense targets grip breaking and position recovery, and late-phase defense is one try before the stretch begins, and then the tap. Understanding where you are on this timeline determines which defensive tools are appropriate.
 
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Top)
 
@@ -221,7 +221,7 @@ Effective defense operates on a timeline: early-phase defense focuses on grip pr
 - Control the attacker's gripping wrist with two-on-one before they can eliminate collar slack and commit to the finish
 - Use hip movement toward the attacker to collapse the stretch distance needed for the bow-and-arrow finish
 - Address the collar grip and the leg hook as connected threats—solving one without the other allows the attacker to cycle back to the choke
-- Recognize the point of no return: once the pant grip is secured and the attacker begins the extension, survival requires immediate rotation rather than grip fighting
+- Recognize the point of no return: once the pant grip is secured and the attacker begins the extension, tap immediately; the rotation belongs before the pant grip
 
 
 </section>
@@ -246,11 +246,11 @@ Effective defense operates on a timeline: early-phase defense focuses on grip pr
 - **When to use**: When the attacker has secured the collar grip but has not yet obtained the pant grip or begun the extension—the narrow mid-phase window
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Collapses the choking angle and recovers to closed guard where the Bow and Arrow cannot be finished
-- **Risk**: Turning in with the collar grip secured may tighten the choke temporarily during rotation—must be committed and explosive
+- **Risk**: Turning in with the collar grip secured may tighten the choke temporarily during rotation—one try, before the pant grip; if both sides of your neck are pressed, tap
 
 ### 3. Strip the pant grip and shrimp hips into the attacker during the extension phase
 
-- **When to use**: When the attacker has both grips but is in the process of falling to the finishing angle—last viable defensive window
+- **When to use**: When the attacker has both grips but is only beginning to fall to the finishing angle, before the collar is tight—the last window. Once it is tight, tap
 - **Targets**: [[Positions/Russian Cowboy]]
 - **If successful**: Prevents the full extension and collapses the stretch distance, buying time to address the collar grip
 - **Risk**: If the collar grip is already deep and tight, closing distance may not relieve enough pressure to prevent the finish
@@ -333,10 +333,10 @@ Partner establishes Russian Cowboy and repeatedly attempts to feed the cross-col
 Partner establishes Russian Cowboy with the collar grip already secured. Practice the explosive turn-in to collapse the choking angle and recover guard. Partner provides moderate resistance but allows the rotation when technique is correct. Focus on committing to the turn rather than half-measures.
 
 **Phase 3: Late-Phase Survival** - Defending the fully committed Bow and Arrow extension
-Partner has both collar and pant grips and begins the extension. Practice stripping the pant grip, closing hip distance, and finding survival positions. This is the most dangerous training phase—partner must apply slowly and progressively. Focus on recognizing when to tap versus when escape is still viable.
+Partner has both collar and pant grips but does not stretch yet. Practice stripping the pant grip and closing hip distance. This is the most dangerous training phase: once the partner begins the stretch, slowly, you tap. Focus on recognizing when to tap versus when escape is still viable.
 
 **Phase 4: Live Defense** - Full-speed defensive application
-Positional sparring from Russian Cowboy bottom against full-speed Bow and Arrow attempts. Integrate all three defensive phases. Track which phase your defense succeeds in and work to push your defensive engagement earlier in the timeline with each round.
+Positional sparring from Russian Cowboy bottom against Bow and Arrow attempts: the grips at full speed, the stretch always slow. Integrate all three defensive phases. Track which phase your defense succeeds in and work to push your defensive engagement earlier in the timeline with each round.
 
 
 

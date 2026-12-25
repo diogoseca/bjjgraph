@@ -1,7 +1,7 @@
 {
   "name": "Shoulder Walk Escape from Back",
   "summary": "The shoulder walk escape is a grinding back-control escape in which the bottom player drives off alternating shoulders to slide their torso downward inch by inch, progressively shallowing the opponent's hooks until a single hip escape clears them.",
-  "description": "Master the shoulder walk escape from back control in BJJ. Complete guide to sliding below hooks and recovering position using systematic shoulder movement.",
+  "description": "The shoulder walk escape inches your torso down by driving off each shoulder in turn while you protect your neck, until their hooks are loose to clear.",
   "tags": [
     "bjj",
     "escape",
@@ -120,7 +120,7 @@
   ],
   "attacker": {
     "name": "Shoulder Walk Escape from Back Attacker",
-    "description": "Execute the shoulder walk escape from back control in BJJ. Step-by-step guide to systematic shoulder movement, hook clearing, and position recovery from this dominant position.",
+    "description": "The Shoulder Walk Escape from Back is a slow grind. Guard your neck, press one shoulder blade into the mat, then the other, until a hip escape clears the hooks.",
     "overview": "As the attacker executing the shoulder walk escape, your objective is to incrementally slide your body downward relative to your opponent's hook line using alternating shoulder drives against the mat. This grinding escape rewards patience and mechanical precision over athletic explosiveness. Each shoulder drive shifts your torso approximately one to two inches while your opponent's hooks remain relatively fixed, and over multiple repetitions this cumulative displacement makes their hooks progressively shallower until they can be cleared with a single hip escape or hand removal. The technique requires maintaining neck defense throughout the entire movement sequence, creating a dual-task coordination challenge that separates competent practitioners from those who abandon neck protection when focused on escaping hooks. Success depends on consistent rhythm, small movements, and the discipline to continue the methodical process without reverting to explosive escape attempts that telegraph your intentions.",
     "key_principles": [
       "Neck defense remains absolute priority throughout the entire shoulder walk sequence and must never be sacrificed for additional movement",
@@ -432,7 +432,7 @@
   },
   "defender": {
     "name": "Shoulder Walk Escape from Back Defender",
-    "description": "Counter the shoulder walk escape from back control in BJJ. Learn to recognize the escape pattern, follow with hooks, and maintain dominant back position against this grinding escape.",
+    "description": "Feel for shoulders driving in turn: that is the Shoulder Walk Escape from Back. Scoot your hips down with them to keep your hooks deep, or lock a body triangle.",
     "overview": "As the defender maintaining back control against a shoulder walk escape attempt, your primary objective is to prevent the cumulative downward displacement that makes your hooks progressively shallower. The shoulder walk is a patient, grinding escape that works through micro-movements rather than explosive bursts, which means your counter-strategy must also be systematic and persistent rather than relying on a single defensive reaction. You must recognize the escape pattern early through the distinctive alternating shoulder drive rhythm and immediately begin counter-measures before significant displacement accumulates. Your defensive arsenal includes following the opponent's movement with your hips, tightening your hooks, transitioning to body triangle when hooks become endangered, and exploiting the escape movement to create submission opportunities. The key principle is that every inch of displacement the opponent gains through shoulder walking represents a proportional decrease in your positional control, so early recognition and intervention yield dramatically better results than late responses.",
     "key_principles": [
       "Recognize the alternating shoulder drive pattern immediately and begin counter-measures before cumulative displacement makes hooks shallow",

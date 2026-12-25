@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Half Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Loop Choke from Half Guard Top in BJJ. Attacking perspective with collar grip timing, sprawl finish, and half guard passing integration."
+description: "The Loop Choke from Half Guard starts on top with a crossface and a deep grip in their far collar. Their move toward an underhook is your cue to thread it."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute the Loop Choke from Half Guard Top in BJJ. Attackin
     {
       "@type": "HowToStep",
       "name": "Apply controlled finishing pressure through the loop",
-      "text": "Apply finishing pressure gradually over 3-5 seconds by continuing the hip sprawl while pulling the collar grip toward your chest. The loop should compress both carotid arteries simultaneously through the collar fabric wrapping around the neck. Monitor your training partner closely for tap signals throughout the finish. If the choke does not produce a tapping response within 5-6 seconds of full pressure application, the collar positioning is likely incorrect—release and reset rather than forcing the technique with additional power.",
+      "text": "Apply finishing pressure gradually over 3-5 seconds by continuing the hip sprawl while pulling the collar grip toward your chest. The loop should compress both carotid arteries simultaneously through the collar fabric wrapping around the neck. When both sides are closed, stop moving your hips back, hold and wait for the tap. Let go at once when it comes, or if they go limp or quiet. If they still fight after 5-6 seconds, the collar lies wrong—release and reset rather than forcing the technique with additional power.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "How to execute the Loop Choke from Half Guard Top in BJJ. Attackin
       "name": "How long should you take to reach full loop choke pressure in training from half guard top?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum application time is 3-5 seconds from initial tightness to full finishing pressure. This progressive application through controlled sprawling is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. Competition-speed application with explosive sprawling is never appropriate in training and significantly increases injury risk. The sprawl should be steady and controlled, allowing the collar to tighten gradually so the partner can feel the compression building and respond with a tap at any point during the sequence."
+        "text": "The minimum application time is 3-5 seconds from initial tightness to full finishing pressure. This progressive application through controlled sprawling is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. An explosive sprawl is never appropriate, in training or in competition, and significantly increases injury risk. The sprawl should be steady and controlled, allowing the collar to tighten gradually so the partner can feel the compression building and respond with a tap at any point during the sequence."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute the Loop Choke from Half Guard Top in BJJ. Attackin
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Half Guard Attacker",
-  "description": "How to execute the Loop Choke from Half Guard Top in BJJ. Attacking perspective with collar grip timing, sprawl finish, and half guard passing integration.",
+  "description": "The Loop Choke from Half Guard starts on top with a crossface and a deep grip in their far collar. Their move toward an underhook is your cue to thread it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute the Loop Choke from Half Guard Top in BJJ. Attackin
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Half Guard",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Half-Guard"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Half-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Half-Guard/Attacker"
     }
   ]
 }
@@ -273,7 +273,7 @@ Executing the Loop Choke from Half Guard Top requires precise collar grip mechan
 3. **Wait for opponent movement and thread collar under chin**: The critical timing window occurs when the opponent initiates movement—coming up for an underhook, shrimping to create distance, or attempting to turn to their knees. As they move, thread your collar grip arm under their chin, allowing the collar fabric to slide beneath their jaw and around the neck. Their forward or lateral motion helps seat the collar into the proper choking position beneath the jawline. Do not force this step—patience in waiting for their movement is what makes this technique high percentage. (Timing: 1-5 seconds (timing dependent))
 4. **Secure head control with free hand**: Once the collar is threaded under their chin, use your free hand to control their head by cupping the back of their skull or grabbing the gi material behind their head. This prevents them from pulling their head free and maintains the collar in position under the chin. Your elbow should be tight against the side of their head to eliminate any space for escape. The head control hand works in opposition to the collar grip to begin creating the loop configuration. (Timing: 1-2 seconds)
 5. **Sprawl hips back to create tightening distance**: Begin driving your hips backward in a sprawling motion while maintaining the collar grip and head control. The sprawl creates distance between your body and theirs, and this separation is what tightens the collar loop around their neck. Keep your chest low and your weight driving forward through your arms even as your hips move back—these opposing forces cinch the loop progressively tighter. Your trapped leg may need to be extracted or the half guard abandoned as you sprawl through the finish. (Timing: 2-3 seconds)
-6. **Apply controlled finishing pressure through the loop**: Apply finishing pressure gradually over 3-5 seconds by continuing the hip sprawl while pulling the collar grip toward your chest. The loop should compress both carotid arteries simultaneously through the collar fabric wrapping around the neck. Monitor your training partner closely for tap signals throughout the finish. If the choke does not produce a tapping response within 5-6 seconds of full pressure application, the collar positioning is likely incorrect—release and reset rather than forcing the technique with additional power. (Timing: 3-5 seconds)
+6. **Apply controlled finishing pressure through the loop**: Apply finishing pressure gradually over 3-5 seconds by continuing the hip sprawl while pulling the collar grip toward your chest. The loop should compress both carotid arteries simultaneously through the collar fabric wrapping around the neck. When both sides are closed, stop moving your hips back, hold and wait for the tap. Let go at once when it comes, or if they go limp or quiet. If they still fight after 5-6 seconds, the collar lies wrong—release and reset rather than forcing the technique with additional power. (Timing: 3-5 seconds)
 
 
 </section>
@@ -339,7 +339,7 @@ Executing the Loop Choke from Half Guard Top requires precise collar grip mechan
 ### 6. Applying sudden jerking pressure to force a quick tap rather than progressive tightening
 
 - **Consequence**: Risk of injuring training partner's neck or trachea, creating a dangerous and untrustworthy training environment
-- **Correction**: Always apply choking pressure progressively over 3-5 seconds minimum in training. The sprawl should be controlled and steady, not explosive. Your training partner must have time to recognize the choke and tap safely before losing consciousness.
+- **Correction**: Always apply choking pressure progressively over 3-5 seconds minimum. The sprawl should be controlled and steady, not explosive. Your training partner must have time to recognize the choke and tap safely before losing consciousness.
 
 ### 7. Continuing to apply pressure after partner taps or shows distress signals
 

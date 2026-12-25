@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Inside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the heel hook from Inside Ashi-Garami with expert finishing mechanics, grip configurations, safety protocols, and defensive strategies for serious BJJ practitioners."
+description: "The Heel Hook from Inside Ashi-Garami first catches the heel with your fingers wrapped round it, then builds a figure four, clamps the knees and turns inward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the heel hook from Inside Ashi-Garami with expert finishing
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Inside Ashi-Garami",
-  "description": "Master the heel hook from Inside Ashi-Garami with expert finishing mechanics, grip configurations, safety protocols, and defensive strategies for serious BJJ practitioners.",
+  "description": "The Heel Hook from Inside Ashi-Garami first catches the heel with your fingers wrapped round it, then builds a figure four, clamps the knees and turns inward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the heel hook from Inside Ashi-Garami with expert finishing
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Inside-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Heel Hook from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Inside-Ashi-Garami" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the heel hook from Inside Ashi-Garami with expert finishing
   "@type": "DefinedTerm",
   "name": "Heel Hook from Inside Ashi-Garami",
   "description": "The heel hook from Inside Ashi-Garami is a rotational knee-ligament attack that twists the captured heel toward your centerline while your inside leg pins the opponent's hip to prevent the defensive rotation that would otherwise spin them free.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -164,7 +164,7 @@ This submission carries extreme injury risk due to the knee's limited rotational
 
 - Maintain inside leg pressure across opponent's hip throughout the entire finishing sequence - this blocks their primary escape of turning toward you to relieve rotational stress
 
-- Apply submission pressure slowly and progressively in training - heel hooks attack ligaments with delayed pain response, meaning damage occurs before the defender feels it
+- Apply submission pressure slowly and progressively - heel hooks attack ligaments with delayed pain response, meaning damage occurs before the defender feels it
 
 - Keep chest connected to the trapped leg to prevent space creation - any gap between your torso and their leg allows defensive movement and grip stripping
 
@@ -184,7 +184,7 @@ This submission carries extreme injury risk due to the knee's limited rotational
 
 - **Generate controlled rotational torque**: Begin turning the captured heel toward your centerline by rotating your forearms as a unit while sim...
 
-- **Complete the finish with bridge and rotation**: Bridge your hips upward while continuing to turn the heel, adding your body weight and hip drive to ...
+- **Complete the finish with bridge and rotation**: Bridge your hips upward slowly while you keep the heel turned: the bridge only takes up the last sla...
 
 
 ### Common Mistakes
@@ -248,7 +248,7 @@ This submission carries extreme injury risk due to the knee's limited rotational
 
 - Strip the heel grip during C-grip to figure-four transition window, then retract your leg by sitting up and pushing attacker's hips away with your free leg to recover to closed guard or standing
 
-- Turn your entire body toward the attacker to align your knee with the rotational force, then use the created angle to backstep your trapped leg free while posting on your opposite hand for base
+- Before the heel turns, turn your entire body toward the attacker to align your knee with the rotational force, then use the created angle to backstep your trapped leg free while posting on your opposite hand for base
 
 
 </section>
@@ -265,7 +265,7 @@ This submission carries extreme injury risk due to the knee's limited rotational
 **Chest-to-Chest Heel Hook**: Variation where the attacker brings their chest over the opponent's shin before applying the heel hook, adding weight-based control that prevents the defender from sitting up or rotating their body to relieve pressure. (When to use: When the opponent is actively trying to sit up and hand-fight to strip your heel grip)
 
 
-**Falling Heel Hook**: The attacker falls to their side away from the opponent while maintaining heel grip, using bodyweight and gravity to generate rotational torque rather than relying on arm and grip strength alone. Creates a powerful finishing angle. (When to use: When the opponent has strong posture and you need additional leverage to complete the submission)
+**Falling Heel Hook**: The attacker lowers to their side, away from the opponent, with the heel held still. Never fall with the heel in your grip: the whole weight goes into the knee before anybody can tap. Only when you lie still do you turn slowly with the body instead of the arms, and stop at the first resistance. (When to use: When the opponent has strong posture and you need additional leverage to complete the submission)
 
 
 

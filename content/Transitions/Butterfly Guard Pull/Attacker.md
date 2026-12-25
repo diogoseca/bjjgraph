@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard Pull Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Butterfly Guard Pull in BJJ. Master grip sequences, timing windows, and hook insertion mechanics for pulling directly into butterfly guard from standing."
+description: "The Butterfly Guard Pull goes from standing to seated in one motion. Pull as they come forward, set both hooks on the way down, then sit tall and attack."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Butterfly Guard Pull in BJJ. Master grip sequences, ti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard Pull Attacker",
-  "description": "Execute the Butterfly Guard Pull in BJJ. Master grip sequences, timing windows, and hook insertion mechanics for pulling directly into butterfly guard from standing.",
+  "description": "The Butterfly Guard Pull goes from standing to seated in one motion. Pull as they come forward, set both hooks on the way down, then sit tall and attack.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Butterfly Guard Pull in BJJ. Master grip sequences, ti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

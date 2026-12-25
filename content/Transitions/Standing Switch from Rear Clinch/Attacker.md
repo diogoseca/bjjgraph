@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Switch from Rear Clinch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Standing Switch from Rear Clinch to escape standing back control. Step-by-step guide covering hip pivot mechanics, grip clearing, and reversal completion."
+description: "Read their weight before the Standing Switch from Rear Clinch. Once you turn, do not stop halfway; the rotation breaks the grip and puts you behind them."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Standing Switch from Rear Clinch to escape standing ba
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Switch from Rear Clinch Attacker",
-  "description": "Execute the Standing Switch from Rear Clinch to escape standing back control. Step-by-step guide covering hip pivot mechanics, grip clearing, and reversal completion.",
+  "description": "Read their weight before the Standing Switch from Rear Clinch. Once you turn, do not stop halfway; the rotation breaks the grip and puts you behind them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the Standing Switch from Rear Clinch to escape standing ba
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

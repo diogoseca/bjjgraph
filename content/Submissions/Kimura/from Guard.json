@@ -1,6 +1,6 @@
 {
   "name": "Kimura from Guard",
-  "description": "Master the Kimura from Guard in BJJ. Complete guide covering setup, execution, and finishing mechanics from closed guard with safety protocols and defensive strategies.",
+  "description": "The Kimura from Guard starts by gripping a wrist and breaking posture. Wrap your other arm over theirs, open your guard, angle out and turn the arm back.",
   "summary": "The Kimura from Guard is a figure-four shoulder lock applied from bottom guard positions that isolates and internally rotates the opponent's arm (wrist driven behind their back toward the lower back), threatening submission while doubling as a control hub for sweeps, back takes, and the Kimura trap.",
   "tags": [
     "bjj",
@@ -161,7 +161,7 @@
   ],
   "attacker": {
     "name": "from Guard Attacker",
-    "description": "How to execute Kimura from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "A Kimura from Guard locks a figure four on one arm from the bottom. Hip out, keep their elbow fixed to your chest and turn the wrist slowly behind their back.",
     "overview": "The Kimura from Guard is a fundamental shoulder lock that can be applied from multiple guard positions, with the closed guard variation being one of the most reliable entries. This submission targets the shoulder joint and surrounding structures through a figure-four grip configuration, creating rotational pressure that can damage the rotator cuff, shoulder capsule, and associated ligaments if applied forcefully. The technique's versatility lies in its dual nature as both a finishing submission and a powerful control position that opens pathways to sweeps, back takes, and other submissions. From the bottom position, the Kimura provides exceptional control over your opponent's posture and base, allowing you to dictate the pace of the engagement while maintaining offensive threats. The figure-four grip configuration creates a mechanical advantage that allows smaller practitioners to control and submit larger opponents through proper technique rather than raw strength. Understanding the Kimura from guard is essential for developing a complete bottom game, as it integrates seamlessly with guard retention, sweeping systems, and transitional attacks.",
     "key_principles": [
       "**Figure-Four Grip Integrity**: The thumb-to-thumb connection creates the mechanical lock; maintain this connection throughout the entire sequence without allowing gaps or looseness in the grip structure",
@@ -215,7 +215,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
-        "description": "Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure progressively over 3-5 seconds, constantly monitoring for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back.",
+        "description": "Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure slowly over 3-5 seconds, and at firm resistance hold there and wait for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back.",
         "timing": "10-15 seconds - Submission application"
       }
     ],
@@ -223,13 +223,13 @@
       {
         "counter": "Grabbing their own belt, gi, or pants to prevent figure-four completion",
         "effectiveness": "High",
-        "your_response": "Use your body weight to pry their defensive grip loose, or transition to triangle choke, omoplata, or hip bump sweep while maintaining wrist control. The grip itself weakens their base for sweeping.",
+        "your_response": "Hold the lock still and peel their defensive grip open, or transition to triangle choke, omoplata, or hip bump sweep while maintaining wrist control. The grip itself weakens their base for sweeping.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Rolling forward over their trapped shoulder to relieve pressure",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll and transition to mounted Kimura or take the back during their roll attempt. Alternatively, extend your legs and maintain the angle to prevent the roll from completing, then reapply pressure.",
+        "your_response": "Follow the roll with the grip closed but without turning the arm, and transition to mounted Kimura or take the back during their roll attempt. Alternatively, extend your legs and maintain the angle to prevent the roll from completing, then go on slowly once they lie still.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -265,7 +265,7 @@
       {
         "error": "Jerking or spiking the submission with explosive, sudden force",
         "consequence": "Catastrophic shoulder injury including rotator cuff tears, dislocations, or spiral humerus fractures",
-        "correction": "ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum. Never use sudden jerking motions, especially in training."
+        "correction": "ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum. Never use sudden jerking motions, in competition either."
       },
       {
         "error": "Allowing opponent's elbow to drift away from your centerline",
@@ -318,13 +318,13 @@
     "flashcards": [
       {
         "question": "Kimura in training: what is the minimum safe application time?",
-        "answer": "The minimum safe application time is 3-5 seconds of progressive, smooth pressure. This is critical because shoulder joints have multiple structures (rotator cuff, labrum, capsule, ligaments) that can be catastrophically damaged by sudden force. Gradual pressure allows your training partner to recognize the danger and tap before injury occurs, whereas explosive application can cause permanent damage before they can signal submission. In training, safety always supersedes finishing the submission quickly.",
+        "answer": "The minimum safe application time is 3-5 seconds of progressive, smooth pressure. This is critical because shoulder joints have multiple structures (rotator cuff, labrum, capsule, ligaments) that can be catastrophically damaged by sudden force. Gradual pressure allows your training partner to recognize the danger and tap before injury occurs, whereas explosive application can cause permanent damage before they can signal submission. Safety always supersedes finishing the submission quickly.",
         "safety_critical": true,
         "answer_line": "3-5 sec, progressive pressure",
         "distractors": {
           "plausible": [
             "1-2 seconds is quick enough",
-            "Lock fast, then hold it static"
+            "No minimum, if they are flexible"
           ],
           "trap": [
             "Snap it on fast for the tap"
@@ -355,7 +355,7 @@
         "answer_line": "Stop, support, let them recover",
         "distractors": {
           "plausible": [
-            "Let go instantly, arm drops",
+            "Ease the turn off over some seconds",
             "Ask if they're okay first"
           ],
           "trap": [
@@ -382,7 +382,7 @@
       },
       {
         "question": "Kimura, they grip their own gi to block: what are your three options?",
-        "answer": "When opponents grip their own gi to defend the Kimura, attack with sweeps, switch to other submissions, or create angles that break the grip. First, recognize that their defensive grip significantly weakens their base and posture, making sweeps highly effective — execute hip bump sweep, scissor sweep, or other guard sweeps. Second, transition to alternative submissions that capitalize on their compromised structure, such as triangle choke or omoplata, while maintaining wrist control. Third, use your body weight and positioning to methodically break their defensive grip by creating angles that make holding their own gi mechanically disadvantageous. The key principle is that forcing the finish against strong defense is lower percentage than transitioning to attacks that their defense actually facilitates.",
+        "answer": "When opponents grip their own gi to defend the Kimura, attack with sweeps, switch to other submissions, or create angles that break the grip. First, recognize that their defensive grip significantly weakens their base and posture, making sweeps highly effective — execute hip bump sweep, scissor sweep, or other guard sweeps. Second, transition to alternative submissions that capitalize on their compromised structure, such as triangle choke or omoplata, while maintaining wrist control. Third, hold the lock still, change your angle so that their own grip is hard to hold, and peel it open; stop the moment it opens. The key principle is that forcing the finish against strong defense is lower percentage than transitioning to attacks that their defense actually facilitates.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -398,7 +398,7 @@
       },
       {
         "question": "Kimura: which structures does it endanger, and how long to recover?",
-        "answer": "The Kimura mainly risks the rotator cuff, shoulder capsule and labrum, and posterior dislocation, with recoveries of 3 to 12+ months. Rotator cuff tears (supraspinatus, infraspinatus, teres minor) require 3-6 months recovery and potentially surgery; capsule and labrum damage requires 4-8 months including possible surgical repair; posterior shoulder dislocation is catastrophic, requiring 6-12 months with surgery; and in extreme cases a spiral fracture of the humerus requires 6-12+ months with surgical fixation. These extended recovery times emphasize why controlled, progressive application is absolutely mandatory in training environments. Competition intensity is never appropriate during drilling or regular sparring.",
+        "answer": "The Kimura mainly risks the rotator cuff, shoulder capsule and labrum, and posterior dislocation, with recoveries of 3 to 12+ months. Rotator cuff tears (supraspinatus, infraspinatus, teres minor) require 3-6 months recovery and potentially surgery; capsule and labrum damage requires 4-8 months including possible surgical repair; posterior shoulder dislocation is catastrophic, requiring 6-12 months with surgery; and in extreme cases a spiral fracture of the humerus requires 6-12+ months with surgical fixation. These extended recovery times emphasize why controlled, progressive application is absolutely mandatory, in training and in competition.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -414,7 +414,7 @@
       },
       {
         "question": "Kimura trap: what idea turns a defended lock into other attacks?",
-        "answer": "The Kimura trap treats the figure-four grip as a control position, converting defended locks into back takes, sweeps, and other submissions. When opponent defends the submission by rolling forward, you maintain the grip and take their back. When they defend by sitting up or posturing, you use the grip to execute sweeps to top position. When they turn into the lock, you can transition to armbars or other joint locks. The trap philosophy means you never lose the Kimura — you either finish it, sweep with it, take the back with it, or transition to other submissions from it. This makes the Kimura one of the most versatile control positions in BJJ.",
+        "answer": "The Kimura trap treats the figure-four grip as a control position, converting defended locks into back takes, sweeps, and other submissions. When opponent defends the submission by rolling forward, you keep the grip closed without turning the arm and take their back. When they defend by sitting up or posturing, you use the grip to execute sweeps to top position. When they turn into the lock, you can transition to armbars or other joint locks. The trap philosophy means you never lose the Kimura — you either finish it, sweep with it, take the back with it, or transition to other submissions from it. This makes the Kimura one of the most versatile control positions in BJJ.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -523,7 +523,7 @@
   },
   "defender": {
     "name": "from Guard Defender",
-    "description": "How to defend against Kimura from Guard in BJJ. Recognition, escape paths, and defensive strategies.",
+    "description": "Caught in a Kimura from Guard, posture up and pull your arm free early. If the grip is on, clasp your hands and stack, or roll over that shoulder.",
     "overview": "Defending the Kimura from guard requires understanding that the attack progresses through distinct phases, each offering different defensive windows with decreasing probability of success. The defender (top player in closed guard) must recognize early warning signs before the figure-four grip is secured, as defense becomes exponentially more difficult once the attacker establishes the full mechanical lock with a perpendicular hip angle. Early recognition and immediate posture recovery represent the highest-percentage defensive strategy.\n\nThe Kimura defense hierarchy follows a clear priority sequence: first, prevent the grip from being established through posture maintenance and arm positioning; second, if the grip is partially secured, break it before the attacker can create the perpendicular angle; third, if the full position is locked, address the elbow pin and rotational pressure through specific escape mechanics. Each phase requires different technical responses, and attempting late-phase defenses when early-phase options are available wastes energy and increases injury risk.\n\nA critical defensive principle is recognizing that the Kimura grip creates a control position beyond just the submission threat. Even if you successfully defend the shoulder lock finish, the attacker can use the grip to sweep you, take your back, or transition to other submissions. Effective defense therefore requires not just surviving the immediate submission but actively working to break the grip entirely and recover your posture and base. The defender must balance urgency in escaping with the awareness that panicked, explosive movements can accelerate shoulder damage if the submission is partially locked.",
     "key_principles": [
       "**Posture First**: Maintaining strong upright posture with hands on opponent's hips prevents the initial wrist control and arm isolation that begins the Kimura sequence; posture is your primary defensive layer",
@@ -558,7 +558,7 @@
       },
       {
         "action": "Roll through and posture - roll forward over the trapped shoulder in the direction of the submission pressure to relieve rotational stress, then immediately establish top position",
-        "when_to_use": "Late-phase emergency defense when figure-four is locked and angle is established but rotation has not yet passed the critical 45-degree threshold",
+        "when_to_use": "Only while the figure-four is locked but the arm is not turning yet; once it turns and you cannot stop it, tap",
         "targets_outcome": "Side Control/Top",
         "if_successful": "Relieve shoulder pressure through the roll and potentially end up in top position; however, opponent may follow the roll to take the back",
         "risk": "High risk; if opponent follows the roll they achieve back control with Kimura grip intact, and the roll itself may accelerate shoulder damage if timed poorly"
@@ -574,7 +574,7 @@
     "escape_paths": [
       "Strip the figure-four grip by driving your trapped hand toward the mat while using your free hand to peel opponent's top gripping hand off your wrist, then immediately recover posture with both hands on their hips",
       "Grab your own thigh or belt with the trapped hand to create a defensive anchor, then drive your weight forward stacking the opponent flat while working to peel their grip using your free hand and body pressure",
-      "Execute a forward roll over the trapped shoulder to relieve rotational pressure, then immediately scramble to establish top position before opponent can secure back control",
+      "Before the arm turns, execute a forward roll over the trapped shoulder to relieve rotational pressure, then immediately scramble to establish top position before opponent can secure back control",
       "Stand up in base while maintaining defensive grip on your own body, using the elevation change to disrupt the angle and create conditions for grip breaking"
     ],
     "favorable_outcomes": [
@@ -710,7 +710,7 @@
       {
         "phase": "Phase 3: Emergency Escapes Under Pressure",
         "focus": "Late-phase defense including roll escapes and tap recognition",
-        "description": "Partner establishes full Kimura position with angle at 70% resistance. Practice the forward roll escape with immediate scramble to top position. Critically, practice recognizing when the submission is locked beyond the point of safe escape and tapping immediately. Partner applies progressive pressure so you learn to feel the difference between escapable and locked positions. Safety emphasis throughout."
+        "description": "Partner establishes full Kimura position with angle at 70% resistance and turns nothing while you roll. Practice the forward roll escape with immediate scramble to top position. Critically, practice recognizing when the submission is locked beyond the point of safe escape and tapping immediately. Then the partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn. Safety emphasis throughout."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",
@@ -761,7 +761,7 @@
     },
     {
       "variation_name": "Kimura Trap to Back Take",
-      "description": "When opponent defends the Kimura finish by rolling forward or turning into it, maintain the figure-four grip and follow their movement to take their back. This creates a high-percentage back take opportunity from a defended submission attempt.",
+      "description": "When opponent defends the Kimura finish by rolling forward or turning into it, keep the figure-four grip closed without turning the arm and follow their movement to take their back. This creates a high-percentage back take opportunity from a defended submission attempt.",
       "when_to_use": "Against experienced opponents who know how to defend the basic Kimura by rolling or turning. The trap concept turns their defense into your offense."
     },
     {

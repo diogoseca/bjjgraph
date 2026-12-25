@@ -228,6 +228,9 @@ test('the curated empty transition defender mounts no reel on the first render',
         return result
       }
     }, dossierKey)
+    // The app leaves out a film whose file comes more than 0.8 s after its card was laid out, until the reader presses or
+    // scrolls (D-352, S2). The wait here is the test's own, so that limit starts at the release and not at the boot.
+    await page.evaluate(() => { const a = (window as any).__neural; a._readerPin = null; if (a._filmHold) a._filmHold = { card: a._filmHold.card, at: performance.now() } })
     release()
     await expect.poll(() => page.evaluate(key => ({
       published: !!(window as any).NG_CONTENT?.decks?.[key],

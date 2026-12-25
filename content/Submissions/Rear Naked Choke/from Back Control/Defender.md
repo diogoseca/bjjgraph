@@ -129,19 +129,19 @@ description: "Defend and escape the rear naked choke from back control. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Rear Naked Choke from Back Control",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Back-Control"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Back-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Back-Control/Defender"
     }
   ]
 }
@@ -202,7 +202,7 @@ description: "Defend and escape the rear naked choke from back control. Recognit
 
 Defending the rear naked choke from back control requires immediate and sustained attention to neck protection, systematic hand fighting to prevent the choking arm from crossing the neck, and progressive escape execution to address the underlying positional disadvantage. The defender must prioritize survival in a strict hierarchy: protect the neck first through chin position and grip control, then fight the hands to prevent choke entry, and only after the immediate submission threat is neutralized begin working escape sequences to remove hooks and recover guard position. Panic reactions and explosive random movements consistently worsen the situation by creating openings for the attacker and depleting energy needed for systematic defense.
 
-The most critical window for successful defense is before the choking arm crosses the neck. Once the arm is across and the figure-four is locked, escape probability drops dramatically. Every defensive effort should focus on preventing the arm from reaching that position through two-on-one wrist control on the choking arm, chin-to-chest protection, and shoulder shrugging to close the neck space. If the choke does get locked, the defender must immediately address the choking arm with grip fighting rather than attempting to escape the back control position, as moving without addressing the choke only accelerates unconsciousness.
+The most critical window for successful defense is before the choking arm crosses the neck. Once the arm is across and the figure-four is locked, escape probability drops dramatically. Every defensive effort should focus on preventing the arm from reaching that position through two-on-one wrist control on the choking arm, chin-to-chest protection, and shoulder shrugging to close the neck space. Once the choke is locked, tap: neither grip fighting nor moving opens it in time, and moving only accelerates unconsciousness.
 
 **Opponent's Starting Position**: [[Positions/Back Control]] (Top)
 
@@ -298,14 +298,14 @@ The most critical window for successful defense is before the choking arm crosse
 - **When to use**: When the choking arm has already crossed the neck but the figure-four lock is not yet secured behind the head
 - **Targets**: [[Positions/Back Control]]
 - **If successful**: Prevents the choke from reaching full power by keeping the lock incomplete, creating time to strip the arm back across the neck and return to pre-choke defensive position
-- **Risk**: If you fail to strip the arm quickly, the attacker may adjust to a palm-to-palm grip that can still finish without the figure-four
+- **Risk**: If you fail to strip the arm quickly, the attacker may adjust to a palm-to-palm grip that can still finish without the figure-four; if both sides of your neck are pressed, tap
 
 ### 3. Turn toward the choking arm side and drive hips down to escape back control to guard
 
 - **When to use**: When you have successfully defended the neck and created enough space to initiate a positional escape from back control
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Escapes back control entirely by turning to face the attacker and establishing closed guard, eliminating the choke threat completely
-- **Risk**: If hooks are still deep or the choke is partially set, turning can tighten the choke by exposing the far-side carotid, only attempt after neck defense is secure
+- **Risk**: If hooks are still deep or the choke is partially set, turning can tighten the choke by exposing the far-side carotid, only attempt after neck defense is secure; if both sides of your neck are pressed, tap
 
 ### 4. Strip the bottom hook and slide hips to the mat on the hookless side
 

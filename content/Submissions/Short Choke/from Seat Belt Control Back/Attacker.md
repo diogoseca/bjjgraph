@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Seat Belt Control Back Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Short Choke from Seat Belt Control Back. Step-by-step gi lapel choke execution, grip mechanics, and competition finishing strategies."
+description: "The Short Choke from Seat Belt Control Back frees your over arm for the far collar. Draw the lapel across the throat, take it with the under arm and expand."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Learn to attack with the Short Choke from Seat Belt Control Back. 
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure through body mechanics",
-      "text": "Expand your chest while pulling your elbows back toward your own ribs, creating a scissoring action with your forearms against the carotid arteries. Drive your hips forward into the opponent's lower back to prevent them from creating space. Maintain deep hook pressure throughout to prevent hip escape or turning.",
+      "text": "Expand your chest while pulling your elbows back toward your own ribs, creating a scissoring action with your forearms against the carotid arteries. Drive your hips forward into the opponent's lower back to prevent them from creating space. Maintain deep hook pressure throughout to prevent hip escape or turning. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp or quiet.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Maintain alignment through the finish",
-      "text": "Keep your body perpendicular to the opponent's spine throughout the finishing sequence. Resist the temptation to roll or shift position as this compromises choking angle. If the opponent bridges or twists, follow their movement with your hips and hooks while maintaining the collar pressure. The choke should tighten as they move.",
+      "text": "Keep your chest tight against the opponent's back throughout the finishing sequence. Resist the temptation to roll or shift position as this compromises choking angle. If the opponent bridges or twists, follow their movement with your hips and hooks, and add no pressure with the arms: their own movement can already tighten the choke.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "Learn to attack with the Short Choke from Seat Belt Control Back. 
       "name": "How do you confirm the Short Choke is on the carotids and not crushing the windpipe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A correctly positioned blood choke produces a distinct change in the opponent's complexion (reddening of the face) and causes them to feel lightheaded or experience tunnel vision without significant breathing difficulty. If the opponent is coughing, gagging, or making raspy breathing sounds, the pressure is on the trachea rather than the carotids. Adjust by pulling the lapel slightly lower and ensuring the forearm pressure is directed laterally against the sides of the neck, not centrally against the throat."
+        "text": "A correctly positioned blood choke produces a distinct change in the opponent's complexion (reddening of the face) and pressure on both sides of the neck, without coughing. Do not wait until they feel dizzy: that comes just before they pass out. If the opponent is coughing, gagging, or making raspy breathing sounds, the pressure is on the trachea rather than the carotids. Adjust by pulling the lapel slightly lower and ensuring the forearm pressure is directed laterally against the sides of the neck, not centrally against the throat."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Learn to attack with the Short Choke from Seat Belt Control Back. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Seat Belt Control Back Attacker",
-  "description": "Learn to attack with the Short Choke from Seat Belt Control Back. Step-by-step gi lapel choke execution, grip mechanics, and competition finishing strategies.",
+  "description": "The Short Choke from Seat Belt Control Back frees your over arm for the far collar. Draw the lapel across the throat, take it with the under arm and expand.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the Short Choke from Seat Belt Control Back. 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Short Choke from Seat Belt Control Back",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Seat-Belt-Control-Back"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Seat-Belt-Control-Back"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Seat-Belt-Control-Back/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Seat-Belt-Control-Back/Attacker"
     }
   ]
 }
@@ -277,8 +277,8 @@ The Short Choke from Seat Belt Control Back attacks the carotid arteries using t
 3. **Release over-arm and grip the far-side collar**: While maintaining under-arm control and hook pressure, release the over-arm from the seat belt configuration. Reach across the opponent's neck and grip the far-side lapel or collar material as close to the throat as possible. Use a deep four-finger grip inside the collar with thumb on the outside for maximum leverage. (Timing: 1-2 seconds for a decisive grip transition without hesitation)
 4. **Feed the lapel across the front of the throat**: Pull the gripped lapel material across the front of the opponent's throat, ensuring it passes below the chin and sits directly against the carotid arteries on both sides of the neck. The lapel should create a band of pressure across the front of the throat, not ride up onto the jaw or chin. (Timing: 1-2 seconds to position the lapel correctly across the arteries)
 5. **Secure the choking grip with the under-arm**: Bring the under-arm hand to grip the fed lapel on the near side of the neck, or grab your own wrist to create a reinforced choking structure. The goal is a compact cross-collar configuration where both hands are close to the neck with the lapel material trapped between your forearms and the opponent's throat. (Timing: 1-2 seconds to lock the secondary grip before opponent reacts)
-6. **Apply finishing pressure through body mechanics**: Expand your chest while pulling your elbows back toward your own ribs, creating a scissoring action with your forearms against the carotid arteries. Drive your hips forward into the opponent's lower back to prevent them from creating space. Maintain deep hook pressure throughout to prevent hip escape or turning. (Timing: 2-4 seconds of progressive squeeze until tap)
-7. **Maintain alignment through the finish**: Keep your body perpendicular to the opponent's spine throughout the finishing sequence. Resist the temptation to roll or shift position as this compromises choking angle. If the opponent bridges or twists, follow their movement with your hips and hooks while maintaining the collar pressure. The choke should tighten as they move. (Timing: Continuous until submission is achieved or position resets)
+6. **Apply finishing pressure through body mechanics**: Expand your chest while pulling your elbows back toward your own ribs, creating a scissoring action with your forearms against the carotid arteries. Drive your hips forward into the opponent's lower back to prevent them from creating space. Maintain deep hook pressure throughout to prevent hip escape or turning. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp or quiet. (Timing: 2-4 seconds of steady squeeze until the tap; if limp, let go)
+7. **Maintain alignment through the finish**: Keep your chest tight against the opponent's back throughout the finishing sequence. Resist the temptation to roll or shift position as this compromises choking angle. If the opponent bridges or twists, follow their movement with your hips and hooks, and add no pressure with the arms: their own movement can already tighten the choke. (Timing: Hold until the tap; if limp, let go)
 
 
 </section>

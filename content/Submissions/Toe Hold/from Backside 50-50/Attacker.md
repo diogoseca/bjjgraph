@@ -51,13 +51,13 @@ description: "Attack the toe hold from Backside 50-50 with precision. Step-by-st
     {
       "@type": "HowToStep",
       "name": "Apply gradual rotational torque",
-      "text": "Slowly rotate the foot inward (toward the opponent's midline) using your wrists and forearms while keeping elbows clamped. The rotation attacks the lateral ankle ligaments, midfoot joints, and toe structures simultaneously. Apply pressure incrementally over several seconds - never jerk or snap the rotation. Monitor opponent's reaction continuously for tap signals.",
+      "text": "Slowly rotate the foot inward (toward the opponent's midline) using your wrists and forearms while keeping elbows clamped. The rotation attacks the lateral ankle ligaments, midfoot joints, and toe structures simultaneously. Apply pressure incrementally over several seconds, only until the slack is gone - never jerk or snap the rotation. Monitor opponent's reaction continuously for tap signals.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Drive finishing pressure with controlled hip extension",
-      "text": "Maintain the knee-line clamp and inside-foot frame while applying the controlled finishing movement described by your instructor. Increase pressure gradually, follow the partner's response, and release immediately on a tap.",
+      "text": "Maintain the knee-line clamp and inside-foot frame while applying the controlled finishing movement described by your instructor. Go only to the first resistance, hold there and wait for the tap, and release immediately when it comes.",
       "position": 7
     }
   ],
@@ -155,19 +155,19 @@ description: "Attack the toe hold from Backside 50-50 with precision. Step-by-st
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Backside-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Backside-50-50/Attacker"
     }
   ]
 }
@@ -296,8 +296,8 @@ Attacking the toe hold from Backside 50-50 leverages your dominant knee-line and
 3. **Establish initial grip on ball of foot**: Cup your primary hand over the opponent's toes and ball of the foot, wrapping your fingers around the outside edge of the foot. Your grip should encompass multiple toes and the metatarsal heads - never isolate individual toes. Thumb placement runs along the arch of the foot for maximum control surface area. (Timing: 1-2 seconds for initial grip)
 4. **Thread figure-four grip configuration**: Bring your secondary hand underneath the opponent's ankle and grip your own wrist, creating a tight figure-four lock. Your primary forearm runs along the sole of the foot with the blade of your wrist pressed against the ball of the foot. The figure-four prevents grip stripping and creates the mechanical structure for rotational torque application. (Timing: 1-2 seconds to lock figure-four)
 5. **Clamp elbows and align wrists**: Squeeze your elbows tight to your body and align your wrist angle perpendicular to the opponent's shin line. This alignment ensures that rotational force transfers efficiently into the ankle joint rather than dissipating through angular misalignment. Pin your elbows against your ribs to create a rigid mechanical frame. (Timing: 1 second for alignment check)
-6. **Apply gradual rotational torque**: Slowly rotate the foot inward (toward the opponent's midline) using your wrists and forearms while keeping elbows clamped. The rotation attacks the lateral ankle ligaments, midfoot joints, and toe structures simultaneously. Apply pressure incrementally over several seconds - never jerk or snap the rotation. Monitor opponent's reaction continuously for tap signals. (Timing: 3-5 seconds of slow, controlled rotation)
-7. **Drive finishing pressure with controlled hip extension**: Maintain the knee-line clamp and inside-foot frame while applying the controlled finishing movement described by your instructor. Increase pressure gradually, follow the partner's response, and release immediately on a tap. (Timing: 2-3 seconds of gradual extension to finish)
+6. **Apply gradual rotational torque**: Slowly rotate the foot inward (toward the opponent's midline) using your wrists and forearms while keeping elbows clamped. The rotation attacks the lateral ankle ligaments, midfoot joints, and toe structures simultaneously. Apply pressure incrementally over several seconds, only until the slack is gone - never jerk or snap the rotation. Monitor opponent's reaction continuously for tap signals. (Timing: 3-5 seconds of slow, controlled rotation)
+7. **Drive finishing pressure with controlled hip extension**: Maintain the knee-line clamp and inside-foot frame while applying the controlled finishing movement described by your instructor. Go only to the first resistance, hold there and wait for the tap, and release immediately when it comes. (Timing: 2-3 seconds to the first resistance, then hold)
 
 
 </section>
@@ -323,7 +323,7 @@ Attacking the toe hold from Backside 50-50 leverages your dominant knee-line and
 
 - **Boot defense - opponent curls toes toward shin and hides foot by pulling knee to chest** (Effectiveness: High) - Your Response: Maintain knee-line control to limit their hip mobility. If they successfully hide the foot, immediately transition to heel hook since hiding the toes often exposes the heel. Alternatively, use your free hand to peel their defensive grip and re-expose the foot. → Leads to [[Positions/Ashi Garami/Backside 50-50]]
 - **Leg straightening - opponent extends trapped leg to deny rotational leverage** (Effectiveness: Medium) - Your Response: Use your entangled legs to re-bend their knee by squeezing your thighs together. If leg stays straight, switch to a straight ankle lock or kneebar on the extended leg. The straightened position actually improves ankle lock and kneebar angles while removing toe hold viability. → Leads to [[Positions/Ashi Garami/Backside 50-50]]
-- **Counter heel hook - opponent releases foot defense to attack your heel while you grip their toes** (Effectiveness: Low) - Your Response: Your top position gives you superior rotational leverage. Finish your toe hold before their counter develops - your mechanical advantage from the backside angle means your submission is ahead in the race. If concerned, hide your own heel by curling your foot while maintaining toe hold grip. → Leads to [[Positions/Closed Guard]]
+- **Counter heel hook - opponent releases foot defense to attack your heel while you grip their toes** (Effectiveness: Low) - Your Response: Your top position gives you superior rotational leverage. Hide your own heel first by curling your foot while maintaining toe hold grip, and never turn faster to win the race. If they reach your heel, let the toe hold go and free your leg. → Leads to [[Positions/Closed Guard]]
 - **Hip escape to face attacker - opponent bridges and turns to neutralize backside angle** (Effectiveness: Medium) - Your Response: Follow the hip movement with your leg clamp and retain the inside-foot frame. If the opponent clears the knee line or turns back in, recover the entanglement before continuing the foot attack. → Leads to [[Positions/Ashi Garami/Backside 50-50]]
 
 

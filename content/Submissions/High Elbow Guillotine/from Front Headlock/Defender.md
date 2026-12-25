@@ -121,19 +121,19 @@ description: "Defend the High Elbow Guillotine from Front Headlock. Recognize el
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "High Elbow Guillotine from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine-from-Front-Headlock/Defender"
+      "item": "https://bjjgraph.org/Submissions/High-Elbow-Guillotine/from-Front-Headlock/Defender"
     }
   ]
 }
@@ -276,7 +276,7 @@ Defending the High Elbow Guillotine from Front Headlock requires early recogniti
 
 <p class="section-subtitle">How do you escape High Elbow Guillotine from Front Headlock?</p>
 
-- Posture up forcefully and extract your head while opponent's grip fatigues from holding the elevated position
+- Posture up forcefully and extract your head before the elbow is fully raised and the grip is set
 - Drive Von Flue shoulder pressure to force the grip release and achieve top position
 - Pass guard laterally to side control, changing the angle to relieve the choking pressure
 - Frame with near-side arm to break the seal, then work head extraction while controlling opponent's hips
@@ -316,7 +316,7 @@ Recover posture and extract your head during the grip transition window before t
 ### 2. Panicking and using explosive jerking movements to escape
 
 - **Consequence**: Accelerates oxygen depletion and cardiovascular stress, reducing your time to defend. Explosive movements also risk neck injury against the locked rotational pressure.
-- **Correction**: Stay calm and work systematic defense. Methodical posture recovery and controlled frame establishment are far more effective than explosive escapes against a locked high elbow guillotine.
+- **Correction**: Stay calm and work systematic defense. Methodical posture recovery and controlled frame establishment are far more effective than explosive escapes while the elbow is still rising. Once it is locked, tap.
 
 ### 3. Defending only the grip while ignoring the opponent's hip angle and leg control
 
@@ -345,10 +345,10 @@ Partner establishes front headlock, pulls guard, and slowly transitions to high 
 Partner attempts the high elbow transition at 50% speed from front headlock entry. Practice posture recovery before the elbow rises and near-side framing during the transition. Focus on timing your defense to the specific moment the attacker reinforces their grip—this is your cue to act. 3-minute rounds with role switches.
 
 **Phase 3: Counter Integration** - Von Flue counter and guard passing under pressure
-Partner applies the high elbow from front headlock with increasing resistance. Practice the Von Flue shoulder drive, lateral guard passing, and frame-to-extraction sequences against progressive resistance. Partner provides feedback on which defenses are working and when your timing is off. 5-minute rounds at 60-80% resistance.
+Partner sets the high elbow from front headlock, closed but not squeezed, with increasing resistance to your escapes. Practice the Von Flue shoulder drive, lateral guard passing, and frame-to-extraction sequences against progressive resistance. Partner provides feedback on which defenses are working and when your timing is off. 5-minute rounds; tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Live Defensive Sparring** - Full-speed defense from front headlock entries
-Start in front headlock with the attacker given freedom to attempt any finish including the high elbow guillotine. Defend with full resistance, implementing the complete defensive decision tree. Track which defenses succeed and which require further drilling. 6-minute rounds from starting position with reset on escape or submission.
+Start in front headlock with the attacker given freedom to attempt any finish including the high elbow guillotine. The attacker closes the choke slowly. Defend with full resistance, implementing the complete defensive decision tree. Track which defenses succeed and which require further drilling. 6-minute rounds from starting position with reset on escape or submission.
 
 
 

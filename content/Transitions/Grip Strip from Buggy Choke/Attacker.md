@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Strip from Buggy Choke Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Grip Strip from Buggy Choke (attacker): Watch for an arm reaching past your head and connecting to the same-side leg. Avoid lifting, dropping, or twisting the partner's trapped leg to force an escape."
+description: "In Grip Strip from Buggy Choke, their arm goes past your head to their own leg. Frame before that loop locks, free head and arm, then take Side Control."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Grip Strip from Buggy Choke (attacker): Watch for an arm reaching 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Strip from Buggy Choke Attacker",
-  "description": "Grip Strip from Buggy Choke (attacker): Watch for an arm reaching past your head and connecting to the same-side leg. Avoid lifting, dropping, or twisting the partner's trapped leg to force an escape.",
+  "description": "In Grip Strip from Buggy Choke, their arm goes past your head to their own leg. Frame before that loop locks, free head and arm, then take Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Grip Strip from Buggy Choke (attacker): Watch for an arm reaching 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

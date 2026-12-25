@@ -67,17 +67,13 @@ import { seatsWithoutVideos } from "../decks";
  *   the lift's edge takes 1 s                         → the lift unit (camera_motion.test.mjs); here
  *                                                       the re-aimed flight still clears the node in time
  *   ...and flights take ≥1.5 s too (slow clearing)    → "CLEAR_SEC"
- *   no pre-lift (the arrival makes no room)           → "ZERO overlap" (URL arrival; the roll start is the
- *                                                       directed arrival since v1.237.0, whose own mutants
- *                                                       are in opening-camera.spec.ts's header);
- *                                                       scripted since D-350b as noprelift-url-arrival,
- *                                                       killed under the on-screen filter (H45)
- *   the directed arrival's board does not ride        → "ZERO overlap roll start" (390): the rows stand at
- *                                                       their settled place under the held node; scripted
- *                                                       as noride-roll-start (PR #320's review), replacing
- *                                                       the retired noprelift-roll-start
+ *   the opening lands its place 90 px low             → "ZERO overlap" (URL arrival, 1440x720; roll start, 390):
+ *                                                       open-lands-low-page and -roll (v1.424.3). Until v1.422.0
+ *                                                       these were noprelift-url-arrival and noride-roll-start: the
+ *                                                       opening frames the place itself since, asks for no pre-lift,
+ *                                                       and its board does not ride (a restart's does: opening-camera's)
  *   no prediction (`ahead` ignored)                   → NON-KILL since the reading view (D-350b, H45):
- *                                                       noahead-exchange-1440/-390 pass under the
+ *                                                       noahead-exchange-1440/-390 (rows until v1.424.3) pass under the
  *                                                       filtered AND the pre-D-350b helper, so no kill
  *                                                       was lost to the filter. A reading-view exchange
  *                                                       frames through the reader's frameExecution, so
@@ -85,13 +81,9 @@ import { seatsWithoutVideos } from "../decks";
  *                                                       no journey here runs. H139 / ORCH-377 again
  *                                                       measured both as NON-KILLS on green baselines;
  *                                                       neither is prediction coverage.
- *   fixed 30px band-flight gate                     → "ZERO overlap URL arrival" (ORCH-382; SIDE-R3 N7)
- *     Historical NON-KILL at 1440x900 on the drawer bundle. The added 1440x720 viewport restores
- *     flight-lift-fixed-margin's kill with band 74..218: label bottom 235.82 vs required <232.
- *     Both heights pass unmutated; the ZERO-overlap assertion and 74px inset remain unchanged.
- *   track the hold only after that gate opens         → "ZERO overlap URL arrival" (ORCH-382)
- *     H140 before the fix: final 0/10, CI-green 3c3a4f949 10/10, video-cards 76891e049 10/10.
- *     The actual silhouette and zero-offset tracking preserve the existing frame bounds and hover.
+ *   the lift of a flight inside the reading band      → NON-KILL since v1.422.0, whatever is broken in it (gone, a fixed
+ *                                                       30px gate, no tracking): the arrival was its only flight
+ *                                                       here, and the opening lifts nothing.
  *   the escape's stand-in takes the camera            → "the stand-in does not take the camera" and "MOVE"
  *                                                       (a pick after the catch's lease; inside it the
  *                                                       lease decides, so the earlier escape case cannot)
@@ -125,7 +117,7 @@ const VIEWPORTS = [
 type Sample = {
   t: number; W: number; H: number; cx: number; cy: number; vw: number;
   fi: number; fx: number | null; fy: number | null; lo: number | null; xl: number | null; xr: number | null;
-  rows: number | null; bottom: number; film: number | null; pane: number; evBottom: number; head?: number[] | null; why?: any;
+  rows: number | null; bottom: number; film: number | null; pane: number; evBottom: number; head?: number[] | null; why?: any; unlit?: boolean;
 };
 
 /** One frame: pump 1/60 s, then read what the frame drew. */
@@ -178,7 +170,7 @@ const frame = (page: Page) =>
     const head = hp ? [W / 2 + (hp.x - a.cam.cx) * s, H / 2 + (hp.y - a.cam.cy) * s] : null;
     return { t: a.now, W, H, cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, fi: a.focusIdx, fx, fy, lo, xl, xr,
       rows: rows.length ? Math.min(...rows) : null, bottom: tops.length ? Math.min(...tops) - 12 : H - 16,
-      film, pane, evBottom, head, why } as any;
+      film, pane, evBottom, head, why, unlit: !!a._camOpen && !a._camOpen.restart && a._arriveLabelT != null && a.now < a._arriveLabelT } as any;
   }) as Promise<Sample>;
 
 /** D-354 (B2's class, by mechanism): on CI, roll-execution's identical phone pick was force-scrolled by
@@ -251,9 +243,11 @@ const expectContinuous = (S: Sample[], width: number, what: string, fromRest = t
  *  highest row by 2px — the landing-reveal spec's own test.
  *  D-350b: a pair ENTIRELY off screen covers nothing, so a frame whose whole silhouette (the 1.6r
  *  `lo` uses) lies outside [0, W] is excluded; a partly visible pair stays asserted. Both counts
- *  are reported, and fewer than 31 asserted frames fail, so an all-off-screen run cannot pass. */
+ *  are reported, and fewer than 31 asserted frames fail, so an all-off-screen run cannot pass.
+ *  v1.422.0: a first opening's glide shows the whole map, its place not yet named or lit, and its board may be in by then (the files
+ *  are there on frame one here): those frames have no focus to cover. From the frame that lights the place, all of them count. */
 const expectClearOfRows = (S: Sample[], width: number, what: string) => {
-  const up = S.filter((x) => x.fi >= 0 && x.rows != null && x.lo != null);
+  const up = S.filter((x) => x.fi >= 0 && !x.unlit && x.rows != null && x.lo != null);
   const asserted = up.filter((x) => x.xr! > 0 && x.xl! < x.W);
   const counts = `asserted ${asserted.length}, excluded ${up.length - asserted.length} (whole silhouette off screen)`;
   test.info().annotations.push({ type: "clear-of-rows", description: `${what} @${width}: ${counts}` });
@@ -304,8 +298,7 @@ const openMountInExplore = async (page: Page, j: ReturnType<typeof journey>) => 
   // the DSL boot pre-completes the White track, so a landing can mint a patch whose phone toast
   // (`.ng-challenge-reward`) covers the pane's tabs for 4.8s — dismiss it the way a player would
   // (landcard-deck.spec.ts does the same)
-  if (await page.locator("[data-reward-close]").isVisible())
-    await j.clickByMouse("[data-reward-close]", "dismiss the harness visitor's earned patch");
+  await j.dismissReward("dismiss the harness visitor's earned patch");
   await j.clickByMouse(".ng-logo", "the logo opens the pane");
   await j.advance(400);
   await j.clickByMouse("[data-view='explore']", "the Explore tab");
@@ -337,14 +330,14 @@ for (const viewport of VIEWPORTS) {
       const j = journey(page);
       await j.boot("/");
       await j.rig("ai-skill", [0.5]); await j.rig("role", [0]); await j.rig("max-moves", [0.5]);
-      const S = await record(page, 60 * 5);   // the opening to rest, 3.7 s since OPEN1 (was 9.4), + settle
+      const S = await record(page, 60 * 5);   // the opening to rest, 2.4 s from its pick (3.7 s in at the latest), + settle
       const m = expectContinuous(S, W, "roll start");
       expectClearOfRows(S, W, "roll start");
       // v1.237.0: the opening is a directed pose per frame (`_openingPose`), not a flight. Either way a
       // run that drove neither measures only the spring.
       const directed = await page.evaluate(() => (window as any).__neural._camPoses || 0);
-      // ~222 directed frames since OPEN1 (first frame to landing 3.7 s; was ~550)
-      expect(directed, "the arrival was directed (a run with no directed frame measures only the spring)").toBeGreaterThan(180);
+      // 145 directed frames since v1.422.0 (2.4 s from the pick, which comes with the curriculum: on the first frame here; was ~222)
+      expect(directed, "the arrival was directed (a run with no directed frame measures only the spring)").toBeGreaterThan(130);
       test.info().annotations.push({ type: "motion", description: JSON.stringify(m) });
     });
 

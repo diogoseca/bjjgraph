@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Shoulder of Justice | BJJ Submission | BJJ Graph"
-description: "Master the Americana from Shoulder of Justice in BJJ. Step-by-step finishing guide with shoulder pressure setup, grip mechanics, and defensive counters."
+description: "The Americana from Shoulder of Justice uses your pressure on their jaw to draw out the near arm. Catch the wrist, lock a figure four and pin the elbow."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana from Shoulder of Justice in BJJ. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Shoulder of Justice",
-  "description": "Master the Americana from Shoulder of Justice in BJJ. Step-by-step finishing guide with shoulder pressure setup, grip mechanics, and defensive counters.",
+  "description": "The Americana from Shoulder of Justice uses your pressure on their jaw to draw out the near arm. Catch the wrist, lock a figure four and pin the elbow.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Americana from Shoulder of Justice in BJJ. Step-by-step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from Shoulder of Justice", "item": "https://bjjgraph.org/Submissions/Americana-from-Shoulder-of-Justice" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from Shoulder of Justice", "item": "https://bjjgraph.org/Submissions/Americana/from-Shoulder-of-Justice" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Americana from Shoulder of Justice in BJJ. Step-by-step
   "@type": "DefinedTerm",
   "name": "Americana from Shoulder of Justice",
   "description": "The Americana from Shoulder of Justice is a figure-four shoulder lock that uses crushing jaw pressure to provoke the opponent's near-arm extension, then externally rotates the trapped arm against a pinned elbow to attack the shoulder joint.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -205,7 +205,7 @@ Strategically, this submission functions as the centerpiece of the Shoulder of J
 
 - **Adjust hip angle to maximize rotational force**: As you paint the hand toward the mat, shift your hips slightly toward the opponent's legs to increas...
 
-- **Complete the finish with progressive pressure**: Drive the opponent's hand to the mat in a controlled, progressive arc. The submission pressure comes...
+- **Complete the finish with progressive pressure**: Bring the opponent's hand toward the mat in a controlled, progressive arc. The submission pressure c...
 
 
 ### Common Mistakes
@@ -271,7 +271,7 @@ Strategically, this submission functions as the centerpiece of the Shoulder of J
 
 - Shrimp away from opponent when their hips lighten during the grip transition phase to recover half guard or full guard
 
-- Grip your own wrist or clothing to stall the paint motion and wait for your opponent to abandon the americana for a different attack, then escape during the transition
+- Grip your own wrist or clothing to stall the paint motion and wait for your opponent to abandon the americana for a different attack, then escape during the transition; if your grip opens and the hand moves on, tap
 
 
 </section>

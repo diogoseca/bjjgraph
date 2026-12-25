@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Ashi-Garami to Ushiro Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Inside Ashi-Garami to Ushiro Ashi transition. Recognize the follow attempt, prevent ushiro establishment, and escape to safe positions."
+description: "Meeting Inside Ashi-Garami to Ushiro Ashi, you are rolling out. Turn all the way and fast, reverse the roll or plant your free leg and stand up."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Learn to defend the Inside Ashi-Garami to Ushiro Ashi transition. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Ashi-Garami to Ushiro Ashi Defender",
-  "description": "Learn to defend the Inside Ashi-Garami to Ushiro Ashi transition. Recognize the follow attempt, prevent ushiro establishment, and escape to safe positions.",
+  "description": "Meeting Inside Ashi-Garami to Ushiro Ashi, you are rolling out. Turn all the way and fast, reverse the roll or plant your free leg and stand up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Learn to defend the Inside Ashi-Garami to Ushiro Ashi transition. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

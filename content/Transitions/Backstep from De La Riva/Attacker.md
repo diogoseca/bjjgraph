@@ -4,7 +4,7 @@
 
 ---
 title: "Backstep from De La Riva Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to executing the backstep from De La Riva Guard. Master the rotational pass to clear the DLR hook, neutralize guard retention, and establish headquarters position for follow-up passes."
+description: "On the Backstep from De La Riva, grip both of their legs, free your ankle, then swing the hooked leg behind you, plant it and press forward right away."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Complete guide to executing the backstep from De La Riva Guard. Ma
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Backstep from De La Riva Attacker",
-  "description": "Complete guide to executing the backstep from De La Riva Guard. Master the rotational pass to clear the DLR hook, neutralize guard retention, and establish headquarters position for follow-up passes.",
+  "description": "On the Backstep from De La Riva, grip both of their legs, free your ankle, then swing the hooked leg behind you, plant it and press forward right away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Complete guide to executing the backstep from De La Riva Guard. Ma
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

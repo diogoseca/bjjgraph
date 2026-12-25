@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker's approach to Cross Body to Side Control. Step-by-step guide to flattening turtled opponents using perpendicular pressure, weight transfer, and systematic position advancement."
+description: "Cross Body to Side Control has you hold their far hip, collapse the posting arm with your shoulder and walk your hips in as they flatten onto their back."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Master the attacker's approach to Cross Body to Side Control. Step
     {
       "@type": "HowToStep",
       "name": "Block hip with near-side knee",
-      "text": "Position your near-side knee tight against the opponent's far hip to create a physical barrier preventing knee insertion for guard recovery. This knee block is the primary structural element that prevents the opponent from recovering half guard during the final phase of the transition to side control.",
+      "text": "Position your near-side knee tight against the opponent's near hip to create a physical barrier preventing knee insertion for guard recovery. This knee block is the primary structural element that prevents the opponent from recovering half guard during the final phase of the transition to side control.",
       "position": 6
     },
     {
@@ -123,7 +123,7 @@ description: "Master the attacker's approach to Cross Body to Side Control. Step
       "name": "What role does far hip control play during this transition?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Far hip control is the primary structural element preventing guard recovery. Without it, the opponent can freely rotate their hips, insert a knee between your bodies, and recover half guard or full guard. Establishing far hip control with your near-side hand or knee before initiating the flatten ensures the most common counter—guard recovery through hip rotation—is blocked."
+        "text": "Far hip control is the primary structural element preventing guard recovery. Without it, the opponent can freely rotate their hips, insert a knee between your bodies, and recover half guard or full guard. Holding the far hip with your hand, with your near-side knee against the near hip, before initiating the flatten ensures the most common counter—guard recovery through hip rotation—is blocked."
       }
     }
   ]
@@ -136,7 +136,7 @@ description: "Master the attacker's approach to Cross Body to Side Control. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body to Side Control Attacker",
-  "description": "Master the attacker's approach to Cross Body to Side Control. Step-by-step guide to flattening turtled opponents using perpendicular pressure, weight transfer, and systematic position advancement.",
+  "description": "Cross Body to Side Control has you hold their far hip, collapse the posting arm with your shoulder and walk your hips in as they flatten onto their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master the attacker's approach to Cross Body to Side Control. Step
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -206,7 +206,7 @@ As the attacker executing Cross Body to Side Control, your primary objective is 
 
 - Maintain continuous chest-to-back pressure throughout the entire transition without creating space
 - Drive shoulder pressure downward through opponent's near shoulder to collapse their posting arm
-- Control opponent's far hip with your near-side knee or hand to prevent guard recovery during transition
+- Block opponent's near hip with your near-side knee or hold the far hip with your hand to prevent guard recovery during transition
 - Progress weight placement from across the back to across the chest as opponent flattens
 - Block opponent's ability to re-turtle by establishing hip-to-hip contact as you slide into side control
 - Use incremental pressure rather than explosive movement to avoid creating scramble opportunities
@@ -240,7 +240,7 @@ As the attacker executing Cross Body to Side Control, your primary objective is 
 3. **Drive shoulder pressure to collapse posting arm**: Increase downward pressure through your shoulder into the opponent's near-side shoulder, targeting the arm they are using to maintain turtle base. Walk your feet slightly toward their head to increase the angle of downward force. The goal is to make their posting arm buckle under the combined weight and leverage.
 4. **Walk hips toward opponent as structure collapses**: As the opponent's turtle structure begins to collapse under sustained pressure, start walking your hips toward their body while maintaining chest contact. Your near-side knee should slide along the mat toward their hip, beginning to block the space where they would insert a knee for half guard recovery.
 5. **Slide chest from back contact to chest contact**: As the opponent flattens from turtle to their side or back, transition your chest pressure from across their back to across their chest. Maintain heavy contact throughout this slide without lifting your weight. Your crossface arm should begin threading under their head to establish the standard side control head control.
-6. **Block hip with near-side knee**: Position your near-side knee tight against the opponent's far hip to create a physical barrier preventing knee insertion for guard recovery. This knee block is the primary structural element that prevents the opponent from recovering half guard during the final phase of the transition to side control.
+6. **Block hip with near-side knee**: Position your near-side knee tight against the opponent's near hip to create a physical barrier preventing knee insertion for guard recovery. This knee block is the primary structural element that prevents the opponent from recovering half guard during the final phase of the transition to side control.
 7. **Establish crossface and underhook**: Complete the side control configuration by establishing a strong crossface with your arm under their head driving their face away, and securing an underhook or hip control with your far arm. Drop your hips to the mat and distribute your weight across their torso to lock in the dominant position.
 8. **Consolidate side control position**: Settle your weight and ensure hip-to-hip connection while verifying all control points are established. Your chest should be perpendicular to their torso with heavy shoulder pressure across their face and neck. Sprawl your far leg back for base and begin evaluating submission and advancement options from the newly established side control.
 
@@ -288,7 +288,7 @@ As the attacker executing Cross Body to Side Control, your primary objective is 
 ### 2. Failing to control opponent's far hip during the flattening phase
 
 - **Consequence**: Opponent rotates away, recovers half guard or full guard, negating the positional advantage of cross body ride
-- **Correction**: Establish far hip control with near-side hand or knee before initiating the flattening sequence. This blocks the primary guard recovery pathway.
+- **Correction**: Hold the far hip with your hand or block the near hip with your near-side knee before initiating the flattening sequence. This blocks the primary guard recovery pathway.
 
 ### 3. Rushing the transition without first collapsing the turtle structure
 
@@ -298,7 +298,7 @@ As the attacker executing Cross Body to Side Control, your primary objective is 
 ### 4. Ending up too high on opponent's chest without hip-to-hip contact
 
 - **Consequence**: Opponent easily inserts knee for half guard recovery since there is no barrier between their hips and yours
-- **Correction**: Ensure your hips slide down to contact their hips as you establish side control. The near-side knee should block their far hip to prevent knee insertion.
+- **Correction**: Ensure your hips slide down to contact their hips as you establish side control. The near-side knee should block their near hip to prevent knee insertion.
 
 ### 5. Neglecting crossface establishment after completing the positional change
 

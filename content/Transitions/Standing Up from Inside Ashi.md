@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Up from Inside Ashi | BJJ Technique | BJJ Graph"
-description: "Master standing up from Inside Ashi-Garami in BJJ. Complete guide to standup mechanics, base recovery, and strategic position resets from leg entanglements."
+description: "Standing Up from Inside Ashi posts a free hand, lifts your hips and tucks a knee under you to rise, either to leave or keep hold of the heel standing."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master standing up from Inside Ashi-Garami in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Up from Inside Ashi",
-  "description": "Master standing up from Inside Ashi-Garami in BJJ. Complete guide to standup mechanics, base recovery, and strategic position resets from leg entanglements.",
+  "description": "Standing Up from Inside Ashi posts a free hand, lifts your hips and tucks a knee under you to rise, either to leave or keep hold of the heel standing.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master standing up from Inside Ashi-Garami in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Up from Inside Ashi", "item": "https://bjjgraph.org/Transitions/Standing-Up-from-Inside-Ashi" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master standing up from Inside Ashi-Garami in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Standing Up from Inside Ashi",
   "description": "Standing Up from Inside Ashi is a positional reset where the bottom leg-entanglement player posts a hand, rebuilds base, and rises to their feet to escape a stalled ashi garami or convert into a standing ankle lock.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -213,7 +213,7 @@ This technique serves as an important but underutilized exit strategy within mod
 ## Variations
 
 
-**Standing Ankle Lock Transition**: Stand up while maintaining C-grip heel control throughout the entire transition, converting directly into a standing straight ankle lock with gravity-assisted downward leverage. Requires strong single-hand posting ability and precise grip retention during the base change. (When to use: When the opponent's heel is exposed and their ankle lock defense is weakening but you cannot finish from the ground due to insufficient hip extension angle)
+**Standing Ankle Lock Transition**: Stand up while maintaining C-grip heel control throughout the entire transition, converting directly into a standing straight ankle lock. Do not let your weight fall on the foot: extend your hips slowly to the first firm resistance, hold there, wait for the tap and let go at once. Requires strong single-hand posting ability and precise grip retention during the base change. (When to use: When the opponent's heel is exposed and their ankle lock defense is weakening but you cannot finish from the ground due to insufficient hip extension angle)
 
 
 **Full Disengage Reset**: Release all leg entanglement controls entirely before initiating the standup, prioritizing speed and balance over maintaining attacking position. Both hands are free for posting, making the standup significantly faster and more stable at the cost of abandoning the leg attack entirely. (When to use: When the opponent's ashi defense is impenetrable, the position has stalled, or you need to reset to standing to avoid stalling penalties in competition)

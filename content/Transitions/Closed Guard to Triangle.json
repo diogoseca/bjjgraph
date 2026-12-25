@@ -1,6 +1,6 @@
 {
   "name": "Closed Guard to Triangle",
-  "description": "Learn the Triangle setup from Closed Guard in BJJ. Complete execution sequence with grip control, arm isolation, and angle creation for high-percentage finishes.",
+  "description": "From Closed Guard to Triangle, pull one of their arms across your body, angle your hips, throw a leg over the back of their neck and lock a figure four.",
   "tags": [
     "bjj",
     "technique",
@@ -102,7 +102,7 @@
   ],
   "attacker": {
     "name": "Closed Guard to Triangle Attacker",
-    "description": "How to execute Closed Guard to Triangle in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Closed Guard to Triangle, from your back: take collar and sleeve grips, pull one arm across, open your ankles and throw a leg over their shoulder to lock up.",
     "overview": "The transition from Closed Guard to Triangle represents one of the most fundamental and high-percentage attacks in Brazilian Jiu-Jitsu. This technique exploits the opponent's defensive posturing by converting arm positioning into a powerful strangulation threat. The beauty of this transition lies in its ability to capitalize on the opponent's natural defensive reactions—whether they maintain their base or attempt to posture, the guard player can manipulate limb placement to secure the triangle lock. The closed guard provides an ideal launching platform because it offers control of distance, hip mobility, and the ability to break posture repeatedly until the optimal angle presents itself. This transition teaches fundamental principles of angle creation, hip movement, and limb isolation that apply throughout guard-based submissions. Mastery of this sequence provides a reliable pathway to finish matches while simultaneously opening opportunities for sweeps and back takes when opponents defend the primary threat.",
     "key_principles": [
       "Control opponent's posture and sleeve before attempting triangle entry—the attack begins with grips, not with opening the guard",
@@ -417,7 +417,7 @@
   },
   "defender": {
     "name": "Closed Guard to Triangle Defender",
-    "description": "How to defend against Closed Guard to Triangle in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending Closed Guard to Triangle from on top, keep your spine upright and both elbows in. If an arm is caught across, pull it back and stack them.",
     "overview": "Defending the triangle setup from closed guard requires the top player to understand the sequential nature of the attack and intervene at the earliest possible stage. The triangle is not a single-motion technique—it progresses through posture break, arm isolation, guard opening, leg throw, and lock completion. Each stage offers distinct defensive windows, and the earlier you recognize and respond, the higher your probability of successful defense. Once the triangle is fully locked with proper angle, escape becomes exponentially more difficult and energy-intensive.\n\nThe defender's primary strategic framework centers on posture maintenance and arm management. Keeping the spine vertical and elbows connected to the torso eliminates the two prerequisites the attacker needs: broken posture and arm isolation. When posture is compromised, the defender must prioritize recovery over all other concerns, as every subsequent defensive action depends on structural integrity. Understanding that the attacker needs your arm across their centerline provides a clear defensive principle—keep elbows tight, hands connected to your own body, and never allow one arm to drift across the opponent's chest without the other following.",
     "key_principles": [
       "Maintain strong upright posture with spine vertical and head over hips—posture is the primary barrier against triangle setup and must be defended continuously",

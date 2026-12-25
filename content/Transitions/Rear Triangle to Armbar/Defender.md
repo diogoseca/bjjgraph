@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle to Armbar Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Rear Triangle to Armbar transition in BJJ. Learn recognition cues, escape timing, and defensive mechanics to prevent armbar completion from back triangle."
+description: "Rear Triangle to Armbar gives you a gap when they release the triangle. Clasp your hands, keep the trapped elbow on your ribs and turn toward that side."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Defend against the Rear Triangle to Armbar transition in BJJ. Lear
       "name": "They have completed the armbar control on you: highest-priority defensive action?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately rotate your trapped arm so the thumb points toward the ceiling and bend the elbow as deeply as possible, pulling your wrist toward your shoulder using your free hand for assistance. Simultaneously begin turning your body toward the trapped arm side and look to control the attacker's leg across your face with your free hand. The arm bend prevents the finish, the thumb rotation strengthens the elbow structure, and the body turn begins creating the angle needed for escape sequences like the hitchhiker."
+        "text": "Immediately bend the elbow as deeply as possible, pulling your wrist toward your shoulder using your free hand for assistance. Simultaneously begin turning your body toward the trapped arm side and look to control the attacker's leg across your face with your free hand. The arm bend prevents the finish, and the body turn begins creating the angle needed for escape sequences like the hitchhiker."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "Defend against the Rear Triangle to Armbar transition in BJJ. Lear
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle to Armbar Defender",
-  "description": "Defend against the Rear Triangle to Armbar transition in BJJ. Learn recognition cues, escape timing, and defensive mechanics to prevent armbar completion from back triangle.",
+  "description": "Rear Triangle to Armbar gives you a gap when they release the triangle. Clasp your hands, keep the trapped elbow on your ribs and turn toward that side.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the Rear Triangle to Armbar transition in BJJ. Lear
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

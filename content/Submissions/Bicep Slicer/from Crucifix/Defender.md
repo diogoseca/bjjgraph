@@ -4,7 +4,7 @@
 
 ---
 title: "Bicep Slicer from Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Bicep Slicer in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Spot the shin going into the crook of your elbow: that is the Bicep Slicer. Straighten the arm at once or push the shin off. If it is already tight, tap."
 ---
 
 
@@ -21,19 +21,19 @@ description: "How to defend against Bicep Slicer in BJJ. Recognition, escape pat
     {
       "@type": "HowToStep",
       "name": "Forcefully straighten the trapped arm by driving the elbow toward extension before the fulcrum is fully seated",
-      "text": "As soon as you recognize shin placement behind the elbow and before the attacker secures tight wrist control. This is the highest-percentage defense and must be attempted immediately. If successful: Eliminates the compression mechanism entirely, forcing the attacker to reset or transition to a different attack. Creates an opportunity to escape the underlying position.",
+      "text": "As soon as you recognize the shin in the crook of your elbow and before the attacker secures tight wrist control. This is the highest-percentage defense and must be attempted immediately. If successful: Eliminates the compression mechanism entirely, forcing the attacker to reset or transition to a different attack. Creates an opportunity to escape the underlying position.",
       "position": 1
     },
     {
       "@type": "HowToStep",
-      "name": "Use free hand to push attacker's shin away from behind the elbow, breaking the fulcrum connection",
-      "text": "When the shin is partially seated behind the elbow but not yet fully locked in position. Most effective when the attacker has not yet controlled the free arm. If successful: Displaces the fulcrum, removing the compression threat. Attacker must reposition their leg to reattempt, buying time for positional escape.",
+      "name": "Use free hand to push attacker's shin out of the crook of your elbow, breaking the fulcrum connection",
+      "text": "When the shin is partially seated in the crook of your elbow but not yet fully locked in position. Most effective when the attacker has not yet controlled the free arm. If successful: Displaces the fulcrum, removing the compression threat. Attacker must reposition their leg to reattempt, buying time for positional escape.",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Roll toward the attacker while pulling the trapped arm free during the positional scramble",
-      "text": "When positional control begins to loosen during the submission attempt, particularly when the attacker commits weight to the compression and reduces their base stability. If successful: Creates a scramble that disrupts both the submission and the dominant position, potentially recovering to half guard or turtle.",
+      "text": "When positional control begins to loosen during the submission attempt, particularly when the attacker reduces their base stability, and always before the compression begins. If successful: Creates a scramble that disrupts both the submission and the dominant position, potentially recovering to half guard or turtle.",
       "position": 3
     },
     {
@@ -67,15 +67,15 @@ description: "How to defend against Bicep Slicer in BJJ. Recognition, escape pat
       "name": "Why is tapping early especially important for the bicep slicer compared to other submissions?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The bicep slicer attacks two structures simultaneously—the bicep muscle through compression and the elbow joint through hyperextension—creating an unusually narrow window between feeling pressure and sustaining injury. Unlike a standard armbar where you can feel progressive elbow stress and judge your safety margin, the bicep slicer's dual-threat mechanism means damage can occur to the muscle even before the elbow reaches its normal pain threshold. Additionally, the compression can damage the radial nerve, causing numbness and weakness that may not be immediately apparent during the adrenaline of sparring."
+        "text": "The bicep slicer attacks two structures simultaneously—the bicep muscle through compression and the elbow joint through hyperextension—creating an unusually narrow window between feeling pressure and sustaining injury. With two structures under load at once, the muscle can be damaged before the elbow hurts at all. Additionally, the compression can damage the radial nerve, causing numbness and weakness that may not be immediately apparent during the adrenaline of sparring."
       }
     },
     {
       "@type": "Question",
-      "name": "Their shin is behind your elbow but your wrist is still free—what is your best defense?",
+      "name": "Their shin is in the crook of your elbow but your wrist is still free—what is your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately straighten the arm while the wrist is still free, as this is the optimal escape window. Simultaneously, use your free hand to push the shin away from behind the elbow to displace the fulcrum. These two actions together—arm extension and shin displacement—create maximum defensive effect. Once the arm is straight, immediately begin working to escape the underlying dominant position through hip escapes or bridging, because the attacker will attempt to re-establish the submission setup if you remain in the same position."
+        "text": "Immediately straighten the arm while the wrist is still free, as this is the optimal escape window. Simultaneously, use your free hand to push the shin out of the crook of your elbow. These two actions together—arm extension and shin displacement—create maximum defensive effect. Once the arm is straight, immediately begin working to escape the underlying dominant position through hip escapes or bridging, because the attacker will attempt to re-establish the submission setup if you remain in the same position."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "How to defend against Bicep Slicer in BJJ. Recognition, escape pat
       "name": "How do you tell a bicep slicer setup from an armbar setup from crucifix or mount?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The key differentiator is the direction of the attacking leg. In an armbar, the attacker swings their leg over your head and face to control your upper body while extending your arm. In a bicep slicer, the attacker threads their shin behind your elbow joint while keeping your arm bent, positioning the shin perpendicular to your forearm. The tactile cue is unmistakable: a bony shin surface pressing against the back of your elbow combined with the attacker pulling your wrist toward their chest signals bicep slicer. An armbar creates pressure along the top of the arm with hip elevation."
+        "text": "The key differentiator is the direction of the attacking leg. In an armbar, the attacker swings their leg over your head and face to control your upper body while extending your arm. In a bicep slicer, the attacker threads their shin into the crook of your elbow while keeping your arm bent, positioning the shin perpendicular to your forearm. The tactile cue is unmistakable: a bony shin surface pressing into the crook of your elbow combined with the attacker pulling your wrist toward their chest signals bicep slicer. An armbar creates pressure along the top of the arm with hip elevation."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "How to defend against Bicep Slicer in BJJ. Recognition, escape pat
       "name": "What makes rolling escapes risky when defending the bicep slicer, and when should you attempt them?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rolling escapes are risky because the rolling motion can actually tighten the bicep slicer if the attacker maintains shin-elbow-wrist connection throughout the movement. The rotation may increase compression on the bicep or change the angle to make the hyperextension worse. Rolling should only be attempted when the attacker's base is compromised—specifically when they commit weight to the finishing pressure and reduce their stabilizing controls. The roll must be explosive and committed, aiming to disrupt the entire positional structure rather than just changing the angle of the submission."
+        "text": "Rolling escapes are risky because the rolling motion can actually tighten the bicep slicer if the attacker maintains shin-elbow-wrist connection throughout the movement. The rotation may increase compression on the bicep or change the angle to make the hyperextension worse. Rolling should only be attempted when the attacker's base is compromised and the compression has not begun. Once the shin is seated, the wrist is held and the compression begins, do not roll: tap. An early roll must be committed, aiming to disrupt the entire positional structure rather than just changing the angle of the submission."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "How to defend against Bicep Slicer in BJJ. Recognition, escape pat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bicep Slicer from Crucifix Defender",
-  "description": "How to defend against Bicep Slicer in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Spot the shin going into the crook of your elbow: that is the Bicep Slicer. Straighten the arm at once or push the shin off. If it is already tight, tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Bicep Slicer in BJJ. Recognition, escape pat
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bicep Slicer from Crucifix",
-      "item": "https://bjjgraph.org/Submissions/Bicep-Slicer-from-Crucifix"
+      "item": "https://bjjgraph.org/Submissions/Bicep-Slicer/from-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Bicep-Slicer-from-Crucifix/Defender"
+      "item": "https://bjjgraph.org/Submissions/Bicep-Slicer/from-Crucifix/Defender"
     }
   ]
 }
@@ -156,7 +156,7 @@ description: "How to defend against Bicep Slicer in BJJ. Recognition, escape pat
 
 <section id="overview" class="content-section">
 
-Defending the Bicep Slicer requires early recognition and decisive action, as this compression lock attacks both the bicep muscle and elbow joint simultaneously with rapidly escalating damage potential. The defender's primary challenge is that the bicep slicer is typically applied from highly dominant positions—crucifix, truck, or modified mount—where defensive options are already severely limited. Unlike joint locks that build pressure gradually along a single axis, the bicep slicer creates a two-fold threat: crushing compression on the bicep belly and hyperextension of the elbow, meaning the window between discomfort and injury is dangerously narrow. Successful defense depends on preventing the three-point connection—shin behind elbow, wrist control secured, and chest pressure closing the distance. If all three are established, escape becomes extremely difficult and tapping early is the safest option. The defender must prioritize straightening the trapped arm before the fulcrum is fully seated, as this single action eliminates the entire mechanical basis of the submission. Understanding when to fight and when to tap is perhaps the most critical defensive skill, as the bicep slicer can cause severe, lasting damage if resistance continues past the point of no return.
+Defending the Bicep Slicer requires early recognition and decisive action, as this compression lock attacks both the bicep muscle and elbow joint simultaneously with rapidly escalating damage potential. The defender's primary challenge is that the bicep slicer is typically applied from highly dominant positions—crucifix, truck, or modified mount—where defensive options are already severely limited. The bicep slicer creates a two-fold threat: crushing compression on the bicep belly and hyperextension of the elbow, meaning the window between discomfort and injury is dangerously narrow. Successful defense depends on preventing the three-point connection—shin in the crook of the elbow, wrist control secured, and chest pressure closing the distance. If all three are established, escape becomes extremely difficult and tapping early is the safest option. The defender must prioritize straightening the trapped arm before the fulcrum is fully seated, as this single action eliminates the entire mechanical basis of the submission. Understanding when to fight and when to tap is perhaps the most critical defensive skill, as the bicep slicer can cause severe, lasting damage if resistance continues past the point of no return.
 
 **Opponent's Starting Position**: [[Positions/Crucifix]] (Top)
 
@@ -173,10 +173,10 @@ Defending the Bicep Slicer requires early recognition and decisive action, as th
 
 <p class="section-subtitle">How do you know when someone is attempting Bicep Slicer from Crucifix?</p>
 
-- Opponent's shin begins sliding behind your elbow joint while they maintain wrist or hand control—this is the primary setup indicator
+- Opponent's shin begins sliding into the crook of your elbow while they maintain wrist or hand control—this is the primary setup indicator
 - You feel your arm being pulled toward the opponent's chest while their leg positions across or behind your arm, creating a closing sensation around the elbow
 - From crucifix or truck position, the opponent shifts focus from neck attacks to isolating and bending one of your arms while repositioning their legs
-- Increasing pressure on the back of your elbow from a bony surface (shin bone) combined with wrist manipulation pulling your hand toward the opponent's body
+- Increasing pressure in the crook of your elbow from a bony surface (shin bone) combined with wrist manipulation pulling your hand toward the opponent's body
 
 
 </section>
@@ -189,9 +189,9 @@ Defending the Bicep Slicer requires early recognition and decisive action, as th
 
 - Straighten the trapped arm immediately—extending the elbow removes the fulcrum and eliminates the compression mechanism entirely
 - Fight wrist control as the first priority since the attacker cannot finish without controlling the wrist to maintain the bent arm position
-- Recognize the setup early by monitoring for shin placement behind the elbow, which signals the bicep slicer is being established
+- Recognize the setup early by monitoring for a shin sliding into the crook of your elbow, which signals the bicep slicer is being established
 - Tap early rather than late—the bicep slicer has a narrow window between pressure and injury, and heroic defense risks serious muscle or ligament damage
-- Use the free arm actively to push the attacker's shin away from behind the elbow before the fulcrum is fully seated
+- Use the free arm actively to push the attacker's shin out of the crook of your elbow before the fulcrum is fully seated
 - Create space through hip movement to reduce the attacker's chest pressure, which weakens the overall compression force
 - Address the positional disadvantage first—escaping crucifix or truck control removes the bicep slicer threat entirely
 
@@ -208,21 +208,21 @@ Defending the Bicep Slicer requires early recognition and decisive action, as th
 
 ### 1. Forcefully straighten the trapped arm by driving the elbow toward extension before the fulcrum is fully seated
 
-- **When to use**: As soon as you recognize shin placement behind the elbow and before the attacker secures tight wrist control. This is the highest-percentage defense and must be attempted immediately.
+- **When to use**: As soon as you recognize the shin in the crook of your elbow and before the attacker secures tight wrist control. This is the highest-percentage defense and must be attempted immediately.
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Eliminates the compression mechanism entirely, forcing the attacker to reset or transition to a different attack. Creates an opportunity to escape the underlying position.
 - **Risk**: If the attacker has already secured deep wrist control, the straightening attempt may fail and expend energy. The extending motion may also expose the arm to armbar attacks.
 
-### 2. Use free hand to push attacker's shin away from behind the elbow, breaking the fulcrum connection
+### 2. Use free hand to push attacker's shin out of the crook of your elbow, breaking the fulcrum connection
 
-- **When to use**: When the shin is partially seated behind the elbow but not yet fully locked in position. Most effective when the attacker has not yet controlled the free arm.
+- **When to use**: When the shin is partially seated in the crook of your elbow but not yet fully locked in position. Most effective when the attacker has not yet controlled the free arm.
 - **Targets**: [[Positions/Crucifix]]
 - **If successful**: Displaces the fulcrum, removing the compression threat. Attacker must reposition their leg to reattempt, buying time for positional escape.
 - **Risk**: Reaching across to push the shin may expose the free arm to control, potentially worsening the overall position if the attacker captures both arms.
 
 ### 3. Roll toward the attacker while pulling the trapped arm free during the positional scramble
 
-- **When to use**: When positional control begins to loosen during the submission attempt, particularly when the attacker commits weight to the compression and reduces their base stability.
+- **When to use**: When positional control begins to loosen during the submission attempt, particularly when the attacker reduces their base stability, and always before the compression begins.
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Creates a scramble that disrupts both the submission and the dominant position, potentially recovering to half guard or turtle.
 - **Risk**: Rolling incorrectly can tighten the submission. If the attacker follows the roll and maintains shin-elbow connection, the bicep slicer may finish in the new position.
@@ -245,8 +245,8 @@ Defending the Bicep Slicer requires early recognition and decisive action, as th
 <p class="section-subtitle">How do you escape Bicep Slicer from Crucifix?</p>
 
 - Arm straightening escape: Drive the elbow toward full extension before the fulcrum locks, then use the extended arm to frame and escape the underlying dominant position through hip escape or bridging
-- Shin displacement escape: Use the free hand to push the attacker's shin away from behind the elbow while simultaneously shrimping the hips to create space, then work to recover guard or turtle position
-- Rolling escape: When the attacker's base is compromised during the submission attempt, roll toward them to disrupt both the bicep slicer and the dominant position, fighting to turtle or half guard during the scramble
+- Shin displacement escape: Use the free hand to push the attacker's shin out of the crook of your elbow while simultaneously shrimping the hips to create space, then work to recover guard or turtle position
+- Rolling escape: Only before the compression begins, and only when the attacker's base is broken, roll toward them to disrupt both the bicep slicer and the dominant position, fighting to turtle or half guard during the scramble
 
 
 </section>
@@ -259,7 +259,7 @@ Defending the Bicep Slicer requires early recognition and decisive action, as th
 
 ### → [[Positions/Crucifix]]
 
-Successfully displace the attacker's shin from behind the elbow using the free hand while maintaining composure, forcing them to abandon the submission and return to positional control where further escape opportunities exist
+Successfully displace the attacker's shin from the crook of your elbow using the free hand while maintaining composure, forcing them to abandon the submission and return to positional control where further escape opportunities exist
 
 ### → [[Positions/Half Guard]]
 
@@ -278,7 +278,7 @@ Straighten the trapped arm decisively before the fulcrum is fully seated, then u
 ### 1. Waiting too long to address the bicep slicer, allowing the attacker to fully establish the three-point connection
 
 - **Consequence**: Once shin, wrist control, and chest pressure are all locked in, escape becomes nearly impossible and the submission finishes rapidly, often before the defender can tap
-- **Correction**: React immediately to the first recognition cue—shin placement behind the elbow. The defense window is measured in seconds. Address the submission threat the instant you feel the shin sliding behind your arm.
+- **Correction**: React immediately to the first recognition cue—a shin in the crook of your elbow. The defense window is measured in seconds. Address the submission threat the instant you feel the shin sliding into the bend of your arm.
 
 ### 2. Pulling the trapped arm toward your body instead of straightening it
 
@@ -311,10 +311,10 @@ Straighten the trapped arm decisively before the fulcrum is fully seated, then u
 <p class="section-subtitle">How do you train defense against Bicep Slicer from Crucifix?</p>
 
 **Phase 1: Recognition and Tap Awareness** - Identifying bicep slicer setup cues and developing appropriate tap timing
-Partner slowly establishes bicep slicer from crucifix position with clear communication. Defender practices recognizing the shin placement behind the elbow, the wrist control establishment, and the compression initiation. Focus on developing the judgment for when escape is possible versus when tapping is necessary. Build the habit of early recognition and immediate response rather than waiting until pressure becomes painful.
+Partner slowly establishes bicep slicer from crucifix position with clear communication. Defender practices recognizing the shin placement in the crook of the elbow, the wrist control establishment, and the compression initiation. Focus on developing the judgment for when escape is possible versus when tapping is necessary. Build the habit of early recognition and immediate response rather than waiting until pressure becomes painful.
 
 **Phase 2: Arm Straightening Defense Drill** - Developing the primary defensive mechanic against the bicep slicer
-Partner attempts to establish shin behind elbow with progressive resistance. Defender practices driving toward arm extension before wrist control is secured. Drill both the timing component (reacting before the fulcrum seats) and the mechanical component (proper direction and force of arm extension). Introduce the free-hand shin displacement as a complementary defense.
+Partner attempts to establish the shin in the crook of the elbow with progressive resistance. Defender practices driving toward arm extension before wrist control is secured. Drill both the timing component (reacting before the fulcrum seats) and the mechanical component (proper direction and force of arm extension). Introduce the free-hand shin displacement as a complementary defense.
 
 **Phase 3: Positional Escape Integration** - Combining bicep slicer defense with escape from the dominant position
 After successfully defending the bicep slicer (arm straightening or shin displacement), immediately chain into positional escapes from crucifix, truck, or mount. Partner provides moderate resistance to both the submission defense and the subsequent escape. Build the complete defensive sequence from recognition through submission defense through positional recovery to guard or neutral.

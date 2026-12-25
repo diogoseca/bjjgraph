@@ -4,7 +4,7 @@
 
 ---
 title: "Far Side Armbar from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Far Side Armbar in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Against the Far Side Armbar from Side Control, keep your elbows to your torso. If they take your wrist, clasp your hands and turn toward them."
 ---
 
 
@@ -39,7 +39,7 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
     {
       "@type": "HowToStep",
       "name": "Hitchhiker escape by rotating your thumb toward your head and spinning your body",
-      "text": "When the armbar is nearly locked and you cannot prevent arm extension, as a last-resort escape If successful: Relieves hyperextension pressure and allows you to spin to your knees, recovering to turtle or top position",
+      "text": "When the armbar is nearly locked but your elbow is still bent, as a last resort; once the arm is straight, do not spin: tap If successful: Relieves hyperextension pressure and allows you to spin to your knees, recovering to turtle or top position",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
       "name": "Far Side Armbar: when should you tap instead of defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel hyperextension pressure on your elbow that you cannot relieve through positional adjustment. If your arm is fully extended, the attacker's hips are driving upward, and your grip fighting has failed, continuing to resist risks ligament tears or elbow dislocation. The elbow joint has very little tolerance for hyperextension beyond its natural range. In training, tap early and tap often; the cost of tapping is a reset, while the cost of a torn ligament is months of recovery. Never let ego override joint safety."
+        "text": "You should tap immediately when your arm is pulled straight and you cannot bend it again at once; do not wait for pressure on your elbow. If your arm is fully extended, the attacker's hips are driving upward, and your grip fighting has failed, continuing to resist risks ligament tears or elbow dislocation. The elbow joint has very little tolerance for hyperextension beyond its natural range. Tap early and tap often; the cost of tapping is a reset, while the cost of a torn ligament is months of recovery. Never let ego override joint safety."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
       "name": "Far Side Armbar, their leg swings over your head: your best move?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As the leg swings over, this is your last high-percentage escape window because the attacker's base is momentarily compromised during the transition. Immediately clasp your hands together if not already clasped, then explosively bridge toward the attacker and roll over the trapped arm side. Time the bridge to coincide with their weight shift during the leg swing. If the bridge fails, immediately begin the hitchhiker escape by rotating your thumb toward your head and spinning your body before they can settle their legs and begin hip extension. Speed and commitment are essential at this stage."
+        "text": "As the leg swings over, this is your last high-percentage escape window because the attacker's base is momentarily compromised during the transition. Immediately clasp your hands together if not already clasped, then explosively bridge toward the attacker and roll over the trapped arm side. Time the bridge to coincide with their weight shift during the leg swing. If the bridge fails, immediately begin the hitchhiker escape by rotating your thumb toward your head and spinning your body before they can settle their legs and begin hip extension. Do it only while your elbow is still bent; once the arm is straight, tap."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Far Side Armbar from Side Control Defender",
-  "description": "How to defend against Far Side Armbar in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Against the Far Side Armbar from Side Control, keep your elbows to your torso. If they take your wrist, clasp your hands and turn toward them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Far Side Armbar in BJJ. Recognition, escape 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Far Side Armbar from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Far-Side-Armbar/from-Side-Control/Defender"
     }
   ]
 }
@@ -204,7 +204,7 @@ Defending the far side armbar requires early recognition and immediate action, b
 
 The defensive hierarchy against the far side armbar follows three stages: prevention, grip fighting, and positional escape. Prevention means recognizing the attacker's intent before they isolate your arm and adjusting your frames to deny wrist control. If they secure your wrist, grip fighting through hand clasping, bicep gripping, or grabbing your own clothing buys time and prevents full arm extension. If the attacker breaks your grip and begins hip rotation, your only remaining option is a positional escape through bridging, turning into the attacker, or rolling to create scramble opportunities. Each stage has a progressively lower success rate, making early recognition the single most important defensive skill.
 
-From a strategic perspective, the best defense against the far side armbar is never allowing your arm to be fully extended and isolated. Keep your elbows connected to your torso, avoid pushing with straight arms against a top player who is hunting arm attacks, and be prepared to sacrifice frames and accept tighter pressure rather than extending your arms into submission traps. When caught, stay calm, protect the arm by clasping hands immediately, and work systematic escapes rather than panicking with explosive movements that often accelerate the finish.
+From a strategic perspective, the best defense against the far side armbar is never allowing your arm to be fully extended and isolated. Keep your elbows connected to your torso, avoid pushing with straight arms against a top player who is hunting arm attacks, and be prepared to sacrifice frames and accept tighter pressure rather than extending your arms into submission traps. When they take the wrist, stay calm, clasp your hands immediately and work systematic escapes; explosive movements often accelerate the finish. Once the arm is straight, tap.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
@@ -312,7 +312,7 @@ From a strategic perspective, the best defense against the far side armbar is ne
 
 ### 4. Hitchhiker escape by rotating your thumb toward your head and spinning your body
 
-- **When to use**: When the armbar is nearly locked and you cannot prevent arm extension, as a last-resort escape
+- **When to use**: When the armbar is nearly locked but your elbow is still bent, as a last resort; once the arm is straight, do not spin: tap
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: Relieves hyperextension pressure and allows you to spin to your knees, recovering to turtle or top position
 - **Risk**: High risk of injury if performed too late or against an opponent with excellent thumb-direction control; only effective when thumb is not properly controlled toward your feet
@@ -328,7 +328,7 @@ From a strategic perspective, the best defense against the far side armbar is ne
 <p class="section-subtitle">How do you escape Far Side Armbar from Side Control?</p>
 
 - Clasp hands and turn into attacker to collapse the perpendicular angle, then work back to side control bottom and recover guard
-- Hitchhiker escape by rotating thumb toward head and spinning body to relieve pressure, recovering to turtle or top position
+- Hitchhiker escape while the elbow is still bent, by rotating thumb toward head and spinning body to relieve pressure, recovering to turtle or top position
 - Bridge and roll over the trapped arm side during the attacker's transition phase to reverse into their guard
 - Stack the attacker by driving forward if they sit back, collapsing their leg control and recovering top pressure
 
@@ -372,7 +372,7 @@ Time an explosive bridge during the attacker's leg swing transition when their b
 ### 3. Panicking and using explosive jerking movements to escape once the arm is isolated
 
 - **Consequence**: Can cause self-inflicted elbow injury by pulling against the locked submission; explosive resistance against a properly set armbar increases hyperextension risk
-- **Correction**: Stay calm and work systematic escapes: clasp hands first, then combine grip fighting with positional movement rather than raw explosive pulling
+- **Correction**: Stay calm and work systematic escapes: clasp hands first, then combine grip fighting with positional movement rather than raw explosive pulling. If the arm is already straight, tap
 
 ### 4. Turning away from the attacker when they begin the armbar rotation
 
@@ -401,10 +401,10 @@ Partner works from side control and slowly initiates far side armbar setups whil
 Partner isolates your far arm at moderate resistance and you practice immediate hand clasping, bicep gripping, and lapel/shorts grabbing to prevent full extension. Work on combining grip defense with turning your torso toward the attacker to collapse their angle. Practice breaking free from grip breaks and re-establishing your defensive connections.
 
 **Phase 3: Escape Mechanics Under Pressure** - Executing bridge, turn-in, and hitchhiker escapes against progressive resistance
-Partner establishes the far side armbar at varying stages of completion while you practice the full escape toolkit: bridging during the leg swing transition, turning into the attacker to collapse the angle, and hitchhiker escape as a last resort. Increase resistance from 50% to 80% over rounds. Focus on timing escapes with the attacker's transitional moments.
+Partner establishes the far side armbar at varying stages of completion while you practice the full escape toolkit: bridging during the leg swing transition, turning into the attacker to collapse the angle, and hitchhiker escape as a last resort. Work only while the elbow is bent. Partner stops the moment the arm is straight; then tap. Focus on timing escapes with the attacker's transitional moments.
 
 **Phase 4: Live Situational Defense** - Defending far side armbar in live rolling from disadvantaged starting positions
-Start in side control bottom with partner actively hunting the far side armbar at full competition intensity. Practice the complete defensive chain from prevention through grip fighting through escape. Track success rates and identify which stage your defense most commonly fails at. Include rounds starting with the armbar already partially locked to build comfort in late-stage defense.
+Start in side control bottom with partner actively hunting the far side armbar at full competition intensity. Practice the complete defensive chain from prevention through grip fighting through escape. Track success rates and identify which stage your defense most commonly fails at. Tap at once when the arm is straight, and begin the next round.
 
 
 

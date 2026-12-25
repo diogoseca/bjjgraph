@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap from Back | BJJ Technique | BJJ Graph"
-description: "Master the Gift Wrap from Back transition in BJJ. Learn arm threading technique, wrist isolation, and systematic control upgrade from back control position."
+description: "Gift Wrap from Back lets go of the seat belt on one side, threads that arm under their armpit and pulls their captured wrist across their chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gift Wrap from Back transition in BJJ. Learn arm thread
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap from Back",
-  "description": "Master the Gift Wrap from Back transition in BJJ. Learn arm threading technique, wrist isolation, and systematic control upgrade from back control position.",
+  "description": "Gift Wrap from Back lets go of the seat belt on one side, threads that arm under their armpit and pulls their captured wrist across their chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Gift Wrap from Back transition in BJJ. Learn arm thread
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap from Back", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-from-Back" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Gift Wrap from Back transition in BJJ. Learn arm thread
   "@type": "DefinedTerm",
   "name": "Gift Wrap from Back",
   "description": "Gift Wrap from Back is a back-control transition where the attacker threads one arm under the defender's armpit and pins their captured arm high across the chest, upgrading standard back control into a position with roughly half the defensive resistance.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

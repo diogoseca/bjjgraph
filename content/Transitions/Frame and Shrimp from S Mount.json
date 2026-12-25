@@ -1,7 +1,7 @@
 {
   "name": "Frame and Shrimp from S Mount",
   "summary": "Frame and Shrimp from S Mount is a fundamental bottom escape that uses forearm frames against the opponent's hips combined with lateral shrimping to create space, insert a knee, and recover half guard from this armbar-threatening position.",
-  "description": "Master the Frame and Shrimp escape from S Mount in BJJ. Essential hip escape technique to recover half guard using frames and systematic shrimping mechanics.",
+  "description": "Frame and Shrimp from S Mount first hides your threatened arm by gripping your own collar, then frames their hip and shrimps away from that side.",
   "tags": [
     "escape",
     "mount-escape",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Frame and Shrimp from S Mount Attacker",
-    "description": "Execute the Frame and Shrimp escape from S Mount bottom. Master framing mechanics, hip escape timing, and half guard recovery to escape this dangerous submission position.",
+    "description": "In Frame and Shrimp from S Mount, frame the hip bone, not the thigh. A short bridge starts the shrimps, then a knee goes in and both legs catch Half Guard.",
     "overview": "Executing the Frame and Shrimp from S Mount requires combining disciplined arm protection with aggressive lateral hip movement to create enough space for guard recovery. As the bottom practitioner trapped in S Mount, you face immediate armbar threat from the opponent's perpendicular positioning with their leg over your head isolating your near arm. Your primary objective is to establish strong structural frames against the opponent's hips, use explosive shrimping to create lateral distance, and insert your knee to recover half guard before the opponent can re-establish dominant control or finish the submission. The technique demands calm execution under extreme pressure, precise timing during the opponent's adjustment windows, and the discipline to maintain trapped arm protection throughout the entire escape sequence without exception.",
     "key_principles": [
       "Protect the trapped arm continuously throughout the escape - never sacrifice arm safety to create frames or generate movement",
@@ -398,7 +398,7 @@
   },
   "defender": {
     "name": "Frame and Shrimp from S Mount Defender",
-    "description": "Counter the Frame and Shrimp escape from S Mount top. Maintain dominant positional control, prevent hip movement, and capitalize on escape attempts to secure armbar submissions.",
+    "description": "Against Frame and Shrimp from S Mount, sink your hips into their shoulder and scoot the way they shrimp. A hand that frames leaves the armbar open.",
     "overview": "As the S Mount top practitioner, defending against the Frame and Shrimp escape means maintaining your positional dominance while your opponent attempts to create space through frames and systematic hip movement. Your primary defensive tools are relentless hip-to-shoulder pressure that eliminates framing space, leg positioning that blocks knee insertion, and the ability to follow your opponent's lateral hip movement to maintain your perpendicular attacking angle. Understanding the Frame and Shrimp mechanics from the defender's perspective allows you to anticipate escape timing, block space creation at its origin, and capitalize on escape attempts by transitioning to armbar or adjusting to maintain S Mount when the bottom person creates openings during their movement. The key insight is that escape attempts often create better submission opportunities than static control, because the bottom person must compromise their arm defense to generate frames.",
     "key_principles": [
       "Maintain relentless hip-to-shoulder pressure as your primary defense against frame establishment and space creation",

@@ -4,7 +4,7 @@
 
 ---
 title: "Breadcutter Choke from Kuzure Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Breadcutter Choke from Kuzure Kesa Gatame with expert collar grip mechanics, finishing sequences, and defensive strategies for purple to brown belts."
+description: "From Kuzure Kesa Gatame, the Breadcutter Choke benefits from their trapped arm. Feed your hand into the far collar, turn the wrist and sprawl back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Breadcutter Choke from Kuzure Kesa Gatame with expert c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Breadcutter Choke from Kuzure Kesa Gatame",
-  "description": "Master the Breadcutter Choke from Kuzure Kesa Gatame with expert collar grip mechanics, finishing sequences, and defensive strategies for purple to brown belts.",
+  "description": "From Kuzure Kesa Gatame, the Breadcutter Choke benefits from their trapped arm. Feed your hand into the far collar, turn the wrist and sprawl back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Breadcutter Choke from Kuzure Kesa Gatame with expert c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Breadcutter Choke from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke-from-Kuzure-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Breadcutter Choke from Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Breadcutter-Choke/from-Kuzure-Kesa-Gatame" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Breadcutter Choke from Kuzure Kesa Gatame with expert c
   "@type": "DefinedTerm",
   "name": "Breadcutter Choke from Kuzure Kesa Gatame",
   "description": "The Breadcutter Choke from Kuzure Kesa Gatame is a gi collar choke from modified scarf hold where the opponent's trapped arm clears the defensive frame, letting the attacker set a deep far-side collar grip and shear the forearm blade across both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -107,7 +107,7 @@ The Breadcutter Choke from Kuzure Kesa Gatame exploits the unique arm isolation 
 
 The mechanics rely on threading the choking hand deep into the far-side collar while positioning the forearm blade directly across the carotid arteries. The attacker uses the existing hip pressure and chest weight from Kuzure Kesa Gatame to generate choking force through body positioning rather than arm strength alone. The finish comes from sprawling the legs back and expanding the chest, which drives the forearm through the neck in a shearing motion that compresses both carotid arteries simultaneously.
 
-Strategically, this choke functions as the apex of a multi-threat attack chain from Kuzure Kesa Gatame. When opponents defend americana and kimura threats by keeping their trapped arm bent and tight, the attacker redirects to the collar, attacking the neck rather than the arm. This creates a layered dilemma where arm defense opens neck attacks and vice versa. The breadcutter also punishes opponents who flatten their back to the mat to prevent shoulder locks, as the flat position actually improves the angle for the collar choke. Competition footage consistently shows this finishing opponents who successfully defended arm attacks but failed to address the collar threat.
+Strategically, this choke functions as the apex of a multi-threat attack chain from Kuzure Kesa Gatame. When opponents defend americana and kimura threats by keeping their trapped arm bent and tight, the attacker redirects to the collar, attacking the neck rather than the arm. This creates a layered dilemma where arm defense opens neck attacks and vice versa. The breadcutter also punishes opponents who flatten their back to the mat to prevent shoulder locks, as the flat position actually improves the angle for the collar choke. It finishes opponents who successfully defended arm attacks but failed to address the collar threat.
 
 **Starting Position**: [[Positions/Side Control/Kuzure Kesa Gatame]] · **From**: [[Positions/Side Control/Kuzure Kesa Gatame]] (Top)
 
@@ -245,7 +245,7 @@ Strategically, this choke functions as the apex of a multi-threat attack chain f
 
 - Turning toward the attacker paradoxically reduces choke effectiveness by changing the angle of the forearm across the neck
 
-- Tap early in training when the grip is set and the sprawl begins rather than trying to endure arterial compression
+- Tap early, when the grip is set and the sprawl begins rather than trying to endure arterial compression
 
 
 ### Recognition Cues

@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Spider Guard | BJJ Submission | BJJ Graph"
-description: "Master the belly down armbar finish from Spider Guard. Learn grip transitions, prone finishing mechanics, and defensive counters for this powerful arm lock."
+description: "The Belly Down Armbar from Spider Guard starts with both sleeves and your feet on their biceps. Free one foot, angle your hips and swing over the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the belly down armbar finish from Spider Guard. Learn grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Spider Guard",
-  "description": "Master the belly down armbar finish from Spider Guard. Learn grip transitions, prone finishing mechanics, and defensive counters for this powerful arm lock.",
+  "description": "The Belly Down Armbar from Spider Guard starts with both sleeves and your feet on their biceps. Free one foot, angle your hips and swing over the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the belly down armbar finish from Spider Guard. Learn grip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Spider Guard", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Spider-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Belly Down Armbar from Spider Guard", "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Spider-Guard" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the belly down armbar finish from Spider Guard. Learn grip 
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Spider Guard",
   "description": "The belly down armbar from Spider Guard is a gi submission in which the bottom player converts double-sleeve and bicep control into a rotational armbar, then turns belly-down to hyperextend the trapped elbow while shutting down standard escapes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -107,7 +107,7 @@ The belly down armbar finish from Spider Guard exploits the inherent arm isolati
 
 What distinguishes this entry from other armbar setups is the seamless conversion from pushing frames to rotational hip movement. The spider guard grip structure means the opponent's arm is already extended and isolated before the armbar rotation begins, eliminating the common problem of arm retraction during setup. The feet-on-biceps control acts as a launching platform for the hip pivot that initiates the armbar sequence.
 
-Once the initial armbar position is secured, the attacker rotates to belly-down by turning toward the trapped arm. This prone finishing position removes the hitchhiker escape, eliminates stacking defense, and generates tremendous breaking pressure through hip extension against the pinned elbow. The attacker's entire body weight drives the extension rather than just hip elevation, making this finish particularly effective against larger or stronger opponents who might otherwise power out of a traditional supine armbar.
+Once the initial armbar position is secured, the attacker rotates to belly-down by turning toward the trapped arm. This prone finishing position removes the hitchhiker escape, eliminates stacking defense, and generates great pressure through a slow hip extension against the pinned elbow, making this finish particularly effective against larger or stronger opponents who might otherwise power out of a traditional supine armbar.
 
 **Starting Position**: [[Positions/Spider Guard]] · **From**: [[Positions/Spider Guard]] (Bottom)
 

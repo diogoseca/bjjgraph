@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Russian Cowboy | BJJ Submission | BJJ Graph"
-description: "Master the calf slicer from Russian Cowboy in BJJ. Complete guide to setup, execution, and defense of this powerful compression lock from back control."
+description: "The Calf Slicer from Russian Cowboy works from single-hook back control. Drive the hooking shin deeper behind their knee, catch the foot and fold the leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the calf slicer from Russian Cowboy in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Russian Cowboy",
-  "description": "Master the calf slicer from Russian Cowboy in BJJ. Complete guide to setup, execution, and defense of this powerful compression lock from back control.",
+  "description": "The Calf Slicer from Russian Cowboy works from single-hook back control. Drive the hooking shin deeper behind their knee, catch the foot and fold the leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the calf slicer from Russian Cowboy in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Russian-Cowboy" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Calf Slicer from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Russian-Cowboy" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the calf slicer from Russian Cowboy in BJJ. Complete guide 
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Russian Cowboy",
   "description": "The Calf Slicer from Russian Cowboy is a leg-compression submission where the attacker wedges their shin behind the opponent's bent knee from single-hook back control and folds the lower leg over it, crushing the calf against the shin bone.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -219,7 +219,7 @@ Strategically, the calf slicer serves as a powerful secondary attack from Russia
 
 - **Jerking or spiking the finish instead of applying gradual pressure**
   - Consequence: Risk of serious injury to training partner including calf tears, Achilles damage, or knee ligament injuries. Also makes the technique less controlled and easier to escape.
-  - Correction: Always extend hips slowly and steadily over 3-5 seconds. Think of it as a squeeze rather than a pop. In training, apply at no more than 50% speed.
+  - Correction: Always extend hips slowly and steadily over at least 5-7 seconds, in competition too. Think of it as a squeeze rather than a pop, and stop when the calf is fully compressed: hold there and wait for the tap.
 
 
 </section>
@@ -284,7 +284,7 @@ Strategically, the calf slicer serves as a powerful secondary attack from Russia
 **Truck Transition Entry**: Initiate the truck entry, and when opponent defends by preventing full leg lace, redirect to the calf slicer using the partial entanglement already achieved during the truck attempt. (When to use: When opponent successfully blocks the full truck entry but leaves their leg partially controlled)
 
 
-**Flattening Calf Slicer**: Drive opponent flat to the mat from Russian Cowboy, then use your body weight and the mat as additional compression surfaces while threading the shin behind their knee. (When to use: Against opponents who flatten out to relieve hook pressure, inadvertently exposing the calf slicer angle)
+**Flattening Calf Slicer**: Drive opponent flat to the mat from Russian Cowboy, then use your body weight and the mat as additional compression surfaces while threading the shin behind their knee. All your weight is behind it, so press slowly and stop at the first firm resistance. (When to use: Against opponents who flatten out to relieve hook pressure, inadvertently exposing the calf slicer angle)
 
 
 

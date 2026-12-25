@@ -4,7 +4,7 @@
 
 ---
 title: "Estima Lock from Estima Lock Control | BJJ Submission | BJJ Graph"
-description: "Master the Estima Lock finish from Estima Lock control. Complete guide to foot lock mechanics, grip configuration, dorsiflexion pressure, and safe application."
+description: "The Estima Lock from Estima Lock Control finishes a held inverted footlock. Deepen your forearm on their foot, drive your hips in and bend the forefoot."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Estima Lock finish from Estima Lock control. Complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Estima Lock from Estima Lock Control",
-  "description": "Master the Estima Lock finish from Estima Lock control. Complete guide to foot lock mechanics, grip configuration, dorsiflexion pressure, and safe application.",
+  "description": "The Estima Lock from Estima Lock Control finishes a held inverted footlock. Deepen your forearm on their foot, drive your hips in and bend the forefoot.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Estima Lock finish from Estima Lock control. Complete g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Estima Lock from Estima Lock Control", "item": "https://bjjgraph.org/Submissions/Estima-Lock-from-Estima-Lock-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Estima Lock from Estima Lock Control", "item": "https://bjjgraph.org/Submissions/Estima-Lock/from-Estima-Lock-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Estima Lock finish from Estima Lock control. Complete g
   "@type": "DefinedTerm",
   "name": "Estima Lock from Estima Lock Control",
   "description": "The Estima Lock from Estima Lock Control is the direct finishing sequence of an inverted footlock, applying progressive dorsiflexion pressure that drives the forefoot upward over the fulcrum through a consolidated figure-four grip and hip line once positional control is fully secured.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -142,7 +142,7 @@ This position-specific finish demands particular attention to safety due to the 
 | &nbsp; | Attacker | Defender |
 |--------|----------|----------|
 | **Focus** | Execute and finish | Escape and survive |
-| **Key Principles** | Coordinate hip drive with grip tightening so that pressure i... | Counter-rotate the trapped ankle immediately upon recognizin... |
+| **Key Principles** | Coordinate hip drive with grip tightening so that pressure i... | Before the foot is loaded, turn your knee and your body with... |
 | **Options** | 7 execution steps | 4 defensive options |
 
 </section>
@@ -184,7 +184,7 @@ This position-specific finish demands particular attention to safety due to the 
 
 - **Apply progressive dorsiflexion pressure**: With the fulcrum established, begin driving the forefoot upward toward the opponent's shin by tighte...
 
-- **Coordinate final dorsiflexion**: At the resistance point, coordinate a final increase in both hip drive and grip tightening simultane...
+- **Coordinate final dorsiflexion**: At the resistance point, stop both the hip drive and the grip, hold the foot there and wait for the ...
 
 - **Monitor for tap and release**: Throughout steps 5 and 6, actively monitor for any tap signal including verbal, physical hand tap, f...
 
@@ -216,7 +216,7 @@ This position-specific finish demands particular attention to safety due to the 
 ### Key Principles
 
 
-- Counter-rotate the trapped ankle immediately upon recognizing the lock is being tightened to reduce strain on joint structures and buy escape time
+- Before the foot is loaded, turn your knee and your body with the hold, never the foot against it; once it is loaded, tap
 
 - Keep the free leg constantly active as your primary defensive tool for pushing hips, hooking legs, and creating escape angles
 
@@ -246,9 +246,9 @@ This position-specific finish demands particular attention to safety due to the 
 ### Escape Paths
 
 
-- Counter-rotate ankle and extract leg through frame-assisted hip escape after breaking the fulcrum connection with free leg push
+- Before the foot is loaded, extract the leg through a frame-assisted hip escape after breaking the fulcrum connection with free leg push
 
-- Roll toward trapped leg to relieve angle pressure and recover to closed guard position
+- Before the foot is loaded, roll toward trapped leg to relieve angle pressure and recover to closed guard position
 
 
 </section>
@@ -262,7 +262,7 @@ This position-specific finish demands particular attention to safety due to the 
 **Standard Dorsiflexion Finish**: The primary finishing method where the forearm blade is positioned across the top of the foot and upward pressure drives the forefoot toward the shin while the heel is controlled as a fixed point. Hip drive coordinates with grip tightening to produce progressive dorsiflexion of the ankle joint. (When to use: When the figure-four grip is fully consolidated and the opponent's foot is deeply trapped in the inverted orientation with minimal defensive movement.)
 
 
-**Belly-Down Estima Lock**: After securing the standard Estima Lock grip, the attacker transitions to a belly-down position by turning their body prone while maintaining the figure-four configuration. This variation uses gravity and full body extension to amplify the dorsiflexion pressure on the ankle, creating a finishing mechanic similar to the belly-down armbar concept applied to the foot. (When to use: When the opponent is defending effectively against the standard finish by counter-rotating or creating frames, and the attacker needs additional leverage to complete the submission.)
+**Belly-Down Estima Lock**: After securing the standard Estima Lock grip, the attacker transitions to a belly-down position by turning their body prone while maintaining the figure-four configuration. Do not turn the foot while you roll over: your turning body already loads the ankle. Once you lie still, extend slowly to the first firm resistance, creating a finishing mechanic similar to the belly-down armbar concept applied to the foot. (When to use: When the opponent is defending effectively against the standard finish by counter-rotating or creating frames, and the attacker needs additional leverage to complete the submission.)
 
 
 

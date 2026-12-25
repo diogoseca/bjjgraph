@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Weave Escape to Half Guard | BJJ Technique | BJJ Graph"
-description: "Leg Weave Escape to Half Guard uses inside frames and hip movement to release the passer's woven-arm pressure and recover a knee shield while staying underneath."
+description: "Leg Weave Escape to Half Guard gets the knee shield back after a passer has threaded an arm between the legs. The bottom player frames and parts the knees."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Weave Escape to Half Guard",
-  "description": "Leg Weave Escape to Half Guard uses inside frames and hip movement to release the passer\u0027s woven-arm pressure and recover a knee shield while staying underneath.",
+  "description": "Leg Weave Escape to Half Guard gets the knee shield back after a passer has threaded an arm between the legs. The bottom player frames and parts the knees.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Weave Escape to Half Guard", "item": "https://bjjgraph.org/Transitions/Leg-Weave-Escape-to-Half-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Leg Weave Escape to Half Guard uses inside frames and hip movement
   "@type": "DefinedTerm",
   "name": "Leg Weave Escape to Half Guard",
   "description": "Leg Weave Escape to Half Guard uses inside frames and hip movement to release the passer's woven-arm pressure and recover a knee shield while staying underneath.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

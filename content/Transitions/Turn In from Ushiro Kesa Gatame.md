@@ -4,7 +4,7 @@
 
 ---
 title: "Turn In from Ushiro Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mechanics, framing sequences, and half guard recovery techniques to escape this crushing pin."
+description: "Instead of shrimping away, Turn In from Ushiro Kesa Gatame bridges and rotates toward the top player, slips a knee inside and clamps their leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mecha
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn In from Ushiro Kesa Gatame",
-  "description": "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mechanics, framing sequences, and half guard recovery techniques to escape this crushing pin.",
+  "description": "Instead of shrimping away, Turn In from Ushiro Kesa Gatame bridges and rotates toward the top player, slips a knee inside and clamps their leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mecha
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Turn In from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Turn-In-from-Ushiro-Kesa-Gatame" }
   ]
 }
@@ -43,8 +43,8 @@ description: "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mecha
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Turn In from Ushiro Kesa Gatame",
-  "description": "Turn In from Ushiro Kesa Gatame-Gatame is a bottom escape that bridges to unweight the pin, then rotates the hips toward the top player to thread a knee inside and recover half guard instead of shrimping away.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "Turn In from Ushiro Kesa Gatame is a bottom escape that bridges to unweight the pin, then rotates the hips toward the top player to thread a knee inside and recover half guard instead of shrimping away.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -61,9 +61,9 @@ description: "Master the Turn In escape from Ushiro Kesa Gatame. Learn hip mecha
 
 <section id="overview" class="content-section">
 
-**Turn In from Ushiro Kesa Gatame-Gatame is a bottom escape that bridges to unweight the pin, then rotates the hips toward the top player to thread a knee inside and recover half guard instead of shrimping away.**
+**Turn In from Ushiro Kesa Gatame is a bottom escape that bridges to unweight the pin, then rotates the hips toward the top player to thread a knee inside and recover half guard instead of shrimping away.**
 
-The Turn In from Ushiro Kesa Gatame-Gatame is a fundamental escape technique where the bottom player rotates their body toward the top player to close distance, nullify chest pressure, and recover half guard. Unlike shrimping away, which can expose the back or allow the top player to follow with mount transitions, turning in exploits the reverse orientation of the pin by moving into the space where the top player has the least structural control. The bottom player bridges to create momentary space, then rotates their hips and torso toward the top player while threading a knee between their bodies to establish half guard.
+The Turn In from Ushiro Kesa Gatame is a fundamental escape technique where the bottom player rotates their body toward the top player to close distance, nullify chest pressure, and recover half guard. Unlike shrimping away, which can expose the back or allow the top player to follow with mount transitions, turning in exploits the reverse orientation of the pin by moving into the space where the top player has the least structural control. The bottom player bridges to create momentary space, then rotates their hips and torso toward the top player while threading a knee between their bodies to establish half guard.
 
 This escape is particularly effective against opponents who commit heavy chest pressure in Ushiro Kesa Gatame because the turn-in motion redirects that pressure laterally rather than absorbing it vertically. The key mechanical principle involves using the free arm as a frame on the top player's hip or far leg to create a pivot point, then driving the near-side hip under the opponent while the far leg posts for leverage. Timing the initial bridge when the top player shifts weight for a submission attempt or position adjustment dramatically increases success rate.
 
@@ -233,7 +233,7 @@ Strategically, the Turn In complements other Reverse Kesa escape methods. When t
 
 ## Position Integration
 
-The Turn In from Ushiro Kesa Gatame-Gatame occupies a critical role in the bottom player's escape hierarchy from scarf hold variations. It provides the primary turn-toward escape option that complements shrimp-away escapes like the Bridge from Ushiro Kesa Gatame, creating a two-directional escape system that prevents the top player from loading weight in a single direction. Upon successful execution, the bottom player arrives in half guard with momentum and positional awareness, often with the underhook already established or readily available. This positions them to immediately threaten sweeps from half guard bottom rather than playing defensive retention. The technique also integrates with the broader side control escape framework, as the same turn-in mechanics apply across Kesa Gatame, Modified Scarf Hold, and standard Side Control escapes with minor grip and angle adjustments.
+The Turn In from Ushiro Kesa Gatame occupies a critical role in the bottom player's escape hierarchy from scarf hold variations. It provides the primary turn-toward escape option that complements shrimp-away escapes like the Bridge from Ushiro Kesa Gatame, creating a two-directional escape system that prevents the top player from loading weight in a single direction. Upon successful execution, the bottom player arrives in half guard with momentum and positional awareness, often with the underhook already established or readily available. This positions them to immediately threaten sweeps from half guard bottom rather than playing defensive retention. The technique also integrates with the broader side control escape framework, as the same turn-in mechanics apply across Kesa Gatame, Modified Scarf Hold, and standard Side Control escapes with minor grip and angle adjustments.
 
 </section>
 

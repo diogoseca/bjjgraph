@@ -27,7 +27,7 @@ description: "Transition from collar sleeve to spider guard in BJJ. Master grip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Collar Sleeve to Spider Guard", "item": "https://bjjgraph.org/Transitions/Collar-Sleeve-to-Spider-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Transition from collar sleeve to spider guard in BJJ. Master grip 
   "@type": "DefinedTerm",
   "name": "Collar Sleeve to Spider Guard",
   "description": "Collar Sleeve to Spider Guard is a gi guard transition where the bottom player converts asymmetric collar-and-sleeve control into bilateral spider guard by planting both feet on the opponent's biceps before releasing the collar to secure the second sleeve.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

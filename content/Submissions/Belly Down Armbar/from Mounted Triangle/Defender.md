@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Mounted Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and escape the belly down armbar finish from mounted triangle. Recognition cues, prevention strategies, and survival techniques for this high-danger submission."
+description: "A grip on your wrist warns of the Belly Down Armbar from Mounted Triangle. Bend the trapped arm to your ribs and follow their turn to recover guard."
 ---
 
 
@@ -69,7 +69,7 @@ description: "Defend and escape the belly down armbar finish from mounted triang
       "name": "What defenses remain during the rotation, before the attacker reaches belly down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three primary options exist during rotation: first, aggressively retract the elbow by bending the arm and pulling it tight to the ribcage; second, bridge explosively into the direction of the rotation to disrupt the attacker's base and prevent completion; third, turn your body into the attacker and follow their rotational momentum to prevent them from reaching prone position and scramble to recover guard. All three become ineffective once belly-down is established."
+        "text": "Three primary options exist during rotation: first, aggressively retract the elbow by bending the arm and pulling it tight to the ribcage; second, bridge explosively into the direction of the rotation to disrupt the attacker's base and prevent completion; third, turn your body into the attacker and follow their rotational momentum to prevent them from reaching prone position and scramble to recover guard. All three come too late once belly-down is established: then tap."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Defend and escape the belly down armbar finish from mounted triang
       "name": "How should you signal the tap when caught in the belly down armbar from mounted triangle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use any available method immediately: verbal tap by clearly saying 'tap,' physical hand tap on the attacker's body or the mat with your free hand, or foot tap on the mat with either leg. If your free hand is trapped or out of position, use verbal and foot taps simultaneously. Do not wait to see if you can escape once significant pressure is applied to the elbow."
+        "text": "Use any available method immediately: verbal tap by clearly saying 'tap,' physical hand tap on the attacker's body or the mat with your free hand, or foot tap on the mat with either leg. If your free hand is trapped or out of position, use verbal and foot taps simultaneously. Do not wait to see if you can escape once there is pressure on the elbow."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "Defend and escape the belly down armbar finish from mounted triang
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Mounted Triangle Defender",
-  "description": "Defend and escape the belly down armbar finish from mounted triangle. Recognition cues, prevention strategies, and survival techniques for this high-danger submission.",
+  "description": "A grip on your wrist warns of the Belly Down Armbar from Mounted Triangle. Bend the trapped arm to your ribs and follow their turn to recover guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "Defend and escape the belly down armbar finish from mounted triang
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Mounted Triangle",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Mounted-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Mounted-Triangle/Defender"
     }
   ]
 }
@@ -223,7 +223,7 @@ Defending the belly down armbar from mounted triangle requires recognizing the t
 <p class="section-subtitle">What are the key principles for defending Belly Down Armbar from Mounted Triangle?</p>
 
 - Recognize wrist control as the primary indicator that the belly down transition is imminent
-- Defend before the rotation completes - once belly down, escape probability drops dramatically
+- Defend before the rotation completes - once they are belly down with their hips on your elbow, tap
 - Keep the trapped elbow bent and tight to your body to prevent the arm from straightening during rotation
 - Use explosive bridging during the rotation phase when the attacker's base is most compromised
 - Grip your own wrist or lapel with the trapped hand to create secondary defense against arm extension
@@ -310,7 +310,7 @@ Turn your body into the attacker during the rotation phase, following their mome
 ### 2. Attempting to bench press or push the attacker off once they are fully belly down
 
 - **Consequence**: Exhausts energy rapidly against an unbeatable mechanical advantage while doing nothing to address the arm extension threat
-- **Correction**: If the attacker reaches full belly-down position with proper hip placement, focus on gripping your own wrist to delay the finish and tap early if the grip breaks.
+- **Correction**: If the attacker reaches full belly-down position with proper hip placement, tap. Do not hold on to your own wrist until the grip breaks: the arm shoots straight then.
 
 ### 3. Straightening the trapped arm while fighting the rotation
 
@@ -339,7 +339,7 @@ Partner establishes mounted triangle and alternates between triangle choke attem
 Partner initiates belly down rotation at 50% speed. Defender practices retracting the elbow, gripping own wrist for reinforcement, and maintaining the bent arm position throughout the rotation attempt. Focus on keeping the arm bent against progressive resistance.
 
 **Phase 3: Escape Timing** - Explosive defensive responses during the rotation phase
-Partner attempts full-speed rotation while defender practices bridging into the rotation and turning into the attacker. Develop timing for when bridges are most effective during the transition. Practice both successful prevention and graceful tap recognition when prevention fails.
+Partner rotates at a controlled speed and stops before the arm is straight, while the defender practices bridging into the rotation and turning into the attacker. Develop timing for when bridges are most effective during the transition. Practice both successful prevention and graceful tap recognition when prevention fails.
 
 **Phase 4: Live Situational Defense** - Full resistance defense from mounted triangle
 Start in mounted triangle bottom against a partner who may attempt triangle choke, standard armbar, or belly down armbar. Defender must read the attack, select appropriate defense, and either escape or tap safely. Progressive resistance up to full competition intensity.

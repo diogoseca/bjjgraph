@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Triangle Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent guard recovery from your triangle control as the bottom player in BJJ. Guide to maintaining triangle position, re-tightening the submission, and transitioning to alternative attacks when the escape progresses."
+description: "Guard Recovery from Triangle Control is their way out of your triangle. Pull the head down, squeeze your knees and shift your angle, or switch to an armbar."
 ---
 
 
@@ -98,7 +98,7 @@ description: "Prevent guard recovery from your triangle control as the bottom pl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Triangle Control Defender",
-  "description": "Prevent guard recovery from your triangle control as the bottom player in BJJ. Guide to maintaining triangle position, re-tightening the submission, and transitioning to alternative attacks when the escape progresses.",
+  "description": "Guard Recovery from Triangle Control is their way out of your triangle. Pull the head down, squeeze your knees and shift your angle, or switch to an armbar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,7 +123,7 @@ description: "Prevent guard recovery from your triangle control as the bottom pl
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

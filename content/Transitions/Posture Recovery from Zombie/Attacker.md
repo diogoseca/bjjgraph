@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Zombie Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Posture Recovery from Zombie (attacker): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed."
+description: "With Posture Recovery from Zombie you keep a forearm between you before they clear your hand. Move the whole arm at once, loosen the leg and draw out the elbow."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Posture Recovery from Zombie (attacker): Keep a useful forearm bet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Zombie Attacker",
-  "description": "Posture Recovery from Zombie (attacker): Keep a useful forearm between the bodies before the bottom player gains the hand-clearing path. Move the whole arm rather than leaving the wrist exposed while the elbow remains fixed.",
+  "description": "With Posture Recovery from Zombie you keep a forearm between you before they clear your hand. Move the whole arm at once, loosen the leg and draw out the elbow.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Posture Recovery from Zombie (attacker): Keep a useful forearm bet
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

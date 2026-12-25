@@ -27,7 +27,7 @@ description: "Defend the toe hold from Toe Hold Control. Complete guide to recog
     {
       "@type": "HowToStep",
       "name": "Internal knee rotation to hide the heel and reduce rotational leverage on the ankle",
-      "text": "When grip breaking attempts are failing and rotational pressure is beginning to build, as a damage mitigation measure If successful: Significantly reduces the mechanical advantage of the toe hold by changing the ankle's orientation relative to the applied force, potentially stalling the finish",
+      "text": "Before the turn begins, when grip breaking attempts are failing; once the foot turns, tap If successful: Significantly reduces the mechanical advantage of the toe hold by changing the ankle's orientation relative to the applied force, potentially stalling the finish",
       "position": 2
     },
     {
@@ -67,7 +67,7 @@ description: "Defend the toe hold from Toe Hold Control. Complete guide to recog
       "name": "When should you tap to a toe hold and what signals should you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel significant rotational stress on the ankle joint with no viable escape available—do not wait until pain becomes severe, as ligament damage can occur within fractions of a second at the breaking point. Use loud verbal tap saying 'tap' clearly, physical hand tapping on the opponent or mat with multiple rapid taps, or foot tapping with your free leg. Any verbal distress signal should also be treated as a tap by your training partner. The ankle's injury timeline is extremely short, making early tapping essential for career longevity."
+        "text": "Tap immediately when you feel the foot begin to turn—do not wait for pain, as ligament damage can occur within fractions of a second at the breaking point. Use loud verbal tap saying 'tap' clearly, physical hand tapping on the opponent or mat with multiple rapid taps, or foot tapping with your free leg. Any verbal distress signal should also be treated as a tap by your training partner. The ankle's injury timeline is extremely short, making early tapping essential for career longevity."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defend the toe hold from Toe Hold Control. Complete guide to recog
       "name": "Why is maintaining internal knee rotation critical during defense against the toe hold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Internal knee rotation points the trapped knee toward the opponent, which significantly reduces the rotational leverage available to the ankle joint by changing the angle at which force is applied. External rotation does the opposite—it opens the ankle to maximum rotational vulnerability and can exponentially accelerate submission completion. Using conscious hip internal rotation to maintain this protective alignment throughout the defensive sequence is one of the most important damage mitigation measures while you work on grip breaks and escape."
+        "text": "Internal knee rotation points the trapped knee toward the opponent, which significantly reduces the rotational leverage available to the ankle joint by changing the angle at which force is applied. External rotation does the opposite—it opens the ankle to maximum rotational vulnerability and can exponentially accelerate submission completion. Using conscious hip internal rotation to maintain this protective alignment throughout the defensive sequence is one of the most important damage mitigation measures while you work on grip breaks and escape, all of it before the foot turns."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend the toe hold from Toe Hold Control. Complete guide to recog
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Toe Hold Control",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Toe-Hold-Control"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Toe-Hold-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Toe-Hold-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Toe-Hold-Control/Defender"
     }
   ]
 }
@@ -178,7 +178,7 @@ description: "Defend the toe hold from Toe Hold Control. Complete guide to recog
 
 <section id="overview" class="content-section">
 
-Defending the toe hold from an established Toe Hold Control position is one of the most time-critical defensive scenarios in the leg lock game, because the attacker has already secured the structural prerequisites for a submission finish. Unlike defending toe hold attempts during transitions where positional instability creates natural escape windows, defending from the established control position requires proactive grip disruption and systematic escape sequencing before rotational pressure reaches dangerous levels. The defender must balance immediate ankle protection through knee orientation and grip fighting with longer-term escape objectives like guard recovery, understanding that the window for successful defense narrows rapidly once the attacker begins the finishing sequence.
+Defending the toe hold from an established Toe Hold Control position is one of the most time-critical defensive scenarios in the leg lock game, because the attacker has already secured the structural prerequisites for a submission finish. Unlike defending toe hold attempts during transitions where positional instability creates natural escape windows, defending from the established control position requires proactive grip disruption and systematic escape sequencing before the foot begins to turn. The defender must balance immediate ankle protection through knee orientation and grip fighting with longer-term escape objectives like guard recovery, understanding that the window for successful defense narrows rapidly once the attacker begins the finishing sequence.
 
 **Opponent's Starting Position**: [[Positions/Toe Hold Control]] (Top)
 
@@ -254,7 +254,7 @@ Defending the toe hold from an established Toe Hold Control position is one of t
 
 ### 2. Internal knee rotation to hide the heel and reduce rotational leverage on the ankle
 
-- **When to use**: When grip breaking attempts are failing and rotational pressure is beginning to build, as a damage mitigation measure
+- **When to use**: Before the turn begins, when grip breaking attempts are failing; once the foot turns, tap
 - **Targets**: [[Positions/Toe Hold Control]]
 - **If successful**: Significantly reduces the mechanical advantage of the toe hold by changing the ankle's orientation relative to the applied force, potentially stalling the finish
 - **Risk**: Does not address the grip or positional control, meaning the opponent can adjust angle to follow your rotation and re-establish effective finishing mechanics
@@ -284,7 +284,7 @@ Defending the toe hold from an established Toe Hold Control position is one of t
 <p class="section-subtitle">How do you escape Toe Hold from Toe Hold Control?</p>
 
 - Break figure-four grip with two-on-one wrist control, extract leg through angular movement circling the knee toward your chest, and immediately recover closed guard to prevent re-entry to leg entanglement
-- Counter-rotate body to neutralize the ankle torque angle, transition into 50-50 Guard to create a symmetrical entanglement where the toe hold threat is neutralized
+- Before the foot turns, turn your body with the hold, never against it, and transition into 50-50 Guard to create a symmetrical entanglement where the toe hold threat is neutralized
 - Use free leg to frame on opponent's hips and push to create distance, pull endangered leg free with controlled angular extraction, recover to open guard with defensive hooks in place
 
 
@@ -328,7 +328,7 @@ Successfully break the attacker's figure-four grip using two-on-one wrist contro
 ### 4. Waiting too long to tap when ankle is under severe rotational stress with no viable escape remaining
 
 - **Consequence**: Severe ankle ligament tears, potential fractures, Lisfranc joint damage, or chronic instability requiring surgery and months of rehabilitation that could permanently affect training capacity
-- **Correction**: Develop a clear tap-early protocol: if rotational pressure is building, grips cannot be broken, and no escape path is available, tap immediately. Career longevity is more valuable than any single training round or competition match
+- **Correction**: Develop a clear tap-early protocol: as soon as the foot begins to turn, tap immediately, whatever your grips are doing. Career longevity is more valuable than any single training round or competition match
 
 
 
@@ -350,7 +350,7 @@ Partner establishes toe hold grip at 30% resistance while you practice systemati
 Practice full escape sequences from grip break through angular leg extraction to guard recovery. Partner provides progressive resistance through the entire sequence. Include variations: escape to closed guard, escape to 50-50, and escape to open guard. Build the habit of immediate guard recovery after clearing grips rather than resting in a neutral position. 5 complete escape sequences per side at each resistance level.
 
 **Phase 4: Live Positional Defense** - Full resistance defensive sparring from toe hold control bottom with realistic pressure
-Begin from established toe hold control bottom with the training partner working genuine finishing sequences at controlled intensity. Bottom player uses full defensive arsenal including grip breaks, knee management, free leg framing, and escape transitions. Strict tap-early culture enforced. Track escape success rate and identify which defensive sequences work best against your common training partners.
+Begin from established toe hold control bottom with the training partner working genuine finishing sequences at controlled intensity. Bottom player uses full defensive arsenal including grip breaks, knee management, free leg framing, and escape transitions. Strict tap-early culture enforced. Track escape success rate and identify which defensive sequences work best against your common training partners. In live rounds too the attacker stops at the first resistance, and you tap as soon as the foot turns.
 
 
 

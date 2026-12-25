@@ -4,7 +4,7 @@
 
 ---
 title: "Harness | BJJ Position Guide | BJJ Graph"
-description: "Master Harness Position in BJJ - back control with seat belt grip. Complete strategic guide covering defensive escape strategies and dominant submission paths."
+description: "The Harness, or seat belt, puts one arm over the shoulder and one under the far armpit with hands clasped at the chest. Back attacks are built on it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Harness Position in BJJ - back control with seat belt grip.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Harness",
-  "description": "Master Harness Position in BJJ - back control with seat belt grip. Complete strategic guide covering defensive escape strategies and dominant submission paths.",
+  "description": "The Harness, or seat belt, puts one arm over the shoulder and one under the far armpit with hands clasped at the chest. Back attacks are built on it.",
   "alternateName": ["Seatbelt", "Seat Belt", "Seatbelt Control", "Seat Belt Control"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master Harness Position in BJJ - back control with seat belt grip.
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Harness", "item": "https://bjjgraph.org/Positions/Harness" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Master Harness Position in BJJ - back control with seat belt grip.
   "@type": "DefinedTerm",
   "name": "Harness",
   "description": "The Harness, or seat belt, is a back-control grip where the attacker wraps one arm over the opponent's shoulder and the other under the far armpit and clasps the hands at the chest, anchoring the rear-mount attacking system.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 
@@ -315,7 +315,7 @@ Strategically, the harness position serves as a transitional control point and a
   - ✅ Correction: Actively adjust hook positions as opponent moves, sometimes removing one hook strategically to maintain the more important seat belt grip and overall back position
 
 - ❌ **Attacking submissions prematurely without establishing solid positional control first**
-  - Consequence: Gives opponent escape opportunities during transition, potentially losing a dominant 4-point position while attempting low-percentage submissions
+  - Consequence: Gives opponent escape opportunities during transition, potentially losing a dominant position while attempting low-percentage submissions
   - ✅ Correction: First secure all control elements - both hooks in, tight seat belt grip, chest connection, proper head position - before initiating submission attacks
 
 

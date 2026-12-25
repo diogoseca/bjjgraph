@@ -4,7 +4,7 @@
 
 ---
 title: "Tripod Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Tripod Sweep in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "For the Tripod Sweep, grip the collar and a sleeve, take one foot off the bicep and attack the leg they post. Pull that ankle and come up as they fall."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute Tripod Sweep in BJJ. Attacking perspective with set
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Tripod Sweep Attacker",
-  "description": "How to execute Tripod Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "For the Tripod Sweep, grip the collar and a sleeve, take one foot off the bicep and attack the leg they post. Pull that ankle and come up as they fall.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute Tripod Sweep in BJJ. Attacking perspective with set
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

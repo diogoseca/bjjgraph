@@ -4,7 +4,7 @@
 
 ---
 title: "Technical Stand Up to Single Leg | BJJ Technique | BJJ Graph"
-description: "Master the Technical Stand Up to Single Leg in BJJ. Chain defensive standup into offensive single leg takedown from turtle or seated positions."
+description: "Technical Stand Up to Single Leg takes you from Turtle or seated to your feet. As they reach or step in, change level and wrap both arms round a leg."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Technical Stand Up to Single Leg in BJJ. Chain defensiv
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Technical Stand Up to Single Leg",
-  "description": "Master the Technical Stand Up to Single Leg in BJJ. Chain defensive standup into offensive single leg takedown from turtle or seated positions.",
+  "description": "Technical Stand Up to Single Leg takes you from Turtle or seated to your feet. As they reach or step in, change level and wrap both arms round a leg.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Technical Stand Up to Single Leg in BJJ. Chain defensiv
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Technical Stand Up to Single Leg", "item": "https://bjjgraph.org/Transitions/Technical-Stand-Up-to-Single-Leg" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Technical Stand Up to Single Leg in BJJ. Chain defensiv
   "@type": "DefinedTerm",
   "name": "Technical Stand Up to Single Leg",
   "description": "Technical Stand Up to Single Leg is a defensive-to-offensive chain where the bottom player technical-stands up from turtle or seated guard and immediately level-changes into a single leg takedown as the top player adjusts to standing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

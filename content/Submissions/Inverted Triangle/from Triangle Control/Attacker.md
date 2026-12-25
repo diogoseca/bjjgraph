@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Triangle from Triangle Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Inverted Triangle from Triangle Control. Step-by-step finishing guide with hip rotation mechanics, timing, and counters to common defenses."
+description: "An Inverted Triangle from Triangle Control starts by reading their defense. Keep a hand behind their head, lock the new figure four and pull the arm across."
 ---
 
 
@@ -27,7 +27,7 @@ description: "Learn to execute the Inverted Triangle from Triangle Control. Step
     {
       "@type": "HowToStep",
       "name": "Secure head control and release ankle lock",
-      "text": "Reinforce your grip pulling the opponent's head down firmly, then uncross your ankles from the standard triangle configuration while keeping both legs pressed against the opponent's neck and shoulder. The critical element is maintaining constant head control throughout this release phase—if the opponent senses the momentary looseness in your legs and postures up, the entire opportunity is lost and you may lose the position entirely.",
+      "text": "Reinforce your grip pulling the opponent's head down firmly, then open the figure-four of the standard triangle while keeping both legs pressed against the opponent's neck and shoulder. The critical element is maintaining constant head control throughout this release phase—if the opponent senses the momentary looseness in your legs and postures up, the entire opportunity is lost and you may lose the position entirely.",
       "position": 2
     },
     {
@@ -45,7 +45,7 @@ description: "Learn to execute the Inverted Triangle from Triangle Control. Step
     {
       "@type": "HowToStep",
       "name": "Secure the inverted figure-four lock",
-      "text": "Cross your ankles behind the opponent's neck in the new inverted configuration, ensuring the lock sits high on the back of the neck rather than sliding down toward the shoulders. Pull your knees together firmly to establish initial compression before focusing on angle refinement. The lock must be completely secured with both legs engaged before committing to finishing pressure, as a loose inverted lock leaks pressure and allows defensive space.",
+      "text": "Lock the figure-four again behind the opponent's neck, one ankle in the crook of the other knee, ensuring the lock sits high on the back of the neck rather than sliding down toward the shoulders. Pull your knees together firmly to establish initial compression before focusing on angle refinement. The lock must be completely secured with both legs engaged before committing to finishing pressure, as a loose inverted lock leaks pressure and allows defensive space.",
       "position": 5
     },
     {
@@ -57,7 +57,7 @@ description: "Learn to execute the Inverted Triangle from Triangle Control. Step
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure with controlled hip extension",
-      "text": "Extend your hips away from the opponent while pulling their head toward your hips with your grips, creating the compression vector that closes the carotid arteries bilaterally. Apply steady, sustained pressure rather than explosive squeezing, which fatigues your legs without improving compression quality. The inverted angle often catches the opponent off-guard since their defensive structure was built for the standard direction, and the finish frequently comes within seconds once proper geometry is established.",
+      "text": "Extend your hips away from the opponent while pulling their head toward your hips with your grips, creating the compression vector that closes the carotid arteries bilaterally. Apply steady, sustained pressure rather than explosive squeezing, which fatigues your legs without improving compression quality. The inverted angle often catches the opponent off-guard, since their defense was built for the standard direction. Once both sides of the neck are closed, stop extending, hold and wait for the tap. Open your legs at once when it comes, or if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -130,7 +130,7 @@ description: "Learn to execute the Inverted Triangle from Triangle Control. Step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Triangle from Triangle Control Attacker",
-  "description": "Learn to execute the Inverted Triangle from Triangle Control. Step-by-step finishing guide with hip rotation mechanics, timing, and counters to common defenses.",
+  "description": "An Inverted Triangle from Triangle Control starts by reading their defense. Keep a hand behind their head, lock the new figure four and pull the arm across.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the Inverted Triangle from Triangle Control. Step
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inverted Triangle from Triangle Control",
-      "item": "https://bjjgraph.org/Submissions/Inverted-Triangle-from-Triangle-Control"
+      "item": "https://bjjgraph.org/Submissions/Inverted-Triangle/from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Inverted-Triangle-from-Triangle-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Inverted-Triangle/from-Triangle-Control/Attacker"
     }
   ]
 }
@@ -311,12 +311,12 @@ Executing the inverted triangle from triangle control requires precise hip rotat
 <p class="section-subtitle">How do you execute Inverted Triangle from Triangle Control step by step?</p>
 
 1. **Assess opponent's defensive commitment**: From established triangle control, evaluate where your opponent is directing their defensive effort. If they are tucking their chin, turning their shoulder into the choke, or shifting their weight to neutralize your standard angle, these defensive commitments create the predictable positioning needed for the inverted transition. Do not attempt the switch against an opponent who is actively posturing or moving dynamically. (Timing: 1-2 seconds assessment)
-2. **Secure head control and release ankle lock**: Reinforce your grip pulling the opponent's head down firmly, then uncross your ankles from the standard triangle configuration while keeping both legs pressed against the opponent's neck and shoulder. The critical element is maintaining constant head control throughout this release phase—if the opponent senses the momentary looseness in your legs and postures up, the entire opportunity is lost and you may lose the position entirely. (Timing: 0.5-1 second)
+2. **Secure head control and release ankle lock**: Reinforce your grip pulling the opponent's head down firmly, then open the figure-four of the standard triangle while keeping both legs pressed against the opponent's neck and shoulder. The critical element is maintaining constant head control throughout this release phase—if the opponent senses the momentary looseness in your legs and postures up, the entire opportunity is lost and you may lose the position entirely. (Timing: 0.5-1 second)
 3. **Swing hips to the opposite side**: Drive your hips laterally to the side opposite your current triangle angle, using your shoulder and upper back as a pivot point. Rotate your lower body in one smooth motion to create the inverted approach angle. Maintain continuous leg contact with the opponent's neck and shoulder throughout this rotation to prevent them from extracting their head or posturing during the transition window. (Timing: 1-2 seconds)
 4. **Reconfigure leg position for inverted lock**: As your hips reach the new angle, swing the leg that was across the back of the neck to the opposite side and position your other leg behind the opponent's neck. The figure-four configuration is now mirrored from the standard triangle, with the choking leg attacking the carotid arteries from the reverse direction. Ensure the leg crossing behind the neck is positioned high and tight for maximum compression potential. (Timing: 1-2 seconds)
-5. **Secure the inverted figure-four lock**: Cross your ankles behind the opponent's neck in the new inverted configuration, ensuring the lock sits high on the back of the neck rather than sliding down toward the shoulders. Pull your knees together firmly to establish initial compression before focusing on angle refinement. The lock must be completely secured with both legs engaged before committing to finishing pressure, as a loose inverted lock leaks pressure and allows defensive space. (Timing: 1-2 seconds)
+5. **Secure the inverted figure-four lock**: Lock the figure-four again behind the opponent's neck, one ankle in the crook of the other knee, ensuring the lock sits high on the back of the neck rather than sliding down toward the shoulders. Pull your knees together firmly to establish initial compression before focusing on angle refinement. The lock must be completely secured with both legs engaged before committing to finishing pressure, as a loose inverted lock leaks pressure and allows defensive space. (Timing: 1-2 seconds)
 6. **Pull trapped arm across and refine angle**: Grip the opponent's trapped wrist or sleeve and pull their arm diagonally across their own throat to amplify the inverted choking mechanism. Simultaneously fine-tune your hip angle to approximately 30-45 degrees off the opponent's centerline relative to your inverted position. The combination of the arm pull and angle adjustment creates the bilateral carotid compression that produces the submission. Without the arm across the throat, the choke loses significant effectiveness. (Timing: 1-2 seconds)
-7. **Apply finishing pressure with controlled hip extension**: Extend your hips away from the opponent while pulling their head toward your hips with your grips, creating the compression vector that closes the carotid arteries bilaterally. Apply steady, sustained pressure rather than explosive squeezing, which fatigues your legs without improving compression quality. The inverted angle often catches the opponent off-guard since their defensive structure was built for the standard direction, and the finish frequently comes within seconds once proper geometry is established. (Timing: 3-5 seconds sustained pressure)
+7. **Apply finishing pressure with controlled hip extension**: Extend your hips away from the opponent while pulling their head toward your hips with your grips, creating the compression vector that closes the carotid arteries bilaterally. Apply steady, sustained pressure rather than explosive squeezing, which fatigues your legs without improving compression quality. The inverted angle often catches the opponent off-guard, since their defense was built for the standard direction. Once both sides of the neck are closed, stop extending, hold and wait for the tap. Open your legs at once when it comes, or if they go limp or quiet. (Timing: 3-5 seconds sustained pressure)
 
 
 </section>

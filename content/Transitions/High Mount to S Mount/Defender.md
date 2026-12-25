@@ -91,7 +91,7 @@ description: "Defend and counter the High Mount to S Mount transition. Recogniti
       "name": "You are stuck under S mount — what is your immediate defensive priority?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately grip your own collar or lapel with the trapped hand, keeping the elbow bent at 90 degrees or greater. This bent-arm defense is your lifeline — a straightened arm in S Mount is an instant armbar finish. Simultaneously, use your free hand to control the attacker's near leg at the knee to prevent them from adjusting to full armbar position. Focus on arm protection first, escape second, and wait for the attacker's adjustment movements to create your escape window."
+        "text": "Immediately grip your own collar or lapel with the trapped hand, keeping the elbow bent at a right angle or tighter. This bent-arm defense is your lifeline — a straightened arm in S Mount is an instant armbar finish. Simultaneously, use your free hand to control the attacker's near leg at the knee to prevent them from adjusting to full armbar position. Focus on arm protection first, escape second, and wait for the attacker's adjustment movements to create your escape window."
       }
     }
   ]
@@ -129,7 +129,7 @@ description: "Defend and counter the High Mount to S Mount transition. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

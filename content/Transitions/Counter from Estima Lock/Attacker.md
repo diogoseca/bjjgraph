@@ -4,7 +4,7 @@
 
 ---
 title: "Counter from Estima Lock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for countering the Estima Lock in BJJ. Step-by-step guide to counter-rotation, grip breaking, framing, and guard recovery from inverted footlock."
+description: "Counter from Estima Lock is your way out from the bottom: counter-rotate the ankle, put your hands on their hips and hip escape as the grip comes apart."
 ---
 
 
@@ -85,7 +85,7 @@ description: "Master the attacker perspective for countering the Estima Lock in 
       "name": "In the Estima Lock, what signs mean you should tap rather than keep escaping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you experience sharp pain in the ankle joint or Achilles tendon, feel the ankle being twisted beyond normal range of motion, lose the ability to counter-rotate effectively, or recognize that the opponent's mechanical completion of the lock leaves no viable escape angle. Preserving joint health and training longevity always takes priority over escaping any single submission attempt."
+        "text": "Tap immediately when you lose the ability to counter-rotate effectively, feel the ankle being twisted toward the end of its range, or recognize that the opponent's mechanical completion of the lock leaves no viable escape angle. Do not wait for sharp pain. Preserving joint health and training longevity always takes priority over escaping any single submission attempt."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for countering the Estima Lock in 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Counter from Estima Lock Attacker",
-  "description": "Master the attacker perspective for countering the Estima Lock in BJJ. Step-by-step guide to counter-rotation, grip breaking, framing, and guard recovery from inverted footlock.",
+  "description": "Counter from Estima Lock is your way out from the bottom: counter-rotate the ankle, put your hands on their hips and hip escape as the grip comes apart.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacker perspective for countering the Estima Lock in 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -301,7 +301,7 @@ Executing the Counter from Estima Lock requires a systematic approach to escapin
 - **Opponent re-tightens grip and increases rotational pressure when sensing counter-rotation** (Effectiveness: High) - Your Response: Maintain counter-rotation and re-establish frames rather than fighting the grip directly; if pressure becomes dangerous, tap immediately and reset → Leads to [[Positions/Estima Lock Control]]
 - **Opponent follows hip escape movement to maintain hip-to-calf contact** (Effectiveness: Medium) - Your Response: Change direction of hip escape or use free leg to create a hook that prevents them from following; angle changes disrupt their tracking ability → Leads to [[Positions/Estima Lock Control]]
 - **Opponent releases grip and transitions to guard pass when sensing imminent escape** (Effectiveness: High) - Your Response: Immediately recover guard frames with both legs as soon as grip pressure releases; the transition moment is your window to establish active open guard → Leads to [[Positions/Side Control]]
-- **Opponent switches to toe hold grip when your counter-rotation exposes toes** (Effectiveness: Medium) - Your Response: Recognize the grip change and apply boot defense by pointing toes and flexing ankle; address the new submission threat before continuing escape sequence → Leads to [[Positions/Estima Lock Control]]
+- **Opponent switches to toe hold grip when your counter-rotation exposes toes** (Effectiveness: Medium) - Your Response: Recognize the grip change and apply boot defense by pulling your toes up toward your shin; address the new submission threat before continuing escape sequence → Leads to [[Positions/Estima Lock Control]]
 
 
 </section>
@@ -374,7 +374,7 @@ Positional sparring starting from established Estima Lock at full resistance. Bo
 
 <p class="section-subtitle">What are the safety concerns for Counter from Estima Lock?</p>
 
-The Estima Lock attacks the ankle joint and Achilles tendon with rotational force that can cause serious ligament and tendon injury. Always tap early when pressure reaches dangerous levels rather than risking structural damage. During training, communicate clearly with partners about pressure levels and maintain controlled movements throughout escape attempts to prevent self-injury from explosive reactions. Never continue escaping when sharp pain indicates the lock has been mechanically completed. Ankle injuries from inverted footlocks can require months of recovery and significantly impact training consistency.
+The Estima Lock attacks the ankle joint and Achilles tendon with rotational force that can cause serious ligament and tendon injury. Always tap early when pressure reaches dangerous levels rather than risking structural damage. During training, communicate clearly with partners about pressure levels and maintain controlled movements throughout escape attempts to prevent self-injury from explosive reactions. Never continue escaping once you can no longer counter-rotate; if you feel sharp pain, you are already late: tap. Ankle injuries from inverted footlocks can require months of recovery and significantly impact training consistency.
 
 </section>
 

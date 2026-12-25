@@ -135,10 +135,11 @@ jobs:
         run: npm run validate:build-shape
 
       # SITEMAP1 (v1.393.1): the gate both deploys run (scripts/check_sitemap_dates.py), here too so a PR's own CI
-      # build, from the same full-history checkout, proves its <lastmod> dates before anything ships, and (v1.412.0) that
+      # build, from the same full-history checkout, proves its <lastmod> dates before anything ships, each against its
+      # own source's in Git (v1.425.1), and (v1.412.0) that
       # the sitemap index names every file and the files add up to sitemap.xml.
       # Guarded by scripts/check_build_chains.py (pr_build_gates): exactly once, after site-build, under this `if`.
-      - name: Sitemap dates spread over days, none after the built commit (gate)
+      - name: Sitemap dates are their sources' own, none after the built commit (gate)
         if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
         run: npm run validate:sitemap-dates
 
@@ -164,6 +165,12 @@ jobs:
       - name: Deploy gate ledger matches the gate's own selection
         if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
         run: node scripts/deploy_gate.mjs check --listed
+
+      # A row of the browser controls (tests/artifacts/neural_app_mutants.mjs) names its journey by title. No gate runs the rows, so
+      # one whose journey has gone or changed its name would run nothing and say nothing; it goes red here (v1.424.3).
+      - name: Every browser control still has its journey
+        if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
+        run: node tests/artifacts/neural_app_mutants.mjs --listed
 
       # THE KEYLESS HALF OF THE ANALYTICS CONTRACT, AND THE ONLY PLACE ON A PR IT CAN RUN.
       # `validate:analytics` grades the built site against the key its build ran with, and every
@@ -217,16 +224,15 @@ jobs:
           if-no-files-found: error
 
   test:
-    name: E2E shard ${{ matrix.shard }}/4
+    name: E2E shard ${{ matrix.shard }}/10
     needs: build
     # whenever the site built and uploaded, even if a post-build gate is red (the build job's comment)
     if: ${{ !cancelled() && needs.build.outputs.site == 'success' }}
     runs-on: ubuntu-latest
     # History, at 25; the limit today and its reason are at the end of this comment.
     # Ceiling lowered 45 -> 25 so a hung shard fails in under half an hour instead of
-    # parking a runner for three quarters of one. 4 shards is the measured optimum
-    # (N=4 ~13.6 min wall vs N=2 ~21.3 min) — do not change the shard count to chase
-    # this number.
+    # parking a runner for three quarters of one. 4 shards was the measured optimum then
+    # (N=4 ~13.6 min wall vs N=2 ~21.3 min); ten since v1.424.7, at the end of this comment.
     #
     # Why 25 and not 15: the only green full-suite run in CI history (31238865387, main,
     # 2026-08-08) had shards at 12m38s / 19m34s / 24m01s / 19m32s, so a 15-minute ceiling
@@ -256,11 +262,25 @@ jobs:
     # 24m43s (both on run 44286779127), so a full suite step plus a 7-12 minute stall lands near 37 minutes. 45 sits
     # above that and still bounds a hang. Build and gen keep 25: on those ten runs build peaked at 8m25s and gen at
     # 10m06s (4m56s of it apt).
+    #
+    # v1.416.4: FIVE SHARDS, the limit unchanged. Shard 3 of 4 took 44m30s and 44m12s on its last two green runs
+    # (51210411389, 51219554043), 43 of them the suite, and run 51273919090 lost shards 1 and 3 to the limit, none failed,
+    # after 8m42s and 15m12s of font packages at 25 kB/s. The font packages now come from the browser's cache ("Cache
+    # Playwright browsers" below). A run that needs more than 45 is a fault to look at, not a limit to raise. Cut by COUNT
+    # of tests, the third fifth still took 36m24s, 32m and 41m30s (runs 51292089361, 51300879866, 51301246705): since
+    # v1.420.0 the parts are cut by measured time, at the suite's own step below.
+    #
+    # v1.424.7: TEN SHARDS, the limit unchanged. On six runs of 24 Dec 2026 (51590685742 to 51611127659) the longest of five took
+    # 33 to 42 minutes and a red came at minute 40. The same measured seconds cut into ten: 18 minutes for the longest at the median,
+    # for about 6 machine minutes more (each shard's own setup, 1.2). Twelve would save 3 more, and lose them again when two pull
+    # requests come together: 20 machines run at once for the whole repository. THE NUMBER STANDS IN FOUR PLACES HERE (the name, the
+    # matrix, the command, the weights) and tests/deploy_gate.test.mjs holds them to one; a promotion counts the shards of the run it
+    # trusts by their names (scripts/deploy_gate.mjs, evaluateGroups), since GitHub calls a run without one of them green.
     timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4]
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
@@ -312,6 +332,8 @@ jobs:
       # step below still runs and fetches the correct revision. Do NOT "improve" those
       # `if:` guards to use cache-matched-key — that is what would resurrect the
       # revision-mismatch failure this repo has already been bitten by.
+      # `apt-debs` (v1.416.4): the 22 MB of font packages `install-deps` fetches from Ubuntu's mirror. Put back into apt's
+      # own archive they are not fetched again ("Need to get 0 B/22.2 MB"); a package Ubuntu has since replaced still is.
       - name: Resolve Playwright version
         id: pw-version
         run: |
@@ -330,7 +352,9 @@ jobs:
         id: pw-cache
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
-          path: ~/.cache/ms-playwright
+          path: |
+            ~/.cache/ms-playwright
+            ~/.cache/apt-debs
           key: ${{ runner.os }}-playwright-${{ steps.pw-version.outputs.version }}
           restore-keys: |
             ${{ runner.os }}-playwright-
@@ -341,10 +365,23 @@ jobs:
 
       - name: Install Chromium OS deps (cache hit)
         if: steps.pw-cache.outputs.cache-hit == 'true'
-        run: npx playwright install-deps chromium
+        run: |
+          sudo cp ~/.cache/apt-debs/*.deb /var/cache/apt/archives/ || echo "::warning::no font packages in the cache"
+          npx playwright install-deps chromium
 
+      - name: Keep the font packages for the cache
+        run: mkdir -p ~/.cache/apt-debs && cp -u /var/cache/apt/archives/*.deb ~/.cache/apt-debs/ || echo "::warning::apt kept no packages"
+
+      # THE CUTS BETWEEN THE PARTS (v1.420.0): about how many tests each part takes, from the median time of every spec file over
+      # six runs (51611127659 51603943146 51601576710 51597468098 51595507414 51590685742, the files v1.424.7 made quicker at their new
+      # times). `python3 tests/artifacts/_shard_weights.py <run ids>` gives such figures
+      # and says when to measure again. They only move the cuts in Playwright's one fixed order of files,
+      # so every test is in exactly one part whatever they are; a Playwright that no longer read them would cut evenly by
+      # count again, and a number of them other than the parts' is refused (its filterForShard).
       - name: Run complete E2E shard
-        run: npm test -- --shard=${{ matrix.shard }}/4
+        env:
+          PWTEST_SHARD_WEIGHTS: "268:349:220:364:286:141:267:287:305:419"
+        run: npm test -- --shard=${{ matrix.shard }}/10
 
       - name: Upload failure artifacts
         if: failure()
@@ -358,11 +395,11 @@ jobs:
 
   # THE GENERATED SUITE, ON EVERY PR (v1.215.1). `e2e:gen` (e2e/gen, ~100 journeys) went 13 → 40
   # red while no PR ran it: v1.176.0 alone broke 18 of its specs and the PR that shipped it was
-  # green. It now runs here, beside the four shards, on the SAME build artifact, and its verdict is
+  # green. It now runs here, beside the core shards, on the SAME build artifact, and its verdict is
   # the ledger's: e2e/gen-ledger-reporter.ts fails on any red e2e/gen/ledger.json does not name as
   # `known-red`, and on a named one that passes (stale row). A red here is fixed in the PR that
   # caused it, or named in the ledger with a reason and an owner — never silently tolerated.
-  # It reads only the built site (the artifact) and node_modules: no Quartz deps, no history.
+  # The suite reads only the built site (the artifact) and node_modules; the keyed gate after it also needs Quartz's deps and history.
   # .github/workflows/e2e-gen.yml still runs it weekly against dev, which a PR job cannot see
   # (direct pushes, merges of merges).
   # ONE JOB, MEASURED AT THE STEP (PR #254). The suite step took 284 s at 1 worker, against 353-562 s
@@ -379,6 +416,9 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          # The curated set's publication journeys read complete history, as in the shards.
+          fetch-depth: 0
 
       - name: Setup Node
         uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7
@@ -388,6 +428,11 @@ jobs:
 
       - name: Install test dependencies
         run: npm ci --ignore-scripts
+
+      # For the keyed gate below: the emitter that writes the key, and the publication journeys' real renderer.
+      - name: Install source dependencies for the keyed gate
+        run: npm ci --ignore-scripts
+        working-directory: source
 
       # Same artifact the shards test; download- and upload-artifact are bumped as a PAIR (see the
       # shard job's note).
@@ -416,7 +461,9 @@ jobs:
         id: pw-cache
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
         with:
-          path: ~/.cache/ms-playwright
+          path: |
+            ~/.cache/ms-playwright
+            ~/.cache/apt-debs
           key: ${{ runner.os }}-playwright-${{ steps.pw-version.outputs.version }}
           restore-keys: |
             ${{ runner.os }}-playwright-
@@ -427,12 +474,29 @@ jobs:
 
       - name: Install Chromium OS deps (cache hit)
         if: steps.pw-cache.outputs.cache-hit == 'true'
-        run: npx playwright install-deps chromium
+        run: |
+          sudo cp ~/.cache/apt-debs/*.deb /var/cache/apt/archives/ || echo "::warning::no font packages in the cache"
+          npx playwright install-deps chromium
+
+      - name: Keep the font packages for the cache
+        run: mkdir -p ~/.cache/apt-debs && cp -u /var/cache/apt/archives/*.deb ~/.cache/apt-debs/ || echo "::warning::apt kept no packages"
 
       # The [gen-ledger] lines in this step's log name every red, whether the ledger tolerates
       # it, and who owns it.
       - name: Run the generated suite against the ledger
         run: npm run e2e:gen
+
+      # THE DEPLOY'S OWN GATE, ON A SITE KEYED AS A DEPLOY IS (v1.418.1). A deploy is built with the accounts' address and a PR's
+      # build is not, so what the app does only where there are accounts first met the `@curated` set in the deploy, after the
+      # merge: v1.418.0 was green here and red there. scripts/key_tested_site.mjs gives this job's copy of the site a fixture
+      # address (no secret, no network), in the one file that carries it, and the same command as the deploys' runs on it. The
+      # shards run the same journeys without a key. Last, because it changes the site the suite above has just read. About four
+      # minutes in a job of seven, beside shards of 17 to 36 (run 51311271383).
+      - name: Key the tested site as a deploy is keyed
+        run: node scripts/key_tested_site.mjs source/public
+
+      - name: Run the deploy gate on the keyed site
+        run: npm run test:curated
 
       - name: Upload failure artifacts
         if: failure()

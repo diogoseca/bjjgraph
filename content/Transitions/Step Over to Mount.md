@@ -4,7 +4,7 @@
 
 ---
 title: "Step Over to Mount | BJJ Technique | BJJ Graph"
-description: "Learn Step Over to Mount from Inverted Guard in BJJ. Step-by-step passing technique to achieve mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "Step Over to Mount beats Inverted Guard while the legs are moving. Hold the near leg, clear the far one, step over and let your hips settle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Step Over to Mount from Inverted Guard in BJJ. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Step Over to Mount",
-  "description": "Learn Step Over to Mount from Inverted Guard in BJJ. Step-by-step passing technique to achieve mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "Step Over to Mount beats Inverted Guard while the legs are moving. Hold the near leg, clear the far one, step over and let your hips settle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Step Over to Mount from Inverted Guard in BJJ. Step-by-step 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Step Over to Mount", "item": "https://bjjgraph.org/Transitions/Step-Over-to-Mount" }
   ]
 }
@@ -43,8 +43,8 @@ description: "Learn Step Over to Mount from Inverted Guard in BJJ. Step-by-step 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Step Over to Mount",
-  "description": "Step Over to Mount is a guard pass in which the top player, facing the inverted Inverted Guard, clears the bottom player's transitioning leg and steps directly over the torso to establish Mount, the most dominant top position.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "Step Over to Mount is a guard pass in which the top player, facing the Inverted Guard, clears the bottom player's transitioning leg and steps directly over the torso to establish Mount, the most dominant top position.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -61,7 +61,7 @@ description: "Learn Step Over to Mount from Inverted Guard in BJJ. Step-by-step 
 
 <section id="overview" class="content-section">
 
-**Step Over to Mount is a guard pass in which the top player, facing the inverted Inverted Guard, clears the bottom player's transitioning leg and steps directly over the torso to establish Mount, the most dominant top position.**
+**Step Over to Mount is a guard pass in which the top player, facing the Inverted Guard, clears the bottom player's transitioning leg and steps directly over the torso to establish Mount, the most dominant top position.**
 
 Among the passing responses available against Inverted Guard, the Step Over to Mount is the most aggressive option, trading the relative safety of lateral passing for a direct line to the most dominant top position in the sport. When the bottom player maintains an inverted guard with one leg hooking while the other leg searches for entanglements, a window opens for the top player to clear the secondary leg and step directly over into mount. The technique capitalizes on the asymmetry created when the bottom player commits one leg to attack while the other is momentarily out of position.
 

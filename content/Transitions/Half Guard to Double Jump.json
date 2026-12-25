@@ -1,6 +1,6 @@
 {
   "name": "Half Guard to Double Jump",
-  "description": "Master the Transition to Double Jump from Half Guard Top. Establish bilateral leg hooks for back control entries using explosive timing and systematic weight transfer.",
+  "description": "Half Guard to Double Jump catches a bottom player turning to turtle. Free your trapped leg, follow chest to back and put both hooks inside their thighs.",
   "summary": "Half Guard to Double Jump is a top-side transition that intercepts the opponent's turtle escape from half guard bottom, inserting bilateral leg hooks to seize Double Jump control and open immediate back-take attacks.",
   "tags": [
     "bjj",
@@ -114,7 +114,7 @@
   ],
   "attacker": {
     "name": "Half Guard to Double Jump Attacker",
-    "description": "How to execute the Transition to Double Jump from Half Guard Top. Step-by-step guide covering timing, hook insertion, and upper body control for bilateral leg hook establishment.",
+    "description": "Half Guard to Double Jump reads their turn to Turtle. Secure the upper body, pull your leg out, ride the rotation and hook both thighs to hold them.",
     "overview": "As the attacker executing the Transition to Double Jump, your objective is to convert the opponent's turtling reaction from half guard bottom into an immediate attacking position with bilateral leg hooks. This requires reading the opponent's rotational intent early, maintaining upper body connection throughout the transition, and inserting both hooks with committed explosive timing. The key insight is that the opponent's defensive rotation toward turtle creates a brief window where their hips are exposed and their base is compromised, making this the optimal moment to establish Double Jump control rather than allowing them to complete their turtle defense.\n\nSuccess depends on maintaining constant pressure throughout the transition phase. Many practitioners make the mistake of releasing pressure when the opponent begins to turtle, creating distance that allows defensive consolidation. Instead, you must follow their rotation with your chest glued to their back, using the momentum of their movement to facilitate your hook insertion. The upper body connection through crossface, overhook, or seatbelt grip provides the anchor that allows your legs to work independently for hook establishment.",
     "key_principles": [
       "Read the opponent's rotational intent toward turtle early and begin hook preparation before they complete the defensive transition",
@@ -372,7 +372,7 @@
   },
   "defender": {
     "name": "Half Guard to Double Jump Defender",
-    "description": "How to defend against the Transition to Double Jump from Half Guard Bottom. Recognition cues, prevention strategies, and counter-techniques to avoid bilateral hook establishment.",
+    "description": "Turning to Turtle invites Half Guard to Double Jump. Keep your knees tight and hips low, or sit back into butterfly hooks before theirs go in.",
     "overview": "Defending the Transition to Double Jump requires understanding that the danger begins the moment you initiate a turtle recovery from half guard bottom. The top player is looking for the rotational transition window to insert bilateral leg hooks, so your defense must either prevent the window from opening or close it before hooks can be established. The most effective defense is prevention: maintaining strong half guard retention or executing a controlled turtle transition that protects your hips from hook insertion.\n\nWhen caught mid-transition, the defender must act immediately. Once both hooks are fully established with depth, escape becomes significantly more difficult and you face the cascading threats of back control, crab ride, and truck entries. Early recognition of the attack and immediate defensive response during the hook insertion phase offers the highest probability of successful defense. The key defensive principle is controlling the space between your thighs and the mat to deny hook entry points.",
     "key_principles": [
       "Prevent the transition window by either maintaining half guard bottom position or executing turtle transition with protected hips and strong defensive posture",

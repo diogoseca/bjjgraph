@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle Setup Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Arm Triangle Setup in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Arm Triangle Setup from North-South keeps chest pressure while your hips travel to Side Control. There you drop your ear to the mat and squeeze."
 ---
 
 
@@ -39,7 +39,7 @@ description: "How to execute Arm Triangle Setup in BJJ. Attacking perspective wi
     {
       "@type": "HowToStep",
       "name": "Begin hip walk",
-      "text": "Maintaining the locked grip and chest pressure, begin walking your hips toward the side of the trapped arm. Use small, deliberate steps rather than large jumps to avoid creating space. Your chest slides from the perpendicular North-South angle toward a more lateral side control angle as you walk.",
+      "text": "Maintaining the locked grip and chest pressure, begin walking your hips toward the side of the trapped arm. Use small, deliberate steps rather than large jumps to avoid creating space. Your chest slides from the in-line North-South angle toward a more lateral side control angle as you walk.",
       "position": 4
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute Arm Triangle Setup in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle Setup Attacker",
-  "description": "How to execute Arm Triangle Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Arm Triangle Setup from North-South keeps chest pressure while your hips travel to Side Control. There you drop your ear to the mat and squeeze.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Arm Triangle Setup in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -236,7 +236,7 @@ The technique rewards patience and systematic grip progression. Rushing the arm 
 1. **Secure near-side arm**: From established North-South control, use your near-side arm to underhook the opponent's near-side arm at the elbow. Drive their arm across their own centerline using shoulder pressure combined with the underhook, pinning it against the side of their neck.
 2. **Thread the choking arm**: Slide your choking-side arm deep under the opponent's neck, threading it past the jawline to the far side. Your bicep should contact one side of their neck while their own trapped arm provides compression on the other side. Ensure the arm penetrates deep enough that your hand clears their far shoulder.
 3. **Lock the grip**: Connect your hands using a palm-to-palm grip, Gable grip, or by clasping the bicep of your free arm in a standard arm triangle figure-four configuration. The grip locks the opponent's arm against their neck and prevents them from extracting it during the subsequent position change.
-4. **Begin hip walk**: Maintaining the locked grip and chest pressure, begin walking your hips toward the side of the trapped arm. Use small, deliberate steps rather than large jumps to avoid creating space. Your chest slides from the perpendicular North-South angle toward a more lateral side control angle as you walk.
+4. **Begin hip walk**: Maintaining the locked grip and chest pressure, begin walking your hips toward the side of the trapped arm. Use small, deliberate steps rather than large jumps to avoid creating space. Your chest slides from the in-line North-South angle toward a more lateral side control angle as you walk.
 5. **Establish side control angle**: Complete the transition to a modified side control position with your chest pressing diagonally across the opponent's upper chest. Your choking-side shoulder drives into the opponent's jaw and neck, increasing compression. Keep your hips low and sprawled to prevent the opponent from establishing a half guard hook.
 6. **Consolidate the arm triangle position**: Drop your ear to the mat on the far side of the opponent's head, squeezing your elbows together to tighten the head-and-arm configuration. Walk your feet toward the opponent's hips to increase shoulder pressure. Verify the opponent's arm is firmly trapped against their own carotid—adjust by driving your shoulder forward if compression is insufficient.
 7. **Initiate the squeeze**: With the full arm triangle configuration locked and your side control angle established, apply the finishing pressure by expanding your chest and squeezing your elbows together. Walk your feet to increase the angle and pressure. The opponent's own shoulder compresses one carotid while your bicep compresses the other, creating bilateral blood flow restriction.

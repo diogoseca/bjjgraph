@@ -1,7 +1,7 @@
 {
   "name": "Mounted Crucifix",
   "slug": "mounted-crucifix",
-  "description": "Master the mounted crucifix in BJJ. Complete guide covering arm isolation, back exposure attacks, submission chains, and defensive escapes from this dominant control position.",
+  "description": "The Mounted Crucifix joins mount with crucifix arm traps. Your legs tie up one or both of the opponent's arms, so they lose the frames that protect them.",
   "variant_uniqueness": "Mount stability with arm isolation control",
   "summary": "The Mounted Crucifix is a dominant top control that fuses mount with crucifix arm-trapping, using the legs to isolate one or both of the opponent's arms and strip their defensive frames for high-percentage chokes, armbars, and back takes.",
   "overview": "The Mounted Crucifix represents one of Brazilian Jiu-Jitsu's most dominant control positions, seamlessly blending the positional advantages of mount with the arm-trapping mechanics of the traditional crucifix. This hybrid position creates an exceptionally powerful platform for attacks while severely limiting the opponent's defensive capabilities.\n\nFrom a strategic perspective, the mounted crucifix emerges when the top practitioner secures mount and successfully isolates one or both of the opponent's arms using their legs, creating a configuration where the opponent's defensive frames are completely neutralized. Unlike standard mount, where the bottom player maintains both arms for framing and defense, the mounted crucifix removes these fundamental defensive tools, leaving the opponent vulnerable to a wide array of submissions and transitions.\n\nThe position's effectiveness lies in its systematic approach to control hierarchy. First, the mount establishes superior positioning and point advantage. Second, the leg-based arm traps eliminate the opponent's primary escape mechanisms. Third, the exposed position of the opponent's neck, remaining arm, and back create multiple high-percentage finishing opportunities. This layered control system makes the mounted crucifix particularly valuable in both gi and no-gi competition contexts.\n\nTechnically, the mounted crucifix requires precise positioning of the top player's legs to trap the opponent's arms while maintaining balance and weight distribution. The most common configuration involves threading one or both legs over the opponent's arms while keeping the knees tight to prevent escape. The top player's weight shifts slightly forward to prevent bridging escapes while maintaining the ability to attack the neck or transition to the back.\n\nThe submission landscape from mounted crucifix is exceptionally diverse. Chokes become highly accessible due to the opponent's inability to defend their neck with trapped arms. Armbars on the free arm or trapped arms present themselves with minimal defensive resistance. The transition to full back control or technical mount flows naturally from this position, allowing the top player to advance position while maintaining dominant control.\n\nDefensively, escaping the mounted crucifix presents significant challenges. The bottom player must first address the arm entanglement before attempting traditional mount escapes. This often requires specific techniques like arm extraction through hip movement, explosive bridging to create space, or accepting positional transitions to less dangerous configurations. Understanding these escape pathways is crucial for developing a complete defensive game.\n\nThe mounted crucifix also serves as an excellent teaching position for understanding control principles. It demonstrates how removing defensive tools systematically increases offensive success rates, how positional transitions can compound advantages, and how multiple threats force opponents into tactical dilemmas. These lessons extend beyond this specific position into broader strategic thinking about positional dominance and submission hunting.",
@@ -54,7 +54,7 @@
   ],
   "top": {
     "name": "Mounted Crucifix Top",
-    "description": "Dominate with mounted crucifix top position in BJJ. Complete guide covering arm isolation, submission attacks, back takes, and maintaining this devastating control position.",
+    "description": "Mounted Crucifix Top starts from a stable mount. Thread your legs over their arms with hip movement, not force, and keep your knees tight so none slips out.",
     "tags": [
       "Position",
       "Offensive",
@@ -501,7 +501,7 @@
   },
   "bottom": {
     "name": "Mounted Crucifix Bottom",
-    "description": "Escape the mounted crucifix position in BJJ. Comprehensive guide covering arm extraction, explosive escapes, damage mitigation, and survival strategies from this dangerous bottom position.",
+    "description": "In Mounted Crucifix Bottom their legs trap one or both of your arms. Protect your neck, wait for them to move and free an arm before you try to escape.",
     "tags": [
       "Position",
       "Defensive",
@@ -965,7 +965,7 @@
     },
     {
       "question": "How does the mounted crucifix differ from the traditional crucifix and from a gift wrap?",
-      "answer": "The traditional crucifix traps the arms while controlling the opponent from the back or side, whereas the mounted crucifix keeps the top player squarely in mount facing the opponent, adding mount's forward pressure and point value to the arm-trap. The gift wrap uses the hands and one of the opponent's own arms wrapped across their face to isolate a limb, relying on grip rather than leg entanglement. The mounted crucifix instead uses the legs as the trapping mechanism, freeing the top player's hands entirely for attacks. This distinction in trapping tool defines each position's control dynamics and transition options.",
+      "answer": "The traditional crucifix traps the arms while controlling the opponent from the back or side, whereas the mounted crucifix keeps the top player squarely in mount facing the opponent, adding mount's forward pressure to the arm-trap. The gift wrap uses the hands and one of the opponent's own arms wrapped across their face to isolate a limb, relying on grip rather than leg entanglement. The mounted crucifix instead uses the legs as the trapping mechanism, freeing the top player's hands entirely for attacks. This distinction in trapping tool defines each position's control dynamics and transition options.",
       "answer_line": "Legs trap arms, hands stay free",
       "distractors": {
         "plausible": [

@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse De La Riva Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Reverse De La Riva Guard Top passing in BJJ. Complete guide covering hook neutralization, backstep defense, and systematic passing strategies against inverted hook systems. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%."
+description: "Reverse De La Riva Guard Top faces a hook that wants to tip you over. Set your weight against it, clear it, then go for the Leg Drag Pass."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Reverse De La Riva Guard Top passing in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse De La Riva Guard Top",
-  "description": "Master Reverse De La Riva Guard Top passing in BJJ. Complete guide covering hook neutralization, backstep defense, and systematic passing strategies against inverted hook systems. Success rates: Beginner 35%, Intermediate 55%, Advanced 70%.",
+  "description": "Reverse De La Riva Guard Top faces a hook that wants to tip you over. Set your weight against it, clear it, then go for the Leg Drag Pass.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Reverse De La Riva Guard Top passing in BJJ. Complete guide
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse De La Riva Guard Top",
-      "item": "https://bjjgraph.org/Positions/Reverse-De-La-Riva-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/De-La-Riva-Guard/Reverse-De-La-Riva-Guard/Top"
     }
   ]
 }

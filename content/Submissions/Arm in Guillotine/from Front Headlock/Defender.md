@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine from Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the arm-in guillotine from front headlock. Recognition cues, defensive priorities, and escape techniques to survive this dangerous choke."
+description: "A trapped arm takes away many Guillotine defenses. Against the Arm in Guillotine from Front Headlock, use the free arm to frame on the hip or shoulder."
 ---
 
 
@@ -61,7 +61,7 @@ description: "Learn to defend and escape the arm-in guillotine from front headlo
       "name": "Arm-In Guillotine on you: when should you tap to avoid injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral compression on both carotid arteries with no viable escape path available. Warning signs requiring immediate tap include darkening vision, ringing ears, a feeling of lightheadedness, or the sensation that the choke is fully locked with no remaining space to relieve pressure. In training, there is no benefit to waiting until the last second—the arm-in guillotine can produce unconsciousness in under 5 seconds. Tap early and learn from the position rather than risking a blackout."
+        "text": "Tap immediately when you feel bilateral compression on both carotid arteries with no viable escape path available. The sign to tap to is a choke that is locked with no space left to relieve the pressure. Darkening vision, ringing ears, or lightheadedness mean you are already late. There is no benefit to waiting until the last second—the arm-in guillotine can produce unconsciousness in under 5 seconds. Tap early and learn from the position rather than risking a blackout."
       }
     },
     {
@@ -69,7 +69,7 @@ description: "Learn to defend and escape the arm-in guillotine from front headlo
       "name": "Caught in an arm-in guillotine from front headlock, what is your highest-priority defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The highest priority is immediately tucking your chin toward the trapped arm side while simultaneously attempting to extract the trapped arm through body rotation. Chin tuck buys time by reducing carotid compression surface area, while arm extraction restores your full defensive capability. If extraction fails within the first 2-3 seconds, transition to posturing with your free arm or driving forward to stack the attacker before the choke fully locks."
+        "text": "The highest priority is immediately tucking your chin toward the trapped arm side while simultaneously attempting to extract the trapped arm through body rotation. Chin tuck buys time by reducing carotid compression surface area, while arm extraction restores your full defensive capability. If extraction fails within the first 2-3 seconds, transition to posturing with your free arm or driving forward to stack the attacker before the choke fully locks. If both sides of your neck are pressed, tap."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Learn to defend and escape the arm-in guillotine from front headlo
       "name": "Your arm is trapped in the guillotine from front headlock and pressure builds—what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately tuck your chin hard toward the trapped arm shoulder to reduce compression surface. Simultaneously post your free hand on the opponent's hip and drive upward to create posture while turning your entire body toward the trapped arm side. This rotational movement creates an angle where the trapped arm can begin sliding free along your neck. If posturing fails, commit to driving forward to stack the attacker and relieve the choking angle. Do not waste time on half-measures—choose your escape path and commit fully."
+        "text": "Immediately tuck your chin hard toward the trapped arm shoulder to reduce compression surface. Simultaneously post your free hand on the opponent's hip and drive upward to create posture while turning your entire body toward the trapped arm side. This rotational movement creates an angle where the trapped arm can begin sliding free along your neck. If posturing fails, commit to driving forward to stack the attacker and relieve the choking angle. Do not waste time on half-measures—choose your escape path and commit fully. If the pressure on both sides of your neck does not ease at once, tap."
       }
     },
     {
@@ -98,7 +98,7 @@ description: "Learn to defend and escape the arm-in guillotine from front headlo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine from Front Headlock Defender",
-  "description": "Learn to defend and escape the arm-in guillotine from front headlock. Recognition cues, defensive priorities, and escape techniques to survive this dangerous choke.",
+  "description": "A trapped arm takes away many Guillotine defenses. Against the Arm in Guillotine from Front Headlock, use the free arm to frame on the hip or shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -123,19 +123,19 @@ description: "Learn to defend and escape the arm-in guillotine from front headlo
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm in Guillotine from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Front-Headlock/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Front-Headlock/Defender"
     }
   ]
 }
@@ -230,7 +230,7 @@ Defending the arm-in guillotine from front headlock is one of the most urgent de
 - You feel increasing bilateral pressure on both sides of your neck simultaneously, which distinguishes the arm-in from standard guillotine where pressure is primarily unilateral
 - The opponent adjusts their grip deeper while maintaining or increasing hip pressure, indicating they are transitioning from control to finishing mechanics
 - Your opponent angles their body toward their choking arm side and begins driving their hips forward, signaling the final finishing sequence is beginning
-- You notice your vision darkening or hearing changing, indicating carotid compression has begun and immediate defensive action or tap is required
+- You notice your vision darkening or hearing changing: you are already past the safe defense window and must tap immediately
 
 
 </section>
@@ -278,7 +278,7 @@ Defending the arm-in guillotine from front headlock is one of the most urgent de
 - **When to use**: When the attacker is attempting to finish and you cannot posture up or break the grip, as a last-resort defensive measure
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Stacking pressure relieves the choking angle, and the forward drive can lead to passing the attacker's guard or forcing them to release to avoid being flattened
-- **Risk**: If the attacker maintains top position and adjusts angle, the forward drive can increase choking pressure. Must be committed and explosive to succeed.
+- **Risk**: If the attacker maintains top position and adjusts angle, the forward drive can increase choking pressure. One committed try: if the pressure does not ease at once, tap.
 
 
 
@@ -305,7 +305,7 @@ Defending the arm-in guillotine from front headlock is one of the most urgent de
 
 ### → [[Positions/Closed Guard]]
 
-Drive forward explosively while turning toward the trapped arm side to relieve choke pressure. Stack the attacker and use the forward momentum to pass their legs and establish top position, forcing them to release the grip or end up in a compromised closed guard bottom.
+Before the choke is sealed, drive forward while turning toward the trapped arm side. Stack the attacker and use the forward momentum to pass their legs and establish top position, forcing them to release the grip or end up in a compromised closed guard bottom.
 
 ### → [[Positions/Front Headlock]]
 
@@ -339,7 +339,7 @@ Posture up with your free arm while extracting the trapped arm through turning a
 ### 4. Failing to tuck chin toward the trapped arm side
 
 - **Consequence**: Exposed neck provides maximum surface area for carotid compression, dramatically accelerating the effectiveness of the choke and reducing your available response time
-- **Correction**: Immediately tuck your chin firmly toward the shoulder of your trapped arm. This reduces the compression surface, buys additional seconds of consciousness, and makes it harder for the attacker to seat their wrist blade against the carotid.
+- **Correction**: Immediately tuck your chin firmly toward the shoulder of your trapped arm. This reduces the compression surface, buys you time for one escape, and makes it harder for the attacker to seat their wrist blade against the carotid.
 
 
 
@@ -355,13 +355,13 @@ Posture up with your free arm while extracting the trapped arm through turning a
 Partner secures arm-in guillotine at various depths and intensities. Practice recognizing the arm-in trap instantly and understanding when the choke is fully locked versus when escape windows remain open. Develop the habit of tapping early when no escape path exists. 15 repetitions with discussion after each.
 
 **Phase 2: Individual Escape Techniques** - Drilling each escape path in isolation with compliant partner
-Practice each escape path separately—posture up, arm extraction with rotation, forward drive and stack—with a partner applying 30-40% finishing pressure. Focus on the mechanical details of each technique: chin tuck angle, rotation direction, posting placement, driving angle. 10 repetitions per escape path per round.
+Practice each escape path separately—posture up, arm extraction with rotation, forward drive and stack—with a partner who keeps the grip closed but does not squeeze. Focus on the mechanical details of each technique: chin tuck angle, rotation direction, posting placement, driving angle. 10 repetitions per escape path per round.
 
 **Phase 3: Escape Selection Under Pressure** - Choosing the correct escape based on attacker's position and pressure
-Partner applies the arm-in guillotine at 50-70% intensity from different angles and positions. Practice reading the situation and selecting the appropriate escape path based on available space and attacker's body angle. Partner varies their finishing mechanics to require different defensive responses. 3-minute rounds with role switches.
+Partner closes the arm-in guillotine slowly from different angles and positions; tap as soon as both sides of your neck are pressed. Practice reading the situation and selecting the appropriate escape path based on available space and attacker's body angle. Partner varies their finishing mechanics to require different defensive responses. 3-minute rounds with role switches.
 
 **Phase 4: Live Defensive Sparring** - Full-speed defense with realistic attack pressure
-Begin rounds with partner establishing arm-in guillotine from front headlock at full competition intensity. Defender must escape to a neutral or favorable position. Track success rate and identify which escape paths work best against different attacker styles. 2-minute rounds, reset after each resolution.
+Begin rounds with partner establishing arm-in guillotine from front headlock at full speed on the entry, but closing the choke slowly. Tap as soon as both sides of your neck are pressed. Defender must escape to a neutral or favorable position. Track success rate and identify which escape paths work best against different attacker styles. 2-minute rounds, reset after each resolution.
 
 
 

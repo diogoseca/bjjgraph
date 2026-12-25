@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from High Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Americana shoulder lock from High Mount. Recognition cues, escape timing, and defensive techniques to survive this dominant position submission attack."
+description: "When the Americana comes from High Mount, clasp your hands or grab your lapel before the wrist is pinned. Once you cannot stop the rotation, tap early."
 ---
 
 
@@ -39,7 +39,7 @@ description: "Defend the Americana shoulder lock from High Mount. Recognition cu
     {
       "@type": "HowToStep",
       "name": "Turn your body toward the attacked arm to reduce external rotation range and relieve shoulder pressure",
-      "text": "When the figure-four is already locked and the paint stroke has begun—this is a late-stage survival defense If successful: Reduces the available rotational range enough to survive the current attempt, potentially forcing the attacker to reset or transition",
+      "text": "At once when the figure-four is locked and the paint stroke begins: one try, and if the pressure does not go, tap If successful: Reduces the available rotational range enough to survive the current attempt, potentially forcing the attacker to reset or transition",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend the Americana shoulder lock from High Mount. Recognition cu
       "name": "What defensive options are available against the Americana from High Mount?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary defensive options in order of preference are: (1) keep elbows tight and hands clasped to prevent wrist isolation entirely, (2) fight the wrist pin aggressively during the initial grip phase, (3) bridge toward the attacked arm when the attacker shifts weight for the grip transition, (4) straighten the arm as a last resort to prevent figure-four establishment while accepting armbar risk, and (5) turn toward the attacked arm to reduce rotational range if the lock is already established. The key is defending early—each progressive stage offers fewer options."
+        "text": "The primary defensive options in order of preference are: (1) keep elbows tight and hands clasped to prevent wrist isolation entirely, (2) fight the wrist pin aggressively during the initial grip phase, (3) bridge toward the attacked arm when the attacker shifts weight for the grip transition, (4) straighten the arm as a last resort to prevent figure-four establishment while accepting armbar risk, and (5) turn toward the attacked arm to reduce rotational range as the lock is being closed; once it is closed and the arm turns, tap. The key is defending early—each progressive stage offers fewer options."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend the Americana shoulder lock from High Mount. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from High Mount Defender",
-  "description": "Defend the Americana shoulder lock from High Mount. Recognition cues, escape timing, and defensive techniques to survive this dominant position submission attack.",
+  "description": "When the Americana comes from High Mount, clasp your hands or grab your lapel before the wrist is pinned. Once you cannot stop the rotation, tap early.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Defend the Americana shoulder lock from High Mount. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-High-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-High-Mount/Defender"
     }
   ]
 }
@@ -251,7 +251,7 @@ Defending the Americana from high mount requires early recognition and immediate
 - Defend early during the wrist pin phase, not after the figure-four is locked—once the grip is secured, defensive success rates drop dramatically
 - Bridge toward the attacked arm when the attacker shifts weight to establish the grip, using their commitment against them
 - Turn your body toward the attacked arm to reduce the rotational range of motion available for the paint stroke finish
-- Tap early and without hesitation when you feel the shoulder reaching end range—the Americana causes damage faster than you can react once the joint is compromised
+- Tap early and without hesitation when you cannot stop the rotation, before the shoulder reaches end range—the Americana causes damage faster than you can react once the joint is compromised
 - Straighten the arm as a last resort defense to prevent figure-four establishment, accepting the armbar risk as a better defensive position than a locked Americana
 
 
@@ -288,7 +288,7 @@ Defending the Americana from high mount requires early recognition and immediate
 
 ### 4. Turn your body toward the attacked arm to reduce external rotation range and relieve shoulder pressure
 
-- **When to use**: When the figure-four is already locked and the paint stroke has begun—this is a late-stage survival defense
+- **When to use**: At once when the figure-four is locked and the paint stroke begins: one try, and if the pressure does not go, tap
 - **Targets**: [[Positions/Mount/High Mount]]
 - **If successful**: Reduces the available rotational range enough to survive the current attempt, potentially forcing the attacker to reset or transition
 - **Risk**: Turning exposes your back and may allow the attacker to transition to technical mount or take the back
@@ -352,7 +352,7 @@ Prevent the wrist pin entirely by keeping elbows tight and hands clasped, forcin
 ### 4. Refusing to tap when the shoulder reaches end range of motion
 
 - **Consequence**: Shoulder injuries from the Americana are cumulative and can occur with very little additional force once end range is reached. Rotator cuff tears, labral tears, and dislocations cause months of recovery time
-- **Correction**: Tap early and without ego. If you feel sharp pain or feel the joint reaching its limit, tap immediately. You can always train again tomorrow if you tap—you cannot train with a torn rotator cuff
+- **Correction**: Tap early and without ego. Tap when the lock tightens and you cannot stop the rotation, before the joint reaches its limit and before it hurts. You can always train again tomorrow if you tap—you cannot train with a torn rotator cuff
 
 
 
@@ -371,7 +371,7 @@ Partner slowly executes the Americana setup from high mount at 25% speed. Practi
 Partner attempts the wrist pin and figure-four at 50% speed and force. Practice keeping elbows tight, fighting wrist pins, clasping hands, and bridging during grip transitions. Focus exclusively on preventing the figure-four from being locked. Success means the partner cannot establish the full grip within 30 seconds of attempts.
 
 **Phase 3: Late Defense and Escape** - Escaping after the figure-four is locked
-Start with the figure-four already established (partner holds position without applying the paint stroke). Practice turning toward the attacked arm, bridging under the locked grip, and timing escapes during the attacker's adjustment moments. Accept that success rate will be low—the goal is developing options for worst-case scenarios. Always practice tapping at appropriate thresholds.
+Start with the figure-four already established (partner holds it loosely, turns nothing, and lets go if your shoulder begins to turn). Practice turning toward the attacked arm, bridging under the locked grip, and timing escapes during the attacker's adjustment moments. Accept that success rate will be low—the goal is developing options for worst-case scenarios. Always practice tapping at appropriate thresholds.
 
 **Phase 4: Live Positional Defense** - Full resistance defense from high mount bottom
 Positional sparring starting from high mount bottom against a partner who attacks Americana along with other submissions. Defend all attacks with full resistance. Track how often you prevent the Americana versus how often you need to tap. Goal is preventing figure-four establishment in 70% of attempts against same-skill-level partners.

@@ -1,7 +1,7 @@
 {
   "name": "Mounted Triangle Squeeze",
   "summary": "The Mounted Triangle Squeeze is the consolidation phase from a mounted triangle where the attacker progressively tightens the figure-four lock, cuts the hip angle, and breaks posture to build finishing carotid pressure before committing to the choke.",
-  "description": "Master the mounted triangle squeeze in BJJ. Expert guide to tightening triangle pressure, optimizing angle mechanics, and building finishing pressure from top.",
+  "description": "The Mounted Triangle Squeeze tightens a triangle from on top. Check the lock, pull their head toward the trapped arm, angle your hips and squeeze bit by bit.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Mounted Triangle Squeeze Attacker",
-    "description": "Master the mounted triangle squeeze mechanics from the attacker perspective. Step-by-step guide to tightening pressure, optimizing angle, and building toward the finish.",
+    "description": "Mounted Triangle Squeeze begins with a check of your figure four. Draw their head toward the trapped arm, walk your hips to a sharper angle and tighten slowly.",
     "overview": "Executing the Mounted Triangle Squeeze requires coordinated action across three mechanical systems: leg compression to close the triangle lock, hip angle adjustment to optimize the choking vector, and upper body control to break the opponent's posture and prevent defensive framing. The attacker leverages gravity and mount weight distribution to amplify squeeze pressure far beyond what is available from guard-based triangles. Success demands patience and systematic tightening rather than explosive muscular effort. The squeeze transforms a positional hold into an imminent submission threat by progressively eliminating all defensive space within the triangle configuration.",
     "key_principles": [
       "Angle before pressure: correct hip angle creates mechanical advantage that multiplies squeeze effectiveness",
@@ -509,7 +509,7 @@
       },
       {
         "question": "How do you manage energy expenditure when defending a prolonged mounted triangle squeeze?",
-        "answer": "Breathe deliberately through the nose in controlled cycles rather than holding your breath or gasping. Use skeletal frames rather than muscular pushing to maintain defensive structure. Alternate between active defense phases and brief recovery phases where you maintain minimum defensive posture while recovering energy. Accept that survival sometimes requires enduring discomfort while waiting for a genuine escape opportunity rather than burning energy on low-probability attempts. The attacker also fatigues from squeezing, so outlasting their effort creates late-stage escape opportunities.",
+        "answer": "Breathe deliberately through the nose in controlled cycles rather than holding your breath or gasping. Use skeletal frames rather than muscular pushing to maintain defensive structure. Alternate between active defense phases and brief recovery phases where you maintain minimum defensive posture while recovering energy. Endure the weight and the discomfort, never the choke: once it presses on both sides of your neck and you cannot relieve it, tap. As long as your frames keep the choke off, the attacker tires from squeezing, and that creates later chances to escape.",
         "answer_line": "Nasal breathing, skeletal frames",
         "distractors": {
           "plausible": [
@@ -523,8 +523,8 @@
       },
       {
         "question": "What recognition cues indicate the squeeze has reached a level where tapping is the safest option?",
-        "answer": "Tap when you experience any of the following: tunnel vision or darkening of peripheral vision indicating carotid compression, inability to maintain any defensive frame structure, feeling of involuntary relaxation in your neck muscles suggesting approaching unconsciousness, or the realization that your defensive structure has been completely compromised with no remaining escape options. In training, tap at the first sign of genuine choking pressure taking effect. Pushing through an effective squeeze risks loss of consciousness. Tapping early and resetting to practice defense again is always the correct training decision.",
-        "answer_line": "Tap at tunnel vision or frame loss",
+        "answer": "Tap when you experience any of the following: pressure on both sides of your neck that you cannot relieve, inability to maintain any defensive frame structure, or the realization that your defensive structure has been completely compromised with no remaining escape options. Do not wait for tunnel vision or for your neck muscles to go limp: these mean you are already late. In training, tap at the first sign of genuine choking pressure taking effect. Pushing through an effective squeeze risks loss of consciousness. Tapping early and resetting to practice defense again is always the correct training decision.",
+        "answer_line": "Frames gone, both sides pressed",
         "distractors": {
           "plausible": [
             "Tap only when a joint hurts",

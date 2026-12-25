@@ -28,7 +28,7 @@ description: "Entering Leg Weave from half guard threads an arm through the leg 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Leg Weave", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Leg-Weave" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Entering Leg Weave from half guard threads an arm through the leg 
   "@type": "DefinedTerm",
   "name": "Half Guard to Leg Weave",
   "description": "Entering Leg Weave from half guard threads an arm through the leg gap to control the lower thigh or knee and fold the knee shield toward the other leg.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

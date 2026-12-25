@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount to Mounted Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the S Mount to Mounted Triangle transition. Recognition cues for early detection, arm extraction timing, frame positioning, and escape sequences to prevent the triangle lock."
+description: "S Mount to Mounted Triangle comes at your neck. Tuck your chin, frame your forearm on their near hip before the leg can thread, and pull your elbow in tight."
 ---
 
 
@@ -21,7 +21,7 @@ description: "Defend the S Mount to Mounted Triangle transition. Recognition cue
     {
       "@type": "HowToStep",
       "name": "Frame against attacker's hip with free arm to block leg threading path",
-      "text": "As soon as you recognize the hip adjustment that precedes the leg thread. Your forearm against their near hip creates a structural barrier that prevents the leg from sliding under your chin. If successful: The triangle entry is blocked and you remain in S Mount where you can continue armbar defense while looking for escape opportunities",
+      "text": "As soon as you recognize the hip adjustment that precedes the leg thread. Your forearm against their near hip creates a structural barrier that prevents the leg from sliding under your neck. If successful: The triangle entry is blocked and you remain in S Mount where you can continue armbar defense while looking for escape opportunities",
       "position": 1
     },
     {
@@ -59,7 +59,7 @@ description: "Defend the S Mount to Mounted Triangle transition. Recognition cue
       "name": "What's the earliest cue they're switching from armbar to triangle in S-mount?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The earliest cue is the forward hip scoot where the attacker shifts their hips toward your head. This precedes the leg threading by one to two beats and represents the angle adjustment needed to slide the leg under your chin. You will feel their weight shift forward along your torso and their head-side leg begin to move downward from its posted position. This hip adjustment is the trigger for your defensive response, giving you the maximum time to act before the leg threads."
+        "text": "The earliest cue is the forward hip scoot where the attacker shifts their hips toward your head. This precedes the leg threading by one to two beats and represents the angle adjustment needed to slide the leg under your neck. You will feel their weight shift forward along your torso and their head-side leg begin to move downward from its posted position. This hip adjustment is the trigger for your defensive response, giving you the maximum time to act before the leg threads."
       }
     },
     {
@@ -72,7 +72,7 @@ description: "Defend the S Mount to Mounted Triangle transition. Recognition cue
     },
     {
       "@type": "Question",
-      "name": "Their leg is under your chin but the figure-four isn't locked—what defenses remain?",
+      "name": "Their leg is under your neck but the figure-four isn't locked—what defenses remain?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Several options remain in this critical window. First, use your free hand to push their calf off your neck and back over your head, reversing the threading motion before the lock establishes. Second, turn your head aggressively toward your trapped arm and tuck your chin to deny the choking angle while the lock is incomplete. Third, bridge explosively while the leg configuration is loose to displace their base. Fourth, extract your trapped arm during this moment when the attacker's grip focus is divided between arm control and leg positioning. Act immediately because the window closes once the figure-four locks."
@@ -91,7 +91,7 @@ description: "Defend the S Mount to Mounted Triangle transition. Recognition cue
       "name": "The mounted triangle is fully locked with the figure-four on your neck—what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the triangle is fully locked, the priority shifts from preventing the position to surviving and systematically dismantling it. Tuck your chin toward the trapped arm side to reduce choking pressure. Frame with your free arm against their hip to prevent them from adjusting the angle tighter. Work to create space by small hip escapes rather than explosive bridges. Attempt to walk your trapped arm deeper through the triangle to relieve the choking angle on your neck. If you cannot escape and the choke is tightening, tap before losing consciousness, as the mounted triangle is an extremely high-percentage finishing position."
+        "text": "Once the triangle is fully locked, the priority shifts from preventing the position to surviving and systematically dismantling it. Tuck your chin toward the trapped arm side to reduce choking pressure. Frame with your free arm against their hip to prevent them from adjusting the angle tighter. Work to create space by small hip escapes rather than explosive bridges. Attempt to walk your trapped arm deeper through the triangle to relieve the choking angle on your neck. Once the choke presses on both sides of your neck and you cannot relieve it, tap, as the mounted triangle is an extremely high-percentage finishing position."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "Defend the S Mount to Mounted Triangle transition. Recognition cue
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount to Mounted Triangle Defender",
-  "description": "Defend the S Mount to Mounted Triangle transition. Recognition cues for early detection, arm extraction timing, frame positioning, and escape sequences to prevent the triangle lock.",
+  "description": "S Mount to Mounted Triangle comes at your neck. Tuck your chin, frame your forearm on their near hip before the leg can thread, and pull your elbow in tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend the S Mount to Mounted Triangle transition. Recognition cue
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -178,7 +178,7 @@ description: "Defend the S Mount to Mounted Triangle transition. Recognition cue
 
 <section id="overview" class="content-section">
 
-Defending the S Mount to Mounted Triangle transition requires recognizing the setup before the leg threads under your chin and executing precise defensive actions during the narrow window between the armbar defense and triangle entry. The defender faces a fundamental dilemma: the bent-arm posture that protects against the armbar is exactly the positioning that enables the triangle. Understanding this dilemma is the first step toward resolving it. The critical defensive window occurs during the attacker's hip adjustment and leg threading phase, when their weight shifts and their leg configuration changes. This moment of transition creates brief instability that the defender can exploit through well-timed bridging, arm extraction, or framing. Passive defense in this position leads inevitably to the mounted triangle lock, so the defender must be proactive in disrupting the transition mechanics rather than waiting to defend the established position.
+Defending the S Mount to Mounted Triangle transition requires recognizing the setup before the leg threads under your neck and executing precise defensive actions during the narrow window between the armbar defense and triangle entry. The defender faces a fundamental dilemma: the bent-arm posture that protects against the armbar is exactly the positioning that enables the triangle. Understanding this dilemma is the first step toward resolving it. The critical defensive window occurs during the attacker's hip adjustment and leg threading phase, when their weight shifts and their leg configuration changes. This moment of transition creates brief instability that the defender can exploit through well-timed bridging, arm extraction, or framing. Passive defense in this position leads inevitably to the mounted triangle lock, so the defender must be proactive in disrupting the transition mechanics rather than waiting to defend the established position.
 
 **Opponent's Starting Position**: [[Positions/Mount/S Mount]] (Top)
 
@@ -213,7 +213,7 @@ Defending the S Mount to Mounted Triangle transition requires recognizing the se
 <p class="section-subtitle">How do you know when someone is attempting S Mount to Mounted Triangle?</p>
 
 - The attacker stops actively trying to extend your arm for the armbar and begins adjusting their hip angle forward toward your head
-- The attacker's head-side leg begins sliding downward from its posted position over your head toward your neck and chin
+- The attacker's head-side leg begins sliding downward from its posted position over your head toward your neck
 - The attacker shifts from two-handed wrist pulling to one-handed arm control, freeing a hand to assist the leg threading or control your head
 - You feel the attacker's weight shift forward along your torso as they scoot their hips toward your head to create the threading angle
 - The attacker's far leg repositions from across your torso to a wider base, indicating they are preparing for the positional change
@@ -227,7 +227,7 @@ Defending the S Mount to Mounted Triangle transition requires recognizing the se
 
 <p class="section-subtitle">What are the key principles for defending S Mount to Mounted Triangle?</p>
 
-- Recognize the triangle setup before the leg threads under your chin by reading the attacker's hip adjustment and leg movement
+- Recognize the triangle setup before the leg threads under your neck by reading the attacker's hip adjustment and leg movement
 - Keep your chin tucked aggressively toward your chest to deny the space needed for the leg to slide under your neck
 - Use your free arm to frame against the attacker's hip on the threading leg side to block the leg path
 - Time defensive actions to the attacker's hip adjustment phase when their weight is shifting and their base is temporarily compromised
@@ -245,7 +245,7 @@ Defending the S Mount to Mounted Triangle transition requires recognizing the se
 
 ### 1. Frame against attacker's hip with free arm to block leg threading path
 
-- **When to use**: As soon as you recognize the hip adjustment that precedes the leg thread. Your forearm against their near hip creates a structural barrier that prevents the leg from sliding under your chin.
+- **When to use**: As soon as you recognize the hip adjustment that precedes the leg thread. Your forearm against their near hip creates a structural barrier that prevents the leg from sliding under your neck.
 - **Targets**: [[Positions/Mount/S Mount]]
 - **If successful**: The triangle entry is blocked and you remain in S Mount where you can continue armbar defense while looking for escape opportunities
 - **Risk**: If the attacker controls your framing arm, they can pin it and proceed with the triangle entry with both arms now compromised
@@ -287,7 +287,7 @@ Time an explosive bridge during the attacker's hip adjustment phase when their b
 
 ### → [[Positions/Mount/S Mount]]
 
-Frame against the attacker's hip with your free arm to physically block the leg from threading under your chin, while simultaneously extracting your trapped arm by pulling your elbow tight to your body. This prevents the triangle entry and returns to S Mount where armbar defense continues, but you have disrupted their attack chain.
+Frame against the attacker's hip with your free arm to physically block the leg from threading under your neck, while simultaneously extracting your trapped arm by pulling your elbow tight to your body. This prevents the triangle entry and returns to S Mount where armbar defense continues, but you have disrupted their attack chain.
 
 
 
@@ -301,10 +301,10 @@ Frame against the attacker's hip with your free arm to physically block the leg 
 
 ### 1. Failing to recognize the triangle setup and continuing to focus exclusively on armbar defense
 
-- **Consequence**: The leg threads under your chin unopposed and the triangle locks before you realize the attack has changed, putting you in a fully established mounted triangle with no defensive preparation
+- **Consequence**: The leg threads under your neck unopposed and the triangle locks before you realize the attack has changed, putting you in a fully established mounted triangle with no defensive preparation
 - **Correction**: Train to recognize the hip adjustment cue that precedes every triangle entry from S Mount. When you feel the attacker's weight shift forward and their leg begin to move downward, immediately switch your defensive focus from armbar prevention to triangle prevention.
 
-### 2. Extending the trapped arm to push the threading leg away from your chin
+### 2. Extending the trapped arm to push the threading leg away from your neck
 
 - **Consequence**: Straightening the arm to push the leg creates the exact armbar opportunity the attacker was originally seeking. You solve the triangle problem but give them a potentially worse submission
 - **Correction**: Keep the trapped arm bent and use your free arm to frame against the attacker's hip or block the leg path. Never straighten the trapped arm for any reason during the transition defense.

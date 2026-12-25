@@ -4,7 +4,7 @@
 
 ---
 title: "Guard Recovery from Zombie Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Guard Recovery from Zombie (attacker): The bottom player has broken posture and supports a high Mission Control leg. The top player's hand or forearm is still obstructing the intended arm isolation. Release any wrist, neck or elbow loading before opening the high-leg enclosure."
+description: "Guard Recovery from Zombie is a reset when their hand blocks your pummel. Ease off wrist, neck and elbow, lower the high leg from the hip and keep facing them."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Guard Recovery from Zombie (attacker): The bottom player has broke
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guard Recovery from Zombie Attacker",
-  "description": "Guard Recovery from Zombie (attacker): The bottom player has broken posture and supports a high Mission Control leg. The top player's hand or forearm is still obstructing the intended arm isolation. Release any wrist, neck or elbow loading before opening the high-leg enclosure.",
+  "description": "Guard Recovery from Zombie is a reset when their hand blocks your pummel. Ease off wrist, neck and elbow, lower the high leg from the hip and keep facing them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Guard Recovery from Zombie (attacker): The bottom player has broke
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

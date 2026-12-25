@@ -135,6 +135,31 @@ type PageState = {
 /** One navigation the PAGE started (never the harness's own goto/reload), as the page saw it. */
 type NavEvent = { url: string; type: string; userInitiated: boolean; source: string | null; stack: string; allowed: string | null };
 
+/**
+ * A PERSON'S PRESS ON MASTER THE GAME'S BAR (F6, v1.416.2): once the bar takes one. For 400 ms after a redraw that changed what stands
+ * in it no control of it acts, pointer or key (`_barTakes`, app.src.jsx), so a script that presses Show and › back to back, as no
+ * reader does, would have its second press dropped, on a fast runner only. Returns at once with no bar, or no hold. What a press
+ * INSIDE the hold does is card-faults.spec.ts's (F6) and practice-reader-fixes.spec.ts's (H1, R1), which press without this.
+ */
+export const barTakes = (page: Page) =>
+  page.waitForFunction(() => { const a = (window as any).__neural; return !a || !a._barTakes || (a._barTakes(a._session) && !(a._held && a._held(a.drillListRef.current))); });
+
+/** A PERSON'S PRESS ON A CARD OF THE HAND (v1.424.8): once the hand takes one. For half a second after it sorted itself no card plays,
+ *  pointer or key (`_handTakes`, app.src.jsx). The hand is frozen first, as a finger going down on it freezes it: else it could still
+ *  sort between this and the press. A test that measures where a card lies asks this BEFORE it measures. Returns at once with no such
+ *  sort. What a press INSIDE the half second does is press-after-sort.spec.ts's, which presses without this. */
+export const handTakes = (page: Page) =>
+  page.waitForFunction(() => { const a = (window as any).__neural; if (!a || !a._handTakes) return true; a._handTouched = true; return a._handTakes(); });
+
+/** THE HAND STANDS (v1.424.8): no sort is still to come. An untouched hand sorts itself once, when its win chances land from a worker in
+ *  real time, and `land`, `decksSettled` and `readerLayoutSettled` do not wait for that. A test that keeps the hand's cards or their
+ *  order and compares them later asks this first, or it is red for the sort alone. Two endings: "Sorted by win chance", or "Win chance
+ *  unavailable" with its Retry, on a machine so slow that the solver meets its own limit. Without the Retry nothing has been asked for
+ *  yet. Not for a study roll or an Off opponent (no win chances there), nor for a hand a player has touched, which stays as it is. */
+export const handSettled = (page: Page) =>
+  expect.poll(() => page.evaluate(() => [document.querySelector("[data-choice-value-status]")?.textContent, document.querySelector("[data-choice-value-press]")?.getAttribute("data-act")].filter(Boolean).join(", ")),
+    { message: "premise: the hand has sorted itself, or never will", timeout: 30_000 }).toMatch(/^(Sorted by win chance|Win chance unavailable, retry)$/);
+
 /** Master the game's list through the app's one seam for it, `_masterList` (no button since v1.400.0, the owner's lab #43):
  *  what the app's own doors call (a corridor door, a place the list does not hold, the last ask graded, the goal met). No press
  *  of the open card leads to it (U280 d, the owner, 10 Dec 2026: route 4's title left). Exported for the journeys whose own
@@ -226,6 +251,18 @@ export async function lateSettingsGlide(page: Page) {
     } as typeof Element.prototype.scrollTo;
   });
 }
+
+/** Where the ✕ of the reward notice on screen stands (its centre), or null with none up. THE LOOK HOLDS THE NOTICE: it leaves by itself
+ *  4.8 s of WALL clock after it came (challenge-feedback.src.js), whatever the pumped clock says, so on a busy machine it could go between a
+ *  test's look and its press, and the press then found nothing there (26 places in 19 specs until v1.424.3). The look stops that timer in the
+ *  same turn. Whoever asks presses the ✕: `Journey.dismissReward`, or the spec's own press. harness-reward.spec.ts holds this;
+ *  tests/reward_look.test.mjs refuses a look that does not come here. */
+export const heldReward = (page: Page) => page.evaluate((): [number, number] | null => {
+  const el = document.querySelector("[data-reward-close]"), r = el?.getBoundingClientRect();
+  if (!el || !r || !r.width || !r.height || getComputedStyle(el).visibility !== "visible") return null;
+  clearTimeout((window as W).__neural._challengeRewardTimer);
+  return [r.left + r.width / 2, r.top + r.height / 2];
+});
 
 export class Journey {
   /** `opts.answerMode`: the answer mode a FILE of journeys was written under (v1.282.0, see `answerMode` below), written
@@ -621,7 +658,11 @@ export class Journey {
     // under becomes the ONLY ordering) means boot() leaves no in-flight progress write behind.
     // Bounded and swallowed: the `noCurriculum` journeys 404 on purpose and a missing payload
     // must never hang a boot.
-    if (!opts.noCurriculum) {
+    // A FILE THIS BOOT FORBIDS IS NOT WAITED FOR (v1.424.7): under a `never` rule it cannot land, so the wait ran to its limit, 15 s
+    // in each of the nine tests that hold curriculum.json back, 135 s of every full run. What the wait is for holds without it: a
+    // request that is never answered starts no pass. A file that is only late (`afterSim`, `afterMs`) is waited for as before.
+    // Pinned by harness-contract.spec.ts ("a boot does not wait for the file it forbids").
+    if (!opts.noCurriculum && !this.ruleFor("http://localhost/static/neural/curriculum.json")?.rule.never) {
       await this.page
         .waitForFunction(() => !!(window as W).__neural?.curriculum, undefined, {
           timeout: 15_000,
@@ -638,8 +679,6 @@ export class Journey {
           a.tut = { done: {} };
           for (const s of a.TUTORIAL) a.tut.done[s.id] = 1;
           a._syncWhiteChallengeCompatibility(Date.now());
-          a.tutHidden = true;
-          a.renderTutorial();
         })
         .catch(() => {});
     }
@@ -791,14 +830,30 @@ export class Journey {
       // v1.253.0 (U114 a): the article is always shown, so readerBook is no longer asked.
       return published === false && !!r && !r.root.hasAttribute("data-reference") ? a._landIdx : null;
     });
+    await this.openingBoardIn();
     expect.soft(stalled, `landSettled: landing ${stalled} is still unpublished 1.5s after its question settled (land_publish_stalled)`).toBeNull();
     return this;
   }
 
+  /** A FIRST OPENING'S board stays out of sight and out of reach until it is whole (`_openingBoard`, v1.422.0), and only frames bring it
+   * in. A page draws them by itself; here the clock stands between two pumps, so once the reader is there, frames are pumped, one a real
+   * frame, until that board has come: whole, or at its own limits (an article that is held: 0.8 s). No opening, or no reader: nothing to
+   * do. Every press by mouse waits here (`clickByMouse`): during an opening it would reach the map, as a player's would. */
+  async openingBoardIn() {
+    await this.page.evaluate(async () => {
+      const a = (window as W).__neural, r = a?._reader;
+      const coming = () => { const op = a?._camOpen; return !!op && !op.restart && !op.boardDone && !!r; };
+      for (let n = 0; n < 300 && coming(); n++) { a.advance(1000 / 60); await new Promise(requestAnimationFrame); }
+      if (coming()) throw Error("The opening's board never came: " + JSON.stringify({ E: a._camOpen.E, still: a._camOpen.still, mounted: a._camOpen.mounted }));
+    });
+  }
+
   /** Observe native reader layout and finite entry/resize animations settling.
-   * No elapsed-time readiness guess, camera pumping, or geometry assertion here.
+   * No elapsed-time readiness guess, camera pumping, or geometry assertion here, with one exception: a first opening's board is
+   * waited for (`openingBoardIn`), so a spec that looks at the opening itself must not call this in the middle of it.
    * Two matching publications let ResizeObserver enqueue its coalesced frame. */
   async readerLayoutSettled() {
+    await this.openingBoardIn();
     await this.page.evaluate(async () => {
       const a = (window as W).__neural, r = a._reader;
       if (!r) throw Error("Reader must be ready before waiting for layout");
@@ -879,6 +934,13 @@ export class Journey {
     });
   }
 
+  /** Put the reward notice on screen away by its ✕, as a player does; false with none up (`heldReward`: the look keeps it there). */
+  async dismissReward(what = "dismiss the earned reward"): Promise<boolean> {
+    if (!(await heldReward(this.page))) return false;
+    await this.clickByMouse("[data-reward-close]", what);
+    return true;
+  }
+
   /** D-318 U6a: change the read role through the actual other canvas half.
    * The map is always shown with the article (D-338 retired Focus, which hid it); do not
    * call the navigation or seating methods. Return after the native click so callers can
@@ -889,9 +951,7 @@ export class Journey {
     await this.advance(6000); // drive the existing flight to the visible pair
     // A newly minted reward is a deliberate screen above the map. Dismiss it
     // through its real control before asking the map to own the next click.
-    if (await this.page.locator('[data-reward-close]').isVisible()) {
-      await this.clickByMouse('[data-reward-close]', 'dismiss the earned reward before changing role');
-    }
+    await this.dismissReward('dismiss the earned reward before changing role');
     // The node being READ owns the other half (D-318 U6a). A paused arrival, such as a
     // shared-list read through openDossier, never lands, so focusIdx stays -1 while the read
     // node's pair is drawn. Resolve the read member from the reader's own path, and wherever a
@@ -1190,8 +1250,8 @@ export class Journey {
     await this.openAccount();
     await this.clickByMouse('[data-settings-group="account"] [data-account="signout"]', what);
   }
-  /** an item of the last line under the card, by mouse: Feedback, Terms or Privacy */
-  async pressLast(item: "feedback" | "terms" | "privacy", what?: string) {
+  /** an item of the last line under the card, by mouse: Feedback, Terms, Privacy or Contact */
+  async pressLast(item: "feedback" | "terms" | "privacy" | "contact", what?: string) {
     await this.openFoot();
     await this.clickByMouse(`[data-last="${item}"]`, what || item);
   }
@@ -1212,10 +1272,10 @@ export class Journey {
 
   /**
    * THE OPEN PLAN SETTLED (PLAN2 round 2, PR #523's reader, M1). A session opened while the value was still pricing (lazy, after
-   * the frame: a brand-new player's first 0.4 s, or any open right after a new answer or a known move) is the traffic order,
-   * said, and when the value lands a session the player has not touched (no card answered, shown or skipped) takes the priced
-   * plan, the card card first had opened drawn again at its first place (app.src.jsx `_practiceValueLanded`): the list's rows
-   * and the open card or moves change under a journey that acts in that window. More new cards' price lands the same way, once
+   * the frame: a brand-new player's first 0.4 s, or any open right after a new answer or a known move) waits under its empty frame
+   * for the first price (3 s at most), and when the rest lands a session the player has not touched (no card answered, shown or
+   * skipped) takes the whole priced plan behind the card it shows (app.src.jsx `_practiceValueLanded`, v1.424.4): the list's rows
+   * change, and the open card is drawn again, the same card, under a journey that acts in that window. More new cards' price lands the same way, once
    * its button is first in view (`_practiceMoreLanded`), and redraws the rows. `startMaster` and `masterList` ask this first,
    * and a journey that acts on the page some other way right after opening asks it itself. Settled: no warm-up in flight (the
    * value's or More's), and the plan needs no value, or its value is in, or the session keeps its plan (touched, or not on
@@ -1226,7 +1286,7 @@ export class Journey {
     await expect.poll(() => this.page.evaluate(() => {
       const a = (window as W).__neural, s = a && a._session, v = s && s.plan && s.plan.value, rt = a && a._gameplanRuntime
       const idle = !rt || !rt.ngPracticeCounts || !rt.ngPracticeCounts().pending   // no runtime yet: nothing can be warming
-      if (!v || v.status !== "pending") return idle && !(s && s.morePending)
+      if (!v || !a._priceDue(s.plan)) return idle && !(s && s.morePending)
       return idle && !!rt && (a._practiceTouched(s) || !a._sessionInline())
     }), { timeout: 90_000, message: "the open plan is settled (no warm-up in flight; its value in, none needed, or kept by a touched session)" }).toBe(true)
     await this.page.evaluate(() => new Promise((r) => setTimeout(() => requestAnimationFrame(() => setTimeout(r, 0)), 0)))
@@ -1353,6 +1413,11 @@ export class Journey {
 
   async clickByMouse(selector: string, what?: string) {
     const label = what || selector;
+    if (/data-master-bar|data-mini-|data-cz-/.test(selector)) await barTakes(this.page);
+    // A card of the hand, however the selector names it: by its look alone `[data-choice-action="finish"]` and a mark a test sets went by.
+    const inHand = await this.page.evaluate((sel) => { const el = document.querySelector(sel); return !!el && ((window as W).__neural?._optionCards || []).some((c: any) => c.card.contains(el)); }, selector);
+    if (inHand) await handTakes(this.page);
+    await this.openingBoardIn();
     const hit = await this.page.evaluate((sel) => {
       const out = { ok: false, x: 0, y: 0, why: "" };
       const el = document.querySelector(sel) as HTMLElement | null;
@@ -1404,6 +1469,30 @@ export class Journey {
     return this;
   }
 
+  /** The reader gives a landing's article (and its film) 0.8 s of WALL clock from the first layout, then shows the hand without it
+   * (`_readerHold`: published "pinned", another layout, no late film). That limit is for a slow connection. `land()` pumps whole seconds of
+   * the map, and each pump keeps the page's one thread for up to 0.8 s, in which no article can come in. Until v1.422.0 the reader arrived
+   * after the pumps; the opening asks for it with the first of them, so the limit ran out on the harness's own work, on a busy machine in
+   * half of the landings. So here the limit counts the time the page was FREE: of the time between two looks (every 10 ms), 20 ms at most.
+   * An article held back still runs out of it; one that a spec's payload rule makes late by a second or two would not, on a busy page, so
+   * `land()` leaves such a spec the page's own limit (hidden-sections D2, card-close-gap HIDESEC2). */
+  async holdCountsFreeTime() {
+    await this.page.evaluate(() => {
+      const a = (window as W).__neural, ask = a._readerHold;
+      if (a.__freeTime) return;
+      a.__freeTime = true;
+      let last = performance.now();
+      const look = () => {
+        const now = performance.now(), taken = Math.max(0, now - last - 20), q = a._readerQueued, F = a._filmHold;
+        last = now;
+        if (q?.at && !q.pub) q.at = Math.min(now, q.at + taken);
+        if (F && !F.done) F.at = Math.min(now, F.at + taken);
+      };
+      setInterval(look, 10);
+      a._readerHold = function (...x: any[]) { look(); return ask.apply(this, x); };   // a timer that fires first after a pump asks here
+    });
+  }
+
   /** Land the roll at a named position (rigged start), completing the intro.
    *  (v1.104.0: the first-roll coach is deleted, so there is nothing to dismiss here.) */
   async land(position: string, opts: { keepCoach?: boolean } = {}) {   // keepCoach: accepted-and-ignored since v1.104.0
@@ -1419,6 +1508,8 @@ export class Journey {
       if (idx < 0) throw new Error(`position not found: ${pos}`);
       a.rigStart(idx); // test rail: next startRoll begins here (deterministic role=top)
     }, position);
+    // a spec that declares its own delay for the article or the film rules that time itself: the page's own limit stands
+    if (!this.st.rules.some((r) => /Positions|Transitions|Submissions|neural\/content/.test(r.pattern))) await this.holdCountsFreeTime();
     // the opening (3.7 s to rest since OPEN1; was the intro's 3.2 s + the staged arrival's 6.2 s) + landing + options
     // dealt — pump until the hand exists. It returns on the GAME clock: the reader (a deferred module, wall clock) may still
     // be laying out what it adopted, so a press right after this waits for `readerLayoutSettled()` (CLAUDE.md 6.3)
@@ -1554,10 +1645,15 @@ export class Journey {
     });
   }
 
-  /** Commit an own option through its title, clear of the separate play circle. */
+  /** Commit an own option through its title, clear of the separate play circle.
+   * THE SCROLL FREEZES THE HAND, AS A PLAYER'S DOES (v1.424.6). An untouched hand sorts itself once, when its win chances land from
+   * a worker in real time. A wheel, a finger or a key on the row stops that (`_handTouched`, where the hand is dealt); the scroll
+   * below is the browser's own and did not, so a hand that sorted itself between it and the press put the card somewhere else, now
+   * and then out of the row (landing-reveal.spec.ts, one red shard of #593). The press ends the hand, so nothing after it changes. */
   async pick(technique: string) {
     const card = this.page.locator(`[data-tech="${technique}"]`).first();
     await expect(card, `option card for "${technique}" visible`).toBeVisible();
+    await this.page.evaluate(() => { (window as W).__neural._handTouched = true; });
     await card.locator(".ng-choice-title-button").scrollIntoViewIfNeeded();
     await this.clickByMouse(`[data-tech="${technique}"] .ng-choice-title-button`, "Choose " + technique);
     return this;

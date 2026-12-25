@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Armbar Control | BJJ Submission | BJJ Graph"
-description: "Master the omoplata from armbar control in BJJ. Complete guide covering chain attack mechanics, finishing details, defensive strategies, and training drills."
+description: "The Omoplata from Armbar Control answers a bent arm. Keep the wrist, swing your far leg over their head, sit up and hold the far hip so they cannot roll."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata from armbar control in BJJ. Complete guide cov
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Armbar Control",
-  "description": "Master the omoplata from armbar control in BJJ. Complete guide covering chain attack mechanics, finishing details, defensive strategies, and training drills.",
+  "description": "The Omoplata from Armbar Control answers a bent arm. Keep the wrist, swing your far leg over their head, sit up and hold the far hip so they cannot roll.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the omoplata from armbar control in BJJ. Complete guide cov
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Armbar Control", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Armbar-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Armbar Control", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Armbar-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the omoplata from armbar control in BJJ. Complete guide cov
   "@type": "DefinedTerm",
   "name": "Omoplata from Armbar Control",
   "description": "The Omoplata from Armbar Control is a chain shoulder lock where the attacker exploits the opponent's bent-arm armbar defense by swinging a leg over their head to trap and internally rotate the shoulder for the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -94,7 +94,7 @@ description: "Master the omoplata from armbar control in BJJ. Complete guide cov
 
 The omoplata from armbar control is one of the highest-percentage chain submissions in Brazilian Jiu-Jitsu, exploiting the most common armbar defense: bending the trapped arm. When an attacker has established armbar control and the defender successfully flexes their elbow to prevent hyperextension, the resulting bent-arm configuration creates an ideal entry angle for the omoplata transition. Rather than fighting against the defender's strongest defensive structure, this technique redirects the attack to the shoulder joint, transforming a successful defense into a new submission threat.
 
-The transition hinges on timing and leg dexterity. The attacker must recognize the arm bend, maintain wrist control with one hand, and swing their far leg over the opponent's head to establish the omoplata position. The critical phase occurs during the sit-up, where the attacker must explosively rotate from a supine armbar position to a seated omoplata position while maintaining shoulder entanglement. Once seated with far hip control established, the finishing mechanics involve progressive forward pressure that internally rotates the shoulder beyond its safe range of motion.
+The transition hinges on timing and leg dexterity. The attacker must recognize the arm bend, maintain wrist control with one hand, and swing their far leg over the opponent's head to establish the omoplata position. The critical phase occurs during the sit-up, where the attacker must rotate smoothly, without a jerk, from a supine armbar position to a seated omoplata position while maintaining shoulder entanglement. Once seated with far hip control established, the finishing mechanics involve progressive forward pressure that internally rotates the shoulder to the end of its range of motion.
 
 What makes this chain particularly dangerous in competition is the binary dilemma it creates. Keeping the arm straight invites the armbar finish; bending the arm opens the omoplata. Skilled practitioners who master both attacks from armbar control force opponents into a lose-lose decision matrix, dramatically increasing overall finishing rates from this position. The technique rewards practitioners who develop sensitivity to their opponent's defensive reactions and can fluidly shift between attack vectors.
 

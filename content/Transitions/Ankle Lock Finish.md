@@ -4,7 +4,7 @@
 
 ---
 title: "Ankle Lock Finish | BJJ Technique | BJJ Graph"
-description: "Master the Ankle Lock Finish from Ushiro Ashi-Garami. Step-by-step finishing mechanics, grip details, and transitions. Success rates by level included."
+description: "The Ankle Lock Finish from Ushiro Ashi-Garami catches an opponent who inverts to escape. Pull the heel to your chest, arch back and extend your hips."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ankle Lock Finish from Ushiro Ashi-Garami. Step-by-step
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ankle Lock Finish",
-  "description": "Master the Ankle Lock Finish from Ushiro Ashi-Garami. Step-by-step finishing mechanics, grip details, and transitions. Success rates by level included.",
+  "description": "The Ankle Lock Finish from Ushiro Ashi-Garami catches an opponent who inverts to escape. Pull the heel to your chest, arch back and extend your hips.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Ankle Lock Finish from Ushiro Ashi-Garami. Step-by-step
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ankle Lock Finish", "item": "https://bjjgraph.org/Transitions/Ankle-Lock-Finish" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Ankle Lock Finish from Ushiro Ashi-Garami. Step-by-step
   "@type": "DefinedTerm",
   "name": "Ankle Lock Finish",
   "description": "The Ankle Lock Finish is a straight ankle lock applied from Ushiro Ashi-Garami that attacks the exposed Achilles tendon when an opponent inverts to escape, using back-arch and hip-extension mechanics to finish through the reversed entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -136,7 +136,7 @@ Strategically, the Ankle Lock Finish serves as a high-percentage option when hee
 
 - **Position hips for extension**: Adjust your hip angle to allow full back arch and extension. Your hips should be positioned undernea...
 
-- **Apply breaking pressure**: Simultaneously arch your back strongly, extend your hips upward, and pull the heel toward your shoul...
+- **Straighten the foot slowly**: Slowly arch your back, extend your hips upward, and pull the heel toward your shoulder, all at the s...
 
 - **Finish or transition**: If the opponent taps, release immediately. If they begin escaping before the finish, maintain ankle ...
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from De La Riva Guard | BJJ Submission | BJJ Graph"
-description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and angles to isolate the shoulder, with sweep-to-finish details for serious grapplers."
+description: "The Omoplata from De La Riva Guard takes the hooking leg over their shoulder when they post or reach. Turn your hips square, grab the far hip and sit up."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from De La Riva Guard",
-  "description": "Master the omoplata from De La Riva Guard. Leverage DLR hooks and angles to isolate the shoulder, with sweep-to-finish details for serious grapplers.",
+  "description": "The Omoplata from De La Riva Guard takes the hooking leg over their shoulder when they post or reach. Turn your hips square, grab the far hip and sit up.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from De La Riva Guard", "item": "https://bjjgraph.org/Submissions/Omoplata-from-De-La-Riva-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from De La Riva Guard", "item": "https://bjjgraph.org/Submissions/Omoplata/from-De-La-Riva-Guard" }
   ]
 }
 </script>
@@ -98,8 +98,8 @@ description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Omoplata from De La Riva Guard",
-  "description": "The omoplata from De La Riva Guard is a shoulder lock attacked from the DLR open guard, swinging the hooking leg over the opponent's extended arm to trap and externally rotate their shoulder for the finish or a follow-up sweep.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The omoplata from De La Riva Guard is a shoulder lock attacked from the DLR open guard, swinging the hooking leg over the opponent's extended arm to trap and internally rotate their shoulder for the finish or a follow-up sweep.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -108,7 +108,7 @@ description: "Master the omoplata from De La Riva Guard. Leverage DLR hooks and 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The omoplata from De La Riva Guard is a shoulder lock attacked from the DLR open guard, swinging the hooking leg over the opponent's extended arm to trap and externally rotate their shoulder for the finish or a follow-up sweep.**
+**The omoplata from De La Riva Guard is a shoulder lock attacked from the DLR open guard, swinging the hooking leg over the opponent's extended arm to trap and internally rotate their shoulder for the finish or a follow-up sweep.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -245,7 +245,7 @@ The finishing sequence follows standard omoplata mechanics once the leg clears t
 
 - **Apply shoulder pressure progressively**: Lean your torso forward over the opponent's trapped arm while maintaining the perpendicular angle. A...
 
-- **Finish or transition**: Continue progressive pressure until the opponent taps. If they begin to posture up or extract the ar...
+- **Finish or transition**: As soon as the shoulder resists, hold there and wait for the tap. If they begin to posture up or ext...
 
 
 ### Common Mistakes
@@ -285,7 +285,7 @@ The finishing sequence follows standard omoplata mechanics once the leg clears t
 
 - When trapped in the omoplata, protect the shoulder by turning the elbow inward and stacking weight toward the attacker
 
-- Tap early in training - the omoplata attacks a vulnerable joint with limited range and injuries happen quickly
+- Tap early - the omoplata attacks a vulnerable joint with limited range and injuries happen quickly
 
 
 ### Recognition Cues

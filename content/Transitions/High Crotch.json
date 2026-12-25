@@ -1,6 +1,6 @@
 {
   "name": "High Crotch",
-  "description": "Master the High Crotch takedown in BJJ. Complete guide to penetration step mechanics, finishing variations, and defensive counters from standing.",
+  "description": "High Crotch attacks one leg. Step in deep, drive your shoulder into the hip crease, wrap the leg with both arms and push them backward to finish on top.",
   "summary": "The High Crotch is a wrestling-based single-leg takedown where the attacker drives a shoulder high into the opponent's hip crease while capturing the near leg, breaking their base backward to finish in a dominant top position.",
   "tags": [
     "bjj",
@@ -98,7 +98,7 @@
   ],
   "attacker": {
     "name": "High Crotch Attacker",
-    "description": "How to execute the High Crotch takedown in BJJ. Penetration step mechanics, shoulder placement, finishing variations, and counters to common defenses.",
+    "description": "The High Crotch is your wrestling shot from the Clinch. Drop your level, take the near leg with your head on the outside of it and drive them back and down.",
     "overview": "The High Crotch from the attacker's perspective is a systematic takedown built on explosive penetration, high shoulder placement, and continuous forward pressure. The technique begins with grip fighting to create an opening, transitions through an explosive level change and penetration step, and finishes by driving the opponent backward off their base. What separates elite high crotch execution from mediocre attempts is the depth of the initial penetration step and the height of the shoulder placement into the opponent's hip crease. These two factors determine whether you achieve mechanical dominance over their center of mass or merely grab a leg that they can easily defend. The high crotch rewards committed, aggressive entries - half-measures result in stuffed shots and defensive counters.\n\nThe finishing phase offers multiple options depending on the opponent's defensive reaction, making the high crotch a branching attack rather than a single-path technique. Whether you run the pipe, lift and return, trip the far leg, or transition to a double leg, each finish exploits a specific defensive posture. Reading which finish to apply in real time is the skill that separates advanced practitioners from intermediate ones.",
     "key_principles": [
       "Deep penetration step with lead leg between opponent's feet to compromise their base before they can react",
@@ -349,11 +349,11 @@
       },
       {
         "question": "They post their far hand on the mat as you drive the high crotch — how do you capitalize?",
-        "answer": "When the opponent posts their hand on the mat, they have committed their weight backward and their arm to a structural support role rather than defense. Continue your forward drive aggressively because their posted hand means they are already off-balance. You can run the pipe finish because their posted hand will eventually fail to support their weight. Alternatively, if you can reach their posted arm, sweep it away to immediately collapse their base. The posted hand is a sign that your pressure is working and the takedown is close to completion - increase intensity rather than pausing.",
-        "answer_line": "Drive harder, sweep the post",
+        "answer": "When the opponent posts their hand on the mat, they have committed their weight backward and their arm to a structural support role rather than defense. Do not drive them on over that arm: it is straight and carries their weight, and that is how wrists and elbows break. Keep the leg tight and run the pipe: circle away from the hand, so that they sit down on the side of the leg you hold. The posted hand is a sign that the takedown is close to completion, so you need patience and not more force.",
+        "answer_line": "Hold leg, circle away from the hand",
         "distractors": {
           "plausible": [
-            "Pause to reassess base",
+            "Drive harder until the arm gives",
             "Switch to a double leg"
           ],
           "trap": [
@@ -399,7 +399,7 @@
   },
   "defender": {
     "name": "High Crotch Defender",
-    "description": "How to defend against High Crotch takedown in BJJ. Recognition cues, sprawl defense, guillotine counters, and escape strategies from standing.",
+    "description": "Defending the High Crotch, you sprawl with your hips back and your hands on their head and shoulders, or hook their near arm with a whizzer and circle away.",
     "overview": "Defending the high crotch requires reading pre-shot cues, reacting with proper sprawl mechanics, and understanding when to transition between defensive options. The defender's primary advantage is that the attacker must commit their entire body forward and downward, creating vulnerability if the shot is recognized early. A well-timed sprawl can completely neutralize the attack and leave you in a dominant front headlock position. However, if the attacker achieves deep penetration and high shoulder placement, defensive options narrow significantly and you must transition from prevention to damage control - fighting the grip, establishing a whizzer, or pulling guard rather than allowing the takedown to land in the worst possible position.\n\nThe key defensive principle is that earlier recognition leads to easier defense. If you read the shot before the attacker's lead foot lands between your feet, a simple sprawl ends the exchange. If you react after they have locked their grip and established shoulder position, you are fighting from a significant disadvantage and must chain multiple defensive techniques together to avoid being taken down into bottom side control.",
     "key_principles": [
       "Recognize level change cues early - watch for shoulder drops, grip breaks, and weight shifts that precede the shot",

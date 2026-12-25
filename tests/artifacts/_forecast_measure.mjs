@@ -3,7 +3,7 @@
 // The goal slab's days (neural/src/belt-art.src.js, `ngBeltForecast`) rest on one constant measured on today's plan,
 // NG_BELT_NEW_COST: how many new things bring the points one held thing brings. It moves when the plan's order, the rating or the
 // schedule's ladder changes, and nothing in the unit suite can see that. RUN THIS THEN, and set the constant from its `new cost`
-// column if the middle of it has left 3.
+// column if the middle of it has left 2, and from `forecast ÷ truth`, all right and nine in ten right alike.
 //
 // WHAT IT DOES: a new player answers N a day, all right (or a share of them, seeded), on the app's own planner, schedule and
 // rating, built from the emitted wire in node (no browser), day after day until the first stripe is his. Each morning it asks the
@@ -14,6 +14,9 @@
 // and a table of single mornings. The line's own days (at the pace `ngBeltPaceOf` reads, floored at the goal) stand beside them.
 //
 // Usage: node tests/artifacts/_forecast_measure.mjs [--paces 20,50,100] [--right 1] [--frame gi] [--json FILE]
+//        ... --big 100   one day of 100 answers after three weeks of 20: the slab's line that morning, that evening, the next morning
+//                        (--right 0.3: the share he answers right)
+//        and two weeks of 20 later (the example in belt-art.src.js, at NG_BELT_PACE_SHARE)
 //        PAYLOAD=<dir> reads another emit than source/quartz/static/neural (`npm run regenerate:neural` makes that one)
 // One process a pace, side by side; the 20-a-day road is the long one (under a minute in all).
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -99,9 +102,32 @@ function practise(a, n, right) {
 
 const MEDIAN = (xs) => { const s = [...xs].sort((x, y) => x - y), n = s.length; return n ? (s[(n - 1) >> 1] + s[n >> 1]) / 2 : NaN; };
 
+/** what the slab reads now, as `_paintGoal` does: the step, his answers today, the pace, and the days */
+function slabNow(a) {
+  const r = a.rating(), step = ngBeltNextStep(ngRatingRow(0, r), NG_BELT_IDS), done = a.practiceToday().done;
+  const p = ngBeltPaceOf(r, a._days, GOAL, (x) => a._dayKey(x), dateOf(a.today));
+  const kept = ngRatingShare(a._ratingGame(r.frame), { srs: a.srs, stage: a.stage, moves: a.moves, gone: a.stageGone }, 0, a._ratingLiveNow()).points;
+  const held = step && { to: step.to, points: r.points, items: r.counts.weighted, kept, due: ngBeltDue(a.srs, a.moves, r.day) };
+  return { step, done, p, held, d: step && ngBeltForecast({ ...held, pace: p.pace, done }) };
+}
+/** the slab's line now, as `_paintGoal` writes it */
+function lineNow(a) {
+  const { step, done, p, d } = slabNow(a);
+  return `${done} of ${GOAL} a day · ${d} days to ${step && step.label}   (hover: ${step && step.to} points to ${step && step.label} · ${d} days at ${p.source === "own" ? "your week's pace" : "today's goal"}, ${Math.round(p.pace)} a day)`;
+}
+function bigDay(n) {
+  const a = newPlayer(), roll = seeded(11), right = () => RIGHT >= 1 || roll() < RIGHT, next = () => { a.today++; a.cardDone = new Set(); };
+  for (let i = 0; i < 21; i++) { practise(a, 20, right); next(); }
+  console.log(`\nthree weeks of 20 a day, then one day of ${n}\n   that morning     ${lineNow(a)}`);
+  practise(a, n, right); console.log("   that evening     " + lineNow(a));
+  next(); console.log("   the morning after " + lineNow(a));
+  for (let i = 0; i < 14; i++) { practise(a, 20, right); next(); }
+  console.log("   two weeks later  " + lineNow(a));
+}
+
 /** one pace, one road: the mornings, and the day the first stripe came */
 function road(N) {
-  const a = newPlayer(), roll = seeded(11), right = () => RIGHT >= 1 || roll() < RIGHT, mornings = [];
+  const a = newPlayer(), roll = seeded(11), right = () => RIGHT >= 1 || roll() < RIGHT, mornings = [], evenings = [];
   let level = 0, day = 0, learned = 0;
   while (level < 1 && day < MAX_DAYS) {
     day++; a.cardDone = new Set();   // a new page life each day, as a reload is
@@ -110,17 +136,18 @@ function road(N) {
       const rec = { srs: a.srs, stage: a.stage, moves: a.moves, gone: a.stageGone };
       const held = { to: step.to, points: r.points, items: r.counts.weighted, due: ngBeltDue(a.srs, a.moves, r.day),
         kept: ngRatingShare(a._ratingGame(r.frame), rec, 0, a._ratingLiveNow()).points };
-      const p = ngBeltPaceOf(r, a._days, GOAL, (x) => a._dayKey(x), 0, dateOf(a.today));
+      const p = ngBeltPaceOf(r, a._days, GOAL, (x) => a._dayKey(x), dateOf(a.today));
       mornings.push({ day, points: r.points, items: held.items, line: ngBeltForecast({ ...held, pace: p.pace }), at: p.pace, real: ngBeltForecast({ ...held, pace: N }),
         learned, average: step.to * held.items / (r.points - 1000) });
     }
     learned += practise(a, N, right);
     level = Math.max(level, a.rating().level || 0);
+    if (level < 1) evenings.push({ day, line: slabNow(a).d });   // what the line says once the day's answers are in
     a.today++;
   }
   const T = level >= 1 ? day : null;
   for (const m of mornings) if (T) { m.left = T - m.day + 1; m.cost = (learned - m.learned) / m.average; }
-  return { N, right: RIGHT, frame: FRAME, days: T, learned, mornings };
+  return { N, right: RIGHT, frame: FRAME, days: T, learned, mornings, evenings };
 }
 
 const print = (o) => {
@@ -129,12 +156,16 @@ const print = (o) => {
   console.log(`\n${o.N} a day, ${o.right >= 1 ? "all right" : Math.round(100 * o.right) + " in 100 right"}, ${o.frame}: the first stripe on day ${o.days}, ${o.learned} things learned; ${named.length} mornings named days`);
   if (!named.length) return console.log("   NOTHING WAS COMPARED");
   console.log(`   forecast ÷ truth  ${f(MEDIAN(ratios))} (${f(Math.min(...ratios))} to ${f(Math.max(...ratios))})   ·   new cost  ${f(MEDIAN(named.map((m) => m.cost)))} (NG_BELT_NEW_COST in belt-art.src.js)`);
+  // AN EVENING PROMISES NOTHING THE NEXT MORNING TAKES BACK: the days the line names once the day's answers are in, against the next morning's
+  const nights = o.evenings.flatMap((e) => { const m = o.mornings.find((x) => x.day === e.day + 1); return e.line && m?.line ? [m.line - e.line] : []; });
+  console.log(`   evening to next morning: ${nights.length} nights, the line rises by ${Math.max(...nights)} days at the most and falls by ${-Math.min(...nights)}; by more than one, up ${nights.filter((x) => x > 1).length} times`);
   console.log("   morning   truly left   forecast at his pace   the line (at)");
   const pick = new Set([0, 0.05, 0.1, 0.2, 0.35, 0.5, 0.65, 0.8, 0.9, 1].map((q) => Math.round(q * (named.length - 1))));
   for (const i of pick) { const m = named[i]; console.log("   " + [String(m.day).padStart(7), String(m.left).padStart(12), String(m.real).padStart(22), (String(m.line) + " (" + m.at.toFixed(0) + " a day)").padStart(20)].join("")); }
 };
 
 if (process.argv.includes("--one")) process.stdout.write(JSON.stringify(road(Number(arg("one")))));
+else if (process.argv.includes("--big")) bigDay(Number(arg("big", "100")));
 else {
   const paces = arg("paces", "20,50,100").split(",").map(Number), t0 = Date.now();
   const roads = await Promise.all(paces.map((N) => new Promise((done, fail) => {

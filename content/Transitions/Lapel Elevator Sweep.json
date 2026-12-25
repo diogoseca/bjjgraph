@@ -1,6 +1,6 @@
 {
   "name": "Lapel Elevator Sweep",
-  "description": "Master the Lapel Elevator Sweep from Lapel Guard to Mount. Learn setup, execution, and chain attacks using gi lapel mechanics for high-percentage reversals.",
+  "description": "The Lapel Elevator Sweep from Lapel Guard uses their own lapel and your butterfly hook. You pull their posture forward, lift, turn and follow them to Mount.",
   "tags": [
     "bjj",
     "transition",
@@ -82,7 +82,7 @@
   ],
   "attacker": {
     "name": "Lapel Elevator Sweep Attacker",
-    "description": "How to execute Lapel Elevator Sweep in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Lapel Elevator Sweep sets a butterfly hook inside their lead thigh. Hold the sleeve or wrist, break them forward and elevate them over into Mount.",
     "overview": "The Lapel Elevator Sweep is a powerful off-balancing technique from lapel guard that uses the opponent's own gi fabric as a mechanical lever to execute a clean reversal to mount. This sweep capitalizes on the unique control properties of lapel guards, where the extracted lapel wrapped around the opponent's leg or torso creates persistent connection points that amplify your hip movement into dramatic off-balancing force.\n\nThe sweep works by combining a butterfly hook elevation with the pulling tension of the lapel grip to create a compound lever system. As you elevate with your hook, the lapel prevents the opponent from posting their hand or stepping out, channeling all their momentum into the sweep direction. The result is a sweep that feels almost effortless when timed correctly, as you're leveraging mechanical advantage rather than fighting strength against strength.\n\nStrategically, the Lapel Elevator Sweep fits into the broader lapel guard attack system as a primary sweeping threat that creates dilemmas. Opponents who defend the sweep by keeping heavy base expose themselves to back takes and omoplata entries. Those who try to clear the lapel configuration first open windows for the sweep execution. This technique rewards patience and positional awareness over explosive athleticism.",
     "key_principles": [
       "The lapel grip creates a persistent connection that prevents opponent from posting or basing out during the sweep",
@@ -358,7 +358,7 @@
   },
   "defender": {
     "name": "Lapel Elevator Sweep Defender",
-    "description": "How to defend against Lapel Elevator Sweep in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "On top against the Lapel Elevator Sweep, remove the lapel, hook or sleeve grip. Unwind the cloth, post wide with your weight toward the hook, or stand tall.",
     "overview": "Defending the Lapel Elevator Sweep requires understanding the compound lever mechanics your opponent is building and dismantling them before the sweep reaches the point of no return. The sweep relies on three interconnected elements: lapel tension preventing your posting options, a butterfly hook providing the elevation fulcrum, and sleeve control removing your last base point. Your defensive strategy must target at least one of these elements to neutralize the threat.\n\nThe most important defensive principle is addressing the lapel configuration early rather than reacting to the sweep itself. Once your opponent has established full lapel tension, butterfly hook placement, and sleeve control, the sweep becomes extremely difficult to stop through reactive defense alone. Prevention through early lapel grip stripping, posture management, and base maintenance is significantly more effective than last-second counters. Recognizing the setup phase and intervening before the compound lever system is fully assembled gives you the best chance of maintaining your position or even advancing past the guard.",
     "key_principles": [
       "Address the lapel configuration before it is fully established—prevention is far more effective than reactive defense once the compound lever is assembled",

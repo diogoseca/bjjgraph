@@ -1,6 +1,6 @@
 {
   "name": "Elevation Sweep to Mount",
-  "description": "Learn Elevation Sweep from Reverse X-Guard in BJJ. Step-by-step execution using hip lift mechanics. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "The Elevation Sweep to Mount starts in Reverse X-Guard. Get your hips right under their weight, pull the upper body forward and lift into Mount.",
   "tags": [
     "bjj",
     "sweep",
@@ -82,7 +82,7 @@
   ],
   "attacker": {
     "name": "Elevation Sweep to Mount Attacker",
-    "description": "How to execute Elevation Sweep to Mount in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Elevation Sweep to Mount loads your hips under a standing opponent. Pull their upper body to you, extend both hooks and follow them over to land on top.",
     "overview": "The Elevation Sweep to Mount is a high-amplitude sweep executed from Reverse X-Guard that uses powerful hip extension to lift and topple the opponent directly into the mounted position. This technique capitalizes on the inverted hook configuration of Reverse X-Guard, where the primary hook behind the opponent's knee and secondary hook on the hip create an optimal platform for vertical lifting. The sweep generates power through coordinated hip elevation, leg extension, and upper body grip manipulation to completely disrupt the opponent's base.\n\nStrategically, the Elevation Sweep represents the highest-reward option from Reverse X-Guard because it bypasses intermediate positions entirely, taking you directly to the 4-point mount position. The technique works best against opponents who maintain an upright posture with evenly distributed weight, as this positioning makes them vulnerable to being lifted straight up and over. The key mechanical principle involves loading your hips underneath the opponent's center of gravity, then explosively extending to project them backward while you follow to establish mount.\n\nThis sweep integrates naturally into the Reverse X-Guard attack system, functioning as the primary direct sweep when the opponent fails to widen their base or drop their hips defensively. When the opponent defends by widening stance or lowering weight, alternative attacks like the Reverse X-Guard Sweep (technical sweep) or transitions to Single Leg X-Guard become available, creating an offensive system where each defense opens new attack vectors.",
     "key_principles": [
       "Load hips directly underneath opponent's center of gravity before initiating elevation",
@@ -336,12 +336,12 @@
       },
       {
         "question": "They post a hand behind them as you start the elevation — how do you adjust mid-technique?",
-        "answer": "When the opponent posts behind them, immediately increase the forward pull on your sleeve grip to collapse the posting arm. If you cannot break the post, redirect your sweep angle laterally toward the posting side, as the posted arm cannot provide lateral base. Alternatively, the posting hand removes it from controlling your grips, opening an immediate transition to a different sweep angle or arm drag opportunity.",
-        "answer_line": "Pull harder, collapse the post",
+        "answer": "When the opponent posts behind them, stop the lift and pull that arm forward by the sleeve, so that the hand comes off the mat. If it stays there, do not sweep over it: a straight arm behind the back can break. Turn the sweep slowly to the side without a hand. A hand on the mat also no longer fights your grips, which opens an arm drag.",
+        "answer_line": "Pull that sleeve, hand off the mat",
         "distractors": {
           "plausible": [
-            "Switch angle away from post",
-            "Abandon sweep, reset position"
+            "Lift higher, over the hand",
+            "Let go of the sleeve and lift"
           ],
           "trap": [
             "Push opponent toward their post"
@@ -382,7 +382,7 @@
   },
   "defender": {
     "name": "Elevation Sweep to Mount Defender",
-    "description": "How to defend against Elevation Sweep to Mount in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Standing in Reverse X-Guard, you defeat the Elevation Sweep to Mount by dropping your hips into a wide base or stepping your trapped leg back out.",
     "overview": "Defending the Elevation Sweep to Mount requires understanding the mechanics that make this sweep so powerful and intervening at specific points in the sequence before the sweeper can generate full lifting force. As the top player standing in the opponent's Reverse X-Guard, you must recognize when the bottom player is loading their hips underneath your center of gravity and preparing to elevate. The window for effective defense narrows rapidly once the hips begin to rise, making early recognition and preemptive base adjustments far more effective than reactive defense during the sweep itself.\n\nThe primary defensive strategy centers on denying the sweeper the conditions they need: centered weight distribution, upright posture, and passive hook management. By widening your base, dropping your hips, and actively addressing the hooks, you remove the mechanical platform the Elevation Sweep requires. When caught mid-elevation, your defensive priority shifts from prevention to damage control - converting a full sweep to mount into a more manageable position like half guard through hip rotation and knee insertion during the fall.\n\nUnderstanding which outcome each defensive action targets is critical for intelligent defense. Prevention defenses keep you in the standing position and force the opponent to remain in Reverse X-Guard without completing their sweep. Mitigation defenses accept that you will be swept but minimize the positional damage by ensuring you land in half guard rather than full mount. Recognizing which category of defense is available based on the sweep's progression determines whether you fight the sweep entirely or manage where you end up.",
     "key_principles": [
       "Recognize the sweep setup early by monitoring hip positioning - if opponent's hips load directly under your center of gravity, defensive action is required immediately",

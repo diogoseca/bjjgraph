@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Rear Triangle | BJJ Submission | BJJ Graph"
-description: "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn collar grip mechanics, leg extension finish, and defensive strategies for this gi technique."
+description: "The Bow and Arrow Choke from Rear Triangle keeps your legs locked round their neck and arm. Grip the far collar, take the pants at the knee and arch."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Rear Triangle",
-  "description": "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn collar grip mechanics, leg extension finish, and defensive strategies for this gi technique.",
+  "description": "The Bow and Arrow Choke from Rear Triangle keeps your legs locked round their neck and arm. Grip the far collar, take the pants at the knee and arch.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn co
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rear-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Rear Triangle", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rear-Triangle" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Bow and Arrow Choke from Rear Triangle in BJJ. Learn co
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Rear Triangle",
   "description": "The Bow and Arrow Choke from Rear Triangle is a gi blood choke that fuses rear-triangle control of the neck and trapped arm with a deep cross-collar grip and body extension to shear both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -221,7 +221,7 @@ Strategically, this submission sits at the intersection of two high-control syst
 
 - **Extending explosively without progressive pressure application**
   - Consequence: Risk of neck injury to training partner and potential jaw or TMJ damage from rapid force application before the opponent can recognize and signal a tap
-  - Correction: Apply the extension gradually over 3-5 seconds. Start with light tension and progressively increase until you feel the opponent tap or the choke is clearly engaged.
+  - Correction: Apply the extension gradually over 3-5 seconds. Start with light tension and progressively increase until both sides of the neck are closed; then hold there, add nothing and wait for the tap.
 
 
 </section>
@@ -243,7 +243,7 @@ Strategically, this submission sits at the intersection of two high-control syst
 
 - Create rotation toward the collar grip side to reduce the extension angle and prevent the attacker from achieving full bow and arrow leverage
 
-- Manage breathing and stay calm despite restricted airway - panicked explosive movements accelerate oxygen depletion and expose you to the finish
+- Breathe and stay calm while the grips are not both set yet - panicked explosive movements tire you and expose you to the finish
 
 - Recognize that the pants grip establishment is the final defensive window - once both grips are set, tap immediately rather than risk unconsciousness
 
@@ -269,7 +269,7 @@ Strategically, this submission sits at the intersection of two high-control syst
 
 - Strip the collar grip with two-on-one defense and return to rear triangle survival position with active hand fighting to prevent re-establishment
 
-- Roll toward the collar grip side during the extension phase while controlling the attacker's wrist to prevent re-gripping, working to recover closed guard
+- Roll toward the collar grip side before the extension begins, while controlling the attacker's wrist to prevent re-gripping, working to recover closed guard
 
 - Extract the trapped arm from the triangle structure to eliminate both the positional control and the collar choke threat simultaneously
 

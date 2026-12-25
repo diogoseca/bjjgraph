@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata from Omoplata Control | BJJ Submission | BJJ Graph"
-description: "Master the omoplata finish from omoplata control position. Complete guide covering shoulder lock mechanics, finishing sequences, and defensive counters."
+description: "The Omoplata from Omoplata Control is the finish once their shoulder is caught. Hold the far hip, angle out, sit up, lean away and drive your hips forward."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the omoplata finish from omoplata control position. Complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata from Omoplata Control",
-  "description": "Master the omoplata finish from omoplata control position. Complete guide covering shoulder lock mechanics, finishing sequences, and defensive counters.",
+  "description": "The Omoplata from Omoplata Control is the finish once their shoulder is caught. Hold the far hip, angle out, sit up, lean away and drive your hips forward.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the omoplata finish from omoplata control position. Complet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Omoplata from Omoplata Control", "item": "https://bjjgraph.org/Submissions/Omoplata-from-Omoplata-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Omoplata from Omoplata Control", "item": "https://bjjgraph.org/Submissions/Omoplata/from-Omoplata-Control" }
   ]
 }
 </script>
@@ -87,8 +87,8 @@ description: "Master the omoplata finish from omoplata control position. Complet
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Omoplata from Omoplata Control",
-  "description": "Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to drive the isolated shoulder into external rotation until the opponent taps.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to turn the isolated shoulder inward to firm resistance and hold it there for the tap.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -97,7 +97,7 @@ description: "Master the omoplata finish from omoplata control position. Complet
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to drive the isolated shoulder into external rotation until the opponent taps.**
+**Omoplata from Omoplata Control is the shoulder-lock finish executed from established omoplata control, where the attacker's leg threads across the opponent's back to turn the isolated shoulder inward to firm resistance and hold it there for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -116,7 +116,7 @@ description: "Master the omoplata finish from omoplata control position. Complet
 
 The omoplata finish from omoplata control represents the culmination of one of Brazilian Jiu-Jitsu's most versatile attack sequences. Unlike omoplata entries from open guard or closed guard where the practitioner must first establish control, this variant begins with the shoulder already isolated and the opponent's posture compromised. The attacker's leg is already threaded across the opponent's upper back with the shin applying downward pressure, and the hip connection to the trapped shoulder is already established. This means the finish is about precise pressure application and preventing last-ditch escape attempts rather than fighting to secure the initial configuration.
 
-The biomechanics of the finish center on progressive external rotation of the shoulder joint combined with forward pressure that drives the opponent's face toward the mat. The attacker sits perpendicular to the opponent's spine, using their hips as the fulcrum while the leg across the back acts as the lever arm. The critical detail that separates successful finishes from failed attempts is controlling the opponent's hip line to prevent the forward roll escape, which is the single most common defensive reaction at this stage.
+The biomechanics of the finish center on progressive internal rotation of the shoulder joint combined with forward pressure that drives the opponent's face toward the mat. The attacker sits perpendicular to the opponent's spine, using their hips as the fulcrum while the leg across the back acts as the lever arm. The critical detail that separates successful finishes from failed attempts is controlling the opponent's hip line to prevent the forward roll escape, which is the single most common defensive reaction at this stage.
 
 In competition, the omoplata from established control carries a significantly higher success rate than entries from open positions because the opponent's defensive window has already closed on several escape options. The primary remaining defenses are the forward roll, posturing up, and arm extraction, each of which can be countered with proper technique. Understanding the relationship between hip angle, shoulder rotation, and base management transforms this position from a stalling point into a reliable finishing sequence.
 
@@ -256,7 +256,7 @@ In competition, the omoplata from established control carries a significantly hi
 
 - Posture immediately and continuously to relieve rotational pressure on the shoulder before the attacker can secure finishing angle
 
-- Protect the trapped arm by turning the elbow inward and keeping it tight to your body to resist external rotation
+- Protect the trapped arm by turning the elbow inward and keeping it tight to your body to resist the rotation
 
 - Control the attacker's hips with your free hand to prevent them from achieving perpendicular finishing angle
 
@@ -272,7 +272,7 @@ In competition, the omoplata from established control carries a significantly hi
 
 - Attacker's shin is tight across your upper back with their knee driving downward, creating a bar of pressure across your shoulder blades
 
-- Your arm is trapped between their legs with limited ability to pull it free, and you feel increasing external rotation pressure on your shoulder
+- Your arm is trapped between their legs with limited ability to pull it free, and you feel increasing internal rotation pressure on your shoulder
 
 - Attacker is gripping your belt, hip, or waistline with their near hand, which signals they are preparing to apply finishing pressure
 

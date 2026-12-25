@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge from Reverse Mount | BJJ Technique | BJJ Graph"
-description: "Master the Bridge from Reverse Mount escape in BJJ. Complete guide to explosive bridging mechanics, timing windows, and escape sequences to turtle."
+description: "Bridge from Reverse Mount displaces a top player who faces your legs. Shift your hips for an angle, bridge and rotate your shoulders into Turtle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bridge from Reverse Mount escape in BJJ. Complete guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge from Reverse Mount",
-  "description": "Master the Bridge from Reverse Mount escape in BJJ. Complete guide to explosive bridging mechanics, timing windows, and escape sequences to turtle.",
+  "description": "Bridge from Reverse Mount displaces a top player who faces your legs. Shift your hips for an angle, bridge and rotate your shoulders into Turtle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Bridge from Reverse Mount escape in BJJ. Complete guide
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge from Reverse Mount", "item": "https://bjjgraph.org/Transitions/Bridge-from-Reverse-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Bridge from Reverse Mount escape in BJJ. Complete guide
   "@type": "DefinedTerm",
   "name": "Bridge from Reverse Mount",
   "description": "Bridge from Reverse Mount is a bottom escape that uses an angled, explosive hip bridge to displace a backward-facing top opponent and turn face-down into turtle, trading a pinned reverse mount for a more recoverable defensive base.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Omoplata to Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Omoplata to Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the defender's perspective."
+description: "Shut down Omoplata to Sweep by posting your free hand wide and keeping your hips heavy. Their sweep feeds on your escapes, so protect that arm as your base."
 ---
 
 
@@ -91,7 +91,7 @@ description: "How to defend against Omoplata to Sweep in BJJ. Recognition cues, 
       "name": "Omoplata, the sweep can't be stopped: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the sweep is fully committed and cannot be stopped, immediately focus on damage mitigation rather than sweep prevention. As you are being rolled, work to extract your trapped arm during the transition when leg control momentarily loosens. If possible, step your far leg over the attacker's head mid-roll to reverse the position. If neither option works, prepare for mount defense by getting your elbows tight to your body, establishing frames at the hip line, and beginning hip escape mechanics immediately upon landing to prevent the attacker from settling into a consolidated mount."
+        "text": "If the sweep is fully committed and cannot be stopped, immediately focus on damage mitigation rather than sweep prevention. As you are being rolled, work to extract your trapped arm during the transition when leg control momentarily loosens. If the shoulder begins to turn and you cannot stop it at once, tap. If possible, step your far leg over the attacker's head mid-roll to reverse the position. If neither option works, prepare for mount defense by getting your elbows tight to your body, establishing frames at the hip line, and beginning hip escape mechanics immediately upon landing to prevent the attacker from settling into a consolidated mount."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "How to defend against Omoplata to Sweep in BJJ. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Omoplata to Sweep Defender",
-  "description": "How to defend against Omoplata to Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the defender's perspective.",
+  "description": "Shut down Omoplata to Sweep by posting your free hand wide and keeping your hips heavy. Their sweep feeds on your escapes, so protect that arm as your base.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Omoplata to Sweep in BJJ. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

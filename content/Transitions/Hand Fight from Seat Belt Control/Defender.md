@@ -4,7 +4,7 @@
 
 ---
 title: "Hand Fight from Seat Belt Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending against hand fights from seat belt back control. Learn grip reinforcement, counter-attack timing, and submission setups when opponent fights your seat belt grip in BJJ."
+description: "Against Hand Fight from Seat Belt Control, you have the back. Tighten your grip, keep your chest on them and attack the neck when their hands leave it."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Master defending against hand fights from seat belt back control. 
       "name": "How do you maintain seat belt control when opponent uses hip escapes coordinated with hand fighting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow their hip movement by adjusting your own hip position to maintain perpendicular alignment with their spine. Deepen your hooks in response to hip escapes, using your bottom hook to prevent the shrimp motion from completing. Increase chest pressure to close any space created by the hip escape before it can compound into rotational angle. The combination of hook adjustment, hip following, and chest pressure neutralizes the mechanical advantage that hip escapes provide to their grip fighting."
+        "text": "Follow their hip movement by adjusting your own hip position to keep your chest in line with their spine. Deepen your hooks in response to hip escapes, using your bottom hook to prevent the shrimp motion from completing. Increase chest pressure to close any space created by the hip escape before it can compound into rotational angle. The combination of hook adjustment, hip following, and chest pressure neutralizes the mechanical advantage that hip escapes provide to their grip fighting."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Master defending against hand fights from seat belt back control. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hand Fight from Seat Belt Control Defender",
-  "description": "Master defending against hand fights from seat belt back control. Learn grip reinforcement, counter-attack timing, and submission setups when opponent fights your seat belt grip in BJJ.",
+  "description": "Against Hand Fight from Seat Belt Control, you have the back. Tighten your grip, keep your chest on them and attack the neck when their hands leave it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Master defending against hand fights from seat belt back control. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

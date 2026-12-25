@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Back Take from Half Butterfly Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Rolling Back Take from Half Butterfly with early recognition cues, whizzer control, sprawl timing, and systematic prevention strategies to maintain top position."
+description: "The Rolling Back Take from Half Butterfly grows from their underhook. Clamp a whizzer on that arm, sprawl your hips back and close the gap under your armpit."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Rolling Back Take from Half Butterfly with early recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Back Take from Half Butterfly Defender",
-  "description": "Defend the Rolling Back Take from Half Butterfly with early recognition cues, whizzer control, sprawl timing, and systematic prevention strategies to maintain top position.",
+  "description": "The Rolling Back Take from Half Butterfly grows from their underhook. Clamp a whizzer on that arm, sprawl your hips back and close the gap under your armpit.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend the Rolling Back Take from Half Butterfly with early recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

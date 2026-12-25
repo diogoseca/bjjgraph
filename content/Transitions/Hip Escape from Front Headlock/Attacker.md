@@ -4,7 +4,7 @@
 
 ---
 title: "Hip Escape from Front Headlock Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the hip escape from front headlock to recover guard in BJJ. Step-by-step shrimping technique with timing cues, frame mechanics, and guard closure details."
+description: "The Hip Escape from Front Headlock goes across their chest pressure, not straight back. Fight the choking arm, frame with your outside hand, then face them."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the hip escape from front headlock to recover guard in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Hip Escape from Front Headlock Attacker",
-  "description": "Execute the hip escape from front headlock to recover guard in BJJ. Step-by-step shrimping technique with timing cues, frame mechanics, and guard closure details.",
+  "description": "The Hip Escape from Front Headlock goes across their chest pressure, not straight back. Fight the choking arm, frame with your outside hand, then face them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the hip escape from front headlock to recover guard in BJJ
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

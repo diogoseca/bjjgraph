@@ -4,7 +4,7 @@
 
 ---
 title: "Von Flue Choke from Side Control | BJJ Submission | BJJ Graph"
-description: "Master the Von Flue Choke counter in BJJ. Complete safety guide with setup and execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Von Flue Choke from Side Control answers a guillotine that is held too long. Lay your shoulder on the side of the neck and walk your hips to the head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Von Flue Choke counter in BJJ. Complete safety guide wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Von Flue Choke from Side Control",
-  "description": "Master the Von Flue Choke counter in BJJ. Complete safety guide with setup and execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Von Flue Choke from Side Control answers a guillotine that is held too long. Lay your shoulder on the side of the neck and walk your hips to the head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Von Flue Choke counter in BJJ. Complete safety guide wi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Von Flue Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke-from-Side-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Von Flue Choke from Side Control", "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke/from-Side-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Von Flue Choke counter in BJJ. Complete safety guide wi
   "@type": "DefinedTerm",
   "name": "Von Flue Choke from Side Control",
   "description": "The Von Flue Choke is a no-gi counter-submission applied from side control against an opponent clinging to a guillotine grip, driving your shoulder into one carotid artery while their own trapped forearm compresses the other to force the tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -218,7 +218,7 @@ The Von Flue Choke is a devastating counter-submission that punishes opponents w
 
 - **Control the far hip**: Your far arm should reach across their body to control their far hip, either by gripping their belt,...
 
-- **Drive weight through the shoulder**: Begin to gradually transfer your body weight through your shoulder into their neck. The key is to dr...
+- **Drive weight through the shoulder**: Begin to gradually transfer your body weight through your shoulder into their neck. The key is to lo...
 
 - **Walk your hips toward their head**: To increase the pressure and eliminate any escape routes, walk your hips in small steps toward their...
 
@@ -286,7 +286,7 @@ The Von Flue Choke is a devastating counter-submission that punishes opponents w
 
 - Release guillotine grip and transition to standard side control bottom defensive frames, then work hip escapes to recover half guard or full guard
 
-- Turn toward the opponent while pushing their hips away with your legs to re-establish a guard position where the guillotine is viable or can be safely abandoned
+- Release the guillotine, turn toward the opponent and push their hips away with your legs to re-establish a guard position
 
 - Bridge toward the opponent to disrupt their shoulder position, then immediately insert your knee to recover half guard before they can resettle
 
@@ -302,10 +302,10 @@ The Von Flue Choke is a devastating counter-submission that punishes opponents w
 **Von Flue from Half Guard**: When passing half guard against an opponent holding a guillotine, you can apply the Von Flue choke before fully passing to side control. The setup is identical, but you must be careful to prevent them from using their half guard to sweep you as you apply pressure. (When to use: When opponent maintains guillotine grip from bottom half guard during your passing attempt, allowing you to finish the pass with a submission threat)
 
 
-**Standing Von Flue**: If opponent attempts a standing guillotine and you successfully sprawl, you can apply Von Flue pressure from the standing position by driving your shoulder into their neck while they hold the guillotine. This is less common but highly effective in no-gi scrambles. (When to use: Against standing guillotine attempts where opponent refuses to release grip after you've sprawled and established superior position)
+**Standing Von Flue**: If opponent attempts a standing guillotine and you successfully sprawl, you can apply Von Flue pressure by bringing your shoulder slowly to the side of their neck while they hold the guillotine. Keep your weight on your own feet: do not fall onto the neck. This is less common but highly effective in no-gi scrambles. (When to use: Against standing guillotine attempts where opponent refuses to release grip after you've sprawled and established superior position)
 
 
-**Von Flue to Mount Transition**: As you apply the Von Flue choke, if the opponent attempts to bridge or create space, you can swing your leg over into mount while maintaining shoulder pressure. This creates an even more dominant finishing position with the same choke mechanism. (When to use: When opponent creates upward movement or bridging that makes the mount transition available while you're applying the choke from side control)
+**Von Flue to Mount Transition**: As you apply the Von Flue choke, if the opponent attempts to bridge or create space, you can swing your leg over into mount. Take the weight off the neck while you step over, then lower the shoulder slowly again: the choke works the same from there. (When to use: When opponent creates upward movement or bridging that makes the mount transition available while you're applying the choke from side control)
 
 
 

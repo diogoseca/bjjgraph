@@ -1,7 +1,7 @@
 {
   "name": "Americana from Kesa Gatame",
   "summary": "The Americana from Kesa Gatame is a figure-four shoulder lock applied from the scarf hold that exploits the already-trapped near arm, cranking the opponent's bent arm toward the mat to force a tap through external rotation of the glenohumeral joint.",
-  "description": "Master the Americana shoulder lock from Kesa Gatame in BJJ. Complete guide covering figure-four mechanics, finishing details, and defensive strategies.",
+  "description": "Kesa Gatame already traps their near arm, which the Americana uses. Pin the wrist, free your head arm for the figure four and slide the wrist in an arc.",
   "tags": [
     "bjj",
     "submission",
@@ -148,7 +148,7 @@
   ],
   "attacker": {
     "name": "Americana from Kesa Gatame Attacker",
-    "description": "Complete attacking guide for finishing the Americana shoulder lock from Kesa Gatame. Figure-four mechanics, grip transitions, and finishing sequences.",
+    "description": "The Americana from Kesa Gatame changes your grips without giving up chest pressure. Put their wrist on the mat before your arm lets go of their head.",
     "overview": "Executing the Americana from Kesa Gatame requires precise sequencing of grip transitions while maintaining positional pressure. The top player must convert the existing arm trap into a figure-four control without surrendering the chest pressure that prevents escape. Success depends on pinning the opponent's wrist before releasing head control, then efficiently threading the figure-four grip while keeping hips heavy and base stable. The finishing motion is a controlled paint of the opponent's hand toward the mat, using the body's rotational mechanics rather than arm strength to generate the breaking force at the shoulder joint. The critical tactical insight is that the transition from head control to arm control creates a brief vulnerability window—managing this window through chest pressure and speed determines whether the submission succeeds or the opponent escapes.",
     "key_principles": [
       "Pin the wrist to the mat before releasing head control—never sacrifice both control points simultaneously",
@@ -193,7 +193,7 @@
       {
         "step_number": 5,
         "action": "Position Arm at Ninety Degrees",
-        "description": "Adjust the opponent's arm so their elbow is bent at approximately ninety degrees with their forearm perpendicular to the mat. If the arm is too straight, use your chest weight to compress it into the bent position. The elbow must contact the mat firmly to serve as the fulcrum for the rotational finishing force.",
+        "description": "Adjust the opponent's arm so their elbow is bent at approximately ninety degrees with their forearm perpendicular to the mat. If the arm is too straight, bend it by walking the wrist up beside their head; never press on the elbow of a straight arm. The elbow must contact the mat firmly to serve as the fulcrum for the rotational finishing force.",
         "timing": "12-15 seconds"
       },
       {
@@ -211,7 +211,7 @@
       {
         "step_number": 8,
         "action": "Apply Finishing Pressure for Tap",
-        "description": "Continue the paint motion with steady, incremental pressure, driving their forearm toward the mat beside their hip. The shoulder reaches end-range lateral rotation as the forearm approaches horizontal. Maintain the figure-four tension and be prepared to release immediately upon any tap signal. The finish should feel like steady mechanical pressure, not an explosive crank.",
+        "description": "Continue the paint motion with steady, incremental pressure, driving their forearm toward the mat beside their hip. The shoulder reaches end-range lateral rotation as the forearm approaches horizontal. At firm resistance in the shoulder, hold there with the figure-four tight and wait for the tap, ready to release immediately. The finish should feel like steady mechanical pressure, not an explosive crank.",
         "timing": "25-30 seconds (slow and controlled)"
       }
     ],
@@ -237,7 +237,7 @@
       {
         "counter": "Opponent turns into you during the grip transition, attempting to recover guard or reach turtle",
         "effectiveness": "Medium",
-        "your_response": "Use their turning motion against them by transitioning to mount as they rotate toward you, or maintain the wrist control and follow them to re-establish Kesa Gatame from the new angle. Their turn often improves Americana positioning if you maintain the figure-four.",
+        "your_response": "Use their turning motion against them by transitioning to mount as they rotate toward you, or maintain the wrist control and follow them to re-establish Kesa Gatame from the new angle. Their turn often improves Americana positioning if you maintain the figure-four, but do not turn the arm while they turn: their own turn loads the shoulder.",
         "targets_outcome": "Half Guard/Top"
       }
     ],
@@ -270,7 +270,7 @@
       {
         "error": "Applying the finishing pressure explosively rather than with slow progressive force",
         "consequence": "Risk of serious shoulder injury to training partner who cannot tap fast enough, and also reduces your control if the submission fails",
-        "correction": "Apply the paint motion gradually over three to five seconds, pausing at the point of initial shoulder resistance to allow the opponent to recognize the submission and tap safely."
+        "correction": "Apply the paint motion gradually over three to five seconds, stopping at the first resistance in the shoulder: hold there and wait for the tap."
       }
     ],
     "training_progressions": [
@@ -348,7 +348,7 @@
       },
       {
         "question": "In Kesa Gatame they straighten the trapped arm before your figure-four — what do you do?",
-        "answer": "If the opponent straightens their arm before the figure-four is complete, abandon the Americana attempt and transition to an armbar or straight armlock on the extended arm. The extended arm is more vulnerable to armbar attacks than to the Americana. Alternatively, use your chest weight to drive their extended arm back to a bent position by pressing down on their elbow. Never try to force the figure-four onto a fully straightened arm, as this wastes energy and creates space for escapes.",
+        "answer": "If the opponent straightens their arm before the figure-four is complete, abandon the Americana attempt and transition to an armbar or straight armlock on the extended arm. The extended arm is more vulnerable to armbar attacks than to the Americana. Alternatively, bend the arm again by walking the wrist up beside their head. Never press on the elbow of a straight arm: that is an armlock already. Never try to force the figure-four onto a fully straightened arm, as this wastes energy and creates space for escapes.",
         "safety_critical": false,
         "answer_line": "Transition to armbar attack",
         "distractors": {
@@ -378,7 +378,7 @@
       },
       {
         "question": "How do you maintain control if the opponent bridges explosively during the finishing sequence?",
-        "answer": "Keep your base leg posted wide and your hips heavy on the opponent's torso. When they bridge, absorb the movement by driving your weight downward rather than trying to resist laterally. Maintain the figure-four grip throughout the bridge and do not release it. The bridge will exhaust their energy while your grip remains intact. If the bridge creates significant positional disruption, temporarily pause the finish, re-establish heavy chest pressure, and resume the paint motion once they settle back down.",
+        "answer": "Keep your base leg posted wide and your hips heavy on the opponent's torso. When they bridge, absorb the movement by driving your weight downward rather than trying to resist laterally. Keep the figure-four grip still throughout the bridge: do not turn the arm, because the bridge itself loads the shoulder. The bridge will exhaust their energy while your grip remains intact. If the bridge creates significant positional disruption, temporarily pause the finish, re-establish heavy chest pressure, and go on slowly once they have settled back down.",
         "safety_critical": false,
         "answer_line": "Base wide, hips heavy, keep grip",
         "distractors": {
@@ -423,7 +423,7 @@
       },
       {
         "question": "Which signs warn that you're applying the Americana too fast and risking your partner's shoulder?",
-        "answer": "Warning signs include sudden popping or clicking sounds from the shoulder, partner's facial expression showing acute distress before they can articulate a tap, partner's entire body tensing rigidly, or the forearm moving toward the mat faster than the partner can process and respond. Always apply the Americana with slow progressive pressure that gives the opponent time to recognize the submission and tap. Pause briefly when you feel initial resistance at the shoulder's end range—this is the injury threshold where damage occurs if force continues without a tap.",
+        "answer": "Warning signs include sudden popping or clicking sounds from the shoulder, partner's facial expression showing acute distress before they can articulate a tap, partner's entire body tensing rigidly, or the forearm moving toward the mat faster than the partner can process and respond. Always apply the Americana with slow progressive pressure that gives the opponent time to recognize the submission and tap. Stop at the first firm resistance in the shoulder, hold there and wait for the tap—this is the injury threshold where damage occurs if force continues. A pop or a sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Popping sound or rigid tensing",
         "distractors": {
@@ -475,7 +475,7 @@
   },
   "defender": {
     "name": "Americana from Kesa Gatame Defender",
-    "description": "Complete defensive guide for surviving and escaping the Americana from Kesa Gatame. Recognition cues, prevention timing, and escape strategies.",
+    "description": "When someone in Kesa Gatame lets go of your head to thread the figure four, that is your escape window on the Americana. Bridge or free your wrist then.",
     "overview": "Defending the Americana from Kesa Gatame requires recognizing the submission threat before the figure-four grip is secured. The critical defensive window occurs when the attacker transitions from head control to arm control—this momentary release of head pressure creates the best opportunity for escape. The defender must prioritize preventing wrist isolation, maintaining the trapped arm in a bent protective position, and timing explosive escapes to coincide with the attacker's grip transitions rather than fighting against peak pressure. Once the figure-four is fully locked and the paint motion begins, defensive options narrow dramatically, making early recognition and immediate proactive defense essential for survival. Understanding the mechanical progression of the Americana allows the defender to intervene at the optimal point in the sequence rather than reacting to the finished position.",
     "key_principles": [
       "Defend the wrist pin before it is established—once the wrist is controlled, the figure-four becomes significantly harder to prevent",

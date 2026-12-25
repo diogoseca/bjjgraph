@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar from Spider Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the belly down armbar finish from Spider Guard. Step-by-step setup from bicep hooks, grip transitions, rotation technique, and prone finishing details."
+description: "Your feet in Spider Guard already hold their arms apart. For the Belly Down Armbar, keep one sleeve tight, push the other arm off and roll face down."
 ---
 
 
@@ -51,7 +51,7 @@ description: "Learn to execute the belly down armbar finish from Spider Guard. S
     {
       "@type": "HowToStep",
       "name": "Finish with progressive hip extension",
-      "text": "In the belly-down position, extend your hips forward into the mat while lifting the opponent's wrist toward the ceiling with both hands. The fulcrum point is your hip bone pressing against the back of their elbow. Apply this pressure slowly and progressively because the prone position generates tremendous force. Your entire body weight drives the extension, making this finish extremely powerful even against larger opponents.",
+      "text": "In the belly-down position, extend your hips forward into the mat while lifting the opponent's wrist toward the ceiling with both hands. The fulcrum point is your hip bone pressing against the back of their elbow. Apply this pressure slowly and progressively because the prone position generates tremendous force. When the arm is straight (if it already is, do not press at all) or gives no more before that, hold there and wait for the tap: your entire body weight is behind it.",
       "position": 6
     }
   ],
@@ -124,7 +124,7 @@ description: "Learn to execute the belly down armbar finish from Spider Guard. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar from Spider Guard Attacker",
-  "description": "Learn to execute the belly down armbar finish from Spider Guard. Step-by-step setup from bicep hooks, grip transitions, rotation technique, and prone finishing details.",
+  "description": "Your feet in Spider Guard already hold their arms apart. For the Belly Down Armbar, keep one sleeve tight, push the other arm off and roll face down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "Learn to execute the belly down armbar finish from Spider Guard. S
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Belly Down Armbar from Spider Guard",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Spider-Guard"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar-from-Spider-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Belly-Down-Armbar/from-Spider-Guard/Attacker"
     }
   ]
 }
@@ -290,7 +290,7 @@ Executing the belly down armbar finish from Spider Guard requires converting you
 3. **Swing the leg over the opponent's head**: Using your planted foot as a pivot point, swing your attacking-side leg up and over the opponent's head in one fluid motion. The back of your thigh should land across their face and neck area. Keep the target arm pinched tightly against your chest throughout this movement to prevent any slack that would allow arm retraction. (Timing: 1 second)
 4. **Secure the armbar position and clamp the arm**: Once your leg is across the opponent's head, immediately squeeze your knees together to trap the arm between your thighs. The opponent's thumb should point toward the ceiling with their elbow positioned directly above your hip line. Pull the wrist tight to your chest with both hands, eliminating all space between your body and their arm. (Timing: 1-2 seconds)
 5. **Rotate to belly-down position**: Turn your entire body toward the trapped arm by rolling onto your stomach. Maintain constant grip pressure on the wrist throughout the rotation and keep your knees squeezed together so the arm stays locked between your thighs. Your chest should end up facing the mat with the opponent's arm still controlled beneath you. This rotation eliminates the hitchhiker escape completely. (Timing: 1-2 seconds)
-6. **Finish with progressive hip extension**: In the belly-down position, extend your hips forward into the mat while lifting the opponent's wrist toward the ceiling with both hands. The fulcrum point is your hip bone pressing against the back of their elbow. Apply this pressure slowly and progressively because the prone position generates tremendous force. Your entire body weight drives the extension, making this finish extremely powerful even against larger opponents. (Timing: 2-3 seconds, slow and controlled)
+6. **Finish with progressive hip extension**: In the belly-down position, extend your hips forward into the mat while lifting the opponent's wrist toward the ceiling with both hands. The fulcrum point is your hip bone pressing against the back of their elbow. Apply this pressure slowly and progressively because the prone position generates tremendous force. When the arm is straight (if it already is, do not press at all) or gives no more before that, hold there and wait for the tap: your entire body weight is behind it. (Timing: 2-3 seconds, slow and controlled)
 
 
 </section>
@@ -317,7 +317,7 @@ Executing the belly down armbar finish from Spider Guard requires converting you
 - **Stacking defense by driving forward before leg clears over head** (Effectiveness: High) - Your Response: If they stack early, switch to triangle entry by pulling the target arm across and throwing your leg over their neck instead of committing to the armbar rotation → Leads to [[Positions/Closed Guard]]
 - **Arm retraction by bending the elbow and pulling the arm back during the hip angle phase** (Effectiveness: Medium) - Your Response: Maintain maximum sleeve tension and use your foot on their bicep to re-extend the arm, or transition to omoplata if they retract deeply by pivoting your hips further → Leads to [[Positions/Spider Guard]]
 - **Posture recovery by standing tall and creating distance before rotation begins** (Effectiveness: Medium) - Your Response: Follow their upward movement by extending your legs and maintaining bicep pressure, then use the extended position to re-enter the armbar setup or switch to triangle → Leads to [[Positions/Spider Guard]]
-- **Rolling through the belly-down position to relieve pressure and create scramble** (Effectiveness: Low) - Your Response: Keep your knees pinched tight and follow the roll by rotating with the opponent, maintaining the arm trapped position throughout the scramble to reapply the finish → Leads to [[Positions/Spider Guard]]
+- **Rolling through the belly-down position to relieve pressure and create scramble** (Effectiveness: Low) - Your Response: Keep your knees pinched tight and follow the roll by rotating with the opponent, keeping the arm trapped without pressing on it; press again, slowly, only once you both lie still → Leads to [[Positions/Spider Guard]]
 
 
 </section>

@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from 50-50 Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Toe Hold from 50-50 in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "The Toe Hold from 50-50 pins their hips with yours. Lock a figure four, set the foot at a right angle, hold it on your chest and turn it toward their midline."
 ---
 
 
@@ -51,13 +51,13 @@ description: "How to execute Toe Hold from 50-50 in BJJ. Attacking perspective w
     {
       "@type": "HowToStep",
       "name": "Apply Controlled Rotation",
-      "text": "Keeping the foot pinned to your chest, rotate your entire upper body inward (toward your opponent's midline) while maintaining the figure-four grip. The rotation should be smooth and progressive, not sudden. Your outside elbow drives down and inward while your inside arm pulls the heel toward you. The pressure builds gradually on the lateral ankle ligaments and talocrural joint.",
+      "text": "Keeping the foot pinned to your chest, rotate your entire upper body inward (toward your opponent's midline) while maintaining the figure-four grip. The rotation should be smooth and progressive, not sudden. Your outside elbow drives down and inward while your inside arm pulls the heel toward you. The pressure builds gradually on the lateral ankle ligaments and talocrural joint: when the slack is gone, hold there and wait for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Finish with Hip Extension",
-      "text": "If needed to complete the submission, extend your hips slightly while maintaining the rotational pressure and chest-to-foot connection. This hip extension adds final torque to the ankle joint. However, this step should rarely be necessary in training if proper setup and rotation were achieved. Always apply this incrementally and be prepared for immediate tap.",
+      "text": "Only if there is still slack in the ankle, extend your hips slightly while keeping the chest-to-foot connection. This adds torque to the ankle joint, and with proper setup and rotation it is rarely necessary. Stop at the first resistance, hold there and wait for the tap.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "How to execute Toe Hold from 50-50 in BJJ. Attacking perspective w
       "name": "Describe the proper sequence of steps for establishing the toe hold from 50-50 bottom position?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The sequence is: (1) Establish solid 50-50 control with inside leg hooking behind opponent's knee and outside leg controlling their hip. (2) Access the foot by reaching with outside arm to grip the ball of foot and toes. (3) Establish figure-four by bringing inside arm underneath foot to grab your own wrist. (4) Adjust foot angle to perpendicular position relative to their leg. (5) Connect your chest to their foot by pulling foot to chest while driving chest to foot. (6) Apply controlled inward rotation slowly over 3-5 seconds minimum. (7) If necessary, extend hips slightly for final pressure. Each step must be completed before progressing to ensure proper control and safety."
+        "text": "The sequence is: (1) Establish solid 50-50 control with inside leg hooking behind opponent's knee and outside leg controlling their hip. (2) Access the foot by reaching with outside arm to grip the ball of foot and toes. (3) Establish figure-four by bringing inside arm underneath foot to grab your own wrist. (4) Adjust foot angle to perpendicular position relative to their leg. (5) Connect your chest to their foot by pulling foot to chest while driving chest to foot. (6) Apply controlled inward rotation slowly over 3-5 seconds minimum. (7) Only if there is still slack, extend your hips slightly, stop at the first resistance and wait for the tap. Each step must be completed before progressing to ensure proper control and safety."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "How to execute Toe Hold from 50-50 in BJJ. Attacking perspective w
       "name": "Why apply toe hold pressure over 3-5 seconds in training, and what happens if you rush it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Progressive pressure application is critical because ankle ligaments and joint structures can be severely damaged very quickly—often in under one second of maximum pressure. Applying pressure slowly gives your training partner adequate time to recognize the danger, feel the pressure building, and tap safely before any damage occurs. Sudden or spiked application can cause immediate ligament tears (particularly the anterior talofibular and calcaneofibular ligaments), joint capsule rupture, or even joint dislocation before the partner can physically respond with a tap. In training, there is never a need for competition-speed application. The goal is technical mastery and safe repetition, not proving toughness or catching partners off-guard."
+        "text": "Progressive pressure application is critical because ankle ligaments and joint structures can be severely damaged very quickly—often in under one second of maximum pressure. Applying pressure slowly gives your training partner adequate time to recognize the danger, feel the pressure building, and tap safely before any damage occurs. Sudden or spiked application can cause immediate ligament tears (particularly the anterior talofibular and calcaneofibular ligaments), joint capsule rupture, or even joint dislocation before the partner can physically respond with a tap. There is no need for speed, in competition either. The goal is technical mastery and safe repetition, not proving toughness or catching partners off-guard."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "How to execute Toe Hold from 50-50 in BJJ. Attacking perspective w
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from 50-50 Attacker",
-  "description": "How to execute Toe Hold from 50-50 in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "The Toe Hold from 50-50 pins their hips with yours. Lock a figure four, set the foot at a right angle, hold it on your chest and turn it toward their midline.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Toe Hold from 50-50 in BJJ. Attacking perspective w
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from 50-50",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-50-50"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-50-50/Attacker"
     }
   ]
 }
@@ -302,8 +302,8 @@ The toe hold from 50-50 has gained significant prominence in modern no-gi compet
 3. **Establish Figure-Four Configuration**: Bring your inside arm underneath their foot and grab your own wrist or forearm, creating a figure-four grip structure. This configuration locks the foot in place and prevents rotation of their ankle relative to your body. Your outside hand should maintain control of the toes while your inside forearm creates a shelf under the heel and Achilles tendon area. (Timing: 2-3 seconds to secure properly)
 4. **Adjust Foot Angle**: Before applying rotation, ensure the foot is positioned perpendicular to their leg. The toes should point toward the ceiling (if you're on bottom) or toward the mat (if you're on top). This perpendicular alignment is critical for proper joint mechanics and ensures the rotation attacks the lateral ligaments rather than hyperextending the ankle incorrectly. (Timing: 1-2 seconds for angle adjustment)
 5. **Connect Chest to Foot**: Pull the foot toward your chest while simultaneously driving your chest toward the foot, eliminating all space between them. Your sternum should make contact with the top or inside blade of their foot. This connection is essential for controlled application and prevents the foot from slipping out during the finish. Maintain this connection throughout the submission. (Timing: 1-2 seconds)
-6. **Apply Controlled Rotation**: Keeping the foot pinned to your chest, rotate your entire upper body inward (toward your opponent's midline) while maintaining the figure-four grip. The rotation should be smooth and progressive, not sudden. Your outside elbow drives down and inward while your inside arm pulls the heel toward you. The pressure builds gradually on the lateral ankle ligaments and talocrural joint. (Timing: 3-5 seconds minimum for safe application)
-7. **Finish with Hip Extension**: If needed to complete the submission, extend your hips slightly while maintaining the rotational pressure and chest-to-foot connection. This hip extension adds final torque to the ankle joint. However, this step should rarely be necessary in training if proper setup and rotation were achieved. Always apply this incrementally and be prepared for immediate tap. (Timing: 1-2 seconds if necessary)
+6. **Apply Controlled Rotation**: Keeping the foot pinned to your chest, rotate your entire upper body inward (toward your opponent's midline) while maintaining the figure-four grip. The rotation should be smooth and progressive, not sudden. Your outside elbow drives down and inward while your inside arm pulls the heel toward you. The pressure builds gradually on the lateral ankle ligaments and talocrural joint: when the slack is gone, hold there and wait for the tap. (Timing: 3-5 seconds minimum for safe application)
+7. **Finish with Hip Extension**: Only if there is still slack in the ankle, extend your hips slightly while keeping the chest-to-foot connection. This adds torque to the ankle joint, and with proper setup and rotation it is rarely necessary. Stop at the first resistance, hold there and wait for the tap. (Timing: 1-2 seconds, only if needed, then hold)
 
 
 </section>
@@ -327,9 +327,9 @@ The toe hold from 50-50 has gained significant prominence in modern no-gi compet
 
 <p class="section-subtitle">How might your opponent defend against Toe Hold from 50-50?</p>
 
-- **Foot yanking and explosive withdrawal attempt** (Effectiveness: Medium) - Your Response: Anticipate this by establishing the figure-four grip before they recognize the threat. Once figure-four is secured, their pulling actually assists your finish. Maintain chest-to-foot connection and follow their movement rather than resisting it. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
+- **Foot yanking and explosive withdrawal attempt** (Effectiveness: Medium) - Your Response: Anticipate this by establishing the figure-four grip before they recognize the threat. Once the figure-four is secured, their pulling already loads the ankle: hold the foot and add nothing while they pull. Maintain chest-to-foot connection and follow their movement rather than resisting it. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
 - **Rolling or spinning with the pressure to alleviate torque** (Effectiveness: High) - Your Response: This is the most effective defense. Counter by using your leg hooks to control their hip and prevent full rotation. If they begin to succeed, transition to heel hook or switch to attacking the opposite leg rather than fighting against their spin. → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
-- **Attacking your trapped leg with their own toe hold or straight ankle lock** (Effectiveness: Medium) - Your Response: Ensure your 50-50 structure is sound before committing fully to your attack. If they begin their attack first, you may need to abandon your finish and defend, or race to finish first if your control is superior. This is the primary risk in 50-50 exchanges. → Leads to [[game-over]]
+- **Attacking your trapped leg with their own toe hold or straight ankle lock** (Effectiveness: Medium) - Your Response: Ensure your 50-50 structure is sound before committing fully to your attack. If they begin their attack first, let your toe hold go and defend your own foot; never turn faster to win the race. This is the primary risk in 50-50 exchanges. → Leads to [[game-over]]
 - **Crossing their free foot over their trapped knee to block access** (Effectiveness: High) - Your Response: Address this defense early by controlling their free leg with your outside leg. If they establish the cross, use your free hand to strip their foot away or transition to a different attack like outside heel hook from the available leg. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
 - **Hand fighting to prevent figure-four grip establishment** (Effectiveness: Medium) - Your Response: Use your initial outside-arm grip on the toes as a distraction while your inside arm sneaks underneath for the figure-four. If they defend the inside arm, switch to a same-side toe hold configuration or use two-on-one grip control to overpower their hand fighting. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
 
@@ -360,7 +360,7 @@ The toe hold from 50-50 has gained significant prominence in modern no-gi compet
 ### 4. Spiking or jerking the rotation instead of applying progressive pressure
 
 - **Consequence**: CRITICAL INJURY RISK. Sudden application can cause severe ligament tears, joint dislocation, or capsule rupture before partner can tap safely.
-- **Correction**: Apply rotation slowly and progressively over minimum 3-5 seconds. Feel for resistance and stop immediately at any tap signal. In training, never apply maximum pressure.
+- **Correction**: Apply rotation slowly and progressively over minimum 3-5 seconds. Stop at the first resistance and hold there, and let go immediately at any tap signal. Never apply maximum pressure, in competition either.
 
 ### 5. Neglecting hip and leg position maintenance during the finish
 
@@ -400,7 +400,7 @@ Apply slow rotational pressure with cooperative partner who taps at first sign o
 Apply the toe hold against a partner using full defensive technique: hand fighting, foot withdrawal, rotation, and counter-attacks. Work on chaining the toe hold with heel hook threats to create dilemmas. Practice recognizing when the toe hold is available versus when to transition to alternative attacks. Maintain safety-first application speed even under resistance. Include positional sparring rounds starting from 50-50 with toe hold as the primary objective.
 
 **Phase 5: Systematic Integration and Competition Simulation** - Chaining toe hold within complete leg lock system under time pressure
-Full positional sparring from 50-50 with all leg attacks and transitions available. Practice reading opponent reactions to determine whether toe hold, heel hook, kneebar, or positional advancement is the highest-percentage option. Simulate competition scenarios with time limits to develop decision-making under pressure. Maintain strict safety protocols despite increased intensity. Review and refine the complete attack chain.
+Full positional sparring from 50-50 with all leg attacks and transitions available. Practice reading opponent reactions to determine whether toe hold, heel hook, kneebar, or positional advancement is the highest-percentage option. Simulate competition scenarios with time limits to develop decision-making under pressure. Maintain strict safety protocols despite increased intensity. Review and refine the complete attack chain. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

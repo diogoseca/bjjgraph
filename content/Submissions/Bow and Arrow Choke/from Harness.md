@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Harness | BJJ Submission | BJJ Graph"
-description: "Master the Bow and Arrow Choke from Harness position in BJJ. Learn collar grip mechanics, leg hook extension, and finishing details for this high-percentage gi choke."
+description: "From Harness, the Bow and Arrow Choke sends your choking hand deep into the far lapel. Hook their far leg, fall to the choking side and stretch out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke from Harness position in BJJ. Learn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Harness",
-  "description": "Master the Bow and Arrow Choke from Harness position in BJJ. Learn collar grip mechanics, leg hook extension, and finishing details for this high-percentage gi choke.",
+  "description": "From Harness, the Bow and Arrow Choke sends your choking hand deep into the far lapel. Hook their far leg, fall to the choking side and stretch out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Bow and Arrow Choke from Harness position in BJJ. Learn
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Harness", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Harness" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Harness", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Harness" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Bow and Arrow Choke from Harness position in BJJ. Learn
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Harness",
   "description": "The Bow and Arrow Choke from Harness is a gi collar choke from back control where the attacker feeds a deep cross-collar grip, hooks the far leg, and falls to one side to stretch the body and compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -107,7 +107,7 @@ The Bow and Arrow Choke from Harness is one of the highest-percentage gi submiss
 
 What distinguishes the harness entry from other Bow and Arrow setups is the seamless grip transition. The seatbelt configuration provides a stable platform where the attacker can release one hand to secure the collar while the remaining underhook arm maintains positional control. Once the collar grip is established, the free hand hooks under the opponent's far-side knee or pants leg, and the attacker falls to the choking-arm side while extending the opponent's body in opposite directions — the collar pulling toward the head while the leg hook stretches toward the feet. This creates the characteristic bow-and-arrow shape that generates tremendous choking pressure through skeletal leverage rather than muscular effort.
 
-Strategically, this submission capitalizes on common defensive reactions to back control. When opponents prioritize defending the rear naked choke by fighting the choking arm, they often neglect collar defense, creating the opening for the lapel grip. The Bow and Arrow from Harness is particularly effective because the attacker maintains back control throughout the setup, giving them the option to abandon the attempt and return to standard back attacks if the collar grip is defended. Competition data shows this remains one of the most successful submissions at black belt level, with elite competitors having built entire finishing systems around the collar grip from back control.
+Strategically, this submission capitalizes on common defensive reactions to back control. When opponents prioritize defending the rear naked choke by fighting the choking arm, they often neglect collar defense, creating the opening for the lapel grip. The Bow and Arrow from Harness is particularly effective because the attacker maintains back control throughout the setup, giving them the option to abandon the attempt and return to standard back attacks if the collar grip is defended. Elite competitors have built entire finishing systems around the collar grip from back control.
 
 **Starting Position**: [[Positions/Harness]] · **From**: [[Positions/Harness]] (Top)
 
@@ -205,7 +205,7 @@ Strategically, this submission capitalizes on common defensive reactions to back
 
 - **Fall to the choking-arm side and begin body extension**: With collar grip secured and leg hooked, fall to the choking-arm side at approximately a 45-degree a...
 
-- **Complete the extension and apply progressive finishing pressure**: Once on your side, maximize the extension by arching your back slightly and continuing to pull the c...
+- **Complete the extension and apply progressive finishing pressure**: Once on your side, extend slowly by arching your back slightly and continuing to pull the collar tow...
 
 - **Adjust angle if initial pressure is insufficient**: If the opponent is defending by tucking their chin or pulling at the collar grip, make micro-adjustm...
 
@@ -290,7 +290,7 @@ Strategically, this submission capitalizes on common defensive reactions to back
 **Roll-Through Bow and Arrow**: Instead of falling to the side, the attacker rolls over the choking-arm shoulder while maintaining the collar grip and leg hook. This rolling variation generates momentum that helps break through defensive frames and creates the extension angle more dynamically. The roll lands the attacker on their back with the opponent stretched perpendicular across their body. (When to use: When opponent is resisting the standard side-fall by bracing with their arms or when the attacker needs to generate additional breaking pressure against a strong defensive posture.)
 
 
-**Near-Side Lapel Feed**: Rather than reaching directly for the far lapel, the attacker pulls the near-side lapel across the opponent's throat and feeds it to the choking hand. This variation is useful when the far lapel is tucked or difficult to access, and it changes the choking angle to apply pressure more across the front of the throat. (When to use: When the far-side lapel is tightly defended or tucked into the belt, making the standard cross-collar grip inaccessible.)
+**Near-Side Lapel Feed**: Rather than reaching directly for the far lapel, the attacker pulls the near-side lapel across the opponent's throat and feeds it to the choking hand. This variation is useful when the far lapel is tucked or difficult to access, and it changes the choking angle; keep the lapel at the sides of the neck and off the windpipe. (When to use: When the far-side lapel is tightly defended or tucked into the belt, making the standard cross-collar grip inaccessible.)
 
 
 

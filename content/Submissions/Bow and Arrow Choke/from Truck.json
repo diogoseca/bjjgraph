@@ -1,6 +1,6 @@
 {
   "name": "Bow and Arrow Choke from Truck",
-  "description": "Master the Bow and Arrow Choke from Truck. Learn collar grip setup from perpendicular control, leg leverage through entanglement, and finishing details for this gi choke.",
+  "description": "From Truck, the Bow and Arrow Choke starts its collar grip while your boot holds their hip. Then you climb to Back Control and take the far leg to finish.",
   "tags": [
     "bjj",
     "submission",
@@ -151,7 +151,7 @@
   ],
   "attacker": {
     "name": "Bow and Arrow Choke from Truck Attacker",
-    "description": "Attack the Bow and Arrow Choke from Truck. Collar grip setup from perpendicular control, leg leverage through entanglement, and finishing details for this devastating gi choke.",
+    "description": "The Bow and Arrow Choke from Truck cannot be finished in the figure four. Lock the collar grip first, release the legs and climb to a seatbelt with hooks.",
     "overview": "Attacking with the Bow and Arrow Choke from the Truck requires understanding that the truck is the entry, not the finishing position. The perpendicular figure-four traps only one leg in the wrong plane, so you cannot complete the bow from inside it; you must release the figure-four and climb up to genuine back control with a seatbelt and both hooks to reach the angle the choke actually needs. Your primary challenge is establishing the deep collar grip while maintaining control through that conversion. The key insight is that the bow's far-leg anchor comes from a HAND grip on the opponent's far pant leg or hip, taken once you are on the back, not from the truck entanglement. Patient collar establishment combined with a disciplined climb to the back makes this one of the more reliable collar entries from the truck when properly executed.",
     "key_principles": [
       "Maintain boot pressure on the opponent's hip throughout the collar grip setup to preserve rotational control before you convert to back control",
@@ -202,7 +202,7 @@
       {
         "step_number": 6,
         "action": "Apply progressive finishing pressure",
-        "description": "With the bow shape established from back control, progressively tighten the choke by pulling the collar toward your chest while stretching your torso back and arching slightly. The two-directional force, collar toward you and the hand-gripped far leg away, compresses the collar deep into the carotid arteries. Apply pressure over 3-5 seconds, monitoring for tap signals. Squeeze elbows toward ribs and arch the spine to maximize the pull. Release immediately upon any tap indication.",
+        "description": "With the bow shape established from back control, progressively tighten the choke by pulling the collar toward your chest while stretching your torso back and arching slightly. The two-directional force, collar toward you and the hand-gripped far leg away, compresses the collar deep into the carotid arteries. Apply pressure over 3-5 seconds, monitoring for tap signals. Keep your elbows at your ribs. When the collar is closed on both sides, stop stretching and hold. Release at once at the tap, or if they go limp or quiet.",
         "timing": "3-5 seconds progressive application"
       },
       {
@@ -216,13 +216,13 @@
       {
         "counter": "Opponent strips collar grip with both hands before it is fully established",
         "effectiveness": "High",
-        "your_response": "With both hands occupied stripping the collar, the opponent cannot defend the twister or calf slicer. Immediately redirect to the twister by controlling their far arm, or attack the calf slicer by extending the trapped leg while their hands are high.",
+        "your_response": "With both hands occupied stripping the collar, the opponent cannot defend the twister or calf slicer. Immediately redirect to the twister by controlling their far arm, or attack the calf slicer by folding the trapped leg over your shin while their hands are high.",
         "targets_outcome": "Truck/Top"
       },
       {
         "counter": "Opponent initiates granby roll to escape the truck position during collar setup",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll and transition to traditional back control by inserting hooks during their rotation. Maintain the collar grip throughout the roll, as it often becomes a standard bow and arrow from back control once the roll completes.",
+        "your_response": "Follow the roll and transition to traditional back control by inserting hooks during their rotation. Keep the collar grip through the roll without pulling on it, as it often becomes a standard bow and arrow from back control once the roll completes.",
         "targets_outcome": "Truck/Top"
       },
       {
@@ -267,7 +267,7 @@
       {
         "error": "Persisting with a stalled choke rather than transitioning when the finish is not working",
         "consequence": "Burns grip strength and energy while the opponent systematically strips grips and develops their escape, eventually losing the entire truck position",
-        "correction": "If the choke does not produce a tap within 5-7 seconds of full pressure, adjust the collar depth or transition to calf slicer or twister. The truck offers multiple threats; do not get fixated on one."
+        "correction": "If no tap comes within a few seconds once both sides of the neck are closed, let go and check that they respond, then adjust the collar depth or transition to calf slicer or twister. The truck offers multiple threats; do not get fixated on one."
       }
     ],
     "training_progressions": [
@@ -325,7 +325,7 @@
       },
       {
         "question": "In the Truck, they strip your collar grip with both hands — what does that open up?",
-        "answer": "When the opponent commits both hands to stripping the collar, they cannot simultaneously defend the twister or calf slicer. Immediately redirect to the twister by controlling their now-undefended far arm and initiating spinal rotation, or attack the calf slicer by extending the trapped leg while their hands are occupied high on the collar. This is the core dilemma principle of the truck position.",
+        "answer": "When the opponent commits both hands to stripping the collar, they cannot simultaneously defend the twister or calf slicer. Immediately redirect to the twister by controlling their now-undefended far arm and initiating spinal rotation, or attack the calf slicer by folding the trapped leg over your shin while their hands are occupied high on the collar. This is the core dilemma principle of the truck position.",
         "safety_critical": false,
         "answer_line": "Attack twister or calf slicer",
         "distractors": {
@@ -360,7 +360,7 @@
         "answer_line": "Release now, check consciousness",
         "distractors": {
           "plausible": [
-            "Let go and stand up",
+            "Stop pulling, but keep the collar",
             "Ease grip, hold the position"
           ],
           "trap": [
@@ -400,7 +400,7 @@
       },
       {
         "question": "What is the correct application speed for the Bow and Arrow Choke from Truck in training?",
-        "answer": "The choke must be applied slowly and progressively, taking a minimum of 3-5 seconds from initial pressure to full compression. This allows the training partner adequate time to recognize the choke is locked and deliver a tap signal before unconsciousness occurs. Never spike or jerk the choke in training. Competition-speed application is reserved for competition only. Smooth, progressive tightening protects your training partners.",
+        "answer": "The choke must be applied slowly and progressively, taking a minimum of 3-5 seconds from initial pressure to full compression. This allows the training partner adequate time to recognize the choke is locked and deliver a tap signal before unconsciousness occurs. Never spike or jerk the choke. In competition it closes no faster. Smooth, progressive tightening protects your training partners.",
         "safety_critical": true,
         "answer_line": "Slow, progressive over 3-5 sec",
         "distractors": {
@@ -427,7 +427,7 @@
   },
   "defender": {
     "name": "Bow and Arrow Choke from Truck Defender",
-    "description": "Defend the Bow and Arrow Choke from Truck. Recognition cues, collar grip prevention, escape sequences, and survival tactics against this perpendicular gi choke attack.",
+    "description": "Defending the Bow and Arrow Choke from Truck is a double task. Fight the hand that feeds the collar, tuck your chin and push the boot off your hip.",
     "overview": "Defending the Bow and Arrow Choke from the Truck position requires addressing two simultaneous problems: the collar grip threatening your neck and the leg entanglement pinning your lower body. The truck's perpendicular angle gives the attacker unusually direct collar access, meaning traditional back defense hand fighting may be insufficient. Your defensive priority hierarchy is: first protect the neck by preventing deep collar access, then address boot pressure and leg entanglement to escape the truck entirely. Recognizing the attack early is critical because once the collar grip is locked past the chin and the extension begins, defensive options narrow dramatically. The best defense is preventing the grip from being established rather than trying to escape a fully locked choke.",
     "key_principles": [
       "Protect the collar first: keep your near hand fighting the opponent's collar-feeding hand to prevent deep grip establishment past the chin",
@@ -535,7 +535,7 @@
         "distractors": {
           "plausible": [
             "Only a hand tap is valid",
-            "Tap once the collar bites deep"
+            "Wait until your vision narrows"
           ],
           "trap": [
             "Ride it out to build defense"

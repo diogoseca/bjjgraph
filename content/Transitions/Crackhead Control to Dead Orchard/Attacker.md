@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control to Dead Orchard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "From Crackhead Control, the bottom player uses the double-bagger sequence to bring both opposing arms inside a high leg triangle and establish Dead Orchard."
+description: "In Crackhead Control to Dead Orchard, keep your first high leg connected and collect both arms before you close. The triangle goes around the shoulder line."
 ---
 
 
@@ -124,7 +124,7 @@ description: "From Crackhead Control, the bottom player uses the double-bagger s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control to Dead Orchard Attacker",
-  "description": "From Crackhead Control, the bottom player uses the double-bagger sequence to bring both opposing arms inside a high leg triangle and establish Dead Orchard.",
+  "description": "In Crackhead Control to Dead Orchard, keep your first high leg connected and collect both arms before you close. The triangle goes around the shoulder line.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "From Crackhead Control, the bottom player uses the double-bagger s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

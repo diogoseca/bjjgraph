@@ -4,7 +4,7 @@
 
 ---
 title: "Back Control to Seat Belt Control Back Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master establishing the seat belt grip from back control in BJJ. Step-by-step guide to threading the over-under harness configuration for systematic back attacks."
+description: "With Back Control to Seat Belt Control Back, keep your chest glued on and your hooks working. Thread over the shoulder first, then under the far armpit."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master establishing the seat belt grip from back control in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Control to Seat Belt Control Back Attacker",
-  "description": "Master establishing the seat belt grip from back control in BJJ. Step-by-step guide to threading the over-under harness configuration for systematic back attacks.",
+  "description": "With Back Control to Seat Belt Control Back, keep your chest glued on and your hooks working. Thread over the shoulder first, then under the far armpit.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master establishing the seat belt grip from back control in BJJ. S
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

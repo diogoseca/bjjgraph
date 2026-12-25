@@ -1,6 +1,6 @@
 {
   "name": "Reversal from Leg Knot",
-  "description": "Master the Reversal from Leg Knot in BJJ. Learn this systematic sweep from bottom leg entanglement to mount with detailed execution and defense strategies.",
+  "description": "The Reversal from Leg Knot sweeps into Mount without pulling your leg out first. Guard your heel, plant your free foot on their hip and turn your hips hard.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Reversal from Leg Knot Attacker",
-    "description": "Execute the Reversal from Leg Knot as the bottom player. Systematic sweep technique using leg entanglement dynamics to achieve mount from a compromised bottom position.",
+    "description": "Your caught leg is the pivot in the Reversal from Leg Knot. Hide your heel and strip their grip first, plant your free foot, then turn and drive into Mount.",
     "overview": "Executing the Reversal from Leg Knot requires precise timing, mechanical understanding of entanglement dynamics, and full commitment to the sweep once initiated. The attacker must identify the optimal moment when the top player's base is compromised during submission transitions, then apply coordinated hip rotation and free leg driving force through the entangled legs to sweep the opponent. The technique demands that practitioners balance defensive heel protection with offensive sweeping mechanics throughout the reversal sequence, as abandoning joint safety during the transition creates vulnerability to last-second submissions. Success hinges on reading the opponent's weight distribution and grip commitment rather than relying on explosive strength alone.",
     "key_principles": [
       "Time the reversal during opponent's submission transitions when their posting ability is most compromised by grip commitment",
@@ -176,7 +176,7 @@
       {
         "counter": "Opponent posts free hand on mat to resist rotational sweep force",
         "effectiveness": "High",
-        "your_response": "Redirect sweeping direction toward the posting arm side to load their arm with your body weight, or switch to secondary sweep angle that bypasses the post entirely.",
+        "your_response": "Do not load that arm with your body weight: a straight arm can break. Switch to a sweep angle toward the side without a hand, or take the wrist off the mat first.",
         "targets_outcome": "Leg Knot/Bottom"
       },
       {
@@ -302,11 +302,11 @@
       },
       {
         "question": "Your opponent posts their hand to prevent the sweep mid-attempt - how do you adjust?",
-        "answer": "Redirect your sweeping direction toward the posting arm side to load their arm with your body weight, or immediately switch to a secondary sweep angle that bypasses the post. Alternatively, use the momentum of your hip rotation to transition to guard recovery or counter-entanglement rather than fighting a stalled sweep that wastes energy and timing.",
-        "answer_line": "Redirect load into the posting arm",
+        "answer": "Do not roll on over the hand: a straight arm that takes your weight and theirs can break. Switch to a sweep angle toward the side without a hand, or take the wrist off the mat first. Alternatively, use the momentum of your hip rotation to transition to guard recovery or counter-entanglement rather than fighting a stalled sweep that wastes energy and timing.",
+        "answer_line": "Sweep to the side without a hand",
         "distractors": {
           "plausible": [
-            "Stop and reset the entanglement",
+            "Lean your weight onto that arm",
             "Power through the same direction"
           ],
           "trap": [
@@ -377,7 +377,7 @@
   },
   "defender": {
     "name": "Reversal from Leg Knot Defender",
-    "description": "Defend the Reversal from Leg Knot as the top player. Maintain base during leg lock attacks, recognize reversal indicators, and counter-advance to Saddle position.",
+    "description": "Watch their free leg, as it warns you of the Reversal from Leg Knot. Stay low and centered, keep one hand free to post and squeeze your knees when they turn.",
     "overview": "Defending the Reversal from Leg Knot requires the top player to maintain base awareness throughout their offensive sequences while recognizing the early indicators of a sweep attempt from the bottom player. The defender must balance commitment to leg lock setups with the need to preserve posting ability, adjusting weight distribution and hand positioning to prevent the bottom player from generating the hip rotation and leverage necessary for the reversal. Effective defense transitions between passive resistance through base maintenance and active counter-advancement, using the bottom player's reversal movement to progress to more dominant positions like the Saddle. The key insight is that over-committing to submissions creates the base vulnerability the reversal exploits.",
     "key_principles": [
       "Maintain at least one free hand available for posting throughout all submission attempts from Leg Knot",

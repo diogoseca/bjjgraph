@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Armbar from Gift Wrap Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the Gift Wrap Armbar in BJJ. Recognition cues, escape timing, arm recovery techniques, and survival strategies against this dominant submission."
+description: "Defending the Gift Wrap Armbar means keeping your free arm tight, elbow on ribs. Clasp your hands or grip your lapel, turn into them or bridge and hip away."
 ---
 
 
@@ -39,7 +39,7 @@ description: "Learn to defend the Gift Wrap Armbar in BJJ. Recognition cues, esc
     {
       "@type": "HowToStep",
       "name": "Stack forward by driving weight onto the attacker once the leg is over your head",
-      "text": "After the attacker has swung the leg over but before they have elevated hips for the finish If successful: Compresses the attacker's hips and prevents the bridge needed for the finishing extension, potentially allowing you to work free",
+      "text": "After the attacker has swung the leg over but before they have elevated hips for the finish, and while your arm is still bent If successful: Compresses the attacker's hips and prevents the bridge needed for the finishing extension, potentially allowing you to work free",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Learn to defend the Gift Wrap Armbar in BJJ. Recognition cues, esc
       "name": "At what point should you tap to the Gift Wrap Armbar rather than continuing to resist?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the arm reaching full extension with the attacker's hips elevated beneath your elbow and your wrist secured at their chest. At this point, the mechanical advantage makes escape nearly impossible and continued resistance risks ligament damage. Also tap if you feel any sharp pain, popping, or instability in the elbow joint regardless of the submission stage. The gift wrap makes recovery after a failed armbar defense extremely difficult since you return to an already-compromised position with a potentially injured arm."
+        "text": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. Do not wait until the attacker's hips rise beneath your elbow: from there, the mechanical advantage makes escape nearly impossible and continued resistance risks ligament damage. Also tap if you feel any sharp pain, popping, or instability in the elbow joint regardless of the submission stage. The gift wrap makes recovery after a failed armbar defense extremely difficult since you return to an already-compromised position with a potentially injured arm."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "Learn to defend the Gift Wrap Armbar in BJJ. Recognition cues, esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Armbar from Gift Wrap Defender",
-  "description": "Learn to defend the Gift Wrap Armbar in BJJ. Recognition cues, escape timing, arm recovery techniques, and survival strategies against this dominant submission.",
+  "description": "Defending the Gift Wrap Armbar means keeping your free arm tight, elbow on ribs. Clasp your hands or grip your lapel, turn into them or bridge and hip away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "Learn to defend the Gift Wrap Armbar in BJJ. Recognition cues, esc
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Gift Wrap Armbar from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar-from-Gift-Wrap/Defender"
+      "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar/from-Gift-Wrap/Defender"
     }
   ]
 }
@@ -237,7 +237,7 @@ Defending the Gift Wrap Armbar requires recognizing the attack early and address
 
 ### 4. Stack forward by driving weight onto the attacker once the leg is over your head
 
-- **When to use**: After the attacker has swung the leg over but before they have elevated hips for the finish
+- **When to use**: After the attacker has swung the leg over but before they have elevated hips for the finish, and while your arm is still bent
 - **Targets**: [[Positions/Gift Wrap]]
 - **If successful**: Compresses the attacker's hips and prevents the bridge needed for the finishing extension, potentially allowing you to work free
 - **Risk**: If the attacker angles away from the stack, your forward weight commitment can actually extend your arm further
@@ -254,7 +254,7 @@ Defending the Gift Wrap Armbar requires recognizing the attack early and address
 
 - Turn toward the attacker before the leg crosses your face, collapsing the armbar angle and recovering to a scramble or guard position
 - Stack forward and drive your weight onto the attacker to prevent hip elevation, then work to extract the arm while maintaining forward pressure
-- Hitchhiker escape by rotating toward the trapped arm and spinning your elbow out of the hyperextension plane, though this is harder with the gift wrap limiting support from the trapped arm
+- While your arm is still bent: hitchhiker escape by rotating toward the trapped arm and spinning your elbow out of the hyperextension plane, though this is harder with the gift wrap limiting support from the trapped arm
 
 
 </section>
@@ -301,7 +301,7 @@ Prevent the armbar from being established by immediately clasping hands or retra
 ### 4. Panicking and making explosive random movements once the leg crosses over the head
 
 - **Consequence**: Uncontrolled movement in a locked armbar position risks self-inflicted elbow injury and wastes energy without addressing the submission mechanics
-- **Correction**: If the armbar position is locked, focus on controlled stacking or hitchhiker rotation rather than explosive jerking. If the position is fully locked with hips elevated, tap early to prevent injury.
+- **Correction**: As long as the arm is bent, use controlled stacking or hitchhiker rotation rather than explosive jerking. Once the arm is straight and you cannot bend it again at once, tap.
 
 
 
@@ -320,10 +320,10 @@ Partner alternates between threatening chokes and initiating the armbar setup fr
 Partner initiates the armbar sequence at 30% speed. Defender practices clasping hands, retracting the free arm, and turning hips toward the attacker during the setup window. Focus on the mechanics of each defensive response without live pressure.
 
 **Phase 3: Escape Drilling** - Complete escape sequences under moderate pressure
-Partner establishes the armbar position at 50% resistance. Defender practices stacking, hitchhiker rotation, and hip escape sequences to recover guard. Partner allows escape completion with enough resistance to require proper technique.
+Partner establishes the armbar position at 50% resistance. Defender practices stacking, hitchhiker rotation, and hip escape sequences to recover guard. Partner allows escape completion with enough resistance to require proper technique. Partner stops the moment the arm is straight; then tap.
 
 **Phase 4: Live Defense** - Survival and escape under full resistance
-Start from established gift wrap with partner attacking at full intensity. Defender's goal is to prevent submission and recover guard or better position within 60 seconds. Develops composure, timing, and defensive decision-making under realistic pressure.
+Start from established gift wrap with partner attacking at full intensity. Defender's goal is to prevent submission and recover guard or better position within 60 seconds. Tap as soon as the arm is straight. Develops composure, timing, and defensive decision-making under realistic pressure.
 
 
 

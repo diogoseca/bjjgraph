@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
-import { journey } from "../dsl"
+import { handSettled, handTakes, journey } from "../dsl"
 import { bootVideoCards, CARD } from "../fixtures/video-cards"
 
 /** HIDDEN MOVES (v1.255.0, owner U115 b + U116, 10 Nov 2026).
@@ -136,6 +136,7 @@ const face = (page: Page, sel: string) => page.evaluate((sel) => {
 
 /** A point on the card's title row that a real pointer reaches: the card owns it (§6.1). */
 async function pointOn(page: Page, sel: string) {
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   const at = await page.evaluate((sel) => {
     const c = document.querySelector(sel) as HTMLElement
     ;(window as W).__neural._handTouched = true
@@ -170,7 +171,7 @@ const mapNames = async (page: Page) => {
 }
 
 test("off by default: the row is dealt as before, and the setting turns it face down in place", async ({ page }) => {
-  await seatMount(page, false)
+  await seatMount(page, false); await handSettled(page); await tag(page)   // the names are kept in order below
   expect(await page.locator("[data-hide], .ng-choice-back, [data-choice-grade]").count(), "no hidden-moves DOM on the cards while off").toBe(0)
   expect(await switchWord(page), "...and the word by Your moves reads Shown, named for the state (v1.258.0)").toEqual({ word: "Shown", name: "Moves shown" })
   const open = await face(page, hm(0))
@@ -336,6 +337,7 @@ test("@curated Yes files the move as mastered: gold in every row, kept across a 
 
 test("keys play blind, and the stand-in shows the move it played", async ({ page }) => {
   await seatMount(page)
+  await handTakes(page)   // not in the half second after the sort (press-after-sort.spec.ts)
   await page.keyboard.press("3")
   const s = await appState(page)
   expect(s.executing, "3 plays the third card without looking").toBe(true)
@@ -394,7 +396,7 @@ test("reduced motion: a hovered card is lit but does not grow", async ({ page })
 })
 
 test("the word by Your moves switches hidden moves from the row, in place, and is not a peek (v1.258.0; U121's eye before it)", async ({ page }) => {
-  const j = await seatMount(page, false)
+  const j = await seatMount(page, false); await handSettled(page); await tag(page)   // the names are kept in order below
   const hand = () => page.evaluate(() => (window as W).__neural._optionCards.map((c: W) => c.opt.node.t).join("|"))
   const before = await hand()
   // its own pointerdown stop: the press never reaches the map's input (attachInput closes a studying deck on every press it sees)
@@ -457,6 +459,7 @@ test("the escape tray is face down too, and an escape files by its own name", as
   await j.boot("/Submissions/Triangle-Choke/from-Triangle-Control/Defender", { initialState: seed })
   await j.advance(4000)
   await expect.poll(() => page.evaluate(() => ((window as W).__neural._optionCards || []).filter((c: W) => c.opt.action === "escape").length)).toBeGreaterThan(1)
+  await j.readerLayoutSettled()   // the board of a page's own opening is in reach once it is whole (v1.422.0)
   const esc = await page.evaluate(() => {
     const a = (window as W).__neural, cards = a._optionCards.filter((c: W) => c.opt.action === "escape")
     cards.forEach((c: W, i: number) => c.card.setAttribute("data-hm-esc", String(i)))

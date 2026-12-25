@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Modified Mount | BJJ Technique | BJJ Graph"
-description: "Master the bridge escape from Modified Mount in BJJ. Learn to exploit asymmetric weight distribution for half guard recovery and systematic escape chains."
+description: "The Bridge Escape from Modified Mount bridges toward their posted leg. As you shrimp out from under them, catch that leg between yours for Half Guard."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the bridge escape from Modified Mount in BJJ. Learn to expl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Modified Mount",
-  "description": "Master the bridge escape from Modified Mount in BJJ. Learn to exploit asymmetric weight distribution for half guard recovery and systematic escape chains.",
+  "description": "The Bridge Escape from Modified Mount bridges toward their posted leg. As you shrimp out from under them, catch that leg between yours for Half Guard.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the bridge escape from Modified Mount in BJJ. Learn to expl
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Bridge Escape from Modified Mount", "item": "https://bjjgraph.org/Transitions/Bridge-Escape-from-Modified-Mount" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the bridge escape from Modified Mount in BJJ. Learn to expl
   "@type": "DefinedTerm",
   "name": "Bridge Escape from Modified Mount",
   "description": "The Bridge Escape from Modified Mount is a directional bottom escape that drives an explosive bridge toward the opponent's posted leg, exploiting the asymmetric base to capture that leg and recover half guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

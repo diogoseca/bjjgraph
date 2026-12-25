@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Triangle Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the arm attack while addressing the retained triangle entanglement."
+description: "In the Kimura from Triangle Control, your neck and arm are both at risk. Join your hands to save the arm first, then recover posture out of the triangle."
 ---
 
 
@@ -82,7 +82,7 @@ description: "Defend the arm attack while addressing the retained triangle entan
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Triangle Control Defender",
-  "description": "Defend the arm attack while addressing the retained triangle entanglement.",
+  "description": "In the Kimura from Triangle Control, your neck and arm are both at risk. Join your hands to save the arm first, then recover posture out of the triangle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -107,19 +107,19 @@ description: "Defend the arm attack while addressing the retained triangle entan
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Triangle Control",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Triangle-Control"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Triangle-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Triangle-Control/Defender"
     }
   ]
 }

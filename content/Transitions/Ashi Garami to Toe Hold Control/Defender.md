@@ -4,7 +4,7 @@
 
 ---
 title: "Ashi Garami to Toe Hold Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the toe hold entry from Ashi Garami in BJJ. Recognize the grip switch, fight the foot grip, and clear the knee line before the figure-four locks."
+description: "Defending the Ashi Garami to Toe Hold Control, act as the grip switches. Strip the reaching hand, straighten the leg to clear the knee, or roll toward that leg."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend the toe hold entry from Ashi Garami in BJJ. Recogniz
       "name": "When should you stop trying to escape and tap instead?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately once the figure-four is locked, your foot is isolated, and rotational pressure is being applied with no escape available. Toe holds attack the ankle ligaments through rotation and damage them within fractions of a second with almost no warning. Distinguishing a still-escapable position from an already-locked finish - and tapping early on the latter - is what protects your ankle from a serious, slow-healing injury."
+        "text": "Tap immediately once the figure-four is locked on your isolated foot and you cannot free it at once; do not wait for the rotation. Toe holds attack the ankle ligaments through rotation and damage them within fractions of a second with almost no warning. Distinguishing a still-escapable position from an already-locked finish - and tapping early on the latter - is what protects your ankle from a serious, slow-healing injury."
       }
     }
   ]
@@ -88,7 +88,7 @@ description: "How to defend the toe hold entry from Ashi Garami in BJJ. Recogniz
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ashi Garami to Toe Hold Control Defender",
-  "description": "How to defend the toe hold entry from Ashi Garami in BJJ. Recognize the grip switch, fight the foot grip, and clear the knee line before the figure-four locks.",
+  "description": "Defending the Ashi Garami to Toe Hold Control, act as the grip switches. Strip the reaching hand, straighten the leg to clear the knee, or roll toward that leg.",
   "alternateName": ["Toe Hold Entry from Ashi Garami", "Ashi Garami Toe Hold Switch"],
   "isPartOf": {
     "@type": "WebSite",
@@ -114,7 +114,7 @@ description: "How to defend the toe hold entry from Ashi Garami in BJJ. Recogniz
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -168,7 +168,7 @@ description: "How to defend the toe hold entry from Ashi Garami in BJJ. Recogniz
 
 As the defender you are the player whose leg is trapped in ashi garami, and your priority is to prevent the attacker from converting their ankle-lock control into a toe hold by isolating your foot. The decisive moment is the grip switch itself: when the attacker releases their straight-ankle-lock blade grip to reach over the top of your foot, you have a brief window where their upper-body control is incomplete. Recognizing that release and reacting before the figure-four clasps is the difference between escaping cleanly and being locked into toe hold control.
 
-Your defense works on two fronts at once. First, deny the foot - keep your foot moving, jam your toes down, and grip-fight the hand that tries to thread over your instep so the attacker can never cup your toes. Second, attack the entanglement - because the attacker must keep their legs pinning your knee line throughout the switch, anything you do to free your knee or clear the entanglement strips the platform out from under the attack entirely. The most reliable escapes free the knee line rather than just fighting the hands.
+Your defense works on two fronts at once. First, deny the foot - keep your foot moving, pull your toes up toward your shin, and grip-fight the hand that tries to thread over your instep so the attacker can never cup your toes. Second, attack the entanglement - because the attacker must keep their legs pinning your knee line throughout the switch, anything you do to free your knee or clear the entanglement strips the platform out from under the attack entirely. The most reliable escapes free the knee line rather than just fighting the hands.
 
 Above all, manage risk. The toe hold injures fast, so you must distinguish between a position you can still escape and a finish that is already locked and rotating. If the figure-four is set and the rotation is on with no escape available, tap immediately - ankle ligaments do not give meaningful warning, and no training round or match is worth a long-term injury.
 
@@ -219,7 +219,7 @@ Above all, manage risk. The toe hold injures fast, so you must distinguish betwe
 <p class="section-subtitle">What are the key principles for defending Ashi Garami to Toe Hold Control?</p>
 
 - Recognize the grip switch - the attacker releasing the ankle-lock blade grip to reach over your foot is the moment to react
-- Deny the foot by jamming your toes down and keeping the foot moving so the attacker cannot cup your toes and instep
+- Deny the foot by pulling your toes up toward your shin and keeping the foot moving so the attacker cannot cup your toes and instep
 - Grip-fight the hand threading over your instep before it can clasp into a figure-four
 - Attack the entanglement, not just the hands - freeing your knee line removes the platform the toe hold needs
 - Keep your knee pointed toward the attacker to limit the rotational leverage available to them
@@ -239,7 +239,7 @@ Above all, manage risk. The toe hold injures fast, so you must distinguish betwe
 - **When to use**: The instant you feel the attacker release the ankle-lock grip and reach over the top of your foot, before the second hand clasps the wrist
 - **Targets**: [[Positions/Ashi Garami]]
 - **If successful**: The attacker fails to isolate your foot and is forced back to the ashi entanglement to re-attack, with no toe hold control established
-- **Risk**: Reaching to grip-fight can momentarily expose your heel if you rotate the foot the wrong way, so keep your toes jammed down while you strip
+- **Risk**: Reaching to grip-fight can momentarily expose your heel if you rotate the foot the wrong way, so keep your toes pulled up toward your shin while you strip
 
 ### 2. Clear the knee line by straightening your leg and driving your knee away from the entanglement
 
@@ -274,7 +274,7 @@ Above all, manage risk. The toe hold injures fast, so you must distinguish betwe
 
 ### → [[Positions/Ashi Garami]]
 
-Deny the foot grip by jamming your toes down and grip-fighting the threading hand the instant the attacker releases their ankle-lock grip. If you prevent the figure-four from clasping, the attacker is forced back to the entanglement to re-attack, leaving you defending a recognizable position rather than a locked toe hold.
+Deny the foot grip by pulling your toes up toward your shin and grip-fighting the threading hand the instant the attacker releases their ankle-lock grip. If you prevent the figure-four from clasping, the attacker is forced back to the entanglement to re-attack, leaving you defending a recognizable position rather than a locked toe hold.
 
 ### → [[Positions/Open Guard]]
 
@@ -316,7 +316,7 @@ Use the moment of the grip switch, when the attacker's upper-body control is inc
 <p class="section-subtitle">How do you train defense against Ashi Garami to Toe Hold Control?</p>
 
 **Week 1-2: Recognizing the Grip Switch** - Identifying the release of the ankle-lock grip and the hand threading over the foot
-Partner slowly switches from a straight ankle lock grip to a toe hold figure-four while you practice recognizing the cues: the blade grip releasing, the hand reaching over your instep, the rotating pressure replacing the extension. React by jamming your toes down and grip-fighting the threading hand. 20-30 repetitions per session at low intensity.
+Partner slowly switches from a straight ankle lock grip to a toe hold figure-four while you practice recognizing the cues: the blade grip releasing, the hand reaching over your instep, the rotating pressure replacing the extension. React by pulling your toes up toward your shin and grip-fighting the threading hand. 20-30 repetitions per session at low intensity.
 
 **Week 3-4: Knee-Line Escapes** - Freeing the knee line to dismantle the entanglement during the switch
 Partner attempts the grip switch at light resistance while you practice straightening your leg and driving your knee out of the entanglement, or rolling out of the ashi before the figure-four sets. Focus on timing the escape to the moment the attacker's upper-body control is incomplete. 15-20 repetitions per session, both sides.

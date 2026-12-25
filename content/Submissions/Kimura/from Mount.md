@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Mount | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Mount in BJJ. Complete guide with safety protocols, setup requirements, and execution steps for this high-percentage shoulder lock."
+description: "The Kimura from Mount isolates a bent arm with a figure four. Lean to that side, lift the elbow off the mat and walk their hand in an arc toward the hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Mount in BJJ. Complete guide with safety pr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Mount",
-  "description": "Master the Kimura from Mount in BJJ. Complete guide with safety protocols, setup requirements, and execution steps for this high-percentage shoulder lock.",
+  "description": "The Kimura from Mount isolates a bent arm with a figure four. Lean to that side, lift the elbow off the mat and walk their hand in an arc toward the hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Mount in BJJ. Complete guide with safety pr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Mount", "item": "https://bjjgraph.org/Submissions/Kimura-from-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Mount", "item": "https://bjjgraph.org/Submissions/Kimura/from-Mount" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Kimura from Mount in BJJ. Complete guide with safety pr
   "@type": "DefinedTerm",
   "name": "Kimura from Mount",
   "description": "The Kimura from Mount is a high-percentage shoulder lock applied from the mount that uses a figure-four double-wrist grip to isolate the opponent's bent arm and internally rotate it behind their back until the shoulder joint forces a tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -201,7 +201,7 @@ The Kimura from Mount represents one of the highest-percentage shoulder lock att
 
 - **Walk Hands Toward Hip**: While maintaining elbow height and grip integrity, begin moving their hand in a circular arc down to...
 
-- **Finish or Transition**: Continue the circular rotation until opponent taps. If they resist strongly or begin to roll, be pre...
+- **Finish or Transition**: Continue the circular rotation slowly until you feel firm resistance in the joint, then hold there a...
 
 
 ### Common Mistakes
@@ -243,7 +243,7 @@ The Kimura from Mount represents one of the highest-percentage shoulder lock att
 
 - Integrate Kimura defense with mount escape mechanics to address both threats simultaneously
 
-- Recognize the point of no return - if the arm is fully rotated with proper angle, tap immediately to prevent injury
+- Recognize the point of no return - once you cannot stop the rotation, tap immediately to prevent injury
 
 
 ### Recognition Cues
@@ -289,7 +289,7 @@ The Kimura from Mount represents one of the highest-percentage shoulder lock att
 **Technical Mount Kimura**: From technical mount (one arm trapped under opponent's head), feed your hand under their near arm and establish figure-four grip. Use the head control to prevent rolling escapes while applying standard Kimura mechanics. This variation combines head and arm control for maximum submission security. (When to use: When opponent is defending on their side and you have established technical mount position)
 
 
-**Kimura to Back Take Transition**: When opponent defends the Kimura by rolling toward the trapped arm, maintain your figure-four grip and follow the roll. As they complete the roll to their stomach, release the bottom leg and take the back with seat belt control, keeping the Kimura grip active. This creates immediate submission opportunities from back control. (When to use: When opponent commits to rolling defense - use their momentum for positional advancement)
+**Kimura to Back Take Transition**: When opponent defends the Kimura by rolling toward the trapped arm, keep your figure-four grip closed without turning the arm and follow the roll. As they complete the roll to their stomach, release the bottom leg and take the back with seat belt control, keeping the Kimura grip active. This creates immediate submission opportunities from back control. (When to use: When opponent commits to rolling defense - use their momentum for positional advancement)
 
 
 

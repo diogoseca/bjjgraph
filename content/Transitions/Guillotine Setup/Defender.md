@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Guillotine Setup in BJJ. Recognition cues, defensive options, and escape strategies from front headlock guillotine attempts."
+description: "The Guillotine Setup can be stopped before the grip locks. Tuck your chin, strip the choking wrist, and drive into their hips or circle away."
 ---
 
 
@@ -75,7 +75,7 @@ description: "How to defend against Guillotine Setup in BJJ. Recognition cues, d
       "name": "Guillotine, gable grip and angle, no pull yet: how do you defend?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At this stage, your best option is two-on-one grip fighting on the choking arm combined with aggressive circling away from the choking side. Use both hands to control the attacker's choking wrist and peel it away from your throat while simultaneously circling your body away from their angle. Your chin must remain tucked throughout. If you cannot break the grip, your secondary option is to posture up explosively while hand fighting, using the moment before they pull guard as your last opportunity to create enough space to extract your head."
+        "text": "At this stage, your best option is two-on-one grip fighting on the choking arm combined with aggressive circling away from the choking side. Use both hands to control the attacker's choking wrist and peel it away from your throat while simultaneously circling your body away from their angle. Your chin must remain tucked throughout. If you cannot break the grip, do not pull your head up against it. Use the moment before they pull guard for one more try with both hands; once the choke closes on both sides of your neck, tap."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "How to defend against Guillotine Setup in BJJ. Recognition cues, d
       "name": "Guillotine defense: standing finish versus guard pull, what differs?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Against a standing finish, the attacker relies on dropping their weight and arching backward for choking pressure, so your defense involves driving forward to prevent them from creating downward leverage while hand fighting the grip. Staying connected hip-to-hip neutralizes the standing finish. Against a guard pull, the attacker will use their legs to control your posture and create a second compression point. Your defense shifts to preventing the guard closure—sprawl your hips back and keep your posture tall to deny them the leg control that makes the bottom guillotine dangerous. The key distinction is forward pressure for standing and postural extension for guard pull."
+        "text": "Against a standing finish, the attacker brings the hips in and stands tall for choking pressure, so your defense involves driving forward so that they cannot straighten up, while hand fighting the grip. Staying connected hip-to-hip neutralizes the standing finish. Against a guard pull, the attacker will use their legs to control your posture and create a second compression point. Your defense shifts to preventing the guard closure—sprawl your hips back and keep your posture tall to deny them the leg control that makes the bottom guillotine dangerous. The key distinction is forward pressure for standing and postural extension for guard pull."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "How to defend against Guillotine Setup in BJJ. Recognition cues, d
       "name": "Arm-in Guillotine: how do you adjust to defend it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The arm-in guillotine traps your near arm inside the choking loop along with your neck, which changes the choking mechanics and makes certain standard defenses less effective. Your key adjustment is to pull your trapped arm out before the grip consolidates—swim your elbow down and back to extract it from the loop. If extraction fails, turn your body toward the trapped arm side (the opposite direction from standard guillotine defense) because the arm-in variation finishes best when you are squared up or turned away. Additionally, the trapped arm actually provides a small buffer against the choke, so you have slightly more time to work your defense compared to a standard guillotine."
+        "text": "The arm-in guillotine traps your near arm inside the choking loop along with your neck, which changes the choking mechanics and makes certain standard defenses less effective. Your key adjustment is to pull your trapped arm out before the grip consolidates—swim your elbow down and back to extract it from the loop. If extraction fails, turn your body toward the trapped arm side (the opposite direction from standard guillotine defense) because the arm-in variation finishes best when you are squared up or turned away. Do not count on the trapped arm to protect you: once the choke closes, tap."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "How to defend against Guillotine Setup in BJJ. Recognition cues, d
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Setup Defender",
-  "description": "How to defend against Guillotine Setup in BJJ. Recognition cues, defensive options, and escape strategies from front headlock guillotine attempts.",
+  "description": "The Guillotine Setup can be stopped before the grip locks. Tuck your chin, strip the choking wrist, and drive into their hips or circle away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Guillotine Setup in BJJ. Recognition cues, d
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

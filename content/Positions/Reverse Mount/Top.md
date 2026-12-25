@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Mount Top | BJJ Position Guide | BJJ Graph"
-description: "Master Reverse Mount position in BJJ. Learn transitional control mechanics, conversions to mount and back control with strategic positioning."
+description: "Reverse Mount Top asks you to balance through your core while facing away from their head. Sit your weight on the chest to stop the bridge, then move on."
 ---
 
 
@@ -97,7 +97,7 @@ description: "Master Reverse Mount position in BJJ. Learn transitional control m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Mount Top",
-  "description": "Master Reverse Mount position in BJJ. Learn transitional control mechanics, conversions to mount and back control with strategic positioning.",
+  "description": "Reverse Mount Top asks you to balance through your core while facing away from their head. Sit your weight on the chest to stop the bridge, then move on.",
   "disambiguatingDescription": "Often confused with Mount \u2014 Mount faces toward your opponent, not away.",
   "isPartOf": {
     "@type": "WebSite",
@@ -123,13 +123,13 @@ description: "Master Reverse Mount position in BJJ. Learn transitional control m
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Reverse Mount Top",
-      "item": "https://bjjgraph.org/Positions/Reverse-Mount-Top"
+      "item": "https://bjjgraph.org/Positions/Reverse-Mount/Top"
     }
   ]
 }
@@ -169,11 +169,11 @@ description: "Master Reverse Mount position in BJJ. Learn transitional control m
 </aside>
 <section id="overview" class="content-section">
 
-Reverse Mount Top is a transitional dominant position where the practitioner sits on the opponent's chest or abdomen while facing away from their head, essentially mounted in the opposite direction from standard mount. This position scores 4 points (same as standard mount in IBJJF) but is inherently less stable and more difficult to maintain long-term. It typically occurs during scrambles, failed back take attempts, or when opponents turn away during standard mount control.
+Reverse Mount Top is a transitional dominant position where the practitioner sits on the opponent's chest or abdomen while facing away from their head, essentially mounted in the opposite direction from standard mount. This position scores no points under IBJJF rules, where a mount must face the opponent's head, and it is inherently less stable and more difficult to maintain long-term. It typically occurs during scrambles, failed back take attempts, or when opponents turn away during standard mount control.
 
-The defining characteristic of reverse mount is the backward orientation: the top practitioner's back faces the opponent's head while sitting on their torso. This creates unique challenges - no head control, inability to see opponent's face for reaction cues, and different weight distribution requirements. However, it also creates opportunities for specific submissions (armbar, twister, collar chokes) and serves as an excellent transitional platform to standard mount or back control.
+The defining characteristic of reverse mount is the backward orientation: the top practitioner's back faces the opponent's head while sitting on their torso. This creates unique challenges - no head control, inability to see opponent's face for reaction cues, and different weight distribution requirements. However, it also creates opportunities for specific submissions (above all the armbar) and serves as an excellent transitional platform to standard mount or back control.
 
-The position's main strategic value is as a stepping stone rather than a destination. Experienced practitioners recognize reverse mount immediately and flow smoothly to standard mount (simply turning to face forward) or back control (inserting hooks from the reverse position). Attempting to hold reverse mount for extended periods typically results in increased escape success for the opponent. The position's moderate risk level reflects its transitional nature - dominant enough to score points and create submissions, but vulnerable enough to require quick decision-making about which superior position to convert to.
+The position's main strategic value is as a stepping stone rather than a destination. Experienced practitioners recognize reverse mount immediately and flow smoothly to standard mount (simply turning to face forward) or back control (inserting hooks from the reverse position). Attempting to hold reverse mount for extended periods typically results in increased escape success for the opponent. The position's moderate risk level reflects its transitional nature - dominant enough to pin and to create submissions, but vulnerable enough to require quick decision-making about which superior position to convert to.
 
 **Other side**: [[Positions/Reverse Mount/Bottom|Reverse Mount from the bottom]] · **Both sides**: [[Positions/Reverse Mount|Reverse Mount]]
 

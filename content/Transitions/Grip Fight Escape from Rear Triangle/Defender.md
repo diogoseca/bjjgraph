@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Fight Escape from Rear Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the grip fight escape from your rear triangle top position. Learn to recognize the escape attempt, protect the ankle-knee connection, and maintain or transition your dominant control."
+description: "The Grip Fight Escape from Rear Triangle goes for your ankle. Squeeze your knees when you feel the hand, strip it off, and go to hooks if the lock opens."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the grip fight escape from your rear triangle top p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Fight Escape from Rear Triangle Defender",
-  "description": "Defend against the grip fight escape from your rear triangle top position. Learn to recognize the escape attempt, protect the ankle-knee connection, and maintain or transition your dominant control.",
+  "description": "The Grip Fight Escape from Rear Triangle goes for your ankle. Squeeze your knees when you feel the hand, strip it off, and go to hooks if the lock opens.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against the grip fight escape from your rear triangle top p
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

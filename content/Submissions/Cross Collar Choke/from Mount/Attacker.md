@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to finish the Cross Collar Choke from Mount with proper grip depth, weight distribution, and elbow mechanics for bilateral carotid compression."
+description: "With the Cross Collar Choke from Mount, gravity helps you. Your hips stay heavy against bridges as you take both grips, then your chest drops forward."
 ---
 
 
@@ -51,13 +51,13 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
     {
       "@type": "HowToStep",
       "name": "Execute the choke finish",
-      "text": "Pull both elbows down and apart toward the mat while simultaneously driving your chest weight forward, creating a scissoring compression action that closes both carotid arteries. The forearm bones act as the compression surface against the arteries.",
+      "text": "Pull both elbows down and apart toward the mat while simultaneously driving your chest weight forward, creating a scissoring compression action that closes both carotid arteries. The forearm bones act as the compression surface against the arteries. Once both sides of the neck are closed, hold and add nothing.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Maintain position and release on tap",
-      "text": "Maintain mount stability throughout the finish to prevent escape. Release both collar grips immediately upon receiving any tap signal and disengage the controlling position to allow your partner space to recover circulation and breathing.",
+      "text": "Maintain mount stability throughout the finish to prevent escape. Release both collar grips at once at any tap signal, or if they go limp or quiet, and disengage the controlling position to allow your partner space to recover circulation and breathing.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
       "name": "Cross Collar Choke: what makes it a blood choke, not a throat crush?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Carotid compression targets the sides of the neck where the arteries are superficial, producing a sensation of pressure and lightheadedness without pain or difficulty breathing. Trachea crushing targets the front of the throat, causing coughing, gagging, and sharp pain. The wrist blade should be positioned laterally at mid-neck height. If your partner reports throat pain or coughing, your hand position is too centered and needs to shift to the side of the neck."
+        "text": "Carotid compression targets the sides of the neck where the arteries are superficial, producing a sensation of pressure without pain or difficulty breathing. Trachea crushing targets the front of the throat, causing coughing, gagging, and sharp pain. The wrist blade should be positioned laterally at mid-neck height. If your partner reports throat pain or coughing, your hand position is too centered and needs to shift to the side of the neck."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
       "name": "Cross Collar Choke, both grips set in an X: how do you finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pull both elbows down toward the mat and apart from each other while simultaneously driving your chest weight forward over the opponent's face. This creates a scissoring action where each forearm compresses one carotid artery. The force comes from body weight driving through the forearms, not from arm squeezing strength. Your forehead should drop toward the mat beside their head to maximize the weight transfer into the choke."
+        "text": "Pull both elbows down toward the mat and apart from each other while simultaneously bringing your chest slowly forward beside the opponent's head. This creates a scissoring action where each forearm compresses one carotid artery. The force comes from body weight driving through the forearms, not from arm squeezing strength. Your forehead should drop toward the mat beside their head to take out the last slack."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Mount Attacker",
-  "description": "Learn to finish the Cross Collar Choke from Mount with proper grip depth, weight distribution, and elbow mechanics for bilateral carotid compression.",
+  "description": "With the Cross Collar Choke from Mount, gravity helps you. Your hips stay heavy against bridges as you take both grips, then your chest drops forward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to finish the Cross Collar Choke from Mount with proper grip
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Mount",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Mount/Attacker"
     }
   ]
 }
@@ -315,8 +315,8 @@ The Cross Collar Choke from Mount leverages the dominant top position to establi
 3. **Drop weight and apply cross-face pressure**: Lower your chest toward the opponent while maintaining the first grip, using the forearm pressure from your gripping arm across their jaw line to limit their defensive head movement and restrict their framing ability. (Timing: Immediate after first grip — maintain 3-5 seconds)
 4. **Create opening for second grip**: Use cross-face pressure from your first-grip forearm to force a defensive reaction that opens access to the opposite collar. The opponent turning their head or reaching to strip the first grip creates the window for the second hand. (Timing: 1-3 seconds — capitalize on opponent's reaction immediately)
 5. **Thread second collar grip**: Thread your second hand under the first arm and grip the opposite collar with four fingers inside and palm facing down, forming an X-shape with your forearms positioned across both sides of the opponent's neck. (Timing: 1-2 seconds — rapid insertion once the opening appears)
-6. **Execute the choke finish**: Pull both elbows down and apart toward the mat while simultaneously driving your chest weight forward, creating a scissoring compression action that closes both carotid arteries. The forearm bones act as the compression surface against the arteries. (Timing: 3-5 seconds gradual pressure increase in training)
-7. **Maintain position and release on tap**: Maintain mount stability throughout the finish to prevent escape. Release both collar grips immediately upon receiving any tap signal and disengage the controlling position to allow your partner space to recover circulation and breathing. (Timing: Immediate release — zero delay after tap)
+6. **Execute the choke finish**: Pull both elbows down and apart toward the mat while simultaneously driving your chest weight forward, creating a scissoring compression action that closes both carotid arteries. The forearm bones act as the compression surface against the arteries. Once both sides of the neck are closed, hold and add nothing. (Timing: 3-5 seconds gradual pressure increase)
+7. **Maintain position and release on tap**: Maintain mount stability throughout the finish to prevent escape. Release both collar grips at once at any tap signal, or if they go limp or quiet, and disengage the controlling position to allow your partner space to recover circulation and breathing. (Timing: Immediate release — zero delay after tap)
 
 
 </section>

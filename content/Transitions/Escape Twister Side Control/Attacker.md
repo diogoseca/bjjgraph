@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Twister Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the escape from twister side control with systematic frame creation, leg extraction, and positional recovery techniques for bottom position practitioners."
+description: "Escape Twister Side Control works in layers. Once the twist stops, your near forearm frames the shoulder, your far arm the hip. Free the leg and go to turtle."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the escape from twister side control with systematic frame
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Twister Side Control Attacker",
-  "description": "Execute the escape from twister side control with systematic frame creation, leg extraction, and positional recovery techniques for bottom position practitioners.",
+  "description": "Escape Twister Side Control works in layers. Once the twist stops, your near forearm frames the shoulder, your far arm the hip. Free the leg and go to turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the escape from twister side control with systematic frame
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

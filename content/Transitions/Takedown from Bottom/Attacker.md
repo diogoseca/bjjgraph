@@ -4,7 +4,7 @@
 
 ---
 title: "Takedown from Bottom Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute takedowns from a disadvantaged standing position. Step-by-step guide covering level changes, penetration steps, finishing mechanics, and chain wrestling responses."
+description: "Takedown from Bottom starts with a grip and a feint. Drop your hips, shoot your lead knee in deep and keep your head tight to their hip as you drive."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute takedowns from a disadvantaged standing position. Step-by-
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Takedown from Bottom Attacker",
-  "description": "Execute takedowns from a disadvantaged standing position. Step-by-step guide covering level changes, penetration steps, finishing mechanics, and chain wrestling responses.",
+  "description": "Takedown from Bottom starts with a grip and a feint. Drop your hips, shoot your lead knee in deep and keep your head tight to their hip as you drive.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute takedowns from a disadvantaged standing position. Step-by-
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

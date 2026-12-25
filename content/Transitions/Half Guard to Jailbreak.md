@@ -4,7 +4,7 @@
 
 ---
 title: "Half Guard to Jailbreak | BJJ Technique | BJJ Graph"
-description: "Enter the 10th Planet Jailbreak from bottom half guard. Secure the underhook, turn into the inversion, and convert crushing top pressure into an explosive escape junction."
+description: "Half Guard to Jailbreak suits a flattened bottom player. Instead of a knee shield, they keep an underhook, round their shoulders and load an inversion."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Enter the 10th Planet Jailbreak from bottom half guard. Secure the
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Guard to Jailbreak",
-  "description": "Enter the 10th Planet Jailbreak from bottom half guard. Secure the underhook, turn into the inversion, and convert crushing top pressure into an explosive escape junction.",
+  "description": "Half Guard to Jailbreak suits a flattened bottom player. Instead of a knee shield, they keep an underhook, round their shoulders and load an inversion.",
   "alternateName": ["Half Guard Jailbreak Entry", "Underhook to Jailbreak"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Enter the 10th Planet Jailbreak from bottom half guard. Secure the
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Half Guard to Jailbreak", "item": "https://bjjgraph.org/Transitions/Half-Guard-to-Jailbreak" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Enter the 10th Planet Jailbreak from bottom half guard. Secure the
   "@type": "DefinedTerm",
   "name": "Half Guard to Jailbreak",
   "description": "Half Guard to Jailbreak is a 10th Planet entry in which the bottom half guard player secures a same-side underhook and turns into an inverted setup, converting the top player's forward crossface pressure into the Jailbreak escape junction.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

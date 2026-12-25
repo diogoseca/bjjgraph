@@ -1,6 +1,6 @@
 {
   "name": "Inside Heel Hook from Ushiro Ashi-Garami",
-  "description": "Master the inside heel hook from ushiro ashi-garami with detailed finishing mechanics, grip adjustments, and safety protocols for this advanced leg lock.",
+  "description": "The Inside Heel Hook from Ushiro Ashi-Garami catches someone spinning out of a leg entanglement. Follow them, pinch above the knee and cup the turned heel.",
   "summary": "The inside heel hook from ushiro ashi-garami is a rotational knee submission that attacks the medial ligaments by cupping and turning an inverted opponent's heel after they spin away to escape a standard ashi-garami entanglement.",
   "tags": [
     "bjj",
@@ -21,7 +21,7 @@
     "gi": 52,
     "nogi": 52
   },
-  "overview": "The inside heel hook from ushiro ashi-garami exploits the reversed leg entanglement created when an opponent inverts to escape standard ashi-garami positions. This variant requires specific grip adjustments and finishing mechanics that differ substantially from standard inside heel hook applications due to the opponent's inverted hip orientation and the altered geometry of the entanglement. The reversed figure-four configuration changes optimal hand placement on the heel, the direction of rotational force, and the hip positioning needed to generate breaking pressure on the medial knee ligaments.\n\nThe ushiro configuration provides a unique attacking angle where the opponent's heel becomes accessible from a different direction than standard entanglements. The attacker must cup the heel from the reversed angle, reposition their hips to generate proper rotational force toward the opponent's buttock line, and account for the opponent's ability to continue rotating as a defensive measure. Timing is critical because the opponent's inversion often creates a brief window of heel exposure during their transition, and missing this window allows the escape to complete.\n\nStrategically, this submission serves as a high-percentage finishing option that punishes incomplete escape attempts from leg entanglements. Practitioners who develop proficiency with this technique transform defensive inversions from safe escape routes into submission threats, creating a powerful deterrent that fundamentally changes how opponents approach ashi-garami escape sequences at all competition levels. The ability to finish from ushiro closes a critical gap in leg lock systems where opponents could previously invert with relative safety.",
+  "overview": "The inside heel hook from ushiro ashi-garami exploits the reversed leg entanglement created when an opponent inverts to escape standard ashi-garami positions. This variant requires specific grip adjustments and finishing mechanics that differ substantially from standard inside heel hook applications due to the opponent's inverted hip orientation and the altered geometry of the entanglement. The reversed figure-four configuration changes optimal hand placement on the heel, the direction of rotational force, and the hip positioning needed to take up the slack slowly.\n\nThe ushiro configuration provides a unique attacking angle where the opponent's heel becomes accessible from a different direction than standard entanglements. The attacker must cup the heel from the reversed angle, reposition their hips to generate proper rotational force toward the opponent's buttock line, and account for the opponent's ability to continue rotating as a defensive measure. Timing is critical because the opponent's inversion often creates a brief window of heel exposure during their transition, and missing this window allows the escape to complete.\n\nStrategically, this submission serves as a high-percentage finishing option that punishes incomplete escape attempts from leg entanglements. Practitioners who develop proficiency with this technique transform defensive inversions from safe escape routes into submission threats, creating a powerful deterrent that fundamentally changes how opponents approach ashi-garami escape sequences at all competition levels. The ability to finish from ushiro closes a critical gap in leg lock systems where opponents could previously invert with relative safety.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -45,7 +45,7 @@
         "recovery_time": "Medical emergency requiring immediate surgical intervention"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds in training, stop at first sign of resistance",
+    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds, stop at first sign of resistance",
     "tap_signals": [
       "Verbal tap (\"TAP\" or any vocalization)",
       "Physical hand tap on partner or mat",
@@ -151,7 +151,7 @@
   ],
   "attacker": {
     "name": "Inside Heel Hook from Ushiro Ashi-Garami Attacker",
-    "description": "Learn to attack with the inside heel hook from ushiro ashi-garami. Step-by-step guide covering grip mechanics, finishing details, and counter responses.",
+    "description": "When they spin out of Ashi Garami, follow into the Inside Heel Hook from Ushiro Ashi-Garami. Cup the heel from the new side and drive it toward their buttock.",
     "overview": "Attacking with the inside heel hook from ushiro ashi-garami requires adapting standard heel hook mechanics to the reversed orientation created by the opponent's inversion escape. The attacker has followed the opponent's rotation and maintained leg entanglement, creating a finishing opportunity from an angle that many defenders do not adequately prepare for. Success depends on quickly establishing proper heel grip placement, positioning hips to generate rotational force along the correct vector, and maintaining entanglement integrity while the opponent attempts to complete their escape. The reversed geometry demands that the attacker adjust their entire finishing sequence rather than applying standard inside heel hook mechanics from an unusual angle.",
     "key_principles": [
       "Adjust heel grip placement to account for the reversed hip orientation, cupping the heel from the opposite side compared to standard ashi-garami",
@@ -190,7 +190,7 @@
       {
         "step_number": 4,
         "action": "Position hips for optimal leverage",
-        "description": "Angle your hips toward the opponent's trapped leg so that your hip extension drives rotational force through the heel. Your chest should face their shin rather than their torso. This hip positioning creates the mechanical advantage needed to generate breaking pressure on the medial knee ligaments without relying on arm strength alone.",
+        "description": "Angle your hips toward the opponent's trapped leg so that your hip extension drives rotational force through the heel. Your chest should face their shin rather than their torso. This hip positioning creates the mechanical advantage needed to take up the slack slowly without relying on arm strength alone.",
         "timing": "1-2 seconds—subtle adjustment made while maintaining grip"
       },
       {
@@ -202,8 +202,8 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
-        "description": "Extend your hips slowly while maintaining the heel grip, rotating the heel toward the opponent's buttock line. The force comes from hip extension and back arching, not from twisting with the arms. Apply pressure gradually over 5-7 seconds in training, allowing the opponent time to recognize the danger and tap before ligament damage occurs.",
-        "timing": "5-7 seconds in training—NEVER explosive application"
+        "description": "Extend your hips slowly while maintaining the heel grip, rotating the heel toward the opponent's buttock line. The force comes from hip extension and back arching, not from twisting with the arms. Apply pressure gradually over 5-7 seconds, in competition too, and only until the slack is gone: then hold there and wait for the tap, because the knee gives hardly any warning.",
+        "timing": "At least 5-7 seconds, never explosively, until the slack is gone"
       },
       {
         "step_number": 7,
@@ -222,7 +222,7 @@
       {
         "counter": "Continued rotation toward turtle to complete escape",
         "effectiveness": "Medium",
-        "your_response": "Follow the rotation and transition to back control if their legs clear, or accelerate the heel hook attempt during the rotation when their defensive attention is split between escape and submission defense.",
+        "your_response": "Follow the rotation and transition to back control if their legs clear, or hold the heel without turning it until their rotation has come to rest, and finish slowly from there.",
         "targets_outcome": "Ushiro Ashi-Garami/Top"
       },
       {
@@ -234,7 +234,7 @@
       {
         "counter": "Counter leg entanglement on attacker's exposed legs",
         "effectiveness": "Low",
-        "your_response": "Maintain offensive priority by keeping your hips heavy and legs tight. Their counter-entanglement attempt from the defensive position is lower percentage. If they commit to counter-attack, their escape defense weakens and creates a finishing window for your heel hook.",
+        "your_response": "Maintain offensive priority by keeping your hips heavy and legs tight. Their counter-entanglement attempt from the defensive position is lower percentage. If they commit to counter-attack, take the heel then, but turn it as slowly as always; if they reach your heel, free your own leg first.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -252,7 +252,7 @@
       {
         "error": "Applying explosive rotational force rather than slow controlled pressure",
         "consequence": "Causes serious knee ligament injury before the opponent can tap, potentially ending their training career and creating legal liability",
-        "correction": "Always apply rotational pressure over 5-7 seconds minimum in training. Use hip extension rather than arm torque to generate force gradually"
+        "correction": "Always apply rotational pressure over 5-7 seconds minimum, in competition too, and stop when the slack is gone. Use hip extension rather than arm torque to generate force gradually"
       },
       {
         "error": "Neglecting inside leg control while focusing exclusively on heel grip",
@@ -284,12 +284,12 @@
       {
         "phase": "Phase 3: Controlled finishing under resistance",
         "focus": "Applying submission against progressive defensive resistance",
-        "description": "Partner defends with boot defense, grip strips, and continued rotation at increasing intensity (30%, 50%, 70%). Practice adapting finishing mechanics to each defense, transitioning between heel hook, toe hold, and positional advancement. Always apply pressure slowly."
+        "description": "Partner defends with boot defense, grip strips, and continued rotation at increasing intensity (30%, 50%, 70%). Practice adapting finishing mechanics to each defense, transitioning between heel hook, toe hold, and positional advancement. Always apply pressure slowly. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       },
       {
         "phase": "Phase 4: Live positional sparring from ushiro",
         "focus": "Full-speed decision making and chain attacks",
-        "description": "Begin rounds in established ushiro ashi-garami with both practitioners working at full intensity. Practice selecting between immediate heel hook attempt, positional advancement to saddle, or following to back control based on the opponent's defensive reactions. Develop timing and sensitivity for the optimal attack window."
+        "description": "Begin rounds in established ushiro ashi-garami with both practitioners working at full intensity. Practice selecting between immediate heel hook attempt, positional advancement to saddle, or following to back control based on the opponent's defensive reactions. Develop timing and sensitivity for the optimal attack window. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -325,7 +325,7 @@
       },
       {
         "question": "What are the breaking point indicators that signal the submission is about to succeed?",
-        "answer": "Key indicators include: the opponent's knee begins to rotate medially despite their resistance, their boot defense collapses and the heel becomes fully exposed, they stop attempting positional escape and focus entirely on grip defense (indicating they recognize the danger), and you feel the ligament tension increase through the heel grip as your hip extension creates progressively more rotational force. Any verbal distress or frantic tapping requires immediate release.",
+        "answer": "Key indicators include: the opponent's knee begins to rotate medially despite their resistance, their boot defense collapses and the heel becomes fully exposed, they stop attempting positional escape and focus entirely on grip defense (indicating they recognize the danger), and you feel the ligament tension increase through the heel grip. Do not go looking for these signs: stop when the slack is gone, hold and wait for the tap. Any verbal distress or frantic tapping requires immediate release.",
         "safety_critical": true,
         "answer_line": "Knee rotates, boot defense fails",
         "distractors": {
@@ -400,9 +400,9 @@
       },
       {
         "question": "How does finishing from Ushiro Ashi-Garami change your competition strategy?",
-        "answer": "In competition, the ushiro heel hook often catches opponents during their escape attempt when their defensive attention is split between completing the inversion and protecting the heel. The finishing window is shorter because the opponent is actively moving. Commit to the finish quickly once grip is established, or immediately transition to saddle for a more controlled finishing platform. Do not hold ushiro for extended periods in competition—either attack decisively or advance position.",
+        "answer": "In competition, the ushiro heel hook often catches opponents during their escape attempt when their defensive attention is split between completing the inversion and protecting the heel. The finishing window is shorter because the opponent is actively moving. Take the grip early and finish as slowly as anywhere else, or transition to saddle for a more controlled finishing platform. Do not hold ushiro for extended periods in competition—either attack decisively or advance position.",
         "safety_critical": false,
-        "answer_line": "Finish fast or advance to saddle",
+        "answer_line": "Grip early or advance to saddle",
         "distractors": {
           "plausible": [
             "Score first, attack later",
@@ -484,7 +484,7 @@
       },
       {
         "action": "Continue rotation to turtle while protecting heel throughout the turning movement",
-        "when_to_use": "When entanglement is not too deep and you can generate rotational momentum to complete the escape",
+        "when_to_use": "When entanglement is not too deep and your heel is still hidden; once the heel is held, do not roll on",
         "targets_outcome": "Ushiro Ashi-Garami/Top",
         "if_successful": "Clears the leg entanglement entirely and reaches turtle, a significantly safer defensive position",
         "risk": "Rotating while the heel is exposed can accelerate the submission if the attacker has partial grip"
@@ -528,7 +528,7 @@
       {
         "error": "Stopping the inversion halfway instead of committing to completing the rotation",
         "consequence": "Creates the worst-case scenario of being inverted while fully entangled, maximizing the attacker's leverage and minimizing your defensive options",
-        "correction": "Once inversion begins, commit to completing the rotation to turtle. Stopping in ushiro ashi-garami bottom is far more dangerous than any risk of continued rotation"
+        "correction": "Once inversion begins, commit to completing the rotation to turtle, as long as nobody holds your heel. Once a closed grip turns the heel, stop and tap: turning on injures the knee"
       },
       {
         "error": "Attempting to stand immediately without first clearing the leg entanglement",
@@ -542,8 +542,8 @@
       },
       {
         "error": "Refusing to tap when rotational pressure is felt on the knee joint",
-        "consequence": "Heel hook damage occurs extremely fast once ligaments reach their limit and there is no gradual pain warning like with arm locks—by the time you feel significant pain, structural damage has already occurred",
-        "correction": "Tap immediately when you feel any rotational pressure on the knee that you cannot stop through defensive technique. There is no ego worth a torn ACL and 12 months of rehabilitation"
+        "consequence": "Heel hook damage occurs extremely fast once ligaments reach their limit and there is no pain warning—by the time you feel significant pain, structural damage has already occurred",
+        "correction": "Tap immediately when you feel any rotational pressure on the knee. There is no ego worth a torn ACL and 12 months of rehabilitation"
       }
     ],
     "flashcards": [
@@ -564,13 +564,13 @@
       },
       {
         "question": "When should you tap to the inside heel hook from ushiro ashi-garami?",
-        "answer": "Tap immediately when you feel rotational pressure on your knee that your defensive techniques cannot stop. Unlike arm locks where there is a gradual pain curve, heel hooks damage knee ligaments rapidly once the breaking threshold is reached. Tap before feeling significant pain—if you wait for pain, structural damage has likely already begun. Use verbal tap, hand tap, or foot tap. Any delay in tapping can result in 6-12 months of rehabilitation from ACL surgery.",
+        "answer": "Tap immediately when you feel any rotational pressure on your knee. Heel hooks damage knee ligaments rapidly once the breaking threshold is reached. Tap before feeling significant pain—if you wait for pain, structural damage has likely already begun. Use verbal tap, hand tap, or foot tap. Any delay in tapping can result in 6-12 months of rehabilitation from ACL surgery.",
         "safety_critical": true,
         "answer_line": "Tap at pressure, before pain",
         "distractors": {
           "plausible": [
-            "Tap once you lose your grips",
-            "Tap when the heel is exposed"
+            "Tap after one more escape attempt",
+            "Tap when you hear a pop"
           ],
           "trap": [
             "Wait for sharp pain, then tap"
@@ -594,7 +594,7 @@
       },
       {
         "question": "What defensive options are available against the inside heel hook from ushiro?",
-        "answer": "Primary options include: (1) boot defense with dorsiflexion to deny heel access while working escape, (2) continued rotation to turtle to complete the escape while protecting the heel throughout, (3) grip stripping and leg extraction by controlling attacker's wrists and pulling the trapped leg free, and (4) counter-entanglement by entering your own ashi-garami on the attacker's exposed legs during their grip adjustment phase. Select based on entanglement depth and attacker's control level.",
+        "answer": "Primary options include: (1) boot defense with dorsiflexion to deny heel access while working escape, (2) continued rotation to turtle to complete the escape while protecting the heel throughout, (3) grip stripping and leg extraction by controlling attacker's wrists and pulling the trapped leg free, and (4) counter-entanglement by entering your own ashi-garami on the attacker's exposed legs during their grip adjustment phase. Select based on entanglement depth and attacker's control level. All of them belong before the heel turns; once it turns, tap.",
         "safety_critical": false,
         "answer_line": "Boot defense, rotate, strip grips",
         "distractors": {
@@ -609,7 +609,7 @@
       },
       {
         "question": "Why is stopping your inversion halfway more dangerous than committing to complete rotation?",
-        "answer": "Stopping halfway creates the worst defensive scenario: you are inverted (reducing your leverage and balance), fully entangled (the attacker's figure-four is intact), and stationary (giving the attacker time to establish optimal finishing grips). Completing the rotation to turtle either clears the entanglement or transitions to a position where the attacker must abandon the heel hook. The brief risk of heel exposure during continued rotation is far less than the sustained risk of remaining in deep ushiro bottom.",
+        "answer": "Stopping halfway creates the worst defensive scenario: you are inverted (reducing your leverage and balance), fully entangled (the attacker's figure-four is intact), and stationary (giving the attacker time to establish optimal finishing grips). Completing the rotation to turtle either clears the entanglement or transitions to a position where the attacker must abandon the heel hook. This holds only while your heel is hidden: once they hold the heel and it begins to turn, do not finish the rotation, tap.",
         "safety_critical": false,
         "answer_line": "Inverted, entangled, and still",
         "distractors": {

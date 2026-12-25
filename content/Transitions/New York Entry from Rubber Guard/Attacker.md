@@ -4,7 +4,7 @@
 
 ---
 title: "New York Entry from Rubber Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the New York entry from Rubber Guard with precise overhook threading and shin control. Master timing, grip sequences, and systematic 10th Planet progression."
+description: "With the New York Entry from Rubber Guard you swap hands on your own shin. Break their posture first, then swim deep until your shoulder meets their armpit."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the New York entry from Rubber Guard with precise overhook
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "New York Entry from Rubber Guard Attacker",
-  "description": "Execute the New York entry from Rubber Guard with precise overhook threading and shin control. Master timing, grip sequences, and systematic 10th Planet progression.",
+  "description": "With the New York Entry from Rubber Guard you swap hands on your own shin. Break their posture first, then swim deep until your shoulder meets their armpit.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the New York entry from Rubber Guard with precise overhook
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Body Triangle Escape to Half Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the body triangle escape in BJJ. Learn to maintain triangle lock, counter clearing attempts, and retain dominant back control against systematic escape sequences."
+description: "Stop the Body Triangle Escape to Half Guard with your foot deep behind your own knee. When their hands leave the neck, attack the choke and follow their turn."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the body triangle escape in BJJ. Learn to maintain 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Body Triangle Escape to Half Guard Defender",
-  "description": "Defend against the body triangle escape in BJJ. Learn to maintain triangle lock, counter clearing attempts, and retain dominant back control against systematic escape sequences.",
+  "description": "Stop the Body Triangle Escape to Half Guard with your foot deep behind your own knee. When their hands leave the neck, attack the choke and follow their turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the body triangle escape in BJJ. Learn to maintain 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

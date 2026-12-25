@@ -1,6 +1,6 @@
 {
   "name": "Rodeo Ride to Turtle",
-  "description": "Master the Rodeo Ride to Turtle transition in BJJ. Learn to convert dynamic ride control into stable turtle top for systematic back attacks and submissions.",
+  "description": "Rodeo Ride to Turtle gives up sharp attack angles for a steadier base. Anchor one grip, walk your hips in behind them and switch to a seatbelt or harness.",
   "tags": [
     "bjj",
     "transition",
@@ -106,7 +106,7 @@
   ],
   "attacker": {
     "name": "Rodeo Ride to Turtle Attacker",
-    "description": "Learn to execute the Rodeo Ride to Turtle transition as the attacker. Master grip transitions, weight distribution, and repositioning for systematic turtle top control and back attack entries.",
+    "description": "Rodeo Ride to Turtle asks you to keep your chest on their back while your hips walk from the side to a centered base behind them, one grip held throughout.",
     "overview": "As the attacker executing the Rodeo Ride to Turtle transition, your objective is to convert dynamic asymmetric control into a stable platform for systematic back attacks without creating escape opportunities during the positional adjustment. The Rodeo Ride's perpendicular angle and mobility-based pressure serve well for explosive attacks, but when those attacks are defended or the position becomes unstable, transitioning to standard turtle top preserves your dominant position and opens the conventional seatbelt-to-hooks pathway. The key challenge is maintaining continuous control through at least one anchor grip while repositioning your body from the side angle to directly behind the opponent, establishing chest-to-back alignment that supports the full turtle attack tree including back takes, front headlock submissions, and crucifix entries.",
     "key_principles": [
       "Maintain at least one secure anchor grip throughout the entire transition to prevent escape during repositioning",
@@ -360,7 +360,7 @@
   },
   "defender": {
     "name": "Rodeo Ride to Turtle Defender",
-    "description": "Defend against the Rodeo Ride to Turtle transition in BJJ. Recognize grip changes, exploit transition windows, and escape to guard or standing during the attacker's positional adjustment.",
+    "description": "Rodeo Ride to Turtle makes the rider let go of one hold to take another. Stay tight in turtle, feel the pressure move behind you, then sit back or stand up.",
     "overview": "As the defender caught in turtle while the top player transitions from Rodeo Ride to standard turtle top control, your primary objective is to exploit the vulnerability window created by their grip changes and repositioning. The transition from Rodeo Ride to turtle top requires the attacker to release their asymmetric control and reposition behind you, creating brief but critical moments where their control is weakened. Your best opportunities for escape exist during these grip changes and weight shifts rather than after the attacker has consolidated standard turtle top position with full seatbelt control. Recognizing the transition early through tactile cues allows you to time escape attempts during the moments of maximum vulnerability, converting the attacker's positional adjustment into your escape opportunity.",
     "key_principles": [
       "Exploit grip transition windows when the attacker releases one control to establish another",

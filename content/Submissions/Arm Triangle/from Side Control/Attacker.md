@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the Arm Triangle from Side Control. Learn crossface entries, grip transitions, finishing angles, and progressive chest compression mechanics."
+description: "The Arm Triangle from Side Control closes the neck between their own shoulder and your forearm. Pin the arm with your chest before you let the crossface go."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Side Control
     {
       "@type": "HowToStep",
       "name": "Apply progressive chest compression",
-      "text": "Expand your chest outward while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. The choke should tighten incrementally with each breath you take. Wait for the tap signal as blood flow restricts. Maintain the position patiently without rushing.",
+      "text": "Expand your chest outward while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. Let the choke tighten little by little with your breath only until both sides of the neck are closed. Then keep your chest at that depth and wait for the tap signal. Release at once when it comes, or if their body goes slack or they go quiet.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Side Control
       "name": "Arm Triangle locked: what shows they are past the point of escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The choke is properly locked when the opponent's trapped shoulder bone is pressing firmly into their own neck with zero space between your chest and their body, your hip is dropped to the mat on the trapped-arm side, and your head is sealed to the mat on the far side. The opponent has passed the point of no escape when they cannot create any frame with their free hand, cannot generate an effective bridge, and their defensive movements become visibly weaker and less coordinated. Facial color changes indicate the blood restriction is taking effect."
+        "text": "The choke is properly locked when the opponent's trapped shoulder bone is pressing firmly into their own neck with zero space between your chest and their body, your hip is dropped to the mat on the trapped-arm side, and your head is sealed to the mat on the far side. The opponent has passed the point of no escape when they cannot create any frame with their free hand and cannot generate an effective bridge. If their movements become weak and uncoordinated, let go at once: they are passing out. Facial color changes indicate the blood restriction is taking effect."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Side Control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Side Control Attacker",
-  "description": "Step-by-step guide to finishing the Arm Triangle from Side Control. Learn crossface entries, grip transitions, finishing angles, and progressive chest compression mechanics.",
+  "description": "The Arm Triangle from Side Control closes the neck between their own shoulder and your forearm. Pin the arm with your chest before you let the crossface go.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Step-by-step guide to finishing the Arm Triangle from Side Control
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Side-Control/Attacker"
     }
   ]
 }
@@ -278,7 +278,7 @@ Finishing the arm triangle from side control demands precise weight distribution
 4. **Lock the figure-four or gable grip**: Connect your hands by gripping your own bicep with the choking hand while your free hand cups behind the back of the opponent's head, creating a figure-four lock. Alternatively, use a tight palm-to-palm gable grip for maximum compression. The grip must lock the opponent's head and trapped arm together as a sealed unit with no slack in the configuration. Squeeze your elbows together to eliminate remaining space. (Timing: 1 second to connect hands)
 5. **Walk hips to the perpendicular finishing angle**: Release your leg base from the standard side control position and begin walking your hips around toward the opponent's trapped-arm side until your body is perpendicular to theirs. Your chest should end up directly over their face. Each step incrementally tightens the choke by removing available space between your bodies and increasing the angle of compression on the carotid arteries. Use small deliberate steps rather than one large movement. (Timing: 2-4 seconds for the full walk-around)
 6. **Drop hip and seal the position**: Drop your hip closest to the opponent's trapped arm flat to the mat, sprawling your weight onto the opponent's upper body. Simultaneously drop your head to the mat on the far side of the opponent's head. This seals both sides of the choke and removes all the space opponents use to breathe, turn, or create defensive frames. Your body acts as a compressive wall with no gaps or angles the opponent can exploit. (Timing: 1-2 seconds to settle into finishing position)
-7. **Apply progressive chest compression**: Expand your chest outward while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. The choke should tighten incrementally with each breath you take. Wait for the tap signal as blood flow restricts. Maintain the position patiently without rushing. (Timing: 3-8 seconds to achieve the tap)
+7. **Apply progressive chest compression**: Expand your chest outward while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. Let the choke tighten little by little with your breath only until both sides of the neck are closed. Then keep your chest at that depth and wait for the tap signal. Release at once when it comes, or if their body goes slack or they go quiet. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>
@@ -328,7 +328,7 @@ Finishing the arm triangle from side control demands precise weight distribution
 
 ### 3. Leaving space between your chest and the opponent's trapped shoulder during the squeeze
 
-- **Consequence**: The opponent can breathe through the choke, create incremental space to extract their arm, or work defensive frames with their free hand to prevent the finish
+- **Consequence**: The choke does not close: the opponent can create incremental space to extract their arm, or work defensive frames with their free hand to prevent the finish
 - **Correction**: Drop your full weight directly onto the opponent's face and trapped shoulder. Your chest must be completely flush against their body with zero gap. Think about melting your weight through them rather than hovering above them.
 
 ### 4. Failing to walk hips to perpendicular angle before attempting the squeeze
@@ -360,7 +360,7 @@ Finishing the arm triangle from side control demands precise weight distribution
 Partner lies flat on their back with near arm positioned across their own neck in frame position. Practice the grip switch from crossface to arm triangle with zero resistance, focusing on maintaining chest pressure on the trapped arm throughout the entire transition. Alternate figure-four and gable grips. Repeat 20 times per side. No finishing attempts.
 
 **Phase 2: Finishing angle and compression mechanics** - Walking to the correct perpendicular angle and generating choke pressure through body positioning
-Start with the head-and-arm grip already established and locked. Partner gives 30% resistance. Practice walking your hips to the perpendicular angle, dropping your hip to the mat, sealing your head on the far side, and applying progressive chest compression. Partner provides real-time feedback on where the pressure is hitting and when the choke becomes effective versus when it feels like a neck crank. Alternate sides.
+Start with the head-and-arm grip already established and locked. Partner gives 30% resistance. Practice walking your hips to the perpendicular angle, dropping your hip to the mat, sealing your head on the far side, and lowering your chest slowly; partner taps as soon as both sides of the neck are pressed. Partner provides real-time feedback on where the pressure lies and says at once if it feels like a neck crank. Alternate sides.
 
 **Phase 3: Setup recognition from live side control** - Recognizing when the opponent's defensive reactions create the arm triangle opportunity
 Partner starts in side control bottom and uses realistic defensive reactions including framing, bridging, and turning. Practice recognizing which defensive movements create the arm-across-neck configuration and flowing into the arm triangle setup. Partner alternates between creating and not creating the arm triangle opportunity. 50% resistance, 3-minute rounds with reset on escape.

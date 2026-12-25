@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Ushiro Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the inside heel hook from ushiro ashi-garami with detailed finishing mechanics, grip adjustments, and safety protocols for this advanced leg lock."
+description: "The Inside Heel Hook from Ushiro Ashi-Garami catches someone spinning out of a leg entanglement. Follow them, pinch above the knee and cup the turned heel."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the inside heel hook from ushiro ashi-garami with detailed 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Ushiro Ashi-Garami",
-  "description": "Master the inside heel hook from ushiro ashi-garami with detailed finishing mechanics, grip adjustments, and safety protocols for this advanced leg lock.",
+  "description": "The Inside Heel Hook from Ushiro Ashi-Garami catches someone spinning out of a leg entanglement. Follow them, pinch above the knee and cup the turned heel.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the inside heel hook from ushiro ashi-garami with detailed 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Inside Heel Hook from Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Ushiro-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Inside Heel Hook from Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Ushiro-Ashi-Garami" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the inside heel hook from ushiro ashi-garami with detailed 
   "@type": "DefinedTerm",
   "name": "Inside Heel Hook from Ushiro Ashi-Garami",
   "description": "The inside heel hook from ushiro ashi-garami is a rotational knee submission that attacks the medial ligaments by cupping and turning an inverted opponent's heel after they spin away to escape a standard ashi-garami entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -92,7 +92,7 @@ description: "Master the inside heel hook from ushiro ashi-garami with detailed 
 
 <section id="overview" class="content-section">
 
-The inside heel hook from ushiro ashi-garami exploits the reversed leg entanglement created when an opponent inverts to escape standard ashi-garami positions. This variant requires specific grip adjustments and finishing mechanics that differ substantially from standard inside heel hook applications due to the opponent's inverted hip orientation and the altered geometry of the entanglement. The reversed figure-four configuration changes optimal hand placement on the heel, the direction of rotational force, and the hip positioning needed to generate breaking pressure on the medial knee ligaments.
+The inside heel hook from ushiro ashi-garami exploits the reversed leg entanglement created when an opponent inverts to escape standard ashi-garami positions. This variant requires specific grip adjustments and finishing mechanics that differ substantially from standard inside heel hook applications due to the opponent's inverted hip orientation and the altered geometry of the entanglement. The reversed figure-four configuration changes optimal hand placement on the heel, the direction of rotational force, and the hip positioning needed to take up the slack slowly.
 
 The ushiro configuration provides a unique attacking angle where the opponent's heel becomes accessible from a different direction than standard entanglements. The attacker must cup the heel from the reversed angle, reposition their hips to generate proper rotational force toward the opponent's buttock line, and account for the opponent's ability to continue rotating as a defensive measure. Timing is critical because the opponent's inversion often creates a brief window of heel exposure during their transition, and missing this window allows the escape to complete.
 
@@ -202,7 +202,7 @@ Strategically, this submission serves as a high-percentage finishing option that
 
 - **Applying explosive rotational force rather than slow controlled pressure**
   - Consequence: Causes serious knee ligament injury before the opponent can tap, potentially ending their training career and creating legal liability
-  - Correction: Always apply rotational pressure over 5-7 seconds minimum in training. Use hip extension rather than arm torque to generate force gradually
+  - Correction: Always apply rotational pressure over 5-7 seconds minimum, in competition too, and stop when the slack is gone. Use hip extension rather than arm torque to generate force gradually
 
 
 </section>

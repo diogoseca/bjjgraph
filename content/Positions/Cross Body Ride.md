@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Body Ride | BJJ Position Guide | BJJ Graph"
-description: "Master Cross Body Ride position in BJJ. Advanced back attack control with 70% back take rate. Complete guide covering harness control, transitions, and submissions."
+description: "Cross Body Ride holds a turtled opponent chest to back at a right angle, with a harness grip. It leads to the back, the crucifix and the twister."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Cross Body Ride position in BJJ. Advanced back attack contr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Body Ride",
-  "description": "Master Cross Body Ride position in BJJ. Advanced back attack control with 70% back take rate. Complete guide covering harness control, transitions, and submissions.",
+  "description": "Cross Body Ride holds a turtled opponent chest to back at a right angle, with a harness grip. It leads to the back, the crucifix and the twister.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Cross Body Ride position in BJJ. Advanced back attack contr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Cross Body Ride", "item": "https://bjjgraph.org/Positions/Cross-Body-Ride" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Cross Body Ride position in BJJ. Advanced back attack contr
   "@type": "DefinedTerm",
   "name": "Cross Body Ride",
   "description": "Cross Body Ride is a dominant turtle-top control where the attacker lies perpendicular across the opponent's back with seatbelt control, pinning their structure while threatening back takes, crucifix entries, and other rear attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

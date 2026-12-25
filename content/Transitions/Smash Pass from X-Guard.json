@@ -1,7 +1,7 @@
 {
   "name": "Smash Pass from X-Guard",
   "summary": "The Smash Pass from X-Guard is a pressure-based guard pass where the top player drops their hips below the hook line and drives forward to flatten the bottom player's legs, collapsing the X-Guard structure to reach side control.",
-  "description": "Master the Smash Pass from X-Guard in BJJ. Step-by-step guide covering pressure passing mechanics, counters, and defensive strategies for all levels.",
+  "description": "The Smash Pass from X-Guard sinks your hips below their hooks and drives forward to flatten their legs, so you can extract yours and settle in Side Control.",
   "tags": [
     "smash pass",
     "x-guard",
@@ -102,7 +102,7 @@
   ],
   "attacker": {
     "name": "Smash Pass from X-Guard Attacker",
-    "description": "Complete guide to executing the Smash Pass from X-Guard. Learn pressure-based passing mechanics, weight distribution, hook destruction, and passing chains for advanced guard passing.",
+    "description": "The Smash Pass from X-Guard starts with head or upper body control. You lower your hips through the hooks, flatten the inside one, then clear the other.",
     "overview": "The attacker in the Smash Pass from X-Guard is the top player who commits their weight downward through the X-Guard structure to collapse the bottom player's hooks and advance to side control. Success requires understanding the precise moment to commit weight, the correct angle of pressure application, and the systematic progression from initial hook destruction through final pass consolidation. The attacker must balance aggressive forward pressure with sufficient base to prevent being swept during the commitment phase, making timing and weight distribution the two most critical skills for this technique.",
     "key_principles": [
       "Commit weight decisively through the hooks rather than attempting to step around them, using gravity and body mass as the primary passing tools",
@@ -372,7 +372,7 @@
   },
   "defender": {
     "name": "Smash Pass from X-Guard Defender",
-    "description": "Defend against the Smash Pass from X-Guard. Learn to recognize pressure passing attempts, maintain guard structure, and counter with sweeps and guard transitions.",
+    "description": "The Smash Pass from X-Guard commits their weight forward. Keep your hooks deep behind the knee and lift for a sweep, or frame on the shoulders and hip escape.",
     "overview": "The defender against the Smash Pass from X-Guard is the bottom player who must recognize the incoming pressure pass and respond with appropriate defensive actions to either maintain X-Guard structure, transition to an alternative guard, or capitalize on the passer's weight commitment to execute a counter-sweep. Defending the smash pass requires understanding that the attacker is deliberately abandoning mobility in favor of crushing pressure, which creates opportunities for the bottom player to redirect that committed weight into sweeps. The defender's primary tools are hook depth maintenance, frame creation against the incoming pressure, and the ability to transition to alternative guard positions when the X-Guard structure begins to collapse under smash pressure.",
     "key_principles": [
       "Maintain maximum hook depth behind the passer's knee to preserve the mechanical advantage needed for elevation-based sweeps and counters",

@@ -32,7 +32,7 @@ description: "Execute the Trap and Roll escape from S Mount bottom. Master bridg
     },
     {
       "@type": "HowToStep",
-      "name": "Hook the near leg",
+      "name": "Hook the far leg",
       "text": "Thread your near-side foot behind the opponent's far leg — the one crossing your torso — hooking at the knee or calf. This leg trap eliminates their primary posting option and creates the structural weakness your bridge will exploit. Without this hook, the opponent simply steps wide and absorbs the bridge with no displacement.",
       "position": 3
     },
@@ -161,7 +161,7 @@ description: "Execute the Trap and Roll escape from S Mount bottom. Master bridg
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -237,7 +237,7 @@ Executing the Trap and Roll from S Mount requires the bottom player to transform
 
 1. **Secure trapped arm defense**: Grip your own collar or lapel with your near hand, keeping the elbow bent at ninety degrees or greater. This prevents the opponent from extending your arm into armbar position during the escape attempt. Your grip must remain locked throughout the entire technique sequence — releasing it at any point exposes you to immediate submission.
 2. **Control opponent's wrist with free hand**: Use your free hand to grab the opponent's wrist or sleeve on the arm that controls your trapped arm. This two-point connection is essential for preventing them from posting when you bridge. Secure a firm grip without extending your own elbow away from your body, keeping the free arm structurally sound.
-3. **Hook the near leg**: Thread your near-side foot behind the opponent's far leg — the one crossing your torso — hooking at the knee or calf. This leg trap eliminates their primary posting option and creates the structural weakness your bridge will exploit. Without this hook, the opponent simply steps wide and absorbs the bridge with no displacement.
+3. **Hook the far leg**: Thread your near-side foot behind the opponent's far leg — the one crossing your torso — hooking at the knee or calf. This leg trap eliminates their primary posting option and creates the structural weakness your bridge will exploit. Without this hook, the opponent simply steps wide and absorbs the bridge with no displacement.
 4. **Plant feet and load hips**: Position both feet flat on the mat with knees bent, loading your hips for maximum bridging power. Heels should be close to your buttocks to generate optimal vertical and lateral force. Take a deep breath and mentally commit to the explosive motion. Load subtly — obvious hip loading telegraphs the attempt and allows the opponent to preemptively increase pressure.
 5. **Bridge explosively at diagonal angle**: Drive your hips upward and toward the opponent's posted foot side at approximately forty-five degrees, channeling maximum force through your planted feet, core, and shoulders. The bridge must be explosive and fully committed — the perpendicular angle of S Mount means you need significant displacement to break the position. Keep your trapped arm bent and collar grip locked throughout the entire bridging motion.
 6. **Roll through with momentum**: Continue the bridging motion into a full roll, turning your body toward the direction of the bridge while maintaining wrist control on the opponent's trapped arm. Use the generated momentum to carry the opponent past your centerline. Do not stop the motion halfway — incomplete rolls leave you in a compromised position with your arm potentially extended and exposed to immediate armbar finish.

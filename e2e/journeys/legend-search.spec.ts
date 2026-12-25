@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 import { readFileSync } from "node:fs"
 import { resolve } from "node:path"
 
@@ -103,7 +103,7 @@ for (const [width, height, touch] of [[1440, 900, false], [768, 1024, true]] as 
       const landed = await legend(page)
       expect(landed.card || landed.article, `premise: the node's card or article is on screen ${JSON.stringify(landed)}`).toBe(true)
       // A patch earned at this landing shows its notice at the top; put it away first, so no tap below lands on it.
-      const reward = await page.evaluate(() => { const b = document.querySelector("[data-reward-close]"), r = b?.getBoundingClientRect(); return r && r.width ? [r.left + r.width / 2, r.top + r.height / 2] as [number, number] : null })
+      const reward = await heldReward(page)
       if (reward) { if (touch) await page.touchscreen.tap(...reward); else await page.mouse.click(...reward); await j.advance(600); await j.readerLayoutSettled() }
       // Free roam: one press on the bare map closes the page, and the article goes with it (U123; BGCLOSE, v1.294.0): the map
       // alone again, where the key used to come back
@@ -127,6 +127,7 @@ const seatFigure = (page: Page) => page.evaluate(() => ({ view: String((window a
 const realPage = async (page: Page, j: ReturnType<typeof journey>, path: string) => {
   await j.boot(path, { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
   await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+  await j.readerLayoutSettled()   // a place's own page shows its article once its opening's board is whole (v1.422.0)
 }
 
 test.describe("a page on arrival, 1440 by mouse", () => {
@@ -365,8 +366,8 @@ for (const [width, height, touch] of [[1440, 900, false], [390, 844, true]] as [
 //     search-icon-capture (the icon's pointerdown stop removed, §6.1) ...... a press opens the drawer
 //     search-icon-over-drawer / search-no-focus (390 by touch) ............. a press opens the drawer
 //     slash-own-path ("/" off the seam) .................................... "/" takes the same seam
-//     search-phone-seat-lost (neural.css) .................................. 6px right of the drawer button (v1.401.0: "under the
-//                                                                            drawer button, in its column")
+//     search-phone-seat-lost (neural.css) .................................. in the drawer button's column (v1.424.3: it was "6px right
+//                                                                            of the drawer button", a wording the app has left)
 //   reading.css, alone on the served build (PR #513's L3): the index's `touch-action:pan-y` -> none ... a finger's drag scrolls the
 //   index to its end.
 //   tests/artifacts/article_sections_mutants.mjs (on the reader)

@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Up from Combat Base Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against standing up from combat base in BJJ. Recognition cues, grip retention strategies, and hook entries to prevent the top player from establishing a standing passing position."
+description: "Catch Standing Up from Combat Base on the way up. Pull down on the collar, hook around the lead leg as it rises, or sit up and grab a single leg."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against standing up from combat base in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Up from Combat Base Defender",
-  "description": "Defend against standing up from combat base in BJJ. Recognition cues, grip retention strategies, and hook entries to prevent the top player from establishing a standing passing position.",
+  "description": "Catch Standing Up from Combat Base on the way up. Pull down on the collar, hook around the lead leg as it rises, or sit up and grab a single leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against standing up from combat base in BJJ. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

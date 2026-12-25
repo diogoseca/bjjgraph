@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { journey, masterListSeam } from "../dsl";
+import { barTakes, journey, masterListSeam } from "../dsl";
 // v1.282.0 (rulings R2, SET1-GO): written when nothing stored meant Classic recall in the sidebar; since then nothing
 // stored is Auto (a new card asks multiple choice), so every journey here states the mode it was written under,
 // Recall, through the DSL (`journey(page, CLASSIC)`), and keeps every assertion.
@@ -105,7 +105,7 @@ async function worthLine(page: any, plan: any) {
     // ANKI1: new cards only when nothing is due, and a day of reviews says so; until then "N new, by how often they come up in
     // your rolls and how close you are to forgetting them"
     // BLEND1 (v1.313.0): new cards that came by value say so; a plan priced without FLOW (cold) keeps the traffic words
-    (plan.newCards ? plan.newCards + (plan.byValue ? " new, by how much they raise your win chance" : " new, by how often they come up in your rolls") : "new cards come when nothing is due")));
+    (plan.newCards ? plan.newCards + (plan.byValue ? " new, by how much and how often " + (plan.newCards === 1 ? "it helps" : "they help") : " new, by how often they come up in your rolls") : "new cards come when nothing is due")));
 }
 // answer every card the session holds, through its own controls: Reveal, then Got it (or Review again for the first, when
 // `again`), the deck's next card, and the queue's own walk to the next unfinished row (`_sessionGraded`, 520 ms). ONE action
@@ -123,7 +123,9 @@ async function answerAll(page: any, touch: boolean, again = false) {
     const grade = again ? "[data-mini-again]" : "[data-mini-got]";
     // a row whose every card is answered is left to the queue's own walk (520 ms): a press aimed at it in that window meets
     // a deck that is closing (measured: the walk hid the Reveal between the measure and the press, 2 of 3 runs)
-    if (await page.evaluate(() => { const a = (window as any).__neural, s = a._session; return a._sessionRowDone(s, s.keys[s.idx]); })) { await page.waitForTimeout(400); continue; }
+    // (since v1.416.2 a MISS that answers the row's last card waits to be read, and the player's › goes on from it: F1, card-faults.spec.ts)
+    const [done, held] = await page.evaluate(() => { const a = (window as any).__neural, s = a._session; return [a._sessionRowDone(s, s.keys[s.idx]), !!(s.missed && s.missed[s.keys[s.idx]])]; });
+    if (done) { if (held) await hit(page, bar(".mn"), touch); await page.waitForTimeout(400); continue; }
     await journey(page, CLASSIC).scrollSettled('[data-session-row][aria-expanded="true"] + div');
     if (await shown("[data-mini-graded]")) await hit(page, bar(".mn"), touch);
     else if (await inBar(grade)) { await hit(page, bar(grade), touch); again = false; }
@@ -134,6 +136,7 @@ async function answerAll(page: any, touch: boolean, again = false) {
 }
 
 async function hit(page: any, selector: string, touch: boolean) {
+  await barTakes(page);
   // PUX1: while an ask is open the list (the session's details with it) waits behind ≡ in the navigation; a target of the
   // list not on screen then is reached the way a player reaches it, ≡ first (a target inside the closed details is opened below)
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible()) && !(await page.locator("[data-practice-details]").first().isVisible())) await masterListSeam(page);   // (no ≡ since v1.400.0, the owner's lab #43: the list through the doors' seam)
@@ -203,8 +206,8 @@ test("dashboard and opened plan share counts, target overrun and keyboard-access
   // value order. Mutant W2 (the words back): red here and in tests/plan_blend.test.mjs
   // v1.402.0 (the reader's M1): the clause says the rule, "first what most improves a roll from standing, the way you play: more
   // wins, fewer losses"; until then "the ones that most raise your chance of winning a roll from standing first", false at a win +1
-  // and a loss -1
-  await expect(reasons, "no loss weight named; the rule said as it is").toContainText("first what most improves a roll from standing, the way you play: more wins, fewer losses; a card due");
+  // and a loss -1. v1.423.0 (the deeper plan): how often it comes up counts too, and what the player has met goes first
+  await expect(reasons, "no loss weight named; the rule said as it is").toContainText("first what helps you win and comes up most, and of two close ones the one you have met; a card due");
   // v1.248.0: the owner's plain copy (item 9) ends on what the ranking is NOT. A compaction once cut it
   // while the sentence above was the only pin, so the caveat carries its own. Mutant: drop that sentence.
   await expect(reasons, "the ranking's own caveat stays").toContainText("that is not a measure of real grappling");
@@ -320,13 +323,13 @@ test("keyboard-only review advances real cards and earns completion through the 
   // most, so the keys walk all of it, and completion means every card it held is answered
   const plan = await worthPlan(page);
   await page.evaluate(() => (document.activeElement as HTMLElement)?.blur());
-  await page.keyboard.press("Space");
+  await barTakes(page); await page.keyboard.press("Space");
   await expect(page.locator('[data-mini-a]')).toBeVisible();
-  await page.keyboard.press("Enter");
+  await barTakes(page); await page.keyboard.press("Enter");
   for (let i = 0; i < 40 && !(await page.locator('[data-session-complete]').count()); i++) {
     await page.waitForTimeout(650);
-    if (await page.locator('[data-master-bar] [data-mini-reveal]').count()) { await page.keyboard.press("Space"); await page.keyboard.press("Enter"); }
-    else await page.keyboard.press("ArrowRight");
+    if (await page.locator('[data-master-bar] [data-mini-reveal]').count()) { await barTakes(page); await page.keyboard.press("Space"); await barTakes(page); await page.keyboard.press("Enter"); }
+    else { await barTakes(page); await page.keyboard.press("ArrowRight"); }
   }
   await expect(page.locator('[data-session-complete]')).toBeVisible();
   expect(await page.evaluate(() => (window as any).__neural.practiceToday().done), "every card it held, by keys alone").toBe(plan.total);
@@ -475,19 +478,15 @@ test("failed planner load keeps due cards actionable and retries on deliberate i
   await journey(page).planSettled();
   const plan = await worthPlan(page);
   await expect(page.locator('[data-session-row][data-session-idx="0"]'), "the first row is the plan's first").toHaveAttribute("data-session-row", plan.queue[0]);
-  // RESTATED (v1.400.0, after G8's late landing, 51a4f3686): the value lands after the retry's plan, so the untouched queue
-  // reopens on the priced plan's first place AS THE BUTTON OPENS IT (`_masterStart`: the list's first row, `s.first`, its moves
-  // first as a cloze). Here that row is Standing Position, bottom (dev's L2 list puts a place asked for its moves first), so the
-  // open thing is its cloze, not the review at `s.idx`. The old read named the card at `s.idx` and ignored an open cloze: run
-  // first on 5430fbc89's build it was red 4 of 4 (CI run 49286238908, shard 2: "3-4 Mount \u00b7 Bottom \u00b7 position 1 of 3" read,
-  // "Standing Position \u00b7 Bottom \u00b7 position 3 of 3" shown). The claim is kept (the title names what is open) and one is added
-  // (what is open is the button's place). Mutant: the late landing without its `_masterStart` (the pre-G8 redraw) is red at it
+  // RESTATED (v1.424.4, what has been shown stays): the queue opens on the plan's first place, what is due, and the value landing
+  // after it leaves that place open. (v1.400.0 to v1.424.3: the landing opened the list's first row in its place, Standing Position,
+  // bottom, for its new moves: "position 3 of 3".) The title names what is open
   const open = await page.evaluate(() => { const s = (window as any).__neural._session;
     const r = s.czOpen == null ? s.plan.due.concat(s.plan.fresh).find((x: any) => x.key === s.keys[s.idx]) : null;
     const seat = r ? r.seat : s.czOpen, at = r ? r.visit : s.plan.visits.findIndex((v: any) => v.seat === seat);
-    return { seat: seat || "", first: s.first ? s.first.seat || "" : null, cz: !r,
+    return { seat: seat || "", first: s.plan.visits[0].seat, cz: !r,
       title: (seat ? seat.replace("|", " \u00b7 ") : "Other cards") + " \u00b7 position " + (at + 1) + " of " + s.plan.visits.length }; });
-  expect(open.seat, "the untouched queue opens on the plan's first place, as the button does").toBe(open.first);
+  expect(open.seat, "the untouched queue opens on the plan's first place, and the price landing leaves it open").toBe(open.first);
   await expect(page.locator("[data-practice-section]"), "the open card is titled by its position").toHaveText(open.title);
   // still answerable: a card's reveal, or the cloze's Show when the place asks its moves (the old line read the card's alone)
   await expect(page.locator(open.cz ? "[data-master-bar] [data-cz-show]" : "[data-master-bar] [data-mini-reveal]"), "still answerable").toBeVisible();
@@ -516,20 +515,22 @@ test("D1, PLAN2: a new player with no comparison still gets a plan, its new rows
     { timeout: 90_000, message: "the value is priced for a player with no answer" }).toBe("ok");
   await openPractice(page, isMobile);
   await inDetails(page, async () => {
-    await expect(page.locator('[data-session-section="Practice"]'), "the count line of a plan by value").toContainText("new, by how much they raise your win chance");
-    await expect(page.locator('[data-gameplan-summary]')).toContainText("new ones by how much they raise your chance of winning from standing");
+    await expect(page.locator('[data-session-section="Practice"]'), "the count line of a plan by value").toContainText("new, by how much and how often they help");
+    await expect(page.locator('[data-gameplan-summary]')).toContainText("new ones by how much they help you win and how often they come up");
     // item 9's caveat on the path every first session takes, in the plan's own words: the game is not the mat
     await expect(page.locator('[data-gameplan-summary]'), "the game caveat stays").toContainText("that is not a measure of real grappling");
   });
   const got = await page.evaluate(() => {
     const a = (window as any).__neural, s = a._session;
     return { status: s.plan.status, order: s.plan.order, value: s.plan.value && [s.plan.value.status, s.plan.value.start], comparison: s.plan.comparison,
-      fresh: s.plan.fresh.map((r: any) => r.key), first: s.plan.visits[0] && s.plan.visits[0].seat };
+      fresh: s.plan.fresh.map((r: any) => r.key), first: s.plan.visits.slice(0, 2).map((v: any) => v.seat) };
   });
   expect(got.status, "no comparison: the ranking the plan holds is the weak spots").toBe("weak-spots");
   expect([got.order, got.value], "its new things by value, from standing").toEqual(["worth", ["ok", "standing-position"]]);
   expect(got.fresh.length, "a new player is dealt new techniques").toBeGreaterThan(0);
-  expect(got.first, "standing first").toMatch(/^Standing Position\|(Top|Bottom)$/);
+  // first of all until v1.423.0; now a place as good to win from, and more often met, can come just before it (plan-start-standing.spec.ts
+  // pins the whole order)
+  expect(got.first, "standing among the first two places").toContainEqual(expect.stringMatching(/^Standing Position\|/));
   await expect(page.locator("[data-plan-more]"), "More new cards, by the same rule").toHaveText("More new cards \u00b7 for rolls that start standing");
   // the cell is painted by `_refreshGameplanUI`'s zero-delay timer (`_paintTrain`), so it is waited on, not read once
   // (FLAKE1: green as a one-shot read even under a 60 ms repaint delay, the plan landing before the press; nothing promises it)
@@ -539,7 +540,7 @@ test("D1, PLAN2: a new player with no comparison still gets a plan, its new rows
   // dev's D1 read it from the page because the weak spots' first deck had a row. A returning player's plan is the same since
   // v1.340.0
   expect(await page.evaluate(() => (window as any).__neural._session.plan.fresh[0].reason), "one plain sentence: why it is here")
-    .toBe("New cards, picked for how much they raise your chance of winning a roll from standing.");
+    .toBe("New cards, picked for how much they help you win and how often they come up in rolls.");
 });
 
 // P1 deliberately replaces the old completion gate: more work belongs to the same visit.

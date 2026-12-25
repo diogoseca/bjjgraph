@@ -1,7 +1,7 @@
 {
   "name": "Reguard to Butterfly Guard",
   "summary": "Reguard to Butterfly Guard is a bottom-player guard-recovery transition that rebuilds full butterfly guard from compromised hook control by sequencing frames, a hip escape, deep hook reinsertion, and posture recovery before the top player can complete a pass.",
-  "description": "Learn the Reguard to Butterfly Guard transition in BJJ. Recover full butterfly guard from compromised hook control with proper hip mechanics and grip work.",
+  "description": "Reguard to Butterfly Guard rebuilds hooks that are slipping. Frame on their shoulders or biceps, shrimp sideways, reset one hook deep, sit up and add the other.",
   "tags": [
     "bjj",
     "transition",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Reguard to Butterfly Guard Attacker",
-    "description": "Master the Reguard to Butterfly Guard from the attacker perspective. Step-by-step guide to recovering full butterfly guard from compromised hook control through systematic hip mechanics, hook reinsertion, and grip recovery.",
+    "description": "Reguard to Butterfly Guard starts once you notice your hooks failing. Make space with your forearms, restore the hooks and posture, then take new grips.",
     "overview": "As the attacker executing the reguard to butterfly guard, your objective is to systematically rebuild a fully functional butterfly guard from a compromised hook control position. This means restoring three critical elements in sequence: deep hook placement, upright seated posture, and controlling upper body grips. The technique demands precise timing because every moment spent in a degraded position gives the top player opportunities to advance their pass. You must recognize the signs of position compromise immediately—shallow hooks, broken posture, or lost grips—and initiate the recovery before the top player can capitalize. The reguard is not a single explosive movement but a coordinated sequence that uses frames and hip escapes to create space, then fills that space with properly positioned hooks and posture. Success depends on maintaining at least one connection point throughout the transition while systematically rebuilding the others.",
     "key_principles": [
       "Prioritize hook depth over upper body grips during recovery—hooks are the foundation of butterfly guard and must be rebuilt first",
@@ -401,7 +401,7 @@
   },
   "defender": {
     "name": "Reguard to Butterfly Guard Defender",
-    "description": "Master the Reguard to Butterfly Guard defense from the top perspective. Learn to recognize reguard attempts, maintain passing pressure, and capitalize on failed guard recovery to advance position.",
+    "description": "From the top, meet the Reguard to Butterfly Guard with crossface and pinned hips, a knee split between the hooks, or by standing up out of their reach.",
     "overview": "As the defender facing the reguard to butterfly guard, you are the top player working to prevent your opponent from recovering a fully functional butterfly guard from their compromised hook control position. Your objective is to maintain and exploit the degraded guard state—continuing your passing sequence while the bottom player's hooks remain shallow and their posture is broken. This requires recognizing reguard attempts early, denying the space needed for hip escape and hook reinsertion, and capitalizing on the bottom player's recovery focus to advance your own position. Every moment the opponent spends attempting to reguard is a moment where their offensive capability is reduced, creating windows for passing that do not exist against a fully established butterfly guard. The defender must balance between maintaining pressure to prevent recovery and advancing position to complete the pass.",
     "key_principles": [
       "Deny space by maintaining constant chest-to-hip pressure that prevents the hip escape driving the reguard sequence",

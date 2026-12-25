@@ -4,7 +4,7 @@
 
 ---
 title: "Twister from Cross Body Ride | BJJ Submission | BJJ Graph"
-description: "Master the Twister spinal lock from Cross Body Ride. Complete guide with finishing mechanics, safety protocols, and defensive strategies for advanced grapplers."
+description: "The Twister from Cross Body Ride first swaps the ride for a hold on their far leg. You pin the far wrist, snake your near arm under the chin and rotate."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Twister spinal lock from Cross Body Ride. Complete guid
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Twister from Cross Body Ride",
-  "description": "Master the Twister spinal lock from Cross Body Ride. Complete guide with finishing mechanics, safety protocols, and defensive strategies for advanced grapplers.",
+  "description": "The Twister from Cross Body Ride first swaps the ride for a hold on their far leg. You pin the far wrist, snake your near arm under the chin and rotate.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Twister spinal lock from Cross Body Ride. Complete guid
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Twister from Cross Body Ride", "item": "https://bjjgraph.org/Submissions/Twister-from-Cross-Body-Ride" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Twister from Cross Body Ride", "item": "https://bjjgraph.org/Submissions/Twister/from-Cross-Body-Ride" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Twister spinal lock from Cross Body Ride. Complete guid
   "@type": "DefinedTerm",
   "name": "Twister from Cross Body Ride",
   "description": "The Twister from Cross Body Ride is a spinal lock that converts dominant turtle-top control into a leg-entangled chin-strap finish, torquing the cervical and thoracic spine through opposing upper- and lower-body rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -188,7 +188,7 @@ This submission demands extreme caution due to the direct spinal torque it gener
 
 - **Apply controlled rotational pressure**: Begin the finishing sequence by driving your hips forward while simultaneously pulling the head cont...
 
-- **Complete controlled finish or transition**: Continue slow, controlled rotation until the opponent taps verbally or physically. The finish combin...
+- **Complete controlled finish or transition**: Rotate slowly; as soon as the trunk resists, hold there and wait for a verbal or physical tap. If no...
 
 
 ### Common Mistakes
@@ -224,9 +224,9 @@ This submission demands extreme caution due to the direct spinal torque it gener
 
 - Use frames against the opponent's shoulder and hip to prevent them from closing distance and deepening controls
 
-- Maintain composure despite significant discomfort - panicked explosive movements increase spinal torque and accelerate submission
+- Stay calm, and do not sit out discomfort in the spine: tap. Panicked explosive movements increase spinal torque and accelerate submission
 
-- Recognize when escape is no longer possible and tap early to protect cervical spine from permanent damage
+- Tap as soon as the chin strap is tight and your trunk no longer turns freely, before anything hurts
 
 - Work to reduce spinal rotation through systematic hip and shoulder alignment before attempting full escapes
 
@@ -254,7 +254,7 @@ This submission demands extreme caution due to the direct spinal torque it gener
 
 - Free the trapped leg through systematic extraction to eliminate rotational base, then turn to recover closed guard or half guard
 
-- Turn into the opponent to square hips with shoulders, eliminating spinal torque and creating scramble to guard recovery
+- Before the chin strap is tight, turn into the opponent to square hips with shoulders, eliminating spinal torque and creating scramble to guard recovery
 
 - Hand fight the chin strap grip to prevent completion while simultaneously working leg extraction for combined defense
 
@@ -273,7 +273,7 @@ This submission demands extreme caution due to the direct spinal torque it gener
 **Twister from Twister Side Control**: A lateral entry variation where you transition from twister side control into the full Twister by first establishing the leg entanglement from a side position, then rotating the opponent into the classic spinal lock configuration. Requires additional steps but catches opponents who defend traditional truck entries. (When to use: When the opponent is defending truck entries effectively and you have established twister side control as an alternative)
 
 
-**Quick Twister off Scramble**: An opportunistic variation where you catch the Twister during a scramble when the opponent exposes their back and you can quickly establish the leg entanglement and chin strap in rapid succession. Higher risk but effective against opponents who scramble aggressively from bottom positions. (When to use: During scrambles when the opponent exposes their back and you can rapidly establish both leg and head control before they recover)
+**Quick Twister off Scramble**: An opportunistic variation where you catch the Twister during a scramble when the opponent exposes their back and you can take the leg entanglement and then the chin strap. Turn nothing while you both still move: begin slowly once they lie still. Higher risk but effective against opponents who scramble aggressively from bottom positions. (When to use: During scrambles when the opponent exposes their back and you can rapidly establish both leg and head control before they recover)
 
 
 

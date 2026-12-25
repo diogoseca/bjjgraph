@@ -39,7 +39,7 @@ description: "Defend the heel hook from Cross Ashi-Garami with recognition cues,
     {
       "@type": "HowToStep",
       "name": "Spinning escape - rotate your entire body in the direction of the heel hook to relieve rotational pressure and extract your leg",
-      "text": "When the attacker's cross configuration loosens or you feel their outside leg slide during a grip adjustment If successful: Extracts your leg from the entanglement and allows recovery to guard position",
+      "text": "When the attacker's cross configuration loosens or you feel their outside leg slide during a grip adjustment, and only before your heel turns. Once it turns, do not spin: tap at once If successful: Extracts your leg from the entanglement and allows recovery to guard position",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defend the heel hook from Cross Ashi-Garami with recognition cues,
       "name": "When should you tap to a heel hook from Cross Ashi-Garami to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when the attacker has locked their figure-four grip on your heel and begins any rotational pressure. Do not wait for pain because heel hooks damage knee ligaments (ACL, MCL, LCL) before significant pain is felt. If you feel your heel rotating beyond its natural range, any unusual pressure in your knee, or if you cannot break the grip and rotation has started, tap immediately using verbal and physical signals. Tapping early prevents career-ending injuries."
+        "text": "Tap immediately when the attacker has locked their figure-four grip on your heel and begins any rotational pressure. Do not wait for pain because heel hooks damage knee ligaments (ACL, MCL, LCL) before significant pain is felt. If you feel your heel begin to turn, any unusual pressure in your knee, or if you cannot break the grip and rotation has started, tap immediately using verbal and physical signals. Tapping early prevents career-ending injuries."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defend the heel hook from Cross Ashi-Garami with recognition cues,
       "name": "What defensive options are available against the heel hook from Cross Ashi-Garami?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Primary defenses include boot defense (flexing the knee to hide the heel), aggressive hand fighting to prevent grip consolidation, counter-entanglement entries when the attacker's inside leg is exposed, and spinning escapes when the cross configuration loosens. The most effective overall strategy combines boot defense with hand fighting to prevent the grip, while watching for escape windows during the attacker's positional adjustments."
+        "text": "Primary defenses include boot defense (flexing the knee to hide the heel), aggressive hand fighting to prevent grip consolidation, counter-entanglement entries when the attacker's inside leg is exposed, and spinning escapes when the cross configuration loosens. All of them belong before the heel turns: once it turns, tap. The most effective overall strategy combines boot defense with hand fighting to prevent the grip, while watching for escape windows during the attacker's positional adjustments."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend the heel hook from Cross Ashi-Garami with recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Cross Ashi-Garami",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Cross-Ashi-Garami"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Cross-Ashi-Garami/Defender"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Cross-Ashi-Garami/Defender"
     }
   ]
 }
@@ -269,7 +269,7 @@ Defending the heel hook from Cross Ashi-Garami demands immediate recognition of 
 
 ### 4. Spinning escape - rotate your entire body in the direction of the heel hook to relieve rotational pressure and extract your leg
 
-- **When to use**: When the attacker's cross configuration loosens or you feel their outside leg slide during a grip adjustment
+- **When to use**: When the attacker's cross configuration loosens or you feel their outside leg slide during a grip adjustment, and only before your heel turns. Once it turns, do not spin: tap at once
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Extracts your leg from the entanglement and allows recovery to guard position
 - **Risk**: If timed poorly with the attacker's cross still tight, your spin feeds rotational force directly into the heel hook
@@ -286,7 +286,7 @@ Defending the heel hook from Cross Ashi-Garami demands immediate recognition of 
 
 - Leg extraction through systematic clearing of the cross when attacker loosens control during grip changes or positional adjustments
 - Counter-entanglement entry to Inside Ashi-Garami or 50-50 Guard by threading your free leg when the attacker's inside leg becomes exposed
-- Spinning escape when the cross configuration is compromised, rotating in the direction of the heel hook to relieve torque and recover guard
+- Spinning escape when the cross configuration is compromised and your heel does not turn yet, rotating in the direction of the heel hook to relieve torque and recover guard
 
 
 </section>

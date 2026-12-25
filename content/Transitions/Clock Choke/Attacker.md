@@ -4,7 +4,7 @@
 
 ---
 title: "Clock Choke Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the Clock Choke in BJJ. Attacking perspective with grip setup, rotational mechanics, sprawl finish, and counter-responses."
+description: "The Clock Choke starts on top of Turtle with your thumb inside their collar. Walk around to a right angle with their spine, then sprawl your hips to the mat."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute the Clock Choke in BJJ. Attacking perspective with 
     {
       "@type": "HowToStep",
       "name": "Complete the finish",
-      "text": "Continue driving your hips to the mat while keeping your collar grip tight and your elbow pulling toward your own hip. The combination of downward body pressure and collar tension compresses both carotid arteries. Maintain steady progressive pressure until the tap.",
+      "text": "Continue driving your hips to the mat while keeping your collar grip tight and your elbow pulling toward your own hip. The combination of downward body pressure and collar tension compresses both carotid arteries. Maintain steady pressure until the tap; if they go limp, let go at once.",
       "position": 6
     }
   ],
@@ -124,7 +124,7 @@ description: "How to execute the Clock Choke in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Clock Choke Attacker",
-  "description": "How to execute the Clock Choke in BJJ. Attacking perspective with grip setup, rotational mechanics, sprawl finish, and counter-responses.",
+  "description": "The Clock Choke starts on top of Turtle with your thumb inside their collar. Walk around to a right angle with their spine, then sprawl your hips to the mat.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute the Clock Choke in BJJ. Attacking perspective with 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -289,7 +289,7 @@ The technique creates a fundamental dilemma for the turtled opponent: defending 
 3. **Position your body**: Bring your chest tight to their shoulder on the choking side, keeping your head low near their ear. Your hips should be on the same side as your choking arm initially, with both knees on the mat for base and mobility to begin the rotation.
 4. **Begin the clock rotation**: Start walking your body perpendicular to their spine, moving toward their head while maintaining collar grip tension. Take small steps with your knees, keeping your chest connected to their upper back throughout the movement. Your body traces an arc like clock hands moving around the face.
 5. **Sprawl and drive**: As you reach approximately 90 degrees to their spine, sprawl your hips back and down toward the mat while driving your shoulder and chest weight forward into their neck and shoulder. This creates tremendous downward pressure on the choke without requiring arm strength to generate force.
-6. **Complete the finish**: Continue driving your hips to the mat while keeping your collar grip tight and your elbow pulling toward your own hip. The combination of downward body pressure and collar tension compresses both carotid arteries. Maintain steady progressive pressure until the tap.
+6. **Complete the finish**: Continue driving your hips to the mat while keeping your collar grip tight and your elbow pulling toward your own hip. The combination of downward body pressure and collar tension compresses both carotid arteries. Maintain steady pressure until the tap; if they go limp, let go at once.
 
 
 </section>

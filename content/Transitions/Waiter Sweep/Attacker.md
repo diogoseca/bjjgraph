@@ -4,7 +4,7 @@
 
 ---
 title: "Waiter Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Waiter Sweep (attacker): Bring the shoulder under the hip while controlling the leg and protecting the exposed arm. Shift the opponent's weight enough to make the controlled leg available for elevation."
+description: "In the Waiter Sweep your shoulder goes under their hip. Shift their weight, shelf the lower leg on your arm and shoulder, take away the post and tip them over."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Waiter Sweep (attacker): Bring the shoulder under the hip while co
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Waiter Sweep Attacker",
-  "description": "Waiter Sweep (attacker): Bring the shoulder under the hip while controlling the leg and protecting the exposed arm. Shift the opponent's weight enough to make the controlled leg available for elevation.",
+  "description": "In the Waiter Sweep your shoulder goes under their hip. Shift their weight, shelf the lower leg on your arm and shoulder, take away the post and tip them over.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Waiter Sweep (attacker): Bring the shoulder under the hip while co
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

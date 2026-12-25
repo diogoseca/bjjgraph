@@ -4,7 +4,7 @@
 
 ---
 title: "Boston Crab from Turtle Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Boston Crab in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "A compression hold on the lower back, the Boston Crab from Turtle takes both ankles. Many competition rules restrict it, and release must be controlled."
 ---
 
 
@@ -45,19 +45,19 @@ description: "How to execute Boston Crab in BJJ. Attacking perspective with setu
     {
       "@type": "HowToStep",
       "name": "Establish seated control position",
-      "text": "Continue sitting back until you reach a seated position with your weight posted back on your hands or full seated posture. Opponent's legs should be elevated and their lower back creating an arch. Their hips are off the mat and spine is in hyperextension. Maintain steady pressure without increasing - at this point pressure is already significant.",
+      "text": "Continue sitting back until you reach a seated position with your weight posted back on your hands or full seated posture. Opponent's legs should be elevated and their lower back creating an arch. Their hips are off the mat and spine is in hyperextension. If their lower back resists before you sit, stop there: the first resistance is the end. Maintain steady pressure without increasing - at this point pressure is already significant.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Maintain finishing position with communication",
-      "text": "Hold the finishing position while monitoring opponent closely for tap signals. The submission pressure comes from the sustained spinal extension, not from increasing pressure. Keep opponent's ankles controlled and your hips back. Be prepared for immediate release on any tap signal. In training, hold position briefly only and release proactively before maximum pressure.",
+      "text": "Hold the finishing position while monitoring opponent closely for tap signals. The submission pressure comes from the sustained spinal extension, not from increasing pressure. Keep opponent's ankles controlled and your hips back. Be prepared for immediate release on any tap signal. Hold only briefly, and let go by yourself if no tap comes. Never go on to maximum pressure.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Controlled release",
-      "text": "On tap signal or when appropriate in training, immediately release ankle grips and sit forward to remove spinal extension. Lower opponent's hips gently back to mat and allow them to flatten out completely. Check that training partner is okay before continuing. Never release explosively or allow opponent to drop suddenly.",
+      "text": "On the tap, or after two or three seconds without one, immediately release ankle grips and sit forward to remove spinal extension. Lower opponent's hips gently back to mat and allow them to flatten out completely. Check that training partner is okay before continuing. Never release explosively or allow opponent to drop suddenly.",
       "position": 7
     }
   ],
@@ -117,7 +117,7 @@ description: "How to execute Boston Crab in BJJ. Attacking perspective with setu
       "name": "They pull their knees to their chest during your sit-back—how do you keep finishing pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately increase the forward pull on their ankles while simultaneously sitting back more aggressively to outpace their defensive leg retraction. The key is maintaining the ankle-to-hip distance that creates spinal extension. If they successfully bring their knees under their hips, the submission pressure dissipates entirely. You can also spread their ankles slightly apart which makes it biomechanically harder for them to pull knees to chest. If they continue winning the leg battle, consider transitioning to single leg attacks on the exposed ankle rather than forcing a failed Boston Crab."
+        "text": "Immediately increase the forward pull on their ankles and hold the depth you already have. Do not sit back faster to outpace their legs: the lower spine must not take a jerk. The key is maintaining the ankle-to-hip distance that creates spinal extension. If they successfully bring their knees under their hips, the submission pressure dissipates entirely. You can also spread their ankles slightly apart which makes it biomechanically harder for them to pull knees to chest. If they continue winning the leg battle, consider transitioning to single leg attacks on the exposed ankle rather than forcing a failed Boston Crab."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "How to execute Boston Crab in BJJ. Attacking perspective with setu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Boston Crab from Turtle Attacker",
-  "description": "How to execute Boston Crab in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "A compression hold on the lower back, the Boston Crab from Turtle takes both ankles. Many competition rules restrict it, and release must be controlled.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Boston Crab in BJJ. Attacking perspective with setu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Boston Crab from Turtle",
-      "item": "https://bjjgraph.org/Submissions/Boston-Crab-from-Turtle"
+      "item": "https://bjjgraph.org/Submissions/Boston-Crab/from-Turtle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Boston-Crab-from-Turtle/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Boston-Crab/from-Turtle/Attacker"
     }
   ]
 }
@@ -239,9 +239,9 @@ The Boston Crab is a compression submission that targets the opponent's lumbar s
 2. **Step over opponent's body**: While maintaining ankle control, step one leg over the opponent's back so you are standing over them facing their legs. Your feet should be positioned on either side of their torso. This positioning allows you to control their leg position while preparing for the sit-back motion. Keep your weight distributed to maintain balance. (Timing: 2-3 seconds)
 3. **Turn and position legs**: Turn your body 180 degrees so you are now facing away from the opponent's head while maintaining ankle grips. Position opponent's legs so their shins are controlled against your hips or lower back area. Their knees should be relatively close together. This alignment is critical for proper spinal mechanics when you sit back. (Timing: 3-4 seconds)
 4. **Begin sitting back slowly**: SLOWLY begin to sit your hips back and down, which will naturally elevate the opponent's hips and create extension in their lower back. Keep opponent's ankles controlled close to your body. The further you sit back, the more their spine extends. THIS MUST BE DONE GRADUALLY. Watch for tap signals constantly as opponent may have limited defensive options. (Timing: 4-5 seconds minimum)
-5. **Establish seated control position**: Continue sitting back until you reach a seated position with your weight posted back on your hands or full seated posture. Opponent's legs should be elevated and their lower back creating an arch. Their hips are off the mat and spine is in hyperextension. Maintain steady pressure without increasing - at this point pressure is already significant. (Timing: 3-4 seconds)
-6. **Maintain finishing position with communication**: Hold the finishing position while monitoring opponent closely for tap signals. The submission pressure comes from the sustained spinal extension, not from increasing pressure. Keep opponent's ankles controlled and your hips back. Be prepared for immediate release on any tap signal. In training, hold position briefly only and release proactively before maximum pressure. (Timing: Hold until tap or 2-3 seconds in training)
-7. **Controlled release**: On tap signal or when appropriate in training, immediately release ankle grips and sit forward to remove spinal extension. Lower opponent's hips gently back to mat and allow them to flatten out completely. Check that training partner is okay before continuing. Never release explosively or allow opponent to drop suddenly. (Timing: 3-4 seconds for complete release)
+5. **Establish seated control position**: Continue sitting back until you reach a seated position with your weight posted back on your hands or full seated posture. Opponent's legs should be elevated and their lower back creating an arch. Their hips are off the mat and spine is in hyperextension. If their lower back resists before you sit, stop there: the first resistance is the end. Maintain steady pressure without increasing - at this point pressure is already significant. (Timing: 3-4 seconds)
+6. **Maintain finishing position with communication**: Hold the finishing position while monitoring opponent closely for tap signals. The submission pressure comes from the sustained spinal extension, not from increasing pressure. Keep opponent's ankles controlled and your hips back. Be prepared for immediate release on any tap signal. Hold only briefly, and let go by yourself if no tap comes. Never go on to maximum pressure. (Timing: Hold 2-3 seconds without adding pressure, then let go)
+7. **Controlled release**: On the tap, or after two or three seconds without one, immediately release ankle grips and sit forward to remove spinal extension. Lower opponent's hips gently back to mat and allow them to flatten out completely. Check that training partner is okay before continuing. Never release explosively or allow opponent to drop suddenly. (Timing: 3-4 seconds for complete release)
 
 
 </section>
@@ -268,7 +268,7 @@ The Boston Crab is a compression submission that targets the opponent's lumbar s
 - **Keeping hips low and preventing leg control** (Effectiveness: High) - Your Response: Work to flatten opponent first from turtle using cross-face pressure or other back control techniques before attempting leg isolation. If opponent maintains strong turtle posture, consider alternative submissions. → Leads to [[Positions/Turtle]]
 - **Extracting one leg by pulling knee to chest** (Effectiveness: High) - Your Response: Anticipate leg extraction attempts and secure leg control with proper grips earlier in the sequence. If one leg escapes, transition to single-leg attacks like straight ankle lock or switch to alternative back attack submissions. → Leads to [[Positions/Turtle]]
 - **Rolling to guard or inverting to escape pressure** (Effectiveness: Medium) - Your Response: Maintain strong ankle control and control opponent's hip movement by keeping their legs elevated. If opponent begins rolling, be prepared to transition to leg entanglement positions or back control rather than forcing the Boston Crab. → Leads to [[Positions/Closed Guard]]
-- **Explosive bridging or pushing up to hands and knees** (Effectiveness: Low) - Your Response: Once leg control is established and you have stepped over, explosive bridging becomes difficult for opponent. However, if they generate upward movement, sit back more quickly to elevate their hips and prevent the escape. → Leads to [[Positions/Turtle]]
+- **Explosive bridging or pushing up to hands and knees** (Effectiveness: Low) - Your Response: Once leg control is established and you have stepped over, explosive bridging becomes difficult for opponent. If they do come up, stop sitting back and hold their ankles, or let them go. Never sit back faster to beat them: the lower spine must not take a jerk. → Leads to [[Positions/Turtle]]
 
 
 </section>
@@ -292,7 +292,7 @@ The Boston Crab is a compression submission that targets the opponent's lumbar s
 ### 3. Sitting back too far or leaning too far backward
 
 - **Consequence**: Excessive spinal hyperextension beyond safe limits, increased injury risk, loss of control if you lose balance
-- **Correction**: Sit back only until opponent shows submission pressure. You do not need to lean all the way back. Maintain a sustainable seated posture where you can control the pressure level and respond to tap signals immediately.
+- **Correction**: Sit back only until the lower back gives the first resistance, and hold there. You do not need to lean all the way back. Maintain a sustainable seated posture where you can control the pressure level and respond to tap signals immediately.
 
 ### 4. Attempting from positions without proper leg control
 
@@ -331,7 +331,7 @@ Begin with a cooperative partner lying flat. Practice the step-over sequence and
 Partner assumes turtle position and provides light resistance to leg control attempts. Practice transitioning from crab ride and back control into the Boston Crab step-over sequence. Focus on timing the leg capture when opponent's legs are most accessible. Apply only control-level pressure without approaching finishing depth. Develop the ability to recognize when grips are secure enough to proceed versus when to reset. Alternate between gi and no-gi grips.
 
 **Phase 3: Finishing Mechanics with Progressive Resistance** - Developing finishing sensitivity and pressure calibration
-Partner defends with moderate resistance, including leg retraction and rolling attempts. Practice maintaining ankle control against active defense while applying graduated finishing pressure. The critical skill at this phase is learning to feel the difference between control pressure and finishing pressure through your partner's body tension. Drill transitions to alternative attacks when Boston Crab defense succeeds. Partner should tap early to build trust and allow multiple repetitions.
+Partner defends with moderate resistance, including leg retraction and rolling attempts. Practice maintaining ankle control against active defense while applying graduated finishing pressure. The critical skill at this phase is learning to feel the first resistance in your partner's lower back and to stop there. Drill transitions to alternative attacks when Boston Crab defense succeeds. Partner should tap early to build trust and allow multiple repetitions.
 
 **Phase 4: Live Integration and Chain Attacks** - Integrating Boston Crab into turtle attack system under live conditions
 Positional sparring from turtle top with full resistance. Boston Crab becomes one option within a broader attack chain including back takes, chokes, and other leg attacks. Practice recognizing the specific defensive reactions that expose the legs for Boston Crab entry. Develop the ability to threaten the submission without committing, using it to create openings for other attacks. Full speed transitions but always controlled finishing pressure on the spinal compression phase.

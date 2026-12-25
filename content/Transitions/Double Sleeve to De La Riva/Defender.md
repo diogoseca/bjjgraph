@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve to De La Riva Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and counter the Double Sleeve to De La Riva transition. Recognition cues, grip stripping timing, and passing strategies to prevent DLR establishment from double sleeve guard."
+description: "Defending Double Sleeve to De La Riva, keep the lead leg light enough to pull back. As their hips turn, strip the near sleeve grip or backstep over the hook."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend and counter the Double Sleeve to De La Riva transition. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve to De La Riva Defender",
-  "description": "Defend and counter the Double Sleeve to De La Riva transition. Recognition cues, grip stripping timing, and passing strategies to prevent DLR establishment from double sleeve guard.",
+  "description": "Defending Double Sleeve to De La Riva, keep the lead leg light enough to pull back. As their hips turn, strip the near sleeve grip or backstep over the hook.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend and counter the Double Sleeve to De La Riva transition. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

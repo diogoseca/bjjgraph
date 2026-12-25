@@ -4,7 +4,7 @@
 
 ---
 title: "3-4 Mount | BJJ Position Guide | BJJ Graph"
-description: "Master 3-4 Mount position in BJJ. Complete guide covering asymmetric mount control, submission attacks, and defensive strategies from both top and bottom perspectives."
+description: "The 3-4 Mount crosses one leg over the opponent's torso and posts the other outside. It gives up even balance for quicker moves to S Mount or Technical Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master 3-4 Mount position in BJJ. Complete guide covering asymmetr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3-4 Mount",
-  "description": "Master 3-4 Mount position in BJJ. Complete guide covering asymmetric mount control, submission attacks, and defensive strategies from both top and bottom perspectives.",
+  "description": "The 3-4 Mount crosses one leg over the opponent\u0027s torso and posts the other outside. It gives up even balance for quicker moves to S Mount or Technical Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master 3-4 Mount position in BJJ. Complete guide covering asymmetr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "3-4 Mount", "item": "https://bjjgraph.org/Positions/3-4-Mount" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "3-4 Mount", "item": "https://bjjgraph.org/Positions/Mount/3-4-Mount" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master 3-4 Mount position in BJJ. Complete guide covering asymmetr
   "@type": "DefinedTerm",
   "name": "3-4 Mount",
   "description": "The 3-4 Mount is an asymmetric mount variation where the top player crosses one leg over the opponent's torso while posting the other leg outside, trading symmetric stability for faster transitions to S-mount, technical mount, and armbar attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 
@@ -69,7 +69,7 @@ From the top perspective, 3-4 Mount offers exceptional mobility for transitions 
 
 Strategically, 3-4 Mount functions as a transitional hub within the mount hierarchy rather than a static control position. Top players use it to create submission dilemmas, particularly targeting armbars, Americanas, and collar chokes, while the asymmetric pressure disrupts the opponent's breathing and defensive structure. Bottom players must recognize the configuration quickly and exploit the inherent instability before the top player consolidates to full mount or advances to more dominant variations. Success in this position depends on understanding the geometric and mechanical implications of asymmetric weight distribution.
 
-The position scores 4 points in IBJJF competition when held from top, placing it at the highest tier of positional control. Competition footage shows elite practitioners using 3-4 Mount as a launching point for armbar attacks and back takes, with retention rates averaging 60-75% at advanced levels. The position requires constant dynamic adjustment rather than static pressure, making it particularly effective against opponents who rely on timing-based escapes from traditional mount.
+The position scores 4 points in IBJJF competition when held from top, placing it at the highest tier of positional control. 3-4 Mount is a launching point for armbar attacks and back takes. The position requires constant dynamic adjustment rather than static pressure, making it particularly effective against opponents who rely on timing-based escapes from traditional mount.
 
 </section>
 

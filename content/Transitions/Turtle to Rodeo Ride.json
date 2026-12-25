@@ -1,6 +1,6 @@
 {
   "name": "Turtle to Rodeo Ride",
-  "description": "Master the Transition to Rodeo Ride from turtle top in BJJ. Learn asymmetric control entry, dynamic pressure mechanics, and systematic attack sequencing.",
+  "description": "Turtle to Rodeo Ride trades level chest pressure for your hip across their torso. Hold the near arm, anchor the far side and walk around your posted leg.",
   "tags": [
     "bjj",
     "transition",
@@ -126,7 +126,7 @@
   ],
   "attacker": {
     "name": "Turtle to Rodeo Ride Attacker",
-    "description": "How to execute the Transition to Rodeo Ride from turtle top in BJJ. Step-by-step entry mechanics, grip sequences, and pressure placement for establishing dynamic asymmetric control over a turtled opponent.",
+    "description": "Turtle to Rodeo Ride starts with control of their near arm. Take a far side grip, step your far leg out wide, walk your hips across and sink your weight.",
     "overview": "Executing the Transition to Rodeo Ride requires converting your standard turtle top control into an asymmetric riding position through deliberate angle change, grip establishment, and hip loading. The attacker must shift from a position of even bilateral pressure to one where the hips are loaded onto the opponent's torso from a perpendicular angle, one leg is posted for base, and the near arm is controlled to prevent defensive posting. The transition happens in a narrow timing window—after you have initial turtle control but before the opponent begins an escape sequence. Success depends on reading the opponent's defensive posture, selecting the appropriate grip configuration (gi vs no-gi), and committing to the angle change with enough speed to prevent the opponent from adjusting their defensive structure. The entire entry should flow as one continuous movement rather than a series of discrete steps, with each phase setting up the next.",
     "key_principles": [
       "Commit fully to the angle change—half-measures leave you in a weak position between turtle top and Rodeo Ride",
@@ -405,7 +405,7 @@
   },
   "defender": {
     "name": "Turtle to Rodeo Ride Defender",
-    "description": "How to defend and prevent the Transition to Rodeo Ride from turtle bottom in BJJ. Recognition cues, prevention strategies, and escape sequences for maintaining defensive integrity against dynamic turtle attacks.",
+    "description": "Facing Turtle to Rodeo Ride, deny the near arm first. When they start walking their hips, sit back to guard or granby roll toward their posted leg.",
     "overview": "Defending the Transition to Rodeo Ride requires recognizing the attack in its earliest stages and disrupting the entry before the opponent can establish their perpendicular angle and hip loading. The critical defensive window is narrow—once the opponent has fully established Rodeo Ride with near-arm control, a far-side anchor, and loaded hip pressure, your escape options diminish significantly. Effective defense therefore focuses heavily on prevention: identifying the grip sequence and angle changes that signal a Rodeo Ride entry and countering them before the position is consolidated. Your primary tools are grip fighting to deny the near-arm control, creating movement to prevent the opponent from settling into the angle change, and timing explosive escapes to the moments when the opponent is mid-transition and their control is least stable. Understanding that the attacker must complete several sequential steps (near-arm control, far-side anchor, leg post, hip walk, pressure load) gives you multiple intervention points where disruption is possible.",
     "key_principles": [
       "Deny near-arm control at all costs—this is the attacker's first and most critical setup step",

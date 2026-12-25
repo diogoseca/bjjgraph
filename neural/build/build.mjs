@@ -216,11 +216,7 @@ const entry = `
 // ---- minimal dc-runtime shim (no React, no eval) ----
 // (LEAK1, v1.298.1: a module-level \`__ngRefs\` once kept every ref every app ever made, read by nothing, so a dead app's
 // elements, and through their listeners the app, lived for the page's life: each ref now lives with its app alone)
-const React = {
-  createRef() { return { current: null } },
-  Component: class {},
-}
-;(globalThis).React = React
+const React = { createRef() { return { current: null } } }
 class DCLogic {
   constructor(props) { this.props = props || {}; this.state = {} }
   forceUpdate() { /* template skeleton is static; the app updates the DOM imperatively via refs */ }
@@ -251,38 +247,10 @@ ${wireKeys}
 ${knowledgeProfile}
 ${gameplanDebt}
 
-// Reachable, greppable, and safe from tree-shaking: both files are pure and stateless, so
-// exposing them costs nothing and lets the list UI, the /l recipient path, the unit suite and
-// a paired debugging session all use the SAME functions. Both naming styles are published:
-// the short one reads well at a call site, the ng* one matches the module + the unit tests.
-;(globalThis).NGLists = {
-  version: NG_LIST_WIRE_VERSION,
-  maxItems: NG_LIST_MAX_ITEMS,
-  maxCodeChars: NG_LIST_MAX_CODE_CHARS,
-  nameMax: NG_LIST_NAME_MAX,
-  clipErrors: NG_LIST_CLIP_ERRORS,
-  classifyFailure: ngListClassifyFailure,
-  looksLikeOurCode: ngListLooksLikeOurCode,
-  wireVersionOf: ngListWireVersionOf,
-  encodeOrdinals: ngListEncodeOrdinals,
-  decodeOrdinals: ngListDecodeOrdinals,
-  normalizeOrdinals: ngListNormalizeOrdinals,
-  encodeIds: ngListEncodeIds,
-  decodeIds: ngListDecodeIds,
-  ordinalIndex: ngListOrdinalIndex,
-  shareId: ngListShareId,
-  normalizeLists: ngListsNormalize,
-  mergeLists: ngMergeLists,
-  defaultName: ngListDefaultName,
-  parseSharePath: ngListParseSharePath,
-  shareUrl: ngListShareUrl,
-  ogTitle: ngShareOgTitle,
-  ogDescription: ngShareOgDescription,
-  ngListEncodeOrdinals, ngListDecodeOrdinals, ngListNormalizeOrdinals,
-  ngListEncodeIds, ngListDecodeIds, ngListOrdinalIndex, ngListShareId,
-  ngListsNormalize, ngMergeLists, ngListDefaultName, ngListParseSharePath,
-  ngListShareUrl, ngShareOgTitle, ngShareOgDescription,
-}
+// The codec's functions the browser journeys call to read or make a share code inside the page. Nothing that ships reads this
+// global: the app calls them by name in this scope, the share preview (functions/) and the units import the modules themselves.
+// So it lists what the journeys use and no more, and a function only this list named leaves the bundle with its line.
+;(globalThis).NGLists = { ngListEncodeOrdinals, ngListDecodeOrdinals, ngListEncodeIds, ngListDecodeIds, ngListShareId }
 /* ---- end share-link list codec + store ---- */
 
 /* ---- begin belt.src.js (the belt a player wears: rule, stripes, cross-device merge) ---- */
@@ -499,6 +467,11 @@ await build({
   entryPoints: [R("src/belt-art.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/belt-art.js"), logLevel: "info",
   define: { NG_BELT_CSS_BUILD: JSON.stringify(beltCSS) },
+});
+// The marks for the linked dots out of sight (EDGE1, v1.428.0): fetched with the belt's drawing (`_ensureBeltArt`), never on boot.
+await build({
+  entryPoints: [R("src/edge-line.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/edge-line.js"), logLevel: "info",
 });
 
 // Independent article renderer: requested on reading intent or after the real first hand.

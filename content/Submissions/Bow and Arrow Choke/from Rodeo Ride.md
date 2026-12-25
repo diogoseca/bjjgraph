@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Rodeo Ride | BJJ Submission | BJJ Graph"
-description: "Master the Bow and Arrow Choke from Rodeo Ride. Learn gi lapel choke setup, cross-collar grip mechanics, and finishing details from this advanced turtle attack position."
+description: "From Rodeo Ride, the Bow and Arrow Choke takes a deep cross collar while you hold the near arm. Shift your hips, hook the far leg and stretch them out."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke from Rodeo Ride. Learn gi lapel cho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Rodeo Ride",
-  "description": "Master the Bow and Arrow Choke from Rodeo Ride. Learn gi lapel choke setup, cross-collar grip mechanics, and finishing details from this advanced turtle attack position.",
+  "description": "From Rodeo Ride, the Bow and Arrow Choke takes a deep cross collar while you hold the near arm. Shift your hips, hook the far leg and stretch them out.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Bow and Arrow Choke from Rodeo Ride. Learn gi lapel cho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Rodeo Ride", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Rodeo-Ride" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Rodeo Ride", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Rodeo-Ride" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Bow and Arrow Choke from Rodeo Ride. Learn gi lapel cho
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Rodeo Ride",
   "description": "The Bow and Arrow Choke from Rodeo Ride is a gi blood choke that converts dynamic turtle-attack control into a deep cross-collar lapel grip, then uses opposing collar-pull and far-leg tension to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -246,11 +246,11 @@ This variant is particularly effective in competition because it chains naturall
 
 - Sit-back to closed guard recovery during the attacker's grip transition phase when near-arm control is released
 
-- Granby roll away from the choking direction to invert and face the attacker, breaking the bow and arrow angle
+- Granby roll away from the choking direction to invert and face the attacker, only while the collar grip is still shallow; with a deep collar the roll tightens the choke
 
 - Two-on-one collar grip strip followed by immediate turtle re-establishment with improved defensive posture
 
-- Explosive stand-up when the attacker commits both hands to collar and leg grips, sacrificing their Rodeo Ride base
+- Stand-up in the moment the attacker lets go to reach for the leg, while the collar grip is still shallow; once both grips are in, tap
 
 
 </section>

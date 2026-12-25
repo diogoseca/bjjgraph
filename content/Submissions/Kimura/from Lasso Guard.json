@@ -1,6 +1,6 @@
 {
   "name": "Kimura from Lasso Guard",
-  "description": "Master the Kimura shoulder lock from Lasso Guard top position. Learn setup mechanics, figure-four grip details, finishing sequences, and defensive counters.",
+  "description": "The Kimura from Lasso Guard is the top player's answer to the free hand. Flatten them, thread a figure four on the arm outside the lasso and turn it back.",
   "summary": "The Kimura from Lasso Guard is a figure-four shoulder lock the top player applies to the bottom player's exposed non-lasso arm, using internal rotation to attack the shoulder while simultaneously threatening to clear the lasso and pass.",
   "tags": [
     "bjj",
@@ -127,7 +127,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Standing Kimura from Lasso Guard",
-      "description": "When the top player stands to address the lasso, the guard player's extended non-lasso arm becomes more vulnerable. The standing player drops their weight onto the exposed arm and locks the figure-four from a standing base, using gravity to assist the rotational finish.",
+      "description": "When the top player stands to address the lasso, the guard player's extended non-lasso arm becomes more vulnerable. The standing player controls the exposed arm, locks the figure-four from a standing base, comes down without falling onto the arm, and only then turns slowly.",
       "when_to_use": "When you stand to pass and notice the opponent's non-lasso arm extended and unprotected"
     },
     {
@@ -138,7 +138,7 @@
   ],
   "attacker": {
     "name": "Kimura from Lasso Guard Attacker",
-    "description": "Learn to execute the Kimura shoulder lock from Lasso Guard top. Complete guide covering grip setup, arm isolation, finishing mechanics, and counter responses.",
+    "description": "The Kimura from Lasso Guard takes the arm they are not using for the lasso. Press your chest down, thread a figure four and turn the arm behind their back.",
     "overview": "Attacking with the Kimura from Lasso Guard top requires recognizing the moment when the bottom player's non-lasso arm becomes vulnerable. The attack capitalizes on the guard player's structural commitment to maintaining the lasso—their focus on sleeve control and shin placement creates a window where the free arm drifts into an exposed position. Success depends on rapid arm isolation, heavy chest pressure to pin the opponent's hips, and controlled rotational finishing mechanics that attack the shoulder joint through the figure-four grip system. The dual-purpose nature of this attack makes it especially valuable: even unsuccessful attempts degrade the opponent's guard by forcing them to release grips or compromise posture to defend.",
     "key_principles": [
       "Identify the vulnerability window when the opponent's non-lasso arm extends for grips, posts, or adjustments before committing to the attack",
@@ -189,7 +189,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled finishing pressure",
-        "description": "Continue the rotational pressure smoothly and progressively until you feel the shoulder reaching its anatomical limit. Monitor the opponent's verbal and physical responses for tap signals throughout the entire finishing phase. The finish comes from steady incremental rotation combined with constant chest pressure that prevents any defensive hip escape or bridge attempt.",
+        "description": "Continue the rotation smoothly and slowly to the first firm resistance in the shoulder: stop there, hold and wait for the tap, verbal or physical. Constant chest pressure prevents any defensive hip escape or bridge attempt while you wait.",
         "timing": "3-5 seconds minimum, never rush"
       }
     ],
@@ -203,7 +203,7 @@
       {
         "counter": "Bridging and rolling toward the Kimura side to relieve rotational pressure and create a scramble",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll while maintaining the figure-four grip, transitioning to a mounted or side control Kimura position where the submission often becomes tighter due to the loss of ground support for the defender's shoulder",
+        "your_response": "Follow the roll while maintaining the figure-four grip, without turning the arm, transitioning to a mounted or side control Kimura position where the submission often becomes tighter due to the loss of ground support for the defender's shoulder",
         "targets_outcome": "Lasso Guard/Top"
       },
       {
@@ -276,7 +276,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Lasso Guard primarily attack?",
-        "answer": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule ligaments, and the glenoid labrum. The rotational force applied through the figure-four grip exceeds the shoulder's range of internal rotation, creating simultaneous pressure on all of these structures.",
+        "answer": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule ligaments, and the glenoid labrum. The rotational force applied through the figure-four grip takes the shoulder to the end of its internal rotation, creating simultaneous pressure on all of these structures.",
         "safety_critical": true,
         "answer_line": "Shoulder joint (rotator cuff)",
         "distractors": {
@@ -321,7 +321,7 @@
       },
       {
         "question": "What is the proper speed for applying rotational pressure during the Kimura finish?",
-        "answer": "The rotation must be slow and progressive, taking a minimum of three to five seconds in training. This controlled application gives the opponent adequate time to recognize the danger and deliver a clear tap signal. Jerking or spiking the rotation risks catastrophic shoulder injury including rotator cuff tears and labral damage that may require surgical repair and months of recovery.",
+        "answer": "The rotation must be slow and progressive, taking a minimum of three to five seconds. This controlled application gives the opponent adequate time to recognize the danger and deliver a clear tap signal. Jerking or spiking the rotation risks catastrophic shoulder injury including rotator cuff tears and labral damage that may require surgical repair and months of recovery.",
         "safety_critical": true,
         "answer_line": "Slow, 3-5 seconds minimum",
         "distractors": {
@@ -351,7 +351,7 @@
       },
       {
         "question": "Lasso guard top Kimura: they bridge and roll toward the Kimura side—how do you respond?",
-        "answer": "Follow the roll while maintaining the figure-four grip, allowing the momentum to carry you into a mounted or side control Kimura position. Keep your grip locked and elbows tight as you transition through the roll. The opponent's bridge actually improves your finishing position by removing the ground as a brace for their shoulder, often making the submission tighter after the position change.",
+        "answer": "Follow the roll while maintaining the figure-four grip, allowing the momentum to carry you into a mounted or side control Kimura position. Keep your grip locked and elbows tight as you transition through the roll. Do not turn the arm while they roll: the roll loads the shoulder by itself. The lock is often tighter after the roll, so go on slowly.",
         "safety_critical": false,
         "answer_line": "Follow the roll, keep grip",
         "distractors": {
@@ -440,7 +440,7 @@
   },
   "defender": {
     "name": "Kimura from Lasso Guard Defender",
-    "description": "Complete defense guide for the Kimura from Lasso Guard. Learn early recognition cues, arm protection mechanics, escape paths, and safe recovery strategies.",
+    "description": "Playing Lasso Guard, your free arm is the Kimura target. Keep that elbow on your hip, and if they take the wrist, pull back and grip your own lapel.",
     "overview": "Defending against the Kimura from Lasso Guard requires understanding the specific moments of vulnerability that the top player exploits. As the lasso guard player, your commitment to maintaining sleeve control and shin positioning creates windows where your non-lasso arm becomes exposed—particularly when reaching for collar grips, posting on the mat, or adjusting hip angles. Successful defense begins with recognizing the attack early, before the figure-four grip locks, and involves a combination of arm retraction, hip movement, and grip fighting to prevent the top player from establishing the mechanical advantage needed to finish the submission. The critical defensive principle is maintaining elbow connection to your torso at all times, denying the space the attacker needs to thread the figure-four.",
     "key_principles": [
       "Keep your non-lasso elbow connected to your hip or ribs whenever not actively gripping—the Kimura requires space between your arm and body to thread the figure-four",
@@ -473,14 +473,14 @@
       },
       {
         "action": "Release lasso grips entirely and use both hands to fight the figure-four grip while hip escaping",
-        "when_to_use": "When the Kimura is locked and rotational pressure is building beyond what single-hand defense can manage",
+        "when_to_use": "At once when the Kimura is locked and one hand cannot hold it; if the arm turns against both hands, tap",
         "targets_outcome": "Lasso Guard/Top",
         "if_successful": "You break the grip configuration and can work to re-establish a guard position, though the lasso must be rebuilt",
         "risk": "Abandoning the lasso means losing your primary guard structure and potentially facing immediate passing pressure if the grip strip fails"
       },
       {
         "action": "Roll with the Kimura rotation toward the attacker to relieve pressure and create a scramble situation",
-        "when_to_use": "Last resort when rotation has begun and the submission is approaching the finishing range",
+        "when_to_use": "Last resort at the first rotation; if the roll does not relieve the shoulder at once, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "The roll disrupts the attacker's base and may create a scramble opportunity or transition to a less dangerous position",
         "risk": "If the attacker follows the roll while maintaining the grip, you may end up in a worse position with the Kimura still locked from mount or side control"
@@ -498,7 +498,7 @@
       },
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Bridge toward the Kimura side and hip escape during the early rotation phase, pulling your arm free and immediately closing your guard around the attacker's waist before they can transition to passing"
+        "how": "Bridge toward the Kimura side and hip escape before the arm turns, pulling your arm free and immediately closing your guard around the attacker's waist before they can transition to passing"
       }
     ],
     "common_errors": [
@@ -546,7 +546,7 @@
         "answer_line": "As soon as you can't stop rotation",
         "distractors": {
           "plausible": [
-            "Once your lasso hook is cleared",
+            "After one more try to roll out",
             "Only if they step over your head"
           ],
           "trap": [
@@ -615,7 +615,7 @@
       {
         "phase": "Phase 3: Escape from Locked Position",
         "focus": "Bridge, hip escape, and grip fighting under pressure",
-        "description": "Start with partner's figure-four already locked at 50% tightness with no rotation. Practice bridging toward the Kimura side, hip escaping to create space, and fighting the grip to extract your arm. Develops the defensive muscle memory needed when early prevention fails."
+        "description": "Start with partner's figure-four already locked at 50% tightness with no rotation. Practice bridging toward the Kimura side, hip escaping to create space, and fighting the grip to extract your arm. Develops the defensive muscle memory needed when early prevention fails. Partner turns nothing; tap as soon as your shoulder begins to turn."
       },
       {
         "phase": "Phase 4: Live Defense Integration",

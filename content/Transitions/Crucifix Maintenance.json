@@ -1,6 +1,6 @@
 {
   "name": "Crucifix Maintenance",
-  "description": "Master Crucifix Maintenance in BJJ. Learn systematic control adjustments to retain arm-trapping dominance and prevent escapes for submission setups.",
+  "description": "Crucifix Maintenance keeps both arms trapped: re-squeeze the leg triangle, hold the far arm, stay heavy on their back and tighten before they move.",
   "summary": "Crucifix Maintenance is the set of active control adjustments — re-squeezing the leg triangle, securing the far arm, and pinning the upper back — used to retain the crucifix's bilateral arm trap against escapes while setting up chokes and arm attacks.",
   "tags": [
     "bjj",
@@ -116,7 +116,7 @@
   ],
   "attacker": {
     "name": "Crucifix Maintenance Attacker",
-    "description": "Master crucifix maintenance from the attacker perspective. Systematic control adjustments, escape prevention, and submission setup strategies for dominant arm-trapping retention in BJJ.",
+    "description": "Crucifix Maintenance is your checklist on top: test the triangle on the near arm, secure the far arm, keep your hips at a right angle and add threats.",
     "overview": "Crucifix Maintenance from the attacker's perspective involves the continuous adjustments and controls required to retain bilateral arm isolation against the opponent's escape attempts. The maintenance practitioner must simultaneously manage three control points—the leg triangle on the near arm, hand control on the far arm, and upper body pressure—while reading and preemptively countering escape movements before they develop momentum. Effective maintenance transforms the crucifix from a static hold into a dynamic control system where each micro-adjustment progressively tightens the position and creates submission opportunities. The attacker's goal is not merely to hold position but to systematically degrade the opponent's remaining escape capability until finishing becomes inevitable.",
     "key_principles": [
       "Active maintenance requires constant micro-adjustments rather than static holding—the crucifix is a dynamic control system that degrades without continuous attention",
@@ -408,7 +408,7 @@
   },
   "defender": {
     "name": "Crucifix Maintenance Defender",
-    "description": "Defend against crucifix maintenance in BJJ. Recognition cues, systematic escape timing, and counter-strategies to dismantle arm-trapping control and recover position.",
+    "description": "Under Crucifix Maintenance both your arms are caught. Guard the neck first, then attack the far arm grip, and move when they shift weight or reach for a choke.",
     "overview": "Defending against Crucifix Maintenance means systematically dismantling the opponent's three-point control structure—leg triangle, far arm grip, and chest pressure—to recover a survivable position. The defender faces an extreme asymmetric disadvantage where both arms are compromised, neck attacks are imminent, and explosive movements typically tighten the position rather than breaking it. Success requires identifying the maintenance windows where the attacker adjusts their controls, and converting those brief openings into progressive escape momentum. The hierarchy of defensive priorities is clear: protect the neck first, then work to free the most accessible arm, then execute positional recovery before the attacker can re-establish full control.",
     "key_principles": [
       "Protect the neck as absolute first priority—surviving position is meaningless if you are submitted during the escape attempt",

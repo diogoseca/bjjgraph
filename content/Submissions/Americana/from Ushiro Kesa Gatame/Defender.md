@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Ushiro Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "Complete defensive guide against the Americana from Ushiro Kesa Gatame, covering recognition cues, grip defense, escape paths, and guard recovery options."
+description: "In Ushiro Kesa Gatame you cannot frame on their face. Against the Americana, hold your own belt, lapel or far hip so they cannot pull your far arm away."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Complete defensive guide against the Americana from Ushiro Kesa Ga
       "name": "What is the safest approach to tapping when caught in the Americana from Ushiro Kesa Gatame?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap early and clearly using multiple simultaneous signals. Use your free hand to tap firmly on the attacker's body or the mat at least two times while giving a verbal tap by saying 'tap' clearly. If your free hand is trapped, use foot taps on the mat. Never try to tough out a locked Americana in training because the shoulder joint can sustain permanent damage within seconds once the rotational limit is reached, potentially requiring months of recovery."
+        "text": "Tap early and clearly using multiple simultaneous signals. Use your free hand to tap firmly on the attacker's body or the mat at least two times while giving a verbal tap by saying 'tap' clearly. If your free hand is trapped, use foot taps on the mat. Never try to tough out a locked Americana because the shoulder joint can sustain permanent damage within seconds once the rotational limit is reached, potentially requiring months of recovery."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Complete defensive guide against the Americana from Ushiro Kesa Ga
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Ushiro Kesa Gatame Defender",
-  "description": "Complete defensive guide against the Americana from Ushiro Kesa Gatame, covering recognition cues, grip defense, escape paths, and guard recovery options.",
+  "description": "In Ushiro Kesa Gatame you cannot frame on their face. Against the Americana, hold your own belt, lapel or far hip so they cannot pull your far arm away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Complete defensive guide against the Americana from Ushiro Kesa Ga
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Ushiro Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Ushiro-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Ushiro-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Ushiro-Kesa-Gatame/Defender"
     }
   ]
 }
@@ -223,7 +223,7 @@ Defending the Americana from Ushiro Kesa Gatame demands immediate recognition of
 - Anchor your far arm to your own body by gripping your belt, lapel, or far hip to prevent the attacker from isolating it
 - Keep the elbow bent at ninety degrees and tight to your body rather than extending the arm, which exposes you to a kimura transition
 - Time bridge and hip escape attempts for moments when the attacker lifts chest pressure to work on arm control
-- Tap early and clearly when the shoulder reaches its rotational limit—there is no benefit to testing your joint integrity in training
+- Tap early and clearly before the shoulder reaches its rotational limit—there is no benefit to testing your joint integrity
 - Combine grip defense with systematic hip escapes rather than relying on either strategy in isolation
 
 
@@ -277,7 +277,7 @@ Defending the Americana from Ushiro Kesa Gatame demands immediate recognition of
 
 - Bridge toward trapped arm side to create space, execute hip escape, insert knee for half guard recovery
 - Grip fight to prevent wrist isolation, then turn into the attacker to close distance and work to recover closed guard or half guard
-- If figure-four is locked but rotation has not begun, straighten the arm explosively while bridging simultaneously to break the grip configuration
+- If figure-four is locked but rotation has not begun, straighten the arm steadily while bridging to break the grip configuration
 
 
 </section>
@@ -324,7 +324,7 @@ Use active grip fighting to prevent wrist isolation and anchor your far arm firm
 ### 4. Delaying the tap when the shoulder reaches its rotational limit
 
 - **Consequence**: Serious risk of rotator cuff tear, labral damage, shoulder dislocation, or long-term joint instability that can require months of recovery and surgery
-- **Correction**: Tap immediately and clearly when you feel significant pressure on the shoulder joint. In training always tap early rather than late—there is no benefit to testing your shoulder's structural limits against a locked Americana
+- **Correction**: Tap immediately and clearly when you feel pressure on the shoulder joint that you cannot stop at once. Always tap early rather than late—there is no benefit to testing your shoulder's structural limits against a locked Americana
 
 
 
@@ -343,7 +343,7 @@ Partner establishes reverse kesa and randomly alternates between Americana setup
 Partner attempts the full Americana sequence at moderate pace while you focus exclusively on grip defense including anchoring your arm, grip fighting, and preventing the wrist pin. No hip escapes allowed to isolate and develop the hand fighting skill in isolation.
 
 **Integrated Escape Sequences** - Combining grip defense with hip escapes and guard recovery
-Partner applies the Americana at increasing resistance levels from thirty to seventy-five percent. Practice the full defensive sequence: recognize setup, fight grips, time a bridge when attacker commits weight forward, execute hip escape, recover guard. Reset and repeat each round.
+Partner applies the Americana at increasing resistance levels from thirty to seventy-five percent. Practice the full defensive sequence: recognize setup, fight grips, time a bridge when attacker commits weight forward, execute hip escape, recover guard. Reset and repeat each round. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Live Defensive Sparring** - Full resistance application of all defensive tools
 Positional sparring starting from reverse kesa with the attacker specifically hunting the Americana. Defender works all defensive tools including grip fighting, bridging, hip escapes, and guard recovery under full resistance. Track escape success rate and identify which defensive techniques are most reliable.

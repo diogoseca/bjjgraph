@@ -1,6 +1,6 @@
 {
   "name": "Bridge Escape from Modified Mount",
-  "description": "Master the bridge escape from Modified Mount in BJJ. Learn to exploit asymmetric weight distribution for half guard recovery and systematic escape chains.",
+  "description": "The Bridge Escape from Modified Mount bridges toward their posted leg. As you shrimp out from under them, catch that leg between yours for Half Guard.",
   "tags": [
     "bridge escape",
     "mount escape",
@@ -102,7 +102,7 @@
   ],
   "attacker": {
     "name": "Bridge Escape from Modified Mount Attacker",
-    "description": "Execute the bridge escape from Modified Mount with precise directional mechanics. Step-by-step guide covering timing, hip power generation, posted leg capture, and half guard recovery.",
+    "description": "For the Bridge Escape from Modified Mount, find the posted leg, set your heels by your hips and frame. Bridge that way as they reach for a grip, then shrimp.",
     "overview": "As the attacker executing the bridge escape from Modified Mount, your primary objective is to exploit the directional vulnerability created by the top player's asymmetric weight distribution. The posted leg, while providing excellent stability against bridges from the opposite direction, becomes a structural weakness when force is directed specifically toward it. Your task is to identify the posted leg through tactile recognition, establish proper foot positioning and frames, generate explosive directional hip power, and immediately follow through by capturing the posted leg to establish half guard. This escape requires disciplined sequencing rather than raw explosiveness, as the window for leg capture exists only briefly during the bridge's peak displacement. The technique rewards practitioners who combine precise timing with mechanical efficiency, directing maximum force along the optimal vector rather than simply bridging as hard as possible in a random direction.",
     "key_principles": [
       "Direct all bridge force toward the posted leg side where the top player's structural weakness exists due to extended base",
@@ -383,7 +383,7 @@
   },
   "defender": {
     "name": "Bridge Escape from Modified Mount Defender",
-    "description": "Defend against the bridge escape from Modified Mount. Learn recognition cues, base adjustments, and counter-transitions to maintain dominant top position or advance.",
+    "description": "The Bridge Escape from Modified Mount targets your posted leg. Drive that foot into the mat, keep weight on the knee across their body or settle into Mount.",
     "overview": "Defending against the bridge escape from Modified Mount requires anticipating the directional attack on your posted leg and maintaining structural integrity through proactive base adjustments and weight distribution management. As the defender maintaining top position, you must recognize the early signs of a bridge attempt including feet positioning near hips, frames appearing on your hips, and subtle hip shifting toward your posted leg side. The primary defensive strategy involves absorbing bridge energy through your posted foot while maintaining control through the across-body knee, though you should also be prepared to transition to submission threats or tighter mount variations when the bottom practitioner commits to escape attempts. Understanding that your posted leg is the structural weakness being targeted allows you to proactively manage its positioning, keeping it close enough for stability without overextending, and to threaten submissions that punish bridge attempts before they develop momentum.",
     "key_principles": [
       "Maintain your posted leg at optimal distance from your body, close enough to prevent easy capture but far enough to provide meaningful stability against other escape types",

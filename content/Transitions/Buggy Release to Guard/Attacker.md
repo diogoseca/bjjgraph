@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Release to Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The Buggy loop holder releases the choke, restores inside frames, and inserts a knee to recover bottom half guard while keeping the neck and raised knee unloaded."
+description: "With Buggy Release to Guard, take the pressure off the choke first, then open your loop without pulling the raised leg. Frame the gap and bring a knee inside."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The Buggy loop holder releases the choke, restores inside frames, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Release to Guard Attacker",
-  "description": "The Buggy loop holder releases the choke, restores inside frames, and inserts a knee to recover bottom half guard while keeping the neck and raised knee unloaded.",
+  "description": "With Buggy Release to Guard, take the pressure off the choke first, then open your loop without pulling the raised leg. Frame the gap and bring a knee inside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "The Buggy loop holder releases the choke, restores inside frames, 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

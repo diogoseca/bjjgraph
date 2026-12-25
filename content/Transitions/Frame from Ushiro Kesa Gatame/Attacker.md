@@ -4,7 +4,7 @@
 
 ---
 title: "Frame from Ushiro Kesa Gatame Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Step-by-step guide to executing the frame escape from Ushiro Kesa Gatame. Master framing mechanics, hip escape timing, and systematic guard recovery from reverse pin."
+description: "The Frame from Ushiro Kesa Gatame uses bone, not muscle, while your near arm stays bent and tight. Reset the frame after each hip escape to reach Half Guard."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Step-by-step guide to executing the frame escape from Ushiro Kesa 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame from Ushiro Kesa Gatame Attacker",
-  "description": "Step-by-step guide to executing the frame escape from Ushiro Kesa Gatame. Master framing mechanics, hip escape timing, and systematic guard recovery from reverse pin.",
+  "description": "The Frame from Ushiro Kesa Gatame uses bone, not muscle, while your near arm stays bent and tight. Reset the frame after each hip escape to reach Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Step-by-step guide to executing the frame escape from Ushiro Kesa 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

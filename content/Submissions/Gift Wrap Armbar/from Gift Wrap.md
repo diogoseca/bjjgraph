@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Armbar from Gift Wrap | BJJ Submission | BJJ Graph"
-description: "Master the Gift Wrap Armbar in BJJ. Complete guide to attacking the isolated arm from gift wrap control with finishing mechanics, defenses, and safety."
+description: "The Gift Wrap Armbar attacks their free arm while the other stays trapped across their body. Threaten a choke, take the wrist and swing your leg over."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Gift Wrap Armbar in BJJ. Complete guide to attacking th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Armbar from Gift Wrap",
-  "description": "Master the Gift Wrap Armbar in BJJ. Complete guide to attacking the isolated arm from gift wrap control with finishing mechanics, defenses, and safety.",
+  "description": "The Gift Wrap Armbar attacks their free arm while the other stays trapped across their body. Threaten a choke, take the wrist and swing your leg over.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Gift Wrap Armbar in BJJ. Complete guide to attacking th
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Gift Wrap Armbar from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar-from-Gift-Wrap" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Gift Wrap Armbar from Gift Wrap", "item": "https://bjjgraph.org/Submissions/Gift-Wrap-Armbar/from-Gift-Wrap" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the Gift Wrap Armbar in BJJ. Complete guide to attacking th
   "@type": "DefinedTerm",
   "name": "Gift Wrap Armbar from Gift Wrap",
   "description": "The Gift Wrap Armbar is a joint lock that hyperextends the opponent's free elbow from gift wrap back control, exploiting the trapped arm to strip away half their armbar defense for a high-percentage finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -271,7 +271,7 @@ Strategically, the Gift Wrap Armbar functions as part of a broader submission ch
 
 - Stack forward and drive your weight onto the attacker to prevent hip elevation, then work to extract the arm while maintaining forward pressure
 
-- Hitchhiker escape by rotating toward the trapped arm and spinning your elbow out of the hyperextension plane, though this is harder with the gift wrap limiting support from the trapped arm
+- While your arm is still bent: hitchhiker escape by rotating toward the trapped arm and spinning your elbow out of the hyperextension plane, though this is harder with the gift wrap limiting support from the trapped arm
 
 
 </section>

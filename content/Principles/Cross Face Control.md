@@ -79,7 +79,7 @@ description: "Cross face control uses upper-body contact to limit an opponent’
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Cross Face Control", "item": "https://bjjgraph.org/Principles/Cross-Face-Control"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Cross face control uses upper-body contact to limit an opponent’
   "@type": "DefinedTerm",
   "name": "Cross Face Control",
   "description": "Cross face control uses the arm and shoulder across the opponent’s head to limit turning and support a top pin.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

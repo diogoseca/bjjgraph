@@ -1,7 +1,7 @@
 {
   "name": "Counter from Estima Lock",
   "summary": "The Counter from Estima Lock is a defensive escape from the bottom of an inverted footlock that counter-rotates the trapped ankle, breaks the figure-four grip, and recovers open guard before the ankle and Achilles tendon are compromised.",
-  "description": "Master the Counter from Estima Lock in BJJ. Complete guide to counter-rotation mechanics, systematic grip breaking, and guard recovery from inverted footlock.",
+  "description": "The Counter from Estima Lock turns the trapped ankle against the twist, frames on their hips and breaks the grip before you pull the foot free.",
   "tags": [
     "bjj",
     "transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Counter from Estima Lock Attacker",
-    "description": "Master the attacker perspective for countering the Estima Lock in BJJ. Step-by-step guide to counter-rotation, grip breaking, framing, and guard recovery from inverted footlock.",
+    "description": "Counter from Estima Lock is your way out from the bottom: counter-rotate the ankle, put your hands on their hips and hip escape as the grip comes apart.",
     "overview": "Executing the Counter from Estima Lock requires a systematic approach to escaping one of the most dangerous inverted footlock positions in grappling. As the person caught in the Estima Lock bottom position, your priority sequence begins with immediate ankle protection through counter-rotation, progresses through strategic framing and grip disruption, and concludes with controlled foot extraction and guard recovery. The technique demands calm execution under significant submission pressure, where panic or explosive movements can worsen joint strain and lead to injury. Understanding the specific mechanical vulnerabilities of the Estima Lock's figure-four grip configuration is essential for efficient escape, and the entire sequence must be executed with awareness that the opponent will actively adjust to maintain control throughout your escape attempt.",
     "key_principles": [
       "Counter-rotate the ankle immediately upon recognizing the Estima Lock grip to reduce strain on the joint and Achilles tendon before attempting extraction",
@@ -186,7 +186,7 @@
       {
         "counter": "Opponent switches to toe hold grip when your counter-rotation exposes toes",
         "effectiveness": "Medium",
-        "your_response": "Recognize the grip change and apply boot defense by pointing toes and flexing ankle; address the new submission threat before continuing escape sequence",
+        "your_response": "Recognize the grip change and apply boot defense by pulling your toes up toward your shin; address the new submission threat before continuing escape sequence",
         "targets_outcome": "Estima Lock Control/Bottom"
       }
     ],
@@ -261,8 +261,8 @@
       },
       {
         "question": "In the Estima Lock, what signs mean you should tap rather than keep escaping?",
-        "answer": "Tap immediately when you experience sharp pain in the ankle joint or Achilles tendon, feel the ankle being twisted beyond normal range of motion, lose the ability to counter-rotate effectively, or recognize that the opponent's mechanical completion of the lock leaves no viable escape angle. Preserving joint health and training longevity always takes priority over escaping any single submission attempt.",
-        "answer_line": "Sharp pain or ankle at end range",
+        "answer": "Tap immediately when you lose the ability to counter-rotate effectively, feel the ankle being twisted toward the end of its range, or recognize that the opponent's mechanical completion of the lock leaves no viable escape angle. Do not wait for sharp pain. Preserving joint health and training longevity always takes priority over escaping any single submission attempt.",
+        "answer_line": "You can no longer counter-rotate",
         "distractors": {
           "plausible": [
             "Only tap when the knee feels pain",
@@ -345,8 +345,8 @@
       },
       {
         "question": "They switch from the Estima Lock to a toe hold mid-escape. How does your defense change?",
-        "answer": "Switch immediately from counter-rotation to boot defense by pointing your toes and flexing your ankle to prevent the toe hold grip from achieving proper rotational angle on the metatarsals. The toe hold attacks a different mechanical axis than the Estima Lock, requiring adjusted ankle positioning and different grip-fighting angles. Address the new submission threat before continuing your escape sequence, as the grip transition creates a momentary window where neither submission is fully consolidated.",
-        "answer_line": "Point toes, flex ankle vs toe hold",
+        "answer": "Switch immediately from counter-rotation to boot defense by pulling your toes up toward your shin to prevent the toe hold grip from achieving proper rotational angle on the metatarsals. The toe hold attacks a different mechanical axis than the Estima Lock, requiring adjusted ankle positioning and different grip-fighting angles. Address the new submission threat before continuing your escape sequence, as the grip transition creates a momentary window where neither submission is fully consolidated.",
+        "answer_line": "Pull toes up against the toe hold",
         "distractors": {
           "plausible": [
             "Keep counter-rotating the same",
@@ -358,7 +358,7 @@
         }
       }
     ],
-    "safety_considerations": "The Estima Lock attacks the ankle joint and Achilles tendon with rotational force that can cause serious ligament and tendon injury. Always tap early when pressure reaches dangerous levels rather than risking structural damage. During training, communicate clearly with partners about pressure levels and maintain controlled movements throughout escape attempts to prevent self-injury from explosive reactions. Never continue escaping when sharp pain indicates the lock has been mechanically completed. Ankle injuries from inverted footlocks can require months of recovery and significantly impact training consistency.",
+    "safety_considerations": "The Estima Lock attacks the ankle joint and Achilles tendon with rotational force that can cause serious ligament and tendon injury. Always tap early when pressure reaches dangerous levels rather than risking structural damage. During training, communicate clearly with partners about pressure levels and maintain controlled movements throughout escape attempts to prevent self-injury from explosive reactions. Never continue escaping once you can no longer counter-rotate; if you feel sharp pain, you are already late: tap. Ankle injuries from inverted footlocks can require months of recovery and significantly impact training consistency.",
     "clips": [
       {
         "id": "ESNrUEVZOL8",
@@ -374,7 +374,7 @@
   },
   "defender": {
     "name": "Counter from Estima Lock Defender",
-    "description": "Defend against Counter from Estima Lock attempts in BJJ. Strategies for maintaining Estima Lock control, grip adjustment, and transitioning when opponent initiates escape.",
+    "description": "With the lock on, expect the Counter from Estima Lock to make space. Keep both hands on your grip, follow their hips, and pass if you must let go.",
     "overview": "Defending against the Counter from Estima Lock means maintaining your submission control when your opponent initiates a systematic escape from the bottom Estima Lock position. As the practitioner holding the Estima Lock, your defensive priority is recognizing early escape indicators such as counter-rotation, frame establishment, and free leg activation, then responding with appropriate adjustments to maintain grip integrity, positional pressure, and submission threat. When the primary lock becomes compromised, transitioning to alternative attacks or positional advancement preserves offensive momentum rather than wasting energy forcing an ineffective submission. The defender must balance between finishing the submission and maintaining positional control, choosing the option that offers the highest probability of success based on the current state of the exchange.",
     "key_principles": [
       "Maintain two-handed grip control throughout all escape attempts, never releasing one hand to chase secondary control points",

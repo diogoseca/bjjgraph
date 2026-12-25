@@ -29,8 +29,9 @@
       "type": "string",
       "description": "Accurate description without keyword padding.",
       "minLength": 1,
+      "maxLength": 160,
       "examples": [
-        "Master Kimura Trap System in BJJ. Comprehensive framework connecting control to submissions and back takes. Danaher's systematic approach."
+        "The Kimura Trap System covers dorsal and T kimuras, the grips that defend against them, and switches to other submissions or positions."
       ]
     },
     "tags": {

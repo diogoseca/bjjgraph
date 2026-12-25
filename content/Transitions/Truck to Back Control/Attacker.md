@@ -4,7 +4,7 @@
 
 ---
 title: "Truck to Back Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Truck to Back Control transition with precise hook insertion timing and seatbelt transfer. Systematic guide to converting truck entanglement into dominant 4-point back position."
+description: "Truck to Back Control trades the leg entanglement for both hooks. Let go of the boot to set the lower one, heels to the hip crease and feet uncrossed."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Truck to Back Control transition with precise hook ins
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck to Back Control Attacker",
-  "description": "Execute the Truck to Back Control transition with precise hook insertion timing and seatbelt transfer. Systematic guide to converting truck entanglement into dominant 4-point back position.",
+  "description": "Truck to Back Control trades the leg entanglement for both hooks. Let go of the boot to set the lower one, heels to the hip crease and feet uncrossed.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the Truck to Back Control transition with precise hook ins
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -295,10 +295,10 @@ As the attacker executing the Truck to Back Control transition, your objective i
 - **Consequence**: Hooks cannot reach proper insertion angle from perpendicular position, resulting in shallow hooks that are immediately stripped or legs that miss the thigh entirely
 - **Correction**: Begin the chest-to-back alignment shift first, sliding from perpendicular toward parallel behind the opponent before attempting hook threading.
 
-### 4. Inserting hooks too shallow with feet barely crossing opponent's midline
+### 4. Inserting hooks too shallow, with only the toes inside opponent's thighs
 
 - **Consequence**: Shallow hooks are easily cleared by the opponent's hands or hip movement, and do not provide sufficient control to prevent rotation or escape
-- **Correction**: Drive hooks deep with feet crossing the opponent's midline, heels pressing into the hip crease. Squeeze knees together to lock the hook position.
+- **Correction**: Drive hooks deep along the inner thighs, feet never crossed, heels pressing into the hip crease. Squeeze knees together to lock the hook position.
 
 ### 5. Rushing the transition without reading the opponent's defensive focus
 

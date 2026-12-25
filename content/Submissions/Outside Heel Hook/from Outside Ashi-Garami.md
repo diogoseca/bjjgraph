@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Outside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from outside ashi-garami with complete finishing mechanics, defensive strategies, and safety protocols for leg lock practitioners."
+description: "The Outside Heel Hook from Outside Ashi-Garami is worked from underneath. Cup the heel, lock a figure four, clamp your elbows and lift your hips as you twist."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from outside ashi-garami with complet
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Outside Ashi-Garami",
-  "description": "Master the outside heel hook from outside ashi-garami with complete finishing mechanics, defensive strategies, and safety protocols for leg lock practitioners.",
+  "description": "The Outside Heel Hook from Outside Ashi-Garami is worked from underneath. Cup the heel, lock a figure four, clamp your elbows and lift your hips as you twist.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the outside heel hook from outside ashi-garami with complet
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Outside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Outside-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Outside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Outside-Ashi-Garami" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the outside heel hook from outside ashi-garami with complet
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook from Outside Ashi-Garami",
   "description": "The outside heel hook from outside ashi-garami is a rotational knee submission that twists the trapped heel laterally from a figure-four entanglement, attacking the ACL and LCL to produce one of no-gi grappling's highest-percentage leg-lock finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -105,7 +105,7 @@ description: "Master the outside heel hook from outside ashi-garami with complet
 
 From the outside ashi-garami entanglement, the attacker's figure-four leg configuration naturally isolates the opponent's leg while their perpendicular body alignment creates rotational leverage against the knee joint. The outside angle provides direct access to the heel, making this a mechanically efficient finishing position that rewards technical precision over raw strength. Because the finish is available directly from a foundational entanglement rather than requiring advancement to saddle or inside ashi first, it sees heavy use across no-gi and submission-only competition.
 
-The attacker cups the opponent's heel with both hands in a figure-four or butterfly grip, then applies controlled rotational force by turning the heel laterally while extending their hips. Because outside ashi-garami attacks from an outside angle, the rotation targets the lateral collateral ligament complex and can compromise the anterior cruciate ligament. This makes the technique exceptionally dangerous and demands strict adherence to safety protocols during training.
+The attacker cups the opponent's heel with both hands in a figure-four or butterfly grip, then applies controlled rotational force by turning the heel laterally while extending their hips. Because outside ashi-garami attacks from an outside angle, the rotation targets the lateral collateral ligament complex and can compromise the anterior cruciate ligament. This makes the technique exceptionally dangerous and demands strict adherence to safety protocols.
 
 Unlike finishing from saddle or inside ashi where both legs are controlled, outside ashi-garami leaves the opponent's far leg free, creating viable escape routes. The attacker must balance maintaining the leg triangle with committing their upper body to the heel hook grip. This tension between control and attack makes timing critical and distinguishes the technique from more dominant finishing positions where positional security allows deliberate finishing attempts.
 
@@ -221,7 +221,7 @@ Unlike finishing from saddle or inside ashi where both legs are controlled, outs
 
 - **Explosive rotation instead of progressive pressure**
   - Consequence: Serious risk of knee injury to training partner due to the speed at which heel hooks cause damage, and the explosive motion telegraphs the finish allowing experienced opponents to defend
-  - Correction: Apply slow steady rotation over a minimum of 5-7 seconds in training, feel for resistance gradually increasing, and stop immediately upon any tap signal
+  - Correction: Apply slow steady rotation over a minimum of 5-7 seconds, in competition too, stop turning at the first firm resistance and hold there, and let go immediately upon any tap signal
 
 
 </section>
@@ -273,7 +273,7 @@ Unlike finishing from saddle or inside ashi where both legs are controlled, outs
 
 - Grip strip on partially established heel cup, immediate leg straightening and extraction before the attacker can re-establish the figure-four lock
 
-- Counter-entangle by establishing your own leg control on the attacker's exposed leg while rolling to neutralize rotational pressure
+- Before the heel turns, counter-entangle by establishing your own leg control on the attacker's exposed leg while rolling with the hold
 
 
 </section>
@@ -284,13 +284,13 @@ Unlike finishing from saddle or inside ashi where both legs are controlled, outs
 ## Variations
 
 
-**Standard heel cup finish**: Classical outside heel hook using a figure-four grip with the near-side hand cupping the heel and the far-side hand threading under to lock. Hip extension drives the breaking pressure while upper body rotation targets the lateral knee structures. (When to use: When you have clean heel access and your opponent has not yet established a boot defense or begun rolling)
+**Standard heel cup finish**: Classical outside heel hook using a figure-four grip with the near-side hand cupping the heel and the far-side hand threading under to lock. Hip extension and upper body rotation work together, slowly, and both stop when the slack is gone. (When to use: When you have clean heel access and your opponent has not yet established a boot defense or begun rolling)
 
 
 **Butterfly grip finish**: Both hands interlace fingers around the heel in a butterfly configuration rather than figure-four. Provides stronger rotational control and is harder to strip but requires both hands to commit simultaneously. (When to use: When opponent is actively grip-fighting and you need maximum grip security before committing to the finish)
 
 
-**Chest-to-foot finish**: Rather than rotating with arms, pull the heel tight to your chest and use your entire torso rotation to apply breaking pressure. This variation generates more torque with less arm fatigue. (When to use: Against larger opponents or when your arm grip is fatiguing during an extended finishing sequence)
+**Chest-to-foot finish**: Rather than rotating with arms, pull the heel tight to your chest and turn slowly with your entire torso, only until the slack is gone. This variation generates more torque with less arm fatigue. (When to use: Against larger opponents or when your arm grip is fatiguing during an extended finishing sequence)
 
 
 

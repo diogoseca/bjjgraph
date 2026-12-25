@@ -4,7 +4,7 @@
 
 ---
 title: "Half Butterfly Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend and counter the Half Butterfly Sweep in BJJ. Recognition cues, defensive strategies, and counter-techniques for the top player facing butterfly hook elevation from half butterfly."
+description: "Against the Half Butterfly Sweep, deny the underhook or whizzer the arm that has it. Keep your hips back and low so the hook cannot lift, then crossface."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend and counter the Half Butterfly Sweep in BJJ. Recognition cu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Half Butterfly Sweep Defender",
-  "description": "Defend and counter the Half Butterfly Sweep in BJJ. Recognition cues, defensive strategies, and counter-techniques for the top player facing butterfly hook elevation from half butterfly.",
+  "description": "Against the Half Butterfly Sweep, deny the underhook or whizzer the arm that has it. Keep your hips back and low so the hook cannot lift, then crossface.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend and counter the Half Butterfly Sweep in BJJ. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

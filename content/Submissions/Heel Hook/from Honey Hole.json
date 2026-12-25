@@ -1,7 +1,7 @@
 {
   "name": "Heel Hook from Honey Hole",
   "summary": "The Heel Hook from Honey Hole is a rotational knee submission finished from the inside leg triangle: you cup the exposed heel and rotate it toward the little toe, twisting the knee ligaments while the entanglement blocks the defensive rotation.",
-  "description": "Master the heel hook finish from Honey Hole. Step-by-step guide with grip mechanics, rotational breaking details, safety protocols, and escape defense.",
+  "description": "The Heel Hook from Honey Hole starts by tightening the inside leg triangle on their thigh. Free the heel, cup it, turn it to the little toe and lift your hips.",
   "tags": [
     "bjj",
     "submission",
@@ -24,7 +24,7 @@
     "gi": 45,
     "nogi": 45
   },
-  "overview": "The heel hook from Honey Hole represents the highest-percentage leg lock finish in modern no-gi grappling. The Honey Hole position, also known as Inside Sankaku or 411, creates an inside leg triangle configuration that traps the opponent's leg and exposes the heel for rotational attack. This specific entanglement provides superior heel access compared to outside ashi garami or standard ashi positions because the inside triangle prevents the primary rotational escape that defends against most heel hooks.\n\nThe finishing mechanics involve a specific grip sequence: securing upper body control to prevent rotation, exposing the heel by stripping the foot free, establishing a cup grip with fingers on top and thumb underneath, then applying rotational force toward the opponent's little toe while using hip extension to amplify breaking pressure. The inside leg triangle maintains knee-line control throughout, ensuring the opponent cannot rotate their knee away from the attack vector.\n\nThis submission is the primary reason Honey Hole is considered one of the most dominant positions in competition. The combination of positional control and direct submission access creates a situation where the defender has extremely limited time to escape before the finish becomes inevitable. The rotational force attacks the ACL, MCL, and LCL simultaneously, making this one of the most dangerous submissions in the sport and demanding strict adherence to safety protocols during training.",
+  "overview": "The heel hook from Honey Hole represents the highest-percentage leg lock finish in modern no-gi grappling. The Honey Hole position, also known as Inside Sankaku or 411, creates an inside leg triangle configuration that traps the opponent's leg and exposes the heel for rotational attack. This specific entanglement provides superior heel access compared to outside ashi garami or standard ashi positions because the inside triangle prevents the primary rotational escape that defends against most heel hooks.\n\nThe finishing mechanics involve a specific grip sequence: securing upper body control to prevent rotation, exposing the heel by stripping the foot free, establishing a cup grip with fingers on top and thumb underneath, then turning slowly toward the opponent's little toe, helped by hip extension, until the slack is gone. The inside leg triangle maintains knee-line control throughout, ensuring the opponent cannot rotate their knee away from the attack vector.\n\nThis submission is the primary reason Honey Hole is considered one of the most dominant positions in competition. The combination of positional control and direct submission access creates a situation where the defender has extremely limited time to escape before the finish becomes inevitable. The rotational force attacks the ACL, MCL, and LCL simultaneously, making this one of the most dangerous submissions in the sport and demanding strict adherence to safety protocols.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -53,7 +53,7 @@
         "recovery_time": "3-6 months, potential permanent mobility issues"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to maximum force in training. NEVER apply sudden rotational force.",
+    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to the point where the slack is gone. NEVER apply sudden rotational force.",
     "tap_signals": [
       "Verbal tap (primary signal)",
       "Physical hand tap on opponent or mat",
@@ -146,15 +146,15 @@
   ],
   "attacker": {
     "name": "Heel Hook from Honey Hole Attacker",
-    "description": "Learn to finish the heel hook from Honey Hole with precise grip mechanics, rotational breaking details, and systematic control-to-submission progressions.",
+    "description": "The Heel Hook from Honey Hole blocks their escape spin with the inside leg triangle. Hold the far leg, wrap four fingers round the heel and bridge to finish.",
     "overview": "The heel hook from Honey Hole is the premier finishing technique in modern leg lock systems. The inside leg triangle configuration creates mechanical imprisonment that prevents the primary rotational escape, giving the attacker direct, unobstructed access to the heel. Your task from this position is methodical: consolidate control, expose the heel, establish the cup grip, and apply progressive rotational force while maintaining the triangle throughout. The position's asymmetric advantage means that once control is established and the heel is captured, the finishing window is measured in seconds. Patience in control and precision in grip placement separate reliable finishers from those who lose position chasing the submission.",
     "key_principles": [
       "Maintain inside leg triangle integrity throughout the entire finishing sequence — any looseness in the triangle allows rotational escape",
       "Control the knee line by keeping your hips tight against the trapped leg, preventing the opponent from aligning their knee with the rotational force",
       "Expose the heel before gripping — strip the foot free from any hiding position by prying with your near-side hand before committing to the cup grip",
-      "Apply rotational force toward the opponent's little toe using your entire body, not just arm strength — hip bridge and torso rotation amplify breaking pressure",
+      "Apply rotational force toward the opponent's little toe using your entire body, not just arm strength — hip bridge and torso rotation multiply the force, so move slowly and stop at the first resistance",
       "Establish upper body control before attacking the heel — gripping their far leg, shorts, or wrist prevents the rotation that defeats most heel hook attempts",
-      "Progress pressure gradually in training — the knee has no pain warning before structural failure, making controlled application essential for partner safety"
+      "Progress pressure gradually — the knee has no pain warning before structural failure, making controlled application essential for partner safety"
     ],
     "setup_requirements": [
       "Inside leg triangle fully secured around opponent's thigh with ankle locked behind their leg, creating the figure-four entanglement that defines the Honey Hole",
@@ -185,7 +185,7 @@
       {
         "step_number": 4,
         "action": "Establish Cup Grip on Heel",
-        "description": "Cup the opponent's heel with your primary hand — four fingers wrap over the top of the heel and thumb hooks underneath the Achilles tendon. The blade of your wrist seats firmly against the heel bone. This grip creates the fulcrum point for rotational breaking pressure.",
+        "description": "Cup the opponent's heel with your primary hand — four fingers wrap over the top of the heel and thumb hooks underneath the Achilles tendon. The blade of your wrist seats firmly against the heel bone. This grip creates the fulcrum point for the turn.",
         "timing": "1 second"
       },
       {
@@ -197,21 +197,21 @@
       {
         "step_number": 6,
         "action": "Apply Rotational Breaking Pressure",
-        "description": "Rotate the heel toward the opponent's little toe by turning your wrists and forearms as a unit while simultaneously drawing your elbows toward your own chest. Engage your lats and back muscles rather than relying on arm strength alone. The rotation should be slow and progressive in training.",
-        "timing": "2-4 seconds in training, controlled progression"
+        "description": "Rotate the heel toward the opponent's little toe by turning your wrists and forearms as a unit while simultaneously drawing your elbows toward your own chest. Engage your lats and back muscles rather than relying on arm strength alone. Turn slowly, and only until the slack is gone: then hold there and wait for the tap.",
+        "timing": "5-7 seconds at least, slowly, then hold"
       },
       {
         "step_number": 7,
         "action": "Hip Bridge to Complete Finish",
-        "description": "Bridge your hips upward while maintaining the rotational grip to amplify breaking pressure through your entire posterior chain. The hip extension creates force multiplication that makes the finish nearly impossible to resist. In training, this is where the tap occurs — release immediately upon any tap signal.",
-        "timing": "1-2 seconds"
+        "description": "The bridge is only for slack that is still left: if the heel already resists, do not bridge at all. It multiplies the force, so raise your hips slowly while keeping the grip, stop at the first resistance, hold and wait for the tap — release immediately upon any tap signal.",
+        "timing": "1-2 seconds, slowly, then hold"
       }
     ],
     "common_counters": [
       {
         "counter": "Hip rotation escape — opponent explosively rotates their hips toward you to align their knee with the rotational force and extract their leg from the triangle",
         "effectiveness": "High",
-        "your_response": "Drive your outside leg deeper across their hip before they initiate rotation. Follow their rotation with your hips, maintaining perpendicular alignment. If they commit heavily, immediately tighten the triangle and accelerate your grip sequence on the heel.",
+        "your_response": "Drive your outside leg deeper across their hip before they initiate rotation. Follow their rotation with your hips, maintaining perpendicular alignment. Tighten the triangle and leave the heel until they lie still: their own turn would load a held knee.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -229,7 +229,7 @@
       {
         "counter": "Counter-entangle into 50-50 — opponent rotates their body and threads their free leg to establish symmetrical 50-50 entanglement, neutralizing your inside position advantage",
         "effectiveness": "High",
-        "your_response": "Prevent the rotation by maintaining heavy hip pressure through your outside leg. If they begin threading their leg, immediately attack the heel hook before the 50-50 is established — the transition creates a momentary window where their heel is exposed.",
+        "your_response": "Prevent the rotation by maintaining heavy hip pressure through your outside leg. If they begin threading their leg, take the heel before the 50-50 is established — the transition creates a momentary window where it is exposed — and turn it as slowly as always.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -242,7 +242,7 @@
       {
         "error": "Using only arm strength for rotational breaking force instead of engaging the full posterior chain",
         "consequence": "Insufficient breaking force allows the opponent to resist and grip-fight their way free, while your arms fatigue rapidly and lose grip integrity",
-        "correction": "Drive rotation through hip bridge and torso turning, treating your arms as rigid connectors between the heel and your core. The lats, back, and hip extensors provide sustainable force that overwhelms grip-fighting defense."
+        "correction": "Drive rotation through hip bridge and torso turning, treating your arms as rigid connectors between the heel and your core. The lats, back, and hip extensors tire far later than the arms, so the turn stays slow and even until the slack is gone, and there you hold."
       },
       {
         "error": "Shallow cup grip where fingers only reach the mid-foot rather than wrapping fully over the heel bone",
@@ -257,7 +257,7 @@
       {
         "error": "Applying explosive rotational force in training rather than slow progressive pressure",
         "consequence": "Catastrophic knee injury to training partner — ACL, MCL, and meniscus damage can occur in under one second with explosive force, potentially ending their training career",
-        "correction": "Apply pressure over a minimum of 5-7 seconds in training, increasing gradually and pausing to allow your partner time to tap. The knee provides no pain warning before structural failure, making slow application a non-negotiable safety requirement."
+        "correction": "Apply pressure over a minimum of 5-7 seconds, in competition too, pausing to allow your partner time to tap, and stop when the slack is gone. The knee provides no pain warning before structural failure, making slow application a non-negotiable safety requirement."
       },
       {
         "error": "Neglecting upper body control and allowing opponent to sit up and rotate their torso toward you",
@@ -284,12 +284,12 @@
       {
         "phase": "Live Application — Positional Sparring",
         "focus": "Finishing against realistic defense and counter-strategies",
-        "description": "Positional sparring from established Honey Hole with partner defending at 70-90% resistance. Practice finishing against grip fighting, boot hiding, rotation attempts, and counter-entanglement. Rounds of 2 minutes — attacker must finish or maintain position, defender escapes or survives. Rotate partners to experience different body types and defensive styles."
+        "description": "Positional sparring from established Honey Hole with partner defending at 70-90% resistance. Practice finishing against grip fighting, boot hiding, rotation attempts, and counter-entanglement. Rounds of 2 minutes — attacker must finish or maintain position, defender escapes or survives. Rotate partners to experience different body types and defensive styles. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       },
       {
         "phase": "Competition Preparation — Chain Attacks",
         "focus": "Submission chains and transitional finishing under full resistance",
-        "description": "Live rounds starting from leg entanglement entries (X-guard, single leg X, ashi garami) flowing into Honey Hole and finishing the heel hook. Practice transitioning to kneebar, toe hold, or calf slicer when the heel hook is defended. Full resistance with experienced training partners. 5-minute rounds with emphasis on reading defensive reactions and selecting the correct chain."
+        "description": "Live rounds starting from leg entanglement entries (X-guard, single leg X, ashi garami) flowing into Honey Hole and finishing the heel hook. Practice transitioning to kneebar, toe hold, or calf slicer when the heel hook is defended. Full resistance with experienced training partners. 5-minute rounds with emphasis on reading defensive reactions and selecting the correct chain. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -310,7 +310,7 @@
       },
       {
         "question": "They rotate their hips toward you as you set the Honey Hole cup grip—what prevents escape?",
-        "answer": "Immediately drive your outside leg deeper across their hip to pin them flat, and follow their rotation with your own hips to maintain perpendicular alignment. Do not release the triangle to chase the rotation — instead, tighten the triangle and accelerate your grip sequence. If they commit heavily to rotation, the heel is momentarily more exposed, so capitalize by securing the cup grip during their movement rather than after they settle.",
+        "answer": "Immediately drive your outside leg deeper across their hip to pin them flat, and follow their rotation with your own hips to maintain perpendicular alignment. Do not release the triangle to chase the rotation — instead, tighten the triangle. If they commit heavily to rotation, the heel is momentarily more exposed, but leave it until they lie still: their own turn would load a held knee. Then set the cup grip.",
         "safety_critical": false,
         "answer_line": "Follow hips, tighten triangle",
         "distractors": {
@@ -340,7 +340,7 @@
       },
       {
         "question": "How do you recognize the point of no escape when finishing the heel hook from Honey Hole?",
-        "answer": "The finish becomes inevitable when three conditions align simultaneously: your cup grip is fully seated on the heel bone with the blade of the wrist contacting directly, your elbows are clamped together trapping the foot against your chest, and your hip bridge begins extending. At this stage, the opponent cannot grip-fight effectively because both your arms form a unified structure, and the rotational force from the hip bridge overwhelms any remaining resistance. This is also the point where training partners should be tapping.",
+        "answer": "The finish becomes inevitable when three conditions align simultaneously: your cup grip is fully seated on the heel bone with the blade of the wrist contacting directly, your elbows are clamped together trapping the foot against your chest, and your hip bridge begins extending. At this stage, the opponent cannot grip-fight effectively because both your arms form a unified structure, and the rotational force from the hip bridge overwhelms any remaining resistance. Here you stop and hold: training partners should be tapping by now.",
         "safety_critical": false,
         "answer_line": "Cup seated, elbows clamped, bridging",
         "distractors": {
@@ -415,22 +415,22 @@
       },
       {
         "question": "In competition, how do you adjust your Honey Hole heel hook finish with the referee watching?",
-        "answer": "In competition, secure the full control sequence before attacking the heel to demonstrate positional dominance and avoid premature stalling calls. Apply the finish decisively but progressively — competition application is faster than training but still controlled, taking 2-3 seconds of escalating pressure. Maintain the position after the tap signal until the referee intervenes. If the opponent does not tap, continue progressive pressure and look for the referee to stop the match. Never release because you assume the opponent should have tapped.",
+        "answer": "In competition, secure the full control sequence before attacking the heel to demonstrate positional dominance and avoid premature stalling calls. Turn as slowly as in training until the slack is gone, and hold there. At the tap signal take all rotation off at once; keep only the position until the referee intervenes. If the opponent does not tap, hold the pressure without increasing it and look for the referee to stop the match. If you feel the knee give, let go.",
         "safety_critical": false,
         "answer_line": "Control first, finish progressively",
         "distractors": {
           "plausible": [
             "Snatch the heel before control",
-            "Ease off if they stiffen up"
+            "Hold the pressure after the tap"
           ],
           "trap": [
-            "Let go the second they grimace"
+            "Crank it when the clock runs down"
           ]
         }
       },
       {
         "question": "They hide the heel deep against their own body in Honey Hole—what submission chain follows?",
-        "answer": "Transition to the kneebar by extending their trapped leg and driving downward pressure on the knee joint. The boot-hiding defense actually straightens the leg and exposes the knee for kneebar finish. If they bend the knee to defend the kneebar, the heel re-emerges for the heel hook. This creates a binary dilemma: straighten the leg to hide the heel and expose the knee, or bend the knee to protect it and expose the heel. Alternate between threats based on their defensive choice.",
+        "answer": "Transition to the kneebar by clamping their trapped leg to your chest. The leg is straight or nearly so by then, so press only slowly, and not at all if it is straight: hold there and wait for the tap. The boot-hiding defense actually straightens the leg and exposes the knee for kneebar finish. If they bend the knee to defend the kneebar, the heel re-emerges for the heel hook. This creates a binary dilemma: straighten the leg to hide the heel and expose the knee, or bend the knee to protect it and expose the heel. Alternate between threats based on their defensive choice.",
         "safety_critical": false,
         "answer_line": "Kneebar, then back to heel hook",
         "distractors": {
@@ -479,7 +479,7 @@
     "key_principles": [
       "React immediately when you feel the inside leg triangle forming — every second of delay exponentially reduces your escape probability",
       "Prevent heel exposure at all costs by tucking your foot and curling your toes toward your own body, denying the attacker access to the cup grip",
-      "Commit fully to escape attempts with explosive force — half-committed escapes fail and burn critical energy while the attacker tightens control",
+      "Commit fully to escape attempts before the heel is held — half-committed escapes fail and burn critical energy while the attacker tightens control; once the heel turns, an explosive move injures the knee: tap",
       "Recognize when escape is no longer viable and tap immediately — the knee provides no pain warning before structural failure occurs",
       "Keep your free leg mobile and actively posting to maintain at least one point of leverage for escape attempts",
       "Align your knee with your toes at all times — if your knee and foot point different directions, you are in maximum danger of ligament damage",
@@ -516,15 +516,15 @@
       },
       {
         "action": "Inversion escape — roll away from opponent while threading free leg to disrupt the triangle",
-        "when_to_use": "When the opponent's triangle is slightly loose during a grip adjustment or transition — requires a momentary window of reduced control",
+        "when_to_use": "When the opponent's triangle is slightly loose during a grip adjustment or transition — requires a momentary window of reduced control, and only while no hand holds your heel",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Extracts your leg from the entanglement and allows you to recover to open guard or half guard",
         "risk": "Failed inversion can worsen your position by giving the opponent a deeper entanglement and better angle for the finish"
       }
     ],
     "escape_paths": [
-      "Explosive hip rotation into 50-50 guard — rotate your entire body toward opponent's legs to establish symmetrical entanglement and neutralize their inside position",
-      "Inversion escape to turtle or open guard — roll away from the opponent while threading your free leg to disrupt the triangle configuration",
+      "Explosive hip rotation into 50-50 guard before the heel is held — rotate your entire body toward opponent's legs to establish symmetrical entanglement and neutralize their inside position",
+      "Inversion escape to turtle or open guard, only before the heel is held — roll away from the opponent while threading your free leg to disrupt the triangle configuration",
       "Grip strip to standing — clear the heel grip with two-on-one fighting, extract your leg during the brief window, and stand up to disengage completely"
     ],
     "favorable_outcomes": [
@@ -552,7 +552,7 @@
       {
         "error": "Half-committed escape attempts using partial rotation or weak hip movement",
         "consequence": "Partial rotation fails to break the triangle and burns energy while the opponent adjusts and tightens control. Subsequent escape attempts become less likely to succeed with each failure.",
-        "correction": "Commit 100% to your chosen escape direction with maximum explosive force. A fully committed escape in the first 2 seconds has far higher success than multiple half-hearted attempts spread over 10 seconds."
+        "correction": "Before the heel is held, commit 100% to your chosen escape direction. Once it is held, no explosive move: tap when it turns. A fully committed escape in the first 2 seconds has far higher success than multiple half-hearted attempts spread over 10 seconds."
       },
       {
         "error": "Allowing the opponent to control both legs by neglecting free leg positioning",
@@ -584,7 +584,7 @@
         "distractors": {
           "plausible": [
             "When sharp pain sets in",
-            "Once your foot is exposed"
+            "After one more pull on the foot"
           ],
           "trap": [
             "Spin hard to beat the finish"
@@ -593,7 +593,7 @@
       },
       {
         "question": "What is the highest-percentage defense when you first feel the Honey Hole triangle forming?",
-        "answer": "Explosive hip rotation toward the opponent's legs to enter 50-50 guard is the highest-percentage escape. This must be executed within 1-2 seconds of feeling the triangle form, before the opponent secures your heel. The rotation neutralizes their inside position advantage by creating symmetrical entanglement. Commit fully with maximum force — partial rotation fails and worsens your position. This escape becomes dramatically less effective once the opponent has upper body control or heel access.",
+        "answer": "Explosive hip rotation toward the opponent's legs to enter 50-50 guard is the highest-percentage escape. This must be executed within 1-2 seconds of feeling the triangle form, before the opponent secures your heel. The rotation neutralizes their inside position advantage by creating symmetrical entanglement. Commit to the turn with your whole body — a partial rotation fails and worsens your position. Once a hand holds your heel, do not try it any more.",
         "safety_critical": false,
         "answer_line": "Rotate hips into 50-50 fast",
         "distractors": {
@@ -608,7 +608,7 @@
       },
       {
         "question": "How should you position your free leg while trapped in the Honey Hole?",
-        "answer": "Keep your free leg actively mobile — use it to post on the mat for escape leverage, push against the opponent's hip to create space, or hook their legs to initiate counter-entanglement into 50-50 guard. Never let the opponent control both legs simultaneously, as this eliminates all escape options. If the opponent reaches for your free leg, that divided attention creates a window to explosively escape with your trapped leg.",
+        "answer": "Keep your free leg actively mobile — use it to post on the mat for escape leverage, push against the opponent's hip to create space, or hook their legs to initiate counter-entanglement into 50-50 guard. Never let the opponent control both legs simultaneously, as this eliminates all escape options. If the opponent reaches for your free leg, that divided attention creates a window to pull your trapped leg out, as long as nobody holds the heel.",
         "safety_critical": false,
         "answer_line": "Keep it active, post or hook",
         "distractors": {
@@ -646,7 +646,7 @@
       {
         "phase": "Escape Mechanics — Building the Response",
         "focus": "Drilling the explosive hip rotation escape and grip-fighting protocols",
-        "description": "From partially established Honey Hole (partner at 30% resistance), practice the explosive hip rotation into 50-50 guard. Focus on committing fully with maximum force in the first 1-2 seconds. Also drill two-on-one grip fighting to prevent heel cup grip. 10 reps per escape technique, gradually increasing partner resistance to 70% over 2 weeks."
+        "description": "From partially established Honey Hole (partner at 30% resistance), practice the explosive hip rotation into 50-50 guard. Focus on turning with your whole body in the first 1-2 seconds, before partner takes the heel; once a hand holds it, stop and start again. Also drill two-on-one grip fighting to prevent heel cup grip. 10 reps per escape technique, gradually increasing partner resistance to 70% over 2 weeks."
       },
       {
         "phase": "Decision Making — When to Escape vs When to Tap",

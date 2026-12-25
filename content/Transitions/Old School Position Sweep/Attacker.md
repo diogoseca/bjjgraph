@@ -4,7 +4,7 @@
 
 ---
 title: "Old School Position Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Old School Position Sweep from half guard lockdown. Step-by-step guide covering underhook mechanics, lockdown extension, sweep timing, and chain attacks when defended."
+description: "In the Old School Position Sweep your shoulder goes under their center of gravity. Time it as they lean forward or fight the Lockdown, and stay chest to chest."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Old School Position Sweep from half guard lockdown. St
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Old School Position Sweep Attacker",
-  "description": "Execute the Old School Position Sweep from half guard lockdown. Step-by-step guide covering underhook mechanics, lockdown extension, sweep timing, and chain attacks when defended.",
+  "description": "In the Old School Position Sweep your shoulder goes under their center of gravity. Time it as they lean forward or fight the Lockdown, and stay chest to chest.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the Old School Position Sweep from half guard lockdown. St
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

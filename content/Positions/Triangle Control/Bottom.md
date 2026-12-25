@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Master Triangle Control Bottom in BJJ. Dominant submission control with 75% advanced finish rate. Complete guide to attacks, transitions, and submissions."
+description: "Triangle Control Bottom is the attacker's side: a shin across the neck, its ankle behind your other knee. If the choke stalls, go to the armbar or omoplata."
 ---
 
 
@@ -70,7 +70,7 @@ description: "Master Triangle Control Bottom in BJJ. Dominant submission control
       "name": "What happens if you crossing legs too low on opponent's back instead of high behind the neck?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Reduces choking pressure significantly and allows opponent to posture up and begin escape sequences The correct approach is: Lock triangle as high as possible behind opponent's neck, pulling their head down while crossing ankles tightly"
+        "text": "Reduces choking pressure significantly and allows opponent to posture up and begin escape sequences The correct approach is: Lock triangle as high as possible behind opponent's neck, pulling their head down while tucking the ankle tight behind the other knee"
       }
     },
     {
@@ -115,7 +115,7 @@ description: "Master Triangle Control Bottom in BJJ. Dominant submission control
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Control Bottom",
-  "description": "Master Triangle Control Bottom in BJJ. Dominant submission control with 75% advanced finish rate. Complete guide to attacks, transitions, and submissions.",
+  "description": "Triangle Control Bottom is the attacker's side: a shin across the neck, its ankle behind your other knee. If the choke stalls, go to the armbar or omoplata.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Triangle Control Bottom in BJJ. Dominant submission control
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Triangle-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Triangle-Control/Bottom"
     }
   ]
 }
@@ -238,7 +238,7 @@ The submission chain available from triangle control represents one of the most 
 
 - Successful isolation of one of opponent's arms inside guard position using arm drag, overhook, or collar sleeve control
 - Breaking of opponent's posture to bring their head and shoulders forward, eliminating vertical base
-- Initial triangle lock with legs secured around neck and shoulder, with ankle crossed behind opponent's neck
+- Initial triangle lock with legs secured around neck and shoulder, with one shin across the back of opponent's neck and its ankle behind the other knee
 - Hip angle adjustment to create proper choking geometry at 30-45 degrees off centerline
 - Control of opponent's head or posture through grips to prevent escape attempts and maintain pressure
 
@@ -251,7 +251,7 @@ The submission chain available from triangle control represents one of the most 
 
 <p class="section-subtitle">What are the key principles for defending Triangle Control?</p>
 
-- Maintain tight triangle lock with ankles crossed behind opponent's neck, squeezing knees together to compress carotid arteries using full leg engagement
+- Maintain tight triangle lock, one shin across the back of opponent's neck and its ankle behind the other knee, squeezing knees together to compress carotid arteries using full leg engagement
 - Keep hips angled 30-45 degrees off centerline with choking leg's knee directed toward trapped shoulder for optimal compression geometry
 - Pull opponent's head down and forward constantly to prevent posture recovery and maintain choking pressure throughout the attack sequence
 - Control the angle by adjusting hip position—too straight reduces choking pressure, proper perpendicular angle maximizes arterial compression
@@ -301,7 +301,7 @@ The submission chain available from triangle control represents one of the most 
 ### 1. Crossing legs too low on opponent's back instead of high behind the neck
 
 - ❌ **Consequence**: Reduces choking pressure significantly and allows opponent to posture up and begin escape sequences
-- ✅ **Correction**: Lock triangle as high as possible behind opponent's neck, pulling their head down while crossing ankles tightly
+- ✅ **Correction**: Lock triangle as high as possible behind opponent's neck, pulling their head down while tucking the ankle tight behind the other knee
 
 ### 2. Maintaining body position parallel to opponent instead of angling off to the side
 

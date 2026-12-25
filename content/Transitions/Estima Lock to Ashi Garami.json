@@ -1,6 +1,6 @@
 {
   "name": "Estima Lock to Ashi Garami",
-  "description": "Master Estima Lock to Ashi Garami transition in BJJ. Step-by-step guide from footlock control to leg entanglement with chain attack strategy.",
+  "description": "Estima Lock to Ashi Garami is for a footlock they are defending. You thread your legs around theirs and only then let go of your figure four.",
   "tags": [
     "bjj",
     "transition",
@@ -87,7 +87,7 @@
   ],
   "attacker": {
     "name": "Estima Lock to Ashi Garami Attacker",
-    "description": "How to execute Estima Lock to Ashi Garami in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Estima Lock to Ashi Garami changes attacks while you still grip: shift your hips, thread your inside leg behind, lay the outside one over, then regrip.",
     "overview": "The Estima Lock to Ashi Garami transition represents a critical pivot point in modern leg lock systems, allowing practitioners to abandon a defended footlock in favor of superior heel hook positioning. When an opponent successfully defends the Estima Lock by counter-rotating their ankle, hiding their heel, or creating sufficient frames, this transition preserves offensive momentum rather than returning to neutral.\n\nThis technique capitalizes on the leg control already established in the Estima Lock position. Rather than forcing an incomplete submission, you release the inverted grip configuration and immediately secure standard ashi garami control—inside leg triangle, outside heel exposure, and hip-to-hip connection. The opponent's defensive focus on the footlock creates a window for repositioning before they can address the new threat vector.\n\nStrategically, this transition embodies the chain-attack philosophy central to effective leg lock systems. The Estima Lock threatens the ankle joint; when that fails, the ashi garami threatens the heel and knee. Opponents cannot defend both simultaneously, creating the positional dilemmas that lead to submission opportunities. Understanding when to abandon the Estima Lock finish in favor of transitional advancement separates effective leg lockers from those who stall in compromised positions.",
     "key_principles": [
       "Recognize defensive success indicators early—counter-rotation, heel hiding, strong frames—before committing to transition",
@@ -386,7 +386,7 @@
   },
   "defender": {
     "name": "Estima Lock to Ashi Garami Defender",
-    "description": "How to defend against Estima Lock to Ashi Garami in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Against Estima Lock to Ashi Garami, move as their hips shift. Pull your knee to your chest and sit up, or shove their far hip with your free leg.",
     "overview": "Defending the Estima Lock to Ashi Garami transition requires understanding that you are at a critical decision point where one submission threat is being exchanged for another. Your opponent has recognized that the Estima Lock finish is failing and is now attempting to convert their existing leg control into ashi garami—a position that threatens heel hooks and knee attacks. The defensive window during this transition is narrow but exploitable, because the attacker must simultaneously release one control system while establishing another.\n\nThe key defensive insight is that the transition creates a brief vulnerability in the attacker's control chain. During the grip release and leg threading phases, the attacker's hold on your leg weakens compared to both the established Estima Lock and the consolidated ashi garami. Your defensive strategy must target this transitional gap by either extracting your leg before the new entanglement locks in, or disrupting the attacker's hip positioning to prevent them from completing the leg triangle. Sitting up aggressively, pulling your knee to your chest, and using your free leg as a pushing frame against their hips are your primary tools.\n\nDefenders who wait passively through the transition typically find themselves in a worse position than the original Estima Lock, because ashi garami offers the attacker heel hook access that the footlock did not. Early recognition and immediate action during the grip change phase offer the highest probability of successful defense and potential guard recovery.",
     "key_principles": [
       "Recognize the transition initiation immediately—the attacker's hip shift toward your trapped leg and their inside leg beginning to thread signals the switch from Estima Lock to ashi garami",

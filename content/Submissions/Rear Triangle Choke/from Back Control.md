@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Triangle Choke from Back Control | BJJ Submission | BJJ Graph"
-description: "Master Triangle Choke from Back Control in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%."
+description: "The Rear Triangle Choke from Back Control begins with a rear naked choke threat. Trap an arm inside, shift your hips and lock a leg over the shoulder."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle Choke from Back Control in BJJ. Complete guide wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Triangle Choke from Back Control",
-  "description": "Master Triangle Choke from Back Control in BJJ. Complete guide with safety protocols, setup, execution. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%.",
+  "description": "The Rear Triangle Choke from Back Control begins with a rear naked choke threat. Trap an arm inside, shift your hips and lock a leg over the shoulder.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Triangle Choke from Back Control in BJJ. Complete guide wit
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke-from-Back-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Triangle Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Rear-Triangle-Choke/from-Back-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master Triangle Choke from Back Control in BJJ. Complete guide wit
   "@type": "DefinedTerm",
   "name": "Rear Triangle Choke from Back Control",
   "description": "The Rear Triangle Choke from Back Control is a blood choke where the attacker isolates one of the defender's arms and laces a leg across the neck, compressing both carotid arteries between thigh and trapped shoulder while retaining back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -232,7 +232,7 @@ The Triangle Choke from Back Control requires precise leg positioning, hip mobil
 
 - **Applying full pressure immediately without giving partner time to tap**
   - Consequence: Risk of causing unconsciousness or serious injury before partner can signal tap
-  - Correction: Always apply pressure slowly and progressively over minimum 4-6 seconds in training. Watch for tap signals continuously and release immediately upon any signal.
+  - Correction: Always apply pressure slowly and progressively over minimum 4-6 seconds. Watch for tap signals continuously and release immediately upon any signal.
 
 - **Attempting triangle without first establishing strong back control**
   - Consequence: Losing dominant position entirely, allowing opponent to escape or reverse position
@@ -260,7 +260,7 @@ The Triangle Choke from Back Control requires precise leg positioning, hip mobil
 
 - When the attacker shifts hips for the leg-over entry, immediately turn toward them to deny the angle and prevent leg insertion
 
-- If the triangle locks, prioritize posture by driving your trapped shoulder into the attacker and extending your spine to create space
+- If the triangle locks, make one try: drive your trapped shoulder into the attacker and straighten up; once both sides of your neck are pressed, tap
 
 - Work the trapped arm toward your hip to extract it from the triangle rather than pulling it straight out which tightens the choke
 
@@ -286,7 +286,7 @@ The Triangle Choke from Back Control requires precise leg positioning, hip mobil
 ### Escape Paths
 
 
-- Turn into the attacker during or after triangle lock to convert rear triangle to front triangle position, then apply standard triangle escapes (posture, stack, arm extraction)
+- Turn into the attacker as the triangle locks, before it chokes, to convert rear triangle to front triangle position, then apply standard triangle escapes (posture, stack, arm extraction)
 
 - Extract trapped arm by walking it toward your hip using small incremental movements while maintaining posture, reducing the triangle to a weak head-only squeeze that can be peeled open
 

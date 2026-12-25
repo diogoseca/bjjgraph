@@ -1,6 +1,6 @@
 {
   "name": "Rolling Back Take from Half Butterfly",
-  "description": "Master the Rolling Back Take from Half Butterfly guard in BJJ. Complete guide to setup, rolling mechanics, and back control entry from this hybrid position.",
+  "description": "The Rolling Back Take from Half Butterfly skips the sweep. Take a deep underhook, lift with your butterfly hook, duck under their arm and roll to their back.",
   "summary": "The Rolling Back Take from Half Butterfly is a bottom-guard attack where the player uses a deep underhook and butterfly-hook elevation to duck beneath the opponent's arm and roll directly into back control, bypassing the sweep.",
   "tags": [
     "bjj",
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Rolling Back Take from Half Butterfly Attacker",
-    "description": "Complete attacking guide for the Rolling Back Take from Half Butterfly. Master underhook setup, rolling mechanics, hook insertion timing, and back control consolidation from this dynamic guard.",
+    "description": "The Rolling Back Take from Half Butterfly needs an underhook reaching their far hip. Roll as their weight shifts, then lock a seatbelt and both hooks.",
     "overview": "Executing the Rolling Back Take from Half Butterfly requires establishing precise control prerequisites before committing to the roll. The attacker must secure a deep underhook reaching past the opponent's armpit, maintain active butterfly hook elevation, and recognize the specific weight distribution patterns that create the window for this technique. The roll itself is a commitment move with limited ability to abort once initiated, making proper setup identification the difference between landing in back control and being stuffed into a worse position. The attacker's primary challenge is threading the needle between sufficient setup depth and commitment timing, as hesitation allows the top player to recognize and counter the attempt while premature commitment without proper prerequisites leads to failed rolls and positional loss.",
     "key_principles": [
       "Establish deep underhook reaching the opponent's far hip before initiating any rolling motion to create the mechanical anchor for rotation",
@@ -361,7 +361,7 @@
   },
   "defender": {
     "name": "Rolling Back Take from Half Butterfly Defender",
-    "description": "Defend the Rolling Back Take from Half Butterfly with early recognition cues, whizzer control, sprawl timing, and systematic prevention strategies to maintain top position.",
+    "description": "The Rolling Back Take from Half Butterfly grows from their underhook. Clamp a whizzer on that arm, sprawl your hips back and close the gap under your armpit.",
     "overview": "Defending the Rolling Back Take from Half Butterfly requires early recognition of the setup sequence and immediate disruption before the roll gains momentum. The top player must monitor the depth of the bottom player's underhook, the elevation angle of their butterfly hook, and any attempt to lower their head beneath your arm. Once the rolling motion initiates, defensive options diminish rapidly, making prevention far more effective than mid-roll recovery. The defender's primary tools include whizzer control to limit underhook depth, forward pressure to prevent head positioning, and sprawling mechanics to counter the rotational momentum. Understanding the specific setup prerequisites allows the top player to intervene at the earliest and most effective stage of the attack sequence.",
     "key_principles": [
       "Monitor underhook depth continuously and apply whizzer counter-pressure the moment it begins deepening past your armpit",

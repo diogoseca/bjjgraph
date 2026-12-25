@@ -4,7 +4,7 @@
 
 ---
 title: "Double Sleeve to Spider | BJJ Technique | BJJ Graph"
-description: "Master the Double Sleeve to Spider Guard transition in BJJ. Learn grip transfer, bicep hook placement, and systematic foot positioning for effective guard control."
+description: "Double Sleeve to Spider moves your feet from their hips to their biceps, one at a time. Your sleeve pulls draw their arms out to meet each new hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Double Sleeve to Spider Guard transition in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Double Sleeve to Spider",
-  "description": "Master the Double Sleeve to Spider Guard transition in BJJ. Learn grip transfer, bicep hook placement, and systematic foot positioning for effective guard control.",
+  "description": "Double Sleeve to Spider moves your feet from their hips to their biceps, one at a time. Your sleeve pulls draw their arms out to meet each new hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Double Sleeve to Spider Guard transition in BJJ. Learn 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Double Sleeve to Spider", "item": "https://bjjgraph.org/Transitions/Double-Sleeve-to-Spider" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Double Sleeve to Spider Guard transition in BJJ. Learn 
   "@type": "DefinedTerm",
   "name": "Double Sleeve to Spider",
   "description": "Double Sleeve to Spider is a gi guard transition where the bottom player slides their feet from the opponent's hips to the biceps one foot at a time, keeping both sleeve grips to upgrade distance control into spider guard's stronger leg-against-arm leverage.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

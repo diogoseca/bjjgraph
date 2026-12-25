@@ -1,6 +1,6 @@
 {
   "name": "Spider to Lasso Guard",
-  "description": "Master the Spider to Lasso Guard transition in BJJ. Learn grip mechanics, shin threading technique, and timing windows to upgrade your open guard game.",
+  "description": "Spider to Lasso Guard keeps the sleeve grip, takes your foot off that bicep and circles it under their arm until your shin lies across the tricep.",
   "summary": "Spider to Lasso Guard is a gi open-guard transition where the bottom player threads one shin under and across the opponent's sleeve-controlled arm, upgrading foot-on-bicep spider pressure into a deep lasso lever that traps the limb.",
   "tags": [
     "bjj",
@@ -113,7 +113,7 @@
   ],
   "attacker": {
     "name": "Spider to Lasso Guard Attacker",
-    "description": "Master the Spider to Lasso Guard transition from the attacker perspective. Step-by-step guide to grip mechanics, threading technique, timing, and common counters for upgrading guard control.",
+    "description": "Spider to Lasso Guard is timed to their fight against your other hook. Circle your foot under the arm, lay the shin on the tricep and pull the sleeve.",
     "overview": "From Spider Guard Bottom, the transition to Lasso Guard represents a strategic upgrade in your guard control hierarchy. By threading your shin underneath and across the opponent's arm while maintaining your sleeve grip, you convert simple bicep pressure into a powerful lever system that dramatically restricts the top player's ability to pass. This transition requires precise timing and grip coordination, as the brief window during leg threading creates vulnerability that the opponent can exploit. Mastering this entry is essential for any serious gi guard player, as it allows you to reactively escalate control whenever the opponent begins settling against your spider guard or attempts to break your foot-on-bicep pressure.",
     "key_principles": [
       "Maintain sleeve grip tension throughout the entire threading motion to prevent the opponent from retracting their arm during the transition window",
@@ -367,7 +367,7 @@
   },
   "defender": {
     "name": "Spider to Lasso Guard Defender",
-    "description": "Defend against the Spider to Lasso Guard transition in BJJ. Learn recognition cues, counter timing, grip breaking, and passing strategies to prevent guard upgrades.",
+    "description": "Spider to Lasso Guard shows itself when a foot leaves your bicep. Break the sleeve grip, or pull that elbow to your hip so no shin can thread under the arm.",
     "overview": "As the top player facing a Spider to Lasso Guard transition, your primary concern is preventing the bottom player from upgrading their control system. The moment you recognize the bottom player releasing foot pressure on one bicep to begin threading their leg underneath your arm, you have a narrow window to counter before the lasso establishes and dramatically restricts your passing options. Understanding the transition mechanics allows you to exploit the vulnerability created during the threading motion, either by stripping the sleeve grip, pulling your arm free, or applying forward pressure to disrupt the bottom player's hip positioning and guard structure. Successful defense requires immediate recognition and decisive action within the first one to two seconds of the transition attempt.",
     "key_principles": [
       "Recognize the transition early by monitoring for the release of foot pressure on one bicep combined with tightening of the sleeve grip on the same arm",

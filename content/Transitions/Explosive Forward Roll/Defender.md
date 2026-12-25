@@ -4,7 +4,7 @@
 
 ---
 title: "Explosive Forward Roll Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Explosive Forward Roll in BJJ. Recognition cues, defensive options, and strategies for maintaining back control."
+description: "With their back taken standing, you defeat the Explosive Forward Roll by sprawling your hips as they bend, posting a hand or riding through the roll."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Explosive Forward Roll in BJJ. Recognition c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Explosive Forward Roll Defender",
-  "description": "How to defend against Explosive Forward Roll in BJJ. Recognition cues, defensive options, and strategies for maintaining back control.",
+  "description": "With their back taken standing, you defeat the Explosive Forward Roll by sprawling your hips as they bend, posting a hand or riding through the roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Explosive Forward Roll in BJJ. Recognition c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Vaporizer | BJJ Technique | BJJ Graph"
-description: "Master the Escape Vaporizer in BJJ. Strategic lockdown disengagement guide covering release mechanics, frame establishment, and safe open guard recovery."
+description: "Escape Vaporizer gives up a stalled lockdown on purpose. From bottom, put a foot on their hip, uncross your legs and rebuild an Open Guard to attack again."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Escape Vaporizer in BJJ. Strategic lockdown disengageme
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Vaporizer",
-  "description": "Master the Escape Vaporizer in BJJ. Strategic lockdown disengagement guide covering release mechanics, frame establishment, and safe open guard recovery.",
+  "description": "Escape Vaporizer gives up a stalled lockdown on purpose. From bottom, put a foot on their hip, uncross your legs and rebuild an Open Guard to attack again.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Escape Vaporizer in BJJ. Strategic lockdown disengageme
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Escape Vaporizer", "item": "https://bjjgraph.org/Transitions/Escape-Vaporizer" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Escape Vaporizer in BJJ. Strategic lockdown disengageme
   "@type": "DefinedTerm",
   "name": "Escape Vaporizer",
   "description": "The Escape Vaporizer is a tactical disengagement in which the Vaporizer bottom player releases the lockdown and immediately inserts foot frames to reset into open guard once their lockdown-based attacks have been neutralized.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

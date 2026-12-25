@@ -1,7 +1,7 @@
 {
   "name": "Omoplata from Armbar Control",
   "summary": "The Omoplata from Armbar Control is a chain shoulder lock where the attacker exploits the opponent's bent-arm armbar defense by swinging a leg over their head to trap and internally rotate the shoulder for the tap.",
-  "description": "Master the omoplata from armbar control in BJJ. Complete guide covering chain attack mechanics, finishing details, defensive strategies, and training drills.",
+  "description": "The Omoplata from Armbar Control answers a bent arm. Keep the wrist, swing your far leg over their head, sit up and hold the far hip so they cannot roll.",
   "tags": [
     "bjj",
     "submission",
@@ -24,7 +24,7 @@
     "gi": 52,
     "nogi": 52
   },
-  "overview": "The omoplata from armbar control is one of the highest-percentage chain submissions in Brazilian Jiu-Jitsu, exploiting the most common armbar defense: bending the trapped arm. When an attacker has established armbar control and the defender successfully flexes their elbow to prevent hyperextension, the resulting bent-arm configuration creates an ideal entry angle for the omoplata transition. Rather than fighting against the defender's strongest defensive structure, this technique redirects the attack to the shoulder joint, transforming a successful defense into a new submission threat.\n\nThe transition hinges on timing and leg dexterity. The attacker must recognize the arm bend, maintain wrist control with one hand, and swing their far leg over the opponent's head to establish the omoplata position. The critical phase occurs during the sit-up, where the attacker must explosively rotate from a supine armbar position to a seated omoplata position while maintaining shoulder entanglement. Once seated with far hip control established, the finishing mechanics involve progressive forward pressure that internally rotates the shoulder beyond its safe range of motion.\n\nWhat makes this chain particularly dangerous in competition is the binary dilemma it creates. Keeping the arm straight invites the armbar finish; bending the arm opens the omoplata. Skilled practitioners who master both attacks from armbar control force opponents into a lose-lose decision matrix, dramatically increasing overall finishing rates from this position. The technique rewards practitioners who develop sensitivity to their opponent's defensive reactions and can fluidly shift between attack vectors.",
+  "overview": "The omoplata from armbar control is one of the highest-percentage chain submissions in Brazilian Jiu-Jitsu, exploiting the most common armbar defense: bending the trapped arm. When an attacker has established armbar control and the defender successfully flexes their elbow to prevent hyperextension, the resulting bent-arm configuration creates an ideal entry angle for the omoplata transition. Rather than fighting against the defender's strongest defensive structure, this technique redirects the attack to the shoulder joint, transforming a successful defense into a new submission threat.\n\nThe transition hinges on timing and leg dexterity. The attacker must recognize the arm bend, maintain wrist control with one hand, and swing their far leg over the opponent's head to establish the omoplata position. The critical phase occurs during the sit-up, where the attacker must rotate smoothly, without a jerk, from a supine armbar position to a seated omoplata position while maintaining shoulder entanglement. Once seated with far hip control established, the finishing mechanics involve progressive forward pressure that internally rotates the shoulder to the end of its range of motion.\n\nWhat makes this chain particularly dangerous in competition is the binary dilemma it creates. Keeping the arm straight invites the armbar finish; bending the arm opens the omoplata. Skilled practitioners who master both attacks from armbar control force opponents into a lose-lose decision matrix, dramatically increasing overall finishing rates from this position. The technique rewards practitioners who develop sensitivity to their opponent's defensive reactions and can fluidly shift between attack vectors.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -155,7 +155,7 @@
   ],
   "attacker": {
     "name": "Omoplata from Armbar Control Attacker",
-    "description": "Learn to attack the omoplata from armbar control position. Step-by-step execution guide with counters, common errors, and progressive training methods.",
+    "description": "The Omoplata from Armbar Control turns their defense into your chance. As the arm bends, keep the wrist, open your legs and swing the far one over the head.",
     "overview": "Attacking the omoplata from armbar control requires recognizing the precise moment your opponent bends their trapped arm and immediately transitioning your leg position to trap the shoulder. The technical challenge lies in maintaining wrist control throughout the leg-swing phase — releasing the wrist prematurely allows arm extraction and complete position loss. Advanced execution involves a seamless flow from the supine armbar position to an upright seated omoplata, using explosive hip rotation to close the transition window. The finish demands patient, progressive shoulder rotation with far hip control preventing the forward roll escape that serves as the opponent's primary defensive option.",
     "key_principles": [
       "Treat the arm bend defense as an opportunity rather than a setback — the omoplata chain makes armbar control more dangerous, not less",
@@ -212,7 +212,7 @@
       {
         "step_number": 7,
         "action": "Apply progressive finishing pressure",
-        "description": "With the opponent flattened and hip controlled, lean your torso forward gradually while keeping your legs tight around their trapped shoulder. The finishing pressure comes from your body weight driving their arm into forced internal rotation while your hip acts as the fulcrum against their shoulder capsule. Build pressure over four to six seconds minimum.",
+        "description": "With the opponent flattened and hip controlled, lean your torso forward gradually while keeping your legs tight around their trapped shoulder. The finishing pressure comes from your body weight driving their arm into forced internal rotation while your hip acts as the fulcrum against their shoulder capsule. Build pressure over four to six seconds minimum, and at firm resistance hold there and wait for the tap.",
         "timing": "4-6 seconds progressive application"
       }
     ],
@@ -220,7 +220,7 @@
       {
         "counter": "Forward roll escape before hip control is established",
         "effectiveness": "High",
-        "your_response": "Prioritize far hip control as your first action after sitting up. If the roll has already started, follow them through by maintaining your leg position around their shoulder and scooting your hips to match their movement, converting the roll into a mounted omoplata or sweep position.",
+        "your_response": "Prioritize far hip control as your first action after sitting up. If the roll has already started, follow them through without leaning on the shoulder, keeping your leg position around it and scooting your hips to match their movement, converting the roll into a mounted omoplata or sweep position.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -314,7 +314,7 @@
       },
       {
         "question": "What anatomical structure does the omoplata from armbar control primarily attack?",
-        "answer": "The omoplata attacks the shoulder joint complex, specifically targeting the rotator cuff muscles, the glenohumeral capsule, and the acromioclavicular joint. The finishing pressure creates forced internal rotation combined with extension of the shoulder, stressing these structures beyond their normal range of motion. The shoulder capsule and rotator cuff tendons bear the primary load, with the labrum at risk of tearing in extreme or rapid applications.",
+        "answer": "The omoplata attacks the shoulder joint complex, specifically targeting the rotator cuff muscles, the glenohumeral capsule, and the acromioclavicular joint. The finishing pressure creates forced internal rotation combined with extension of the shoulder, loading these structures at the end of their range of motion. The shoulder capsule and rotator cuff tendons bear the primary load, with the labrum at risk of tearing in extreme or rapid applications.",
         "safety_critical": false,
         "answer_line": "Shoulder joint and rotator cuff",
         "distractors": {
@@ -344,7 +344,7 @@
       },
       {
         "question": "Your opponent rolls forward as you sit up for the omoplata from armbar control—what do you do?",
-        "answer": "Immediately grip their far hip or belt with your inside hand to block the roll before it gains momentum. If they have already initiated rotation, follow them through the roll by maintaining your leg position around their shoulder and scooting your hips to match their movement. As they complete the roll, you can often end up in a mounted omoplata or transition to a sweep, converting their escape attempt into a positional advantage rather than losing the submission entirely.",
+        "answer": "Immediately grip their far hip or belt with your inside hand to block the roll before it gains momentum. If they have already initiated rotation, follow them through the roll without leaning on the shoulder, keeping your leg position around it and scooting your hips to match their movement. As they complete the roll, you can often end up in a mounted omoplata or transition to a sweep, converting their escape attempt into a positional advantage rather than losing the submission entirely.",
         "safety_critical": false,
         "answer_line": "Grip far hip to block roll",
         "distractors": {
@@ -374,13 +374,13 @@
       },
       {
         "question": "How should you apply finishing pressure safely during training?",
-        "answer": "Apply finishing pressure gradually over a minimum of four to six seconds by slowly leaning your torso forward while maintaining hip contact with the trapped shoulder. Never jerk or spike the shoulder rotation. Watch for your partner's tap signals continuously throughout the application, and release immediately upon any verbal or physical tap. In training, stop short of maximum extension, giving your partner time to assess their shoulder position and tap before the joint reaches its anatomical end range.",
+        "answer": "Apply finishing pressure gradually over a minimum of four to six seconds by slowly leaning your torso forward while maintaining hip contact with the trapped shoulder. Never jerk or spike the shoulder rotation. Watch for your partner's tap signals continuously throughout the application, and release immediately upon any verbal or physical tap. Stop at the first firm resistance, giving your partner time to assess their shoulder position and tap before the joint reaches its anatomical end range.",
         "safety_critical": true,
         "answer_line": "Lean slowly, 4-6 seconds",
         "distractors": {
           "plausible": [
             "Apply pressure in sharp pulses",
-            "Hold static with no movement"
+            "Fast, if they are flexible"
           ],
           "trap": [
             "Jerk quickly to finish fast"
@@ -554,12 +554,12 @@
       },
       {
         "question": "Omoplata defense: when do you tap to prevent injury?",
-        "answer": "Tap immediately when you feel your shoulder being forced into internal rotation beyond your comfortable range and you cannot execute any remaining escape option. If the attacker has seated position with hip control established and your shoulder is rotating despite your defensive efforts, the mechanical advantage has shifted irreversibly. Tap before you feel sharp pain or a popping sensation — the shoulder joint can suffer permanent damage quickly once the rotational threshold is exceeded. Never hesitate to tap early in training.",
+        "answer": "Tap immediately when you feel your shoulder being forced toward the end of your comfortable range and you cannot stop it. If the attacker has seated position with hip control established and your shoulder is rotating despite your defensive efforts, the mechanical advantage has shifted irreversibly. Tap before you feel sharp pain or a popping sensation — the shoulder joint can suffer permanent damage quickly once the rotational threshold is exceeded. Never hesitate to tap early in training.",
         "safety_critical": true,
         "answer_line": "Shoulder rotating, escape gone",
         "distractors": {
           "plausible": [
-            "The instant your arm is trapped",
+            "When the pain becomes sharp",
             "Only once you're flat on your back"
           ],
           "trap": [

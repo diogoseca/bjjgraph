@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Outside Ashi | BJJ Technique | BJJ Graph"
-description: "Master the 50-50 Guard to Outside Ashi transition. Clear opponent's legs to establish outside heel hook angle. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "From 50-50 Guard to Outside Ashi-Garami: let go of the inside control first, then turn your hip in, thread the leg through and set the outside hook."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the 50-50 Guard to Outside Ashi transition. Clear opponent'
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Outside Ashi",
-  "description": "Master the 50-50 Guard to Outside Ashi transition. Clear opponent\u0027s legs to establish outside heel hook angle. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "From 50-50 Guard to Outside Ashi-Garami: let go of the inside control first, then turn your hip in, thread the leg through and set the outside hook.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the 50-50 Guard to Outside Ashi transition. Clear opponent'
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "50-50 Guard to Outside Ashi", "item": "https://bjjgraph.org/Transitions/50-50-Guard-to-Outside-Ashi" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the 50-50 Guard to Outside Ashi transition. Clear opponent'
   "@type": "DefinedTerm",
   "name": "50-50 Guard to Outside Ashi",
   "description": "The 50-50 Guard to Outside Ashi is a leg-entanglement transition that breaks the symmetrical 50-50 stalemate by extracting your trapped leg and repositioning into an asymmetrical outside ashi-garami, exposing the opponent's heel for outside heel hook attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

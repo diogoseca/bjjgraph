@@ -141,13 +141,13 @@ description: "Offensive guide for controlling and attacking from modified scarf 
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kuzure Kesa Gatame Top",
-      "item": "https://bjjgraph.org/Positions/Kuzure-Kesa-Gatame-Top"
+      "item": "https://bjjgraph.org/Positions/Side-Control/Kuzure-Kesa-Gatame/Top"
     }
   ]
 }

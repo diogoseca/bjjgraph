@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Mount Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sleeve grip setup, weight-driven finishing mechanics, and strategies for maintaining mount while threatening the choke."
+description: "For an Ezekiel Choke from Mount, widen your knees and keep your hips down against bridges. Hide the sleeve grip in your normal mount adjustments."
 ---
 
 
@@ -27,37 +27,37 @@ description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sl
     {
       "@type": "HowToStep",
       "name": "Widen base and settle weight forward",
-      "text": "Spread your knees slightly wider than shoulder width to create a stable base that absorbs bridge attempts. Drive your hips forward and down into the defender's solar plexus to flatten their lower back against the mat and reduce their hip mobility. This weight commitment serves dual purposes: it enhances mount control against escape attempts and brings your forearms within optimal range of the defender's throat for the blade hand entry.",
+      "text": "Spread your knees slightly wider than shoulder width to create a stable base that absorbs bridge attempts. Drive your hips forward and down into the defender's solar plexus to flatten their lower back against the mat and reduce their hip mobility. This weight commitment serves dual purposes: it enhances mount control against escape attempts and brings your forearms within optimal range of the defender's neck for the blade hand entry.",
       "position": 2
     },
     {
       "@type": "HowToStep",
-      "name": "Position the blade forearm across the throat",
-      "text": "Slide the knife edge of your free forearm across the defender's throat, threading it underneath their chin from the side of the neck. Angle your wrist so the bony radius bone contacts the carotid artery on the near side. The mount position allows you to use gravity to drive the forearm downward into the throat rather than pushing horizontally. If the defender tucks their chin, use your sleeve-grip hand to momentarily lift their jaw while dropping your weight to create the opening.",
+      "name": "Slide the blade forearm under the chin",
+      "text": "Slide the knife edge of your free forearm underneath the defender's chin from the side of the neck, past the windpipe. Angle your wrist so the bony radius bone contacts the carotid artery on the near side. Let the forearm sink beside the windpipe; do not press it down into the throat. If the defender tucks their chin, use your sleeve-grip hand to momentarily lift their jaw to create the opening.",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Close the choking loop",
-      "text": "Drive the blade hand through while pulling with the sleeve grip to create a closed circuit around the defender's neck. Both forearms form a scissors-like structure with the throat trapped between them. Eliminate all slack by pulling your elbows tight to your ribs while maintaining forward hip pressure. The loop should feel snug against both carotid arteries with no space for the chin to re-enter the protected position.",
+      "text": "Drive the blade hand through while pulling with the sleeve grip to create a closed circuit around the defender's neck. Both forearms form a scissors-like structure with the neck between them. Eliminate all slack by pulling your elbows tight to your ribs while maintaining forward hip pressure. The loop should feel snug against both carotid arteries with no space for the chin to re-enter the protected position.",
       "position": 4
     },
     {
       "@type": "HowToStep",
-      "name": "Drop head and commit full body weight",
-      "text": "Drop your head beside the defender's head on the choking side, using your skull as a wedge to prevent them from turning their face toward you to relieve pressure. From mount, you can drive your entire upper body weight downward through the choking structure, creating far more pressure than arm strength alone could generate. Keep your hips heavy on their torso to maintain mount control while your upper body commits to the finishing mechanics.",
+      "name": "Lower your head and let your weight settle",
+      "text": "Lower your head beside the defender's head on the choking side, using your skull as a wedge to prevent them from turning their face toward you to relieve pressure. From mount, your upper body weight closes the choking structure far better than arm strength alone, so let it settle slowly. Keep your hips heavy on their torso to maintain mount control while your upper body commits to the finishing mechanics.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Finish with progressive weight-driven squeeze",
-      "text": "Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while driving your body weight through the structure. The mount's gravity advantage means the choke tightens naturally as you commit weight forward. The finish should develop gradually over three to five seconds with no spiking or jerking. Monitor the defender continuously for all tap signals including hand taps, foot taps, verbal taps, or sudden loss of resistance throughout the sequence.",
+      "text": "Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while your body weight settles through the structure. Once the choke is closed, hold it and do not add to it. The finish should develop gradually over three to five seconds with no spiking or jerking. Monitor the defender continuously for all tap signals including hand taps, foot taps, verbal taps, or sudden loss of resistance throughout the sequence.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Monitor response and release safely",
-      "text": "Throughout the finishing sequence, maintain constant awareness of all tap signals. Upon any indication of submission or distress, immediately release the blade forearm and sleeve grip in a smooth, controlled motion, withdrawing all pressure from the neck. Maintain your mount position briefly to confirm the defender is conscious and oriented. Verify verbally that they are okay before continuing training or resetting positions. If there is any doubt about consciousness, call for assistance immediately.",
+      "text": "Throughout the finishing sequence, maintain constant awareness of all tap signals. At any sign of submission or distress, or if they go limp or quiet, immediately release the blade forearm and sleeve grip in a smooth, controlled motion, withdrawing all pressure from the neck. Maintain your mount position briefly to confirm the defender is conscious and oriented. Verify verbally that they are okay before continuing training or resetting positions. If there is any doubt about consciousness, call for assistance immediately.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sl
       "name": "Ezekiel from mount, they tuck the chin: how do you reach the throat?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Angle the blade hand entry from the side of the neck rather than trying to drive directly over the chin. Use your sleeve-grip hand to momentarily push the jaw upward while simultaneously dropping your body weight to create a brief opening for the forearm to slide beneath the chin to the throat. From mount, you can also shift toward high mount to change the attack angle. If the chin tuck is fully established before your forearm crosses, consider transitioning to a cross collar choke or americana rather than forcing the Ezekiel against a set defense."
+        "text": "Angle the blade hand entry from the side of the neck rather than trying to drive directly over the chin. Use your sleeve-grip hand to momentarily push the jaw upward to create a brief opening for the forearm to slide beneath the chin to the side of the neck. From mount, you can also shift toward high mount to change the attack angle. If the chin tuck is fully established before your forearm crosses, consider transitioning to a cross collar choke or americana rather than forcing the Ezekiel against a set defense."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sl
       "name": "Ezekiel from mount, they load a hard bridge: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the choke is nearly locked with the forearm fully across the throat and the loop closed, drive your hips forward and down while widening your knees to absorb the bridge and accelerate the finish before the sweep develops. If the choke setup is still incomplete and the bridge is developing force, release the choke immediately and post one or both hands to defend the sweep. Maintaining mount is more valuable than chasing a partially established Ezekiel, because you retain the dominant position and can reattempt once you resecure control."
+        "text": "If the forearm is fully under the chin and the loop closed, drive your hips forward and down while widening your knees to absorb the bridge. Hold the choke as it is, and do not hurry the finish while they move. If the choke setup is still incomplete and the bridge is developing force, release the choke immediately and post one or both hands to defend the sweep. Maintaining mount is more valuable than chasing a partially established Ezekiel, because you retain the dominant position and can reattempt once you resecure control."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sl
       "name": "Ezekiel from mount: what is the most common finishing error?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most common error is attempting to finish with arm strength alone while sitting upright, rather than dropping the head beside the opponent's head and driving body weight downward through the choking structure. An upright squeeze lacks sufficient closing force to compress both carotids simultaneously and also raises the center of gravity, making the attacker vulnerable to upa bridges. The correction is to treat the arms as the choking frame and the body mass as the closing force, committing the entire upper body forward and down through the structure."
+        "text": "The most common error is attempting to finish with arm strength alone while sitting upright, rather than dropping the head beside the opponent's head and letting body weight settle slowly through the choking structure. An upright squeeze lacks sufficient closing force to compress both carotids simultaneously and also raises the center of gravity, making the attacker vulnerable to upa bridges. The correction is to treat the arms as the choking frame and the body mass as the closing force, lowering the upper body slowly onto the structure."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sl
       "name": "Ezekiel from mount, sleeve grip slips: what grip adjustment holds it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the sleeve grip begins slipping during the finish, curl your fingers tighter around the cuff fabric and pull your grip-hand elbow closer to your ribs to take up slack in the sleeve. Simultaneously increase body weight pressure through the blade forearm to maintain choking compression while you resecure the grip. If the grip has slipped to the point where only fingertips remain in the cuff, the structural integrity of the choke is compromised. In that case, release smoothly, re-establish mount control with hands on the mat, and set up a fresh attempt with a deeper grip rather than fighting a failing structure."
+        "text": "If the sleeve grip begins slipping during the finish, curl your fingers tighter around the cuff fabric and pull your grip-hand elbow closer to your ribs to take up slack in the sleeve. Keep the blade forearm where it is, without pressing harder, while you resecure the grip. If the grip has slipped to the point where only fingertips remain in the cuff, the structural integrity of the choke is compromised. In that case, release smoothly, re-establish mount control with hands on the mat, and set up a fresh attempt with a deeper grip rather than fighting a failing structure."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sl
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Mount Attacker",
-  "description": "Learn to attack with the Ezekiel Choke from mount. Step-by-step sleeve grip setup, weight-driven finishing mechanics, and strategies for maintaining mount while threatening the choke.",
+  "description": "For an Ezekiel Choke from Mount, widen your knees and keep your hips down against bridges. Hide the sleeve grip in your normal mount adjustments.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sl
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Ezekiel Choke from Mount",
-      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke-from-Mount/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Ezekiel-Choke/from-Mount/Attacker"
     }
   ]
 }
@@ -215,7 +215,7 @@ description: "Learn to attack with the Ezekiel Choke from mount. Step-by-step sl
 
 <section id="overview" class="content-section">
 
-Attacking with the Ezekiel Choke from mount combines the dominant position's crushing pressure with a submission that requires minimal telegraphing and exploits the defender's focus on more common mount threats. Unlike the cross collar choke which demands collar grip fighting, or the armbar which requires significant postural changes, the Ezekiel can be initiated from a heavy low mount with both arms close to your body, making it nearly invisible until the blade forearm crosses the throat. Your primary advantage is gravity: the mount position allows you to drive your entire body weight through the choking structure, transforming what would be a forearm squeeze into an irresistible full-body compression mechanism. The mount also provides excellent failure recovery, as an unsuccessful attempt typically leaves you in the same dominant position ready to transition to alternative attacks. Success depends on disguising the sleeve grip entry within normal mount pressure adjustments, maintaining heavy hip control throughout the attack to prevent bridge escapes, and committing decisively once the choking loop is established.
+Attacking with the Ezekiel Choke from mount combines the dominant position's crushing pressure with a submission that requires minimal telegraphing and exploits the defender's focus on more common mount threats. Unlike the cross collar choke which demands collar grip fighting, or the armbar which requires significant postural changes, the Ezekiel can be initiated from a heavy low mount with both arms close to your body, making it nearly invisible until the blade forearm is under the chin. Your primary advantage is gravity: the mount position lets your weight settle slowly through the choking structure, so that your whole upper body closes the choke and not a forearm squeeze. The mount also provides excellent failure recovery, as an unsuccessful attempt typically leaves you in the same dominant position ready to transition to alternative attacks. Success depends on disguising the sleeve grip entry within normal mount pressure adjustments, maintaining heavy hip control throughout the attack to prevent bridge escapes, and committing decisively once the choking loop is established.
 
 **From Position**: [[Positions/Mount]] (Top)
 
@@ -260,9 +260,9 @@ Attacking with the Ezekiel Choke from mount combines the dominant position's cru
 
 - Disguise the sleeve grip by threading fingers during normal mount adjustments and pressure resettling to avoid alerting the defender
 - Maintain heavy hip pressure throughout the entire attack sequence to prevent upa bridges and hip escape attempts
-- Use body weight driven through the choking structure rather than arm strength alone for sustainable finishing pressure
+- Let your weight settle slowly through the choking structure rather than using arm strength alone, and hold once the choke is closed
 - Keep a wide knee base to defend against bridge sweeps triggered by your arm commitment to the choke
-- Commit fully once the blade forearm crosses the throat because hesitation allows recognition and defense
+- Commit fully once the blade forearm is under the chin because hesitation allows recognition and defense
 - Time the attack when the defender's hands are occupied with frames or other defensive priorities rather than monitoring your grips
 
 
@@ -278,7 +278,7 @@ Attacking with the Ezekiel Choke from mount combines the dominant position's cru
 - Heavy hip pressure established on defender's torso to limit bridge and hip escape effectiveness during the attack
 - Wide knee base positioned to absorb explosive bridge attempts without losing mount balance
 - Defender's hands occupied with framing, collar defense, or escape attempts rather than monitoring your sleeve grip entry
-- Clear path for the blade forearm to cross the opponent's throat without obstruction from their chin or defensive hands
+- Clear path for the blade forearm to pass under the opponent's chin without obstruction from their chin or defensive hands
 
 
 </section>
@@ -292,12 +292,12 @@ Attacking with the Ezekiel Choke from mount combines the dominant position's cru
 <p class="section-subtitle">How do you execute Ezekiel Choke from Mount step by step?</p>
 
 1. **Establish the sleeve grip from mount**: While maintaining heavy mount pressure with hips driving into the defender's torso, thread your dominant hand four fingers deep into the cuff of your opposite sleeve. Disguise this motion as a normal gi adjustment or weight resettling. The grip must be secure with fingers curled past the inner seam of the cuff so it resists two-on-one stripping. Keep your weight forward and your head low throughout the grip establishment to maintain mount control. (Timing: 1-3 seconds)
-2. **Widen base and settle weight forward**: Spread your knees slightly wider than shoulder width to create a stable base that absorbs bridge attempts. Drive your hips forward and down into the defender's solar plexus to flatten their lower back against the mat and reduce their hip mobility. This weight commitment serves dual purposes: it enhances mount control against escape attempts and brings your forearms within optimal range of the defender's throat for the blade hand entry. (Timing: 1-2 seconds)
-3. **Position the blade forearm across the throat**: Slide the knife edge of your free forearm across the defender's throat, threading it underneath their chin from the side of the neck. Angle your wrist so the bony radius bone contacts the carotid artery on the near side. The mount position allows you to use gravity to drive the forearm downward into the throat rather than pushing horizontally. If the defender tucks their chin, use your sleeve-grip hand to momentarily lift their jaw while dropping your weight to create the opening. (Timing: 1-2 seconds)
-4. **Close the choking loop**: Drive the blade hand through while pulling with the sleeve grip to create a closed circuit around the defender's neck. Both forearms form a scissors-like structure with the throat trapped between them. Eliminate all slack by pulling your elbows tight to your ribs while maintaining forward hip pressure. The loop should feel snug against both carotid arteries with no space for the chin to re-enter the protected position. (Timing: 1 second)
-5. **Drop head and commit full body weight**: Drop your head beside the defender's head on the choking side, using your skull as a wedge to prevent them from turning their face toward you to relieve pressure. From mount, you can drive your entire upper body weight downward through the choking structure, creating far more pressure than arm strength alone could generate. Keep your hips heavy on their torso to maintain mount control while your upper body commits to the finishing mechanics. (Timing: 1 second)
-6. **Finish with progressive weight-driven squeeze**: Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while driving your body weight through the structure. The mount's gravity advantage means the choke tightens naturally as you commit weight forward. The finish should develop gradually over three to five seconds with no spiking or jerking. Monitor the defender continuously for all tap signals including hand taps, foot taps, verbal taps, or sudden loss of resistance throughout the sequence. (Timing: 3-5 seconds)
-7. **Monitor response and release safely**: Throughout the finishing sequence, maintain constant awareness of all tap signals. Upon any indication of submission or distress, immediately release the blade forearm and sleeve grip in a smooth, controlled motion, withdrawing all pressure from the neck. Maintain your mount position briefly to confirm the defender is conscious and oriented. Verify verbally that they are okay before continuing training or resetting positions. If there is any doubt about consciousness, call for assistance immediately. (Timing: Immediate upon tap)
+2. **Widen base and settle weight forward**: Spread your knees slightly wider than shoulder width to create a stable base that absorbs bridge attempts. Drive your hips forward and down into the defender's solar plexus to flatten their lower back against the mat and reduce their hip mobility. This weight commitment serves dual purposes: it enhances mount control against escape attempts and brings your forearms within optimal range of the defender's neck for the blade hand entry. (Timing: 1-2 seconds)
+3. **Slide the blade forearm under the chin**: Slide the knife edge of your free forearm underneath the defender's chin from the side of the neck, past the windpipe. Angle your wrist so the bony radius bone contacts the carotid artery on the near side. Let the forearm sink beside the windpipe; do not press it down into the throat. If the defender tucks their chin, use your sleeve-grip hand to momentarily lift their jaw to create the opening. (Timing: 1-2 seconds)
+4. **Close the choking loop**: Drive the blade hand through while pulling with the sleeve grip to create a closed circuit around the defender's neck. Both forearms form a scissors-like structure with the neck between them. Eliminate all slack by pulling your elbows tight to your ribs while maintaining forward hip pressure. The loop should feel snug against both carotid arteries with no space for the chin to re-enter the protected position. (Timing: 1 second)
+5. **Lower your head and let your weight settle**: Lower your head beside the defender's head on the choking side, using your skull as a wedge to prevent them from turning their face toward you to relieve pressure. From mount, your upper body weight closes the choking structure far better than arm strength alone, so let it settle slowly. Keep your hips heavy on their torso to maintain mount control while your upper body commits to the finishing mechanics. (Timing: 1 second)
+6. **Finish with progressive weight-driven squeeze**: Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while your body weight settles through the structure. Once the choke is closed, hold it and do not add to it. The finish should develop gradually over three to five seconds with no spiking or jerking. Monitor the defender continuously for all tap signals including hand taps, foot taps, verbal taps, or sudden loss of resistance throughout the sequence. (Timing: 3-5 seconds)
+7. **Monitor response and release safely**: Throughout the finishing sequence, maintain constant awareness of all tap signals. At any sign of submission or distress, or if they go limp or quiet, immediately release the blade forearm and sleeve grip in a smooth, controlled motion, withdrawing all pressure from the neck. Maintain your mount position briefly to confirm the defender is conscious and oriented. Verify verbally that they are okay before continuing training or resetting positions. If there is any doubt about consciousness, call for assistance immediately. (Timing: Immediate upon tap)
 
 
 </section>
@@ -321,10 +321,10 @@ Attacking with the Ezekiel Choke from mount combines the dominant position's cru
 
 <p class="section-subtitle">How might your opponent defend against Ezekiel Choke from Mount?</p>
 
-- **Chin tuck to block forearm from crossing the throat** (Effectiveness: High) - Your Response: Angle the blade hand entry from the side of the neck rather than driving directly over the chin. Use your sleeve-grip hand to push their jaw up momentarily while dropping your weight to create the opening. From mount, you can also shift to high mount to change the attack angle against the chin tuck. If the chin tuck is fully established, consider abandoning to cross collar choke or americana. → Leads to [[Positions/Mount]]
+- **Chin tuck to block forearm from crossing the throat** (Effectiveness: High) - Your Response: Angle the blade hand entry from the side of the neck rather than driving directly over the chin. Use your sleeve-grip hand to push their jaw up momentarily to create the opening. From mount, you can also shift to high mount to change the attack angle against the chin tuck. If the chin tuck is fully established, consider abandoning to cross collar choke or americana. → Leads to [[Positions/Mount]]
 - **Two-on-one grip fighting to strip the sleeve grip or push the choking forearm** (Effectiveness: Medium) - Your Response: Thread the sleeve grip deeper with four fingers past the seam so it resists stripping. When the defender commits both hands to your sleeve or forearm, their framing structure collapses and their neck becomes completely undefended. From mount, their two-on-one commitment also removes their frames against your hips, actually improving your mount control while they fight the wrong battle. → Leads to [[Positions/Mount]]
-- **Explosive upa bridge exploiting both arms committed to the choke structure** (Effectiveness: High) - Your Response: Maintain a wide knee base and heavy forward hip pressure before and during the choke attempt. If you feel the defender loading an upa by planting their feet and shifting their hips, either widen your base further and drive hips down to absorb the bridge, or accelerate the finish if the choke is nearly locked. If a full upa develops before the choke is secured, release the choke and post immediately to defend the sweep rather than stubbornly chasing the finish. → Leads to [[Positions/Closed Guard]]
-- **Turning to side and initiating elbow-knee escape while arms are occupied** (Effectiveness: Medium) - Your Response: The defender turning to the side actually assists the Ezekiel by exposing the near-side carotid more directly to the blade forearm. Follow their turn with your hips and continue the choke. If they create enough angle to begin inserting a knee before the choke finishes, consider transitioning to technical mount and pursuing the choke from the new angle, or abandon to take the back as their turn exposes it. → Leads to [[Positions/Closed Guard]]
+- **Explosive upa bridge exploiting both arms committed to the choke structure** (Effectiveness: High) - Your Response: Maintain a wide knee base and heavy forward hip pressure before and during the choke attempt. If you feel the defender loading an upa by planting their feet and shifting their hips, widen your base further and drive hips down to absorb the bridge, without hurrying the finish. If a full upa develops before the choke is secured, release the choke and post immediately to defend the sweep rather than stubbornly chasing the finish. → Leads to [[Positions/Closed Guard]]
+- **Turning to side and initiating elbow-knee escape while arms are occupied** (Effectiveness: Medium) - Your Response: When the defender turns to the side, their windpipe can turn into your forearm. Ease off and follow their turn with your hips. Go on slowly only when they lie still and the forearm is back at the side of the neck. If they create enough angle to begin inserting a knee before the choke finishes, consider transitioning to technical mount and pursuing the choke from the new angle, or abandon to take the back as their turn exposes it. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -343,7 +343,7 @@ Attacking with the Ezekiel Choke from mount combines the dominant position's cru
 ### 2. Sitting upright while attempting to finish the choke using only arm strength without committing weight
 
 - **Consequence**: An upright posture generates insufficient choking pressure because the arms alone cannot compress both carotids against a determined defense. The elevated position also creates optimal conditions for the defender's upa bridge by raising your center of gravity
-- **Correction**: Drop your chest onto the defender and drive your head beside their head on the choking side. The choke finishes through body weight driven downward through the forearm structure, not through an arm squeeze. Think of your arms as the choking frame and your body mass as the force that closes it.
+- **Correction**: Lower your chest onto the defender and your head beside their head on the choking side. The choke finishes through body weight settling slowly through the forearm structure, not through an arm squeeze. Think of your arms as the choking frame and your body mass as the force that closes it.
 
 ### 3. Maintaining a narrow knee base while committing both arms to the choking structure
 
@@ -360,10 +360,10 @@ Attacking with the Ezekiel Choke from mount combines the dominant position's cru
 - **Consequence**: Persisting with a recognized and defended Ezekiel burns time and energy while keeping both your arms committed to a failing attack. The defender builds confidence and begins loading upa bridges or working escape sequences against your compromised arm position.
 - **Correction**: Develop the discipline to recognize when the setup window has closed and smoothly transition to an alternative attack. Release the sleeve grip, re-establish mount pressure with your hands on the mat, and immediately threaten americana or collar choke to capitalize on the defender's reactive hand positioning.
 
-### 6. Placing the blade forearm across the chin or jawline instead of the throat
+### 6. Placing the blade forearm across the chin or jawline instead of under the chin at the side of the neck
 
 - **Consequence**: Creates a jaw crush rather than a blood choke, which is painful but does not produce the rapid arterial compression needed for a clean finish. Jaw pressure can be endured far longer than carotid compression, giving the defender time to work defensive counters or escape sequences.
-- **Correction**: Angle the wrist so the bony knife edge of the forearm slides beneath the chin to contact the soft tissue of the throat directly. From mount, use your gravity advantage to drive the forearm downward past the chin. If the chin is stubbornly tucked, use the sleeve-grip hand to push the jaw up and create the pathway for proper forearm placement.
+- **Correction**: Angle the wrist so the bony knife edge of the forearm slides beneath the chin to the side of the neck, past the windpipe. If the chin is stubbornly tucked, use the sleeve-grip hand to push the jaw up and create the pathway for proper forearm placement.
 
 
 

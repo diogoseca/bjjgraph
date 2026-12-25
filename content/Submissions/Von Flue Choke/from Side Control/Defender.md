@@ -4,7 +4,7 @@
 
 ---
 title: "Von Flue Choke from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Von Flue Choke in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Von Flue Choke from Side Control starts by letting go of your own guillotine. Then frame on their chest or turn in and push their hips away."
 ---
 
 
@@ -26,8 +26,8 @@ description: "How to defend against Von Flue Choke in BJJ. Recognition, escape p
     },
     {
       "@type": "HowToStep",
-      "name": "Turn your body toward your opponent and use your legs to push their hips away while maintaining or releasing the guillotine",
-      "text": "When you feel initial shoulder pressure but believe you still have time to create space before the choke locks in fully If successful: You create enough distance to recover half guard or re-establish a guard position where the guillotine becomes effective again or you can safely release",
+      "name": "Turn in with the guillotine released: push their hips away with your legs",
+      "text": "At the first shoulder contact: let go of the guillotine first, then turn in. If both sides of your neck are pressed, tap If successful: You create enough distance to recover half guard or re-establish a guard position with the guillotine released",
       "position": 2
     },
     {
@@ -85,7 +85,7 @@ description: "How to defend against Von Flue Choke in BJJ. Recognition, escape p
       "name": "Von Flue, shoulder on your neck: what is the emergency escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This is an emergency requiring immediate action in this order: 1) Release the guillotine grip completely and without hesitation—every fraction of a second you hold it deepens the choke. 2) Use the freed arm closest to their hips to push against their hip or thigh to create distance. 3) Bridge explosively toward them to disrupt their shoulder pressure and create space. 4) Insert your knee between your bodies to establish half guard. 5) If you cannot insert the knee, continue bridging and framing until you create enough space to turn toward them and recover guard. The critical first step is always releasing the guillotine—nothing else works while you are holding the grip that creates half the choke against yourself. In training, if you feel lightheaded at any point during this sequence, tap immediately."
+        "text": "This is an emergency requiring immediate action in this order: 1) Release the guillotine grip completely and without hesitation—every fraction of a second you hold it deepens the choke. 2) Use the freed arm closest to their hips to push against their hip or thigh to create distance. 3) Bridge explosively toward them to disrupt their shoulder pressure and create space. 4) Insert your knee between your bodies to establish half guard. 5) If you cannot insert the knee, continue bridging and framing until you create enough space to turn toward them and recover guard. The critical first step is always releasing the guillotine—nothing else works while you are holding the grip that creates half the choke against yourself. Tap as soon as letting go and framing do not relieve the pressure at once; feeling lightheaded means you are already late."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "How to defend against Von Flue Choke in BJJ. Recognition, escape p
       "name": "Guillotine, they pass: what do you feel that warns of a Von Flue?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You feel the passing opponent drive their shoulder and jaw into the side of your neck where your own arm wraps, with rising pressure on that carotid and sudden light-headedness — a sign your guillotine has become the seal on your own choke."
+        "text": "You feel the passing opponent drive their shoulder and jaw into the side of your neck that your own arm does not cover, with rising pressure on that carotid — a sign your guillotine has become the seal on your own choke. Let go of the grip at once; do not wait to feel light-headed."
       }
     }
   ]
@@ -106,7 +106,7 @@ description: "How to defend against Von Flue Choke in BJJ. Recognition, escape p
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Von Flue Choke from Side Control Defender",
-  "description": "How to defend against Von Flue Choke in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Von Flue Choke from Side Control starts by letting go of your own guillotine. Then frame on their chest or turn in and push their hips away.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -131,19 +131,19 @@ description: "How to defend against Von Flue Choke in BJJ. Recognition, escape p
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Von Flue Choke from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Von-Flue-Choke/from-Side-Control/Defender"
     }
   ]
 }
@@ -274,19 +274,19 @@ Defending the Von Flue Choke requires understanding a fundamental paradox: the t
 - **If successful**: You transition to standard side control bottom defense with frames, removing the Von Flue threat entirely and working normal escape sequences
 - **Risk**: Low risk—releasing the guillotine concedes the pass but removes all Von Flue danger and returns you to a standard defensive position
 
-### 2. Turn your body toward your opponent and use your legs to push their hips away while maintaining or releasing the guillotine
+### 2. Turn in with the guillotine released: push their hips away with your legs
 
-- **When to use**: When you feel initial shoulder pressure but believe you still have time to create space before the choke locks in fully
+- **When to use**: At the first shoulder contact: let go of the guillotine first, then turn in. If both sides of your neck are pressed, tap
 - **Targets**: [[Positions/Half Guard]]
-- **If successful**: You create enough distance to recover half guard or re-establish a guard position where the guillotine becomes effective again or you can safely release
-- **Risk**: Medium risk—if your timing is late, the turning motion can actually tighten the choke by pressing your neck further into their shoulder
+- **If successful**: You create enough distance to recover half guard or re-establish a guard position with the guillotine released
+- **Risk**: Medium risk—if your timing is late, the turning motion can actually tighten the choke by pressing your neck further into their shoulder: then tap
 
 ### 3. Bridge explosively toward the opponent while releasing the guillotine to create a scramble and recover guard
 
 - **When to use**: When the Von Flue pressure is building but has not fully locked in, and you need an explosive movement to disrupt their positioning before the choke completes
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: The bridge disrupts their base and shoulder position, creating space to insert your knee and recover half guard or initiate a scramble to a neutral position
-- **Risk**: Medium risk—a failed bridge wastes energy and may allow them to reposition with even heavier pressure, and bridging toward them can momentarily increase the choke pressure
+- **Risk**: Medium risk—a failed bridge wastes energy and may allow them to reposition with even heavier pressure, and bridging toward them can momentarily increase the choke pressure. One try, then tap
 
 
 
@@ -299,7 +299,7 @@ Defending the Von Flue Choke requires understanding a fundamental paradox: the t
 <p class="section-subtitle">How do you escape Von Flue Choke from Side Control?</p>
 
 - Release guillotine grip and transition to standard side control bottom defensive frames, then work hip escapes to recover half guard or full guard
-- Turn toward the opponent while pushing their hips away with your legs to re-establish a guard position where the guillotine is viable or can be safely abandoned
+- Release the guillotine, turn toward the opponent and push their hips away with your legs to re-establish a guard position
 - Bridge toward the opponent to disrupt their shoulder position, then immediately insert your knee to recover half guard before they can resettle
 
 
@@ -337,7 +337,7 @@ As you feel initial shoulder pressure, immediately release the guillotine, bridg
 ### 2. Failing to recognize the Von Flue setup because you are focused on finishing your own guillotine submission
 
 - **Consequence**: You become tunnel-visioned on your offensive grip while your opponent methodically establishes the shoulder pressure, crossface, and hip position needed to complete the choke against you
-- **Correction**: Train situational awareness to monitor your opponent's passing progress even while holding a guillotine. The moment you feel their weight shift to side control position rather than being in your guard, reassess whether the guillotine is still viable.
+- **Correction**: Train situational awareness to monitor your opponent's passing progress even while holding a guillotine. The moment you feel their weight shift to side control position rather than being in your guard, release the guillotine.
 
 ### 3. Attempting to turn away from the opponent to escape the shoulder pressure
 
@@ -347,7 +347,7 @@ As you feel initial shoulder pressure, immediately release the guillotine, bridg
 ### 4. Keeping both arms committed to the guillotine grip instead of freeing one hand to frame
 
 - **Consequence**: Without frames against their chest or hips, you have no mechanism to prevent them from settling full weight and driving their shoulder deeper into your neck
-- **Correction**: At minimum, release one hand from the guillotine to establish a frame against their chest. This creates space to prevent the choke from deepening and gives you a base for hip escape or guard recovery.
+- **Correction**: Release the guillotine and establish a frame against their chest with the freed hand. This creates space to prevent the choke from deepening and gives you a base for hip escape or guard recovery.
 
 
 
@@ -366,7 +366,7 @@ Hold a guillotine grip while your partner slowly passes your guard to side contr
 Practice the complete defensive transition: release guillotine, establish forearm frames against chest, turn toward opponent, push hips away with legs, begin hip escape sequence. Partner applies moderate side control pressure after passing. Develop muscle memory for the release-to-frame sequence so it becomes automatic rather than requiring conscious thought. Time the transition and work toward sub-2-second grip-release-to-frames execution.
 
 **Phase 3: Escape Under Pressure** - Escaping when Von Flue pressure has already begun developing
-Partner establishes partial Von Flue position with light-to-moderate shoulder pressure while you hold the guillotine. Practice the emergency escape sequence: release grip, frame, bridge, insert knee. Partner progressively increases pressure and resistance across rounds. Develop the ability to escape even when you have delayed your release slightly too long. Include tap recognition—learn when the choke is too deep to escape and tapping is the correct response.
+Partner lays the shoulder on your neck in the Von Flue position, without pressing, while you hold the guillotine. Practice the emergency escape sequence: release grip, frame, bridge, insert knee. Partner increases the resistance to the escape across rounds, never the weight on the neck. Tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Live Situational Sparring** - Applying Von Flue defense in live rolling conditions
 Begin in closed guard with you holding a guillotine. Partner attempts to pass and establish the Von Flue at full resistance. You must decide in real time whether to finish the guillotine or release and defend. Progress to fully live rolling where you specifically practice guillotine attempts with awareness of Von Flue danger. Track how often you get caught versus how often you release at the correct time and successfully defend.

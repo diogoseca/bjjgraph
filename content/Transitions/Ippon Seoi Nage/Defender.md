@@ -4,7 +4,7 @@
 
 ---
 title: "Ippon Seoi Nage Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend Ippon Seoi Nage in BJJ. Recognition cues, sprawl defense, hip blocking, and counter-attack strategies from the defender perspective."
+description: "Stopping Ippon Seoi Nage happens before the turn is done. Post on their near hip, drop your own hips back or slip behind them and take the standing back."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend Ippon Seoi Nage in BJJ. Recognition cues, sprawl def
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ippon Seoi Nage Defender",
-  "description": "How to defend Ippon Seoi Nage in BJJ. Recognition cues, sprawl defense, hip blocking, and counter-attack strategies from the defender perspective.",
+  "description": "Stopping Ippon Seoi Nage happens before the turn is done. Post on their near hip, drop your own hips back or slip behind them and take the standing back.",
   "alternateName": ["One-Arm Shoulder Throw"],
   "isPartOf": {
     "@type": "WebSite",
@@ -130,7 +130,7 @@ description: "How to defend Ippon Seoi Nage in BJJ. Recognition cues, sprawl def
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

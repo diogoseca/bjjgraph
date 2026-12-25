@@ -1,7 +1,7 @@
 {
   "name": "Back Door Escape",
   "summary": "The Back Door Escape is a Darce Control escape in which the trapped defender frames on the attacker's hip and rotates backward through the gap behind the choking arm, exiting toward the attacker's back to recover open guard or turtle.",
-  "description": "Master the Back Door Escape from Darce Control in BJJ. Step-by-step technique for escaping chokes by exiting behind opponent. Success: Beginner 30%, Advanced 65%.",
+  "description": "The Back Door Escape leaves Darce Control from behind. Move toward the choke to make slack, then thread your head through and free the trapped arm.",
   "tags": [
     "bjj",
     "transition",
@@ -90,7 +90,7 @@
   ],
   "attacker": {
     "name": "Back Door Escape Attacker",
-    "description": "How to execute Back Door Escape in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Back Door Escape gets you out of Darce Control. Push off their hip with your free hand, tuck your chin and back out through the space behind the choke.",
     "overview": "The Back Door Escape is a critical defensive technique used to escape from Darce Control by moving backward and around the opponent rather than attempting to fight forward through the choke. This counterintuitive escape exploits a fundamental weakness in the Darce grip structure—the attacker's control is strongest when the defender moves forward or laterally, but significantly weaker when the defender retreats toward the attacker's back.\n\nThe technique works by recognizing that the Darce choke requires the attacker to maintain pressure perpendicular to the defender's spine. By stepping or rolling backward through the gap behind the attacker's controlling arm, the defender eliminates the choking angle and creates space to recover guard or establish turtle position. This escape is particularly effective when the Darce is being applied from a perpendicular angle rather than directly in front.\n\nStrategically, the Back Door Escape represents a last-resort option when arm extraction and other primary escapes have failed. Its success depends heavily on timing—attempting this escape too early wastes energy on a complex movement when simpler options remain, while attempting it too late puts you in an even worse position as the choke tightens. Advanced practitioners develop sensitivity to the precise moment when the back door becomes the highest-percentage option based on the attacker's grip depth and hip position.",
     "key_principles": [
       "Move toward the choke initially to create slack before changing direction and exiting behind the attacker's arm",
@@ -287,8 +287,8 @@
       },
       {
         "question": "Back Door Escape, they tighten the Darce: what do you do?",
-        "answer": "If the choke tightens significantly during your escape attempt, immediately reassess. A partially executed back door that stalls puts you in worse position than the starting point. If you cannot complete the rotation and head extraction within 2-3 seconds, abandon the attempt and either return to arm extraction defense or tap if the choke is dangerously tight.",
-        "answer_line": "Abort if stalled 2-3 seconds",
+        "answer": "If the choke tightens significantly during your escape attempt, immediately reassess. A partially executed back door that stalls puts you in worse position than the starting point. If you cannot complete the rotation and head extraction at once, abandon the attempt and return to arm extraction defense; once the choke is sealed and you cannot open it, tap.",
+        "answer_line": "Abort, free the arm, or tap",
         "distractors": {
           "plausible": [
             "Wait out their grip to tire",
@@ -365,7 +365,7 @@
   },
   "defender": {
     "name": "Back Door Escape Defender",
-    "description": "How to defend against Back Door Escape in BJJ. Recognition cues, defensive options, and escape strategies from the Darce Control Top perspective.",
+    "description": "When someone tries the Back Door Escape on your Darce Control, their free hand goes to your hip. Close the gap behind your choking arm or flatten them.",
     "overview": "As the Darce Control Top player, defending against the Back Door Escape requires understanding the structural vulnerability that this escape exploits—the gap behind your choking arm between your elbow and hip. The Back Door Escape is one of the most dangerous secondary escapes your opponent can attempt because it targets the one direction your Darce pressure is weakest: rearward toward your back. Your defensive strategy centers on eliminating the gap, maintaining perpendicular pressure on the defender's spine, and recognizing the early indicators that they are abandoning arm extraction in favor of the back door.\n\nThe most critical defensive principle is hip positioning. Your hips must remain low and close to the defender's body, blocking the exit path behind your choking arm. When you feel the defender begin to frame on your hip and rotate toward you rather than away, this signals a back door attempt. Your immediate response is to walk your hips backward to close the gap and drive your weight downward to flatten the defender and eliminate the rotation space they need. Advanced defenders also develop the ability to transition their attack—if the back door escape partially succeeds, converting immediately to back control or north-south rather than fighting to re-establish the now-compromised Darce grip.",
     "key_principles": [
       "Keep hips low and tight to the defender's body to eliminate the gap behind your choking arm that the back door escape requires",

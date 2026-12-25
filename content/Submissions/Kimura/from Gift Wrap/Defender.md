@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Gift Wrap Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition cues, early prevention, and escape paths to recover guard or prevent the shoulder lock finish."
+description: "Against the Kimura from Gift Wrap, act as they change grips, before the figure four locks. Hold your own belt or shorts with the trapped hand to stall it."
 ---
 
 
@@ -27,19 +27,19 @@ description: "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition
     {
       "@type": "HowToStep",
       "name": "Grip anchor defense by grabbing your own belt, shorts, or gi with trapped hand to resist rotation",
-      "text": "When the figure-four is already established and rotation has begun, as a stalling defense to buy time If successful: Stalls the Kimura rotation and creates time to work other escape mechanics like hip movement or bridging",
+      "text": "When the figure-four is established but the arm does not turn yet, as a stalling defense to buy time; once it turns and you cannot stop it, tap If successful: Stalls the Kimura rotation and creates time to work other escape mechanics like hip movement or bridging",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Explosive bridge and hip escape toward the Kimura side to recover guard position",
-      "text": "When the attacker commits weight to the Kimura and loosens back control to focus on the submission finish If successful: Escapes back control entirely and recovers to closed guard or half guard, eliminating both the Gift Wrap and Kimura threats",
+      "text": "When the attacker commits weight to the Kimura and loosens back control, before the arm turns; once it turns, do not bridge: tap If successful: Escapes back control entirely and recovers to closed guard or half guard, eliminating both the Gift Wrap and Kimura threats",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Roll toward the Kimura side to flatten body and reduce rotational angle available",
-      "text": "When rotation has begun but has not passed the point of no return on the shoulder If successful: Reduces the attacker's leverage angle and may create enough positional disruption to stall the finish",
+      "text": "At once when the rotation begins: one try, and if the pressure does not go, tap If successful: Reduces the attacker's leverage angle and may create enough positional disruption to stall the finish",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition
       "name": "When should you tap to the Kimura from Gift Wrap to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap as soon as you feel rotational pressure on your shoulder that exceeds your comfortable range of motion and your defensive anchors are failing. The shoulder joint transitions rapidly from discomfort to injury under Kimura rotation, with very little warning before damage occurs. Never wait to see if you can escape once significant rotation has begun. Use any available tap signal."
+        "text": "Tap as soon as you feel rotational pressure on your shoulder that you cannot stop. The shoulder joint transitions rapidly from discomfort to injury under Kimura rotation, with very little warning before damage occurs. Never wait to see if you can escape once the rotation has begun. Use any available tap signal."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition
       "name": "What defensive options remain after the figure-four is fully locked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the figure-four is locked, primary options narrow to grip anchoring by grabbing your own belt or shorts to resist rotation, rolling toward the Kimura side to disrupt the finishing angle, and bridging explosively to escape back control entirely. Straightening the arm is no longer viable and makes the submission worse. If none of these defenses work, tap before the rotation reaches dangerous levels."
+        "text": "Once the figure-four is locked, primary options narrow to grip anchoring by grabbing your own belt or shorts to resist rotation, rolling toward the Kimura side to disrupt the finishing angle, and one bridge to escape back control entirely, all of them before the arm turns. Straightening the arm is no longer viable and makes the submission worse. Once it turns and you cannot stop it, tap."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Gift Wrap Defender",
-  "description": "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition cues, early prevention, and escape paths to recover guard or prevent the shoulder lock finish.",
+  "description": "Against the Kimura from Gift Wrap, act as they change grips, before the figure four locks. Hold your own belt or shorts with the trapped hand to stall it.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "Defend against the Kimura from Gift Wrap in BJJ. Learn recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Gift Wrap",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Gift-Wrap"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Gift-Wrap/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Gift-Wrap/Defender"
     }
   ]
 }
@@ -254,21 +254,21 @@ Defending the Kimura from Gift Wrap requires recognizing the submission threat w
 
 ### 2. Grip anchor defense by grabbing your own belt, shorts, or gi with trapped hand to resist rotation
 
-- **When to use**: When the figure-four is already established and rotation has begun, as a stalling defense to buy time
+- **When to use**: When the figure-four is established but the arm does not turn yet, as a stalling defense to buy time; once it turns and you cannot stop it, tap
 - **Targets**: [[Positions/Gift Wrap]]
 - **If successful**: Stalls the Kimura rotation and creates time to work other escape mechanics like hip movement or bridging
 - **Risk**: Attacker can break the grip by driving your elbow upward or adding body weight pressure, and your free arm is committed to anchoring
 
 ### 3. Explosive bridge and hip escape toward the Kimura side to recover guard position
 
-- **When to use**: When the attacker commits weight to the Kimura and loosens back control to focus on the submission finish
+- **When to use**: When the attacker commits weight to the Kimura and loosens back control, before the arm turns; once it turns, do not bridge: tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Escapes back control entirely and recovers to closed guard or half guard, eliminating both the Gift Wrap and Kimura threats
 - **Risk**: If the bridge fails, it can accelerate the Kimura finish by creating additional space for the attacker to rotate
 
 ### 4. Roll toward the Kimura side to flatten body and reduce rotational angle available
 
-- **When to use**: When rotation has begun but has not passed the point of no return on the shoulder
+- **When to use**: At once when the rotation begins: one try, and if the pressure does not go, tap
 - **Targets**: [[Positions/Gift Wrap]]
 - **If successful**: Reduces the attacker's leverage angle and may create enough positional disruption to stall the finish
 - **Risk**: Experienced attackers follow the roll into a mounted Kimura position with even better finishing leverage
@@ -284,7 +284,7 @@ Defending the Kimura from Gift Wrap requires recognizing the submission threat w
 <p class="section-subtitle">How do you escape Kimura from Gift Wrap?</p>
 
 - Straighten trapped arm during grip transition to prevent figure-four lock, then work standard Gift Wrap arm recovery sequence
-- Bridge and hip escape toward Kimura side when attacker commits to the finish, creating space to recover closed guard
+- Bridge and hip escape toward Kimura side when attacker commits to the finish but before the arm turns, creating space to recover closed guard
 - Grip anchor with trapped hand while using free arm and hip movement to address back control and remove hooks
 
 
@@ -298,7 +298,7 @@ Defending the Kimura from Gift Wrap requires recognizing the submission threat w
 
 ### → [[Positions/Closed Guard]]
 
-Time an explosive bridge and hip escape to coincide with the attacker's weight commitment to the Kimura finish, using the momentary loosening of back control to slide hips out and recover to closed guard
+As the attacker shifts their weight to set up the Kimura, and before your arm turns, bridge and hip escape once, using the momentary loosening of back control to slide hips out and recover to closed guard
 
 ### → [[Positions/Gift Wrap]]
 
@@ -332,7 +332,7 @@ Prevent the figure-four from being established by straightening the arm during t
 ### 4. Tapping too late after significant rotation has already stressed the shoulder joint
 
 - **Consequence**: Shoulder joint damage including rotator cuff tears, labral tears, or dislocation requiring months of recovery and potential surgery
-- **Correction**: Tap early when you feel rotation passing your comfortable range and your defensive anchors are failing. The shoulder provides very little warning before catastrophic failure under rotational load.
+- **Correction**: Tap early when you feel the arm turning and your grip cannot stop it at once. The shoulder provides very little warning before catastrophic failure under rotational load.
 
 
 
@@ -351,7 +351,7 @@ Partner slowly performs the Kimura setup sequence from Gift Wrap while defender 
 Partner performs the Gift Wrap to Kimura transition at moderate speed. Defender practices straightening the arm during the transition window and working arm recovery. Start cooperative and progressively add resistance as timing improves.
 
 **Phase 3: Late-Stage Defense** - Grip anchoring and escape from locked figure-four
-Start with figure-four already established. Practice grip anchoring, rolling defense, and bridging escapes under progressive resistance. Include tapping awareness drills where the partner applies rotation and defender practices recognizing the correct moment to tap.
+Start with figure-four already established. Practice grip anchoring, rolling defense, and bridging escapes only while the arm is not turning. Include tapping awareness drills where the partner applies rotation and defender practices recognizing the correct moment to tap. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Phase 4: Full Defensive Sparring** - Complete defense under live conditions
 Positional sparring starting from Gift Wrap. Attacker pursues Kimura and chains to alternative submissions. Defender works complete defensive hierarchy from recognition through escape. Develops decision-making under realistic pressure and threat management.

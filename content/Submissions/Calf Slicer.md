@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer | BJJ Submission Family | BJJ Graph"
-description: "Master the Calf Slicer in BJJ. Complete guide with safety protocols, setup from 50-50 and Truck, execution steps, and defense strategies for this compression lock."
+description: "The Calf Slicer puts your shin behind their knee and folds the lower leg over it. That wedge can tear the calf before it hurts, so fold the leg slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Calf Slicer in BJJ. Complete guide with safety protocol
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Calf Slicer",
-  "description": "Master the Calf Slicer in BJJ. Complete guide with safety protocols, setup from 50-50 and Truck, execution steps, and defense strategies for this compression lock.",
+  "description": "The Calf Slicer puts your shin behind their knee and folds the lower leg over it. That wedge can tear the calf before it hurts, so fold the leg slowly.",
   "alternateName": ["Calf Crusher", "Calf Cutter"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master the Calf Slicer in BJJ. Complete guide with safety protocol
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Calf Slicer", "item": "https://bjjgraph.org/Submissions/Calf-Slicer" }
   ]
 }
@@ -100,7 +100,7 @@ description: "Master the Calf Slicer in BJJ. Complete guide with safety protocol
   "@type": "DefinedTerm",
   "name": "Calf Slicer",
   "description": "The Calf Slicer is a leg-compression submission that traps the attacker's shin behind the opponent's knee and folds the lower leg over it, crushing the calf and Achilles against the bony wedge until they tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

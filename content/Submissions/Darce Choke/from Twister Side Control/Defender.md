@@ -67,7 +67,7 @@ description: "Defend the Darce Choke from Twister Side Control with recognition 
       "name": "What is the safest way to tap when caught in the Darce Choke from Twister Side Control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately upon feeling arterial compression rather than waiting to see if you can escape. Use verbal tap by saying 'tap' or 'stop' clearly, as your hands may be trapped. If a hand is free, tap rapidly on the attacker's body. Foot tap the mat if upper body is immobilized. The Darce compresses carotid arteries and can cause unconsciousness within seconds once fully locked, so there is no safe window to attempt late escapes. Tap early and tap often in training."
+        "text": "Tap immediately upon feeling arterial compression rather than waiting to see if you can escape. Use verbal tap by saying 'tap' or 'stop' clearly, as your hands may be trapped. If a hand is free, tap rapidly on the attacker's body. Foot tap the mat if upper body is immobilized. The Darce compresses carotid arteries and can cause unconsciousness within seconds once fully locked, so there is no safe window to attempt late escapes. Tap early and tap often."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend the Darce Choke from Twister Side Control with recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Choke from Twister Side Control",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Twister-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Twister-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Twister-Side-Control/Defender"
     }
   ]
 }
@@ -303,7 +303,7 @@ Defending the Darce Choke from Twister Side Control requires early recognition o
 - **When to use**: When the arm is partially threaded and you cannot prevent the Darce from locking, as a last resort to deny the choke even at the cost of back exposure
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Denies the Darce finish by removing the neck from the choke configuration, though may concede back control or turtle position which offers better survival chances than a locked Darce
-- **Risk**: Turning away deepens the Twister Side Control mechanics and may lead directly to back control or the Twister submission
+- **Risk**: Turning away deepens the Twister Side Control mechanics and may lead directly to back control or the Twister submission; if your spine begins to turn, tap
 
 ### 4. Frame on the threading arm bicep and hip escape to create distance
 
@@ -387,10 +387,10 @@ Block the Darce entry entirely with chin tuck and elbow clamp defense, forcing t
 Partner slowly sets up the Darce from Twister Side Control at 20% speed. Defender practices recognizing the entry cues and establishing early defensive positioning. No escape attempts - focus solely on preventing the arm from threading. Reset and repeat 15-20 times per side.
 
 **Phase 2: Mid-Stage Recovery** - Defending when the arm is partially threaded but the grip is not yet locked
-Partner threads the arm halfway at controlled speed. Defender practices pummeling the trapped arm free, pushing against the bicep, and other mid-stage defensive techniques. Build comfort operating in the danger zone between early defense and locked submission.
+Partner threads the arm halfway at controlled speed. Defender practices pummeling the trapped arm free, pushing against the bicep, and other mid-stage defensive techniques. Learn where the danger zone ends: once both sides of your neck are pressed, tap.
 
 **Phase 3: Escape Integration** - Combining Darce defense with full positional escape from Twister Side Control
-Partner attempts the Darce at 60-70% intensity. Defender practices the full defensive sequence: block the thread, create upper body separation, extract legs, and recover to guard. Progressively increase partner resistance as success rate improves across sessions.
+Partner threads the Darce at a moderate speed and closes it slowly. Defender practices the full defensive sequence: block the thread, create upper body separation, extract legs, and recover to guard. Progressively increase partner resistance as success rate improves across sessions.
 
 **Phase 4: Live Defense with Dilemma Management** - Defending both Darce and Twister threats during positional sparring
 Positional sparring from Twister Side Control bottom with partner free to pursue any submission including Darce, Twister, and other chains. Defender must manage multiple threats simultaneously while working toward escape. Track defensive success rate and submission frequency to measure progress.

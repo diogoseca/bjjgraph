@@ -4,7 +4,7 @@
 
 ---
 title: "Chill Dog to Invisible Collar | BJJ Technique | BJJ Graph"
-description: "The bottom Chill Dog holder closes the second high leg after neck clearance and arm isolation, establishing Invisible Collar while keeping both raised knees supported."
+description: "Chill Dog to Invisible Collar adds a second high leg from the bottom. With the neck cleared and an arm isolated, both legs join in one high clinch."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The bottom Chill Dog holder closes the second high leg after neck 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Chill Dog to Invisible Collar",
-  "description": "The bottom Chill Dog holder closes the second high leg after neck clearance and arm isolation, establishing Invisible Collar while keeping both raised knees supported.",
+  "description": "Chill Dog to Invisible Collar adds a second high leg from the bottom. With the neck cleared and an arm isolated, both legs join in one high clinch.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "The bottom Chill Dog holder closes the second high leg after neck 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Chill Dog to Invisible Collar", "item": "https://bjjgraph.org/Transitions/Chill-Dog-to-Invisible-Collar" }
   ]
 }
@@ -44,7 +44,7 @@ description: "The bottom Chill Dog holder closes the second high leg after neck 
   "@type": "DefinedTerm",
   "name": "Chill Dog to Invisible Collar",
   "description": "The bottom Chill Dog holder closes the second high leg after neck clearance and arm isolation, establishing Invisible Collar while keeping both raised knees supported.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

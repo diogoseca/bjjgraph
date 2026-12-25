@@ -4,7 +4,7 @@
 
 ---
 title: "Back Take from Bottom | BJJ Technique | BJJ Graph"
-description: "Master the Back Take from Bottom Hindulotine in BJJ. Capitalize on opponent's turn to escape neck pressure and secure dominant back control."
+description: "Stuck attacking from a bottom Hindulotine? The Back Take from Bottom drops the choke as they turn away, takes a seat belt and follows them with hooks."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Back Take from Bottom Hindulotine in BJJ. Capitalize on
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Back Take from Bottom",
-  "description": "Master the Back Take from Bottom Hindulotine in BJJ. Capitalize on opponent\u0027s turn to escape neck pressure and secure dominant back control.",
+  "description": "Stuck attacking from a bottom Hindulotine? The Back Take from Bottom drops the choke as they turn away, takes a seat belt and follows them with hooks.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Back Take from Bottom Hindulotine in BJJ. Capitalize on
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Back Take from Bottom", "item": "https://bjjgraph.org/Transitions/Back-Take-from-Bottom" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master the Back Take from Bottom Hindulotine in BJJ. Capitalize on
   "@type": "DefinedTerm",
   "name": "Back Take from Bottom",
   "description": "Back Take from Bottom Hindulotine is a transition that converts a stalling guillotine into dominant back control by releasing the choke to establish a seatbelt and insert hooks the instant the opponent turns away to escape neck pressure.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -140,7 +140,7 @@ The back take from bottom Hindulotine is particularly effective because the oppo
 
 - **Secure back control**: Insert your second hook on the opposite side while pulling opponent into your chest, establishing fu...
 
-- **Consolidate position**: Adjust your hook depth to ensure feet are crossed inside opponent's thighs near groin, tighten seatb...
+- **Consolidate position**: Adjust your hook depth to ensure both feet are inside opponent's thighs near groin, never crossed, t...
 
 
 ### Common Mistakes

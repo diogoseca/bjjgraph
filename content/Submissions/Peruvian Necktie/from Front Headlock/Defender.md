@@ -33,7 +33,7 @@ description: "Defend against the Peruvian Necktie from front headlock. Recogniti
     {
       "@type": "HowToStep",
       "name": "Forward roll through the choke to invert and recover guard",
-      "text": "Last resort when the leg is already over the head and the grip is locked — you must act before the sit-through completes If successful: Inverts the position and can recover to closed guard or half guard, completely escaping the choke threat",
+      "text": "Last resort when the leg is already over the head and the grip is locked — you must act before the sit-through completes; if the choke already presses on both sides of your neck, tap instead of rolling If successful: Inverts the position and can recover to closed guard or half guard, completely escaping the choke threat",
       "position": 3
     }
   ],
@@ -61,7 +61,7 @@ description: "Defend against the Peruvian Necktie from front headlock. Recogniti
       "name": "What is the safest way to tap to the Peruvian Necktie and when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately once the leg is over your head, the grip is locked, and the sit-through begins. Do not wait to see if you can survive — this choke produces unconsciousness within seconds of a clean lock and you may not have time to tap once it fully sets. Use a clear hand tap on the attacker's body or the mat, combined with a verbal tap if possible. Because your far arm may be trapped, ensure your near hand is free to tap. If both hands are trapped, tap with your feet on the mat and verbalize loudly. Never attempt to tough out a locked Peruvian Necktie in training."
+        "text": "Tap immediately once the leg is over your head, the grip is locked, and the sit-through begins. Do not wait to see if you can survive — this choke produces unconsciousness within seconds of a clean lock and you may not have time to tap once it fully sets. Use a clear hand tap on the attacker's body or the mat, combined with a verbal tap if possible. Because your far arm may be trapped, ensure your near hand is free to tap. If both hands are trapped, tap with your feet on the mat and verbalize loudly. Never attempt to tough out a locked Peruvian Necktie."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Defend against the Peruvian Necktie from front headlock. Recogniti
       "name": "Why does the forward roll escape work against the Peruvian Necktie and what makes it risky?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The forward roll works because the attacker commits their weight to the sit-through in one direction, and rolling forward exploits the gap in their pressure. If timed during the sit-through transition when the attacker's base is shifting, the roll can carry you through the choke and into an inverted position where you recover guard. The risk is significant: if the attacker anticipates the roll and sprawls their hips back or if the roll is too slow, the choke tightens during the rotation as your own forward momentum drives your neck deeper into the compression. The roll should only be attempted as a last resort when posturing and grip fighting have already failed."
+        "text": "The forward roll works because the attacker commits their weight to the sit-through in one direction, and rolling forward exploits the gap in their pressure. If timed during the sit-through transition when the attacker's base is shifting, the roll can carry you through the choke and into an inverted position where you recover guard. The risk is significant: if the attacker anticipates the roll and sprawls their hips back or if the roll is too slow, the choke tightens during the rotation as your own forward momentum drives your neck deeper into the compression. The roll is only a last resort when posturing and grip fighting have already failed; if the choke already presses on both sides of your neck, tap instead of rolling."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "Defend against the Peruvian Necktie from front headlock. Recogniti
       "name": "How does freeing your trapped far arm change the dynamics of defending the Peruvian Necktie?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Freeing the trapped far arm eliminates one side of the bilateral carotid compression, which is critical for the choke to produce unconsciousness. With the arm free, blood can flow through the far-side carotid artery even if the near side remains compressed by the forearm. This buys significant survival time and converts a finishing choke into uncomfortable pressure that you can endure while working other escape mechanics. To free the arm, drive your elbow toward your own hip to extract it from the pinch between your neck and the attacker's torso, or rotate your shoulder to create the space needed to pull the arm through."
+        "text": "Freeing the trapped far arm eliminates one side of the bilateral carotid compression, which is critical for the choke to produce unconsciousness. With the arm free, blood can flow through the far-side carotid artery even if the near side remains compressed by the forearm. This buys significant survival time and takes the finish out of the choke while you work other escape mechanics; if it closes on both sides again, tap. To free the arm, drive your elbow toward your own hip to extract it from the pinch between your neck and the attacker's torso, or rotate your shoulder to create the space needed to pull the arm through."
       }
     }
   ]
@@ -131,19 +131,19 @@ description: "Defend against the Peruvian Necktie from front headlock. Recogniti
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Peruvian Necktie from Front Headlock",
-      "item": "https://bjjgraph.org/Submissions/Peruvian-Necktie-from-Front-Headlock"
+      "item": "https://bjjgraph.org/Submissions/Peruvian-Necktie/from-Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Peruvian-Necktie-from-Front-Headlock/Defender"
+      "item": "https://bjjgraph.org/Submissions/Peruvian-Necktie/from-Front-Headlock/Defender"
     }
   ]
 }
@@ -282,7 +282,7 @@ Defending the Peruvian Necktie from front headlock demands early recognition and
 
 ### 3. Forward roll through the choke to invert and recover guard
 
-- **When to use**: Last resort when the leg is already over the head and the grip is locked — you must act before the sit-through completes
+- **When to use**: Last resort when the leg is already over the head and the grip is locked — you must act before the sit-through completes; if the choke already presses on both sides of your neck, tap instead of rolling
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Inverts the position and can recover to closed guard or half guard, completely escaping the choke threat
 - **Risk**: If the attacker follows the roll and maintains the grip and leg position, the choke may tighten during the roll and result in a faster finish

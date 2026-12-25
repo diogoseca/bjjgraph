@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar on Free Arm | BJJ Technique | BJJ Graph"
-description: "Master the Armbar on Free Arm from Gift Wrap in BJJ. Detailed execution targeting opponent's defensive arm with systematic setup and finish."
+description: "The Armbar on Free Arm comes from Gift Wrap, where one arm is already tied. When the other reaches to guard the neck, hold it and swing a leg over the face."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Armbar on Free Arm from Gift Wrap in BJJ. Detailed exec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar on Free Arm",
-  "description": "Master the Armbar on Free Arm from Gift Wrap in BJJ. Detailed execution targeting opponent\u0027s defensive arm with systematic setup and finish.",
+  "description": "The Armbar on Free Arm comes from Gift Wrap, where one arm is already tied. When the other reaches to guard the neck, hold it and swing a leg over the face.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Armbar on Free Arm from Gift Wrap in BJJ. Detailed exec
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Armbar on Free Arm", "item": "https://bjjgraph.org/Transitions/Armbar-on-Free-Arm" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Armbar on Free Arm from Gift Wrap in BJJ. Detailed exec
   "@type": "DefinedTerm",
   "name": "Armbar on Free Arm",
   "description": "Armbar on Free Arm is a back-attack submission setup from Gift Wrap top where the attacker isolates the opponent's lone untrapped arm and swings into an armbar, exploiting the dilemma between defending the neck and protecting the arm.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -178,7 +178,7 @@ From a strategic perspective, the Armbar on Free Arm creates a powerful dilemma 
 
 - **Control elbow alignment**: Pull their wrist to your chest while ensuring their elbow is positioned directly over your hip line....
 
-- **Apply breaking pressure**: Bridge your hips upward into the elbow joint while pulling their wrist toward your chest and squeezi...
+- **Straighten the arm slowly**: Bridge your hips slowly upward into the elbow joint while pulling their wrist toward your chest and ...
 
 
 ### Common Mistakes
@@ -259,7 +259,7 @@ From a strategic perspective, the Armbar on Free Arm creates a powerful dilemma 
 **Mounted armbar from Gift Wrap**: Transition to technical mount while maintaining Gift Wrap, then attack armbar from mounted position. Offers additional positional points and stability. (When to use: When opponent flattens or turns toward you during Gift Wrap control)
 
 
-**Armbar to triangle transition**: If armbar finish is defended, transition to triangle by bringing leg across throat and locking figure-four. Uses same arm isolation with different finishing mechanic. (When to use: When opponent pulls arm free but head position allows triangle entry)
+**Armbar to triangle transition**: If armbar finish is defended, transition to triangle by bringing the leg under their neck and locking the figure-four. Uses same arm isolation with different finishing mechanic. (When to use: When opponent pulls arm free but head position allows triangle entry)
 
 
 

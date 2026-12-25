@@ -4,7 +4,7 @@
 
 ---
 title: "Mounted Crucifix | BJJ Position Guide | BJJ Graph"
-description: "Master the mounted crucifix in BJJ. Complete guide covering arm isolation, back exposure attacks, submission chains, and defensive escapes from this dominant control position."
+description: "The Mounted Crucifix joins mount with crucifix arm traps. Your legs tie up one or both of the opponent's arms, so they lose the frames that protect them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the mounted crucifix in BJJ. Complete guide covering arm is
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Mounted Crucifix",
-  "description": "Master the mounted crucifix in BJJ. Complete guide covering arm isolation, back exposure attacks, submission chains, and defensive escapes from this dominant control position.",
+  "description": "The Mounted Crucifix joins mount with crucifix arm traps. Your legs tie up one or both of the opponent\u0027s arms, so they lose the frames that protect them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the mounted crucifix in BJJ. Complete guide covering arm is
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Mounted Crucifix", "item": "https://bjjgraph.org/Positions/Mounted-Crucifix" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Mounted Crucifix", "item": "https://bjjgraph.org/Positions/Mount/Mounted-Crucifix" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master the mounted crucifix in BJJ. Complete guide covering arm is
   "@type": "DefinedTerm",
   "name": "Mounted Crucifix",
   "description": "The Mounted Crucifix is a dominant top control that fuses mount with crucifix arm-trapping, using the legs to isolate one or both of the opponent's arms and strip their defensive frames for high-percentage chokes, armbars, and back takes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

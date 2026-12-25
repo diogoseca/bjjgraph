@@ -4,7 +4,7 @@
 
 ---
 title: "Lapel Strip from Worm Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacker perspective for the Lapel Strip from Worm Guard. Step-by-step guide to systematically breaking worm guard lapel control from top position."
+description: "With the Lapel Strip from Worm Guard you free your own leg. Break the grip on the lapel tail, pull the cloth out, tuck it in your belt and take pant grips."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacker perspective for the Lapel Strip from Worm Guar
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Lapel Strip from Worm Guard Attacker",
-  "description": "Master the attacker perspective for the Lapel Strip from Worm Guard. Step-by-step guide to systematically breaking worm guard lapel control from top position.",
+  "description": "With the Lapel Strip from Worm Guard you free your own leg. Break the grip on the lapel tail, pull the cloth out, tuck it in your belt and take pant grips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacker perspective for the Lapel Strip from Worm Guar
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -61,7 +61,7 @@ description: "Essential guide to defending and escaping the triangle choke from 
       "name": "Triangle Choke: when should you tap instead of continuing to defend?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately whenever you feel bilateral neck pressure that you cannot relieve through posture or positioning, when your vision begins to darken or narrow, when you feel lightheaded or disoriented, or when you recognize that the attacker has achieved full angle, arm control, and hip elevation with your posture completely broken. In training, tapping early preserves your safety and allows you to reset and practice the escape from an earlier defensive window. There is no tactical value in losing consciousness."
+        "text": "Tap immediately whenever you feel bilateral neck pressure that you cannot relieve through posture or positioning, or when you recognize that the attacker has achieved full angle, arm control, and hip elevation with your posture completely broken. Do not wait until your vision darkens or you feel lightheaded: then you are already late. Tapping early preserves your safety and allows you to reset and practice the escape from an earlier defensive window. There is no tactical value in losing consciousness."
       }
     },
     {
@@ -69,7 +69,7 @@ description: "Essential guide to defending and escaping the triangle choke from 
       "name": "Triangle Choke: what does squaring your shoulders to their hips do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The triangle choke is most effective when the attacker achieves a 30-45 degree angle off your centerline, which aligns their thigh and shin with both carotid arteries. By squaring your shoulders to their hips, you eliminate this angle and force the compression onto the front of the throat (trachea) rather than the sides of the neck (carotid arteries). This dramatically reduces the blood choke efficiency and buys significant time for escape mechanics."
+        "text": "The triangle choke is most effective when the attacker achieves a 30-45 degree angle off your centerline, which aligns their thigh and shin with both carotid arteries. By squaring your shoulders to their hips, you eliminate this angle and force the compression onto the front of the throat (trachea) rather than the sides of the neck (carotid arteries). This weakens the blood choke, but do not hold out there: pressure on the windpipe can injure the throat. Go on with the escape at once, or tap."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Essential guide to defending and escaping the triangle choke from 
       "name": "Triangle Choke stack: what do you do, and what is the main risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The stack defense involves driving your weight forward over the attacker, lifting their hips onto their shoulders to compress their body and collapse the choking angle. This forward pressure reduces the space available for the attacker to extend their hips and squeeze. The main risk is that committing your weight forward exposes you to the omoplata transition—the attacker can release the triangle, swing their hips through, and attack your shoulder. To mitigate this, control the attacker's far hip with your free hand while stacking."
+        "text": "The stack defense involves driving your weight forward over the attacker, lifting their hips onto their shoulders to compress their body and collapse the choking angle. This forward pressure reduces the space available for the attacker to extend their hips and squeeze. The main risk is that committing your weight forward exposes you to the omoplata transition—the attacker can release the triangle, swing their hips through, and attack your shoulder. To mitigate this, control the attacker's far hip with your free hand while stacking. If both sides of your neck stay pressed, tap."
       }
     }
   ]
@@ -123,19 +123,19 @@ description: "Essential guide to defending and escaping the triangle choke from 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Triangle Control",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Triangle-Control"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Triangle-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Triangle-Control/Defender"
     }
   ]
 }
@@ -194,7 +194,7 @@ description: "Essential guide to defending and escaping the triangle choke from 
 
 <section id="overview" class="content-section">
 
-Defending the triangle choke finish from triangle control is one of the most urgent defensive situations in Brazilian Jiu-Jitsu. Once the triangle is locked and the attacker begins optimizing their angle and squeeze, the window for escape narrows rapidly—a fully locked triangle with correct mechanics can produce unconsciousness in under 8 seconds. The defender must prioritize posture recovery above all else, as the choke relies on the head being pulled forward into the compression zone between the attacker's thigh and shin. Understanding the attacker's finishing mechanics is essential because each element they establish—angle, arm position, head control, hip elevation—makes the escape progressively more difficult.
+Defending the triangle choke finish from triangle control is one of the most urgent defensive situations in Brazilian Jiu-Jitsu. Once the triangle is locked and the attacker begins optimizing their angle and squeeze, the window for escape narrows rapidly—a fully locked triangle with correct mechanics can produce unconsciousness in under 8 seconds. So make one try, and if the pressure on both sides of your neck does not ease at once, tap. The defender must prioritize posture recovery above all else, as the choke relies on the head being pulled forward into the compression zone between the attacker's thigh and shin. Understanding the attacker's finishing mechanics is essential because each element they establish—angle, arm position, head control, hip elevation—makes the escape progressively more difficult.
 
 Systematic defense requires addressing multiple threats simultaneously rather than fighting any single element in isolation. The defender must work to square up against the attacker's angle to reduce choking efficiency, prevent the trapped arm from being pulled across the neck, and recover upright posture to create space. Every second counts in this position, and the defender must balance urgency with technical precision—panicked, explosive movements typically worsen the position by creating space that the attacker uses to tighten the lock further.
 
@@ -247,7 +247,7 @@ Systematic defense requires addressing multiple threats simultaneously rather th
 
 <p class="section-subtitle">How do you know when someone is attempting Triangle Choke from Triangle Control?</p>
 
-- Feeling both of the opponent's legs wrap around your head and one shoulder with ankles crossing behind your neck, creating triangular compression
+- Feeling both of the opponent's legs wrap around your head and one shoulder with one shin across the back of your neck, creating triangular compression
 - One arm trapped inside the leg configuration alongside your neck while your other arm remains free outside the triangle
 - Opponent's hips beginning to angle off to one side with their knees squeezing together, indicating they are cutting the finishing angle
 - Head being pulled downward and forward by grips on the back of your head or neck, compressing your neck into the choking zone
@@ -266,7 +266,7 @@ Systematic defense requires addressing multiple threats simultaneously rather th
 - Keep the trapped arm's elbow tight to your ribcage to prevent the attacker from pulling it across your neck where it amplifies the choking pressure
 - Square your shoulders to the attacker's hips to reduce their choking angle—the triangle is weakest when your centerline aligns with theirs
 - Control the attacker's hips with your free hand to prevent them from achieving full hip elevation and the downward pressure vector that completes the finish
-- Tuck your chin toward your trapped shoulder to reduce the compression space around your neck and buy time for escape mechanics
+- Tuck your chin toward your trapped shoulder to reduce the compression space around your neck before the choke closes; once both sides are pressed, tap
 - Maintain controlled breathing and composure—panic accelerates oxygen consumption and leads to poor technical decisions under pressure
 
 
@@ -285,21 +285,21 @@ Systematic defense requires addressing multiple threats simultaneously rather th
 - **When to use**: As soon as the triangle is recognized, before the attacker establishes the angle and head control. This is the highest-priority defense.
 - **Targets**: [[Positions/Triangle Control]]
 - **If successful**: Relieves immediate choking pressure and creates space to begin systematic escape sequence or force the attacker to reset their finishing position
-- **Risk**: If done without proper hand position, the attacker can transition to armbar as posturing exposes the trapped arm
+- **Risk**: If done without proper hand position, the attacker can transition to armbar as posturing exposes the trapped arm. If both sides of your neck stay pressed, tap
 
 ### 2. Stack and pass—drive forward with your weight, stacking the attacker's hips over their shoulders while walking around to the side to clear the legs
 
 - **When to use**: When posture recovery alone is insufficient and you need to use forward pressure to collapse the triangle angle. Effective against lighter or flexible attackers.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Collapses the attacker's angle, relieves choking pressure, and can lead to passing the legs entirely to achieve side control
-- **Risk**: The attacker can transition to omoplata if your weight commits too far forward without controlling their hips
+- **Risk**: The attacker can transition to omoplata if your weight commits too far forward without controlling their hips. If both sides of your neck stay pressed, tap
 
 ### 3. Trapped arm extraction—fight to remove the trapped arm from inside the triangle while maintaining posture to reduce the arm-as-wedge effect
 
 - **When to use**: When you have partial posture and the attacker has not yet secured a grip on your trapped wrist. Must be combined with posture maintenance.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Removes the internal wedge that amplifies the choke, dramatically reducing compression even if the triangle remains locked
-- **Risk**: Pulling the arm out can create space that allows the attacker to tighten the triangle lock or transition to back take
+- **Risk**: Pulling the arm out can create space that allows the attacker to tighten the triangle lock or transition to back take. If both sides of your neck are pressed, tap
 
 
 
@@ -355,7 +355,7 @@ Recover posture and relieve immediate choking pressure while remaining in the tr
 ### 3. Panicking and making explosive, uncontrolled movements when the choke begins to tighten
 
 - **Consequence**: Wastes energy rapidly, accelerates oxygen consumption under restricted blood flow, and creates openings the attacker exploits to deepen the angle or transition to armbar or omoplata
-- **Correction**: Practice controlled breathing even under pressure. Execute systematic escape steps in sequence—posture, square up, hand position, stack or extract—rather than thrashing with uncoordinated movements.
+- **Correction**: Practice controlled breathing even under pressure. Execute systematic escape steps in sequence—posture, square up, hand position, stack or extract—rather than thrashing with uncoordinated movements. If the first step does not ease the pressure on both sides of your neck, tap.
 
 ### 4. Allowing the attacker to pull the trapped arm across the neck without fighting the wrist grip
 
@@ -373,16 +373,16 @@ Recover posture and relieve immediate choking pressure while remaining in the tr
 <p class="section-subtitle">How do you train defense against Triangle Choke from Triangle Control?</p>
 
 **Phase 1: Recognition and Posture** - Identifying the triangle and recovering posture
-Partner locks triangle at 50% tightness. Practice recognizing the position, immediately tucking chin, and recovering upright posture against light resistance. Focus on the mechanical sequence: chin tuck, hands on hips, spine vertical, weight over base. 20 reps each side.
+Partner closes the triangle without squeezing. Practice recognizing the position, immediately tucking chin, and recovering upright posture against light resistance. Focus on the mechanical sequence: chin tuck, hands on hips, spine vertical, weight over base. 20 reps each side.
 
 **Phase 2: Specific Escape Sequences** - Executing complete escape techniques
-Drill the stack-and-pass and arm-extraction escapes as complete sequences against cooperative then progressive resistance. Partner increases resistance from 50% to 75% over multiple rounds. Focus on proper hand placement, directional movement, and timing of each escape step.
+Drill the stack-and-pass and arm-extraction escapes as complete sequences against cooperative then progressive resistance. Partner keeps the legs closed without squeezing and increases resistance to the escape from 50% to 75% over multiple rounds. Focus on proper hand placement, directional movement, and timing of each escape step.
 
 **Phase 3: Defense Against Submission Chains** - Defending transitions from triangle to armbar and omoplata
 Partner attempts the triangle finish, then transitions to armbar or omoplata when you defend. Practice recognizing each transition and executing the appropriate defensive response. Develop the ability to defend the entire submission chain, not just the initial triangle.
 
 **Phase 4: Live Positional Defense** - Escaping under full resistance
-Start rounds locked in triangle control against fully resisting partner. Three-minute rounds with the goal of escaping or surviving. Track escape success rate and identify which finishing mechanics are causing the most difficulty. Develop composure and systematic decision-making under real choking pressure.
+Start rounds locked in triangle control against fully resisting partner. Three-minute rounds with the goal of escaping; tap as soon as both sides of your neck are pressed, and start again. Track escape success rate and identify which finishing mechanics are causing the most difficulty. Develop composure and systematic decision-making against real resistance.
 
 
 

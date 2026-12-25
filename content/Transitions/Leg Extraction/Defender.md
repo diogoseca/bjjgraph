@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to prevent Leg Extraction from Estima Lock in BJJ. Maintain submission control, counter escape attempts, and transition to alternative attacks."
+description: "Holding the Estima Lock against Leg Extraction, drive your hips into their calf and follow their shrimp. If the foot is going, switch to a toe hold or saddle."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to prevent Leg Extraction from Estima Lock in BJJ. Maintain su
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction Defender",
-  "description": "How to prevent Leg Extraction from Estima Lock in BJJ. Maintain submission control, counter escape attempts, and transition to alternative attacks.",
+  "description": "Holding the Estima Lock against Leg Extraction, drive your hips into their calf and follow their shrimp. If the foot is going, switch to a toe hold or saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to prevent Leg Extraction from Estima Lock in BJJ. Maintain su
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

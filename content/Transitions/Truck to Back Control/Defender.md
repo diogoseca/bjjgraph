@@ -4,7 +4,7 @@
 
 ---
 title: "Truck to Back Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Truck to Back Control transition in BJJ. Learn to recognize the transition window, exploit the leg switch vulnerability, and escape before hooks are established."
+description: "As they swap legs, Truck to Back Control leaves you a gap. Frame on their chest with both hands, hip escape away and strip the first hook as it lands."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Truck to Back Control transition in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck to Back Control Defender",
-  "description": "Defend against the Truck to Back Control transition in BJJ. Learn to recognize the transition window, exploit the leg switch vulnerability, and escape before hooks are established.",
+  "description": "As they swap legs, Truck to Back Control leaves you a gap. Frame on their chest with both hands, hip escape away and strip the first hook as it lands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the Truck to Back Control transition in BJJ. Learn 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

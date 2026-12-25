@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Toe Hold Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the toe hold from Toe Hold Control. Step-by-step finishing guide covering grip setup, progressive rotation, counter management, and safety."
+description: "The Toe Hold from Toe Hold Control checks every control point before the finish. Tighten the figure four, keep your chest on the shin and turn the foot inward."
 ---
 
 
@@ -45,13 +45,13 @@ description: "Learn to execute the toe hold from Toe Hold Control. Step-by-step 
     {
       "@type": "HowToStep",
       "name": "Layer Chest Compression",
-      "text": "As wrist rotation continues, layer additional finishing pressure by dropping your chest weight onto the opponent's lower leg. This compression prevents the opponent from creating the angular movement needed to relieve rotational pressure on the ankle, effectively closing escape windows while increasing the mechanical force applied to the joint.",
+      "text": "As wrist rotation continues, layer additional finishing pressure by letting your chest weight sink slowly onto the opponent's lower leg. This compression prevents the opponent from creating the angular movement needed to relieve rotational pressure on the ankle, effectively closing escape windows. The weight rests on the shin, not on the foot: add no turn with it.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Monitor Defensive Reactions and Adjust",
-      "text": "Watch for defensive reactions throughout the finishing sequence and adjust accordingly. If the opponent rotates their knee inward, follow with your body angle. If they attempt to straighten the leg, prepare kneebar transition. Maintain progressive pressure while adapting to defensive movements rather than trying to outpace them with speed.",
+      "text": "Watch for defensive reactions throughout the finishing sequence and adjust accordingly. If the opponent rotates their knee inward, follow with your body angle. If they attempt to straighten the leg, prepare kneebar transition. When the slack is gone, hold there and wait for the tap; adapt to their movements rather than trying to outpace them with speed.",
       "position": 6
     },
     {
@@ -130,7 +130,7 @@ description: "Learn to execute the toe hold from Toe Hold Control. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Toe Hold Control Attacker",
-  "description": "Learn to execute the toe hold from Toe Hold Control. Step-by-step finishing guide covering grip setup, progressive rotation, counter management, and safety.",
+  "description": "The Toe Hold from Toe Hold Control checks every control point before the finish. Tighten the figure four, keep your chest on the shin and turn the foot inward.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the toe hold from Toe Hold Control. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Toe Hold Control",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Toe-Hold-Control"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Toe-Hold-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Toe-Hold-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Toe-Hold-Control/Attacker"
     }
   ]
 }
@@ -294,9 +294,9 @@ Attacking with the toe hold from an established Toe Hold Control position is the
 1. **Verify All Control Points**: Confirm that all four structural prerequisites are in place before beginning the finishing sequence: deep foot placement in armpit with blade against ribs, figure-four grip around the foot below the ankle joint, chest pressure over the lower leg, and knee line controlled by hip positioning. Do not proceed until every control point is confirmed. (Timing: 2-3 seconds for verification)
 2. **Tighten Grip Configuration**: Close any remaining space in the figure-four grip by drawing elbows tighter to your body and squeezing the opponent's foot firmly against your ribs. The grip should create a sealed system with no gap between your forearms and the opponent's ankle, preventing any possibility of foot extraction during the finishing sequence. (Timing: 1-2 seconds)
 3. **Establish Finishing Angle**: Adjust your body angle perpendicular to the opponent's trapped leg to maximize rotational leverage. Walk your hips slightly toward the opponent's trapped-side hip, creating the optimal alignment where your wrist rotation translates directly into ankle torque rather than being absorbed by suboptimal body positioning. (Timing: 1-2 seconds)
-4. **Begin Progressive Rotation**: Initiate the toe hold finish by slowly turning your wrists inward while simultaneously applying mild chest compression downward on the opponent's shin. The rotation must be gradual enough that your training partner can clearly recognize the submission threat and tap before any pressure becomes dangerous to the ankle structures. (Timing: 2-3 seconds of slow, progressive rotation)
-5. **Layer Chest Compression**: As wrist rotation continues, layer additional finishing pressure by dropping your chest weight onto the opponent's lower leg. This compression prevents the opponent from creating the angular movement needed to relieve rotational pressure on the ankle, effectively closing escape windows while increasing the mechanical force applied to the joint. (Timing: 1-2 seconds concurrent with rotation)
-6. **Monitor Defensive Reactions and Adjust**: Watch for defensive reactions throughout the finishing sequence and adjust accordingly. If the opponent rotates their knee inward, follow with your body angle. If they attempt to straighten the leg, prepare kneebar transition. Maintain progressive pressure while adapting to defensive movements rather than trying to outpace them with speed. (Timing: Continuous throughout finish)
+4. **Begin Progressive Rotation**: Initiate the toe hold finish by slowly turning your wrists inward while simultaneously applying mild chest compression downward on the opponent's shin. The rotation must be gradual enough that your training partner can clearly recognize the submission threat and tap before any pressure becomes dangerous to the ankle structures. (Timing: Slowly, over at least 5-7 seconds)
+5. **Layer Chest Compression**: As wrist rotation continues, layer additional finishing pressure by letting your chest weight sink slowly onto the opponent's lower leg. This compression prevents the opponent from creating the angular movement needed to relieve rotational pressure on the ankle, effectively closing escape windows. The weight rests on the shin, not on the foot: add no turn with it. (Timing: Together with the turn, just as slowly)
+6. **Monitor Defensive Reactions and Adjust**: Watch for defensive reactions throughout the finishing sequence and adjust accordingly. If the opponent rotates their knee inward, follow with your body angle. If they attempt to straighten the leg, prepare kneebar transition. When the slack is gone, hold there and wait for the tap; adapt to their movements rather than trying to outpace them with speed. (Timing: Continuous throughout finish)
 7. **Complete Submission or Transition**: If the opponent taps, immediately release all rotational pressure following the full release protocol. If they successfully defend by breaking grips or creating critical angle changes, release the finishing attempt and transition to the next attack in your leg lock sequence—heel hook, kneebar, or deeper entanglement—rather than fighting to rebuild a compromised toe hold. (Timing: Immediate response to tap or successful defense)
 
 
@@ -323,7 +323,7 @@ Attacking with the toe hold from an established Toe Hold Control position is the
 
 - **Two-on-one wrist control breaking the figure-four grip configuration** (Effectiveness: High) - Your Response: Anticipate the grip fight by keeping elbows pinched tight to your body and maintaining constant inward pressure on the grip. If they get two-on-one control of your top hand, immediately switch to gable grip variation or release and re-establish from a tighter angle before they complete the strip. → Leads to [[Positions/Toe Hold Control]]
 - **Sit-up with hip extension to extract the trapped leg** (Effectiveness: High) - Your Response: Increase forward chest pressure immediately when you feel the opponent beginning to post on elbows. If they achieve a full sit-up, transition to saddle entry by crossing your legs over their trapped leg, converting their upward momentum into a deeper entanglement rather than allowing complete extraction. → Leads to [[Positions/Closed Guard]]
-- **Internal knee rotation to reduce ankle leverage** (Effectiveness: Medium) - Your Response: Follow their rotation with your body angle to maintain perpendicular alignment with the foot. Increase chest compression to limit the range of rotation available. If they successfully hide the heel through full internal rotation, transition to outside ashi-garami where the new angle offers heel hook opportunities. → Leads to [[Positions/Toe Hold Control]]
+- **Internal knee rotation to reduce ankle leverage** (Effectiveness: Medium) - Your Response: Follow their rotation with your body angle to maintain perpendicular alignment with the foot, without turning it any further while they move. Increase chest compression to limit the range of rotation available. If they successfully hide the heel through full internal rotation, transition to outside ashi-garami where the new angle offers heel hook opportunities. → Leads to [[Positions/Toe Hold Control]]
 - **Free leg framing on hips to create distance and break chest pressure** (Effectiveness: Medium) - Your Response: Use your near-side hip or knee to collapse the framing leg before it achieves full extension. If the frame establishes, maintain grip connection while walking your hips back into close range. Control the free leg with your hip position to prevent repeated framing attempts. → Leads to [[Positions/Closed Guard]]
 
 
@@ -379,13 +379,13 @@ Attacking with the toe hold from an established Toe Hold Control position is the
 Partner provides zero resistance while you practice establishing all four control points from toe hold control. Focus on hand placement precision, elbow positioning, and feeling the correct pressure of the foot blade against the ribs. Perform 20 repetitions per side until the grip configuration becomes automatic and requires no visual confirmation.
 
 **Phase 2: Progressive Pressure** - Controlled rotational mechanics, chest compression layering, and safe finishing speed
-With control established, practice the finishing sequence at training speed against a cooperative partner. Emphasize the 5-7 second minimum application window, coordinating wrist rotation with chest compression. Partner taps at various stages of the progression to build your release response. 10 full finishing sequences per side with deliberate pacing.
+With control established, practice the finishing sequence at training speed against a cooperative partner. Emphasize the 5-7 second minimum application window, coordinating wrist rotation with chest compression. Partner taps at various stages, at the latest at the first resistance, to build your release response. 10 full finishing sequences per side with deliberate pacing.
 
 **Phase 3: Counter Recognition and Transitions** - Identifying defensive reactions and selecting appropriate counter-transitions in the leg lock chain
 Partner performs specific defensive reactions—grip breaks, sit-ups, knee rotation, free leg frames—at random intervals. You must recognize the counter type and either adjust to maintain the finish or transition to the appropriate follow-up attack. Build the decision tree through repetition until counter-transition selection is instinctive rather than deliberate.
 
 **Phase 4: Live Positional Sparring** - Full integration under realistic resistance with emphasis on finishing rate and safety maintenance
-Begin from established toe hold control with full resistance from both practitioners. Top player works the complete finishing sequence including all transitions, while bottom player uses full defensive arsenal. Strict tap-early culture enforced. Track finishing percentage and common failure points across rounds to identify areas for targeted improvement.
+Begin from established toe hold control with full resistance from both practitioners. Top player works the complete finishing sequence including all transitions, while bottom player uses full defensive arsenal. Strict tap-early culture enforced. Track finishing percentage and common failure points across rounds to identify areas for targeted improvement. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

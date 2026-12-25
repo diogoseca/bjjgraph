@@ -1,6 +1,6 @@
 {
   "name": "3-4 Mount to S Mount",
-  "description": "Master the 3-4 Mount to S Mount transition in BJJ. Complete technical guide covering perpendicular positioning, arm isolation, and armbar setup mechanics.",
+  "description": "The 3-4 Mount to S Mount takes the near arm with both hands and pins the far one. Then you shift your weight, turn across them and swing a leg over the head.",
   "summary": "The 3-4 Mount to S Mount transition is a perpendicular repositioning from asymmetric mount where the top player swings the posted leg over the opponent's head and isolates the near arm, converting positional control into a high-percentage armbar platform.",
   "tags": [
     "bjj",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "3-4 Mount to S Mount Attacker",
-    "description": "Master the offensive transition from 3-4 Mount to S Mount. Step-by-step execution covering arm isolation, hip rotation mechanics, and maintaining control throughout the positional advancement.",
+    "description": "The 3-4 Mount to S Mount starts with your posted leg already outside. Swing it over, plant the foot and drive your near hip tight against their shoulder.",
     "overview": "From the attacker's perspective, the 3-4 Mount to S Mount transition is a calculated positional advancement that converts your asymmetric mount control into a high-percentage submission platform. The existing 3-4 configuration provides a significant mechanical advantage—your posted leg is already positioned outside the opponent's body, reducing the distance and exposure required to swing it over their head compared to entering S Mount from standard mount. Success depends on three sequential phases: securing arm control, executing the rotational movement while maintaining hip pressure, and establishing perpendicular alignment with your hip locked against the opponent's shoulder. Each phase must be completed before advancing to the next, as rushing creates the gaps that enable defensive responses.",
     "key_principles": [
       "Isolate the near-side arm before initiating any rotational movement—arm control is the prerequisite, not the leg swing",
@@ -167,7 +167,7 @@
       {
         "step_number": 8,
         "action": "Consolidate arm isolation and prepare submission",
-        "description": "With S Mount fully established, adjust your grip on the isolated arm to optimal armbar positioning. Both hands control the wrist, keeping the arm extended across your centerline with the elbow pointed toward your hips. Your legs squeeze inward slightly to prevent the opponent from rotating their body. From this position, you are ready to fall back for the armbar or transition to alternative submissions based on their defensive response."
+        "description": "With S Mount fully established, adjust your grip on the isolated arm to optimal armbar positioning. Both hands control the wrist, keeping the arm across your centerline with the elbow pointed toward your hips. Your legs squeeze inward slightly to prevent the opponent from rotating their body. From this position, you are ready to lean back for the armbar while the arm is still bent, or transition to alternative submissions based on their defensive response."
       }
     ],
     "common_counters": [
@@ -385,7 +385,7 @@
   },
   "defender": {
     "name": "3-4 Mount to S Mount Defender",
-    "description": "Essential defensive guide for preventing the 3-4 Mount to S Mount transition. Recognition cues, early intervention strategies, and escape techniques when trapped under mount advancement attempts.",
+    "description": "Stopping the 3-4 Mount to S Mount means keeping your near arm bent and tight. Frame the far arm on their hip to block the turn and bridge on the leg swing.",
     "overview": "Defending the 3-4 Mount to S Mount transition requires recognizing the attack before it develops and intervening during the attacker's most vulnerable phase—the rotational movement. From the bottom of 3-4 Mount, you are already in a disadvantaged position, but the opponent's attempt to advance to S Mount creates a brief window of opportunity as their base shifts during the leg swing. Your primary defensive objective is preventing the arm isolation that precedes the transition, as without a controlled arm the S Mount entry loses its purpose. If arm isolation has already occurred, your secondary objective is disrupting the leg swing through explosive bridging, framing against the hip rotation, or recovering half guard during the momentary base instability. Understanding the attacker's sequence—arm control, weight shift, rotation, leg swing—allows you to identify the optimal intervention point and execute the appropriate defensive response before the S Mount is fully established.",
     "key_principles": [
       "Protect the near-side arm at all costs—keep it bent with elbow tight to your ribs, never allowing isolation across the attacker's centerline",
@@ -528,7 +528,7 @@
       },
       {
         "question": "Why is extending the near-side arm the worst possible defensive response during this transition?",
-        "answer": "Extending the arm straightens the elbow joint, which is exactly the position required for an armbar finish. A bent arm at 90 degrees or greater is exponentially harder to attack because the attacker must first break your grip and straighten the arm before applying the submission. By extending voluntarily—even to push the attacker's leg away—you bypass the entire grip-breaking phase and deliver your arm into the submission position. This is the single most common error that converts a survivable position into an immediate tap.",
+        "answer": "Extending the arm straightens the elbow joint, which is exactly the position required for an armbar finish. An arm bent at a right angle or tighter is exponentially harder to attack because the attacker must first break your grip and straighten the arm before applying the submission. By extending voluntarily—even to push the attacker's leg away—you bypass the entire grip-breaking phase and deliver your arm into the submission position. This is the single most common error that converts a survivable position into an immediate tap.",
         "answer_line": "Straight elbow = the armbar finish",
         "distractors": {
           "plausible": [

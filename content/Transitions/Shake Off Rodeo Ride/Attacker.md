@@ -4,7 +4,7 @@
 
 ---
 title: "Shake Off Rodeo Ride Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Shake Off Rodeo Ride escape in BJJ. Step-by-step explosive disruption mechanics, timing cues, and follow-up sequences to dislodge rider control from bottom turtle."
+description: "The Shake Off Rodeo Ride needs no roll. Tighten your turtle base, drive your hips up and away from the rider, then chain the next escape while they scramble."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Shake Off Rodeo Ride escape in BJJ. Step-by-step explo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Shake Off Rodeo Ride Attacker",
-  "description": "Execute the Shake Off Rodeo Ride escape in BJJ. Step-by-step explosive disruption mechanics, timing cues, and follow-up sequences to dislodge rider control from bottom turtle.",
+  "description": "The Shake Off Rodeo Ride needs no roll. Tighten your turtle base, drive your hips up and away from the rider, then chain the next escape while they scramble.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Shake Off Rodeo Ride escape in BJJ. Step-by-step explo
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

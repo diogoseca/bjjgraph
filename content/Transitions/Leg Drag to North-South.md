@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Drag to North-South | BJJ Technique | BJJ Graph"
-description: "Master leg drag to north-south transition in BJJ. Consolidate control when opponent blocks mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%."
+description: "From Leg Drag Control to North-South: when the frames stop you, do not push through them. Hold the near arm and circle your feet toward the head instead."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master leg drag to north-south transition in BJJ. Consolidate cont
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Drag to North-South",
-  "description": "Master leg drag to north-south transition in BJJ. Consolidate control when opponent blocks mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "description": "From Leg Drag Control to North-South: when the frames stop you, do not push through them. Hold the near arm and circle your feet toward the head instead.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master leg drag to north-south transition in BJJ. Consolidate cont
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Leg Drag to North-South", "item": "https://bjjgraph.org/Transitions/Leg-Drag-to-North-South" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master leg drag to north-south transition in BJJ. Consolidate cont
   "@type": "DefinedTerm",
   "name": "Leg Drag to North-South",
   "description": "Leg Drag to North-South is a guard-passing consolidation where the top player circles around to the opponent's head when frames block mount or side control, establishing crushing perpendicular pressure with immediate kimura and choke threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -193,7 +193,7 @@ From a systematic perspective, the leg drag to north-south fills an essential ga
 
 - **Circle toward head**: Walk your feet in an arc toward opponent's head while keeping your chest glued to their upper body. ...
 
-- **Clear the shoulder line**: Continue circling until your body crosses perpendicular to their spine. Your chest transitions from ...
+- **Clear the shoulder line**: Continue circling until your body lies in line with their spine, facing the other way. Your chest tr...
 
 - **Establish north-south control**: Complete the transition by settling chest-to-chest with your hips low and spread wide for base. Cont...
 
@@ -229,7 +229,7 @@ From a systematic perspective, the leg drag to north-south fills an essential ga
 
 - Exploit the moment when the passer releases leg control—your lower body is briefly free for knee insertion or hip escape
 
-- Turn into the passer rather than away from them to prevent the perpendicular alignment that defines north-south
+- Turn into the passer rather than away from them to prevent the in-line alignment that defines north-south
 
 - Maintain active frames against their chest and shoulders throughout the transition to prevent them from settling weight
 
@@ -243,7 +243,7 @@ From a systematic perspective, the leg drag to north-south fills an essential ga
 
 - Their grip on your dragged leg loosens or releases entirely while their chest pressure shifts from your shoulder toward your sternum
 
-- The angle of their shoulder pressure rotates from parallel to your spine toward perpendicular—you feel their chest sliding across your upper body rather than driving into your side
+- The angle of their shoulder pressure rotates from across your spine toward in line with it—you feel their chest sliding across your upper body rather than driving into your side
 
 
 ### Defensive Options

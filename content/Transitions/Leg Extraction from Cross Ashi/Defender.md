@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Extraction from Cross Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against Leg Extraction from your Cross Ashi-Garami control. Counter-strategies for maintaining the cross, preventing hook clearing, and advancing position."
+description: "During Leg Extraction from Cross Ashi your crossed outside leg holds it all together. Keep it tight, or step it over their hip to go on to the Saddle."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against Leg Extraction from your Cross Ashi-Garami control.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Extraction from Cross Ashi Defender",
-  "description": "Defend against Leg Extraction from your Cross Ashi-Garami control. Counter-strategies for maintaining the cross, preventing hook clearing, and advancing position.",
+  "description": "During Leg Extraction from Cross Ashi your crossed outside leg holds it all together. Keep it tight, or step it over their hip to go on to the Saddle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against Leg Extraction from your Cross Ashi-Garami control.
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,7 +1,7 @@
 {
   "name": "Standing Back Control",
   "slug": "standing-back-control",
-  "description": "Master standing back control in BJJ. Strategic guide covering when to use standing back attacks, defensive escapes, and maintaining control with complete perspective analysis.",
+  "description": "Standing Back Control keeps one grappler chest to back behind a standing opponent with a harness or body lock, to choke or to bring them down to the mat.",
   "variant_uniqueness": "Vertical stance trades stability for takedowns",
   "summary": "Standing Back Control is a transitional back-attack position where one grappler stays chest-to-back behind a standing opponent using harness or body-lock control, threatening rear chokes while setting up a mat return to grounded back control.",
   "overview": "Standing Back Control represents a critical transitional position in Brazilian Jiu-Jitsu where one practitioner has achieved back exposure on an opponent while both remain on their feet. This position bridges the gap between standing grappling and ground fighting, combining elements of wrestling-style back takes with traditional BJJ back control mechanics. The standing variant is characterized by chest-to-back connection, some form of upper body control (harness, seat belt, or body lock), and often hook or leg control attempting to break the opponent's base.\n\nFrom the top perspective, Standing Back Control offers unique offensive opportunities unavailable in grounded back control. The standing position allows for forceful takedowns, slam options in certain rulesets, and the psychological advantage of immediate submission threats while maintaining mobility. However, the position is inherently less stable than grounded back control, requiring constant adjustment and dynamic balance management. The top player must decide between consolidating control by taking the fight to the ground or pursuing standing submissions, each choice presenting different risk-reward calculations.\n\nFrom the bottom perspective, Standing Back Control is one of the most vulnerable defensive positions, demanding immediate action to prevent both submission and being forcefully taken down. The bottom player faces the dual challenge of defending neck attacks while simultaneously working to escape back exposure or control the manner in which the fight goes to the ground. Unlike grounded back control where the mat provides additional reference points and defensive leverage, the standing position offers limited defensive tools but also creates opportunities to exploit the inherent instability of vertical grappling.\n\nThe position frequently occurs during scrambles, failed takedown attempts, successful back takes from standing positions, or as a transition from other standing clinch positions. Understanding both perspectives is essential for modern BJJ practitioners, as the position appears regularly in both gi and no-gi contexts, across all skill levels and competition formats. The strategic complexity lies in recognizing when to maintain standing control versus when to transition to grounded positions, and for the defensive player, how to survive immediate threats while working systematic escapes that minimize risk of ending in worse positions.",
@@ -46,7 +46,7 @@
   ],
   "top": {
     "name": "Standing Back Control Top",
-    "description": "Master offensive strategies for standing back control top position. Learn control maintenance, submission setups, and takedown options with 55-75% control success rates.",
+    "description": "Standing Back Control Top holds the back on the feet with a harness. Upset their base, then attack the neck or take them down and keep the back.",
     "tags": [
       "bjj",
       "position",
@@ -105,7 +105,7 @@
       },
       {
         "question": "Standing Back Control, they pry at your hooks: what do you adjust?",
-        "answer": "Transition to a body triangle by crossing your ankles around their waist, or if that's not available, reinforce your hooks by driving your heels deeper into their inner thighs while increasing chest pressure. You can also use this as a cue to immediately take them down before they can fully address your leg control, as their focus on hooks creates opportunity for the mat return.",
+        "answer": "Transition to a body triangle by locking one foot behind your other knee around their waist, or if that's not available, reinforce your hooks by driving your heels deeper into their inner thighs while increasing chest pressure. You can also use this as a cue to immediately take them down before they can fully address your leg control, as their focus on hooks creates opportunity for the mat return.",
         "answer_line": "Triangle up or take them down",
         "distractors": {
           "plausible": [
@@ -508,7 +508,7 @@
   },
   "bottom": {
     "name": "Standing Back Control Bottom",
-    "description": "Master defensive strategies for standing back control bottom position. Learn systematic escapes, grip fighting, and survival techniques with 45-65% escape success rates.",
+    "description": "Standing Back Control Bottom is dangerous, but the hold is unstable. Tuck the chin, fight the hands, break the harness and change direction suddenly.",
     "tags": [
       "bjj",
       "position",

@@ -4,7 +4,7 @@
 
 ---
 title: "Matrix to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Matrix to Side Control transition as the top player. Technical guide to converting a defended Matrix back take into dominant side control through crossface pressure, hip control, and systematic consolidation."
+description: "When their Matrix roll has stalled, Matrix to Side Control takes you forward. Strip every grip first, then use the crossface and your chest to flatten them."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Matrix to Side Control transition as the top player. T
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Matrix to Side Control Attacker",
-  "description": "Execute the Matrix to Side Control transition as the top player. Technical guide to converting a defended Matrix back take into dominant side control through crossface pressure, hip control, and systematic consolidation.",
+  "description": "When their Matrix roll has stalled, Matrix to Side Control takes you forward. Strip every grip first, then use the crossface and your chest to flatten them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Matrix to Side Control transition as the top player. T
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

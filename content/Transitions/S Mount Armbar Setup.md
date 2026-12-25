@@ -4,7 +4,7 @@
 
 ---
 title: "S Mount Armbar Setup | BJJ Technique | BJJ Graph"
-description: "Master the S Mount Armbar Setup in BJJ. Complete guide to transitioning from S Mount control into armbar position with expert mechanics and defense strategies."
+description: "The S Mount Armbar Setup gives up S Mount to lean back with their bent arm. You keep the wrist, pinch your knees and bring your leg across their face."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the S Mount Armbar Setup in BJJ. Complete guide to transiti
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "S Mount Armbar Setup",
-  "description": "Master the S Mount Armbar Setup in BJJ. Complete guide to transitioning from S Mount control into armbar position with expert mechanics and defense strategies.",
+  "description": "The S Mount Armbar Setup gives up S Mount to lean back with their bent arm. You keep the wrist, pinch your knees and bring your leg across their face.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the S Mount Armbar Setup in BJJ. Complete guide to transiti
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "S Mount Armbar Setup", "item": "https://bjjgraph.org/Transitions/S-Mount-Armbar-Setup" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the S Mount Armbar Setup in BJJ. Complete guide to transiti
   "@type": "DefinedTerm",
   "name": "S Mount Armbar Setup",
   "description": "The S Mount Armbar Setup is the committing fall-back transition where the top player drops from perpendicular S Mount control into armbar control, converting isolated near-arm trapping into direct elbow-hyperextension leverage.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -98,7 +98,7 @@ description: "Master the S Mount Armbar Setup in BJJ. Complete guide to transiti
 
 Within BJJ's mount-based attacking hierarchy, the S Mount Armbar Setup represents the commitment point where the top practitioner transitions from a seated perpendicular control position into the supine armbar control configuration, sacrificing mount stability in exchange for direct joint attack leverage. The setup demands precise timing and mechanical execution because once initiated, returning to mount becomes increasingly difficult if the armbar attempt fails.
 
-From a strategic standpoint, the S Mount Armbar Setup exploits the arm isolation that S Mount naturally creates. The perpendicular seating position already has one leg over the opponent's head and the other across their torso, with the near arm trapped between the attacker's legs. The setup completes this architecture by falling back into the armbar finishing position while maintaining continuous wrist control and hip-to-shoulder pressure. The technique's high success rate reflects the fact that S Mount provides perhaps the most mechanically advantaged entry into armbar control in the entire BJJ positional hierarchy.
+From a strategic standpoint, the S Mount Armbar Setup exploits the arm isolation that S Mount naturally creates. The perpendicular seating position already has one leg over the opponent's head and the other across their torso, with the near arm trapped between the attacker's legs. The setup completes this architecture by leaning back into the armbar finishing position, with the arm still bent, while maintaining continuous wrist control and hip-to-shoulder pressure. The technique's high success rate reflects the fact that S Mount provides perhaps the most mechanically advantaged entry into armbar control in the entire BJJ positional hierarchy.
 
 The critical decision in executing this setup is timing: commit too early before establishing proper arm control and the opponent escapes during transition; wait too long and the opponent creates defensive frames that prevent the fall-back. Elite practitioners treat this transition as a fluid continuation of S Mount control rather than a separate technique, maintaining constant pressure and arm isolation from mount through S Mount through armbar control as one continuous attacking sequence.
 
@@ -179,7 +179,7 @@ The critical decision in executing this setup is timing: commit too early before
 
 - Commit fully once the transition begins - partial commitment creates defensive windows
 
-- Use gravitational body weight during the fall-back rather than arm pulling strength
+- Lower yourself with your hips during the lean-back rather than pulling on the arm
 
 - Keep the trapped arm angled across your centerline throughout the entire setup sequence
 
@@ -199,9 +199,9 @@ The critical decision in executing this setup is timing: commit too early before
 
 - **Secure leg tight across opponent's face**: As you lean back, ensure your leg across the opponent's face drops tight against their cheek and nec...
 
-- **Complete the transition to supine position**: Fall into the supine armbar control position with the trapped arm extended across your hips, both le...
+- **Complete the transition to supine position**: Fall into the supine armbar control position with the trapped arm across your hips and still bent, b...
 
-- **Establish armbar control finishing position**: Pull the trapped wrist to your chest centerline while squeezing your knees together and elevating yo...
+- **Establish armbar control finishing position**: Bring the trapped wrist to your chest centerline while squeezing your knees together, with your hips...
 
 
 ### Common Mistakes
@@ -278,7 +278,7 @@ The critical decision in executing this setup is timing: commit too early before
 ## Variations
 
 
-**Quick Commitment Fall-Back**: Explosive lean back when the trapped arm is already extended and defenseless. Bypasses the gradual transition and immediately secures armbar control through rapid weight transfer. (When to use: When the opponent's arm straightens momentarily during a failed escape attempt or positional adjustment, providing an immediate finishing opportunity)
+**Quick Commitment Fall-Back**: A quick lean back as soon as the arm is isolated, still bent and only held by your hands. Straighten it slowly once you sit. Never drop back on an arm that is already straight. (When to use: When the opponent's arm comes loose for a moment during a failed escape attempt or positional adjustment)
 
 
 **Controlled Squeeze Transition**: Methodical, pressure-based progression that maintains maximum control at every stage. Each step is confirmed before advancing, with knee pinch and hip seal verified at each phase. (When to use: Against opponents who are defending well and require systematic elimination of each defensive layer before the armbar can be established)

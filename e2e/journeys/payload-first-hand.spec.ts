@@ -114,6 +114,7 @@ const BANNED_ON_BOOT = [
   /\/settings-ui\.js(\?|$)/,
   /\/mastery-gold\.js(\?|$)/,
   /\/belt-art\.js(\?|$)/,   // v1.401.0: the belt drawn and the slab's pace, after the first hand (`_ensureBeltArt`)
+  /\/edge-line\.js(\?|$)/,   // v1.427.0: the marks for the linked dots out of sight, with it
 ]
 
 test("@curated a first-time visitor reaches a playable hand inside the payload budget", async ({

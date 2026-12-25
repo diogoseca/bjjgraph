@@ -1356,6 +1356,48 @@ def validate_name_matches_filename(data, json_file_path, category):
 
     return errors
 
+@lru_cache(maxsize=None)
+def _names_with_percent():
+    return tuple(sorted({p.stem for p in (ROOT / "content").rglob("*%*.json")}, key=len, reverse=True))
+
+
+def validate_description_has_no_rate(data):
+    """No description carries a percent sign, except inside a page's own name (100% Sweep).
+
+    Until v1.425.0, 261 descriptions promised rates ("Beginner 30%, Advanced 70%") while the page showed one other
+    number, taken from success_rate. That number moves with each calibration and a sentence does not, so no rate
+    stands in a description at all. Reads the root and both roles; a role without a description is skipped.
+    """
+    errors = []
+    for where, side in [("", data), *((f"{r}.", data.get(r)) for r in ("top", "bottom", "attacker", "defender"))]:
+        text = side.get("description") if isinstance(side, dict) else None
+        if isinstance(text, str):
+            for name in _names_with_percent():
+                text = text.replace(name, "")
+            if "%" in text:
+                errors.append(f"{where}description carries a rate; the page shows the one from success_rate: {text}")
+    return errors
+
+
+# A search result cuts a description after about 160 characters, and docs/SEO.md has always asked for 140 to 160.
+DESCRIPTION_MAX = 160
+
+
+def validate_description_fits(data):
+    """No description is longer than DESCRIPTION_MAX, at the root and in both roles.
+
+    The schemas allowed 180 at the root of a page and set no limit at all for a role, so 1,795 of 4,527 descriptions ran
+    past what a reader sees of them, up to 294 characters. The schemas carry the same number for the bots that read
+    them; this check is the one that covers every side of every category. A role without a description is skipped.
+    """
+    errors = []
+    for where, side in [("", data), *((f"{r}.", data.get(r)) for r in ("top", "bottom", "attacker", "defender"))]:
+        text = side.get("description") if isinstance(side, dict) else None
+        if isinstance(text, str) and len(text) > DESCRIPTION_MAX:
+            errors.append(f"{where}description has {len(text)} characters, at most {DESCRIPTION_MAX}: {text}")
+    return errors
+
+
 def validate_family_variants(data, json_file_path):
     """Validate FAMILY variations array matches actual variant files in folder
 
@@ -1439,6 +1481,12 @@ def validate_json_file(json_path, schema, category, strict=False):
         errors.extend(guide_errors)
         categories["blocking"].extend(guide_errors)
         warnings.extend(guide_warnings)
+
+    # A rate in a description, or one too long to be read → blocking
+    if isinstance(data, dict):
+        rate_errors = validate_description_has_no_rate(data) + validate_description_fits(data)
+        errors.extend(rate_errors)
+        categories["blocking"].extend(rate_errors)
 
     # Name mismatch → non_blocking
     name_errors = validate_name_matches_filename(data, json_path, category)

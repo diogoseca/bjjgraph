@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control to Mission Control | BJJ Technique | BJJ Graph"
-description: "Returning to Mission Control lowers the reinforcing leg from Crackhead Control while retaining the first high shin and hand connection to manage the opponent's posture."
+description: "Crackhead Control to Mission Control steps back from two high legs to one. The second leg comes down while the first shin and the hand control posture."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Returning to Mission Control lowers the reinforcing leg from Crack
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control to Mission Control",
-  "description": "Returning to Mission Control lowers the reinforcing leg from Crackhead Control while retaining the first high shin and hand connection to manage the opponent\u0027s posture.",
+  "description": "Crackhead Control to Mission Control steps back from two high legs to one. The second leg comes down while the first shin and the hand control posture.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Returning to Mission Control lowers the reinforcing leg from Crack
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crackhead Control to Mission Control", "item": "https://bjjgraph.org/Transitions/Crackhead-Control-to-Mission-Control" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Returning to Mission Control lowers the reinforcing leg from Crack
   "@type": "DefinedTerm",
   "name": "Crackhead Control to Mission Control",
   "description": "Returning to Mission Control lowers the reinforcing leg from Crackhead Control while retaining the first high shin and hand connection to manage the opponent's posture.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

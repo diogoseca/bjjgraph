@@ -4,7 +4,7 @@
 
 ---
 title: "Cross Collar Choke from Body Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend the cross collar choke from body triangle. Recognition cues, grip fighting strategies, and escape sequences to survive this attack."
+description: "Under the Cross Collar Choke from Body Triangle, keep a hand guarding your collar and your chin tucked. Strip their grip before the second one lands."
 ---
 
 
@@ -112,7 +112,7 @@ description: "Learn to defend the cross collar choke from body triangle. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Cross Collar Choke from Body Triangle Defender",
-  "description": "Learn to defend the cross collar choke from body triangle. Recognition cues, grip fighting strategies, and escape sequences to survive this attack.",
+  "description": "Under the Cross Collar Choke from Body Triangle, keep a hand guarding your collar and your chin tucked. Strip their grip before the second one lands.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "Learn to defend the cross collar choke from body triangle. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Body Triangle",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Body-Triangle"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Body-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Body-Triangle/Defender"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Body-Triangle/Defender"
     }
   ]
 }
@@ -363,7 +363,7 @@ Partner applies body triangle with moderate squeeze and works collar grips at 50
 Partner attacks at 70% intensity. Practice defending collar grips while simultaneously working to clear body triangle or turn into attacker. Develop the ability to address both the submission threat and positional escape concurrently.
 
 **Phase 4: Live Defense Rounds** - Full resistance defensive rounds from body triangle
-Partner attacks freely with cross collar choke, RNC, and other submissions from body triangle at full intensity. Practice surviving the attack chain, making intelligent defensive choices, and finding escape opportunities under realistic conditions.
+Partner attacks freely with cross collar choke, RNC, and other submissions from body triangle at full speed up to the grip, closing every choke slowly. Practice defending the attack chain, tapping as soon as both sides of your neck are pressed, making intelligent defensive choices, and finding escape opportunities under realistic conditions.
 
 
 

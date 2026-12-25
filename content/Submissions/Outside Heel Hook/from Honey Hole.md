@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Honey Hole | BJJ Submission | BJJ Graph"
-description: "Master the outside heel hook from Honey Hole position. Learn grip transitions, rotational finishing mechanics, safety protocols, and defense strategies."
+description: "The Outside Heel Hook from Honey Hole is the answer to a defended Inside Heel Hook. Show the inside grip, read the knee turn and switch to the outer side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the outside heel hook from Honey Hole position. Learn grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Honey Hole",
-  "description": "Master the outside heel hook from Honey Hole position. Learn grip transitions, rotational finishing mechanics, safety protocols, and defense strategies.",
+  "description": "The Outside Heel Hook from Honey Hole is the answer to a defended Inside Heel Hook. Show the inside grip, read the knee turn and switch to the outer side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the outside heel hook from Honey Hole position. Learn grip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Honey Hole", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Honey-Hole" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Outside Heel Hook from Honey Hole", "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Honey-Hole" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the outside heel hook from Honey Hole position. Learn grip 
   "@type": "DefinedTerm",
   "name": "Outside Heel Hook from Honey Hole",
   "description": "The outside heel hook from Honey Hole is a rotational knee submission that cups the opponent's heel from the lateral side and twists it laterally away from their centerline, attacking the LCL and posterolateral corner while the inside leg triangle pins the knee.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -166,7 +166,7 @@ The strategic value of this technique lies in its complementary relationship wit
 
 - Keep hips tight against the opponent's trapped leg throughout the transition to prevent any space creation
 
-- Apply progressive pressure over 5-7 seconds minimum in training, monitoring continuously for tap signals
+- Apply progressive pressure over 5-7 seconds minimum, monitoring continuously for tap signals
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -186,7 +186,7 @@ The strategic value of this technique lies in its complementary relationship wit
 
 - **Apply Progressive Rotational Finish**: Drive the heel laterally away from the opponent's centerline by rotating your entire torso with elbo...
 
-- **Complete Submission and Release**: Maintain steady progressive rotational pressure while monitoring your opponent for any tap signal in...
+- **Complete Submission and Release**: Once the slack is gone, add nothing: hold there and wait for any tap signal, verbal, physical, or a ...
 
 
 ### Common Mistakes
@@ -198,7 +198,7 @@ The strategic value of this technique lies in its complementary relationship wit
 
 - **Applying sudden rotational force instead of progressive pressure**
   - Consequence: Catastrophic knee injury to training partner including potential ACL and LCL tears requiring months of surgical recovery
-  - Correction: Always apply rotation slowly over 5-7 seconds minimum in training, giving your partner adequate time to recognize and tap to the submission
+  - Correction: Always apply rotation slowly over 5-7 seconds minimum, in competition too, stop when the slack is gone, and hold there for the tap
 
 - **Gripping the toes or forefoot instead of cupping the heel bone properly**
   - Consequence: Insufficient leverage for the finish and opponent can strip the grip by flexing their foot or rotating their ankle
@@ -224,7 +224,7 @@ The strategic value of this technique lies in its complementary relationship wit
 
 - Tap immediately when rotational pressure begins on the lateral side of your knee - LCL damage occurs faster than you can perceive it
 
-- Maintain free leg mobility at all costs because your free leg is your primary tool for creating space and initiating counter-rotation
+- Maintain free leg mobility at all costs because your free leg is your primary tool for creating space and for turning your body with the hold, never against it
 
 - When in doubt, tap early - the outside heel hook attacks structures with minimal pain warning before catastrophic failure occurs
 
@@ -269,7 +269,7 @@ The strategic value of this technique lies in its complementary relationship wit
 **Direct Outside Entry**: Skip the inside heel hook feint and immediately establish the outside heel cup when the opponent's foot positioning naturally exposes the lateral angle. This occurs when the opponent attempts to straighten their leg or rotate their foot outward during initial position establishment. (When to use: When the opponent's natural defensive positioning already exposes the outside of the heel, making the transition unnecessary)
 
 
-**Kneebar-to-Outside Heel Hook Chain**: Threaten a kneebar by extending your hips into the back of the opponent's knee. When they bend their knee to defend the kneebar, their heel becomes exposed for the outside heel hook grip. The kneebar defense creates the exact foot positioning needed for the outside heel cup. (When to use: When the opponent effectively defends both inside and outside heel hook grips but is vulnerable to kneebar threats from Honey Hole)
+**Kneebar-to-Outside Heel Hook Chain**: Threaten a kneebar by extending your hips into the front of the opponent's leg, just above the kneecap. When they bend their knee to defend the kneebar, their heel becomes exposed for the outside heel hook grip. The kneebar defense creates the exact foot positioning needed for the outside heel cup. (When to use: When the opponent effectively defends both inside and outside heel hook grips but is vulnerable to kneebar threats from Honey Hole)
 
 
 

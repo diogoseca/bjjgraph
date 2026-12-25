@@ -4,7 +4,7 @@
 
 ---
 title: "Turn and Extract from Kneebar Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the turn and extract escape from kneebar control. Step-by-step guide covering hip rotation mechanics, leg extraction technique, and safe transition to turtle position."
+description: "With the Turn and Extract from Kneebar, post your free hand and turn toward the attacker. Pull your heel to your glute, clear their hips and build a turtle."
 ---
 
 
@@ -21,7 +21,7 @@ description: "Master the turn and extract escape from kneebar control. Step-by-s
     {
       "@type": "HowToStep",
       "name": "Assess kneebar angle and rotation direction",
-      "text": "Identify the direction of extension pressure being applied to your knee joint and determine the optimal rotation direction. Feel whether the attacker's hips are driving directly into the back of the knee or at an angle, which dictates your turning path toward their body.",
+      "text": "Identify the direction of extension pressure being applied to your knee joint and determine the optimal rotation direction. Feel whether the attacker's hips are driving straight into the front of the knee or at an angle, which dictates your turning path toward their body.",
       "position": 1
     },
     {
@@ -82,10 +82,10 @@ description: "Master the turn and extract escape from kneebar control. Step-by-s
     },
     {
       "@type": "Question",
-      "name": "They have tight kneebar control and drive their hips forward to finish. What do you do?",
+      "name": "Tight kneebar control, your knee is still bent: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately initiate explosive hip rotation toward the attacker while simultaneously bending the captured knee and pulling the heel toward your glute. Post your free hand on the mat for base. The key is committing fully to the rotation before the extension reaches a critical angle where the knee is at risk. Hesitation allows the attacker to achieve full extension, at which point this escape becomes significantly more dangerous to attempt and you should consider tapping."
+        "text": "Immediately initiate explosive hip rotation toward the attacker while simultaneously bending the captured knee and pulling the heel toward your glute. Post your free hand on the mat for base. The key is committing fully to the rotation before the extension reaches a critical angle where the knee is at risk. Hesitation allows the attacker to achieve full extension, and then this escape is over. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "Master the turn and extract escape from kneebar control. Step-by-s
       "name": "What grip configuration on your leg makes the turn and extract most difficult to execute?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A tight figure-four grip with the attacker's arms positioned around the lower calf, combined with their hips pressed directly against the back of the knee joint. This configuration creates maximum leverage and makes rotation harder because the grip is close to the fulcrum point. When facing this grip, you need more explosive rotation and may need to address the grip pressure with your free hand before completing the extraction by pushing against their clasped hands."
+        "text": "A tight figure-four grip with the attacker's arms positioned around the lower calf, combined with their hips pressed tight just above the kneecap. This configuration creates maximum leverage and makes rotation harder because the grip is close to the fulcrum point. When facing this grip, keep the knee bent and loosen their clasped hands with your free hand before you turn."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Master the turn and extract escape from kneebar control. Step-by-s
       "name": "Your turn and extract attempt fails and the attacker re-grips your leg - what should you do next?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately reassess rather than repeating the same escape. If the attacker's grip has loosened even slightly from your attempt, try a second rotation with greater explosiveness and commitment. If they have actually tightened their control beyond the pre-attempt level, switch to an alternative defense such as the straighten leg defense to address the extension directly, rather than repeatedly attempting rotation. Chain your defenses together so each attempt flows into the next option without resetting to static defense."
+        "text": "Immediately reassess rather than repeating the same escape. If the attacker's grip has loosened even slightly from your attempt, try a second rotation with greater explosiveness and commitment. If they have tightened their control, do not force the turn: take your own shin with both hands, keep the knee bent and push their hip with the free foot before you turn again. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Master the turn and extract escape from kneebar control. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Turn and Extract from Kneebar Attacker",
-  "description": "Master the turn and extract escape from kneebar control. Step-by-step guide covering hip rotation mechanics, leg extraction technique, and safe transition to turtle position.",
+  "description": "With the Turn and Extract from Kneebar, post your free hand and turn toward the attacker. Pull your heel to your glute, clear their hips and build a turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the turn and extract escape from kneebar control. Step-by-s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -203,7 +203,7 @@ The turn and extract is the primary escape technique when caught in kneebar cont
 - Timing is the decisive factor - execute before the attacker achieves full extension when the escape becomes significantly harder
 - Posting hands establish base for transitioning to turtle, preventing you from being flat during extraction
 - Maintain defensive foot position throughout to prevent the attacker from switching to heel hook during rotation
-- Speed of execution matters more than strength - explosive committed rotation defeats grip strength
+- Speed matters more than strength, but only while the knee is bent: never turn fast on a straight leg
 
 
 </section>
@@ -229,7 +229,7 @@ The turn and extract is the primary escape technique when caught in kneebar cont
 
 <p class="section-subtitle">How do you execute Turn and Extract from Kneebar step by step?</p>
 
-1. **Assess kneebar angle and rotation direction**: Identify the direction of extension pressure being applied to your knee joint and determine the optimal rotation direction. Feel whether the attacker's hips are driving directly into the back of the knee or at an angle, which dictates your turning path toward their body.
+1. **Assess kneebar angle and rotation direction**: Identify the direction of extension pressure being applied to your knee joint and determine the optimal rotation direction. Feel whether the attacker's hips are driving straight into the front of the knee or at an angle, which dictates your turning path toward their body.
 2. **Post free hand and create initial frame**: Use your free hand to post firmly on the mat while creating a frame against the attacker's hip or torso. This frame establishes the space necessary to initiate hip rotation without being pulled deeper into the kneebar control configuration.
 3. **Initiate explosive hip rotation toward attacker**: Turn your hips decisively toward the attacker's body, rotating the captured knee away from the extension line. This is the single most critical movement in the escape because it immediately neutralizes the hyperextension threat by collapsing the lever angle.
 4. **Bend captured knee and pull heel to glute**: As you rotate, actively bend the captured knee and pull the heel toward your glute to reduce the lever arm available to the attacker. The combination of rotation and knee bend creates maximum slack in their grip configuration and prevents re-extension.
@@ -259,7 +259,7 @@ The turn and extract is the primary escape technique when caught in kneebar cont
 
 <p class="section-subtitle">How might your opponent counter Turn and Extract from Kneebar?</p>
 
-- **Attacker tightens grip and drives hips forward aggressively to maintain the extension angle during rotation attempt** (Effectiveness: High) - Your Response: Increase rotation speed with explosive hip movement to overcome the grip before they can fully re-establish extension pressure → Leads to [[Positions/Kneebar Control]]
+- **Attacker tightens grip and drives hips forward aggressively to maintain the extension angle during rotation attempt** (Effectiveness: High) - Your Response: Do not turn harder against it. Keep the knee bent, the heel close to your glute, and push their hip with the free foot before you turn again. If they pull the leg straight and you cannot bend it again at once, tap. → Leads to [[Positions/Kneebar Control]]
 - **Attacker threads legs to transition to saddle position during the rotation, exploiting the space created by turning** (Effectiveness: Medium) - Your Response: Keep legs tight together during rotation and prevent leg threading by maintaining inside knee pressure against their thigh → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Attacker switches grip to attack the heel as rotation exposes it, transitioning toward heel hook** (Effectiveness: Medium) - Your Response: Keep foot tucked with toes pointed toward shin throughout rotation, never allowing the foot to flare outward and expose the heel → Leads to [[Positions/Kneebar Control]]
 - **Attacker follows the rotation and re-captures the leg in the same kneebar configuration from a new angle** (Effectiveness: Medium) - Your Response: Complete the extraction with maximum speed and immediately establish turtle base before re-capture is possible → Leads to [[Positions/Kneebar Control]]
@@ -337,7 +337,7 @@ Start in kneebar control with full resistance. Defender must escape within 15 se
 
 <p class="section-subtitle">What are the safety concerns for Turn and Extract from Kneebar?</p>
 
-The turn and extract must be executed with careful awareness of knee joint loading during the rotation. Never force the rotation if the attacker has achieved full hyperextension, as this can create dangerous rotational stress on an already compromised knee. Tap immediately if you feel sharp pain in the knee joint during the escape attempt. In training, communicate with your partner about resistance levels and practice the rotation at controlled speeds until mechanics are well-established. The knee is particularly vulnerable during this escape because rotation occurs while the joint is under extension stress, creating compound force vectors on the ligaments.
+The turn and extract must be executed with careful awareness of knee joint loading during the rotation. Never force the rotation if the attacker has achieved full hyperextension, as this can create dangerous rotational stress on an already compromised knee. If they pull the leg straight and you cannot bend it again at once, tap. Do not wait for their hips to lift, and do not wait for pain. In training, communicate with your partner about resistance levels and practice the rotation at controlled speeds until mechanics are well-established. The knee is particularly vulnerable during this escape because rotation occurs while the joint is under extension stress, creating compound force vectors on the ligaments.
 
 </section>
 

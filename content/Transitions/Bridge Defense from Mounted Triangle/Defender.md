@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Defense from Mounted Triangle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the bridge escape from mounted triangle. Maintain triangle control, absorb bridge force, and capitalize on escape attempts with back takes and submission transitions."
+description: "On top against Bridge Defense from Mounted Triangle, post wide on the side they will bridge to. Control the head, and take the back if the bridge turns them."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Counter the bridge escape from mounted triangle. Maintain triangle
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Defense from Mounted Triangle Defender",
-  "description": "Counter the bridge escape from mounted triangle. Maintain triangle control, absorb bridge force, and capitalize on escape attempts with back takes and submission transitions.",
+  "description": "On top against Bridge Defense from Mounted Triangle, post wide on the side they will bridge to. Control the head, and take the back if the bridge turns them.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Counter the bridge escape from mounted triangle. Maintain triangle
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

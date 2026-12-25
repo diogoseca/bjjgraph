@@ -4,7 +4,7 @@
 
 ---
 title: "Reguard to Butterfly Guard | BJJ Technique | BJJ Graph"
-description: "Learn the Reguard to Butterfly Guard transition in BJJ. Recover full butterfly guard from compromised hook control with proper hip mechanics and grip work."
+description: "Reguard to Butterfly Guard rebuilds hooks that are slipping. Frame on their shoulders or biceps, shrimp sideways, reset one hook deep, sit up and add the other."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn the Reguard to Butterfly Guard transition in BJJ. Recover fu
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reguard to Butterfly Guard",
-  "description": "Learn the Reguard to Butterfly Guard transition in BJJ. Recover full butterfly guard from compromised hook control with proper hip mechanics and grip work.",
+  "description": "Reguard to Butterfly Guard rebuilds hooks that are slipping. Frame on their shoulders or biceps, shrimp sideways, reset one hook deep, sit up and add the other.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn the Reguard to Butterfly Guard transition in BJJ. Recover fu
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Reguard to Butterfly Guard", "item": "https://bjjgraph.org/Transitions/Reguard-to-Butterfly-Guard" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Learn the Reguard to Butterfly Guard transition in BJJ. Recover fu
   "@type": "DefinedTerm",
   "name": "Reguard to Butterfly Guard",
   "description": "Reguard to Butterfly Guard is a bottom-player guard-recovery transition that rebuilds full butterfly guard from compromised hook control by sequencing frames, a hip escape, deep hook reinsertion, and posture recovery before the top player can complete a pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

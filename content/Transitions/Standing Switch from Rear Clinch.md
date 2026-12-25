@@ -4,7 +4,7 @@
 
 ---
 title: "Standing Switch from Rear Clinch | BJJ Technique | BJJ Graph"
-description: "Master the Standing Switch from Rear Clinch in BJJ. Wrestling-based reversal escaping standing back control to reverse position or achieve neutral clinch."
+description: "The Standing Switch from Rear Clinch sinks your hips below their grip, reaches an arm back behind their hip and pivots hard until you are behind them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Standing Switch from Rear Clinch in BJJ. Wrestling-base
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Standing Switch from Rear Clinch",
-  "description": "Master the Standing Switch from Rear Clinch in BJJ. Wrestling-based reversal escaping standing back control to reverse position or achieve neutral clinch.",
+  "description": "The Standing Switch from Rear Clinch sinks your hips below their grip, reaches an arm back behind their hip and pivots hard until you are behind them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Standing Switch from Rear Clinch in BJJ. Wrestling-base
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Standing Switch from Rear Clinch", "item": "https://bjjgraph.org/Transitions/Standing-Switch-from-Rear-Clinch" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Standing Switch from Rear Clinch in BJJ. Wrestling-base
   "@type": "DefinedTerm",
   "name": "Standing Switch from Rear Clinch",
   "description": "The Standing Switch from Rear Clinch is a wrestling-based standing reversal in which the controlled grappler drops their level, anchors an arm behind the opponent's hip, and explosively pivots to clear rear control and turn into a dominant rear clinch or neutral clinch.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

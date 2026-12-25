@@ -121,19 +121,19 @@ description: "Defend against the calf slicer from Russian Cowboy in BJJ. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Russian Cowboy",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Russian-Cowboy"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Russian-Cowboy/Defender"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Russian-Cowboy/Defender"
     }
   ]
 }
@@ -266,7 +266,7 @@ The critical defensive window is narrow — once the attacker has their shin ful
 - **When to use**: When the attacker has shin behind your knee, controls your foot, and begins hip extension — do not wait
 - **Targets**: [[Positions/Russian Cowboy]]
 - **If successful**: Prevents serious calf, Achilles, or knee injury that could sideline you for months
-- **Risk**: None — this is always the correct decision when the submission is locked in during training
+- **Risk**: None — this is always the correct decision when the submission is locked in, in competition too
 
 
 

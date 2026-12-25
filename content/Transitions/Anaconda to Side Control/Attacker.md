@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda to Side Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the attacking mechanics of the Anaconda to Side Control gator roll. Step-by-step execution, grip maintenance during rotation, and side control consolidation techniques."
+description: "The Anaconda to Side Control keeps your elbows tight through the turn. Break their base first, roll fully, then block the far hip and settle the pin."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Master the attacking mechanics of the Anaconda to Side Control gat
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda to Side Control Attacker",
-  "description": "Master the attacking mechanics of the Anaconda to Side Control gator roll. Step-by-step execution, grip maintenance during rotation, and side control consolidation techniques.",
+  "description": "The Anaconda to Side Control keeps your elbows tight through the turn. Break their base first, roll fully, then block the far hip and settle the pin.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Master the attacking mechanics of the Anaconda to Side Control gat
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -182,7 +182,7 @@ description: "Master the attacking mechanics of the Anaconda to Side Control gat
 
 <section id="overview" class="content-section">
 
-As the attacker executing the Anaconda to Side Control transition, your objective is to convert the anaconda grip control into dominant side control through a committed forward roll or walk-around. The transition requires precise hip positioning, full commitment to the rolling motion, and continuous grip maintenance throughout the rotation. The gator roll works by using your body weight and momentum to carry the opponent underneath you, arriving in side control with your chest perpendicular to their torso. Success depends on breaking the opponent's base before initiating the roll, maintaining the constricting grip throughout the rotation, and immediately consolidating side control upon landing. The key decision upon arrival is whether to maintain the anaconda grip for continued choke threat or release to standard side control control points based on grip tightness and the opponent's defensive positioning.
+As the attacker executing the Anaconda to Side Control transition, your objective is to convert the anaconda grip control into dominant side control through a committed forward roll or walk-around. The transition requires precise hip positioning, full commitment to the rolling motion, and continuous grip maintenance throughout the rotation. The gator roll works by using your body weight and momentum to carry the opponent underneath you, arriving in side control with your chest perpendicular to their torso. Success depends on breaking the opponent's base before initiating the roll, maintaining the constricting grip throughout the rotation, and immediately consolidating side control upon landing. The key decision upon arrival is whether to maintain the anaconda grip for continued choke threat or release to standard side control points based on grip tightness and the opponent's defensive positioning.
 
 **From Position**: [[Positions/Anaconda Control]] (Top)
 

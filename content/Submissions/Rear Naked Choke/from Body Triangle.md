@@ -4,7 +4,7 @@
 
 ---
 title: "Rear Naked Choke from Body Triangle | BJJ Submission | BJJ Graph"
-description: "Master the Rear Naked Choke from Body Triangle with expert finishing mechanics, grip sequences, and defensive strategies for this dominant back attack."
+description: "The Rear Naked Choke from Body Triangle uses your locked legs to hold the torso and restrict their breathing, so your arms can work past the chin patiently."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Rear Naked Choke from Body Triangle with expert finishi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rear Naked Choke from Body Triangle",
-  "description": "Master the Rear Naked Choke from Body Triangle with expert finishing mechanics, grip sequences, and defensive strategies for this dominant back attack.",
+  "description": "The Rear Naked Choke from Body Triangle uses your locked legs to hold the torso and restrict their breathing, so your arms can work past the chin patiently.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Rear Naked Choke from Body Triangle with expert finishi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Body Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke-from-Body-Triangle" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Rear Naked Choke from Body Triangle", "item": "https://bjjgraph.org/Submissions/Rear-Naked-Choke/from-Body-Triangle" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Rear Naked Choke from Body Triangle with expert finishi
   "@type": "DefinedTerm",
   "name": "Rear Naked Choke from Body Triangle",
   "description": "The Rear Naked Choke from Body Triangle is a blood choke applied from back control where the figure-four leg lock immobilizes the opponent's torso, freeing both arms to compress the carotid arteries for one of grappling's highest-percentage finishes.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -96,7 +96,7 @@ The Rear Naked Choke from Body Triangle combines the highest-percentage submissi
 
 Unlike the standard RNC from hooks where the attacker must constantly manage leg positioning, the body triangle frees both arms entirely for neck attack. The locked legs cannot be cleared through hip escaping or hook removal, meaning the defender must first solve the triangle problem before addressing the choke — a two-layered defensive challenge that dramatically reduces escape success rates. The breathing restriction from the triangle also forces the defender to work urgently, often leading to defensive errors that expose the neck.
 
-The finishing mechanics remain identical to the standard RNC — the choking arm slides under the chin with the bicep and forearm compressing both carotid arteries — but the body triangle provides a force multiplier. The squeeze from the legs restricts the defender's ability to expand their chest and generate the power needed for effective hand fighting. Competition data consistently shows that RNC attempts from body triangle convert at significantly higher rates than from standard hooks, making this one of the most feared finishing combinations in modern grappling.
+The finishing mechanics remain identical to the standard RNC — the choking arm slides under the chin with the bicep and forearm compressing both carotid arteries — but the body triangle provides a force multiplier. The squeeze from the legs restricts the defender's ability to expand their chest and generate the power needed for effective hand fighting. This is one of the most feared finishing combinations in modern grappling.
 
 **Starting Position**: [[Positions/Back Control/Body Triangle]] · **From**: [[Positions/Back Control/Body Triangle]] (Top)
 
@@ -184,9 +184,9 @@ The finishing mechanics remain identical to the standard RNC — the choking arm
 
 - **Set the head trap behind the skull**: Place the back of your non-choking hand against the back of their skull, pushing their head forward ...
 
-- **Finish the choke with coordinated squeeze**: Squeeze your elbows together while expanding your chest behind their head. Simultaneously pulse your...
+- **Finish the choke with coordinated squeeze**: Squeeze your elbows together while expanding your chest behind their head. Simultaneously keep your ...
 
-- **Release upon tap and ensure partner safety**: The instant you feel or hear a tap signal, immediately release your choking arm and open your body t...
+- **Release upon tap and ensure partner safety**: The instant you feel or hear a tap signal, or feel them go limp or quiet, immediately release your c...
 
 
 ### Common Mistakes

@@ -4,7 +4,7 @@
 
 ---
 title: "Worm Guard Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Worm Guard Sweep in BJJ. Complete offensive guide covering lapel mechanics, hip elevation timing, grip coordination, and follow-up mount consolidation from this advanced gi sweep."
+description: "The Worm Guard Sweep turns a lapel wrap into a lever. Keep it taut all the way, add a collar or sleeve grip against the post, and release the lapel in Mount."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Worm Guard Sweep in BJJ. Complete offensive guide cove
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Worm Guard Sweep Attacker",
-  "description": "Execute the Worm Guard Sweep in BJJ. Complete offensive guide covering lapel mechanics, hip elevation timing, grip coordination, and follow-up mount consolidation from this advanced gi sweep.",
+  "description": "The Worm Guard Sweep turns a lapel wrap into a lever. Keep it taut all the way, add a collar or sleeve grip against the post, and release the lapel in Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Worm Guard Sweep in BJJ. Complete offensive guide cove
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

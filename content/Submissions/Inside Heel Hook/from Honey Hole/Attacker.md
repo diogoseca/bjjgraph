@@ -4,7 +4,7 @@
 
 ---
 title: "Inside Heel Hook from Honey Hole Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-step finishing mechanics, grip sequences, and systematic attacking methodology for BJJ leg locks."
+description: "For an Inside Heel Hook from Honey Hole, check the inside leg triangle and strip their grips first. Draw your elbows to your chest without any jerk."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-ste
     {
       "@type": "HowToStep",
       "name": "Apply controlled finishing pressure",
-      "text": "Continue the rotational arc smoothly until the opponent taps or the referee stops the match. The rotation should feel like a steady, irresistible turning force rather than a sudden explosion. Maintain constant awareness for tap signals—verbal, hand tap, or foot tap. Release immediately and completely upon any signal. Hold leg control briefly after release to prevent position scramble.",
+      "text": "Turn the heel slowly until the slack is gone, then hold there and wait for the tap or the referee. The rotation should feel like a slow, steady turn, never a sudden explosion. Maintain constant awareness for tap signals—verbal, hand tap, or foot tap. Release immediately and completely upon any signal. Hold leg control briefly after release to prevent position scramble.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-ste
       "name": "What does the inside heel hook attack, and why is it uniquely dangerous?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The inside heel hook targets the medial collateral ligament (MCL), anterior cruciate ligament (ACL), and meniscus of the knee joint through rotational force transmitted via the heel. The submission is uniquely dangerous because these knee structures have extremely poor proprioceptive feedback for rotational stress—the defender literally cannot feel the submission tightening progressively the way they can with an armbar or choke. Multiple ligaments can fail simultaneously in under one second once the breaking threshold is reached, often requiring surgical reconstruction and 9-12 months of recovery."
+        "text": "The inside heel hook targets the medial collateral ligament (MCL), anterior cruciate ligament (ACL), and meniscus of the knee joint through rotational force transmitted via the heel. The submission is uniquely dangerous because these knee structures have extremely poor proprioceptive feedback for rotational stress—the defender often cannot feel the submission tightening until the damage is done. Multiple ligaments can fail simultaneously in under one second once the breaking threshold is reached, often requiring surgical reconstruction and 9-12 months of recovery."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-ste
       "name": "What signs show the breaking point is near while applying an inside heel hook?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary indicators are: the heel begins rotating past its natural range of motion relative to the knee axis, connective tissue tension increases dramatically through your grip creating a sense of structural resistance, and the opponent's body begins involuntarily twisting to follow the rotation direction. Critically, the defender may NOT perceive these indicators clearly due to the knee's poor rotational proprioception. The attacker bears primary responsibility for controlled application—you must apply slowly and watch for ANY tap signal because your partner may not feel the danger until damage has already begun."
+        "text": "The primary indicators are: the slack is gone and the heel resists firmly in your grip, and the opponent's body begins involuntarily twisting to follow the rotation direction. Stop there, hold and wait for the tap. Critically, the defender may NOT perceive these indicators clearly due to the knee's poor rotational proprioception. The attacker bears primary responsibility for controlled application—you must apply slowly and watch for ANY tap signal because your partner may not feel the danger until damage has already begun."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-ste
       "name": "Inside Heel Hook: when can they no longer escape safely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs once the figure-four finishing grip is established (Kimura grip on your own wrist) with the heel tucked into the armpit AND rotational tension has begun. At this stage, the mechanical advantage is overwhelming and any explosive escape attempt by the defender risks catastrophic knee damage because the rotational force is already loaded through the joint. The defender's only safe option is to tap immediately. As the attacker, recognizing this threshold means you must apply the remaining pressure with extreme control because your partner's safety depends entirely on your discipline."
+        "text": "The point of no escape occurs once the figure-four finishing grip is established (Kimura grip on your own wrist) with the heel tucked into the armpit AND rotational tension has begun. At this stage, the mechanical advantage is overwhelming and any explosive escape attempt by the defender risks catastrophic knee damage because the rotational force is already loaded through the joint. The defender's only safe option is to tap immediately. As the attacker, recognizing this threshold means you add nothing once the slack is gone, because your partner's safety depends entirely on your discipline."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-ste
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inside Heel Hook from Honey Hole Attacker",
-  "description": "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-step finishing mechanics, grip sequences, and systematic attacking methodology for BJJ leg locks.",
+  "description": "For an Inside Heel Hook from Honey Hole, check the inside leg triangle and strip their grips first. Draw your elbows to your chest without any jerk.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the Inside Heel Hook from Honey Hole. Step-by-ste
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Inside Heel Hook from Honey Hole",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Honey-Hole"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook-from-Honey-Hole/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Inside-Heel-Hook/from-Honey-Hole/Attacker"
     }
   ]
 }
@@ -297,7 +297,7 @@ Executing the Inside Heel Hook from Honey Hole requires systematic establishment
 4. **Secure the heel with cupping grip**: Reach for the heel with your primary attacking hand, placing the blade of your wrist directly against the Achilles tendon. Your four fingers wrap over the top of the heel while your thumb hooks underneath. The heel should nest in the pocket created between your wrist and forearm. Maintain leg control pressure throughout—do not sacrifice positional control for the grip. (Timing: 1-2 seconds for grip establishment)
 5. **Establish figure-four finishing configuration**: Bring your secondary hand to grip your own wrist or forearm, creating a Kimura-style reinforced lock around the captured heel and ankle. Tuck the opponent's foot tightly into your armpit with both elbows pinched against your ribcage. This compact configuration maximizes rotational power while making it extremely difficult for the opponent to strip the grip. (Timing: 1-2 seconds for grip reinforcement)
 6. **Create initial rotational tension**: Begin rotating the heel toward the outside of opponent's hip by driving your elbows toward your own chest while your torso rotates slightly away from the opponent. Build tension gradually and progressively—never jerk or spike the rotation. Maintain hip pressure and leg triangle control throughout to prevent any escape attempt during this critical phase. (Timing: 2-3 seconds of gradual pressure increase)
-7. **Apply controlled finishing pressure**: Continue the rotational arc smoothly until the opponent taps or the referee stops the match. The rotation should feel like a steady, irresistible turning force rather than a sudden explosion. Maintain constant awareness for tap signals—verbal, hand tap, or foot tap. Release immediately and completely upon any signal. Hold leg control briefly after release to prevent position scramble. (Timing: 1-3 seconds to completion, release instantly on tap)
+7. **Apply controlled finishing pressure**: Turn the heel slowly until the slack is gone, then hold there and wait for the tap or the referee. The rotation should feel like a slow, steady turn, never a sudden explosion. Maintain constant awareness for tap signals—verbal, hand tap, or foot tap. Release immediately and completely upon any signal. Hold leg control briefly after release to prevent position scramble. (Timing: Slowly until the slack is gone, then hold; let go at once at the tap)
 
 
 </section>
@@ -343,7 +343,7 @@ Executing the Inside Heel Hook from Honey Hole requires systematic establishment
 ### 2. Jerking or spiking the rotational pressure instead of gradual controlled application
 
 - **Consequence**: Catastrophic knee injury to training partner including ACL, MCL, and meniscus tears requiring surgery. Explosive application bypasses the defender's ability to tap before damage occurs.
-- **Correction**: Apply rotation slowly over 2-3 seconds minimum, driving elbows toward your chest in a smooth arc. In training, always give your partner time to perceive the pressure and tap safely.
+- **Correction**: Apply rotation slowly over at least 5-7 seconds, driving elbows toward your chest in a smooth arc. Stop when the slack is gone, hold there and wait for the tap, in training and in competition.
 
 ### 3. Losing hip pressure while reaching forward for the heel grip
 

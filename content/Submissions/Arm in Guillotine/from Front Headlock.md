@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine from Front Headlock | BJJ Submission | BJJ Graph"
-description: "Master the arm-in guillotine from front headlock with expert grip mechanics, step-by-step finishing sequences, and proven defensive strategies for BJJ."
+description: "The Arm in Guillotine from Front Headlock keeps their arm inside your grip as a wedge on the far side of the neck. Your wrist blade presses the near side."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the arm-in guillotine from front headlock with expert grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm in Guillotine from Front Headlock",
-  "description": "Master the arm-in guillotine from front headlock with expert grip mechanics, step-by-step finishing sequences, and proven defensive strategies for BJJ.",
+  "description": "The Arm in Guillotine from Front Headlock keeps their arm inside your grip as a wedge on the far side of the neck. Your wrist blade presses the near side.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the arm-in guillotine from front headlock with expert grip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Arm in Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine-from-Front-Headlock" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Arm in Guillotine from Front Headlock", "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine/from-Front-Headlock" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the arm-in guillotine from front headlock with expert grip 
   "@type": "DefinedTerm",
   "name": "Arm in Guillotine from Front Headlock",
   "description": "The arm-in guillotine from front headlock is a blood choke that traps the opponent's arm inside the guillotine grip, using their own limb as a wedge against the far carotid while your forearm compresses the near side for bilateral occlusion.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -186,7 +186,7 @@ Strategically, the arm-in guillotine from front headlock serves as a powerful de
 
 - **Apply finishing squeeze with controlled arch**: Lift your choking forearm upward toward the ceiling while simultaneously pulling the opponent's head...
 
-- **Maintain and monitor for tap**: Hold the finishing pressure steady without jerking or pulsing. Monitor your opponent constantly for ...
+- **Maintain and monitor for tap**: Hold the finishing pressure steady without jerking, pulsing or adding to it. Monitor your opponent c...
 
 
 ### Common Mistakes
@@ -198,7 +198,7 @@ Strategically, the arm-in guillotine from front headlock serves as a powerful de
 
 - **Gripping too shallow with forearm across chin or face rather than deep against the neck**
   - Consequence: No vascular compression occurs, opponent experiences pain but not submission threat, extended stalling while opponent works escape
-  - Correction: Ensure blade of forearm crosses directly over the trachea and near-side carotid. Re-enter the grip deeper if needed by momentarily adjusting hand position and sliding the wrist bone into the throat notch.
+  - Correction: Bring the blade of the forearm past the windpipe onto the side of the neck, over the near-side carotid. Re-enter the grip deeper if needed by momentarily adjusting hand position and sliding the wrist past the throat, never with the bone on the windpipe.
 
 - **Pulling straight backward on the head instead of using angular compression**
   - Consequence: Opponent can resist with neck strength alone, pulling motion lifts you off base making sweeps possible, energy-intensive with low finish rate
@@ -240,7 +240,7 @@ Strategically, the arm-in guillotine from front headlock serves as a powerful de
 
 - Your opponent angles their body toward their choking arm side and begins driving their hips forward, signaling the final finishing sequence is beginning
 
-- You notice your vision darkening or hearing changing, indicating carotid compression has begun and immediate defensive action or tap is required
+- You notice your vision darkening or hearing changing: you are already past the safe defense window and must tap immediately
 
 
 > Tap early and often. [Injury risks ↓](#safety-considerations)

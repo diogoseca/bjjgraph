@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Triangle from Kesa Gatame Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Step-by-step guide to finishing the Arm Triangle from Kesa Gatame. Learn grip transitions from scarf hold, finishing angles, and how to use chest compression to complete the choke."
+description: "The Arm Triangle from Kesa Gatame starts with your chest pushing their near arm to the neck. Keep the head held as you switch grips, then drop your hip."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Kesa Gatame.
     {
       "@type": "HowToStep",
       "name": "Apply progressive squeeze",
-      "text": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. The chest expansion combined with elbow contraction creates bilateral carotid compression. Wait for the tap as blood flow restriction takes effect.",
+      "text": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. The chest expansion combined with elbow contraction creates bilateral carotid compression. When there is no space left between your chest, their shoulder and the neck, the choke is sealed: hold that pressure without adding to it and wait for the tap. Unlock your hands at once when it comes, or if their free arm drops or they go quiet.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Kesa Gatame.
       "name": "They bridge explosively as you start the Kesa Gatame grip switch — how do you keep position?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately pause the grip transition and re-consolidate your Kesa Gatame. Widen your posted leg for base and drive your chest weight down onto their face and upper body to ride out the bridge. Do not attempt to complete the grip switch while under an active bridge as this is when your control is most vulnerable. Wait for the bridge to exhaust, re-pin the near arm against their neck with your chest, then resume the transition when the opponent settles. Patience during the bridge prevents position loss."
+        "text": "Immediately pause the grip transition and re-consolidate your Kesa Gatame. Widen your posted leg for base and lower your chest onto their upper body to ride out the bridge, not onto their face. Do not attempt to complete the grip switch while under an active bridge as this is when your control is most vulnerable. Wait for the bridge to exhaust, re-pin the near arm against their neck with your chest, then resume the transition when the opponent settles. Patience during the bridge prevents position loss."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Kesa Gatame.
       "name": "What indicators tell you the arm triangle is properly locked and approaching the point of no escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The choke is properly locked when you can feel the opponent's trapped shoulder bone pressing firmly into their neck with zero space between your chest and their body. Their face begins changing color as blood flow restricts. Their defensive movements become weaker and less coordinated, transitioning from structured escape attempts to disorganized struggling. If they cannot create any frame with their free hand, cannot bridge effectively, and their head is sealed between your forearm and their own shoulder, they have passed the point of no escape."
+        "text": "The choke is properly locked when you can feel the opponent's trapped shoulder bone pressing firmly into their neck with zero space between your chest and their body. Their face begins changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out. If they cannot create any frame with their free hand, cannot bridge effectively, and their head is sealed between your forearm and their own shoulder, they have passed the point of no escape."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Step-by-step guide to finishing the Arm Triangle from Kesa Gatame.
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Triangle from Kesa Gatame Attacker",
-  "description": "Step-by-step guide to finishing the Arm Triangle from Kesa Gatame. Learn grip transitions from scarf hold, finishing angles, and how to use chest compression to complete the choke.",
+  "description": "The Arm Triangle from Kesa Gatame starts with your chest pushing their near arm to the neck. Keep the head held as you switch grips, then drop your hip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Step-by-step guide to finishing the Arm Triangle from Kesa Gatame.
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-Kesa-Gatame/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-Kesa-Gatame/Attacker"
     }
   ]
 }
@@ -278,7 +278,7 @@ The Arm Triangle from Kesa Gatame capitalizes on the scarf hold's inherent head 
 4. **Lock the figure-four or gable grip**: Connect your hands by gripping your own bicep with the choking hand while your free hand cups behind the opponent's head to form a figure-four, or use a tight gable grip with palms together. The grip must lock the opponent's head and trapped arm together as a single unit with zero slack in the configuration. Test the lock by gently squeezing to confirm both sides of the neck are covered. (Timing: 1 second)
 5. **Walk to the perpendicular finishing angle**: Disengage your hips from the Kesa Gatame angle and walk them around toward the opponent's trapped-arm side until you are perpendicular to their body. Your chest should move directly over their face with each step. Each incremental hip movement tightens the choke by removing available space between your bodies. Do not rush this step as controlled walking generates more progressive pressure. (Timing: 2-4 seconds)
 6. **Drop hip and seal the position**: Drop your hip closest to the opponent's trapped arm to the mat, sprawling your weight onto the opponent. Your head drops low to the mat on the far side of their head. This seals the position completely and removes the space opponents use to breathe or create defensive frames. Your body acts as an immovable wall pressing their own shoulder into their neck. (Timing: 1-2 seconds)
-7. **Apply progressive squeeze**: Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. The chest expansion combined with elbow contraction creates bilateral carotid compression. Wait for the tap as blood flow restriction takes effect. (Timing: 3-8 seconds to finish)
+7. **Apply progressive squeeze**: Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. The chest expansion combined with elbow contraction creates bilateral carotid compression. When there is no space left between your chest, their shoulder and the neck, the choke is sealed: hold that pressure without adding to it and wait for the tap. Unlock your hands at once when it comes, or if their free arm drops or they go quiet. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>
@@ -303,7 +303,7 @@ The Arm Triangle from Kesa Gatame capitalizes on the scarf hold's inherent head 
 <p class="section-subtitle">How might your opponent defend against Arm Triangle from Kesa Gatame?</p>
 
 - **Opponent retracts trapped arm before the grip switch completes** (Effectiveness: High) - Your Response: If the arm clears during the transition, immediately re-establish Kesa Gatame by re-wrapping the head and re-trapping the arm under your armpit. Reset the position fully before attempting the arm triangle again. Do not chase the arm with a loose grip. → Leads to [[Positions/Side Control/Kesa Gatame]]
-- **Opponent bridges explosively toward the choking arm side to create space** (Effectiveness: Medium) - Your Response: Widen your base by posting your far-side hand and dropping your hips lower. If the bridge is strong, maintain the grip and ride it out by keeping your chest heavy on their face. If the bridge dislodges your position, return to standard Kesa Gatame control and re-consolidate. → Leads to [[Positions/Side Control/Kesa Gatame]]
+- **Opponent bridges explosively toward the choking arm side to create space** (Effectiveness: Medium) - Your Response: Widen your base by posting your far-side hand and dropping your hips lower. If the bridge is strong, keep the grip without squeezing and ride it out with a wide base. If the bridge dislodges your position, return to standard Kesa Gatame control and re-consolidate. → Leads to [[Positions/Side Control/Kesa Gatame]]
 - **Opponent frames with far arm against your hip or shoulder to prevent chest-to-chest pressure** (Effectiveness: Medium) - Your Response: Use your free hand to swim inside their far-side elbow and strip the frame. Walk further toward their head to collapse the space their frame creates. If the frame is persistent, consider transitioning to North-South to bypass the frame entirely. → Leads to [[Positions/Side Control/Kesa Gatame]]
 - **Opponent turns into you and recovers guard during the walk-around** (Effectiveness: Low) - Your Response: Maintain the head-and-arm grip through the guard recovery. Work to pass guard while keeping the arm triangle configuration intact. Alternatively, release the grip and work to re-pass to Kesa Gatame for another attempt. → Leads to [[Positions/Closed Guard]]
 

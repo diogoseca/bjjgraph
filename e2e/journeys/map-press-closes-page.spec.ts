@@ -598,7 +598,9 @@ for (const size of SIZES) {
       await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
       const titles = await j.optionTitles()
       await j.pick(titles[0]); await j.nextHand()
-      await page.evaluate(() => { const a = (window as W).__neural; a.rollFromPosition(a.rollLog[0].idx, false, a.rollLog[0].role) })
+      // (PRESS650: the SEAT, "top", not the row's label, "Top": no move is dealt to a label, and a second later the app started a roll
+      // at a random place)
+      await page.evaluate(() => { const a = (window as W).__neural, r = a.rollLog[0]; a.rollFromPosition(r.idx, false, r.role.toLowerCase()) })
       await j.advance(2500)
       for (let i = 0; i < 6; i++) { const left = await page.evaluate(() => { const b = document.querySelector("[data-reward-close]") as HTMLElement | null; if (b) b.click(); return document.querySelectorAll("[data-reward-close]").length }); if (!left) break; await page.waitForTimeout(60) }
       const ts = await page.evaluate(() => ((window as W).__neural._pastRolls || [])[0]?.ts as number)
@@ -684,11 +686,13 @@ for (const size of SIZES) {
       await j.rig("resolve", [0.01]); await j.rig("outcome", [0.01])
       const titles = await j.optionTitles()
       await j.pick(titles[0]); await j.nextHand()
-      await page.evaluate(() => { const a = (window as W).__neural; a.rollFromPosition(a.rollLog[0].idx, false, a.rollLog[0].role) })
+      await page.evaluate(() => { const a = (window as W).__neural, r = a.rollLog[0]; a.rollFromPosition(r.idx, false, r.role.toLowerCase()) })
       await j.advance(2500)
       for (let i = 0; i < 6; i++) { const left = await page.evaluate(() => { const b = document.querySelector("[data-reward-close]") as HTMLElement | null; if (b) b.click(); return document.querySelectorAll("[data-reward-close]").length }); if (!left) break; await page.waitForTimeout(60) }
       const ts = await page.evaluate(() => ((window as W).__neural._pastRolls || [])[0]?.ts as number)
       expect(ts, "premise: a roll is filed").toBeGreaterThan(0)
+      // the hand under the film is up: while it is held hidden (0.8 s at most) a press on the map only ends the film (`_mapWaits`; PRESS650)
+      await whole(page, "premise: a page is up whole before the film")
       await pressOn(page, ".ng-logo", "the logo")
       await pressOn(page, '[data-view="history"]', "Last rolls")
       await pressOn(page, `[data-replay-roll="${ts}"]`, "the filed roll's replay control")

@@ -1,6 +1,6 @@
 {
   "name": "Lapel Triangle Setup",
-  "description": "Master the Lapel Triangle Setup from Lapel Guard. Use lapel control to isolate the arm and create triangle entry. Complete guide with execution steps and defenses.",
+  "description": "The Lapel Triangle Setup uses the wrapped lapel to leave one of their arms in and one out. You break posture, angle your hips and swing a leg over.",
   "summary": "The Lapel Triangle Setup is a gi-specific submission entry from lapel guard that uses the wrapped lapel to isolate one of the opponent's arms, creating the one-arm-in, one-arm-out configuration needed to swing a leg over into triangle control.",
   "tags": [
     "bjj",
@@ -93,7 +93,7 @@
   ],
   "attacker": {
     "name": "Lapel Triangle Setup Attacker",
-    "description": "How to execute Lapel Triangle Setup in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "The Lapel Triangle Setup from Lapel Guard: check one arm is cut off, break their posture, shrimp to an angle and raise the leg on the trapped arm's side.",
     "overview": "The Lapel Triangle Setup represents a sophisticated fusion of modern lapel guard innovation with classical triangle mechanics. This technique exploits the unique control properties of lapel configurations to create angle and arm isolation that would be difficult to achieve with traditional grips alone. By using the opponent's own gi fabric as a barrier and control point, the bottom player can manipulate posture and arm position with remarkable efficiency.\n\nFrom an established lapel guard position, the practitioner uses the wrapped lapel to restrict the opponent's ability to posture or withdraw their trapped arm. This creates the classic triangle prerequisite—one arm in, one arm out—while the lapel maintains the positional control necessary to complete the leg swing and lock. The technique is particularly effective against opponents who drive forward into the lapel configuration, as their pressure actually aids the hip elevation needed for triangle entry.\n\nStrategically, this setup creates a powerful dilemma system. Opponents who posture aggressively to avoid the triangle expose themselves to sweeps from the lapel configuration. Those who stay low and heavy to prevent sweeping find their arm increasingly isolated and vulnerable to the triangle threat. This forced-choice dynamic makes the Lapel Triangle Setup a high-percentage attack against experienced practitioners who understand they cannot defend both options simultaneously.",
     "key_principles": [
       "Use lapel wrap to isolate one arm while creating barrier against the other arm entering",
@@ -394,7 +394,7 @@
   },
   "defender": {
     "name": "Lapel Triangle Setup Defender",
-    "description": "How to defend against Lapel Triangle Setup in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Defending the Lapel Triangle Setup, you deal with the lapel first. Keep both arms inside or both outside the wrap, stay upright and do not let one get cut off.",
     "overview": "Defending the Lapel Triangle Setup requires addressing two interconnected threats: the lapel configuration controlling your arm and the triangle entry targeting your neck. Unlike standard triangle defense where the primary concern is leg positioning, the lapel adds a persistent fabric barrier that must be neutralized before or during your defensive response. The defender faces a compounding problem—the longer the lapel remains configured, the more the arm isolation deepens, making triangle entry progressively easier.\n\nThe defensive window is narrowest during the leg swing phase, when the attacker transitions from lapel control to leg control. Before this moment, the defender can address the lapel grip directly through stripping, posture recovery, or angle changes. After the triangle locks, escape becomes significantly harder as the legs assume the arm-trapping role the lapel previously held. Effective defense therefore prioritizes early recognition and preemptive action over reactive escape once the triangle is established.\n\nThe key defensive principle is to prevent the conditions that enable the triangle: arm isolation and broken posture. Maintaining strong upright posture denies the hip angle the attacker needs, while keeping both arms either inside or outside the lapel wrap removes the one-in-one-out prerequisite. Experienced defenders also exploit the transition moment when the attacker must release the lapel to complete the lock—this brief window where control transfers from fabric to legs represents the best escape opportunity in the sequence.",
     "key_principles": [
       "Address the lapel configuration first—strip the fabric control before the arm isolation deepens and triangle entry becomes inevitable",

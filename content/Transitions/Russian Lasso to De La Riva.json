@@ -1,7 +1,7 @@
 {
   "name": "Russian Lasso to De La Riva",
   "summary": "Russian Lasso to De La Riva is a gi guard switch in which the bottom player extracts the lasso leg from the opponent's arm and reinserts it as a De La Riva hook behind their lead knee, chaining two open guards to stay ahead of the pass.",
-  "description": "Master the Russian Lasso to De La Riva Guard transition in BJJ. Complete guide to grip changes, leg repositioning, and timing for seamless guard switching.",
+  "description": "Russian Lasso to De La Riva keeps your collar grip while you take the lasso leg off their arm and set it as a new hook behind their lead knee.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Russian Lasso to De La Riva Attacker",
-    "description": "Learn to execute the Russian Lasso to De La Riva transition. Detailed guide covering grip sequencing, leg extraction, and DLR hook establishment for effective guard switching.",
+    "description": "Russian Lasso to De La Riva changes guards as they commit to clearing the lasso. Keep the collar, free that leg smoothly and hook behind their lead knee.",
     "overview": "Executing the Russian Lasso to De La Riva transition requires precise coordination of grip management, leg extraction, and hip repositioning. The attacker must maintain at least one controlling grip throughout the transition to prevent the opponent from advancing during the vulnerable leg repositioning phase. Success depends on reading the correct timing window, typically when the opponent commits to a specific lasso defense that leaves their lead leg exposed for the De La Riva hook. The transition is most effective when initiated proactively as part of a guard flow system rather than as a desperate reaction to losing the lasso position. Skilled practitioners disguise the transition within their normal guard movement patterns, making it difficult for the top player to anticipate and counter the guard switch before the DLR hook is fully established.",
     "key_principles": [
       "Maintain collar grip throughout the entire transition as the anchor that prevents opponent advancement during the vulnerable repositioning phase",
@@ -370,7 +370,7 @@
   },
   "defender": {
     "name": "Russian Lasso to De La Riva Defender",
-    "description": "Defend against the Russian Lasso to De La Riva transition. Recognition cues, timing windows, and counter-strategies to prevent guard system changes and create passing opportunities.",
+    "description": "In Russian Lasso to De La Riva their leg must leave your arm first. Backstep your lead leg out of hook range, or strip the collar grip with both hands.",
     "overview": "Defending against the Russian Lasso to De La Riva transition requires recognizing the bottom player's intent to switch guards and exploiting the momentary vulnerability during leg repositioning. The top player has a critical window when the lasso leg is extracted but before the DLR hook is established where aggressive passing pressure or grip stripping can disrupt the transition entirely. Understanding the guard player's grip sequencing patterns allows the defender to anticipate and counter the transition before it reaches completion, either maintaining top pressure or advancing to a passing position. The defender's strategic advantage lies in the fact that any guard switch creates a brief period of reduced control, and capitalizing on this window converts a defensive situation into a passing opportunity.",
     "key_principles": [
       "Recognize transition intent early through tactile and visual cues rather than waiting for the DLR hook to be fully established before reacting",

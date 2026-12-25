@@ -4,7 +4,7 @@
 
 ---
 title: "Truck | BJJ Position Guide | BJJ Graph"
-description: "Master Truck Position in BJJ with comprehensive bottom and top perspective analysis. Defensive survival guide and offensive submission system covering twister, calf slicer, and back attacks."
+description: "The Truck traps one of the opponent's legs in a figure four with a boot on the hip. From there come the twister, the calf slicer and the banana split."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Truck Position in BJJ with comprehensive bottom and top per
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck",
-  "description": "Master Truck Position in BJJ with comprehensive bottom and top perspective analysis. Defensive survival guide and offensive submission system covering twister, calf slicer, and back attacks.",
+  "description": "The Truck traps one of the opponent\u0027s legs in a figure four with a boot on the hip. From there come the twister, the calf slicer and the banana split.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Truck Position in BJJ with comprehensive bottom and top per
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Truck", "item": "https://bjjgraph.org/Positions/Truck" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Truck", "item": "https://bjjgraph.org/Positions/Twister-Control/Truck" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master Truck Position in BJJ with comprehensive bottom and top per
   "@type": "DefinedTerm",
   "name": "Truck",
   "description": "The Truck is a 10th Planet back-attack position where the top player traps one of the opponent's legs in a figure-four and presses a boot against their hip, generating simultaneous twister, calf slicer, and back-control threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 
@@ -91,7 +91,7 @@ The truck represents the convergence of leg lock systems and back attack systems
 
 The position exists in two distinct perspectives: from the bottom, it is a high-danger defensive position requiring immediate escape mechanics and submission defense, while from the top it is an offensive control position with multiple submission paths. The boot pressure (foot against hip) is the engine of the top position, creating torque that enables all subsequent attacks. Understanding both perspectives is essential for complete truck position mastery.
 
-Historically, the truck evolved from wrestling's turk ride, adapted into the 10th Planet system as a submission-hunting platform rather than merely a controlling pin. The figure-four leg configuration distinguishes it from standard back control by immobilizing the opponent's hips independently of hook placement, creating a stable base for attacks that target the spine and legs simultaneously. In competition, the truck has proven effective across rule sets, from submission-only formats where the extended control time allows methodical attack chains, to points-based competitions where the position scores equivalent to back control.
+Historically, the truck evolved from wrestling's turk ride, adapted into the 10th Planet system as a submission-hunting platform rather than merely a controlling pin. The figure-four leg configuration distinguishes it from standard back control by immobilizing the opponent's hips independently of hook placement, creating a stable base for attacks that target the spine and legs simultaneously. In competition, the truck has proven effective across rule sets, from submission-only formats where the extended control time allows methodical attack chains, to points-based competitions, where it scores nothing by itself but leads to back control.
 
 </section>
 

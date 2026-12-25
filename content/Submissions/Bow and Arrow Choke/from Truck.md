@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Truck | BJJ Submission | BJJ Graph"
-description: "Master the Bow and Arrow Choke from Truck. Learn collar grip setup from perpendicular control, leg leverage through entanglement, and finishing details for this gi choke."
+description: "From Truck, the Bow and Arrow Choke starts its collar grip while your boot holds their hip. Then you climb to Back Control and take the far leg to finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke from Truck. Learn collar grip setup
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Truck",
-  "description": "Master the Bow and Arrow Choke from Truck. Learn collar grip setup from perpendicular control, leg leverage through entanglement, and finishing details for this gi choke.",
+  "description": "From Truck, the Bow and Arrow Choke starts its collar grip while your boot holds their hip. Then you climb to Back Control and take the far leg to finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Bow and Arrow Choke from Truck. Learn collar grip setup
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Truck", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Truck" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Truck", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Truck" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Bow and Arrow Choke from Truck. Learn collar grip setup
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Truck",
   "description": "The Bow and Arrow Choke from Truck is a gi collar choke that uses the 10th Planet truck as an entry: the attacker feeds a deep lapel grip, releases the figure-four to climb to back control with seatbelt and hooks, then hand-grips the opponent's far leg and stretches to finish the bow.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

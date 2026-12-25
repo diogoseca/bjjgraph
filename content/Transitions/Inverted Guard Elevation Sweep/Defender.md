@@ -4,7 +4,7 @@
 
 ---
 title: "Inverted Guard Elevation Sweep Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Inverted Guard Elevation Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top position."
+description: "Against the Inverted Guard Elevation Sweep, you keep your weight back and base wide, strip the ankle grips and back step or sprawl before they lift."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against Inverted Guard Elevation Sweep in BJJ. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inverted Guard Elevation Sweep Defender",
-  "description": "How to defend against Inverted Guard Elevation Sweep in BJJ. Recognition cues, defensive options, and escape strategies from the top position.",
+  "description": "Against the Inverted Guard Elevation Sweep, you keep your weight back and base wide, strip the ankle grips and back step or sprawl before they lift.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against Inverted Guard Elevation Sweep in BJJ. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -156,7 +156,7 @@ description: "How to defend against Inverted Guard Elevation Sweep in BJJ. Recog
 
 <section id="overview" class="content-section">
 
-Defending the Inverted Guard Elevation Sweep requires understanding the mechanics that make it work and systematically removing those conditions before the sweep reaches its point of no return. As the top player facing an inverted Inverted Guard, your primary concern is preventing the bottom player from simultaneously establishing deep leg hooks, securing ankle grips, and generating explosive hip elevation. The sweep relies on all three elements working in concert, so disrupting any one of them significantly reduces the threat.
+Defending the Inverted Guard Elevation Sweep requires understanding the mechanics that make it work and systematically removing those conditions before the sweep reaches its point of no return. As the top player facing an Inverted Guard, your primary concern is preventing the bottom player from simultaneously establishing deep leg hooks, securing ankle grips, and generating explosive hip elevation. The sweep relies on all three elements working in concert, so disrupting any one of them significantly reduces the threat.
 
 The critical defensive window occurs during the setup phase before the bottom player fires the sweep. Once deep hooks are established, grips are secured, and hip elevation begins, the sweep becomes extremely difficult to stop through raw base alone. Your defensive strategy should therefore be proactive rather than reactive: deny hook depth through base management, strip ankle grips through hand fighting, and prevent elevation by keeping your weight back and hips away from the engagement zone. Recognizing the sweep threat early through visual and tactile cues allows you to implement these countermeasures before the bottom player reaches the critical threshold for execution.
 

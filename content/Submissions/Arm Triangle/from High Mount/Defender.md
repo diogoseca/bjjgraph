@@ -83,7 +83,7 @@ description: "Defend the arm triangle from high mount. Recognize the setup, prev
       "name": "Head-and-arm locked from high mount but they haven't stepped over — what escapes remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees, which prevents them from establishing the perpendicular finishing angle. Simultaneously frame against their hips with your free arm to prevent them from stepping over. If you can face into the attacker, they cannot generate the chest compression needed to finish. Alternatively, bridge explosively toward the trapped-arm side during their step-over attempt to recover guard."
+        "text": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees, which prevents them from establishing the perpendicular finishing angle. Simultaneously frame against their hips with your free arm to prevent them from stepping over. If you can face into the attacker, they cannot generate the chest compression needed to finish. Alternatively, bridge explosively toward the trapped-arm side during their step-over attempt to recover guard. If both sides of your neck are already pressed, tap instead."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend the arm triangle from high mount. Recognize the setup, prev
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Arm Triangle from High Mount",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-High-Mount"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Arm-Triangle-from-High-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Arm-Triangle/from-High-Mount/Defender"
     }
   ]
 }
@@ -390,7 +390,7 @@ Partner performs the arm triangle setup from high mount at 25% speed. Practice r
 Partner attempts the cross-face arm push from high mount at 50% speed. Practice resisting the push by keeping your near arm tight to your body or retracting it when pressure begins. Alternate between successful retractions and intentional failures where partner locks the grip to build awareness of both outcomes. 3-minute rounds.
 
 **Phase 3: Late defense - escaping the locked grip** - Turning into the attacker and disrupting the finishing angle when caught
-Start with the arm triangle grip already locked but the attacker has not yet stepped over. Partner walks to the finishing angle at 50-70% resistance. Practice turning into the attacker, framing against their hips, and working to prevent the step-over or recover guard through bridging. 3-minute rounds.
+Start with the arm triangle grip already locked but the attacker has not yet stepped over. Partner walks to the finishing angle without squeezing the neck, and you tap as soon as both sides are pressed. Practice turning into the attacker, framing against their hips, and working to prevent the step-over or recover guard through bridging. 3-minute rounds.
 
 **Phase 4: Live defensive sparring from high mount bottom** - Full-speed defense against all high mount attacks including arm triangle
 Partner starts in high mount top with full offensive options including arm triangle, armbar, and choke attacks. Defend all submissions while maintaining safe arm positioning to prevent the arm triangle setup. Focus on recognizing which attack is being set up and responding with the appropriate defense. 5-minute rounds, reset on escape or submission.

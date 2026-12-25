@@ -1,6 +1,6 @@
 ---
 title: "Positions | BJJ Position Guide | BJJ Graph"
-description: "Complete guide to all BJJ positions. Learn the positional hierarchy, point values, and transitions. From standing to submissions - master every position in Brazilian Jiu-Jitsu."
+description: "BJJ positions by family: closed and open guards, half guard, mount, side control, the back and leg entanglements. Each page shows both sides and their moves."
 ---
 
 <!-- Schema Markup for SEO -->
@@ -9,8 +9,8 @@ description: "Complete guide to all BJJ positions. Learn the positional hierarch
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Positions | BJJ Position Guide",
-  "description": "Complete guide to all BJJ positions. Learn the positional hierarchy, point values, and transitions. From standing to submissions - master every position in Brazilian Jiu-Jitsu.",
-  "url": "https://bjjgraph.org/positions",
+  "description": "BJJ positions by family: closed and open guards, half guard, mount, side control, the back and leg entanglements. Each page shows both sides and their moves.",
+  "url": "https://bjjgraph.org/Positions",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -30,799 +30,799 @@ description: "Complete guide to all BJJ positions. Learn the positional hierarch
       "@type": "ListItem",
       "position": 1,
       "name": "3-4 Mount",
-      "url": "https://bjjgraph.org/Positions/3-4-mount"
+      "url": "https://bjjgraph.org/Positions/Mount/3-4-Mount"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "50-50 Guard",
-      "url": "https://bjjgraph.org/Positions/50-50-guard"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/50-50-Guard"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Anaconda Control",
-      "url": "https://bjjgraph.org/Positions/anaconda-control"
+      "url": "https://bjjgraph.org/Positions/Anaconda-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Aoki Lock Control",
-      "url": "https://bjjgraph.org/Positions/aoki-lock-control"
+      "url": "https://bjjgraph.org/Positions/Aoki-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "Armbar Control",
-      "url": "https://bjjgraph.org/Positions/armbar-control"
+      "url": "https://bjjgraph.org/Positions/Armbar-Control"
     },
     {
       "@type": "ListItem",
       "position": 6,
       "name": "Ashi Garami",
-      "url": "https://bjjgraph.org/Positions/ashi-garami"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 7,
       "name": "Back Control",
-      "url": "https://bjjgraph.org/Positions/back-control"
+      "url": "https://bjjgraph.org/Positions/Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 8,
       "name": "Backside 50-50",
-      "url": "https://bjjgraph.org/Positions/backside-50-50"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 9,
       "name": "Body Lock",
-      "url": "https://bjjgraph.org/Positions/body-lock"
+      "url": "https://bjjgraph.org/Positions/Body-Lock"
     },
     {
       "@type": "ListItem",
       "position": 10,
       "name": "Body Triangle",
-      "url": "https://bjjgraph.org/Positions/body-triangle"
+      "url": "https://bjjgraph.org/Positions/Back-Control/Body-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 11,
       "name": "Buggy Choke",
-      "url": "https://bjjgraph.org/Positions/buggy-choke"
+      "url": "https://bjjgraph.org/Positions/Buggy-Choke"
     },
     {
       "@type": "ListItem",
       "position": 12,
       "name": "Butterfly Guard",
-      "url": "https://bjjgraph.org/Positions/butterfly-guard"
+      "url": "https://bjjgraph.org/Positions/Butterfly-Guard"
     },
     {
       "@type": "ListItem",
       "position": 13,
       "name": "Butterfly Half Guard",
-      "url": "https://bjjgraph.org/Positions/butterfly-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Butterfly-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 14,
       "name": "Butterfly Hook Control",
-      "url": "https://bjjgraph.org/Positions/butterfly-hook-control"
+      "url": "https://bjjgraph.org/Positions/Butterfly-Guard/Butterfly-Hook-Control"
     },
     {
       "@type": "ListItem",
       "position": 15,
       "name": "Carni",
-      "url": "https://bjjgraph.org/Positions/carni"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Carni"
     },
     {
       "@type": "ListItem",
       "position": 16,
       "name": "Chill Dog",
-      "url": "https://bjjgraph.org/Positions/chill-dog"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Chill-Dog"
     },
     {
       "@type": "ListItem",
       "position": 17,
       "name": "Clamp Guard",
-      "url": "https://bjjgraph.org/Positions/clamp-guard"
+      "url": "https://bjjgraph.org/Positions/Clamp-Guard"
     },
     {
       "@type": "ListItem",
       "position": 18,
       "name": "Clinch",
-      "url": "https://bjjgraph.org/Positions/clinch"
+      "url": "https://bjjgraph.org/Positions/Clinch"
     },
     {
       "@type": "ListItem",
       "position": 19,
       "name": "Closed Guard",
-      "url": "https://bjjgraph.org/Positions/closed-guard"
+      "url": "https://bjjgraph.org/Positions/Closed-Guard"
     },
     {
       "@type": "ListItem",
       "position": 20,
       "name": "Collar Sleeve Guard",
-      "url": "https://bjjgraph.org/Positions/collar-sleeve-guard"
+      "url": "https://bjjgraph.org/Positions/Collar-Sleeve-Guard"
     },
     {
       "@type": "ListItem",
       "position": 21,
       "name": "Combat Base",
-      "url": "https://bjjgraph.org/Positions/combat-base"
+      "url": "https://bjjgraph.org/Positions/Combat-Base"
     },
     {
       "@type": "ListItem",
       "position": 22,
       "name": "Crab Ride",
-      "url": "https://bjjgraph.org/Positions/crab-ride"
+      "url": "https://bjjgraph.org/Positions/Crab-Ride"
     },
     {
       "@type": "ListItem",
       "position": 23,
       "name": "Crackhead Control",
-      "url": "https://bjjgraph.org/Positions/crackhead-control"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Crackhead-Control"
     },
     {
       "@type": "ListItem",
       "position": 24,
       "name": "Cross Ashi-Garami",
-      "url": "https://bjjgraph.org/Positions/cross-ashi-garami"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Cross-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 25,
       "name": "Cross Body Ride",
-      "url": "https://bjjgraph.org/Positions/cross-body-ride"
+      "url": "https://bjjgraph.org/Positions/Cross-Body-Ride"
     },
     {
       "@type": "ListItem",
       "position": 26,
       "name": "Crucifix",
-      "url": "https://bjjgraph.org/Positions/crucifix"
+      "url": "https://bjjgraph.org/Positions/Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 27,
       "name": "Darce Control",
-      "url": "https://bjjgraph.org/Positions/darce-control"
+      "url": "https://bjjgraph.org/Positions/Darce-Control"
     },
     {
       "@type": "ListItem",
       "position": 28,
       "name": "De La Riva Guard",
-      "url": "https://bjjgraph.org/Positions/de-la-riva-guard"
+      "url": "https://bjjgraph.org/Positions/De-La-Riva-Guard"
     },
     {
       "@type": "ListItem",
       "position": 29,
       "name": "Dead Orchard Control",
-      "url": "https://bjjgraph.org/Positions/dead-orchard-control"
+      "url": "https://bjjgraph.org/Positions/Dead-Orchard-Control"
     },
     {
       "@type": "ListItem",
       "position": 30,
       "name": "Deep Half Guard",
-      "url": "https://bjjgraph.org/Positions/deep-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Deep-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 31,
       "name": "Demi Guard",
-      "url": "https://bjjgraph.org/Positions/demi-guard"
+      "url": "https://bjjgraph.org/Positions/Demi-Guard"
     },
     {
       "@type": "ListItem",
       "position": 32,
       "name": "Diamond Guard",
-      "url": "https://bjjgraph.org/Positions/diamond-guard"
+      "url": "https://bjjgraph.org/Positions/Closed-Guard/Diamond-Guard"
     },
     {
       "@type": "ListItem",
       "position": 33,
       "name": "Dogfight Position",
-      "url": "https://bjjgraph.org/Positions/dogfight-position"
+      "url": "https://bjjgraph.org/Positions/Dogfight-Position"
     },
     {
       "@type": "ListItem",
       "position": 34,
       "name": "Double Jump",
-      "url": "https://bjjgraph.org/Positions/double-jump"
+      "url": "https://bjjgraph.org/Positions/Double-Jump"
     },
     {
       "@type": "ListItem",
       "position": 35,
       "name": "Double Sleeve Guard",
-      "url": "https://bjjgraph.org/Positions/double-sleeve-guard"
+      "url": "https://bjjgraph.org/Positions/Double-Sleeve-Guard"
     },
     {
       "@type": "ListItem",
       "position": 36,
       "name": "Double Unders",
-      "url": "https://bjjgraph.org/Positions/double-unders"
+      "url": "https://bjjgraph.org/Positions/Double-Unders"
     },
     {
       "@type": "ListItem",
       "position": 37,
       "name": "Electric Chair",
-      "url": "https://bjjgraph.org/Positions/electric-chair"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Electric-Chair"
     },
     {
       "@type": "ListItem",
       "position": 38,
       "name": "Estima Lock Control",
-      "url": "https://bjjgraph.org/Positions/estima-lock-control"
+      "url": "https://bjjgraph.org/Positions/Estima-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 39,
       "name": "Feet on Hips Guard",
-      "url": "https://bjjgraph.org/Positions/feet-on-hips-guard"
+      "url": "https://bjjgraph.org/Positions/Feet-on-Hips-Guard"
     },
     {
       "@type": "ListItem",
       "position": 40,
       "name": "Flattened Half Guard",
-      "url": "https://bjjgraph.org/Positions/flattened-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Flattened-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 41,
       "name": "Front Headlock",
-      "url": "https://bjjgraph.org/Positions/front-headlock"
+      "url": "https://bjjgraph.org/Positions/Front-Headlock"
     },
     {
       "@type": "ListItem",
       "position": 42,
       "name": "Gift Wrap",
-      "url": "https://bjjgraph.org/Positions/gift-wrap"
+      "url": "https://bjjgraph.org/Positions/Gift-Wrap"
     },
     {
       "@type": "ListItem",
       "position": 43,
       "name": "Gogoplata Control",
-      "url": "https://bjjgraph.org/Positions/gogoplata-control"
+      "url": "https://bjjgraph.org/Positions/Gogoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 44,
       "name": "Guillotine Control",
-      "url": "https://bjjgraph.org/Positions/guillotine-control"
+      "url": "https://bjjgraph.org/Positions/Guillotine-Control"
     },
     {
       "@type": "ListItem",
       "position": 45,
       "name": "Half Butterfly",
-      "url": "https://bjjgraph.org/Positions/half-butterfly"
+      "url": "https://bjjgraph.org/Positions/Butterfly-Guard/Half-Butterfly"
     },
     {
       "@type": "ListItem",
       "position": 46,
       "name": "Half Guard",
-      "url": "https://bjjgraph.org/Positions/half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 47,
       "name": "Harness",
-      "url": "https://bjjgraph.org/Positions/harness"
+      "url": "https://bjjgraph.org/Positions/Harness"
     },
     {
       "@type": "ListItem",
       "position": 48,
       "name": "Headquarters Position",
-      "url": "https://bjjgraph.org/Positions/headquarters-position"
+      "url": "https://bjjgraph.org/Positions/Headquarters-Position"
     },
     {
       "@type": "ListItem",
       "position": 49,
       "name": "High Mount",
-      "url": "https://bjjgraph.org/Positions/high-mount"
+      "url": "https://bjjgraph.org/Positions/Mount/High-Mount"
     },
     {
       "@type": "ListItem",
       "position": 50,
       "name": "Hindulotine",
-      "url": "https://bjjgraph.org/Positions/hindulotine"
+      "url": "https://bjjgraph.org/Positions/Hindulotine"
     },
     {
       "@type": "ListItem",
       "position": 51,
       "name": "Honey Hole",
-      "url": "https://bjjgraph.org/Positions/honey-hole"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Honey-Hole"
     },
     {
       "@type": "ListItem",
       "position": 52,
       "name": "Inside Ashi-Garami",
-      "url": "https://bjjgraph.org/Positions/inside-ashi-garami"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Inside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 53,
       "name": "Inside Sankaku",
-      "url": "https://bjjgraph.org/Positions/inside-sankaku"
+      "url": "https://bjjgraph.org/Positions/Inside-Sankaku"
     },
     {
       "@type": "ListItem",
       "position": 54,
       "name": "Inverted Guard",
-      "url": "https://bjjgraph.org/Positions/inverted-guard"
+      "url": "https://bjjgraph.org/Positions/Inverted-Guard"
     },
     {
       "@type": "ListItem",
       "position": 55,
       "name": "Inverted Lasso Guard",
-      "url": "https://bjjgraph.org/Positions/inverted-lasso-guard"
+      "url": "https://bjjgraph.org/Positions/Lasso-Guard/Inverted-Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 56,
       "name": "Invisible Collar",
-      "url": "https://bjjgraph.org/Positions/invisible-collar"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Invisible-Collar"
     },
     {
       "@type": "ListItem",
       "position": 57,
       "name": "Jailbreak",
-      "url": "https://bjjgraph.org/Positions/jailbreak"
+      "url": "https://bjjgraph.org/Positions/Jailbreak"
     },
     {
       "@type": "ListItem",
       "position": 58,
       "name": "K-Guard",
-      "url": "https://bjjgraph.org/Positions/k-guard"
+      "url": "https://bjjgraph.org/Positions/K-Guard"
     },
     {
       "@type": "ListItem",
       "position": 59,
       "name": "Kesa Gatame",
-      "url": "https://bjjgraph.org/Positions/kesa-gatame"
+      "url": "https://bjjgraph.org/Positions/Side-Control/Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 60,
       "name": "Kimura Trap",
-      "url": "https://bjjgraph.org/Positions/kimura-trap"
+      "url": "https://bjjgraph.org/Positions/Kimura-Trap"
     },
     {
       "@type": "ListItem",
       "position": 61,
       "name": "Knee Shield Half Guard",
-      "url": "https://bjjgraph.org/Positions/knee-shield-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Knee-Shield-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 62,
       "name": "Knee on Belly",
-      "url": "https://bjjgraph.org/Positions/knee-on-belly"
+      "url": "https://bjjgraph.org/Positions/Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 63,
       "name": "Kneebar Control",
-      "url": "https://bjjgraph.org/Positions/kneebar-control"
+      "url": "https://bjjgraph.org/Positions/Kneebar-Control"
     },
     {
       "@type": "ListItem",
       "position": 64,
       "name": "Kuzure Kesa Gatame",
-      "url": "https://bjjgraph.org/Positions/kuzure-kesa-gatame"
+      "url": "https://bjjgraph.org/Positions/Side-Control/Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 65,
       "name": "Lapel Guard",
-      "url": "https://bjjgraph.org/Positions/lapel-guard"
+      "url": "https://bjjgraph.org/Positions/Lapel-Guard"
     },
     {
       "@type": "ListItem",
       "position": 66,
       "name": "Lasso Guard",
-      "url": "https://bjjgraph.org/Positions/lasso-guard"
+      "url": "https://bjjgraph.org/Positions/Lasso-Guard"
     },
     {
       "@type": "ListItem",
       "position": 67,
       "name": "Leg Drag Control",
-      "url": "https://bjjgraph.org/Positions/leg-drag-control"
+      "url": "https://bjjgraph.org/Positions/Leg-Drag-Control"
     },
     {
       "@type": "ListItem",
       "position": 68,
       "name": "Leg Entanglement",
-      "url": "https://bjjgraph.org/Positions/leg-entanglement"
+      "url": "https://bjjgraph.org/Positions/Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 69,
       "name": "Leg Hook",
-      "url": "https://bjjgraph.org/Positions/leg-hook"
+      "url": "https://bjjgraph.org/Positions/Leg-Hook"
     },
     {
       "@type": "ListItem",
       "position": 70,
       "name": "Leg Knot",
-      "url": "https://bjjgraph.org/Positions/leg-knot"
+      "url": "https://bjjgraph.org/Positions/Leg-Knot"
     },
     {
       "@type": "ListItem",
       "position": 71,
       "name": "Leg Weave",
-      "url": "https://bjjgraph.org/Positions/leg-weave"
+      "url": "https://bjjgraph.org/Positions/Leg-Weave"
     },
     {
       "@type": "ListItem",
       "position": 72,
       "name": "Lockdown",
-      "url": "https://bjjgraph.org/Positions/lockdown"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Lockdown"
     },
     {
       "@type": "ListItem",
       "position": 73,
       "name": "Matrix",
-      "url": "https://bjjgraph.org/Positions/matrix"
+      "url": "https://bjjgraph.org/Positions/Matrix"
     },
     {
       "@type": "ListItem",
       "position": 74,
       "name": "Meathook",
-      "url": "https://bjjgraph.org/Positions/meathook"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Meathook"
     },
     {
       "@type": "ListItem",
       "position": 75,
       "name": "Mission Control",
-      "url": "https://bjjgraph.org/Positions/mission-control"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Mission-Control"
     },
     {
       "@type": "ListItem",
       "position": 76,
       "name": "Modified Mount",
-      "url": "https://bjjgraph.org/Positions/modified-mount"
+      "url": "https://bjjgraph.org/Positions/Mount/Modified-Mount"
     },
     {
       "@type": "ListItem",
       "position": 77,
       "name": "Mount",
-      "url": "https://bjjgraph.org/Positions/mount"
+      "url": "https://bjjgraph.org/Positions/Mount"
     },
     {
       "@type": "ListItem",
       "position": 78,
       "name": "Mounted Crucifix",
-      "url": "https://bjjgraph.org/Positions/mounted-crucifix"
+      "url": "https://bjjgraph.org/Positions/Mount/Mounted-Crucifix"
     },
     {
       "@type": "ListItem",
       "position": 79,
       "name": "Mounted Triangle",
-      "url": "https://bjjgraph.org/Positions/mounted-triangle"
+      "url": "https://bjjgraph.org/Positions/Mount/Mounted-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 80,
       "name": "New York",
-      "url": "https://bjjgraph.org/Positions/new-york"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/New-York"
     },
     {
       "@type": "ListItem",
       "position": 81,
       "name": "New York Control",
-      "url": "https://bjjgraph.org/Positions/new-york-control"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/New-York-Control"
     },
     {
       "@type": "ListItem",
       "position": 82,
       "name": "North-South",
-      "url": "https://bjjgraph.org/Positions/north-south"
+      "url": "https://bjjgraph.org/Positions/North-South"
     },
     {
       "@type": "ListItem",
       "position": 83,
       "name": "Old School",
-      "url": "https://bjjgraph.org/Positions/old-school"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Old-School"
     },
     {
       "@type": "ListItem",
       "position": 84,
       "name": "Omoplata Control",
-      "url": "https://bjjgraph.org/Positions/omoplata-control"
+      "url": "https://bjjgraph.org/Positions/Omoplata-Control"
     },
     {
       "@type": "ListItem",
       "position": 85,
       "name": "Open Guard",
-      "url": "https://bjjgraph.org/Positions/open-guard"
+      "url": "https://bjjgraph.org/Positions/Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 86,
       "name": "Outside Ashi-Garami",
-      "url": "https://bjjgraph.org/Positions/outside-ashi-garami"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Outside-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 87,
       "name": "Overhook Control",
-      "url": "https://bjjgraph.org/Positions/overhook-control"
+      "url": "https://bjjgraph.org/Positions/Overhook-Control"
     },
     {
       "@type": "ListItem",
       "position": 88,
       "name": "Overhook Guard",
-      "url": "https://bjjgraph.org/Positions/overhook-guard"
+      "url": "https://bjjgraph.org/Positions/Overhook-Guard"
     },
     {
       "@type": "ListItem",
       "position": 89,
       "name": "Piranha Guard",
-      "url": "https://bjjgraph.org/Positions/piranha-guard"
+      "url": "https://bjjgraph.org/Positions/Piranha-Guard"
     },
     {
       "@type": "ListItem",
       "position": 90,
       "name": "Pocket Half Guard",
-      "url": "https://bjjgraph.org/Positions/pocket-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Pocket-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 91,
       "name": "Quarter Guard",
-      "url": "https://bjjgraph.org/Positions/quarter-guard"
+      "url": "https://bjjgraph.org/Positions/Quarter-Guard"
     },
     {
       "@type": "ListItem",
       "position": 92,
       "name": "Rear Triangle",
-      "url": "https://bjjgraph.org/Positions/rear-triangle"
+      "url": "https://bjjgraph.org/Positions/Triangle-Control/Rear-Triangle"
     },
     {
       "@type": "ListItem",
       "position": 93,
       "name": "Reverse De La Riva Guard",
-      "url": "https://bjjgraph.org/Positions/reverse-de-la-riva-guard"
+      "url": "https://bjjgraph.org/Positions/De-La-Riva-Guard/Reverse-De-La-Riva-Guard"
     },
     {
       "@type": "ListItem",
       "position": 94,
       "name": "Reverse Half Guard",
-      "url": "https://bjjgraph.org/Positions/reverse-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Reverse-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 95,
       "name": "Reverse Mount",
-      "url": "https://bjjgraph.org/Positions/reverse-mount"
+      "url": "https://bjjgraph.org/Positions/Reverse-Mount"
     },
     {
       "@type": "ListItem",
       "position": 96,
       "name": "Reverse X-Guard",
-      "url": "https://bjjgraph.org/Positions/reverse-x-guard"
+      "url": "https://bjjgraph.org/Positions/X-Guard/Reverse-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 97,
       "name": "Ringworm Guard",
-      "url": "https://bjjgraph.org/Positions/ringworm-guard"
+      "url": "https://bjjgraph.org/Positions/Ringworm-Guard"
     },
     {
       "@type": "ListItem",
       "position": 98,
       "name": "Rodeo Ride",
-      "url": "https://bjjgraph.org/Positions/rodeo-ride"
+      "url": "https://bjjgraph.org/Positions/Rodeo-Ride"
     },
     {
       "@type": "ListItem",
       "position": 99,
       "name": "Rubber Guard",
-      "url": "https://bjjgraph.org/Positions/rubber-guard"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard"
     },
     {
       "@type": "ListItem",
       "position": 100,
       "name": "Russian Cowboy",
-      "url": "https://bjjgraph.org/Positions/russian-cowboy"
+      "url": "https://bjjgraph.org/Positions/Russian-Cowboy"
     },
     {
       "@type": "ListItem",
       "position": 101,
       "name": "Russian Leg Lasso",
-      "url": "https://bjjgraph.org/Positions/russian-leg-lasso"
+      "url": "https://bjjgraph.org/Positions/Lasso-Guard/Russian-Leg-Lasso"
     },
     {
       "@type": "ListItem",
       "position": 102,
       "name": "S Mount",
-      "url": "https://bjjgraph.org/Positions/s-mount"
+      "url": "https://bjjgraph.org/Positions/Mount/S-Mount"
     },
     {
       "@type": "ListItem",
       "position": 103,
       "name": "Saddle",
-      "url": "https://bjjgraph.org/Positions/saddle"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Saddle"
     },
     {
       "@type": "ListItem",
       "position": 104,
       "name": "Seat Belt Control Back",
-      "url": "https://bjjgraph.org/Positions/seat-belt-control-back"
+      "url": "https://bjjgraph.org/Positions/Back-Control/Seat-Belt-Control-Back"
     },
     {
       "@type": "ListItem",
       "position": 105,
       "name": "Seated Guard",
-      "url": "https://bjjgraph.org/Positions/seated-guard"
+      "url": "https://bjjgraph.org/Positions/Seated-Guard"
     },
     {
       "@type": "ListItem",
       "position": 106,
       "name": "Shin-to-Shin Guard",
-      "url": "https://bjjgraph.org/Positions/shin-to-shin-guard"
+      "url": "https://bjjgraph.org/Positions/Shin-to-Shin-Guard"
     },
     {
       "@type": "ListItem",
       "position": 107,
       "name": "Shoulder of Justice",
-      "url": "https://bjjgraph.org/Positions/shoulder-of-justice"
+      "url": "https://bjjgraph.org/Positions/Shoulder-of-Justice"
     },
     {
       "@type": "ListItem",
       "position": 108,
       "name": "Side Control",
-      "url": "https://bjjgraph.org/Positions/side-control"
+      "url": "https://bjjgraph.org/Positions/Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 109,
       "name": "Single Leg X-Guard",
-      "url": "https://bjjgraph.org/Positions/single-leg-x-guard"
+      "url": "https://bjjgraph.org/Positions/X-Guard/Single-Leg-X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 110,
       "name": "Spider Guard",
-      "url": "https://bjjgraph.org/Positions/spider-guard"
+      "url": "https://bjjgraph.org/Positions/Spider-Guard"
     },
     {
       "@type": "ListItem",
       "position": 111,
       "name": "Squid Guard",
-      "url": "https://bjjgraph.org/Positions/squid-guard"
+      "url": "https://bjjgraph.org/Positions/Squid-Guard"
     },
     {
       "@type": "ListItem",
       "position": 112,
       "name": "Standing Back Control",
-      "url": "https://bjjgraph.org/Positions/standing-back-control"
+      "url": "https://bjjgraph.org/Positions/Back-Control/Standing-Back-Control"
     },
     {
       "@type": "ListItem",
       "position": 113,
       "name": "Standing Guard",
-      "url": "https://bjjgraph.org/Positions/standing-guard"
+      "url": "https://bjjgraph.org/Positions/Standing-Guard"
     },
     {
       "@type": "ListItem",
       "position": 114,
       "name": "Standing Position",
-      "url": "https://bjjgraph.org/Positions/standing-position"
+      "url": "https://bjjgraph.org/Positions/Standing-Position"
     },
     {
       "@type": "ListItem",
       "position": 115,
       "name": "Standing Rear Clinch",
-      "url": "https://bjjgraph.org/Positions/standing-rear-clinch"
+      "url": "https://bjjgraph.org/Positions/Standing-Rear-Clinch"
     },
     {
       "@type": "ListItem",
       "position": 116,
       "name": "Straight Ankle Lock Control",
-      "url": "https://bjjgraph.org/Positions/straight-ankle-lock-control"
+      "url": "https://bjjgraph.org/Positions/Straight-Ankle-Lock-Control"
     },
     {
       "@type": "ListItem",
       "position": 117,
       "name": "Technical Mount",
-      "url": "https://bjjgraph.org/Positions/technical-mount"
+      "url": "https://bjjgraph.org/Positions/Mount/Technical-Mount"
     },
     {
       "@type": "ListItem",
       "position": 118,
       "name": "Toe Hold Control",
-      "url": "https://bjjgraph.org/Positions/toe-hold-control"
+      "url": "https://bjjgraph.org/Positions/Toe-Hold-Control"
     },
     {
       "@type": "ListItem",
       "position": 119,
       "name": "Triangle Control",
-      "url": "https://bjjgraph.org/Positions/triangle-control"
+      "url": "https://bjjgraph.org/Positions/Triangle-Control"
     },
     {
       "@type": "ListItem",
       "position": 120,
       "name": "Triangle Escape Position",
-      "url": "https://bjjgraph.org/Positions/triangle-escape-position"
+      "url": "https://bjjgraph.org/Positions/Triangle-Escape-Position"
     },
     {
       "@type": "ListItem",
       "position": 121,
       "name": "Truck",
-      "url": "https://bjjgraph.org/Positions/truck"
+      "url": "https://bjjgraph.org/Positions/Twister-Control/Truck"
     },
     {
       "@type": "ListItem",
       "position": 122,
       "name": "Turtle",
-      "url": "https://bjjgraph.org/Positions/turtle"
+      "url": "https://bjjgraph.org/Positions/Turtle"
     },
     {
       "@type": "ListItem",
       "position": 123,
       "name": "Twister Control",
-      "url": "https://bjjgraph.org/Positions/twister-control"
+      "url": "https://bjjgraph.org/Positions/Twister-Control"
     },
     {
       "@type": "ListItem",
       "position": 124,
       "name": "Twister Side Control",
-      "url": "https://bjjgraph.org/Positions/twister-side-control"
+      "url": "https://bjjgraph.org/Positions/Twister-Control/Twister-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 125,
       "name": "Ushiro Ashi-Garami",
-      "url": "https://bjjgraph.org/Positions/ushiro-ashi-garami"
+      "url": "https://bjjgraph.org/Positions/Ashi-Garami/Ushiro-Ashi-Garami"
     },
     {
       "@type": "ListItem",
       "position": 126,
       "name": "Ushiro Kesa Gatame",
-      "url": "https://bjjgraph.org/Positions/ushiro-kesa-gatame"
+      "url": "https://bjjgraph.org/Positions/Side-Control/Ushiro-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 127,
       "name": "Vaporizer",
-      "url": "https://bjjgraph.org/Positions/vaporizer"
+      "url": "https://bjjgraph.org/Positions/Vaporizer"
     },
     {
       "@type": "ListItem",
       "position": 128,
       "name": "Williams Guard",
-      "url": "https://bjjgraph.org/Positions/williams-guard"
+      "url": "https://bjjgraph.org/Positions/Williams-Guard"
     },
     {
       "@type": "ListItem",
       "position": 129,
       "name": "Worm Guard",
-      "url": "https://bjjgraph.org/Positions/worm-guard"
+      "url": "https://bjjgraph.org/Positions/Worm-Guard"
     },
     {
       "@type": "ListItem",
       "position": 130,
       "name": "X-Guard",
-      "url": "https://bjjgraph.org/Positions/x-guard"
+      "url": "https://bjjgraph.org/Positions/X-Guard"
     },
     {
       "@type": "ListItem",
       "position": 131,
       "name": "Z-Guard",
-      "url": "https://bjjgraph.org/Positions/z-guard"
+      "url": "https://bjjgraph.org/Positions/Z-Guard"
     },
     {
       "@type": "ListItem",
       "position": 132,
       "name": "Z-Lock Half Guard",
-      "url": "https://bjjgraph.org/Positions/z-lock-half-guard"
+      "url": "https://bjjgraph.org/Positions/Half-Guard/Z-Lock-Half-Guard"
     },
     {
       "@type": "ListItem",
       "position": 133,
       "name": "Zombie",
-      "url": "https://bjjgraph.org/Positions/zombie"
+      "url": "https://bjjgraph.org/Positions/Rubber-Guard/Zombie"
     }
   ]
 }
@@ -843,13 +843,13 @@ description: "Complete guide to all BJJ positions. Learn the positional hierarch
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/positions"
+      "item": "https://bjjgraph.org/Positions"
     }
   ]
 }
 </script>
 
-Complete guide to all BJJ positions. Learn the positional hierarchy, point values, and transitions. From standing to submissions - master every position in Brazilian Jiu-Jitsu.
+BJJ positions by family: closed and open guards, half guard, mount, side control, the back and leg entanglements. Each page shows both sides and their moves.
 
 
 
@@ -857,354 +857,354 @@ Complete guide to all BJJ positions. Learn the positional hierarchy, point value
 
 ### [[Positions/Ashi Garami/50-50 Guard|50-50 Guard]]
 
-Master 50-50 Guard in BJJ. Symmetrical leg entanglement with control and submissions. Success rates: Beginner 35%, Intermediate 55%, Advanced 75%.
+In 50-50 Guard both players hold each other's leg the same way. Whoever breaks the symmetry first gets to attack: heel hook, kneebar or a sweep.
 
 ### [[Positions/Ashi Garami|Ashi Garami]]
 
-Master Ashi Garami leg entanglements in BJJ. Complete guide to systematic control, hierarchical advancement, heel hooks, and leg lock defense strategies.
+Ashi Garami is the family of positions that trap a leg between yours. Both players compete for leg control, working toward heel hooks, kneebars and ankle locks.
 
 ### [[Positions/Ashi Garami/Backside 50-50|Backside 50-50]]
 
-Master Backside 50-50 in BJJ. Strategic guide covering leg entanglement mechanics, dual-perspective control, and transitions to dominance with complete analysis.
+Backside 50-50 is a turned-away leg entanglement. The attacker lies on a hip behind the trapped leg with an inside foot across the stomach, exposing the heel.
 
 ### [[Positions/Ashi Garami/Cross Ashi-Garami|Cross Ashi-Garami]]
 
-Master Cross Ashi-Garami position in BJJ. Strategic guide covering crossed leg entanglement mechanics, defensive escapes, and offensive attacks with complete perspective analysis.
+Cross Ashi-Garami crosses the legs over a trapped leg in a figure-four wedge. It limits how the bottom player can rotate and sets up heel hooks.
 
 ### [[Positions/Ashi Garami/Honey Hole|Honey Hole]]
 
-Master Honey Hole position in BJJ. Advanced leg entanglement with inside control, heel hook access, and systematic defense protocols. Complete perspective analysis.
+Honey Hole, also called Inside Sankaku or the Saddle, traps a leg in an inside triangle. The hip is pinned, which opens heel hooks, kneebars and toe holds.
 
 ### [[Positions/Ashi Garami/Inside Ashi-Garami|Inside Ashi-Garami]]
 
-Master Inside Ashi-Garami in BJJ. Foundational leg entanglement for ankle locks and heel hooks with comprehensive control mechanics and submission pathways.
+Inside Ashi-Garami is a basic leg entanglement: one leg held between yours, your inside leg across the near hip. It opens ankle locks, kneebars and heel hooks.
 
 ### [[Positions/Ashi Garami/Outside Ashi-Garami|Outside Ashi-Garami]]
 
-Master Outside Ashi-Garami position in BJJ. Strategic guide covering leg entanglement control, heel hooks, transitions, and systematic escapes with complete perspective analysis.
+Outside Ashi-Garami traps a leg in a figure-four from the outside angle. It isolates the limb for heel hooks and ankle locks, or a move to deeper control.
 
 ### [[Positions/Ashi Garami/Saddle|Saddle]]
 
-Master saddle position mechanics with systematic entries, control optimization, and finishing sequences for heel hooks and leg attacks in modern BJJ.
+The Saddle, also called Honey Hole, has you sit at a right angle to the opponent with their leg in a figure-four. Hip, knee and ankle are held for heel hooks.
 
 ### [[Positions/Ashi Garami/Ushiro Ashi-Garami|Ushiro Ashi-Garami]]
 
-Master Ushiro Ashi-Garami (reverse leg entanglement). Complete technical guide covering defensive counters, attack sequences, and transition paths.
+Ushiro Ashi-Garami is a reversed leg entanglement. It appears when an opponent turns upside down to leave ashi-garami, which changes heel hooks and escapes.
 
 
 ## Back Control
 
 ### [[Positions/Back Control|Back Control]]
 
-Master back control in BJJ. Complete guide to hooks, harness grip, body triangle, submissions, and escapes from this dominant 4-point scoring position.
+Back Control puts your chest on the opponent's back, with leg hooks or a body triangle and a harness grip. It opens submissions with little risk to you.
 
 ### [[Positions/Back Control/Body Triangle|Body Triangle]]
 
-Master body triangle position in BJJ. Powerful leg control from back control creating breathing restriction and submission setups with comprehensive perspective analysis.
+The Body Triangle replaces the back hooks with legs locked in a figure-four around the torso. The lock makes breathing harder and resists hip escapes.
 
 ### [[Positions/Back Control/Seat Belt Control Back|Seat Belt Control Back]]
 
-Master Seat Belt Control from Back position in BJJ. Dominant 4-point configuration with 75% retention rate covering grips, hooks, and submission chains from both perspectives.
+Seat Belt Control holds the back with one arm over the shoulder and one under the armpit, hands joined and both hooks in. Both players fight over that grip.
 
 ### [[Positions/Back Control/Standing Back Control|Standing Back Control]]
 
-Master standing back control in BJJ. Strategic guide covering when to use standing back attacks, defensive escapes, and maintaining control with complete perspective analysis.
+Standing Back Control keeps one grappler chest to back behind a standing opponent with a harness or body lock, to choke or to bring them down to the mat.
 
 
 ## Butterfly Guard
 
 ### [[Positions/Butterfly Guard|Butterfly Guard]]
 
-Master Butterfly Guard in BJJ. Dynamic open guard with powerful sweeps, back takes, and leg entanglement entries. Beginner 50%, Intermediate 65%, Advanced 80%.
+Butterfly Guard is an open guard played seated, with both hooks inside the opponent's legs. The hooks lift, and sweeps, back takes and leg entries follow.
 
 ### [[Positions/Butterfly Guard/Butterfly Hook Control|Butterfly Hook Control]]
 
-Master Butterfly Hook Control in BJJ. Strategic guide covering hook mechanics, sweeps, back takes, and defensive strategies with complete bottom and top perspective analysis.
+Butterfly Hook Control is a seated guard with both insteps inside the opponent's thighs. The hooks lift for sweeps while the top player fights to flatten them.
 
 ### [[Positions/Butterfly Guard/Half Butterfly|Half Butterfly]]
 
-Master Half Butterfly guard in BJJ. Hybrid position combining butterfly hooks with half guard control. Learn sweeps, transitions, and retention strategies with expert analysis.
+Half Butterfly mixes two guards: one hook lifts the free thigh of the top player while your other leg holds the trapped leg. Sweeps start from that lift.
 
 
 ## Closed Guard
 
 ### [[Positions/Closed Guard|Closed Guard]]
 
-Master the closed guard in BJJ. Complete strategic guide to bottom player offensive control and top player defensive posture, guard opening, and passing.
+Closed Guard wraps the bottom player's legs around the torso with ankles crossed behind the back. It gives sweeps and submissions from underneath.
 
 ### [[Positions/Closed Guard/Diamond Guard|Diamond Guard]]
 
-Master Diamond Guard in BJJ. Closed guard variation using overhook and head control to create a diamond frame for posture breaking, triangle setups, and omoplata chains.
+Diamond Guard is a closed guard that joins an overhook on one arm with control of the head. It breaks posture and links triangle, omoplata and kimura.
 
 
 ## De La Riva Guard
 
 ### [[Positions/De La Riva Guard|De La Riva Guard]]
 
-Master De La Riva Guard in BJJ. Hook-based open guard with berimbolo entries, sweeps, back takes, and 65% advanced success rates. Complete technical guide.
+De La Riva Guard hooks the opponent's lead leg from outside with your foot while a hand holds the ankle. It opens sweeps, X-Guard entries and the berimbolo.
 
 ### [[Positions/De La Riva Guard/Reverse De La Riva Guard|Reverse De La Riva Guard]]
 
-Master Reverse De La Riva Guard in BJJ. Strategic guide covering inverted hook mechanics, waiter sweeps, berimbolo entries, and kiss of the dragon back takes with complete perspective analysis.
+Reverse De La Riva Guard turns the De La Riva hook around. The foot hooks behind one leg of the top player and tips them with rotation toward back takes.
 
 
 ## Half Guard
 
 ### [[Positions/Half Guard/Butterfly Half Guard|Butterfly Half Guard]]
 
-Master Butterfly Half Guard in BJJ - a powerful hybrid position combining butterfly and half guard mechanics. Learn setup, sweeps, transitions, and counters with detailed success rates by skill level.
+Butterfly Half Guard traps one leg in half guard and puts a butterfly hook under the free one, giving sweep leverage and paths to deep half and X-Guard.
 
 ### [[Positions/Half Guard/Deep Half Guard|Deep Half Guard]]
 
-Master Deep Half Guard in BJJ. Strategic guide covering sweeps, back takes, and defensive counters with complete bottom and top perspective analysis.
+Deep Half Guard puts the bottom player's head and shoulder under the hips with an underhook on the far leg, so the top player's own weight feeds the sweeps.
 
 ### [[Positions/Half Guard/Electric Chair|Electric Chair]]
 
-Master Electric Chair position in BJJ. 10th Planet's lockdown sweep combining submission threat with positional control. Complete top and bottom guide with decision trees.
+Electric Chair is a lockdown attack from half guard that threatens a splitting submission and a sweep together, so the top player has to pick a defense.
 
 ### [[Positions/Half Guard/Flattened Half Guard|Flattened Half Guard]]
 
-Master the flattened half guard position in BJJ. Complete guide covering defensive escapes, frame recovery, and survival tactics when pinned flat.
+Flattened Half Guard is half guard after the frames collapse: chest meets chest with one leg still trapped, and the bottom player fights to rebuild.
 
 ### [[Positions/Half Guard|Half Guard]]
 
-Master Half Guard in BJJ with comprehensive bottom and top strategies. Learn sweeps, passes, and transitions with expert techniques for all skill levels.
+Half Guard is the position where one player traps a single leg between both of their own. Sweeps, passes, submissions and back takes come from either side.
 
 ### [[Positions/Half Guard/Knee Shield Half Guard|Knee Shield Half Guard]]
 
-Master Knee Shield Half Guard in BJJ. Strategic guide covering setup, defensive retention, passing strategies, and transitions with complete bottom and top perspective analysis.
+Knee Shield Half Guard wedges the top shin of the bottom player across the torso. That gap blocks pressure passing and leaves room for sweeps and back takes.
 
 ### [[Positions/Half Guard/Lockdown|Lockdown]]
 
-Master Lockdown position in BJJ. 10th Planet's revolutionary half guard control system with leg entanglement. Complete guide covering bottom sweeps and top defense strategies.
+Lockdown is a Half Guard where the bottom player triangles a leg around the trapped leg. It holds that leg still for sweeps, back takes and Electric Chair.
 
 ### [[Positions/Half Guard/Old School|Old School]]
 
-Master Old School position in BJJ half guard. Strategic guide covering lockdown control, sweep mechanics, and defensive counters with complete perspective analysis.
+Old School is a half guard that joins the lockdown with a deep underhook and head control. It threatens the Old School Sweep to mount and the Electric Chair.
 
 ### [[Positions/Half Guard/Pocket Half Guard|Pocket Half Guard]]
 
-Master Pocket Half Guard in BJJ. Deep underhook half guard position with excellent offensive options from bottom and dominant control from top. Complete strategic guide.
+Pocket Half Guard is built on a deep underhook into the space between hip and ribs. From the bottom it feeds sweeps; from the top it holds them flat to pass.
 
 ### [[Positions/Half Guard/Reverse Half Guard|Reverse Half Guard]]
 
-Master Reverse Half Guard in BJJ. Strategic guide covering inverted half guard control, sweeps, back takes, and passing strategies with complete perspective analysis.
+Reverse Half Guard is an inverted half guard: one player faces away while a leg stays trapped, which opens odd sweep angles and rolling back takes.
 
 ### [[Positions/Half Guard/Z-Lock Half Guard|Z-Lock Half Guard]]
 
-Master Z-Lock Half Guard in BJJ. Advanced lockdown variation with unique leg configuration. Learn sweeps, back takes, and submission paths with 65% retention rate.
+Z-Lock Half Guard bends your legs into a Z around the trapped leg, as a variation of the lockdown. It slows the pass and sets up sweeps from below.
 
 
 ## Lasso Guard
 
 ### [[Positions/Lasso Guard/Inverted Lasso Guard|Inverted Lasso Guard]]
 
-Master inverted lasso guard in BJJ. Strategic guide covering setup mechanics, sweeping systems, submission entries, and defensive counters with expert analysis.
+Inverted Lasso Guard keeps one leg laced through the opponent's arm as the guard player rolls back onto their shoulders, opening berimbolo back takes.
 
 ### [[Positions/Lasso Guard|Lasso Guard]]
 
-Master Lasso Guard in BJJ. Complete guide covering setup mechanics, sweeps, submissions, and transitions. Learn advanced control systems and techniques.
+Lasso Guard is a sleeve-based gi open guard. A shin wraps outside one arm and loads the shoulder, controlling one side for sweeps and submissions.
 
 ### [[Positions/Lasso Guard/Russian Leg Lasso|Russian Leg Lasso]]
 
-Master Russian Leg Lasso position in BJJ. Strategic guide covering both bottom guard retention and top passing strategies with systematic technical analysis.
+Russian Leg Lasso is a gi guard with a deep lasso behind the opponent's arm, backed by collar and sleeve grips that work together like a pulley for sweeps.
 
 
 ## Mount
 
 ### [[Positions/Mount/3-4 Mount|3-4 Mount]]
 
-Master 3-4 Mount position in BJJ. Complete guide covering asymmetric mount control, submission attacks, and defensive strategies from both top and bottom perspectives.
+The 3-4 Mount crosses one leg over the opponent's torso and posts the other outside. It gives up even balance for quicker moves to S Mount or Technical Mount.
 
 ### [[Positions/Mount/High Mount|High Mount]]
 
-Master High Mount in BJJ. Strategic guide covering advanced mount control, submission chains, and escape strategies from both top and bottom perspectives.
+High Mount brings both of your knees up by the opponent's armpits. With the upper chest pinned, their bridge loses its power and submissions come close.
 
 ### [[Positions/Mount/Modified Mount|Modified Mount]]
 
-Master Modified Mount in BJJ. Strategic position trading some control for enhanced stability and submission setups with one leg posted for base.
+Modified Mount posts one leg out wide and keeps the other knee across the torso. The wider base resists bridges, and the armbar swing is already close.
 
 ### [[Positions/Mount|Mount]]
 
-Master the Mount position in BJJ. Complete guide to control, submission chains, escape systems, and mount variations for top and bottom practitioners.
+Mount means sitting astride an opponent who lies on their back. Keep the hips heavy and hands light, settle control first, then give each defense a new attack.
 
 ### [[Positions/Mount/Mounted Crucifix|Mounted Crucifix]]
 
-Master the mounted crucifix in BJJ. Complete guide covering arm isolation, back exposure attacks, submission chains, and defensive escapes from this dominant control position.
+The Mounted Crucifix joins mount with crucifix arm traps. Your legs tie up one or both of the opponent's arms, so they lose the frames that protect them.
 
 ### [[Positions/Mount/Mounted Triangle|Mounted Triangle]]
 
-Master mounted triangle position in BJJ. High-risk, high-reward position combining mount control with triangle mechanics for devastating submissions.
+Mounted Triangle keeps you on top with a leg over their shoulder and under their neck. Control the head and keep adjusting the angle to tighten the choke.
 
 ### [[Positions/Mount/S Mount|S Mount]]
 
-Master S Mount in BJJ - the ultimate armbar setup position. Complete technical guide covering control mechanics, submission chains, and transition strategies from both perspectives.
+S Mount sits you sideways across a flattened opponent, one leg over the head and one across the torso. The near arm is isolated for an immediate armbar.
 
 ### [[Positions/Mount/Technical Mount|Technical Mount]]
 
-Master Technical Mount in BJJ. Advanced mount variation with stepped leg creating optimal armbar and triangle angles. Complete guide covering top control, bottom escapes, and submission chains.
+Technical Mount steps one leg up near the opponent's head and keeps mount with the other. Control the arm before posting, then attack the armbar or the back.
 
 
 ## Rubber Guard
 
 ### [[Positions/Rubber Guard/Carni|Carni]]
 
-Carni is a rubber-guard shoulder-lock configuration in which the bottom player clears a leg around the head, clamps the shoulder, and controls the arm while turning partly belly down.
+Carni is a Rubber Guard shoulder lock setup. One leg clears the head, the shoulder is clamped, and the guard player holds the arm and turns partly belly down.
 
 ### [[Positions/Rubber Guard/Chill Dog|Chill Dog]]
 
-Chill Dog is a rubber-guard control reached after New York by clearing the head-side grip around the neck while keeping the trapped arm isolated and the controlling knee hugged close.
+Chill Dog follows New York in Rubber Guard. The bottom player moves an arm around the opponent's head, keeps one of theirs trapped and hugs the raised knee.
 
 ### [[Positions/Rubber Guard/Crackhead Control|Crackhead Control]]
 
-Crackhead Control is a high rubber-guard clinch that reinforces Mission Control by bringing the second leg high behind the opponent's head, helping retain posture control while the arms remain inside.
+Crackhead Control adds a second high leg to Mission Control. It comes up behind the opponent's head to help keep their posture broken, with both arms inside.
 
 ### [[Positions/Rubber Guard/Invisible Collar|Invisible Collar]]
 
-Invisible Collar is a high rubber-guard clinch in which the bottom player keeps an arm isolated and closes the second leg high behind the opponent's head to reinforce posture control.
+The Invisible Collar closes a second leg high behind the opponent's head in the Rubber Guard. One arm is already isolated, and the knee hug stays on.
 
 ### [[Positions/Rubber Guard/Meathook|Meathook]]
 
-Master the Meathook position in BJJ. Strategic Rubber Guard control that isolates the opponent's arm while breaking posture for high-percentage attacks.
+Meathook is a Rubber Guard control where a shin hooks over one trapped arm. For the person caught, freeing that arm is the only path out, so act early.
 
 ### [[Positions/Rubber Guard/Mission Control|Mission Control]]
 
-Master Mission Control in BJJ: the dominant rubber guard control position. Learn high guard mechanics, shoulder isolation, setup requirements, and direct paths to triangle chokes and omoplatas with expert analysis.
+Mission Control traps the head and one shoulder under a high guard leg from the bottom. The broken posture opens the triangle, the omoplata and more.
 
 ### [[Positions/Rubber Guard/New York|New York]]
 
-Master New York position control in 10th Planet's Rubber Guard system. Complete guide covering rubber guard fundamentals, flexible control mechanics, and offensive attacks.
+New York is a Rubber Guard step past Mission Control, pairing an overhook with a shin across the back. It leads on to Invisible Collar and Zombie.
 
 ### [[Positions/Rubber Guard/New York Control|New York Control]]
 
-Master New York Control in BJJ. Strategic rubber guard position combining high guard retention with omoplata, triangle, and gogoplata attacks. Complete analysis of bottom/top perspectives.
+New York Control wraps a leg over the opponent's shoulder and locks a deep overhook. Passing stalls while the triangle and the omoplata stay in play.
 
 ### [[Positions/Rubber Guard|Rubber Guard]]
 
-Master Rubber Guard in BJJ. Complete guide to 10th Planet system covering Mission Control, New York, Invisible Collar progressions and submission chains.
+Rubber Guard is a system that builds on closed guard. A high leg across the back traps an arm and breaks posture for triangles and gogoplatas.
 
 ### [[Positions/Rubber Guard/Zombie|Zombie]]
 
-Zombie is the rubber-guard arm-pummeling action that moves the opponent's hand to the mat from Mission Control so the bottom player can hug the knee and establish New York.
+Zombie is a Rubber Guard step from Mission Control to New York. The bottom player's free arm pummels inside and moves the opponent's hand to the mat.
 
 
 ## Side Control
 
 ### [[Positions/Side Control/Kesa Gatame|Kesa Gatame]]
 
-Master Kesa Gatame (Scarf Hold) in BJJ. Strategic guide covering control mechanics, submissions, escapes, and transitions with complete perspective analysis for both bottom and top players.
+Kesa Gatame, the Scarf Hold from judo, sits sideways to an opponent on their back, trapping head and near arm. It leaves your own back somewhat open.
 
 ### [[Positions/Side Control/Kuzure Kesa Gatame|Kuzure Kesa Gatame]]
 
-Master modified scarf hold in BJJ. Strategic guide covering control mechanics, submission setups, and escape prevention with complete perspective analysis.
+Kuzure Kesa Gatame, the Modified Scarf Hold, swaps head control for one arm held across your torso. Pin shoulder and wrist, then turn the pin into armlocks.
 
 ### [[Positions/Side Control|Side Control]]
 
-Master Side Control in BJJ with complete guides for top pressure, submissions, escapes, and transitions. Techniques for dominant control and defensive recovery.
+Side Control has you lying chest to chest across a grounded opponent, past their legs. Crossface them, keep your hips low and look for Mount or a submission.
 
 ### [[Positions/Side Control/Ushiro Kesa Gatame|Ushiro Kesa Gatame]]
 
-Master Ushiro Kesa Gatame in BJJ. Strategic guide covering pin mechanics, escape techniques, and submission attacks from both bottom and top perspectives.
+Ushiro Kesa Gatame turns the scarf hold around: you face the opponent's legs. Their frames cannot reach your face or neck, and the far arm is isolated.
 
 
 ## Triangle Control
 
 ### [[Positions/Triangle Control/Rear Triangle|Rear Triangle]]
 
-Master Rear Triangle position in BJJ. Advanced back control variation with triangle leg configuration. Learn entry mechanics, submission chains, and control strategies from both perspectives.
+The Rear Triangle joins back control with a triangle choke: a leg threads under the armpit and locks around the neck and arm. Angle toward the arm.
 
 ### [[Positions/Triangle Control|Triangle Control]]
 
-Master Triangle Control in BJJ. Dominant submission platform with 75% finish rate at advanced levels. Complete guide to setup, control, and submission chains.
+Triangle Control locks the legs around the neck and one arm. Knees together and the head pulled down keep the choke close, with the armbar and omoplata next.
 
 
 ## Twister Control
 
 ### [[Positions/Twister Control/Truck|Truck]]
 
-Master Truck Position in BJJ with comprehensive bottom and top perspective analysis. Defensive survival guide and offensive submission system covering twister, calf slicer, and back attacks.
+The Truck traps one of the opponent's legs in a figure four with a boot on the hip. From there come the twister, the calf slicer and the banana split.
 
 ### [[Positions/Twister Control|Twister Control]]
 
-Master Twister Control in BJJ. Complete guide covering entries, spinal rotation mechanics, submission paths, and strategic analysis for advanced practitioners.
+Twister Control is a no-gi position that traps one leg and twists the spine. The back is exposed, so the twister, leg locks and neck attacks open.
 
 ### [[Positions/Twister Control/Twister Side Control|Twister Side Control]]
 
-Master twister side control in BJJ. Complete strategic guide covering control maintenance, submission threats, and perspective-specific tactics with success rates.
+Twister Side Control is a side pin where the top player tangles the legs and drives in shoulder pressure to turn the spine, trading stability for the Twister.
 
 
 ## X Guard
 
 ### [[Positions/X-Guard/Reverse X-Guard|Reverse X-Guard]]
 
-Master Reverse X-Guard in BJJ. Strategic guide covering when to use inverted leg control, sweeps, and back takes with complete perspective analysis for bottom and top players.
+Reverse X-Guard turns X-Guard around so the guard player faces away, both hooks stacked on one side of a leg, lifting it for sweeps and back takes.
 
 ### [[Positions/X-Guard/Single Leg X-Guard|Single Leg X-Guard]]
 
-Master Single Leg X-Guard in BJJ. Strategic guide covering setup, control, sweeps, and leg lock entries with complete perspective analysis.
+Single Leg X-Guard wraps your inside leg around one of the opponent's legs while your other foot hooks the hip. It links guard sweeps with leg lock entries.
 
 ### [[Positions/X-Guard|X-Guard]]
 
-Master X-Guard in BJJ with comprehensive analysis covering sweeps, entries, and guard retention from both perspectives. Advanced position for all levels.
+X-Guard places both of your legs in an X around one leg of a standing opponent. Without that post their balance goes, opening sweeps and leg locks.
 
 
 ## Other Techniques
 
 ### [[Positions/Anaconda Control|Anaconda Control]]
 
-Master Anaconda Control in BJJ. Complete guide covering offensive control from top, defensive survival from bottom, and transitions with expert analysis from all perspectives.
+Anaconda Control is a front headlock hold: the top player's arms circle the neck and near arm, and the clasped hands tighten the loop for the anaconda choke.
 
 ### [[Positions/Aoki Lock Control|Aoki Lock Control]]
 
-Aoki Lock Control captures a turned-out foot against the attacker's upper body while the legs manage the opponent's hip, preparing a rotational foot lock that can also stress the knee.
+Aoki Lock Control holds a turned-out foot near the armpit while the legs manage the hip. It prepares a rotational foot lock that can also stress the knee.
 
 ### [[Positions/Armbar Control|Armbar Control]]
 
-Master armbar control in BJJ from both offensive and defensive perspectives. Complete strategic guide covering submission mechanics, defense strategies, and position-specific tactics.
+Armbar Control pins one extended arm with the legs, hips and grips, threatening the elbow. The top player attacks it, the bottom player survives and escapes.
 
 ### [[Positions/Body Lock|Body Lock]]
 
-Master Body Lock position in BJJ. Complete guide covering standing control, mat returns, back takes, and throws with detailed mechanics for both perspectives.
+The Body Lock is a standing clinch with both arms clasped around the torso. It takes away distance and leads to mat returns, throws and takedowns.
 
 ### [[Positions/Buggy Choke|Buggy Choke]]
 
-Buggy Choke control is a bottom-side-control head-and-arm enclosure in which the bottom player connects an arm to the same-side leg and uses that loop to threaten a choke on the top player.
+The Buggy Choke comes from under side control. The bottom player joins an arm to the same-side leg and closes that loop around the top player's head and arm.
 
 ### [[Positions/Clamp Guard|Clamp Guard]]
 
-Master Clamp Guard in BJJ. Complete guide to trapping opponent's arm with shin-on-bicep control for armbars, triangles, omoplatas, and sweeps. Effective in no-gi.
+Clamp Guard is an open guard that traps one arm between the legs with a shin on the bicep. It links armbars, triangles and omoplatas with sweep threats.
 
 ### [[Positions/Clinch|Clinch]]
 
-Master the clinch position in BJJ with comprehensive grip fighting, takedown setups, and standing control strategies for gi and no-gi grappling.
+The Clinch is a close standing position where both grapplers fight with underhooks, overhooks and collar ties to set up takedowns and throws.
 
 ### [[Positions/Collar Sleeve Guard|Collar Sleeve Guard]]
 
-Master collar sleeve guard in BJJ. Comprehensive guide covering grip control, off-balancing mechanics, sweeps, and triangle setups with strategic analysis for competition.
+Collar Sleeve Guard is a gi open guard pairing a cross-collar grip with a sleeve grip on the same side. The uneven pull breaks posture and feeds sweeps.
 
 ### [[Positions/Combat Base|Combat Base]]
 
-Master Combat Base in BJJ. Essential guard passing platform with 72% retention rate. Complete guide to maintaining base, passing entries, and position control.
+In Combat Base the passer kneels inside an open guard, one knee down and the other foot planted. It is steady against sweeps and ready to pass.
 
 ### [[Positions/Crab Ride|Crab Ride]]
 
-Master Crab Ride position in BJJ. Strategic guide covering turtle attack entries, back control pathways, and submission setups with complete perspective analysis.
+Crab Ride is a way to attack a turtle: the top player rides across the spine with one hook under the near hip and uses it as a gateway to the back.
 
 ### [[Positions/Cross Body Ride|Cross Body Ride]]
 
-Master Cross Body Ride position in BJJ. Advanced back attack control with 70% back take rate. Complete guide covering harness control, transitions, and submissions.
+Cross Body Ride holds a turtled opponent chest to back at a right angle, with a harness grip. It leads to the back, the crucifix and the twister.
 
 ### [[Positions/Crucifix|Crucifix]]
 
-Master Crucifix position in BJJ. Dominant arm-trapping control with high submission rate. Complete guide covering both perspectives, entries, submissions, and escapes.
+The Crucifix traps both of the opponent's arms, one with your legs and the other with your hands. With their defences stripped, the chokes open up.
 
 ### [[Positions/Darce Control|Darce Control]]
 
-Master Darce Control position in BJJ. Dominant front headlock variant with high submission rate. Learn entries, arm triangle mechanics, transition chains, and defensive strategies.
+Darce Control threads an arm under the near armpit and across the neck into a figure-four grip. It comes from the front headlock and threatens a blood choke.
 
 ### [[Positions/Dead Orchard Control|Dead Orchard Control]]
 
-Dead Orchard Control is Nathan Orchard's high rubber-guard trap in which the bottom player triangles the legs around the opponent's shoulders with both arms inside, creating short arm-lock opportunities.
+Dead Orchard Control is a high Rubber Guard trap. The bottom player's legs form a figure four around the shoulders with both arms inside, open to arm locks.
 
 ### [[Positions/Demi Guard|Demi Guard]]
 
@@ -1212,218 +1212,218 @@ Demi Guard is a gi lapel guard against forward pressure. Learn its collar grip, 
 
 ### [[Positions/Dogfight Position|Dogfight Position]]
 
-Master the Dogfight position in BJJ half guard. Dynamic kneeling position with 75% sweep success at advanced levels. Complete guide to underhook battles, back takes, and sweeps.
+In the Dogfight Position both players are up on their knees in half guard, fighting for the underhook. Whoever wins it sweeps, flattens or takes the back.
 
 ### [[Positions/Double Jump|Double Jump]]
 
-Master Double Jump position in BJJ. Dynamic half guard control technique with explosive entry mechanics and systematic passing options. Complete guide covering both perspectives.
+Double Jump means two things: from bottom, shooting both legs under into deep half guard; from top, hooking a turtle with both legs to threaten the back.
 
 ### [[Positions/Double Sleeve Guard|Double Sleeve Guard]]
 
-Master Double Sleeve Guard in BJJ. Strategic guide covering grip control, sweeps, and passing strategies with complete perspective analysis.
+Double Sleeve Guard is a gi open guard where the bottom player holds both sleeve cuffs and frames with the feet, shutting down grips to set up sweeps.
 
 ### [[Positions/Double Unders|Double Unders]]
 
-Master Double Unders position in BJJ. Strategic guide covering when to use double underhook control, pressure passing mechanics, and defensive survival with complete perspective analysis.
+Double Unders is a passing control: the top player threads both arms under the legs and clasps behind the back, folding the hips to remove the frames.
 
 ### [[Positions/Estima Lock Control|Estima Lock Control]]
 
-Master Estima Lock position in BJJ. Strategic guide covering inverted footlock mechanics, control from top and bottom perspectives, and submission chains with complete technical analysis.
+Estima Lock Control is an inverted footlock hold that twists the foot with the heel high, attacking the ankle and Achilles tendon through rotation.
 
 ### [[Positions/Feet on Hips Guard|Feet on Hips Guard]]
 
-Master feet on hips guard in BJJ. Strategic guide covering distance management, sweep mechanics, and guard retention with complete bottom and top perspective analysis.
+Feet on Hips Guard is an open guard with both feet planted on the hip bones. The extended legs set the distance, stop the pass and load sweeps.
 
 ### [[Positions/Front Headlock|Front Headlock]]
 
-Master front headlock position in BJJ. Strategic control position for setting up guillotines, anacondas, darces, and back takes with complete offensive analysis.
+The Front Headlock holds a bent opponent's head and neck against your chest. It threatens guillotine, anaconda and darce chokes, and taking the back.
 
 ### [[Positions/Gift Wrap|Gift Wrap]]
 
-Master Gift Wrap position in BJJ - a dominant back control variation where one arm is trapped. Complete guide covering control mechanics, submission attacks, and defensive escapes.
+Gift Wrap is a form of back control where one arm goes under the defender's armpit and pins their arm high across the chest, halving their defense.
 
 ### [[Positions/Gogoplata Control|Gogoplata Control]]
 
-Master gogoplata control in BJJ. Complete technical guide covering shin-across-throat positioning, submission mechanics, defensive maintenance, and strategic applications.
+Gogoplata Control presses the bottom player's shin across the throat with that foot hooked at the head. From rubber guard, it holds and chokes at once.
 
 ### [[Positions/Guillotine Control|Guillotine Control]]
 
-Master Guillotine Control position in BJJ. Complete strategic guide covering setup mechanics, grip variations, and finishing paths from both bottom and top perspectives.
+Guillotine Control is a front headlock attack that wraps the neck and clasps the hands. The choke threat is instant, so the trapped player must defend the neck.
 
 ### [[Positions/Harness|Harness]]
 
-Master Harness Position in BJJ - back control with seat belt grip. Complete strategic guide covering defensive escape strategies and dominant submission paths.
+The Harness, or seat belt, puts one arm over the shoulder and one under the far armpit with hands clasped at the chest. Back attacks are built on it.
 
 ### [[Positions/Headquarters Position|Headquarters Position]]
 
-Master Headquarters Position in BJJ. Strategic passing control position with multiple offensive pathways and 70% advancement rate for systematic guard passing.
+In Headquarters Position the passer holds one leg between the knees and reads the reaction. The answer is a knee cut, a toreando or a leg drag.
 
 ### [[Positions/Hindulotine|Hindulotine]]
 
-Hindulotine control is the rubber-guard Hindu configuration in which the bottom player loops an arm over the raised foot and around the opponent's shoulder to set a leg-in guillotine.
+Hindulotine is a Rubber Guard control that sets up a leg-in guillotine. The bottom player loops an arm over the raised foot and around the opponent's shoulder.
 
 ### [[Positions/Inside Sankaku|Inside Sankaku]]
 
-Master Inside Sankaku (Honey Hole) in BJJ. Complete guide covering setup, control mechanics, escapes, and finishing sequences with systematic breakdown.
+Inside Sankaku traps the opponent's leg in a figure-four between your legs. It controls their hip and knee line and exposes the heel for an inside heel hook.
 
 ### [[Positions/Inverted Guard|Inverted Guard]]
 
-Master inverted guard in BJJ. Complete guide covering berimbolo entries, back takes, defensive mobility, and transitional pathways with modern competition applications.
+Inverted Guard is an open guard played upside down on the shoulders with legs raised, giving odd angles for the berimbolo, back takes and leg attacks.
 
 ### [[Positions/Jailbreak|Jailbreak]]
 
-Master the Jailbreak position in BJJ. Advanced half guard escape system with 60% success rate covering defensive mechanics, offensive opportunities, and complete perspective analysis.
+The Jailbreak is a moment in half guard, not a place to stay. The bottom player breaks out with commitment, and the top player tries to pass first.
 
 ### [[Positions/K-Guard|K-Guard]]
 
-Master K-Guard position in BJJ. Dynamic half guard variation with inverted hook mechanics, sweep chains, and back-take opportunities. Complete perspective analysis.
+K-Guard is a half guard form with an inverted hook across the trapped leg and a butterfly hook lifting, a K shape that powers sweeps and back takes.
 
 ### [[Positions/Kimura Trap|Kimura Trap]]
 
-Master Kimura Trap position in BJJ. Complete guide covering bottom defensive control and top offensive pressure, with systematic sweeps, submissions, and transitions.
+The Kimura Trap is a figure-four grip on one arm that controls the shoulder. It works from top or bottom for sweeps, back takes and submissions.
 
 ### [[Positions/Knee on Belly|Knee on Belly]]
 
-Master Knee on Belly in BJJ. Strategic control position balancing mobility with pressure. Complete guide covering both top control and bottom escapes.
+Knee on Belly is a top control with one knee across the torso and the other leg posted wide. It trades stability for quick transitions and heavy pressure.
 
 ### [[Positions/Kneebar Control|Kneebar Control]]
 
-Master kneebar control position in BJJ. Complete guide covering entry mechanics, finishing sequences, defensive counters, and systematic leg attack applications with detailed analysis.
+Kneebar Control traps one of the opponent's legs across your torso with your arms wrapped around it. With the knee lined up on your hip, you can hyperextend it.
 
 ### [[Positions/Lapel Guard|Lapel Guard]]
 
-Master lapel guard in BJJ with comprehensive strategies for control, sweeps, and submissions using gi grips. Includes bottom and top perspectives with transition paths.
+Lapel Guard is a gi open guard that feeds the opponent's own lapel around a leg, arm or torso, making lasting grips for sweeps, back takes and submissions.
 
 ### [[Positions/Leg Drag Control|Leg Drag Control]]
 
-Master leg drag control in BJJ. Complete analysis of this dominant passing position covering control mechanics, submission attacks, and strategic transitions from both perspectives.
+Leg Drag Control sits between passing and a finished pin: the guard is cleared and one leg is dragged across the body. Keep moving and threaten the back.
 
 ### [[Positions/Leg Entanglement|Leg Entanglement]]
 
-Master Leg Entanglement positions in BJJ. Complete guide to ashi garami variants, saddle, 50-50, control mechanics, and systematic leg lock attacks with expert progressions.
+Leg Entanglement is the family of positions where your legs wrap, hook or triangle an opponent's leg, isolating the ankle, knee or hip for leg lock attacks.
 
 ### [[Positions/Leg Hook|Leg Hook]]
 
-Master Leg Hook position in BJJ. Transitional half guard control using leg entanglement for sweeps, guard recovery, and leg attacks. Complete guide covering both bottom and top perspectives.
+The Leg Hook is a half guard control with an active hook on one leg. The bottom player looks for sweeps or leg attacks while the top player works to pass.
 
 ### [[Positions/Leg Knot|Leg Knot]]
 
-Master Leg Knot position in BJJ. Advanced leg entanglement creating systematic control and multiple submission paths. Complete analysis of both bottom and top perspectives.
+Leg Knot weaves both players' legs together so neither clearly leads. Heel hook, kneebar and reversal threats are open to either side at the same time.
 
 ### [[Positions/Leg Weave|Leg Weave]]
 
-Leg Weave is a passing control in which the top player threads an arm between the guard player's legs and controls the lower thigh or knee, bringing the knees together to clear the guard.
+The Leg Weave is a passing control against a knee shield. The top player threads an arm between the legs to the thigh or knee and brings both knees together.
 
 ### [[Positions/Matrix|Matrix]]
 
-Master the Matrix back take in BJJ. Complete guide to the dynamic rolling technique for taking the back from turtle or scrambles with expert analysis and drill progressions.
+The Matrix is a rolling back take that goes inverted, under or around a turtled or scrambling opponent. Rotation carries you through to back control.
 
 ### [[Positions/North-South|North-South]]
 
-Master North-South position in BJJ. Complete guide covering top control dominance, bottom escape strategies, submission attacks, and positional transitions with expert analysis.
+North-South lays your chest over the opponent's head and upper chest, bodies pointing opposite ways. The weight goes on chest and shoulders, not the hips.
 
 ### [[Positions/Omoplata Control|Omoplata Control]]
 
-Master Omoplata Control in BJJ. Strategic guide covering shoulder lock mechanics, sweep chains, and back take transitions with complete perspective analysis.
+Omoplata Control threads one leg over a trapped shoulder and across the back. It isolates the arm for the omoplata and opens sweeps and routes to the back.
 
 ### [[Positions/Open Guard|Open Guard]]
 
-Master Open Guard in BJJ. Strategic guide covering distance management, sweep systems, and submission attacks from both bottom and top perspectives.
+Open Guard is a bottom guard with the legs unlocked. Feet, shins and knees act as frames to manage distance, stop the pass and set up sweeps or submissions.
 
 ### [[Positions/Overhook Control|Overhook Control]]
 
-Master overhook control (whizzer) in BJJ. Complete guide covering offensive attacks, defensive applications, and submission chains from this versatile wrestling control position.
+Overhook Control wraps your arm over the opponent's reaching arm and seals your armpit over the shoulder. Drive that arm up and back to break its strength.
 
 ### [[Positions/Overhook Guard|Overhook Guard]]
 
-Master Overhook Guard in BJJ. Strategic guide covering control mechanics, sweeps, and back takes with complete bottom/top perspective analysis.
+Overhook Guard is a guard built around one deep overhook. Holding a single arm this way breaks posture and leads to sweeps, the back and submissions.
 
 ### [[Positions/Piranha Guard|Piranha Guard]]
 
-Master Piranha Guard in BJJ. Advanced lapel-based guard with powerful sweeps and back takes. Complete strategic guide covering both bottom and top perspectives with 65% sweep success rate.
+Piranha Guard feeds the opponent's own lapel through your legs to break the posture. Keep the lapel tight and it gives sweeps and back takes.
 
 ### [[Positions/Quarter Guard|Quarter Guard]]
 
-Master Quarter Guard in BJJ. Strategic guide covering bottom defense, sweeps, back takes, top passing pressure, and control transitions with complete perspective analysis.
+Quarter Guard is what remains of half guard when only a little leg control is left. The top player is close to passing, and the bottom player must act now.
 
 ### [[Positions/Reverse Mount|Reverse Mount]]
 
-Master Reverse Mount position in BJJ. Strategic guide covering transitional control mechanics, conversion to mount and back control, with complete perspective analysis.
+Reverse Mount seats you on the opponent's torso, facing their feet. It gives up head control and sight, so move on soon or take a brief submission chance.
 
 ### [[Positions/Ringworm Guard|Ringworm Guard]]
 
-Master Ringworm Guard in BJJ. Advanced lapel guard variation with powerful sweeps and back takes. Complete guide covering entries, techniques, and transitions with interactive visualization.
+Ringworm Guard is a lapel guard from the Worm Guard system. The top player's lapel is threaded around their leg, tying it down for sweeps and back takes.
 
 ### [[Positions/Rodeo Ride|Rodeo Ride]]
 
-Master Rodeo Ride position in BJJ. Advanced turtle attack with asymmetric control mechanics. Complete guide covering both offensive attacks and defensive escapes with strategic analysis.
+Rodeo Ride is a moving ride on a turtled opponent, borrowed from wrestling. Lopsided grips and shifting pressure lead toward the back or the Truck.
 
 ### [[Positions/Russian Cowboy|Russian Cowboy]]
 
-Master Russian Cowboy position in BJJ. Complete guide covering back control variations, truck entries, and twister attacks with strategic analysis.
+Russian Cowboy rides the back with one leg hook under the opponent's near leg. It sits between Back Control and the Truck, with the twister in reach.
 
 ### [[Positions/Seated Guard|Seated Guard]]
 
-Master Seated Guard in BJJ. Complete guide covering entries, transitions, and technical standups. Versatile open guard with 50% sweep success at intermediate level.
+In Seated Guard you sit with your hips on the mat and keep moving. It is a guard to pass through, on the way to a sweep or back to your feet.
 
 ### [[Positions/Shin-to-Shin Guard|Shin-to-Shin Guard]]
 
-Master Shin-to-Shin Guard in BJJ. Complete guide covering setup, control mechanics, sweep entries, and transitions to X-Guard and leg entanglements with 65% sweep success rate.
+Shin-to-Shin Guard is a seated guard with your shin across the opponent's shin. That lever tips the base and leads to Single Leg X or X-Guard.
 
 ### [[Positions/Shoulder of Justice|Shoulder of Justice]]
 
-Master Shoulder of Justice side control in BJJ. Strategic guide covering shoulder pressure control, submissions, and transitions. Complete perspective analysis with 92% retention rate.
+Shoulder of Justice is a side control that drives the shoulder blade into the jaw. The pressure sits on one point, breaks posture and forces a reaction.
 
 ### [[Positions/Spider Guard|Spider Guard]]
 
-Master Spider Guard in BJJ. Strategic guide covering sleeve control, bicep hooks, sweeps, and submissions from bottom with passing strategies from top.
+Spider Guard is a gi open guard with both sleeves gripped and feet braced on the opponent's biceps. Legs against arms control distance and break posture.
 
 ### [[Positions/Squid Guard|Squid Guard]]
 
-Master Squid Guard in BJJ. Strategic guide covering asymmetrical control, sweeps, back takes, and passing strategies with complete perspective analysis.
+Squid Guard is a lapel guard that hooks a leg behind the opponent's knee, like De La Riva, and adds a lapel wrap to upset balance and break posture.
 
 ### [[Positions/Standing Guard|Standing Guard]]
 
-Master Standing Guard in BJJ. Strategic guide covering defensive structure, distance management, and transitions from upright posture with perspective analysis.
+Standing Guard is the upright contest of grips and distance. Both players decide whether to pull guard, shoot a takedown or keep trading on the feet.
 
 ### [[Positions/Standing Position|Standing Position]]
 
-Master standing position in BJJ. Complete guide covering grips, takedowns, guard pulls, and maintaining balance with offensive and defensive strategies.
+The Standing Position is the neutral start of a match, both players on their feet. Grips and balance decide how the fight gets to the ground.
 
 ### [[Positions/Standing Rear Clinch|Standing Rear Clinch]]
 
-Master Standing Rear Clinch in BJJ. Dominant back control from standing with 70% takedown success. Complete guide covering control mechanics and transitions.
+Standing Rear Clinch is back control on the feet, chest to back. One player looks for the takedown, the other has to guard the neck and break the grip.
 
 ### [[Positions/Straight Ankle Lock Control|Straight Ankle Lock Control]]
 
-Master straight ankle lock control in BJJ. Complete strategic guide covering control mechanics, finishing details, defensive counters, and path to submission with expert analysis.
+Straight ankle lock control traps an opponent's ankle across your hip. It threatens the Achilles tendon and serves as a hub for stronger leg entanglements.
 
 ### [[Positions/Toe Hold Control|Toe Hold Control]]
 
-Master Toe Hold Control position in BJJ. Strategic guide covering ankle isolation mechanics, submission setup principles, and defensive protocols with complete perspective analysis.
+Toe Hold Control isolates the opponent's foot in a figure four grip and turns it at the ankle. It threatens the toe hold and links to other leg locks.
 
 ### [[Positions/Triangle Escape Position|Triangle Escape Position]]
 
-Master both sides of the triangle in BJJ. Complete guide covering the attacker finishing the choke and chaining to armbar, omoplata, and the back, plus the defender's posture recovery, stacking, and escape sequences, with success rates from 25-75% across skill levels.
+The Triangle Escape Position is a triangle still in play. The player below cuts the angle to finish, the player on top postures and stacks to get out.
 
 ### [[Positions/Turtle|Turtle]]
 
-Master turtle position in BJJ. Strategic guide covering defensive escapes, guard recovery, and back defense with complete bottom and top perspective analysis.
+The turtle is a kneeling shape on hands and knees with a rounded back. One player guards against submissions and seeks guard; the other hunts the back.
 
 ### [[Positions/Vaporizer|Vaporizer]]
 
-Master Vaporizer position in BJJ. 10th Planet innovation for lockdown control with transitions to sweeps and submissions. Strategic guide covering both attacking and defending perspectives.
+The Vaporizer adds an underhook and a whipping hip motion to the lockdown. It tips the top player for sweeps and can lead to the Electric Chair.
 
 ### [[Positions/Williams Guard|Williams Guard]]
 
-Master Williams Guard in BJJ. Innovative shoulder lock guard with unique control mechanics creating powerful sweeps, submissions, and transitions from both bottom and top perspectives.
+Williams Guard holds one arm in a shoulder lock from an open bottom guard. The threat breaks posture and denies posts, setting up sweeps and omoplatas.
 
 ### [[Positions/Worm Guard|Worm Guard]]
 
-Master Worm Guard in BJJ. Innovative lapel-based guard with sweeps and back takes. Complete guide to this advanced gi position with techniques from both perspectives.
+Worm Guard is a gi lapel guard: your partner's own lapel goes under their leg and around your shin, holding that leg in place for sweeps and back takes.
 
 ### [[Positions/Z-Guard|Z-Guard]]
 
-Master Z-Guard in BJJ. Advanced knee shield variation with high shoulder framing. Complete guide covering setup, control, sweeps, and transitions.
+Z-Guard is a half guard with a high knee shield on the opponent's shoulder or upper chest. The Z shape stops pressure and sets up sweeps and back takes.
 
 

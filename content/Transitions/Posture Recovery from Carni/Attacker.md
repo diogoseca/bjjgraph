@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Carni Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Posture Recovery from Carni (attacker): A leg clearing the head with an overhook is an upper-body trap, even if a butterfly hook remains below. Avoid reaching away while the opponent sets the triceps control."
+description: "Posture Recovery from Carni frees your head, shoulder and arm from an upper-body trap. Frame early, make slack at the hip and thigh, then draw the elbow out."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Posture Recovery from Carni (attacker): A leg clearing the head wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Carni Attacker",
-  "description": "Posture Recovery from Carni (attacker): A leg clearing the head with an overhook is an upper-body trap, even if a butterfly hook remains below. Avoid reaching away while the opponent sets the triceps control.",
+  "description": "Posture Recovery from Carni frees your head, shoulder and arm from an upper-body trap. Frame early, make slack at the hip and thigh, then draw the elbow out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Posture Recovery from Carni (attacker): A leg clearing the head wi
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

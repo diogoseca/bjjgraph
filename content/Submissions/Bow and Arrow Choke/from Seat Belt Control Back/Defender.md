@@ -61,7 +61,7 @@ description: "Defend against the Bow and Arrow Choke from Seat Belt back control
       "name": "When should you tap to the Bow and Arrow Choke to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral pressure on both sides of your neck combined with the attacker's full extension and you cannot address any of the three control points (collar, pants, leg hook). The bow and arrow compresses both carotid arteries simultaneously, and unconsciousness can occur within 5-10 seconds of full application. Do not wait until you feel dizzy or see visual disturbances - these are signs that blood flow is already critically restricted. Tap early and tap clearly using hand tap, verbal tap, or foot tap. There is no shame in tapping to a fully locked bow and arrow."
+        "text": "Tap immediately when you feel pressure on both sides of your neck that you cannot relieve. Do not wait for the attacker's full extension. The bow and arrow compresses both carotid arteries simultaneously, and unconsciousness can occur within 5-10 seconds of full application. Do not wait until you feel dizzy or see visual disturbances - these are signs that blood flow is already critically restricted. Tap early and tap clearly using hand tap, verbal tap, or foot tap. There is no shame in tapping to a fully locked bow and arrow."
       }
     },
     {
@@ -123,19 +123,19 @@ description: "Defend against the Bow and Arrow Choke from Seat Belt back control
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Bow and Arrow Choke from Seat Belt Control Back",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Seat-Belt-Control-Back"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Seat-Belt-Control-Back"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Seat-Belt-Control-Back/Defender"
+      "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Seat-Belt-Control-Back/Defender"
     }
   ]
 }

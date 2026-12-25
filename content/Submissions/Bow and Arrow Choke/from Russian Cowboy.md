@@ -4,7 +4,7 @@
 
 ---
 title: "Bow and Arrow Choke from Russian Cowboy | BJJ Submission | BJJ Graph"
-description: "Master the Bow and Arrow Choke from Russian Cowboy in BJJ. Learn collar grip mechanics, leg extension finishing details, and defensive counters from this back control variant."
+description: "The Bow and Arrow Choke from Russian Cowboy uses your single leg hook as the anchor. Take a deep cross collar grip, fall back and stretch their body."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Bow and Arrow Choke from Russian Cowboy in BJJ. Learn c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bow and Arrow Choke from Russian Cowboy",
-  "description": "Master the Bow and Arrow Choke from Russian Cowboy in BJJ. Learn collar grip mechanics, leg extension finishing details, and defensive counters from this back control variant.",
+  "description": "The Bow and Arrow Choke from Russian Cowboy uses your single leg hook as the anchor. Take a deep cross collar grip, fall back and stretch their body.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Bow and Arrow Choke from Russian Cowboy in BJJ. Learn c
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke-from-Russian-Cowboy" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Bow and Arrow Choke from Russian Cowboy", "item": "https://bjjgraph.org/Submissions/Bow-and-Arrow-Choke/from-Russian-Cowboy" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Bow and Arrow Choke from Russian Cowboy in BJJ. Learn c
   "@type": "DefinedTerm",
   "name": "Bow and Arrow Choke from Russian Cowboy",
   "description": "The Bow and Arrow Choke from Russian Cowboy is a gi collar choke that uses the position's single leg hook as a fixed anchor while a deep cross-collar grip stretches the opponent's body, compressing both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -182,7 +182,7 @@ Strategically, this choke fits naturally into the Russian Cowboy attack chain al
 
 - **Secure pant or hip control**: Release your underhook and grip the opponent's far-side pant leg near the knee, or hook their hip wi...
 
-- **Begin the extension and angle change**: Start falling to your back while simultaneously extending your hooking leg and pulling the pant grip...
+- **Begin the extension and angle change**: Lower yourself slowly to your back, without falling, while extending your hooking leg and pulling th...
 
 - **Complete the bow-and-arrow stretch**: Fully extend your hooking leg while arching your back slightly and pulling the collar grip toward yo...
 
@@ -224,7 +224,7 @@ Strategically, this choke fits naturally into the Russian Cowboy attack chain al
 
 - Address the collar grip and the leg hook as connected threats—solving one without the other allows the attacker to cycle back to the choke
 
-- Recognize the point of no return: once the pant grip is secured and the attacker begins the extension, survival requires immediate rotation rather than grip fighting
+- Recognize the point of no return: once the pant grip is secured and the attacker begins the extension, tap immediately; the rotation belongs before the pant grip
 
 
 ### Recognition Cues

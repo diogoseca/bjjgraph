@@ -4,7 +4,7 @@
 
 ---
 title: "Smash from Butterfly Hook Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Butterfly Smash in BJJ. Recognition cues, defensive responses, and recovery techniques to maintain butterfly guard against pressure passing attempts."
+description: "The Smash from Butterfly Hook Control collapses a passive hook. Keep yours lifting, frame early against the crossface, or get a shoulder under their hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Butterfly Smash in BJJ. Recognition cues, defen
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash from Butterfly Hook Control Defender",
-  "description": "Defend against the Butterfly Smash in BJJ. Recognition cues, defensive responses, and recovery techniques to maintain butterfly guard against pressure passing attempts.",
+  "description": "The Smash from Butterfly Hook Control collapses a passive hook. Keep yours lifting, frame early against the crossface, or get a shoulder under their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the Butterfly Smash in BJJ. Recognition cues, defen
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

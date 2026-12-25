@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Grip Break to Front Headlock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against anaconda grip break attempts from top position. Maintain anaconda control, counter escape attempts, and transition to alternative submissions when grip is threatened."
+description: "On top, you stop the Anaconda Grip Break to Front Headlock with more than hands. Squeeze your elbows, drive your chest into the shoulder or go to a darce."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against anaconda grip break attempts from top position. Mai
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Grip Break to Front Headlock Defender",
-  "description": "Defend against anaconda grip break attempts from top position. Maintain anaconda control, counter escape attempts, and transition to alternative submissions when grip is threatened.",
+  "description": "On top, you stop the Anaconda Grip Break to Front Headlock with more than hands. Squeeze your elbows, drive your chest into the shoulder or go to a darce.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against anaconda grip break attempts from top position. Mai
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

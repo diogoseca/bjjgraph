@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Extraction | BJJ Technique | BJJ Graph"
-description: "Master Arm Extraction escape from Side Control. Learn systematic arm removal to recover guard. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%."
+description: "Arm Extraction frees a trapped arm under Side Control. Frames go in first, the shoulder turns to make space, and a knee shield brings the guard back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Arm Extraction escape from Side Control. Learn systematic a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Extraction",
-  "description": "Master Arm Extraction escape from Side Control. Learn systematic arm removal to recover guard. Success rates: Beginner 45%, Intermediate 60%, Advanced 75%.",
+  "description": "Arm Extraction frees a trapped arm under Side Control. Frames go in first, the shoulder turns to make space, and a knee shield brings the guard back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Arm Extraction escape from Side Control. Learn systematic a
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Arm Extraction", "item": "https://bjjgraph.org/Transitions/Arm-Extraction" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Arm Extraction escape from Side Control. Learn systematic a
   "@type": "DefinedTerm",
   "name": "Arm Extraction",
   "description": "Arm Extraction is a Side Control escape in which the bottom player frees their trapped arm from the opponent's crossface or underhook, then uses the resulting shoulder-rotation and framing space to recover half guard or closed guard.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -294,7 +294,7 @@ This escape is particularly effective against pressure-based top players who pri
 
 ## Position Integration
 
-Arm extraction serves as a critical defensive connector in the BJJ positional hierarchy, specifically bridging the gap between bottom side control (a disadvantageous position worth -3 or -4 points in competition) and guard positions (neutral to slightly advantageous positions). This technique is part of the comprehensive side control escape system, working alongside bridge and roll escape, elbow-knee escape, and ghost escape. Each escape addresses different opponent configurations and pressure patterns. Arm extraction specifically excels against chest-pressure-focused control where opponent prioritizes upper body connection over hip control. The technique integrates with guard retention systems by providing the initial space creation needed to re-establish guard structures. Once guard is recovered via arm extraction, practitioners immediately transition to their preferred guard system—closed guard, knee shield, butterfly guard, or deep half guard. Understanding when to use arm extraction versus other side control escapes is essential for developing adaptive defensive capabilities. In competition strategy, successful arm extraction negates opponent's point-scoring position and resets the positional exchange to neutral, while also demonstrating defensive maturity that judges favor in close matches.
+Arm extraction serves as a critical defensive connector in the BJJ positional hierarchy, specifically bridging the gap between bottom side control (a disadvantageous position, worth 3 points in IBJJF competition to an opponent who passed your guard to reach it) and guard positions (neutral to slightly advantageous positions). This technique is part of the comprehensive side control escape system, working alongside bridge and roll escape, elbow-knee escape, and ghost escape. Each escape addresses different opponent configurations and pressure patterns. Arm extraction specifically excels against chest-pressure-focused control where opponent prioritizes upper body connection over hip control. The technique integrates with guard retention systems by providing the initial space creation needed to re-establish guard structures. Once guard is recovered via arm extraction, practitioners immediately transition to their preferred guard system—closed guard, knee shield, butterfly guard, or deep half guard. Understanding when to use arm extraction versus other side control escapes is essential for developing adaptive defensive capabilities. In competition strategy, successful arm extraction negates opponent's point-scoring position and resets the positional exchange to neutral, while also demonstrating defensive maturity that judges favor in close matches.
 
 </section>
 

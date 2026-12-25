@@ -24,7 +24,9 @@ export async function installNeuralAuthSDK(page: Page) {
     let failSessions = sessionStorage.getItem(sessionFailureKey) === '1'
     // Like the real SDK, a reload restores the session this device stored (local-only play needs
     // the same account to verify again when the SDK comes back). A token with no user restores none.
-    try { const stored = JSON.parse(localStorage.getItem(tokenKey) || 'null'); if (stored?.user?.id) user = stored.user } catch {}
+    // It reads that session at every getSession, so a tab opened before another tab signed in finds it there too.
+    const restore = () => { try { const stored = JSON.parse(localStorage.getItem(tokenKey) || 'null'); if (stored?.user?.id) user = stored.user } catch {} }
+    restore()
     // LOCAL-ONLY PLAY: an UNREACHABLE SDK. While blocked, `window.supabase` is never defined, so the
     // real facade injects the CDN script, which the journey harness aborts (non-localhost).
     const sdkBlockedKey = '__authOwnerSdkBlocked'
@@ -42,6 +44,7 @@ export async function installNeuralAuthSDK(page: Page) {
       auth: {
         getSession: async () => {
           sessionReads.push({ failed: failSessions })
+          if (!user && !failSessions) restore()
           return failSessions
             ? { data: { session: null }, error: { message: 'Synthetic identity read failure' } }
             : { data: { session: session() }, error: null }
@@ -117,13 +120,14 @@ export async function beforeNeuralAuthNavigate(page: Page) {
   await page.route(/\/app\/game-values\.js(?:\?|$)/, route => route.abort('failed'))
 }
 
-export async function waitNeuralAuthOwner(page: Page, id: string | null) {
-  await expect.poll(() => page.evaluate(() => {
+/** `decksHeld`: the boot holds the deck manifest back on purpose, so "ready" is everything but it */
+export async function waitNeuralAuthOwner(page: Page, id: string | null, { decksHeld = false } = {}) {
+  await expect.poll(() => page.evaluate((held) => {
     const a = (window as any).__neural, auth = (window as any).__bjjAuth
     return { version: auth?.neuralSyncVersion, owner: a?._progressOwner?.id || null,
-      kind: a?._progressOwner?.kind, ready: !!a?._progressLoaded && !!a?.nodes?.length && !!a?.flashcards?.decks && !!a?.curriculum,
+      kind: a?._progressOwner?.kind, ready: !!a?._progressLoaded && !!a?.nodes?.length && (held || !!a?.flashcards?.decks) && !!a?.curriculum,
       current: !!a?._progressCurrent?.(), subscribed: !!a?._authSubscribed, user: a?._authUserId || null }
-  }), { timeout: 30_000 }).toEqual({ version: 2, owner: id, kind: id ? 'account' : 'guest', ready: true, current: true, subscribed: true, user: id })
+  }, decksHeld), { timeout: 30_000 }).toEqual({ version: 2, owner: id, kind: id ? 'account' : 'guest', ready: true, current: true, subscribed: true, user: id })
   await expect(page.locator('#neural-progress-recovery')).toHaveCount(0)
 }
 

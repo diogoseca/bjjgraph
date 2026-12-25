@@ -1,7 +1,7 @@
 {
   "name": "Matrix to Back Control",
   "summary": "Matrix to Back Control is a top-position counter where, instead of resisting your opponent's Matrix rolling back take, you follow their rotation and ride its momentum to their exposed back, arriving with hooks and seatbelt control.",
-  "description": "Master the Matrix to Back Control counter in BJJ. Follow your opponent's rotation from top position to secure dominant back control with hooks and seatbelt.",
+  "description": "Matrix to Back Control answers their rolling back take by following it. Keep your chest glued to their back, put a hook in mid roll and lock the seatbelt.",
   "tags": [
     "bjj",
     "transition",
@@ -105,7 +105,7 @@
   ],
   "attacker": {
     "name": "Matrix to Back Control Attacker",
-    "description": "Execute the Matrix to Back Control counter from top position. Step-by-step guide to reading the Matrix entry, following the rotation, and securing dominant back control with hooks and seatbelt grip.",
+    "description": "In Matrix to Back Control you do not fight the roll. Spot their raised hips and posted shoulder, turn along with them and set your hooks and seatbelt.",
     "overview": "As the attacker executing this counter, you are the top player who recognizes the opponent's Matrix rolling back take attempt and converts their rotation into your own back control. Your role requires reading the entry indicators, making the split-second decision to follow rather than resist the rotation, and maintaining connection throughout the dynamic movement to arrive in dominant back control. This is an advanced counter-attack that rewards pattern recognition, spatial awareness, and the ability to move fluidly with an opponent's momentum rather than against it. The technique fundamentally changes the risk-reward calculation of the Matrix for your opponents once they know you possess this counter.",
     "key_principles": [
       "Read the Matrix entry early through hip elevation and shoulder posting indicators to gain maximum reaction time",
@@ -363,7 +363,7 @@
   },
   "defender": {
     "name": "Matrix to Back Control Defender",
-    "description": "Defend against the Matrix follow-through back take. Recognition cues, defensive options, and escape sequences for when your Matrix rotation is countered by a following top player.",
+    "description": "Matrix to Back Control turns your own Matrix roll against you. If you feel their weight follow, stop and return to turtle, or pull your knees in for half guard.",
     "overview": "As the defender in this scenario, you are the bottom player whose Matrix rolling back take attempt is being countered by a top player who follows your rotation rather than resisting it. This is one of the most dangerous counter-attacks you can face when executing the Matrix, because the very momentum you generate to take the back becomes the mechanism that delivers the opponent to yours. Understanding how to recognize, prevent, and escape this counter is essential for any practitioner who relies on the Matrix as a primary back take tool. Your defensive priorities shift from completing the rotation to either aborting cleanly, redirecting into guard recovery, or defending the back take if the follow-through succeeds.",
     "key_principles": [
       "Recognize the follow-through counter early through feeling the opponent's weight matching your rotation rather than resisting it",

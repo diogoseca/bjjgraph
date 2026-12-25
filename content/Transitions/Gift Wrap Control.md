@@ -4,7 +4,7 @@
 
 ---
 title: "Gift Wrap Control | BJJ Technique | BJJ Graph"
-description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping from Kuzure Kesa Gatame with attacker execution steps and defender escape strategies."
+description: "Gift Wrap Control feeds their far arm across their own throat from Kuzure Kesa Gatame. You thread under that arm and grab your own bicep to lock it there."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping fr
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gift Wrap Control",
-  "description": "Master Gift Wrap Control in BJJ. Complete guide to arm trapping from Kuzure Kesa Gatame with attacker execution steps and defender escape strategies.",
+  "description": "Gift Wrap Control feeds their far arm across their own throat from Kuzure Kesa Gatame. You thread under that arm and grab your own bicep to lock it there.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping fr
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Gift Wrap Control", "item": "https://bjjgraph.org/Transitions/Gift-Wrap-Control" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping fr
   "@type": "DefinedTerm",
   "name": "Gift Wrap Control",
   "description": "Gift Wrap Control threads the opponent's far arm across their own throat from Kuzure Kesa Gatame, converting a dominant pin into an arm-trap that strips framing, kills the bridge, and opens mount, back, and choke attacks.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -98,7 +98,7 @@ description: "Master Gift Wrap Control in BJJ. Complete guide to arm trapping fr
 
 Gift Wrap Control is a powerful arm-trapping technique that transforms the already dominant Kuzure Kesa Gatame position into an even more controlling configuration. By wrapping the opponent's far arm across their own throat and securing it with your grip, you eliminate their primary defensive tool while creating multiple submission and transition opportunities. This technique represents a critical evolution in pinning control, moving beyond simple pressure maintenance to active limb immobilization.
 
-The strategic value of the Gift Wrap lies in its dual function as both a control enhancement and a submission platform. Once established, the wrapped arm prevents effective framing, eliminates bridge power (since the opponent cannot post), and creates immediate access to chokes, back takes, and mounted attacks. The position exemplifies the principle of using the opponent's own body against them—their trapped arm becomes a lever that restricts their movement and breathing while exposing their neck and back.
+The strategic value of the Gift Wrap lies in its dual function as both a control enhancement and a submission platform. Once established, the wrapped arm prevents effective framing, eliminates bridge power (since the opponent cannot post), and creates immediate access to chokes, back takes, and mounted attacks. The position exemplifies the principle of using the opponent's own body against them—their trapped arm becomes a lever that restricts their movement while exposing their neck and back.
 
 In competition and training contexts, the Gift Wrap serves as a transitional hub position. From here, you can advance to mount with virtually no resistance, take the back by rolling the opponent toward their trapped arm, or finish with collar chokes and arm attacks. Understanding when and how to establish this control—particularly reading the opponent's defensive arm positioning—separates intermediate practitioners from advanced ones who can systematically shut down escape attempts.
 
@@ -191,7 +191,7 @@ In competition and training contexts, the Gift Wrap serves as a transitional hub
 
 - **Pin elbow with chest**: Shift your chest weight onto opponent's far-side elbow, pinning it to the mat. This creates the mech...
 
-- **Thread arm across throat**: Pull opponent's wrist toward their far shoulder while your chest pins their elbow. Their forearm sho...
+- **Thread arm across throat**: Pull opponent's wrist toward their near shoulder while your chest pins their elbow. Their forearm sh...
 
 - **Secure the wrap**: Release the wrist grip and reach under opponent's wrapped arm to grab your own bicep (or their far s...
 
@@ -212,8 +212,8 @@ In competition and training contexts, the Gift Wrap serves as a transitional hub
   - Correction: Wait for bent arm or use elbow pin to create the fold—extended arm indicates armbar opportunity instead
 
 - **Wrapping arm across opponent's chest instead of throat**
-  - Consequence: Significantly reduced control effectiveness—opponent can still breathe and create frames
-  - Correction: Ensure wrapped forearm crosses directly over throat line, applying pressure to trachea area
+  - Consequence: Significantly reduced control effectiveness—opponent can still straighten the arm and create frames
+  - Correction: Ensure wrapped forearm crosses high, under the chin and against the side of the neck, and does not press on the windpipe
 
 
 </section>
@@ -276,7 +276,7 @@ In competition and training contexts, the Gift Wrap serves as a transitional hub
 **Gift Wrap from Mount**: Establish wrap from mount position by trapping opponent's defensive arm as they frame against your chest. Same wrapping mechanics but with gravity assistance and immediate access to mounted chokes. (When to use: When opponent frames with bent arm from mount bottom—convert their defense into Gift Wrap control)
 
 
-**Deep Gift Wrap (Shoulder Lock Variation)**: Thread arm deeper so opponent's wrist reaches past their far shoulder. This creates shoulder lock pressure in addition to control, potentially finishing without further transition. (When to use: Against flexible opponents who tolerate standard wrap pressure without tapping)
+**Deep Gift Wrap (Shoulder Lock Variation)**: Thread arm deeper so opponent's wrist reaches past their near shoulder. This creates shoulder lock pressure in addition to control. Go slowly to the first firm resistance, hold there, wait for the tap and let go at once. (When to use: Against flexible opponents who tolerate standard wrap pressure without tapping)
 
 
 

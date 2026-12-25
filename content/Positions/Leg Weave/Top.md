@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Weave Top | BJJ Position Guide | BJJ Graph"
-description: "Leg Weave top perspective: Thread the arm through the available leg gap and connect to the lower thigh or knee. Use aligned shoulder and chest pressure to bring the knees together without twisting the knee joint."
+description: "From Leg Weave Top you press their knees together with shoulder and chest. Do not leave the weaving arm extended, and clear the last hook before you settle."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Leg Weave top perspective: Thread the arm through the available le
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Weave Top",
-  "description": "Leg Weave top perspective: Thread the arm through the available leg gap and connect to the lower thigh or knee. Use aligned shoulder and chest pressure to bring the knees together without twisting the knee joint.",
+  "description": "From Leg Weave Top you press their knees together with shoulder and chest. Do not leave the weaving arm extended, and clear the last hook before you settle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -116,13 +116,13 @@ description: "Leg Weave top perspective: Thread the arm through the available le
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Leg Weave Top",
-      "item": "https://bjjgraph.org/Positions/Leg-Weave-Top"
+      "item": "https://bjjgraph.org/Positions/Leg-Weave/Top"
     }
   ]
 }

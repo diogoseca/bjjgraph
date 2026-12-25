@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey, foldPractice } from "../dsl"
+import { barTakes, journey, foldPractice } from "../dsl"
 
 /** ANSWER MODE: ONE SWITCH, ONE MEANING, EVERYWHERE A CARD IS ASKED (v1.282.0, the owner 15 Nov; rulings R1/R2, SET1-GO).
  * Owner: "by default we use the Auto, not Classic (which should be called Front Back cards, or the Multiple Choice). after
@@ -44,6 +44,7 @@ type W = any
 const CHECKED = (sel: string) => `${sel} [role="radio"]`
 
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  await barTakes(page)
   // the drawer's list re-renders in place as payloads land (the first run met "Element is not attached" here): re-query
   for (let i = 0; ; i++) {
     try { await page.locator(selector).first().scrollIntoViewIfNeeded({ timeout: 3_000 }); break }
@@ -281,9 +282,9 @@ test("the study view: Space on a multiple-choice card reveals nothing and grades
     return { stage: a.cardStage(a._deckInfo.key, c), attempts: Object.keys(a._knowledgeAttempts || {}).length, revealed: !!a.revealed, done: a.practiceToday().done } })
   const before = await read()
   await page.evaluate(() => { const e = document.activeElement as HTMLElement | null; if (e && e.blur) e.blur() })   // Space goes to the app's key handler
-  await page.keyboard.press("Space")
-  await page.keyboard.press("Space")
-  await page.keyboard.press("Enter")
+  await barTakes(page); await page.keyboard.press("Space")
+  await barTakes(page); await page.keyboard.press("Space")
+  await barTakes(page); await page.keyboard.press("Enter")
   expect(await read(), "no reveal, no grade: the card waits for a pick").toEqual(before)
   await expect(page.locator(".ng-drill [data-mc-opt]"), "and its options are still there").toHaveCount(3)
 })
@@ -428,7 +429,6 @@ for (const touch of [false, true]) {
     test(`a stored Multiple choice asks multiple choice from Last rolls too; the from-memory goals wait, and Auto gets them back (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const j = journey(page)
       await j.boot("/", { keepTutorial: true, initialState: { v: 2, settings: { mcMode: "mc" }, settingsAt: { mcMode: 5 } } })
-      await page.evaluate(() => { const a = (window as W).__neural; a.tutHidden = true; a.renderTutorial() })
       await j.land("Mount Top")
       const key = await page.evaluate(async () => {
         const a = (window as W).__neural, key = a.deckKeyFor(a.nodes[a.currentPos]).key

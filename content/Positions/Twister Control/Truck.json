@@ -1,10 +1,10 @@
 {
   "name": "Truck",
   "slug": "truck",
-  "description": "Master Truck Position in BJJ with comprehensive bottom and top perspective analysis. Defensive survival guide and offensive submission system covering twister, calf slicer, and back attacks.",
+  "description": "The Truck traps one of the opponent's legs in a figure four with a boot on the hip. From there come the twister, the calf slicer and the banana split.",
   "variant_uniqueness": "Leg entanglement creates dual spinal threats",
   "summary": "The Truck is a 10th Planet back-attack position where the top player traps one of the opponent's legs in a figure-four and presses a boot against their hip, generating simultaneous twister, calf slicer, and back-control threats.",
-  "overview": "The Truck Position is a specialized back-attack control position developed and popularized within the 10th Planet Jiu-Jitsu system. This position creates a unique control system where the controlling practitioner is positioned perpendicular to their opponent, with legs entangled in a figure-four configuration controlling the opponent's lower body while maintaining upper body control through various grips.\n\nThe truck represents the convergence of leg lock systems and back attack systems, making it one of the most dangerous positions in modern no-gi grappling. The position's power comes from the dilemma it creates: defending upper body attacks (Twister, bow and arrow choke) exposes the lower body to leg attacks (calf slicer, banana split), while defending leg attacks allows upper body submissions. This multiple-threat system makes the truck one of the highest finishing-rate positions in modern BJJ.\n\nThe position exists in two distinct perspectives: from the bottom, it is a high-danger defensive position requiring immediate escape mechanics and submission defense, while from the top it is an offensive control position with multiple submission paths. The boot pressure (foot against hip) is the engine of the top position, creating torque that enables all subsequent attacks. Understanding both perspectives is essential for complete truck position mastery.\n\nHistorically, the truck evolved from wrestling's turk ride, adapted into the 10th Planet system as a submission-hunting platform rather than merely a controlling pin. The figure-four leg configuration distinguishes it from standard back control by immobilizing the opponent's hips independently of hook placement, creating a stable base for attacks that target the spine and legs simultaneously. In competition, the truck has proven effective across rule sets, from submission-only formats where the extended control time allows methodical attack chains, to points-based competitions where the position scores equivalent to back control.",
+  "overview": "The Truck Position is a specialized back-attack control position developed and popularized within the 10th Planet Jiu-Jitsu system. This position creates a unique control system where the controlling practitioner is positioned perpendicular to their opponent, with legs entangled in a figure-four configuration controlling the opponent's lower body while maintaining upper body control through various grips.\n\nThe truck represents the convergence of leg lock systems and back attack systems, making it one of the most dangerous positions in modern no-gi grappling. The position's power comes from the dilemma it creates: defending upper body attacks (Twister, bow and arrow choke) exposes the lower body to leg attacks (calf slicer, banana split), while defending leg attacks allows upper body submissions. This multiple-threat system makes the truck one of the highest finishing-rate positions in modern BJJ.\n\nThe position exists in two distinct perspectives: from the bottom, it is a high-danger defensive position requiring immediate escape mechanics and submission defense, while from the top it is an offensive control position with multiple submission paths. The boot pressure (foot against hip) is the engine of the top position, creating torque that enables all subsequent attacks. Understanding both perspectives is essential for complete truck position mastery.\n\nHistorically, the truck evolved from wrestling's turk ride, adapted into the 10th Planet system as a submission-hunting platform rather than merely a controlling pin. The figure-four leg configuration distinguishes it from standard back control by immobilizing the opponent's hips independently of hook placement, creating a stable base for attacks that target the spine and legs simultaneously. In competition, the truck has proven effective across rule sets, from submission-only formats where the extended control time allows methodical attack chains, to points-based competitions, where it scores nothing by itself but leads to back control.",
   "key_principles": [
     "Leg entanglement controls lower body mobility and creates submission opportunities",
     "Perpendicular body alignment maximizes leverage for both control and attacks",
@@ -62,7 +62,7 @@
   ],
   "top": {
     "name": "Truck Top",
-    "description": "Dominant back-attack position combining leg entanglement with perpendicular control. Master twister, calf slicer, and back attacks with 65-80% submission success at advanced levels.",
+    "description": "Truck Top controls the back with the legs tangled and a foot on the hip. That pressure stops the turn and sets up the twister and the calf slicer.",
     "tags": [
       "bjj",
       "position",
@@ -390,7 +390,7 @@
       },
       {
         "question": "Truck, they hide their neck and arms: what do you attack instead?",
-        "answer": "When the opponent prioritizes upper body defense by hiding arms and protecting their neck from the twister, immediately redirect your attack to the lower body. Target the calf slicer by extending their trapped leg and applying compression pressure, or set up the banana split by controlling both legs and creating separation. This creates the core dilemma of the truck position.",
+        "answer": "When the opponent prioritizes upper body defense by hiding arms and protecting their neck from the twister, immediately redirect your attack to the lower body. Target the calf slicer by folding their trapped leg over your shin and applying compression pressure, or set up the banana split by controlling both legs and creating separation. This creates the core dilemma of the truck position.",
         "answer_line": "Attack the trapped leg",
         "distractors": {
           "plausible": [
@@ -449,7 +449,7 @@
       },
       {
         "question": "Truck, top: how do you stop them straightening their trapped leg?",
-        "answer": "Maintain constant inward pressure with your entangling leg, keeping their knee bent by hooking behind their knee joint or locking your feet together. If they begin straightening, immediately attack the calf slicer or transition to the banana split, which uses their straightening motion against them. You can also increase boot pressure to restrict their hip movement needed for leg extension.",
+        "answer": "Maintain constant inward pressure with your entangling leg, keeping their knee bent by hooking behind their knee joint or locking your feet together. If they begin straightening, immediately transition to the banana split, which uses their straightening motion against them. You can also increase boot pressure to restrict their hip movement needed for leg extension.",
         "answer_line": "Hook behind the knee, stay bent",
         "distractors": {
           "plausible": [
@@ -508,7 +508,7 @@
   },
   "bottom": {
     "name": "Truck Bottom",
-    "description": "Defensive survival position requiring systematic escape mechanics to avoid twister, calf slicer, and back control. Navigate this high-danger position with 45-60% escape success through proper technique.",
+    "description": "Truck Bottom leaves a leg trapped and the back partly open. Guard the neck, stop the spine from being turned and keep working the leg free.",
     "tags": [
       "bjj",
       "position",
@@ -862,12 +862,12 @@
         }
       },
       {
-        "question": "Truck, they extend your trapped leg for a calf slicer: what do you do?",
-        "answer": "When leg is being extended for calf slicer, attempt to bend your knee sharply to reduce pressure on the joint while simultaneously working to extract the leg. If extraction isn't possible, forward roll toward your head using the extended leg as a pivot point to end up in deep half guard. If submission pressure becomes significant, tap early to prevent knee injury.",
-        "answer_line": "Bend knee, extract, or roll",
+        "question": "Truck, they go for a calf slicer on your trapped leg: what do you do?",
+        "answer": "They may stretch you out to reach the leg, but the slicer itself folds your knee over their shin. So straighten the trapped leg at once, with steady force and not with a jerk: a straight leg cannot be compressed. Tuck your chin and keep your far arm tight at the same time, because the straight leg opens the way to the twister. If you cannot straighten the leg, or the pressure builds and you cannot relieve it, tap at once.",
+        "answer_line": "Straighten the leg, guard your neck",
         "distractors": {
           "plausible": [
-            "Straighten leg to ease pressure",
+            "Fold the knee tighter to hide it",
             "Roll backward away from them"
           ],
           "trap": [
@@ -972,7 +972,7 @@
     },
     {
       "question": "How does the truck's figure-four leg trap create both upper-body and lower-body threats?",
-      "answer": "The figure-four locks the trapped leg so it cannot straighten or separate, which isolates the lower body on one mechanical plane while the exposed back and neck remain vulnerable on another. Because the leg is immobilized independently of hook placement, the controlling player can attack the calf slicer or banana split by extending or splitting the leg, or pivot to the twister and back attacks against the spine. These threats sit on different planes, so defending one exposes the other. This dual-plane dilemma is the defining dynamic that makes the truck a high-finishing-rate position rather than a mere control pin.",
+      "answer": "The figure-four locks the trapped leg so it cannot straighten or separate, which isolates the lower body on one mechanical plane while the exposed back and neck remain vulnerable on another. Because the leg is immobilized independently of hook placement, the controlling player can attack the calf slicer or banana split by folding or splitting the leg, or pivot to the twister and back attacks against the spine. These threats sit on different planes, so defending one exposes the other. This dual-plane dilemma is the defining dynamic that makes the truck a high-finishing-rate position rather than a mere control pin.",
       "answer_line": "Leg locked, back still exposed",
       "distractors": {
         "plausible": [

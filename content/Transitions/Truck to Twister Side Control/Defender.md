@@ -4,7 +4,7 @@
 
 ---
 title: "Truck to Twister Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the Truck to Twister Side Control transition in BJJ. Learn to recognize the rotation, counter with frames, and escape to half guard or re-establish neutral position."
+description: "Truck to Twister Side Control moves their chest from your back to your side. Frame your near arm on the shoulder, hip escape and free your trapped leg."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend the Truck to Twister Side Control transition in BJJ. Learn 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Truck to Twister Side Control Defender",
-  "description": "Defend the Truck to Twister Side Control transition in BJJ. Learn to recognize the rotation, counter with frames, and escape to half guard or re-establish neutral position.",
+  "description": "Truck to Twister Side Control moves their chest from your back to your side. Frame your near arm on the shoulder, hip escape and free your trapped leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend the Truck to Twister Side Control transition in BJJ. Learn 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

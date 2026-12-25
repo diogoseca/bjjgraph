@@ -183,6 +183,7 @@ Object.assign(recipes, {
   "not-found-static": staticRow("/does-not-exist"),
   "terms-static": staticRow("/terms"),
   "privacy-static": staticRow("/privacy"),
+  "contact-static": staticRow("/contact"),
   // JavaScript on, the app's bundle refused: Quartz's own scripts
   "not-found-did-you-mean": { via: "url", run: (c) => appFails(c, "/Positions/Mont") },
   "static-search-panel": { via: "url", run: async (c) => { await appFails(c, "/Positions"); await c.page.keyboard.press("Control+k"); await c.page.waitForTimeout(500) } },
@@ -194,6 +195,7 @@ Object.assign(recipes, {
   // the legal boxes over the app
   "terms-box": { via: "url", run: (c) => guest(c, "/terms").then(() => {}) },
   "privacy-box": { via: "url", run: (c) => guest(c, "/privacy").then(() => {}) },
+  "contact-box": { via: "url", run: (c) => guest(c, "/contact").then(() => {}) },
   "legal-box-extended": { via: "url", run: async (c) => { await guest(c, "/privacy"); await press(c, "[data-legal-more]", "Extended version") } },
   // the Pages Functions, rendered through their own code
   "unsub-confirm": { via: "render", run: async (c) => fnRender(c, "functions/unsubscribe.js", { url: await unsubUrl() }, UNSUB_ENV) },

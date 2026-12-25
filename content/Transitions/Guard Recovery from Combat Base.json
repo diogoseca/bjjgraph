@@ -1,7 +1,7 @@
 {
   "name": "Guard Recovery from Combat Base",
   "summary": "Guard Recovery from Combat Base is a defensive transition where the bottom player chains frames, hip escapes, and leg reattachment to rebuild closed guard against a passer kneeling in combat base inside their legs.",
-  "description": "Master guard recovery from combat base in BJJ. Step-by-step guide to reestablishing closed guard using frames, hip escapes, and leg reattachment.",
+  "description": "Guard Recovery from Combat Base frames on their collarbone, shrimps to open an angle, slips a shin inside and swings the far leg around their back.",
   "tags": [
     "bjj",
     "transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Guard Recovery from Combat Base Attacker",
-    "description": "Learn to recover guard from combat base as the bottom player in BJJ. Complete guide covering framing mechanics, hip escape timing, and closed guard reestablishment.",
+    "description": "Guard Recovery from Combat Base starts with a forearm across their collarbone. Grip the sleeve, hip escape, add a shin frame and wrap the far leg behind.",
     "overview": "As the bottom player under combat base, your primary objective is to systematically dismantle the passer's positional advantage by creating frames, generating hip escape angles, and reattaching your legs to close the guard circuit. Guard recovery requires patience and precise timing—you must resist the urge to bridge wildly or reach for legs, instead following a methodical sequence that prioritizes structural frames before explosive hip movement. Your success depends on reading the passer's weight distribution and acting during their transitional moments when they shift between passing options, creating windows where your frames are most effective and your hip escapes generate maximum distance.",
     "key_principles": [
       "Establish structural frames before attempting any hip movement—arms create the space that legs fill",
@@ -370,7 +370,7 @@
   },
   "defender": {
     "name": "Guard Recovery from Combat Base Defender",
-    "description": "Prevent guard recovery from combat base as the top player in BJJ. Guide to maintaining passing position through pressure application, frame elimination, and knee advancement.",
+    "description": "The Guard Recovery from Combat Base needs frames and a free hip. Swim past the frames, pin the near hip and slide your knee through their shin frame.",
     "overview": "As the top player in combat base, your opponent's guard recovery attempt represents a critical moment where your passing position is contested. Your objective is to prevent the bottom player from reestablishing closed guard by maintaining heavy pressure through your combat base structure, eliminating their frames before they generate hip escape distance, and advancing your position when they create movement that exposes passing lanes. Understanding the bottom player's recovery mechanics allows you to anticipate and shut down each phase of their sequence—frame creation, hip escape, shin insertion, and leg reattachment—converting their defensive movement into opportunities for you to advance your passing position rather than resetting the engagement.",
     "key_principles": [
       "Maintain constant forward pressure through your combat base structure to deny the space needed for framing and hip escaping",

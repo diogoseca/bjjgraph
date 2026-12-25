@@ -4,7 +4,7 @@
 
 ---
 title: "Feet on Hips to De La Riva Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the feet on hips to De La Riva guard transition. Recognition cues, counter-strategies, and passing opportunities when opponent attempts DLR entry."
+description: "Feet on Hips to De La Riva needs a clear lead leg to hook. Stand square, press forward to keep their hips flat and strip the grip on your ankle or pants."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the feet on hips to De La Riva guard transition. Re
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Feet on Hips to De La Riva Defender",
-  "description": "Defend against the feet on hips to De La Riva guard transition. Recognition cues, counter-strategies, and passing opportunities when opponent attempts DLR entry.",
+  "description": "Feet on Hips to De La Riva needs a clear lead leg to hook. Stand square, press forward to keep their hips flat and strip the grip on your ankle or pants.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against the feet on hips to De La Riva guard transition. Re
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Uchi Mata Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Uchi Mata in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "Uchi Mata starts with grips that pull them forward. Step deep between their legs, load them onto your hip, sweep the inner thigh and land in Side Control."
 ---
 
 
@@ -21,7 +21,7 @@ description: "How to execute Uchi Mata in BJJ. Attacking perspective with setup,
     {
       "@type": "HowToStep",
       "name": "Establish dominant grips",
-      "text": "Secure a high collar grip with your right hand (for right-sided throw) and control the left sleeve or tricep. In no-gi, establish an over-under or underhook position. Your grips should be strong enough to control your opponent's upper body throughout the throw.",
+      "text": "Secure a high collar grip with your right hand (for right-sided throw) and control the right sleeve or tricep with your left hand. In no-gi, establish an over-under or underhook position. Your grips should be strong enough to control your opponent's upper body throughout the throw.",
       "position": 1
     },
     {
@@ -130,7 +130,7 @@ description: "How to execute Uchi Mata in BJJ. Attacking perspective with setup,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Uchi Mata Attacker",
-  "description": "How to execute Uchi Mata in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "Uchi Mata starts with grips that pull them forward. Step deep between their legs, load them onto your hip, sweep the inner thigh and land in Side Control.",
   "alternateName": ["Inner Thigh Throw"],
   "isPartOf": {
     "@type": "WebSite",
@@ -156,7 +156,7 @@ description: "How to execute Uchi Mata in BJJ. Attacking perspective with setup,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -274,7 +274,7 @@ The Uchi Mata (inner thigh throw) is one of judo's most powerful and versatile t
 
 <p class="section-subtitle">How do you execute Uchi Mata step by step?</p>
 
-1. **Establish dominant grips**: Secure a high collar grip with your right hand (for right-sided throw) and control the left sleeve or tricep. In no-gi, establish an over-under or underhook position. Your grips should be strong enough to control your opponent's upper body throughout the throw.
+1. **Establish dominant grips**: Secure a high collar grip with your right hand (for right-sided throw) and control the right sleeve or tricep with your left hand. In no-gi, establish an over-under or underhook position. Your grips should be strong enough to control your opponent's upper body throughout the throw.
 2. **Break opponent's posture with kuzushi**: Pull downward and forward with your collar grip while simultaneously pushing or pulling with your sleeve hand to break your opponent's upright posture. They should feel slightly off-balance forward and to their left side. This is the critical kuzushi phase that makes the throw possible.
 3. **Step in with entry foot**: Step your right foot deep between your opponent's legs, placing it slightly to the outside of their right foot. Your foot should point in the direction you're throwing (toward their left side). This step should be explosive and committed, bringing your hip in close contact with their hip.
 4. **Rotate hips and load opponent onto your hip**: Rotate your hips clockwise (for right-sided throw) while simultaneously pulling your opponent onto your right hip. Your right hip should make contact with their right hip area. As you rotate, lift your left leg and begin sweeping it backward and upward toward their right inner thigh.

@@ -4,7 +4,7 @@
 
 ---
 title: "Reverse Half Guard | BJJ Position Guide | BJJ Graph"
-description: "Master Reverse Half Guard in BJJ. Strategic guide covering inverted half guard control, sweeps, back takes, and passing strategies with complete perspective analysis."
+description: "Reverse Half Guard is an inverted half guard: one player faces away while a leg stays trapped, which opens odd sweep angles and rolling back takes."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Reverse Half Guard in BJJ. Strategic guide covering inverte
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Reverse Half Guard",
-  "description": "Master Reverse Half Guard in BJJ. Strategic guide covering inverted half guard control, sweeps, back takes, and passing strategies with complete perspective analysis.",
+  "description": "Reverse Half Guard is an inverted half guard: one player faces away while a leg stays trapped, which opens odd sweep angles and rolling back takes.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Reverse Half Guard in BJJ. Strategic guide covering inverte
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
-    { "@type": "ListItem", "position": 3, "name": "Reverse Half Guard", "item": "https://bjjgraph.org/Positions/Reverse-Half-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
+    { "@type": "ListItem", "position": 3, "name": "Reverse Half Guard", "item": "https://bjjgraph.org/Positions/Half-Guard/Reverse-Half-Guard" }
   ]
 }
 </script>
@@ -44,7 +44,7 @@ description: "Master Reverse Half Guard in BJJ. Strategic guide covering inverte
   "@type": "DefinedTerm",
   "name": "Reverse Half Guard",
   "description": "Reverse Half Guard is an inverted half guard variation in which the practitioner faces away from the opponent while trapping one of their legs, opening unconventional sweep angles, rolling back-take entries, and reverse-angle passing dilemmas.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

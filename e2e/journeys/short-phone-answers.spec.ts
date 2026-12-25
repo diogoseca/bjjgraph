@@ -7,6 +7,12 @@ import { journey } from "../dsl"
  * skip a question the player has taken up, and every answer must be reachable by an ordinary scroll on a short phone
  * (390x631 is the 10th percentile of our visitors' screens; 360x640 and 375x667 ride along).
  *
+ * SINCE v1.416.3 the take-up itself brings the card up on a phone shorter than 844 px (`_landReveal`, G1; card-faults-2.spec.ts), so
+ * these three sizes open with every answer in view and no scroll is needed there. The reach still counts: a player scrolls away
+ * and back, a card can be higher than the pane, and after one take-up in a tab later landings show the card at once, below the
+ * moves, where nothing scrolls. So the first journey asserts the opening, drags the page back down with the player's own finger
+ * until the last answer is below the edge (as every card opened before), and reaches from there.
+ *
  * WHAT WAS TRUE BEFORE (measured on a real roll from "/", no harness, by CDP touch, on the preview v1.259.1 and production
  * v1.252.0): a finger reaching from the card or the hand (what lies under the thumb when a card opens) declined nothing at
  * any size. A finger that started on the ARTICLE did: it was reading on touch-down, so a player who scrolled past the card
@@ -33,7 +39,8 @@ import { journey } from "../dsl"
  * the owner made carrying the card off a free decline however the scroll began (question-off-screen.spec.ts), so its claim is
  * reversed, not loosened, and its mutant (reach-lift-off) went with the lifter it pinned.
  *   scroll-declines (every scroll of the reader declines)  → red at "a finger on the card declines nothing"
- *   card-eats-touch (the card refuses to scroll the reader: touch-action none) → red at "every answer comes into view"
+ *   card-eats-touch (the card refuses to scroll the reader: touch-action none) → red at "a finger on the card moves the page" (until
+ *                                                          v1.416.3 at "every answer comes into view": the finger drags back first now)
  *   drill-excluded (the seam ignores a catch's drill)      → red at "the drill keeps its clock"
  * NOT PINNED: a wheel (desktop) takes the same path as a touch, with no journey here; article-order.spec.ts pins the wheel
  * over the CARD. A scroll begun on the card that carries it off the screen still lets the question expire there; that is
@@ -85,6 +92,12 @@ async function lowest(page: Page, what: string, from: number, to: number) {
   for (let y = from; y > to; y -= 8) if (await under(page, x, y) === what) return { x, y }
   return null
 }
+/** The highest one, to drag down from. */
+async function highest(page: Page, what: string, from: number, to: number) {
+  const x = Math.round((page.viewportSize()!.width) / 2)
+  for (let y = from; y < to; y += 8) if (await under(page, x, y) === what) return { x, y }
+  return null
+}
 async function tap(page: Page, j: Any, x: number, y: number, what: string) {
   await j.readerLayoutSettled()
   const hit = await page.evaluate(([x, y]) => document.elementFromPoint(x, y)?.closest("[data-land-ask-go],[data-land-mc-opt],[data-panic-mc-opt]")?.tagName || null, [x, y])
@@ -98,7 +111,7 @@ async function arriveAndTakeUp(page: Page) {
   await j.land("Mount Top")
   await j.readerLayoutSettled()
   // RDR-R2b (covered-card.spec.ts): the harness visitor's first landing can raise a patch notice at the top; put it away as a player would
-  if (await page.locator("[data-reward-close]").isVisible()) await j.clickByMouse("[data-reward-close]", "dismiss the harness visitor's patch")
+  await j.dismissReward("dismiss the harness visitor's patch")
   const go = await page.evaluate(() => { const b = document.querySelector("[data-land-ask-go]")!.getBoundingClientRect(); return { x: b.left + b.width / 2, y: b.top + b.height / 2 } })
   await tap(page, j, go.x, go.y, "Answer for Points")
   await expect(page.locator("[data-land-ask-go]")).toHaveCount(0)
@@ -137,11 +150,24 @@ for (const size of SIZES) test.describe(`${size.width}x${size.height}, by touch`
     const j = await arriveAndTakeUp(page)
     const open = await state(page)
     expect(open.answers.length, "premise: a multiple-choice question").toBeGreaterThanOrEqual(3)
-    expect(open.answers.some(a => !a.inView), `premise: an answer lies below the edge when the card opens (${JSON.stringify(open.answers.map(a => [a.top, a.bottom]))}, view ${open.top}-${open.bot})`).toBe(true)
-    const from = await lowest(page, "card", open.bot - 12, open.card!.top)
+    const boxes = (s: typeof open) => `${JSON.stringify(s.answers.map(a => [a.top, a.bottom]))}, view ${s.top}-${s.bot}`
+    expect(open.answers.map(a => a.inView && a.hit), `every answer is in view and takes a tap when the card opens (${boxes(open)})`).toEqual(open.answers.map(() => true))
+    // the player's own finger takes the page back down, until the last answer is wholly below the edge or the page goes no further
+    let back = open
+    for (let k = 0; k < 4 && back.answers[back.answers.length - 1].top < back.bot; k++) {
+      const grip = await highest(page, "card", back.top + 8, back.bot - 60), was = back.card!.top
+      expect(grip, "premise: a point of the card to drag down from").not.toBeNull()
+      await finger(page, grip!.x, grip!.y, -Math.min(back.bot - 12 - grip!.y, back.bot - back.answers[back.answers.length - 1].top + 16))
+      await j.readerLayoutSettled()
+      back = await state(page)
+      if (back.card!.top === was) break
+    }
+    test.info().annotations.push({ type: "measured", description: JSON.stringify({ opened: boxes(open), draggedBack: boxes(back) }) })
+    const last = back.answers[back.answers.length - 1]
+    expect([last.inView, last.hit], `a finger on the card moves the page: dragged back, the last answer is below the edge and takes no tap (${boxes(back)}; opened at ${boxes(open)})`).toEqual([false, false])
+    const from = await lowest(page, "card", back.bot - 12, back.card!.top)
     expect(from, "premise: the thumb's spot is on the card").not.toBeNull()
-    const last = open.answers[open.answers.length - 1]
-    await finger(page, from!.x, from!.y, Math.min(from!.y - open.top - 20, last.bottom - open.bot + 40))
+    await finger(page, from!.x, from!.y, Math.min(from!.y - back.top - 20, last.bottom - back.bot + 40))
     await j.readerLayoutSettled()
     const reached = await state(page)
     expect(reached.answers.map(a => a.inView && a.hit), `every answer comes into view and takes a tap (${JSON.stringify(reached.answers.map(a => [a.top, a.bottom]))})`).toEqual(reached.answers.map(() => true))

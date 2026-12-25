@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { barTakes, journey } from "../dsl"
 
 /** THE PRACTICE CARD OVER THE SIDEBAR (v1.400.0; the owner's design lab, 3 to 4 Dec 2026, patches #38 to #82). Master the
  * game no longer takes the sidebar over: the sidebar keeps the view it had (the list, its scroll, its search), dimmed, and
@@ -158,19 +158,19 @@ test("Space after Show hides the answers again (Try again), and › then grades 
   const j = await setup(page)
   const { asked } = await openPractice(page, j)
   const n = asked.length, r0 = await record(page, asked)
-  await page.keyboard.press("Space")
+  await barTakes(page); await page.keyboard.press("Space")
   await expect(hidden(page), "Space: Show").toHaveCount(0)
   // two deliberate presses, 450 ms apart: a flip within 400 ms of the last is none since H1 (the reader of PR #526, Cobbler's
   // ruling, 10 Dec 2026; master-cloze.src.js `ngClozeFlip`). Run first as it was, on the fix's build: red at "Space again"
   await page.waitForTimeout(450)
-  await page.keyboard.press("Space")
+  await barTakes(page); await page.keyboard.press("Space")
   await expect(hidden(page), "Space again: Try again, the answers blurred again").toHaveCount(n)
   await expect(page.locator("[data-master-bar] [data-cz-show]"), "and Show is offered again").toBeVisible()
   expect(await record(page, asked), "Try again writes nothing").toEqual(r0)
   await page.waitForTimeout(450)
-  await page.keyboard.press("Space")
+  await barTakes(page); await page.keyboard.press("Space")
   await expect(hidden(page)).toHaveCount(0)
-  await page.keyboard.press("ArrowRight")
+  await barTakes(page); await page.keyboard.press("ArrowRight")
   const r1 = await record(page, asked)
   for (const [i, row] of r1.rows.entries()) {
     expect(row![2], `${asked[i].join(" ")}: answered today`).toBe(r1.today)
@@ -186,7 +186,7 @@ test("↑ ↓ never change the card; → does, and before Show it writes nothing
   const w0 = await where(), r0 = await record(page, asked)
   for (const k of ["ArrowDown", "ArrowUp", "ArrowDown", "ArrowDown"]) await page.keyboard.press(k)
   expect(await where(), "↓ leaves the card where it was, and ↑ too").toEqual(w0)
-  await page.keyboard.press("ArrowRight")
+  await barTakes(page); await page.keyboard.press("ArrowRight")
   await expect.poll(where, { message: "→ moves on" }).not.toEqual(w0)
   expect(await record(page, asked), "a card never shown is left ungraded").toEqual(r0)
 })
@@ -195,21 +195,21 @@ test("a card met again is hidden again: Show / Hide on Space, a view that writes
   const j = await setup(page)
   const { seat, asked } = await openPractice(page, j)
   const n = asked.length
-  await page.keyboard.press("Space")
-  await page.keyboard.press("ArrowRight")
+  await barTakes(page); await page.keyboard.press("Space")
+  await barTakes(page); await page.keyboard.press("ArrowRight")
   await expect.poll(() => page.evaluate(() => (window as W).__neural._session.czOpen), { message: "› moved on" }).not.toBe(seat)
   const r1 = await record(page, asked)
   expect(r1.rows.every((r) => r && r[2] === r1.today), "premise: graded").toBe(true)
-  await page.keyboard.press("ArrowLeft")
+  await barTakes(page); await page.keyboard.press("ArrowLeft")
   await expect.poll(() => page.evaluate(() => (window as W).__neural._session.czOpen), { message: "← back on it" }).toBe(seat)
   await expect(hidden(page), "met again: hidden").toHaveCount(n)
   const peek = page.locator("[data-master-bar] [data-cz-peek]")
   await expect(peek).toContainText("Show")
   await expect(peek).toHaveAttribute("aria-pressed", "false")
-  await page.keyboard.press("Space")
+  await barTakes(page); await page.keyboard.press("Space")
   await expect(hidden(page), "Space: shown").toHaveCount(0)
   await expect(peek).toContainText("Hide")
-  await page.keyboard.press("Space")
+  await barTakes(page); await page.keyboard.press("Space")
   await expect(hidden(page), "Space: hidden again").toHaveCount(n)
   expect(await record(page, asked), "Show / Hide writes nothing").toEqual(r1)
 })

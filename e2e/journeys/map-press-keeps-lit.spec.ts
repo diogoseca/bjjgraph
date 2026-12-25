@@ -19,6 +19,11 @@ import { journey } from "../dsl"
  *  - a press on the bare map puts the staged place's page away (BGCLOSE; its article and hand stand over the map's middle), the
  *    set still lit, as on dev; and a second lit place, pressed with the drawer shut, stages there too, the set still lit (and its
  *    page is put away the same way);
+ *  - THE HAND SHOWN FIRST (v1.416.3, G0): the place's new hand is held hidden while its article is laid out, and a press on the map
+ *    in that moment does nothing (`_mapWaits`; card-faults-2.spec.ts). The hold runs on the real clock, 800 ms at most (a second one
+ *    can follow it when the question's card comes late), and `j.advance` steps the app's, so a script pressed inside it, at
+ *    every CPU speed. It waits for what a person waits for, the hand on the screen (`handShown`), and one case
+ *    holds the other half of the rule: the hold over, the FIRST press on the bare map closes the page;
  *  - the drawer opened again is on what lit the map (a System's guide, a Principle's page), one press from the walk;
  *  - and a press beside it on the orb you stand on (the router's other road, `openDossier`: a fresh roll there) closes it the
  *    same way, the light, and a System's preview, kept.
@@ -27,6 +32,8 @@ import { journey } from "../dsl"
  * MUTANTS (red here by name after a clean control): the close's keep dropped (`applyDeckVisibility` clearing on every close) →
  * "the drawer closes, and what lit the map stays"; `openDossier` stopping the preview on a map press → "the orb you stand on:
  * the drawer closes, and what lit the map stays" (the System's walk).
+ * The map deaf as long as a hand stands on it (fault2-map-deaf-while-a-hand-stands) → "the hold over, the first press on the bare map closes
+ * the page"; the hold that never lifts (fault2-hold-never-lifts) → "the hold ended by itself: the hand is dealt and shown".
  * A SHARED CLASS (its link, `/l/<code>`; a checker of the fixes): the link opens the drawer at arrival, before the intro has
  * chosen a place, so the drawer's pause was read as a live roll's and the first press on a lit place only closed the drawer, the
  * intro then starting a roll somewhere else. Now, as on dev, the press stages the place pressed and the board holds its clock
@@ -108,9 +115,22 @@ const barePoint = (page: Page) => page.evaluate(() => {
   } finally { a._hover = was }
 })
 
+/** The staged place's hand is dealt, and shown: until then the map takes no press (v1.416.3, `_mapWaits`). By the hand, not by a time,
+ *  and on three frames in a row: between the deal and the layout that begins the hold the cards are in the row without its mark, for
+ *  less than a frame, and a wait that read that instant pressed inside the hold (3 of 3). */
+const handShown = (page: Page, what: string) => expect.poll(() => page.evaluate(async () => {
+  for (let n = 0; n < 3; n++) {
+    await new Promise(requestAnimationFrame)
+    const r = (window as W).__neural.optionsRef.current as HTMLElement | null
+    if (!r?.querySelector("[data-tech]") || r.hasAttribute("data-reader-pending")) return false
+  }
+  return true
+}), { message: `${what}: the hand is dealt and shown`, timeout: 15_000, intervals: [20] }).toBe(true)
+
 /** The staged place's page put away: its article and its hand stand over the map's middle, so the player presses the bare map,
  *  which closes the page (BGCLOSE: free roam, the address the site's root, the map pulled back) and, as on dev, leaves the light. */
 async function putPageAway(page: Page, j: ReturnType<typeof journey>, kind: string, before: object, which: string) {
+  await handShown(page, `premise: ${kind}, ${which} place's page`)
   const bare = await barePoint(page)
   expect(bare, `premise: ${kind}, ${which} place's page: a point of bare map`).not.toBeNull()
   await page.mouse.click(...bare!); await j.advance(1500)
@@ -159,7 +179,7 @@ async function walk(page: Page, j: ReturnType<typeof journey>, kind: "system" | 
 
 async function studyTools(page: Page, j: ReturnType<typeof journey>) {
   await expect(page.locator('[data-reader-ready="true"]')).toBeVisible({ timeout: 20_000 })
-  if (await page.locator("[data-reward-close]").isVisible()) await j.clickByMouse("[data-reward-close]", "dismiss the fixture's grandfathered reward")
+  await j.dismissReward("dismiss the fixture's grandfathered reward")
   await j.readerLayoutSettled()
   await j.clickByMouse("[data-reader-study]", "Study tools")
 }
@@ -173,6 +193,29 @@ test("a System: a press on a lit place beside its drawer stages there and keeps 
   await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; (window as W).__keptPreview = a._systemMedia ? a._systemMedia.el : null; return !!a._systemMedia }),
     { message: "premise: the guide carries its preview" }).toBe(true)
   await walk(page, j, "system", `[data-system-detail="${SYSTEM}"]`)
+})
+
+test("a System: the place's hand held as long as it can be, the first press on the bare map after it closes the page (v1.416.3)", async ({ page }) => {
+  const j = journey(page)
+  await j.boot("/" + SYSTEM)
+  await expect.poll(() => page.evaluate(() => (window as W).__neural._systemId), { timeout: 20_000, message: "premise: the System's page opened its System" }).toBe(SYSTEM)
+  await studyTools(page, j)
+  await j.advance(2500)
+  // the place's article never answers, so the hold ends by its own ceiling and by nothing else
+  await page.route((u) => /^\/(Positions|Transitions|Submissions)\//.test(u.pathname), (route) => route.request().resourceType() === "fetch" ? undefined : route.continue())
+  await page.evaluate(() => {
+    const w = window as W, a = w.__neural
+    new MutationObserver(() => { const r = a.optionsRef.current; if (r?.hasAttribute("data-reader-pending") && r.querySelector("[data-tech]")) w.__wasHeld = true })
+      .observe(document.documentElement, { attributes: true, childList: true, subtree: true, attributeFilter: ["data-reader-pending"] })
+  })
+  const place = await pressLit(page, j, [], "the held hand")
+  await handShown(page, "premise: the hold ended by itself")
+  expect(await page.evaluate(() => !!(window as W).__wasHeld), "premise: the hand was held first").toBe(true)
+  expect(await page.evaluate(() => location.pathname), `premise: the page of the place pressed is open (${place.idx})`).not.toBe("/")
+  const bare = await barePoint(page)
+  expect(bare, "premise: a point of bare map").not.toBeNull()
+  await page.mouse.click(...bare!)
+  expect(await page.evaluate(() => location.pathname), "the hold over, the first press on the bare map closes the page").toBe("/")
 })
 
 test("a Principle: a press on a lit place beside its drawer stages there and keeps the Principle and its lit set (H1)", async ({ page }) => {

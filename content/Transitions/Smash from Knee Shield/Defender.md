@@ -4,7 +4,7 @@
 
 ---
 title: "Smash from Knee Shield Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Smash from Knee Shield with early recognition and proactive responses. Guide to maintaining your knee shield frame, countering pressure, and transitioning to alternative guards."
+description: "In the Smash from Knee Shield they go for your ankle. Keep that foot tucked and moving, push out with the shield and hip escape to set its angle again."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the Smash from Knee Shield with early recognition a
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Smash from Knee Shield Defender",
-  "description": "Defend against the Smash from Knee Shield with early recognition and proactive responses. Guide to maintaining your knee shield frame, countering pressure, and transitioning to alternative guards.",
+  "description": "In the Smash from Knee Shield they go for your ankle. Keep that foot tucked and moving, push out with the shield and hip escape to set its angle again.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the Smash from Knee Shield with early recognition a
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Bridge Escape from Mounted Crucifix Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the bridge escape from mounted crucifix in BJJ. Learn to maintain crucifix control, counter escape attempts, and capitalize on submission opportunities during bridge defense."
+description: "The Bridge Escape from Mounted Crucifix shows early: feet flat, hips tensing, head turning. Widen your base, sink your hips and keep your knees on their arms."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against the bridge escape from mounted crucifix in BJJ. Lea
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Bridge Escape from Mounted Crucifix Defender",
-  "description": "Defend against the bridge escape from mounted crucifix in BJJ. Learn to maintain crucifix control, counter escape attempts, and capitalize on submission opportunities during bridge defense.",
+  "description": "The Bridge Escape from Mounted Crucifix shows early: feet flat, hips tensing, head turning. Widen your base, sink your hips and keep your knees on their arms.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against the bridge escape from mounted crucifix in BJJ. Lea
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

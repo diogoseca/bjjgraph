@@ -61,7 +61,7 @@ description: "Defend and escape the Kimura from Kuzure Kesa Gatame. Recognition 
       "name": "At what point should you tap to the Kimura from Kuzure Kesa Gatame to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel your wrist being rotated behind the plane of your back. Once the shoulder's internal rotation limit has been exceeded, there is no muscular defense available and the joint structures begin to fail rapidly. In training, always err on the side of tapping early—the shoulder joint is slow to heal and injuries frequently become chronic. Use verbal tap, hand tap, or foot tap, whichever signal is available fastest."
+        "text": "Tap immediately when you cannot stop the rotation, at the latest when you feel your wrist being rotated behind the plane of your back. Once the shoulder's internal rotation limit has been exceeded, there is no muscular defense available and the joint structures begin to fail rapidly. Always err on the side of tapping early—the shoulder joint is slow to heal and injuries frequently become chronic. Use verbal tap, hand tap, or foot tap, whichever signal is available fastest."
       }
     },
     {
@@ -115,19 +115,19 @@ description: "Defend and escape the Kimura from Kuzure Kesa Gatame. Recognition 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Kuzure Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kuzure-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kuzure-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Kuzure-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Kuzure-Kesa-Gatame/Defender"
     }
   ]
 }
@@ -326,7 +326,7 @@ Partner establishes Kuzure Kesa Gatame and randomly initiates the Kimura grip. P
 Partner has established the figure-four grip. Practice maintaining your defensive belt or pants grip while they apply progressively increasing rotational pressure. Learn where your grip breaks down and develop strategies for reinforcing it under load.
 
 **Escape Integration** - Combining defense with escape sequences
-Partner attempts the full Kimura sequence from grip acquisition through finish. Practice transitioning from defensive grip to guard recovery by turning into the attacker. Progressively increase partner resistance from 50% to full competition intensity.
+Partner attempts the full Kimura sequence from grip acquisition through finish. Practice transitioning from defensive grip to guard recovery by turning into the attacker. Progressively increase partner resistance from 50% to full competition intensity. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Live Defensive Sparring** - Full resistance defense and safe tapping
 Start in Kuzure Kesa Gatame bottom with partner pursuing the Kimura at full resistance. Practice all defensive options including prevention, grip fighting, guard recovery, and recognizing when to tap safely. Track escape success rate and identify technical gaps.

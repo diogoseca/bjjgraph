@@ -1,7 +1,7 @@
 {
   "name": "Backside 50-50 Entry from Ashi",
   "summary": "The Backside 50-50 Entry from Ashi is a leg-lock transition where the attacker rotates from Inside Ashi-Garami behind the opponent and threads into a mirrored 50-50, establishing dominant backside leg control Backside 50-50 control.",
-  "description": "Master the Backside 50-50 Entry from Ashi Garami. Learn rotation mechanics, leg threading techniques, and strategies for securing dominant backside control.",
+  "description": "The Backside 50-50 Entry from Ashi takes your inside leg off their hip and swings you round behind them. There you thread the legs and control the knee line.",
   "tags": [
     "bjj",
     "transition",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Backside 50-50 Entry from Ashi Attacker",
-    "description": "Execute the Backside 50-50 Entry from Inside Ashi Garami with precise rotation mechanics, leg threading sequences, and consolidation strategies for dominant control.",
+    "description": "In the Backside 50-50 Entry from Ashi, the tangled leg is your pivot. Drive your hips forward, withdraw the inside leg and circle behind without losing hold.",
     "overview": "As the attacker executing the Backside 50-50 Entry, your objective is to transition from Inside Ashi-Garami to the dominant Backside 50-50 position by rotating your body behind your opponent while maintaining continuous leg entanglement. This transition exploits gaps in the opponent's heel defense by changing the entire positional dynamic rather than forcing submissions against well-defended legs. The entry requires coordinating hip rotation, leg threading, and upper body positioning in a fluid sequence that prevents the opponent from reacting effectively. Success depends on maintaining constant connection through the entangled legs while your body circles behind the opponent, ultimately establishing the knee-line and hip control that defines Backside 50-50 dominance.",
     "key_principles": [
       "Maintain constant leg entanglement connection throughout the entire rotation to prevent opponent from extracting their leg during the transition",
@@ -385,7 +385,7 @@
   },
   "defender": {
     "name": "Backside 50-50 Entry from Ashi Defender",
-    "description": "Defend against the Backside 50-50 Entry from Inside Ashi Garami. Recognition cues, defensive timing, escape mechanics, and counter-strategies for leg entanglement defense.",
+    "description": "When their inside leg leaves your hip, the Backside 50-50 Entry from Ashi has a gap. Turn to face them, block the circle with your arms or pull your leg out.",
     "overview": "As the defender against the Backside 50-50 Entry, your primary objective is to prevent the attacker from rotating behind you and establishing the dominant knee-line and hip control that characterizes Backside 50-50 Top. You are currently trapped in Inside Ashi-Garami with your leg controlled, but the transition attempt creates a brief window of reduced control that you can exploit. Your defensive priorities are to recognize the entry attempt early through tactile and visual cues, disrupt the rotation before it completes, and ideally extract your leg entirely during the attacker's moment of vulnerability when they remove their inside leg from your hip. Success requires understanding the attacker's mechanics well enough to identify and exploit the specific moments where their control is weakest.",
     "key_principles": [
       "Recognize the entry attempt early through changes in attacker's hip pressure, inside leg removal, and rotational movement before they build momentum",

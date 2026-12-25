@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Technical Mount to Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Complete guide to escaping Technical Mount to Half Guard in BJJ. Learn hip escape timing, arm protection mechanics, and knee insertion techniques for reliable guard recovery."
+description: "To Escape Technical Mount to Half Guard, frame on their hip with your free arm, bridge when their weight moves and shrimp toward the posted leg."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Complete guide to escaping Technical Mount to Half Guard in BJJ. L
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Technical Mount to Half Guard Attacker",
-  "description": "Complete guide to escaping Technical Mount to Half Guard in BJJ. Learn hip escape timing, arm protection mechanics, and knee insertion techniques for reliable guard recovery.",
+  "description": "To Escape Technical Mount to Half Guard, frame on their hip with your free arm, bridge when their weight moves and shrimp toward the posted leg.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Complete guide to escaping Technical Mount to Half Guard in BJJ. L
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

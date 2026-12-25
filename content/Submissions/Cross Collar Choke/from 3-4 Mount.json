@@ -1,6 +1,6 @@
 {
   "name": "Cross Collar Choke from 3-4 Mount",
-  "description": "Master the cross collar choke from 3-4 mount in BJJ. Complete guide covering grip mechanics, finishing details, and defensive counters for gi grapplers.",
+  "description": "The Cross Collar Choke from 3-4 Mount uses your posted leg as a stable base. Set the far collar grip, force the jaw aside and add your second hand.",
   "tags": [
     "bjj",
     "submission",
@@ -22,7 +22,7 @@
     "nogi": 58
   },
   "summary": "The cross collar choke from 3-4 mount is a gi blood choke where the asymmetric mount's posted-leg base lets the attacker commit both hands to deep cross-collar grips, compressing both carotid arteries to force the tap.",
-  "overview": "The cross collar choke from 3-4 mount exploits the asymmetric weight distribution unique to this mount variation, where the top player's posted leg creates a stable platform for maintaining position while both hands work the collar grips. Unlike the standard mounted cross collar choke, the 3-4 configuration provides enhanced base stability during the grip insertion phase, reducing the risk of being swept when reaching for the second collar grip. The posted leg anchors the attacker's weight, allowing them to commit both hands to collar work without sacrificing positional control.\n\nStrategically, this submission functions as a high-pressure finishing tool within the 3-4 mount attack chain. The choke creates a powerful dilemma for the bottom player: defending the collar grips exposes the arms to Americana and armbar attacks, while protecting the arms leaves the neck vulnerable. Advanced practitioners set up the cross collar choke as the primary threat to open secondary submissions, making it central to the 3-4 mount submission system. The gi collar serves as a natural choking mechanism, with the cross-grip configuration compressing both carotid arteries simultaneously for a blood choke finish.\n\nThe 3-4 mount also allows the attacker to use their posted leg to drive forward pressure during the finishing sequence, amplifying the choking force while maintaining balance. This makes the choke particularly dangerous against opponents who rely on bridging as their primary mount escape, since the bridge actually tightens the collar across the neck when grips are already established. Competition footage consistently shows this as a high-percentage finish at the purple belt level and above.",
+  "overview": "The cross collar choke from 3-4 mount exploits the asymmetric weight distribution unique to this mount variation, where the top player's posted leg creates a stable platform for maintaining position while both hands work the collar grips. Unlike the standard mounted cross collar choke, the 3-4 configuration provides enhanced base stability during the grip insertion phase, reducing the risk of being swept when reaching for the second collar grip. The posted leg anchors the attacker's weight, allowing them to commit both hands to collar work without sacrificing positional control.\n\nStrategically, this submission functions as a high-pressure finishing tool within the 3-4 mount attack chain. The choke creates a powerful dilemma for the bottom player: defending the collar grips exposes the arms to Americana and armbar attacks, while protecting the arms leaves the neck vulnerable. Advanced practitioners set up the cross collar choke as the primary threat to open secondary submissions, making it central to the 3-4 mount submission system. The gi collar serves as a natural choking mechanism, with the cross-grip configuration compressing both carotid arteries simultaneously for a blood choke finish.\n\nThe 3-4 mount also allows the attacker to use their posted leg to drive forward pressure during the finishing sequence, amplifying the choking force while maintaining balance. This makes the choke particularly dangerous against opponents who rely on bridging as their primary mount escape, since the bridge actually tightens the collar across the neck when grips are already established. It is a strong finish at the purple belt level and above.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -123,7 +123,7 @@
   ],
   "attacker": {
     "name": "from 3-4 Mount Attacker",
-    "description": "Learn to execute the cross collar choke from 3-4 mount. Detailed grip sequences, weight distribution, and finishing mechanics for gi submission attacks.",
+    "description": "With one leg posted in 3-4 Mount, you can give both hands to the Cross Collar Choke. Never move that leg while gripping, and drop your elbows to finish.",
     "overview": "Attacking with the cross collar choke from 3-4 mount requires systematic grip insertion combined with precise weight management. The posted leg provides a stable base that allows aggressive collar work without sacrificing mount position. Success depends on establishing the first grip deep enough to serve as an anchor, then using weight shifts and pressure changes to create the opening for the second grip. The finishing sequence uses elbow retraction and chest-to-face pressure to compress the carotid arteries, with the 3-4 mount's asymmetric base providing resistance against late-stage bridge escapes. The key tactical advantage is that both hands can commit to collar work while the posted leg maintains defensive base, a luxury unavailable in standard mount.",
     "key_principles": [
       "Grip depth determines everything: four fingers past the first knuckle into the collar is the minimum for a competition-finishing grip",
@@ -174,14 +174,14 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure",
-        "description": "Drop your elbows toward the mat while expanding your chest outward and driving your weight forward over their face. The cross-grip configuration creates a scissoring action across both carotid arteries. Maintain steady increasing pressure without jerking or sudden force application.",
+        "description": "Drop your elbows toward the mat while expanding your chest outward and bringing your weight slowly forward, not onto their face. The cross-grip configuration creates a scissoring action across both carotid arteries. Maintain steady increasing pressure without jerking or sudden force application.",
         "timing": "3-5 seconds of progressive squeeze"
       },
       {
         "step_number": 7,
         "action": "Maintain pressure through completion",
-        "description": "Keep your hips heavy and your head low as the choke sets in. If the opponent bridges, ride with the movement while keeping collar tension constant. The posted leg drives into the mat to resist any late escape attempts. Hold steady pressure until the tap or verbal signal.",
-        "timing": "2-5 seconds until tap"
+        "description": "Keep your hips heavy and your head low as the choke sets in. If the opponent bridges, ride with the movement without pulling on the collar, and close it slowly again when they lie flat. The posted leg drives into the mat to resist any late escape attempts. Hold steady pressure until the tap or verbal signal; if they go limp, let go at once.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -194,7 +194,7 @@
       {
         "counter": "Bridge toward posted leg during second grip insertion when both attacker hands are committed",
         "effectiveness": "Medium",
-        "your_response": "Post your free hand momentarily and ride the bridge while maintaining first collar grip tension; use the post-bridge settling moment to immediately reinsert the second grip as they return flat",
+        "your_response": "Post your free hand momentarily and ride the bridge with the first collar grip closed and no pull on it; use the post-bridge settling moment to immediately reinsert the second grip as they return flat",
         "targets_outcome": "3-4 Mount/Top"
       },
       {
@@ -541,7 +541,7 @@
       },
       {
         "question": "What is the safest approach to tapping when caught in a cross collar choke from 3-4 mount?",
-        "answer": "Tap immediately and clearly as soon as you feel choking pressure compressing your carotid arteries or when you recognize that both grips are set deep and you cannot strip them. Use a firm, repeated hand tap on the attacker's body or the mat, combined with a verbal tap saying 'tap.' Blood chokes can cause unconsciousness within 5-10 seconds of full application, so there is no benefit to enduring a fully locked choke. Tap early in training to protect long-term brain health.",
+        "answer": "Tap immediately and clearly as soon as you feel choking pressure compressing your carotid arteries or when you recognize that both grips are set deep and you cannot strip them. Use a firm, repeated hand tap on the attacker's body or the mat, combined with a verbal tap saying 'tap.' Blood chokes can cause unconsciousness within 5-10 seconds of full application, so there is no benefit to enduring a fully locked choke. Tap early to protect long-term brain health.",
         "safety_critical": true,
         "answer_line": "Tap early, firmly, and say tap",
         "distractors": {

@@ -683,7 +683,7 @@ async function hit(c: Ctx, sel: string, what: string) {
   if (c.touch) await c.page.touchscreen.tap(p.x, p.y); else await c.page.mouse.click(p.x, p.y)
 }
 /** A roll at Mount Top, its hand dealt (esc-leaves-roll.spec.ts `yours`), booted without guest()'s pump, which can let the intro
- *  pick its own start (NG_CAM_OPEN_PICK 1.3 s) before land() rigs Mount Top. */
+ *  pick its own start (1.3 s in at the latest, NG_CAM_OPEN_PICK) before land() rigs Mount Top. */
 async function yours(c: Ctx, opts: BootOpts = {}) {
   const j = await boot(c, "/", opts)
   await j.land("Mount Top")
@@ -820,15 +820,10 @@ Object.assign(recipes, {
     const j = await boot(c, "/", { keepTutorial: true })
     await j.land("Mount Top")
     await layoutSettled(c)
-    await c.page.evaluate(() => { const a = (window as W).__neural; a.tut = { done: {} }; for (const s of a.TUTORIAL) a.tut.done[s.id] = 1; a._syncWhiteChallengeCompatibility(Date.now()); a.tutHidden = true; a.renderTutorial() })
+    await c.page.evaluate(() => { const a = (window as W).__neural; a.tut = { done: {} }; for (const s of a.TUTORIAL) a.tut.done[s.id] = 1; a._syncWhiteChallengeCompatibility(Date.now()) })
     await j.openQuestion()
     await expect.poll(async () => { if (await c.page.locator('.ng-challenge-reward[data-reward="patch"]').isVisible()) return true; await j.advance(200); return false },
       { timeout: 20_000, message: "PATCH EARNED shows" }).toBe(true)
-  } },
-  "white-challenges-card": { via: "internal", run: async (c) => {
-    await guest(c, "/", { keepTutorial: true })
-    const r = await c.page.evaluate(() => { const a = (window as W).__neural; a.tutHidden = false; const cur = a.tutCurrent(); a.renderTutorial(); return { cur: cur ? cur.id : null, built: document.querySelectorAll(".ng-tut").length } })
-    if (!r.built) unreachable(`dead code: neural/build/build.mjs concatenates challenge-feedback.src.js after app.src.jsx, and its Object.assign(Component.prototype, ...) replaces renderTutorial with a remover; called here with White incomplete (step ${r.cur}) and tutHidden false, it built ${r.built} .ng-tut`)
   } },
   "execution-sweep": { via: "presses", run: async (c) => {
     const j = await yours(c)

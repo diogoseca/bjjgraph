@@ -79,7 +79,7 @@ description: "Collar control uses gi grips to influence posture, maintain connec
   "@type": "BreadcrumbList",
   "itemListElement": [
     {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/"},
-    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles/"},
+    {"@type": "ListItem", "position": 2, "name": "Principles", "item": "https://bjjgraph.org/Principles"},
     {"@type": "ListItem", "position": 3, "name": "Collar Control", "item": "https://bjjgraph.org/Principles/Collar-Control"}
   ]
 }
@@ -125,7 +125,7 @@ description: "Collar control uses gi grips to influence posture, maintain connec
   "@type": "DefinedTerm",
   "name": "Collar Control",
   "description": "Collar control uses a grip on the gi collar to influence an opponent’s posture, distance, and direction of movement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Principles/"
+  "inDefinedTermSet": "https://bjjgraph.org/Principles"
 }
 </script>
 

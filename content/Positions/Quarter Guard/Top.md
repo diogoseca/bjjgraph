@@ -4,7 +4,7 @@
 
 ---
 title: "Quarter Guard Top | BJJ Position Guide | BJJ Graph"
-description: "Master Quarter Guard Top in BJJ. Complete guide covering passing strategies, pressure application, and advancement to side control, mount, or back control."
+description: "Quarter Guard Top has your knee past their hip line. Keep a heavy crossface, press toward the far shoulder and clear the knee shield or arm that blocks you."
 ---
 
 
@@ -115,7 +115,7 @@ description: "Master Quarter Guard Top in BJJ. Complete guide covering passing s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Quarter Guard Top",
-  "description": "Master Quarter Guard Top in BJJ. Complete guide covering passing strategies, pressure application, and advancement to side control, mount, or back control.",
+  "description": "Quarter Guard Top has your knee past their hip line. Keep a heavy crossface, press toward the far shoulder and clear the knee shield or arm that blocks you.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -140,13 +140,13 @@ description: "Master Quarter Guard Top in BJJ. Complete guide covering passing s
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Quarter Guard Top",
-      "item": "https://bjjgraph.org/Positions/Quarter-Guard-Top"
+      "item": "https://bjjgraph.org/Positions/Quarter-Guard/Top"
     }
   ]
 }

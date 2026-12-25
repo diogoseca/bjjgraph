@@ -1,7 +1,7 @@
 {
   "name": "Counter Sweep from Leg Entanglement",
   "summary": "The Counter Sweep from Leg Entanglement is a bottom-position reversal in which the defender weaponizes a leg-lock attacker's committed weight and compromised base, off-balancing them with explosive hip drive to sweep into Side Control before the submission finishes.",
-  "description": "Master the counter sweep from leg entanglement in BJJ. Complete guide to reversing leg lock attacks, sweeping to side control, and punishing overcommitted ashi garami players.",
+  "description": "Counter Sweep from Leg Entanglement waits for the attacker's balance to tip, then posts a hand and drives your hips forward to end up on top of them.",
   "tags": [
     "bjj",
     "transition",
@@ -114,7 +114,7 @@
   ],
   "attacker": {
     "name": "Counter Sweep from Leg Entanglement Attacker",
-    "description": "Learn to execute the counter sweep from leg entanglement. Step-by-step guide to reversing ashi garami attacks, timing the sweep, and establishing side control top position.",
+    "description": "Counter Sweep from Leg Entanglement starts on the bottom: as they shift from control to finish, post a hand, rise into them and then clear your legs.",
     "overview": "As the attacker executing the counter sweep, your objective is to exploit your opponent's compromised base during their leg submission attempt and convert the entanglement into a sweeping fulcrum. The key insight is that effective leg lock attacks require the attacker to commit their weight and upper body in specific directions—backward for heel hooks, laterally for kneebars—and each of these weight commitments creates a corresponding vulnerability that can be swept through. Your success depends on reading your opponent's weight distribution, timing the sweep to coincide with their maximum commitment to the leg attack, and maintaining enough structural integrity through frames and grips to generate the force necessary to off-balance them. The sweep is most available when your opponent releases upper body control to secure a finishing grip on your foot or ankle.",
     "key_principles": [
       "Read weight distribution before committing to the sweep—the opponent must be off-balance in a direction you can exploit before you initiate",
@@ -373,7 +373,7 @@
   },
   "defender": {
     "name": "Counter Sweep from Leg Entanglement Defender",
-    "description": "Defend and prevent the counter sweep from leg entanglement. Recognition cues, base maintenance strategies, and techniques to maintain leg lock control against sweep attempts.",
+    "description": "Attacking the leg, you can be turned by the Counter Sweep from Leg Entanglement. Stay close to their torso, keep your base low and post a hand as they rise.",
     "overview": "As the defender against the counter sweep, you are the leg lock attacker whose opponent is attempting to use the entanglement to reverse your position. Your challenge is maintaining effective leg attack positioning while preserving enough base to prevent being swept. The fundamental tension you face is that effective leg lock finishing requires committing your upper body and weight in directions that compromise your base. Understanding how to maintain submission threat while keeping sweep-resistant positioning is essential for any serious leg lock practitioner. The key defensive skill is recognizing sweep initiation early—before the opponent generates full hip drive—and responding with base adjustments, entanglement deepening, or strategic disengagement that preserves your attacking position without exposing you to the reversal.",
     "key_principles": [
       "Maintain upper body connection to the opponent's torso throughout your leg attack to prevent the sweep trigger—never fully release torso control to grab the foot",

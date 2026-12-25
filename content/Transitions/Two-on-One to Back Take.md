@@ -4,7 +4,7 @@
 
 ---
 title: "Two-on-One to Back Take | BJJ Technique | BJJ Graph"
-description: "Master the Two-on-One to Back Take in BJJ. Step-by-step execution from standing clinch using Russian tie control to access the back with multiple pathway options."
+description: "Two-on-One to Back Take traps one arm with both your hands. Drag it across their centerline, circle behind them and lock a seat belt around the back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Two-on-One to Back Take in BJJ. Step-by-step execution 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Two-on-One to Back Take",
-  "description": "Master the Two-on-One to Back Take in BJJ. Step-by-step execution from standing clinch using Russian tie control to access the back with multiple pathway options.",
+  "description": "Two-on-One to Back Take traps one arm with both your hands. Drag it across their centerline, circle behind them and lock a seat belt around the back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Two-on-One to Back Take in BJJ. Step-by-step execution 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Two-on-One to Back Take", "item": "https://bjjgraph.org/Transitions/Two-on-One-to-Back-Take" }
   ]
 }
@@ -77,7 +77,7 @@ description: "Master the Two-on-One to Back Take in BJJ. Step-by-step execution 
   "@type": "DefinedTerm",
   "name": "Two-on-One to Back Take",
   "description": "The Two-on-One to Back Take is a standing wrestling transition where you trap one of the opponent's arms with both hands (a Russian tie), break their posture across their centerline, and circle behind to seat-belt back control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

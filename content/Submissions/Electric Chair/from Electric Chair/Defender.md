@@ -33,13 +33,13 @@ description: "Defend against the Electric Chair in BJJ. Recognition cues, escape
     {
       "@type": "HowToStep",
       "name": "Grab attacker's lockdown foot and pry apart the figure-four ankle configuration",
-      "text": "When you have a free hand and can reach the lockdown configuration while maintaining some upper body base If successful: Breaking the lockdown eliminates the primary control mechanism and allows trapped leg extraction",
+      "text": "Before the split stretches you, when you have a free hand and can reach the lockdown while maintaining some upper body base If successful: Breaking the lockdown eliminates the primary control mechanism and allows trapped leg extraction",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Turn hips and roll into attacker to neutralize the perpendicular split",
-      "text": "When split pressure is building but has not yet reached maximum intensity If successful: Reduces the effectiveness of the perpendicular splitting angle and limits submission pressure",
+      "text": "When the split pressure begins: one try, and if it does not ease at once, tap If successful: Reduces the effectiveness of the perpendicular splitting angle and limits submission pressure",
       "position": 4
     }
   ],
@@ -83,7 +83,7 @@ description: "Defend against the Electric Chair in BJJ. Recognition cues, escape
       "name": "Electric Chair pressure keeps rising and you can't escape — what should you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately. The Electric Chair attacks the hip joint and groin where injury can occur rapidly and without adequate warning sensation. Unlike chokes which allow a brief period of defense before unconsciousness, the Electric Chair can cause a sudden groin tear or hip labral injury with just slightly more pressure than you can currently endure. There is no safe way to test your flexibility limits under live submission pressure. If the splitting pressure is significant and you cannot escape, tapping and resetting is always the correct decision."
+        "text": "Tap immediately. The Electric Chair attacks the hip joint and groin where injury can occur rapidly and without adequate warning sensation. The Electric Chair can cause a sudden groin tear or hip labral injury with just slightly more pressure than you can currently endure. There is no safe way to test your flexibility limits under live submission pressure. If the split stretches you and you cannot close it at once, tapping and resetting is always the correct decision."
       }
     },
     {
@@ -137,19 +137,19 @@ description: "Defend against the Electric Chair in BJJ. Recognition cues, escape
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Electric Chair from Electric Chair",
-      "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Electric-Chair"
+      "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Electric-Chair"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Electric-Chair-from-Electric-Chair/Defender"
+      "item": "https://bjjgraph.org/Submissions/Electric-Chair/from-Electric-Chair/Defender"
     }
   ]
 }
@@ -242,7 +242,7 @@ Defending the Electric Chair requires early recognition and immediate defensive 
 - Work systematically to break the lockdown configuration by addressing the foot triangle before attempting leg extraction
 - Never pull the trapped leg straight backward against the lockdown as this increases submission pressure on the hip
 - Maintain upper body control through crossface or shoulder pressure to limit attacker's ability to adjust angle
-- Time escape attempts for when the attacker adjusts grips rather than when they are applying maximum splitting pressure
+- Escape while the attacker still adjusts grips; once the split stretches you, make one try, and tap if it does not stop
 
 
 </section>
@@ -271,14 +271,14 @@ Defending the Electric Chair requires early recognition and immediate defensive 
 
 ### 3. Grab attacker's lockdown foot and pry apart the figure-four ankle configuration
 
-- **When to use**: When you have a free hand and can reach the lockdown configuration while maintaining some upper body base
+- **When to use**: Before the split stretches you, when you have a free hand and can reach the lockdown while maintaining some upper body base
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Breaking the lockdown eliminates the primary control mechanism and allows trapped leg extraction
 - **Risk**: Releasing upper body control to reach for foot may allow attacker to complete the Old School sweep
 
 ### 4. Turn hips and roll into attacker to neutralize the perpendicular split
 
-- **When to use**: When split pressure is building but has not yet reached maximum intensity
+- **When to use**: When the split pressure begins: one try, and if it does not ease at once, tap
 - **Targets**: [[Positions/Half Guard/Electric Chair]]
 - **If successful**: Reduces the effectiveness of the perpendicular splitting angle and limits submission pressure
 - **Risk**: May expose your back if attacker anticipates the roll and transitions to Truck position
@@ -294,7 +294,7 @@ Defending the Electric Chair requires early recognition and immediate defensive 
 <p class="section-subtitle">How do you escape Electric Chair from Electric Chair?</p>
 
 - Break lockdown figure-four by separating attacker's ankles, then extract trapped leg through circular knee movement to recover half guard top
-- Bridge and roll toward attacker to collapse the splitting angle, using momentum to scramble back to neutral half guard position
+- Before the split stretches you, bridge and roll toward attacker to collapse the splitting angle, using momentum to scramble back to neutral half guard position
 - Drive weight forward aggressively to flatten attacker against the mat, then systematically work to extract trapped leg through hip pressure and circular motion
 
 
@@ -357,7 +357,7 @@ Partner establishes lockdown and works through the Electric Chair setup sequence
 Partner attempts Electric Chair setup at 50% intensity. Defender practices immediate knee squeeze, forward weight driving, and lockdown disruption techniques to prevent the full submission from being established. Reset when either player achieves their objective.
 
 **Phase 3: Escape Under Pressure** - Escaping from partially established Electric Chair position
-Start with partner already in Electric Chair position with moderate splitting pressure applied. Defender practices escape techniques under progressively increasing resistance. Develop timing for escape windows and energy management during defensive sequences.
+Start with partner already in Electric Chair position, holding it without splitting. Defender practices escape techniques from there. When the partner begins to split, slowly, defender makes one try and taps if the stretch does not stop. Develop timing for escape windows and energy management during defensive sequences.
 
 **Phase 4: Counter-Attacks** - Transitioning from successful defense to offensive passing
 After successfully defending or escaping the Electric Chair, immediately transition to guard passing or counter-attacks. Develop the ability to chain escape into guard pass completion. Practice against full resistance in positional sparring from the Electric Chair starting position.

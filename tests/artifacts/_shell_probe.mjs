@@ -7,11 +7,11 @@ await p.waitForFunction(() => (window.__neural?.nodes || []).length > 1000, null
 await p.waitForTimeout(6500);
 const t0 = await p.evaluate(() => {
   const a = window.__neural;
-  const bar = document.querySelector(".ng-winbar > div");
   return {
     transport: !!document.querySelector("[data-transport]"),
-    meterGrad: bar ? getComputedStyle(bar).backgroundImage.slice(0, 60) : null,
-    labels: Array.from(document.querySelectorAll(".ng-winbar span")).map((s) => s.textContent).filter((t) => t === "Win" || t === "Lose"),
+    // (the win/lose bar's two rows went with the bar, v1.415.0: they matched nothing. What it printed is on the cards and in the seat row)
+    cardWins: Array.from(document.querySelectorAll('[data-choice-group="you"] [data-choice-win]')).map((e) => e.textContent.trim()),
+    stateWin: a.currentWinView().text,
     paused: a.paused,
     clockArmed: a._decision ? a._decision.remaining : null,
   };

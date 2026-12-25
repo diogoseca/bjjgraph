@@ -4,7 +4,7 @@
 
 ---
 title: "Carni Bottom | BJJ Position Guide | BJJ Graph"
-description: "Carni bottom perspective: Use the guard and shoulder connection to bring the opponent close before moving the high leg. Manage the shoulder and neck line with a forearm frame as the leg clears the head."
+description: "In Carni Bottom, draw them close by the shoulder before you move the high leg. Frame at shoulder and neck as it clears the head, and keep the triceps held."
 ---
 
 
@@ -97,7 +97,7 @@ description: "Carni bottom perspective: Use the guard and shoulder connection to
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Carni Bottom",
-  "description": "Carni bottom perspective: Use the guard and shoulder connection to bring the opponent close before moving the high leg. Manage the shoulder and neck line with a forearm frame as the leg clears the head.",
+  "description": "In Carni Bottom, draw them close by the shoulder before you move the high leg. Frame at shoulder and neck as it clears the head, and keep the triceps held.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -122,13 +122,13 @@ description: "Carni bottom perspective: Use the guard and shoulder connection to
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Carni Bottom",
-      "item": "https://bjjgraph.org/Positions/Carni-Bottom"
+      "item": "https://bjjgraph.org/Positions/Rubber-Guard/Carni/Bottom"
     }
   ]
 }

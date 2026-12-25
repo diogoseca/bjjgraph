@@ -1,6 +1,6 @@
 {
   "name": "Bow and Arrow Choke from Body Triangle",
-  "description": "Master the bow and arrow choke from body triangle in BJJ. Learn deep collar grip mechanics, body extension finishing details, and proven defensive strategies.",
+  "description": "The Bow and Arrow Choke from Body Triangle locks your legs round them to stop a turn. Feed the collar grip, move your other hand to the far leg and extend.",
   "tags": [
     "bjj",
     "submission",
@@ -132,7 +132,7 @@
   ],
   "attacker": {
     "name": "from Body Triangle Attacker",
-    "description": "Step-by-step guide to finishing the bow and arrow choke from body triangle. Covers collar grip setup, leg extension mechanics, and countering defensive responses.",
+    "description": "The Body Triangle holds them so both your hands can work on the Bow and Arrow Choke. Feed four fingers deep in the far collar, then grip the pants and arch.",
     "overview": "Executing the Bow and Arrow Choke from Body Triangle requires establishing a deep cross-collar grip while maintaining the security of your body triangle lock. The key advantage of this variant is that your legs handle positional retention entirely, freeing both hands for choke setup and finishing without the grip-fighting compromises required when using standard hooks. The sequence demands precise timing—feeding the collar grip during a moment when your opponent is focused on managing the triangle's breathing restriction rather than protecting their collar. Once the collar is secured deep behind the neck and the far leg is controlled, the finish becomes a coordinated extension of your entire body against two fixed anchor points.",
     "key_principles": [
       "Feed the collar grip deep behind the neck with four fingers inside, knuckles pressing against the cervical spine—shallow grips on the collar fabric produce jaw crushers instead of blood chokes",
@@ -188,8 +188,8 @@
       },
       {
         "step_number": 7,
-        "action": "Complete the finish with full extension",
-        "description": "Arch your back fully and extend into a straight body line, driving maximum pressure through the collar across both carotid arteries. The body triangle amplifies the finish by preventing any hip rotation or turning escape. Maintain steady pressure and wait for the tap—do not pulse or jerk the choke.",
+        "action": "Complete the finish with a slow extension",
+        "description": "Arch your back slowly and straighten your body until the collar has closed both sides of the neck, and no further. The body triangle amplifies the finish by preventing any hip rotation or turning escape. Maintain steady pressure and wait for the tap—do not pulse or jerk the choke. Let go of the collar at once at the tap, or if they go limp or quiet.",
         "timing": "3-5 seconds of progressive pressure to allow tap"
       }
     ],
@@ -264,7 +264,7 @@
       },
       {
         "phase": "Live Application",
-        "focus": "Competition-speed execution with safety awareness",
+        "focus": "Execution against full resistance, with a slow squeeze",
         "description": "Start from back control and work to establish body triangle, then hunt for the bow and arrow finish against full resistance. Partner uses all available defenses and escapes. Focus on recognizing the right moment to commit to the choke versus maintaining position when the setup is not available."
       }
     ],
@@ -434,7 +434,7 @@
   },
   "defender": {
     "name": "from Body Triangle Defender",
-    "description": "Defend and escape the bow and arrow choke from body triangle. Recognition cues, grip stripping sequences, and escape timing to survive this dominant back attack.",
+    "description": "Defending the Bow and Arrow Choke from Body Triangle starts at your collar. Keep a hand on it, tuck the chin and use both hands to strip their grip.",
     "overview": "Defending the Bow and Arrow Choke from Body Triangle is among the most challenging defensive scenarios in gi BJJ because you face simultaneous threats from the body triangle's breathing restriction and the collar choke's arterial compression. Early recognition is essential—once both grips are established and the attacker begins extending, the window for successful defense closes rapidly. Your defensive priorities must be carefully sequenced: protect the collar first to prevent the choke grip from being set, then work to strip any established grip, and only then address the body triangle. Attempting to clear the triangle while the collar grip is active typically results in being choked during the escape attempt because both hands leave the neck undefended.",
     "key_principles": [
       "Collar defense is the first priority—keep at least one hand controlling your own collar to block deep grip insertion at all times",

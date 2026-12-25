@@ -74,7 +74,7 @@ type Any = any
  *     never does, because the auto-retarget is suppressed while paused. Measured on this very
  *     URL: node bottom 371 against a card top of 366 — the node sat 5px INSIDE the card.
  *
- * Rails: __neural._urlSeeded, ._urlSeedIdx, ._urlSeedRole, ._played, ._pastRolls, .paused
+ * Rails: __neural._urlSeeded, ._played, ._pastRolls, .paused
  */
 
 const arrival = async (page: Page) => {

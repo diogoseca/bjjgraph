@@ -4,7 +4,7 @@
 
 ---
 title: "Calf Slicer from Truck Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Calf Slicer from Truck in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Caught in the Truck, straighten your leg to take the squeeze out of the Calf Slicer. Then clear the foot on your hip or roll into them to undo the twist."
 ---
 
 
@@ -33,13 +33,13 @@ description: "How to defend against Calf Slicer from Truck in BJJ. Recognition, 
     {
       "@type": "HowToStep",
       "name": "Clear the boot (attacker's foot on your hip) to destabilize truck control",
-      "text": "When you have at least one hand free and the compression is not yet at tap-level intensity - this is a preventive defense that removes the positional foundation rather than fighting the submission directly If successful: Removes the torque engine of the truck position; without boot pressure, attacker loses the ability to maintain hip twist and prevent your escape movements",
+      "text": "When you have at least one hand free and the shin wedge is not yet locked in - this is a preventive defense that removes the positional foundation rather than fighting the submission directly If successful: Removes the torque engine of the truck position; without boot pressure, attacker loses the ability to maintain hip twist and prevent your escape movements",
       "position": 3
     },
     {
       "@type": "HowToStep",
-      "name": "Tap early when compression reaches dangerous threshold",
-      "text": "When you feel sharp knee pain, when the compression is fully locked with heel pinned to hamstring and shin wedge deep, or when you cannot initiate any defensive movement If successful: Prevents injury to calf muscle, knee ligaments, and avoids compartment syndrome risk",
+      "name": "Tap early, once the slicer is locked",
+      "text": "When the shin is wedged deep with your heel pinned to your hamstring, or when you cannot start to straighten the leg; do not wait for knee pain If successful: Prevents injury to calf muscle, knee ligaments, and avoids compartment syndrome risk",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "How to defend against Calf Slicer from Truck in BJJ. Recognition, 
       "name": "When should you tap to a calf slicer instead of defending, and why tap early on compressions?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when: you feel sharp knee pain (indicating ligament stress rather than muscle compression), when your heel is fully pinned to your hamstring with the shin wedge deep and you cannot initiate any leg extension, or when you feel numbness or unusual tightness in the calf that suggests vascular compromise. Early tapping is especially important for compression submissions because tissue damage can occur before pain becomes unbearable. Unlike chokes where you lose consciousness as a natural failsafe, or joint locks where pain escalates clearly before the break, calf slicers can tear muscle fibers at compression levels that some practitioners can tolerate through pain. Compartment syndrome can also develop from sustained compression without obvious external trauma. The cost of tapping early is a positional reset; the cost of tapping late can be weeks or months of rehabilitation."
+        "text": "Tap immediately when the shin is wedged deep, your heel is pinned to your hamstring and you cannot initiate any leg extension. If you already feel sharp knee pain or numbness in the calf, you are late: tap at once. Early tapping is especially important for compression submissions because tissue damage can occur before pain becomes unbearable. Calf slicers can tear muscle fibers at compression levels that some practitioners can tolerate through pain. Compartment syndrome can also develop from sustained compression without obvious external trauma. The cost of tapping early is a positional reset; the cost of tapping late can be weeks or months of rehabilitation."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "How to defend against Calf Slicer from Truck in BJJ. Recognition, 
       "name": "Calf slicer partly set from truck: what defensive sequence gives the best chance of escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The optimal defensive sequence is: (1) Immediately begin extending your trapped leg with controlled force to prevent full compression from being established, (2) Simultaneously tuck your chin and protect your far arm against your body to prevent the Twister transition that leg extension enables, (3) Use your free hand to fight the attacker's heel grip - if you can strip their grip on your heel, the compression mechanism is broken even if the shin wedge remains, (4) Work to clear the boot pressure on your hip with whatever hand becomes available, (5) Once boot is cleared and leg is extended, use the improved hip mobility to rotate back to neutral alignment, and (6) Extract your leg from the remaining entanglement and recover to half guard or turtle. This sequence addresses threats in order of urgency: immediate submission, secondary submission transition, positional control, and finally position recovery."
+        "text": "The optimal defensive sequence is: (1) Immediately begin extending your trapped leg with controlled force to prevent full compression from being established, (2) Simultaneously tuck your chin and protect your far arm against your body to prevent the Twister transition that leg extension enables, (3) Use your free hand to fight the attacker's heel grip - if you can strip their grip on your heel, the compression mechanism is broken even if the shin wedge remains, (4) Work to clear the boot pressure on your hip with whatever hand becomes available, (5) Once boot is cleared and leg is extended, use the improved hip mobility to rotate back to neutral alignment, and (6) Extract your leg from the remaining entanglement and recover to half guard or turtle. If the leg does not start to straighten at the first try, or your heel is pinned to your hamstring, stop there and tap. This sequence addresses threats in order of urgency: immediate submission, secondary submission transition, positional control, and finally position recovery."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "How to defend against Calf Slicer from Truck in BJJ. Recognition, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Calf Slicer from Truck Defender",
-  "description": "How to defend against Calf Slicer from Truck in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Caught in the Truck, straighten your leg to take the squeeze out of the Calf Slicer. Then clear the foot on your hip or roll into them to undo the twist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Calf Slicer from Truck in BJJ. Recognition, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Calf Slicer from Truck",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Truck"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Truck"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Calf-Slicer-from-Truck/Defender"
+      "item": "https://bjjgraph.org/Submissions/Calf-Slicer/from-Truck/Defender"
     }
   ]
 }
@@ -191,7 +191,7 @@ Defending the calf slicer from truck requires addressing two simultaneous proble
 - **Straighten With Purpose** - Extend your trapped leg to relieve compression, but immediately address the Twister threat this creates by protecting your neck and far arm
 - **Address Boot Pressure** - The attacker's boot (foot on your hip) is the engine of the truck position; clearing it destabilizes their entire control structure
 - **Don't Panic Pull** - Yanking your leg explosively to escape can cause self-injury if the shin wedge is locked in; use controlled, progressive leg extension
-- **Protect Your Knee** - If you feel sharp knee pain rather than calf compression, tap immediately; knee ligament damage has far worse consequences than calf bruising
+- **Protect Your Knee** - Tap when the shin is wedged deep and you cannot start to straighten the leg. If your knee already hurts, you are late: knee ligament damage has far worse consequences than calf bruising
 - **Create Sequential Escapes** - Address the submission threat first (leg extension), then the position (boot clearing, hip realignment), then recover guard
 
 
@@ -221,14 +221,14 @@ Defending the calf slicer from truck requires addressing two simultaneous proble
 
 ### 3. Clear the boot (attacker's foot on your hip) to destabilize truck control
 
-- **When to use**: When you have at least one hand free and the compression is not yet at tap-level intensity - this is a preventive defense that removes the positional foundation rather than fighting the submission directly
+- **When to use**: When you have at least one hand free and the shin wedge is not yet locked in - this is a preventive defense that removes the positional foundation rather than fighting the submission directly
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Removes the torque engine of the truck position; without boot pressure, attacker loses the ability to maintain hip twist and prevent your escape movements
 - **Risk**: Reaching for the boot with your hand temporarily reduces your ability to defend upper body attacks and may expose your neck if attacker transitions to choke
 
-### 4. Tap early when compression reaches dangerous threshold
+### 4. Tap early, once the slicer is locked
 
-- **When to use**: When you feel sharp knee pain, when the compression is fully locked with heel pinned to hamstring and shin wedge deep, or when you cannot initiate any defensive movement
+- **When to use**: When the shin is wedged deep with your heel pinned to your hamstring, or when you cannot start to straighten the leg; do not wait for knee pain
 - **Targets**: [[game-over]]
 - **If successful**: Prevents injury to calf muscle, knee ligaments, and avoids compartment syndrome risk
 - **Risk**: No physical risk - the only cost is the positional reset; this is always the correct choice when escape is no longer mechanically viable
@@ -243,8 +243,8 @@ Defending the calf slicer from truck requires addressing two simultaneous proble
 
 <p class="section-subtitle">How do you escape Calf Slicer from Truck?</p>
 
-- Straighten the trapped leg forcefully while simultaneously protecting your neck and far arm from the Twister transition, then work to clear the boot pressure and recover to half guard or turtle
-- Roll toward the attacker with committed momentum to break the hip twist, accepting the scramble and using the rotation to either recover guard or reach turtle position before they can re-establish the truck
+- Before the shin wedge is locked in, straighten the trapped leg forcefully while simultaneously protecting your neck and far arm from the Twister transition, then work to clear the boot pressure and recover to half guard or turtle
+- Before the shin wedge is locked in, roll toward the attacker with committed momentum to break the hip twist, accepting the scramble and using the rotation to either recover guard or reach turtle position before they can re-establish the truck
 - Clear the boot (attacker's foot on your hip) using your free hand, then use the resulting space to rotate your hips back to neutral alignment and extract your leg from the entanglement to recover half guard
 
 
@@ -262,7 +262,7 @@ Straighten the trapped leg early before full compression is established, prevent
 
 ### → [[Positions/Half Guard]]
 
-Successfully roll toward attacker or clear boot pressure to break the truck structure, then use the resulting scramble to recover half guard with your hips squared and knee shield established
+Before the shin wedge is locked in, roll toward attacker or clear boot pressure to break the truck structure, then use the resulting scramble to recover half guard with your hips squared and knee shield established
 
 
 
@@ -316,7 +316,7 @@ Partner establishes truck and slowly initiates the calf slicer setup sequence. D
 Partner applies the calf slicer at 30% resistance. Defender practices the coordinated defensive response: extending the trapped leg while simultaneously tucking chin and protecting the far arm. Isolate each component first (leg extension alone, then upper body protection alone), then combine them into a single defensive action. Partner provides feedback on timing and coordination. Build the muscle memory for the dual-action defense.
 
 **Phase 3: Escape Sequencing Under Pressure** - Complete escape paths from partial and full calf slicer
-Partner applies the calf slicer at 50-70% resistance from various stages (early setup, partial compression, near-full lock). Defender practices the full escape sequence: address submission, protect against Twister, clear boot, recover position. Develop decision-making about when to straighten versus when to roll versus when to tap. Partner alternates between holding the slicer and transitioning to Twister to train the dilemma defense.
+Partner sets the calf slicer at various stages (early setup, shin wedged, near-full lock) and holds it there without pressing; from the near-full lock you tap. Defender practices the full escape sequence: address submission, protect against Twister, clear boot, recover position. Develop decision-making about when to straighten versus when to roll versus when to tap. Partner alternates between holding the slicer and transitioning to Twister to train the dilemma defense.
 
 **Phase 4: Live Positional Defense** - Defending the full truck attack system including calf slicer
 Full positional sparring from truck bottom against partner using the complete truck submission chain: calf slicer, Twister, Banana Split, and back control transitions. Defender must navigate the dilemma framework under realistic conditions, making real-time decisions about which defense to prioritize. Track tap rates and escape rates to measure improvement. Develop the composure to defend systematically under the psychological pressure of multiple threats.

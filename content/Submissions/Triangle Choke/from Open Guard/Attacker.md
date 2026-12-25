@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from Open Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Learn to execute the Triangle Choke from Open Guard. Step-by-step guide covering grip setup, angle creation, leg shooting mechanics, and finishing details for BJJ."
+description: "The Triangle Choke from Open Guard needs the angle before the lock. Tuck your foot to close the figure four, turn further and squeeze your knees together."
 ---
 
 
@@ -57,7 +57,7 @@ description: "Learn to execute the Triangle Choke from Open Guard. Step-by-step 
     {
       "@type": "HowToStep",
       "name": "Apply finishing squeeze pressure",
-      "text": "Squeeze your knees together to compress both carotid arteries simultaneously while pulling the opponent's head down with overhook control on the back of their head or by gripping your own shin. Elevate your hips slightly to increase the compressive force against the neck. Apply steady, progressive pressure rather than explosive squeezing—the blood choke takes effect within 4-6 seconds of full bilateral compression on the carotids.",
+      "text": "Squeeze your knees together to compress both carotid arteries simultaneously while pulling the opponent's head down with overhook control on the back of their head or by gripping your own shin. Elevate your hips slightly to increase the compressive force against the neck. Apply steady, progressive pressure rather than explosive squeezing. Once both sides of the neck are closed, hold and add nothing: from there a few seconds are enough to pass out. Open your legs at once at the tap, or if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -130,7 +130,7 @@ description: "Learn to execute the Triangle Choke from Open Guard. Step-by-step 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from Open Guard Attacker",
-  "description": "Learn to execute the Triangle Choke from Open Guard. Step-by-step guide covering grip setup, angle creation, leg shooting mechanics, and finishing details for BJJ.",
+  "description": "The Triangle Choke from Open Guard needs the angle before the lock. Tuck your foot to close the figure four, turn further and squeeze your knees together.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Learn to execute the Triangle Choke from Open Guard. Step-by-step 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Triangle Choke from Open Guard",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Open-Guard"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Open-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-Open-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-Open-Guard/Attacker"
     }
   ]
 }
@@ -296,7 +296,7 @@ The Triangle from Open Guard Attacker position focuses on systematically isolati
 4. **Shoot the choking leg over opponent's shoulder**: With the angle established and arm isolated, explosively shoot your leg on the collar-grip side over the opponent's shoulder, draping your calf across the back of their neck. Your hamstring should contact the side of their neck while your calf presses against the opposite side. Keep your other leg positioned across their back or hip to prepare for closing the triangle lock. Time this shot when the opponent is off-balanced or reaching forward. (Timing: 0.5-1 second explosive movement)
 5. **Lock the triangle figure-four configuration**: Close the triangle by tucking the foot of your choking leg into the pit of your opposite knee, creating a figure-four lock around the opponent's neck and trapped arm. Immediately pull down on the back of their head with both hands to prevent any posturing attempt. The lock should be tight with your inner thigh pressing firmly against one side of their neck and your calf pressing against the other side. (Timing: 1-2 seconds after leg shot)
 6. **Cut the finishing angle perpendicular to opponent**: Pivot your hips to sharpen the perpendicular angle relative to the opponent's shoulder line. Walk your shoulders away from the opponent while keeping your hips connected to their neck. This angle adjustment is the single most important finishing detail—it rotates the choking leg deeper across the carotid artery and eliminates the space that would otherwise allow the opponent to breathe or create defensive frames. (Timing: 1-3 seconds of controlled repositioning)
-7. **Apply finishing squeeze pressure**: Squeeze your knees together to compress both carotid arteries simultaneously while pulling the opponent's head down with overhook control on the back of their head or by gripping your own shin. Elevate your hips slightly to increase the compressive force against the neck. Apply steady, progressive pressure rather than explosive squeezing—the blood choke takes effect within 4-6 seconds of full bilateral compression on the carotids. (Timing: 4-8 seconds of sustained progressive pressure for the tap)
+7. **Apply finishing squeeze pressure**: Squeeze your knees together to compress both carotid arteries simultaneously while pulling the opponent's head down with overhook control on the back of their head or by gripping your own shin. Elevate your hips slightly to increase the compressive force against the neck. Apply steady, progressive pressure rather than explosive squeezing. Once both sides of the neck are closed, hold and add nothing: from there a few seconds are enough to pass out. Open your legs at once at the tap, or if they go limp or quiet. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>

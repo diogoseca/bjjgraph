@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, barTakes, journey } from "../dsl"
 
 /**
  * IN MASTER THE GAME THE MAP RINGS ONLY THE OPEN CARD'S PLACE (RINGS1, v1.404.1). The owner, 17 Dec 2026, on a frame of a
@@ -39,6 +39,7 @@ const SEAT = "Mount|Bottom"
 const PLACES = ["Mount|Bottom", "Side Control|Bottom", "Closed Guard|Bottom"]
 
 async function press(page: Page, selector: string, what: string, touch: boolean, scroll = true) {
+  await barTakes(page)
   if (selector !== "[data-master-list]" && await page.locator("[data-master-dock]").isVisible() && !(await page.locator(selector).first().isVisible())) await journey(page).masterList()
   if (scroll) await page.locator(selector).first().scrollIntoViewIfNeeded()
   const at = await page.evaluate((sel) => {
@@ -116,7 +117,7 @@ async function openCloze(page: Page, touch: boolean) {
   await expect(page.locator(`[data-master-row="${SEAT}"]`).first(), "the place's row is painted").toBeVisible({ timeout: 30_000 })
   await press(page, `[data-master-row="${SEAT}"]`, "the place's row", touch)
   await expect(page.locator(`[data-cloze="${SEAT}"]`), "its cloze is open").toBeVisible()
-  for (let i = 0; i < 4 && (await page.locator("[data-reward-close]").isVisible()); i++) { await press(page, "[data-reward-close]", "put the earned reward away", touch, false); await page.waitForTimeout(150) }
+  for (let i = 0; i < 4 && (await heldReward(page)); i++) { await press(page, "[data-reward-close]", "put the earned reward away", touch, false); await page.waitForTimeout(150) }
 }
 
 /** what the last frame rang (`_lastSessionRings`), the open card and its place (the half its side names), the session's places,

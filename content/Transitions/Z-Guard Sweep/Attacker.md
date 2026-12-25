@@ -4,7 +4,7 @@
 
 ---
 title: "Z-Guard Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Z-Guard Sweep in BJJ. Complete attacker guide covering knee shield mechanics, grip strategy, timing, and follow-through to achieve side control from half guard bottom."
+description: "The Z-Guard Sweep needs no underhook. Grip the far collar or sleeve, hip escape to an angle, push the knee shield into their shoulder as you pull, then follow."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Execute the Z-Guard Sweep in BJJ. Complete attacker guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Z-Guard Sweep Attacker",
-  "description": "Execute the Z-Guard Sweep in BJJ. Complete attacker guide covering knee shield mechanics, grip strategy, timing, and follow-through to achieve side control from half guard bottom.",
+  "description": "The Z-Guard Sweep needs no underhook. Grip the far collar or sleeve, hip escape to an angle, push the knee shield into their shoulder as you pull, then follow.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the Z-Guard Sweep in BJJ. Complete attacker guide covering
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

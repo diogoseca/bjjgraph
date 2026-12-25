@@ -4,7 +4,7 @@
 
 ---
 title: "Dead Orchard Control Bottom | BJJ Position Guide | BJJ Graph"
-description: "Dead Orchard Control bottom perspective: Bring the shoulders close before climbing the legs; reaching for a distant head leaves the guard loose. Confirm that both shoulders remain inside the high leg triangle rather than treating a one-arm triangle as Dead Orchard."
+description: "For Dead Orchard Control Bottom, bring their shoulders close before you climb your legs. Check that both shoulders are inside, then control an elbow."
 ---
 
 
@@ -91,7 +91,7 @@ description: "Dead Orchard Control bottom perspective: Bring the shoulders close
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Dead Orchard Control Bottom",
-  "description": "Dead Orchard Control bottom perspective: Bring the shoulders close before climbing the legs; reaching for a distant head leaves the guard loose. Confirm that both shoulders remain inside the high leg triangle rather than treating a one-arm triangle as Dead Orchard.",
+  "description": "For Dead Orchard Control Bottom, bring their shoulders close before you climb your legs. Check that both shoulders are inside, then control an elbow.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -116,13 +116,13 @@ description: "Dead Orchard Control bottom perspective: Bring the shoulders close
       "@type": "ListItem",
       "position": 2,
       "name": "Positions",
-      "item": "https://bjjgraph.org/Positions/"
+      "item": "https://bjjgraph.org/Positions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Dead Orchard Control Bottom",
-      "item": "https://bjjgraph.org/Positions/Dead-Orchard-Control-Bottom"
+      "item": "https://bjjgraph.org/Positions/Dead-Orchard-Control/Bottom"
     }
   ]
 }

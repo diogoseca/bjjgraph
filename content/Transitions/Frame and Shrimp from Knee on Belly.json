@@ -1,7 +1,7 @@
 {
   "name": "Frame and Shrimp from Knee on Belly",
   "summary": "Frame and Shrimp from Knee on Belly is a fundamental bottom escape where the trapped player frames against the controlling knee and hip, then bridges and shrimps to displace their hips laterally and recover half guard.",
-  "description": "Master the Frame and Shrimp escape from Knee on Belly in BJJ. Complete guide covering framing technique, hip escape mechanics, and half guard recovery.",
+  "description": "Frame and Shrimp from Knee on Belly braces on their knee and hip. You turn toward them, bridge and slide your hips away until your knee gets inside.",
   "tags": [
     "bjj",
     "escape",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Frame and Shrimp from Knee on Belly Attacker",
-    "description": "Learn how to execute the Frame and Shrimp escape from Knee on Belly as the bottom player. Step-by-step guide covering framing mechanics, hip escape timing, and half guard recovery.",
+    "description": "In Frame and Shrimp from Knee on Belly you frame, turn onto your side, bridge and shrimp. The near knee goes in and your legs lock up Half Guard.",
     "overview": "As the bottom player executing the Frame and Shrimp escape, your objective is to systematically dismantle the opponent's Knee on Belly control through disciplined framing and precise hip escape mechanics. This technique requires composure under extreme pressure — the opponent's knee is driving into your diaphragm, making breathing difficult and creating urgency that tempts panicked reactions. Your success depends on executing a structured sequence: establish frames to manage pressure, bridge to create momentary space, shrimp your hips away from the knee, and insert your leg to recover half guard. Each phase must be executed with technical precision rather than desperate strength, as the opponent is actively working to maintain their dominant position and will exploit extended arms, poor timing, or incomplete movement.",
     "key_principles": [
       "Frame on the opponent's knee and hip simultaneously to create structural resistance against downward pressure before attempting any escape movement",
@@ -137,7 +137,7 @@
       {
         "step_number": 2,
         "action": "Turn to your side",
-        "description": "Rotate your body to face away from the opponent's knee pressure, turning onto your near-side hip. This reduces the surface area exposed to the crushing knee pressure and creates the hip angle necessary for effective shrimping. Your shoulders should angle toward the mat on the side away from the knee. This rotation is the prerequisite for all subsequent escape movement."
+        "description": "Rotate your body to face the opponent, turning onto your near-side hip. This reduces the surface area exposed to the crushing knee pressure and creates the hip angle necessary for effective shrimping. Your near-side shoulder goes to the mat. This rotation is the prerequisite for all subsequent escape movement."
       },
       {
         "step_number": 3,
@@ -194,7 +194,7 @@
       {
         "error": "Attempting to hip escape while remaining flat on your back instead of turning to your side first",
         "consequence": "Hip escape mechanics are severely compromised when flat — the hips cannot generate meaningful lateral movement without the rotation that comes from being on your side. The escape stalls and the opponent re-settles weight.",
-        "correction": "Always rotate to your side before shrimping. Turn your body to face away from the knee, placing your weight on the near-side hip. This rotation activates the correct hip musculature for lateral escape movement."
+        "correction": "Always rotate to your side before shrimping. Turn your body to face the opponent, placing your weight on the near-side hip. This rotation activates the correct hip musculature for lateral escape movement."
       },
       {
         "error": "Shrimping directly into the opponent's knee instead of away from it",
@@ -388,7 +388,7 @@
   },
   "defender": {
     "name": "Frame and Shrimp from Knee on Belly Defender",
-    "description": "Defend against the Frame and Shrimp escape from Knee on Belly. Top player strategies for maintaining position, following hip escapes, and transitioning to mount.",
+    "description": "Against Frame and Shrimp from Knee on Belly, hop your knee along with their body and hold a collar, belt or wrist. When they shrimp, step over to mount.",
     "overview": "As the top player defending against the Frame and Shrimp escape from Knee on Belly, your objective is to maintain your dominant position by anticipating and neutralizing the bottom player's escape mechanics. The Frame and Shrimp is one of the most fundamental KOB escapes, relying on frames against your knee and hip followed by coordinated hip escape movement. Your defense revolves around three primary strategies: preventing effective frames from being established through grip control, following hip escape movement to maintain knee contact on the torso, and capitalizing on escape attempts by transitioning to mount or re-establishing pressure. Understanding the mechanics of this escape allows you to predict its initiation and respond with weight adjustments, grip changes, and positional transitions that either maintain your KOB or advance to an even more dominant position.",
     "key_principles": [
       "Maintain constant forward pressure through the knee to limit the bottom player's ability to create effective frames and generate hip escape movement",

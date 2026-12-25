@@ -4,7 +4,7 @@
 
 ---
 title: "Arm in Guillotine | BJJ Submission Family | BJJ Graph"
-description: "Master Arm in Guillotine in BJJ. High-percentage front headlock choke with trapped arm. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%. Complete safety guide included."
+description: "The Arm in Guillotine is a front headlock choke with one of the opponent's arms caught inside the grip, so that hand cannot fight the choke."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Arm in Guillotine in BJJ. High-percentage front headlock ch
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   "name": "Arm in Guillotine",
-  "description": "Master Arm in Guillotine in BJJ. High-percentage front headlock choke with trapped arm. Success rates: Beginner 35%, Intermediate 50%, Advanced 65%. Complete safety guide included.",
+  "description": "The Arm in Guillotine is a front headlock choke with one of the opponent\u0027s arms caught inside the grip, so that hand cannot fight the choke.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Arm in Guillotine in BJJ. High-percentage front headlock ch
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Arm in Guillotine", "item": "https://bjjgraph.org/Submissions/Arm-in-Guillotine" }
   ]
 }
@@ -99,7 +99,7 @@ description: "Master Arm in Guillotine in BJJ. High-percentage front headlock ch
   "@type": "DefinedTerm",
   "name": "Arm in Guillotine",
   "description": "The Arm in Guillotine is a front-headlock blood choke that wraps the opponent's neck while trapping one of their arms inside the lock, removing their defensive hand-fighting and tightening carotid compression for a higher-percentage finish.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

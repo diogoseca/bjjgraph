@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Kimura from Side Control in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Under a Side Control Kimura, glue your near elbow to your ribs. Hold your belt before the elbow lifts, or turn toward their legs to ease the shoulder."
 ---
 
 
@@ -39,7 +39,7 @@ description: "How to defend against Kimura from Side Control in BJJ. Recognition
     {
       "@type": "HowToStep",
       "name": "Bridge and roll toward the Kimura side to reverse position",
-      "text": "When the attacker commits their weight to the arm attack and sacrifices their side control base, creating vulnerability to the bridge and roll reversal If successful: Reverses the position entirely, potentially ending in top position or at minimum recovering guard while the attacker loses their grip",
+      "text": "Before the arm turns, when the attacker commits their weight to the arm attack and sacrifices their side control base, creating vulnerability to the bridge and roll reversal If successful: Reverses the position entirely, potentially ending in top position or at minimum recovering guard while the attacker loses their grip",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "How to defend against Kimura from Side Control in BJJ. Recognition
       "name": "Kimura, you are caught: when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap when you feel the combination of elbow elevation and rotational pressure beginning to stress the shoulder joint, particularly if your escape attempts have failed and the attacker has secured hip control with their knee. Warning signals include sharp pain in the anterior shoulder, the feeling of your arm being pushed past its natural range of motion, and the inability to prevent further rotation. Never try to tough it out once genuine shoulder stress is present - the joint can dislocate suddenly without gradual warning. In training, always err on the side of tapping early."
+        "text": "You should tap when you feel the combination of elbow elevation and rotational pressure beginning to stress the shoulder joint and you cannot stop it at once. The signals are rotation you cannot stop and an arm that is being pushed toward the end of its range. Do not wait for sharp pain. Never try to tough it out once genuine shoulder stress is present - the joint can dislocate suddenly without gradual warning. Always err on the side of tapping early."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "How to defend against Kimura from Side Control in BJJ. Recognition
       "name": "Late-stage Kimura, elbow already lifted: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In a late-stage Kimura with elevation already applied, your options are limited and you must act decisively. If there is any space, roll your entire body in the direction the attacker is rotating your arm - essentially rolling with the submission to relieve pressure while creating a scramble. If you cannot roll, tap immediately rather than risking shoulder injury. Never attempt to muscle out of a late-stage Kimura with pure strength, as the mechanical disadvantage is too great and you risk catastrophic shoulder damage. The key lesson is that late-stage defense is emergency defense - the real battle was lost when the grip and elevation were established."
+        "text": "In a late-stage Kimura with elevation already applied, your options are limited and you must act decisively. If there is any space, roll your entire body in the direction the attacker is rotating your arm - essentially rolling with the submission to relieve pressure while creating a scramble. One try: if you cannot roll at once or your arm still turns, tap immediately rather than risking shoulder injury. Never attempt to muscle out of a late-stage Kimura with pure strength, as the mechanical disadvantage is too great and you risk catastrophic shoulder damage. The key lesson is that late-stage defense is emergency defense - the real battle was lost when the grip and elevation were established."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "How to defend against Kimura from Side Control in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Side Control Defender",
-  "description": "How to defend against Kimura from Side Control in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Under a Side Control Kimura, glue your near elbow to your ribs. Hold your belt before the elbow lifts, or turn toward their legs to ease the shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Kimura from Side Control in BJJ. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kimura from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Kimura-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Kimura/from-Side-Control/Defender"
     }
   ]
 }
@@ -189,7 +189,7 @@ description: "How to defend against Kimura from Side Control in BJJ. Recognition
 
 <section id="overview" class="content-section">
 
-Defending the Kimura from Side Control requires immediate recognition and proactive countermeasures, as the submission can be secured rapidly once the figure-four grip is established. The bottom player faces a compounding problem: the dominant side control position already restricts movement, and the Kimura grip adds a direct joint attack on top of positional disadvantage. Successful defense demands understanding the sequential stages of the attack, because each stage has different defensive priorities and escape windows. Early-stage defense focuses on preventing arm isolation and grip establishment through elbow connection and hand fighting. Mid-stage defense involves breaking the figure-four grip or preventing elevation through body positioning and grip defense. Late-stage defense requires emergency measures including turning into the attacker, rolling with the submission, or tapping before injury occurs. The defender must internalize that passive resistance leads to submission - active defense with systematic grip fighting and body movement is essential. The Kimura defense is also deeply connected to side control escape fundamentals, as many successful defenses transition directly into guard recovery or positional reversals.
+Defending the Kimura from Side Control requires immediate recognition and proactive countermeasures, as the submission can be secured rapidly once the figure-four grip is established. The bottom player faces a compounding problem: the dominant side control position already restricts movement, and the Kimura grip adds a direct joint attack on top of positional disadvantage. Successful defense demands understanding the sequential stages of the attack, because each stage has different defensive priorities and escape windows. Early-stage defense focuses on preventing arm isolation and grip establishment through elbow connection and hand fighting. Mid-stage defense involves breaking the figure-four grip or preventing elevation through body positioning and grip defense. Late-stage defense is one try, at once: turn into the attacker or roll with the submission. If the arm still turns, tap immediately. The defender must internalize that passive resistance leads to submission - active defense with systematic grip fighting and body movement is essential. The Kimura defense is also deeply connected to side control escape fundamentals, as many successful defenses transition directly into guard recovery or positional reversals.
 
 **Opponent's Starting Position**: [[Positions/Side Control]] (Top)
 
@@ -251,7 +251,7 @@ Defending the Kimura from Side Control requires immediate recognition and proact
 - Turn into the attacker (toward their legs) as your primary escape direction, reducing rotational pressure on the shoulder while creating back take opportunities
 - Maintain a strong connection between your trapped arm and your own body using belt grips, pants grips, or clasping your hands together
 - Time your explosive escape attempts during the attacker's transitions between control phases, when their weight distribution shifts
-- Never allow both elevation and rotation to be applied simultaneously - block one vector and the submission cannot finish
+- Never allow both elevation and rotation to be applied simultaneously - block one of them early, and tap when the shoulder is loaded and you cannot stop it
 - Accept the loss of side control position if necessary to save the arm - guard recovery is always preferable to shoulder injury
 
 
@@ -288,7 +288,7 @@ Defending the Kimura from Side Control requires immediate recognition and proact
 
 ### 4. Bridge and roll toward the Kimura side to reverse position
 
-- **When to use**: When the attacker commits their weight to the arm attack and sacrifices their side control base, creating vulnerability to the bridge and roll reversal
+- **When to use**: Before the arm turns, when the attacker commits their weight to the arm attack and sacrifices their side control base, creating vulnerability to the bridge and roll reversal
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Reverses the position entirely, potentially ending in top position or at minimum recovering guard while the attacker loses their grip
 - **Risk**: If the bridge is weak or poorly timed, the attacker can ride it out and use the momentum to accelerate the submission finish
@@ -304,7 +304,7 @@ Defending the Kimura from Side Control requires immediate recognition and proact
 <p class="section-subtitle">How do you escape Kimura from Side Control?</p>
 
 - Turn into the attacker to reduce shoulder rotation, fight the grip to break the figure-four, and recover to closed guard or half guard as the attacker's base is disrupted
-- Bridge explosively toward the Kimura side when the attacker shifts weight to finish, using the reversal momentum to break free and recover guard or achieve top position
+- Before the arm turns, bridge explosively toward the Kimura side when the attacker shifts weight, using the reversal momentum to break free and recover guard or achieve top position
 - Straighten the arm to break the figure-four grip structure, immediately reconnect the elbow to the ribs, and use the reset to initiate standard side control escape sequences
 
 
@@ -354,10 +354,10 @@ Prevent the figure-four grip from being established through persistent hand figh
 - **Consequence**: Once elevation begins with a secured grip and hip control, escape options are extremely limited and the submission is nearly inevitable without emergency measures
 - **Correction**: Defend at the earliest possible stage. React to the first recognition cue (opponent reaching for your arm) rather than waiting until the grip is locked. Early-stage defense is 5-10 times more effective than late-stage defense.
 
-### 5. Panicking and tapping prematurely when the grip is secured but no actual pressure has been applied
+### 5. Panicking and exploding against the grip once the figure-four is secured
 
-- **Consequence**: Giving up the submission without the attacker needing to finish, losing the round or match when legitimate escape options were still available
-- **Correction**: Recognize the difference between grip establishment and actual finishing pressure. The grip alone does not cause injury - you have time to defend as long as your elbow has not been elevated and rotated. Stay calm and execute your defensive sequence.
+- **Consequence**: Panicked, explosive movement wastes energy and gives the attacker the reactions they want, while legitimate escape options were still available
+- **Correction**: Stay calm: keep your elbow glued to your ribs, clasp your hands and turn into the attacker. Once your elbow is lifted or you cannot stop the rotation, tap. An early tap is never an error.
 
 
 
@@ -376,7 +376,7 @@ Partner establishes side control and slowly initiates the Kimura sequence. Defen
 Partner attempts to establish the Kimura grip at moderate resistance. Defender practices grip defense techniques including clasping hands, gripping belt/pants, and using the far hand to attack the figure-four structure. Drill the transition from grip defense to standard side control escape. Partner increases speed and commitment gradually over 4-minute rounds.
 
 **Phase 3: Escape Mechanics Under Pressure** - Executing turn-in escapes and bridge reversals against resistance
-Partner secures the Kimura grip and begins elevation at moderate resistance. Defender practices turn-in escapes, bridge and roll reversals, and arm straightening sequences. Focus on timing escapes with the attacker's weight shifts during the finishing sequence. Partner provides progressively increasing resistance over 3-minute rounds, allowing escapes when technique is correct.
+Partner secures the Kimura grip and begins elevation at moderate resistance. Defender practices turn-in escapes, bridge and roll reversals, and arm straightening sequences. Focus on timing escapes with the attacker's weight shifts during the finishing sequence. Partner provides progressively increasing resistance over 3-minute rounds, allowing escapes when technique is correct. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Phase 4: Live Defensive Sparring** - Full resistance defense with transitions to guard recovery
 Full resistance positional sparring starting from side control with the attacker specifically hunting the Kimura. Defender must combine prevention, grip fighting, escape mechanics, and guard recovery into a seamless defensive chain. Track success rates and identify which defensive techniques work best against different attacker body types and styles. 5-minute rounds with role switching.

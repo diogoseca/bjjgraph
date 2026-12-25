@@ -4,7 +4,7 @@
 
 ---
 title: "Frame and Posture from Anaconda Defender | BJJ Defense Guide | BJJ Graph"
-description: "Counter the Frame and Posture escape from Anaconda Control. Maintain submission pressure, defeat frames, and transition to alternative attacks when framing threatens control."
+description: "Frame and Posture from Anaconda tries to take your chest off their shoulder. Press through it diagonally, or let go and flatten them for Side Control."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Counter the Frame and Posture escape from Anaconda Control. Mainta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Frame and Posture from Anaconda Defender",
-  "description": "Counter the Frame and Posture escape from Anaconda Control. Maintain submission pressure, defeat frames, and transition to alternative attacks when framing threatens control.",
+  "description": "Frame and Posture from Anaconda tries to take your chest off their shoulder. Press through it diagonally, or let go and flatten them for Side Control.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Counter the Frame and Posture escape from Anaconda Control. Mainta
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold to Straight Ankle Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the grip switch from toe hold to straight ankle lock. Recognition cues, escape timing, and counter-strategies for exploiting the transition window."
+description: "When their toe hold turns into a straight ankle lock, act as the hands let go. Pull your leg out, sit up and post or turn your foot to hide the Achilles."
 ---
 
 
@@ -67,7 +67,7 @@ description: "Master defending the grip switch from toe hold to straight ankle l
       "name": "Why can successful toe hold defense leave you open to the straight ankle lock?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Boot defense against the toe hold involves internally rotating your foot to hide the heel and resist rotational pressure. However, this internal rotation can simultaneously flatten and expose the posterior ankle area where the Achilles tendon sits. The attacker exploits this by redirecting from rotational attack to extension-based Achilles compression, essentially attacking the mechanical opening your own defense created."
+        "text": "Boot defense against the toe hold pulls the toes up and turns the knee inward to hide the heel and resist rotational pressure. However, this inward turn can also expose the posterior ankle area where the Achilles tendon sits. The attacker exploits this by redirecting from rotational attack to extension-based Achilles compression, essentially attacking the mechanical opening your own defense created."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Master defending the grip switch from toe hold to straight ankle l
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold to Straight Ankle Lock Defender",
-  "description": "Master defending the grip switch from toe hold to straight ankle lock. Recognition cues, escape timing, and counter-strategies for exploiting the transition window.",
+  "description": "When their toe hold turns into a straight ankle lock, act as the hands let go. Pull your leg out, sit up and post or turn your foot to hide the Achilles.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Master defending the grip switch from toe hold to straight ankle l
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

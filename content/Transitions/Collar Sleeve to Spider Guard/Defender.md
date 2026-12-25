@@ -4,7 +4,7 @@
 
 ---
 title: "Collar Sleeve to Spider Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the collar sleeve to spider guard transition. Learn to recognize grip conversion attempts and capitalize on the vulnerability window during guard evolution."
+description: "Collar Sleeve to Spider Guard gives you an opening when they let go of your collar. Drive forward then, or strip the sleeve grip and keep your elbows tight."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend the collar sleeve to spider guard transition. Learn to reco
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Collar Sleeve to Spider Guard Defender",
-  "description": "Defend the collar sleeve to spider guard transition. Learn to recognize grip conversion attempts and capitalize on the vulnerability window during guard evolution.",
+  "description": "Collar Sleeve to Spider Guard gives you an opening when they let go of your collar. Drive forward then, or strip the sleeve grip and keep your elbows tight.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend the collar sleeve to spider guard transition. Learn to reco
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

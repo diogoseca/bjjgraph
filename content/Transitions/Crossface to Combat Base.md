@@ -4,7 +4,7 @@
 
 ---
 title: "Crossface to Combat Base | BJJ Technique | BJJ Graph"
-description: "Learn Crossface to Combat Base in BJJ. Transition from half guard top using crossface pressure to establish combat base for systematic passing."
+description: "Crossface to Combat Base flattens them in Half Guard, draws your leg out and plants that foot, giving you a stable stance to choose your next pass."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Crossface to Combat Base in BJJ. Transition from half guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crossface to Combat Base",
-  "description": "Learn Crossface to Combat Base in BJJ. Transition from half guard top using crossface pressure to establish combat base for systematic passing.",
+  "description": "Crossface to Combat Base flattens them in Half Guard, draws your leg out and plants that foot, giving you a stable stance to choose your next pass.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Learn Crossface to Combat Base in BJJ. Transition from half guard 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Crossface to Combat Base", "item": "https://bjjgraph.org/Transitions/Crossface-to-Combat-Base" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Learn Crossface to Combat Base in BJJ. Transition from half guard 
   "@type": "DefinedTerm",
   "name": "Crossface to Combat Base",
   "description": "Crossface to Combat Base is a half guard top transition where the passer uses heavy crossface pressure to flatten the bottom player, extract the trapped leg, and establish combat base as a stable, multi-option platform for systematic guard passing.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

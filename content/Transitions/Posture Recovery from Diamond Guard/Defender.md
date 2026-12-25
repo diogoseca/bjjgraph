@@ -4,7 +4,7 @@
 
 ---
 title: "Posture Recovery from Diamond Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against posture recovery from diamond guard in BJJ. Learn to maintain the diamond frame, recognize recovery attempts, and counter with submissions when top player fights to posture up."
+description: "Holding the diamond, you fight Posture Recovery from Diamond Guard with a steady pull. Keep the overhook and the head, and pull your heels into their back."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Defend against posture recovery from diamond guard in BJJ. Learn t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Posture Recovery from Diamond Guard Defender",
-  "description": "Defend against posture recovery from diamond guard in BJJ. Learn to maintain the diamond frame, recognize recovery attempts, and counter with submissions when top player fights to posture up.",
+  "description": "Holding the diamond, you fight Posture Recovery from Diamond Guard with a steady pull. Keep the overhook and the head, and pull your heels into their back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Defend against posture recovery from diamond guard in BJJ. Learn t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

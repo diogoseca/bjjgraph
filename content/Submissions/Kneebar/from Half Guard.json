@@ -1,7 +1,7 @@
 {
   "name": "Kneebar from Half Guard",
-  "summary": "The Kneebar from Half Guard is a leg-lock submission where the bottom player isolates the opponent's trapped leg and arches the hips against the back of the knee to hyperextend the joint until they tap.",
-  "description": "Master the Kneebar from Half Guard in BJJ. Complete guide covering setup, execution, defense, and safety protocols for this powerful leg lock submission.",
+  "summary": "The Kneebar from Half Guard is a leg-lock submission where the bottom player isolates the opponent's trapped leg and arches the hips just above the kneecap until the knee gives no more, then holds for the tap.",
+  "description": "The Kneebar from Half Guard begins underneath with a deep underhook. Shrimp toward the trapped leg until you lie across it, then press your hips into the knee.",
   "tags": [
     "bjj",
     "submission",
@@ -148,7 +148,7 @@
   ],
   "attacker": {
     "name": "Kneebar from Half Guard Attacker",
-    "description": "How to execute Kneebar from Half Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+    "description": "A Half Guard Kneebar attacks from bottom. Once your legs isolate theirs, hold their hip, set the knee on your center line and extend your hips slowly into it.",
     "overview": "The Kneebar from Half Guard represents a powerful offensive submission option that capitalizes on the leg entanglement inherent to the half guard position. This technique targets the knee joint through hyperextension, creating mechanical stress on the posterior cruciate ligament, patellar tendon, and surrounding connective tissue. From bottom half guard, the practitioner transitions from controlling the opponent's upper body to attacking their trapped leg, using the half guard structure to prevent escape while isolating the limb. The position offers unique strategic advantages: the opponent's weight is often committed forward, their leg is already partially controlled by your lockdown or hooks, and defensive hand fighting is complicated by the need to maintain base. This creates a high-percentage finishing opportunity when proper mechanics are applied. The technique requires precise technical execution—controlling the opponent's hip to prevent rotation, achieving proper leg extension across the knee joint, and maintaining connection throughout the finish. Modern leg lock systems have elevated this submission from a surprise attack to a fundamental component of bottom half guard offense, particularly in no-gi grappling where the absence of gi grips makes leg attacks more viable.",
     "key_principles": [
       "Hip control prevents opponent rotation and escape—secure the hip before attacking the leg",
@@ -194,13 +194,13 @@
       {
         "step_number": 5,
         "action": "Position the knee joint on your centerline",
-        "description": "Adjust your body so the opponent's knee joint sits directly on your body's centerline—typically this means their knee is positioned between your chest and hip. The back of their knee should be pressed against your torso, creating the fulcrum point for the submission. Your legs should be squeezing their lower leg toward your hips, creating tension on the joint. Ensure their toes are pointed away from you (preventing knee rotation) and their leg is straight or slightly bent. Curl their foot toward their shin using your arm if needed to increase pressure.",
+        "description": "Adjust your body so the opponent's knee joint sits directly on your body's centerline—typically this means their knee is positioned between your chest and hip. The front of their leg, just above the kneecap, should be pressed against your torso, creating the fulcrum point for the submission. Your legs should be squeezing their lower leg toward your hips, creating tension on the joint. Ensure their toes are pointed away from you (preventing knee rotation) and their leg is straight or slightly bent. Do not press yet: this step only sets the position.",
         "timing": "1-2 seconds"
       },
       {
         "step_number": 6,
         "action": "Apply progressive hip extension to finish",
-        "description": "With all controls in place, initiate the finish by arching your hips upward while maintaining the opponent's leg position. Drive your hips up toward the ceiling while simultaneously pulling their ankle or foot toward your chest. The combination creates hyperextension at the knee joint across the fulcrum point of your body. Apply pressure SLOWLY and progressively—this is not a sudden jerk but a steady increase in tension. Watch for the tap signal and be prepared to release immediately. The finish comes from hip thrust, not from pulling the leg down with your arms.",
+        "description": "With all controls in place, initiate the finish by arching your hips upward while maintaining the opponent's leg position. Drive your hips up toward the ceiling while simultaneously pulling their ankle or foot toward your chest. The combination creates hyperextension at the knee joint across the fulcrum point of your body. Apply pressure SLOWLY and progressively—this is not a sudden jerk but a steady increase in tension. When the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap, ready to release immediately. The finish comes from hip thrust, not from pulling the leg down with your arms.",
         "timing": "3-5 seconds progressive application"
       }
     ],
@@ -208,7 +208,7 @@
       {
         "counter": "Opponent rotates their knee inward (heel toward you) to relieve pressure",
         "effectiveness": "High",
-        "your_response": "Immediately use your hands to grab their foot and rotate it back outward (toes away from you). You can also transition to a toe hold by catching their foot as they rotate. Maintain tight leg control to prevent full rotation.",
+        "your_response": "Take your hips off the knee first, then bring the foot back without force until the toes point away from you. You can also transition to a toe hold by catching their foot as they rotate. Maintain tight leg control to prevent full rotation.",
         "targets_outcome": "Half Guard/Top"
       },
       {
@@ -220,19 +220,19 @@
       {
         "counter": "Opponent rolls forward over their trapped leg to escape",
         "effectiveness": "Medium",
-        "your_response": "Anticipate this by maintaining strong top leg control over their hip/back. If they begin to roll, you can either finish the kneebar during their roll (they're adding force to the submission) or transition to the truck position as they rotate, maintaining leg control throughout.",
+        "your_response": "Anticipate this by maintaining strong top leg control over their hip/back. If they begin to roll, take your hips off the knee, because the roll loads it by itself, and hold the leg or transition to the truck position as they rotate. Press again, slowly, only when they lie still.",
         "targets_outcome": "game-over"
       },
       {
         "counter": "Opponent stands up on their free leg to relieve pressure",
         "effectiveness": "Low",
-        "your_response": "Standing actually helps you finish—their own body weight adds force to the submission. Maintain your position and continue the finish. Use your top leg to kick their base leg if needed to return them to the mat.",
+        "your_response": "When they stand, their own body weight already loads the knee, so do not push while they rise. If the leg is straight or gives no more, hold there and wait for the tap. If you must bring them back to the mat, let go of the pressure first and never kick the standing leg away: they would fall with the knee in the lock.",
         "targets_outcome": "game-over"
       },
       {
         "counter": "Opponent grabs their own leg/shin to create frame and postures up to pass",
         "effectiveness": "Medium",
-        "your_response": "This creates a temporary defense but doesn't address the fundamental mechanics. Continue applying hip pressure while working to break their grip using your hands. If they successfully posture and begin to pass, they may advance to side control. Focus on pulling their foot/ankle toward you to break the frame before they can extract.",
+        "your_response": "This creates a temporary defense but doesn't address the fundamental mechanics. Hold your hips where they are while you open their grip with your hands. If they successfully posture and begin to pass, they may advance to side control. Keep their foot and ankle close to you without pulling hard: when the frame gives, the leg would snap straight.",
         "targets_outcome": "Side Control/Top"
       }
     ],
@@ -250,12 +250,12 @@
       {
         "error": "Allowing the knee joint to slip off your centerline",
         "consequence": "Loss of the fulcrum point, failed submission, and potential for opponent to escape or counter",
-        "correction": "Keep the back of their knee pinned to your torso centerline throughout the finish. Adjust your body position, not just their leg position, to maintain alignment."
+        "correction": "Keep the front of their knee pinned to your torso centerline throughout the finish. Adjust your body position, not just their leg position, to maintain alignment."
       },
       {
         "error": "Jerking or spiking the submission rapidly in training",
         "consequence": "High risk of severe knee injury including PCL tears, meniscus damage, or patellar tendon rupture requiring surgery",
-        "correction": "ALWAYS apply progressive pressure over 3-5 seconds minimum in training. Save explosive finishes for competition only. Your training partner's safety is more important than the tap."
+        "correction": "ALWAYS apply progressive pressure over 3-5 seconds minimum, in training and in competition. In competition too, stretch the leg slowly, hold when it is straight and wait for the tap. Your training partner's safety is more important than the tap."
       },
       {
         "error": "Failing to secure leg isolation before finishing",
@@ -282,17 +282,17 @@
       {
         "phase": "Phase 2: Finishing Mechanics",
         "focus": "Hip extension, pressure application, and safety protocols",
-        "description": "With a cooperative partner already in kneebar position, practice the finishing sequence exclusively. Focus on hip thrust mechanics (arching up, not pulling down), maintaining centerline alignment under slight resistance, and developing sensitivity for progressive pressure application. Partner provides verbal feedback on pressure buildup. Drill safe release protocol after every repetition. Introduce grip adjustments for gi versus no-gi configurations."
+        "description": "With a cooperative partner already in kneebar position, practice the finishing sequence exclusively. Focus on hip thrust mechanics (arching up, not pulling down), maintaining centerline alignment under slight resistance, and feeling when the leg is straight: stop there and hold for the tap. Partner provides verbal feedback on pressure buildup. Drill safe release protocol after every repetition. Introduce grip adjustments for gi versus no-gi configurations."
       },
       {
         "phase": "Phase 3: Entry Chains and Counter Response",
         "focus": "Live entries from half guard and handling defensive reactions",
-        "description": "Partner provides 50-70% resistance from half guard top position. Practice entering the kneebar against realistic defensive reactions including knee rotation, leg retraction, and forward rolling. Develop responses to each common counter: transitioning to toe hold when they rotate, following hip movement when they retract, maintaining control when they roll. Chain the kneebar entry with Old School sweep attempts and deep half transitions to create offensive dilemmas."
+        "description": "Partner provides 50-70% resistance from half guard top position. Practice entering the kneebar against realistic defensive reactions including knee rotation, leg retraction, and forward rolling. Develop responses to each common counter: transitioning to toe hold when they rotate, following hip movement when they retract, taking your hips off the knee when they roll. Chain the kneebar entry with Old School sweep attempts and deep half transitions to create offensive dilemmas."
       },
       {
         "phase": "Phase 4: Competition Simulation",
         "focus": "Full-speed application with timing and decision-making",
-        "description": "Positional sparring starting from bottom half guard with full resistance. Top player's objective is to pass; bottom player integrates kneebar attempts into complete half guard offense including sweeps and back takes. Develop recognition of optimal entry timing based on opponent's weight distribution and posture. Practice abandoning failed attempts and returning to guard retention. Measure success rate and identify patterns in defensive reactions that signal high-percentage finishing windows."
+        "description": "Positional sparring starting from bottom half guard with full resistance. Top player's objective is to pass; bottom player integrates kneebar attempts into complete half guard offense including sweeps and back takes. Develop recognition of optimal entry timing based on opponent's weight distribution and posture. Practice abandoning failed attempts and returning to guard retention. Measure success rate and identify patterns in defensive reactions that signal high-percentage finishing windows. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -328,7 +328,7 @@
       },
       {
         "question": "What are the minimum safety protocols that must be followed when practicing kneebars in training?",
-        "answer": "Minimum safety protocols include: (1) Apply pressure slowly and progressively over 3-5 seconds minimum, never jerking or spiking the submission; (2) Constantly monitor your partner for tap signals including verbal, hand taps, foot taps, or any distress signals; (3) Release immediately upon tap by stopping hip extension and returning the leg to neutral position; (4) Never practice at competition speed in training; (5) Only practice with partners who understand and can perform the technique safely; (6) Avoid practicing on partners with existing knee injuries without explicit permission. The knee joint is particularly vulnerable to rapid force application, and PCL tears can occur before the pain response allows for tapping.",
+        "answer": "Minimum safety protocols include: (1) Apply pressure slowly and progressively over 3-5 seconds minimum, never jerking or spiking the submission; (2) Constantly monitor your partner for tap signals including verbal, hand taps, foot taps, or any distress signals; (3) Release immediately upon tap by stopping hip extension and returning the leg to neutral position; (4) Stretch the leg slowly in competition too; (5) Only practice with partners who understand and can perform the technique safely; (6) Avoid practicing on partners with existing knee injuries without explicit permission. The knee joint is particularly vulnerable to rapid force application, and PCL tears can occur before the pain response allows for tapping.",
         "safety_critical": true,
         "answer_line": "Slow pressure, watch for tap",
         "distractors": {
@@ -358,9 +358,9 @@
       },
       {
         "question": "They rotate their knee inward during your kneebar: how do you respond, and what submission opens?",
-        "answer": "If the opponent rotates their knee inward (bringing their heel toward you), immediately use your hands to grab their foot and forcibly rotate it back outward (toes away from you) to restore proper kneebar alignment. Maintain tight leg control to prevent full rotation. However, this inward rotation defense also creates an opportunity to transition to a toe hold—as they rotate their foot toward you, you can catch it and transition to the toe hold grip (figure-four grip on their foot) and finish that submission instead. This demonstrates the interconnected nature of leg lock systems where one defense opens another attack.",
+        "answer": "If the opponent rotates their knee inward (bringing their heel toward you), take your hips off the knee first, then bring the foot back without force until the toes point away from you. Maintain tight leg control to prevent full rotation. However, this inward rotation defense also creates an opportunity to transition to a toe hold—as they rotate their foot toward you, you can catch it and transition to the toe hold grip (figure-four grip on their foot) and finish that submission instead. This demonstrates the interconnected nature of leg lock systems where one defense opens another attack.",
         "safety_critical": false,
-        "answer_line": "Twist foot outward or hit toe hold",
+        "answer_line": "Ease hips, turn foot or hit toe hold",
         "distractors": {
           "plausible": [
             "Hug their shin and wait it out",
@@ -373,7 +373,7 @@
       },
       {
         "question": "What injuries can a poorly applied kneebar cause, and why is progressive pressure critical?",
-        "answer": "Improperly applied kneebars (particularly when jerked or spiked rapidly) can cause: posterior cruciate ligament (PCL) tears requiring 6-12 months recovery with surgery, medial collateral ligament (MCL) damage requiring 4-8 weeks recovery, patellar tendon strains or ruptures requiring 3-6 months recovery, and meniscus tears that may require surgery. Progressive pressure application (3-5 seconds minimum) is critical because knee ligaments have relatively poor proprioception compared to other joints—the pain response is delayed, meaning injury can occur before the person realizes they need to tap. Slow application gives the nervous system time to register danger and allows the training partner adequate time to recognize the submission and tap safely.",
+        "answer": "Improperly applied kneebars (particularly when jerked or spiked rapidly) can cause: posterior cruciate ligament (PCL) tears requiring 6-12 months recovery with surgery, medial collateral ligament (MCL) damage requiring 4-8 weeks recovery, patellar tendon strains or ruptures requiring 3-6 months recovery, and meniscus tears that may require surgery. Progressive pressure application (3-5 seconds minimum) is critical because the pain response of the knee is delayed, meaning injury can occur before the person realizes they need to tap. Slow application gives your partner time to recognize the submission and tap, and gives you time to stop when the leg is straight and to hold there.",
         "safety_critical": true,
         "answer_line": "Ease in slowly — no early warning",
         "distractors": {
@@ -403,7 +403,7 @@
       },
       {
         "question": "What does the kneebar primarily target, and what warning signs show you are near the breaking point?",
-        "answer": "The primary anatomical targets are the posterior cruciate ligament (PCL), the patellar tendon, and the surrounding ligaments of the knee joint. The kneebar attacks the knee through hyperextension. Warning signs approaching the breaking point include: (1) Visible straightening or hyperextension of the leg beyond normal range; (2) Partner beginning to panic or show distress before tapping; (3) Feeling the leg become increasingly rigid as ligaments reach their limit; (4) Any popping or clicking sounds during application. In training, you should never approach these indicators—the goal is to reach the 'tap threshold' where pressure is felt but no damage is imminent.",
+        "answer": "The primary anatomical targets are the posterior cruciate ligament (PCL), the patellar tendon, and the surrounding ligaments of the knee joint. The kneebar attacks the knee through hyperextension. Warning signs approaching the breaking point include: (1) The leg is straight, or nearly; (2) Partner beginning to panic or show distress before tapping; (3) Feeling the leg become increasingly rigid as ligaments reach their limit; (4) Any popping or clicking sounds during application. Stop before all of them: when the leg is straight, or gives no more before that, hold and wait for the tap. A sound of distress is a tap, and a pop or click means it is already too late: let go at once.",
         "safety_critical": true,
         "answer_line": "Knee ligaments; stop at rigidity",
         "distractors": {
@@ -417,8 +417,8 @@
         }
       },
       {
-        "question": "In competition, when should you accelerate the kneebar finish, and what marks a good window?",
-        "answer": "The optimal moment to accelerate the finish in competition is when: (1) Your hip control is completely secured and the opponent cannot rotate; (2) Your leg isolation is locked tight with both legs and the figure-four configuration is established; (3) Their knee joint is perfectly centered on your torso; (4) The opponent's hands are occupied defending or trapped (not protecting their knee). High-percentage indicators include: opponent's weight committed in a direction that assists your finish, their free leg is unable to post or base, and they're focused on upper body escapes rather than addressing the leg attack. Never rush the finish until all control points are secured.",
+        "question": "In competition, when should you start the kneebar finish, and what marks a good window?",
+        "answer": "The moment to start the finish in competition is when: (1) Your hip control is completely secured and the opponent cannot rotate; (2) Your leg isolation is locked tight with both legs and the figure-four configuration is established; (3) Their knee joint is perfectly centered on your torso; (4) The opponent's hands are occupied defending or trapped (not protecting their knee). High-percentage indicators include: opponent's weight committed in a direction that assists your finish, their free leg is unable to post or base, and they're focused on upper body escapes rather than addressing the leg attack. Never start before all control points are secured, and even then stretch the leg slowly and hold when it is straight for the tap.",
         "safety_critical": false,
         "answer_line": "Extend once hips and legs locked",
         "distractors": {
@@ -429,7 +429,8 @@
           "trap": [
             "Crank hard before isolating leg"
           ]
-        }
+        },
+        "id": "c47392d2"
       },
       {
         "question": "How do your kneebar grips differ in gi versus no-gi, and why does that matter for the finish?",
@@ -448,7 +449,7 @@
       },
       {
         "question": "What marks the point of no escape in the kneebar, and what must happen before reaching it?",
-        "answer": "The point of no escape occurs when: (1) Your hips have begun the extension arch; (2) Their knee joint is centered on your torso with the back of their knee pressed against your body; (3) Your legs are locked in figure-four with their leg completely isolated; and (4) Their hip rotation has been eliminated through your hand control. Before reaching this point in training, the opponent should have ample opportunity to tap—you should be applying pressure gradually over 3-5 seconds minimum. The 'point of no escape' should coincide with the tap, not precede it. In competition, this is when you can accelerate pressure knowing the submission is mechanically complete.",
+        "answer": "The point of no escape occurs when: (1) Your hips have begun the extension arch; (2) Their knee joint is centered on your torso with the front of their knee pressed against your body; (3) Your legs are locked in figure-four with their leg completely isolated; and (4) Their hip rotation has been eliminated through your hand control. Before reaching this point, the opponent should have ample opportunity to tap—you should be applying pressure gradually over 3-5 seconds minimum. The 'point of no escape' should coincide with the tap, not precede it. In competition too, do not speed up here: hold the pressure and wait for the tap or the referee.",
         "safety_critical": true,
         "answer_line": "Hips arch, leg fully isolated",
         "distractors": {
@@ -507,15 +508,15 @@
   },
   "defender": {
     "name": "Kneebar from Half Guard Defender",
-    "description": "How to defend against Kneebar from Half Guard in BJJ. Recognition, escape paths, and defensive strategies.",
-    "overview": "Defending the kneebar from half guard requires early recognition and decisive action before the attacker completes their perpendicular rotation and establishes leg isolation. The defender's primary advantage is that they start in top half guard—a position of relative superiority—and the attacker must execute a multi-step transition to reach the kneebar. Every phase of that transition presents defensive windows. The critical defensive principle is preventing the attacker from achieving perpendicular alignment and controlling your hip. Once full leg isolation and hip control are established, escape becomes exponentially more difficult and injury risk increases significantly. Early-stage defense focuses on posture maintenance, base recovery, and preventing the hip rotation that initiates the kneebar sequence. Late-stage defense shifts to knee rotation, grip fighting against the fulcrum, and controlled extraction of the trapped leg. Understanding the attacker's mechanical requirements—perpendicular angle, centerline fulcrum, hip control—allows the defender to systematically deny each element and force the attacker back to guard retention.",
+    "description": "On top in Half Guard, stop the Kneebar before they turn square. Crossface and drive forward, bend the knee inward or step over to pull your leg free.",
+    "overview": "Defending the kneebar from half guard requires early recognition and decisive action before the attacker completes their perpendicular rotation and establishes leg isolation. The defender's primary advantage is that they start in top half guard—a position of relative superiority—and the attacker must execute a multi-step transition to reach the kneebar. Every phase of that transition presents defensive windows. The critical defensive principle is preventing the attacker from achieving perpendicular alignment and controlling your hip. Once full leg isolation and hip control are established, escape becomes exponentially more difficult and injury risk increases significantly. Early-stage defense focuses on posture maintenance, base recovery, and preventing the hip rotation that initiates the kneebar sequence. Late-stage defense is one try, at once: bend the knee, turn it inward while it is bent, and pull the leg out. If the knee does not bend, tap. Understanding the attacker's mechanical requirements—perpendicular angle, centerline fulcrum, hip control—allows the defender to systematically deny each element and force the attacker back to guard retention.",
     "key_principles": [
       "Recognize kneebar entries early by monitoring opponent's hip rotation and underhook angle changes from bottom half guard",
       "Maintain heavy forward pressure and crossface control to prevent the attacker from achieving perpendicular body alignment",
       "Rotate your trapped knee inward (toward the attacker) to eliminate the hyperextension angle required for the submission",
       "Never allow the attacker to control your hip with their hands—fight grips immediately when they reach for your hip or belt",
       "Keep your base wide and weight distributed forward to prevent being off-balanced during the transition phase",
-      "If caught in late-stage kneebar, address the most dangerous element first: bend your knee and rotate it inward before fighting grips",
+      "If caught in late-stage kneebar, make one try to bend your knee, at once; if it bends, rotate it inward and fight the grips; if it does not, tap",
       "When extracting your leg, drive your hips toward the attacker rather than pulling away, which actually strengthens their control"
     ],
     "recognition_cues": [
@@ -548,7 +549,7 @@
     ],
     "escape_paths": [
       "Rotate your knee inward while bending the trapped leg, then drive your hips forward toward the attacker to collapse the fulcrum point and extract your leg back to top half guard",
-      "Step your free leg over the attacker's body toward their far hip, using the step-over to create rotation that breaks their figure-four leg configuration and allows you to advance to side control"
+      "Before the figure-four is locked, step your free leg over the attacker's body toward their far hip, using the step-over to create rotation that breaks their figure-four leg configuration and allows you to advance to side control"
     ],
     "favorable_outcomes": [
       {
@@ -574,7 +575,7 @@
       {
         "error": "Attempting to stand up to escape the kneebar once leg isolation is established",
         "consequence": "Standing adds your own body weight to the hyperextension force on your knee—you are essentially finishing the submission on yourself by straightening and loading the trapped leg",
-        "correction": "Stay low and address the kneebar on the ground. Bend your trapped knee, rotate it inward, and fight the attacker's hip grips before attempting any upward movement. Only stand after you have broken the figure-four configuration and eliminated the fulcrum."
+        "correction": "Stay low and address the kneebar on the ground. Bend your trapped knee, rotate it inward, and fight the attacker's hip grips before attempting any upward movement. If the knee does not bend at once, tap. Only stand after you have broken the figure-four configuration and eliminated the fulcrum."
       }
     ],
     "flashcards": [
@@ -612,7 +613,7 @@
       },
       {
         "question": "Kneebar locked in: what emergency defense comes before the tap?",
-        "answer": "The emergency sequence is: (1) Immediately bend your trapped knee as much as possible by engaging your hamstring—a bent knee cannot be hyperextended; (2) Rotate your knee inward toward the attacker to misalign the hyperextension angle; (3) Use your hands to fight their hip grip, specifically prying their fingers off your hip or belt; (4) Drive your hips forward toward them to collapse the fulcrum distance; (5) If these actions create any slack in their leg isolation, immediately work to extract your leg. If at any point you feel sharp pain or cannot bend your knee, TAP IMMEDIATELY—the kneebar can cause ligament damage before pain fully registers.",
+        "answer": "Do this once, at once. The emergency sequence is: (1) Immediately bend your trapped knee as much as possible by engaging your hamstring—a bent knee cannot be hyperextended; (2) Rotate your knee inward toward the attacker to misalign the hyperextension angle; (3) Use your hands to fight their hip grip, specifically prying their fingers off your hip or belt; (4) With the knee bent, and only then, drive your hips toward them to collapse the fulcrum distance; (5) If these actions create any slack in their leg isolation, immediately work to extract your leg. If at any point you cannot bend your knee, TAP IMMEDIATELY—the kneebar can cause ligament damage before pain fully registers.",
         "safety_critical": true,
         "answer_line": "Bend knee, rotate in, fight grip",
         "distractors": {
@@ -641,7 +642,7 @@
       {
         "phase": "Phase 3: Integrated Defense with Counter-Offense",
         "focus": "Combining kneebar defense with guard passing and position advancement",
-        "description": "Positional sparring from top half guard at 70-80% resistance. Bottom player freely attempts kneebars, sweeps, and other attacks. Top player integrates kneebar defense into their passing game—recognizing threats, defending appropriately, and immediately resuming passing or advancing to side control after successful defense. Track how often the kneebar entry is denied at the early stage versus requiring late-stage escape."
+        "description": "Positional sparring from top half guard at 70-80% resistance. Bottom player freely attempts kneebars, sweeps, and other attacks. Top player integrates kneebar defense into their passing game—recognizing threats, defending appropriately, and immediately resuming passing or advancing to side control after successful defense. Track how often the kneebar entry is denied at the early stage versus requiring late-stage escape. In live rounds too the attacker stops at the first firm resistance, and you tap as soon as the lock is closed and presses."
       }
     ],
     "clips": [
@@ -671,12 +672,12 @@
     },
     {
       "variation_name": "Kneebar off Failed Old School Sweep",
-      "description": "When attempting the old school sweep from half guard, if the opponent bases hard with their free leg and blocks the sweep, transition directly to the kneebar. You're already in the perpendicular position with your leg over their back—simply adjust to capture their trapped leg and finish the kneebar instead of completing the sweep.",
+      "description": "When attempting the old school sweep from half guard, if the opponent bases hard with their free leg and blocks the sweep, transition directly to the kneebar. You're already in the perpendicular position with your leg over their back—adjust to capture their trapped leg, set your hips, and only then stretch it slowly instead of completing the sweep.",
       "when_to_use": "When opponent defends old school sweep by posting their far leg and creating strong base"
     },
     {
       "variation_name": "Rolling Kneebar Entry from Deep Half",
-      "description": "From deep half guard position, when opponent attempts to limp leg escape or pull their leg free, use the momentum of their leg extraction to roll into the kneebar. As they pull back, maintain your grip on their leg and roll with them into the perpendicular kneebar position. This variation uses their defensive energy against them.",
+      "description": "From deep half guard position, when opponent attempts to limp leg escape or pull their leg free, use the momentum of their leg extraction to roll into the kneebar. As they pull back, maintain your grip on their leg and roll with them into the perpendicular kneebar position. Press only when you both lie still: a leg that pulls straight during the roll loads its own knee.",
       "when_to_use": "When in deep half guard and opponent is actively trying to remove their leg from your control"
     }
   ]

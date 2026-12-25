@@ -4,7 +4,7 @@
 
 ---
 title: "3-4 Mount to S Mount Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Master the offensive transition from 3-4 Mount to S Mount. Step-by-step execution covering arm isolation, hip rotation mechanics, and maintaining control throughout the positional advancement."
+description: "The 3-4 Mount to S Mount starts with your posted leg already outside. Swing it over, plant the foot and drive your near hip tight against their shoulder."
 ---
 
 
@@ -63,7 +63,7 @@ description: "Master the offensive transition from 3-4 Mount to S Mount. Step-by
     {
       "@type": "HowToStep",
       "name": "Consolidate arm isolation and prepare submission",
-      "text": "With S Mount fully established, adjust your grip on the isolated arm to optimal armbar positioning. Both hands control the wrist, keeping the arm extended across your centerline with the elbow pointed toward your hips. Your legs squeeze inward slightly to prevent the opponent from rotating their body. From this position, you are ready to fall back for the armbar or transition to alternative submissions based on their defensive response.",
+      "text": "With S Mount fully established, adjust your grip on the isolated arm to optimal armbar positioning. Both hands control the wrist, keeping the arm across your centerline with the elbow pointed toward your hips. Your legs squeeze inward slightly to prevent the opponent from rotating their body. From this position, you are ready to lean back for the armbar while the arm is still bent, or transition to alternative submissions based on their defensive response.",
       "position": 8
     }
   ],
@@ -136,7 +136,7 @@ description: "Master the offensive transition from 3-4 Mount to S Mount. Step-by
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "3-4 Mount to S Mount Attacker",
-  "description": "Master the offensive transition from 3-4 Mount to S Mount. Step-by-step execution covering arm isolation, hip rotation mechanics, and maintaining control throughout the positional advancement.",
+  "description": "The 3-4 Mount to S Mount starts with your posted leg already outside. Swing it over, plant the foot and drive your near hip tight against their shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Master the offensive transition from 3-4 Mount to S Mount. Step-by
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -242,7 +242,7 @@ From the attacker's perspective, the 3-4 Mount to S Mount transition is a calcul
 5. **Swing posted leg over opponent's head**: In a smooth, controlled arc, swing your posted leg over the opponent's head and plant your foot firmly on the mat beyond their far shoulder. The leg should travel in a tight arc close to their face rather than a wide sweeping motion that creates space. Keep your upper body low and leaning toward the isolated arm throughout the swing—sitting up during this movement is the single most common cause of failed transitions.
 6. **Plant foot and establish S Mount base**: As your swing leg clears the opponent's head, plant your foot flat on the mat with your knee pointing toward the ceiling, creating a structural post that prevents the opponent from sitting up or turning away. Your far leg (originally the mounted leg) should now cross over the opponent's torso at chest level, completing the S-shaped configuration. Both legs should feel like structural posts anchoring you to the mat.
 7. **Lock hip-to-shoulder connection**: Drive your near hip tightly against the opponent's shoulder, eliminating any remaining space between your body and theirs. This hip-to-shoulder connection is the primary control mechanism in S Mount—without it, the opponent can begin pulling their arm back or creating hip escape angles. Your weight should flow through this contact point, pinning their shoulder to the mat and making arm retraction mechanically impossible.
-8. **Consolidate arm isolation and prepare submission**: With S Mount fully established, adjust your grip on the isolated arm to optimal armbar positioning. Both hands control the wrist, keeping the arm extended across your centerline with the elbow pointed toward your hips. Your legs squeeze inward slightly to prevent the opponent from rotating their body. From this position, you are ready to fall back for the armbar or transition to alternative submissions based on their defensive response.
+8. **Consolidate arm isolation and prepare submission**: With S Mount fully established, adjust your grip on the isolated arm to optimal armbar positioning. Both hands control the wrist, keeping the arm across your centerline with the elbow pointed toward your hips. Your legs squeeze inward slightly to prevent the opponent from rotating their body. From this position, you are ready to lean back for the armbar while the arm is still bent, or transition to alternative submissions based on their defensive response.
 
 
 </section>

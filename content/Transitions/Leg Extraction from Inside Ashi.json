@@ -1,7 +1,7 @@
 {
   "name": "Leg Extraction from Inside Ashi",
   "summary": "Leg Extraction from Inside Ashi is the fundamental defensive escape that frees a trapped leg from Inside Ashi-Garami by first stripping the opponent's heel control, then clearing their inside and outside leg hooks to recover a safe Open Guard.",
-  "description": "Learn the leg extraction escape from Inside Ashi-Garami in BJJ. Step-by-step guide to freeing your trapped leg and recovering safe guard position.",
+  "description": "Leg Extraction from Inside Ashi gets you out in order: turn your knee in to hide the heel, strip their grip, push off the inside leg, then the outside.",
   "tags": [
     "bjj",
     "transition",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Leg Extraction from Inside Ashi Attacker",
-    "description": "Master the leg extraction escape from Inside Ashi-Garami. Step-by-step method for stripping hooks, protecting your heel, and recovering to safe open guard position.",
+    "description": "Leg Extraction from Inside Ashi takes on one control at a time. Once the inside leg is off your hip, turn away, draw your leg through and set an open guard.",
     "overview": "As the person executing the leg extraction, your primary objective is to systematically dismantle the opponent's ashi-garami control structure and recover to a safe guard position without exposing your knee or heel to submission attacks during the escape process. The extraction requires addressing three control points in sequence: first neutralize their heel grip, then clear their inside leg from your hip, and finally extract your leg past their outside hook. Rushing any of these steps invites deeper entanglement or submission. The extraction demands patience, precise hand fighting, and coordinated hip movement. You must remain calm under the threat of leg attacks and execute each step deliberately rather than panicking and yanking your leg free, which typically results in knee exposure and increased danger.",
     "key_principles": [
       "Protect the heel first before attempting any extraction movement—hide your heel by rotating your knee inward and tucking your foot behind their thigh",
@@ -400,7 +400,7 @@
   },
   "defender": {
     "name": "Leg Extraction from Inside Ashi Defender",
-    "description": "Defend against leg extraction from Inside Ashi-Garami. Techniques for maintaining entanglement control, preventing heel escape, and transitioning to advanced positions.",
+    "description": "When they try Leg Extraction from Inside Ashi, keep the heel grip above all. Tighten your hooks at the first move, or use it to reach the Saddle.",
     "overview": "As the defender against leg extraction—meaning you are the leg lock player maintaining Inside Ashi-Garami while your opponent attempts to free their trapped leg—your objective is to either maintain the entanglement for submission opportunities or advance to a more dominant leg entanglement position. Successful defense requires recognizing extraction attempts early, tightening your control structure in response, and punishing extraction attempts with submission threats or positional advancements. The best defenders do not simply resist the extraction passively but use the opponent's escape movement as triggers to transition to saddle, honey hole, or other superior entanglements where the same extraction mechanics become ineffective.",
     "key_principles": [
       "Maintain constant heel control—this is the primary retention mechanism and must never be voluntarily released during extraction defense",

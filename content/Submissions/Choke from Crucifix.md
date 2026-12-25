@@ -4,7 +4,7 @@
 
 ---
 title: "Choke from Crucifix | BJJ Submission | BJJ Graph"
-description: "Master the Choke from Crucifix in BJJ. Complete guide covering blood choke mechanics, arm-trap finishing, safety protocols, and defensive escapes from crucifix."
+description: "The Choke from Crucifix attacks the neck while both their arms are trapped and unable to help. Flatten them, snake in your choking arm and tighten it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Choke from Crucifix in BJJ. Complete guide covering blo
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Choke from Crucifix",
-  "description": "Master the Choke from Crucifix in BJJ. Complete guide covering blood choke mechanics, arm-trap finishing, safety protocols, and defensive escapes from crucifix.",
+  "description": "The Choke from Crucifix attacks the neck while both their arms are trapped and unable to help. Flatten them, snake in your choking arm and tighten it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Choke from Crucifix in BJJ. Complete guide covering blo
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Choke from Crucifix", "item": "https://bjjgraph.org/Submissions/Choke-from-Crucifix" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Choke from Crucifix in BJJ. Complete guide covering blo
   "@type": "DefinedTerm",
   "name": "Choke from Crucifix",
   "description": "The Choke from Crucifix is a high-percentage blood choke applied from the crucifix position, where both of the opponent's arms are trapped—one by the legs, the other pinned—leaving the neck defenseless for bilateral carotid compression via rear naked choke, short-choke, or arm-in grips.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -236,7 +236,7 @@ This technique is commonly seen in high-level competition and represents excelle
 
 - **Crushing the trachea instead of targeting carotid arteries**
   - Consequence: Causes unnecessary pain, potential trachea injury, and is less effective for finish
-  - Correction: The blade of your forearm should be across the throat at an angle, with bicep on one side of neck and forearm on the other - creating a V-shape that compresses carotid arteries. If they can breathe but cannot think, your position is correct. Pain means wrong target.
+  - Correction: The crook of your elbow belongs in front of the windpipe, with bicep on one side of neck and forearm on the other - creating a V-shape that compresses carotid arteries. They can still breathe, and the throat does not hurt. Pain means wrong target.
 
 - **Using only arm strength to squeeze without body mechanics**
   - Consequence: Ineffective choke that fatigues you rapidly and alerts opponent to danger
@@ -262,7 +262,7 @@ This technique is commonly seen in high-level competition and represents excelle
 
 - Use hip movement and angle changes rather than direct arm pulling to create extraction opportunities
 
-- Maintain controlled breathing and avoid panic - energy conservation determines survival duration
+- Stay calm and save your energy for one good escape - once the choke is closed, tap with a foot or say it: your hands are trapped
 
 - Accept incremental position improvements rather than gambling on single explosive escape attempts
 

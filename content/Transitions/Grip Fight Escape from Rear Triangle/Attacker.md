@@ -4,7 +4,7 @@
 
 ---
 title: "Grip Fight Escape from Rear Triangle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the grip fight escape from rear triangle bottom. Step-by-step hand fighting sequence targeting the ankle-knee connection to break the figure-four lock and extract the trapped arm for turtle recovery."
+description: "The Grip Fight Escape from Rear Triangle goes grip by grip with your free hand. Tuck your chin, loosen the ankle lock, thread the arm out and shrimp to turtle."
 ---
 
 
@@ -85,7 +85,7 @@ description: "Execute the grip fight escape from rear triangle bottom. Step-by-s
       "name": "What conditions must exist before you can effectively begin the grip fight escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You need at least one free hand with functional grip strength available to fight the triangle lock. Your chin must be tucked to chest with face turned toward the non-choking leg to prevent the choke from finishing while you work. You must be able to identify the ankle-knee connection point by feel. If both hands are trapped or the choke is already producing tunnel vision, the grip fight is not viable and you should either tap or attempt an explosive positional escape instead."
+        "text": "You need at least one free hand with functional grip strength available to fight the triangle lock. Your chin must be tucked to chest with face turned toward the non-choking leg to prevent the choke from finishing while you work. You must be able to identify the ankle-knee connection point by feel. If both hands are trapped, the grip fight is not viable. If the choke is locked and you cannot relieve it at once, tap; do not wait for tunnel vision."
       }
     },
     {
@@ -130,7 +130,7 @@ description: "Execute the grip fight escape from rear triangle bottom. Step-by-s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Grip Fight Escape from Rear Triangle Attacker",
-  "description": "Execute the grip fight escape from rear triangle bottom. Step-by-step hand fighting sequence targeting the ankle-knee connection to break the figure-four lock and extract the trapped arm for turtle recovery.",
+  "description": "The Grip Fight Escape from Rear Triangle goes grip by grip with your free hand. Tuck your chin, loosen the ankle lock, thread the arm out and shrimp to turtle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Execute the grip fight escape from rear triangle bottom. Step-by-s
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -219,7 +219,7 @@ As the person executing the grip fight escape, you are caught in rear triangle b
 - Chin tucked to chest with face turned toward non-choking leg to reduce choke pressure and buy working time
 - Awareness of which specific ankle-knee connection maintains the figure-four lock
 - Enough positional stability to commit the free hand to grip fighting without immediately losing posture
-- Mental composure to execute systematic grip breaks despite choking pressure and restricted breathing
+- Mental composure to execute systematic grip breaks while your chin still keeps the choke off
 
 
 </section>
@@ -341,7 +341,7 @@ Partner actively counters each phase of the grip fight: stripping your ankle gri
 
 <p class="section-subtitle">What are the safety concerns for Grip Fight Escape from Rear Triangle?</p>
 
-This escape involves fighting against a choking mechanism that can cause unconsciousness within seconds if the rear triangle is fully locked on the carotid arteries. Always practice with a cooperative partner initially and tap immediately if you experience lightheadedness, tunnel vision, or any neurological symptoms. The partner maintaining the rear triangle should apply controlled pressure and release immediately upon tap or verbal signal. Never attempt to fight through a fully sunk choke in training. When drilling grip breaks, be mindful of your partner's knee and ankle joints as forceful peeling can strain ligaments. Progress resistance gradually across training sessions.
+This escape involves fighting against a choking mechanism that can cause unconsciousness within seconds if the rear triangle is fully locked on the carotid arteries. Always practice with a cooperative partner initially and tap as soon as the choke is locked and you cannot relieve it. Lightheadedness, tunnel vision, or any neurological symptoms mean you are already late. The partner maintaining the rear triangle should apply controlled pressure and release immediately upon tap or verbal signal. Never attempt to fight through a fully sunk choke in training. When drilling grip breaks, be mindful of your partner's knee and ankle joints as forceful peeling can strain ligaments. Progress resistance gradually across training sessions.
 
 </section>
 

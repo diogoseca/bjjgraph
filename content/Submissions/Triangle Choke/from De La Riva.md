@@ -4,7 +4,7 @@
 
 ---
 title: "Triangle Choke from De La Riva | BJJ Submission | BJJ Graph"
-description: "Master Triangle from De La Riva in BJJ. Complete guide with setup requirements, execution steps, and safety protocols. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%."
+description: "The Triangle Choke from De La Riva uses the hook to tip the opponent forward. Pivot on it, swing a leg over the shoulder, lock and cut the angle."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Triangle from De La Riva in BJJ. Complete guide with setup 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Triangle Choke from De La Riva",
-  "description": "Master Triangle from De La Riva in BJJ. Complete guide with setup requirements, execution steps, and safety protocols. Success rates: Beginner 30%, Intermediate 45%, Advanced 60%.",
+  "description": "The Triangle Choke from De La Riva uses the hook to tip the opponent forward. Pivot on it, swing a leg over the shoulder, lock and cut the angle.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master Triangle from De La Riva in BJJ. Complete guide with setup 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from De La Riva", "item": "https://bjjgraph.org/Submissions/Triangle-Choke-from-De-La-Riva" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Triangle Choke from De La Riva", "item": "https://bjjgraph.org/Submissions/Triangle-Choke/from-De-La-Riva" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master Triangle from De La Riva in BJJ. Complete guide with setup 
   "@type": "DefinedTerm",
   "name": "Triangle Choke from De La Riva",
   "description": "The Triangle Choke from De La Riva is a blood choke that uses the De La Riva hook to off-balance the opponent and swing a leg over their shoulder, trapping the head and one arm to compress both carotid arteries.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -241,7 +241,7 @@ The Triangle from De La Riva is a sophisticated blood choke that capitalizes on 
 
 - Address the trapped arm immediately by pulling it free or tucking it tight to your body to deny the cross-neck pressure
 
-- Use explosive posture recovery in combination with arm extraction rather than attempting one without the other
+- Recover posture and pull the arm out together, before the angle is cut; once both sides of your neck are pressed, tap
 
 - When stacking, drive forward and to the side to create a passing angle rather than pushing straight into the attacker
 

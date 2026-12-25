@@ -4,7 +4,7 @@
 
 ---
 title: "North-South Choke from Kesa Gatame Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend and escape the North-South Choke from Kesa Gatame. Recognition cues, early-stage prevention, escape timing, and guard recovery techniques."
+description: "Defending the North-South Choke from Kesa Gatame is timed for their rotation. Frame on the shoulder, tuck your chin and get your knees in to regain guard."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend and escape the North-South Choke from Kesa Gatame. R
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South Choke from Kesa Gatame Defender",
-  "description": "How to defend and escape the North-South Choke from Kesa Gatame. Recognition cues, early-stage prevention, escape timing, and guard recovery techniques.",
+  "description": "Defending the North-South Choke from Kesa Gatame is timed for their rotation. Frame on the shoulder, tuck your chin and get your knees in to regain guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend and escape the North-South Choke from Kesa Gatame. R
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "North-South Choke from Kesa Gatame",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Kesa-Gatame"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Kesa-Gatame"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/North-South-Choke-from-Kesa-Gatame/Defender"
+      "item": "https://bjjgraph.org/Submissions/North-South-Choke/from-Kesa-Gatame/Defender"
     }
   ]
 }
@@ -279,7 +279,7 @@ The defender must prioritize keeping their chin tucked to limit arm threading de
 - **When to use**: During the mid-rotation phase when the attacker is between Kesa Gatame and North-South and their base is least stable
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You recover closed guard and the choke attempt is fully neutralized with you in a relatively safe position
-- **Risk**: If the attacker's arm is already deep enough, turning toward them can actually tighten the choke as you rotate into the compression
+- **Risk**: If the attacker's arm is already deep enough, turning toward them can actually tighten the choke as you rotate into the compression; if both sides of your neck are pressed, tap
 
 ### 3. Grip fight to prevent the choking arm from threading deep enough by using your near hand to push against their forearm or wrist under your neck
 
@@ -293,7 +293,7 @@ The defender must prioritize keeping their chin tucked to limit arm threading de
 - **When to use**: As a last resort when the rotation is nearly complete but the choke grip is not yet fully locked
 - **Targets**: [[Positions/Side Control/Kesa Gatame]]
 - **If successful**: You create enough space to prevent the choke from locking and may recover a defensive position
-- **Risk**: If the arm is deep, bridging away can tighten the choke rather than relieve it, and you expend significant energy
+- **Risk**: If the arm is deep, bridging away can tighten the choke rather than relieve it, and you expend significant energy; if both sides of your neck are pressed, tap
 
 
 
@@ -339,7 +339,7 @@ Frame against the attacker's shoulder to block the rotation completely, forcing 
 ### 1. Waiting until the attacker has fully arrived in North-South before beginning any defensive action
 
 - **Consequence**: Once the attacker is settled in North-South with the choking arm locked and hips sprawled, escape success drops below 10 percent and the choke finishes rapidly
-- **Correction**: Defend during the threading and rotation phases while the attacker is between positions. Your defensive window is during the transition, not after it completes.
+- **Correction**: Defend during the threading and rotation phases while the attacker is between positions. Your defensive window is during the transition. After it, once both sides of your neck are pressed, tap.
 
 ### 2. Pushing the attacker away with extended arms rather than turning your body toward them
 

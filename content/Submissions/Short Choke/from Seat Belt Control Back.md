@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Seat Belt Control Back | BJJ Submission | BJJ Graph"
-description: "Master the Short Choke from Seat Belt Control Back position in BJJ. Complete gi lapel choking guide with grip mechanics, finishing details, and defense strategies."
+description: "The Short Choke from Seat Belt Control Back uses their own lapel. Threaten the Rear Naked Choke, pull the far collar across the throat and switch hands."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Short Choke from Seat Belt Control Back position in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Seat Belt Control Back",
-  "description": "Master the Short Choke from Seat Belt Control Back position in BJJ. Complete gi lapel choking guide with grip mechanics, finishing details, and defense strategies.",
+  "description": "The Short Choke from Seat Belt Control Back uses their own lapel. Threaten the Rear Naked Choke, pull the far collar across the throat and switch hands.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Short Choke from Seat Belt Control Back position in BJJ
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Seat Belt Control Back", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Seat-Belt-Control-Back" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Seat Belt Control Back", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Seat-Belt-Control-Back" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Master the Short Choke from Seat Belt Control Back position in BJJ
   "@type": "DefinedTerm",
   "name": "Short Choke from Seat Belt Control Back",
   "description": "The Short Choke from Seat Belt Control Back is a gi blood choke that feeds the opponent's own lapel across their throat from the seat belt grip, compressing both carotid arteries through a compact cross-collar configuration that bypasses chin-tuck defense.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -186,7 +186,7 @@ From the Seat Belt Control Back position, the diagonal over-under grip provides 
 
 - **Apply finishing pressure through body mechanics**: Expand your chest while pulling your elbows back toward your own ribs, creating a scissoring action ...
 
-- **Maintain alignment through the finish**: Keep your body perpendicular to the opponent's spine throughout the finishing sequence. Resist the t...
+- **Maintain alignment through the finish**: Keep your chest tight against the opponent's back throughout the finishing sequence. Resist the temp...
 
 
 ### Common Mistakes

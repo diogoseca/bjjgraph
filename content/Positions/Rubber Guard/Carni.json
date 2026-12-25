@@ -1,7 +1,7 @@
 {
   "name": "Carni",
   "slug": "carni",
-  "description": "Carni is a rubber-guard shoulder-lock configuration in which the bottom player clears a leg around the head, clamps the shoulder, and controls the arm while turning partly belly down.",
+  "description": "Carni is a Rubber Guard shoulder lock setup. One leg clears the head, the shoulder is clamped, and the guard player holds the arm and turns partly belly down.",
   "variant_uniqueness": "Leg-assisted shoulder isolation from guard",
   "summary": "Carni is a rubber-guard shoulder-lock configuration in which the bottom player clears a leg around the head, clamps the shoulder, and controls the arm while turning partly belly down.",
   "overview": "The guard player has a high leg and an overhook-side shoulder connection. The controlling leg has cleared around the head while the knee stays close to the torso. The guard player turns partly belly down and anchors the foot to limit posture recovery. Triceps and wrist control isolate the captured arm for a controlled shoulder-lock threat.\n\nThe demonstration shows the configuration from Z guard through Jersey. The legs help anchor the upper body, but the submission target is the shoulder; a calf slicer, heel hook, or kneebar requires a separate lower-body capture. Terminology: Carnie, Carni shoulder-lock control.\n\nUse the guard and shoulder connection to bring the opponent close before moving the high leg. Manage the shoulder and neck line with a forearm frame as the leg clears the head. Turn partly belly down with the knee close and foot supported rather than wrenching the leg across the head.\n\nShoulder pressure can arrive before a large movement is visible. Stop at control during drills, tap early, and never combine a fixed wrist with an explosive roll or a forced stack.\n\nInstructional sources: [Richie Martinez — Carni shoulder lock from Z guard](https://www.youtube.com/watch?v=iClQ2Np-n30).",
@@ -33,7 +33,7 @@
   ],
   "top": {
     "name": "Carni Top",
-    "description": "Carni top perspective: A leg clearing the head with an overhook is an upper-body trap, even if a butterfly hook remains below. Avoid reaching away while the opponent sets the triceps control.",
+    "description": "Carni Top faces a shoulder trap even if a butterfly hook stays below. Keep your elbow close, deny the belly-down angle and free the arm before you pass.",
     "tags": [
       "bjj",
       "position",
@@ -320,7 +320,7 @@
   },
   "bottom": {
     "name": "Carni Bottom",
-    "description": "Carni bottom perspective: Use the guard and shoulder connection to bring the opponent close before moving the high leg. Manage the shoulder and neck line with a forearm frame as the leg clears the head.",
+    "description": "In Carni Bottom, draw them close by the shoulder before you move the high leg. Frame at shoulder and neck as it clears the head, and keep the triceps held.",
     "tags": [
       "bjj",
       "position",

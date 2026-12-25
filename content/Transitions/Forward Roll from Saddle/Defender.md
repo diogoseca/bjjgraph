@@ -4,7 +4,7 @@
 
 ---
 title: "Forward Roll from Saddle Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend against the forward roll escape from saddle. Recognition cues, counter-timing for maintaining leg control or converting to back control when opponents attempt rolling escapes."
+description: "Holding the Saddle, you stop the Forward Roll from Saddle by blocking their posting hand, or else ride the spin in your leg lock or follow to the back."
 ---
 
 
@@ -61,7 +61,7 @@ description: "Learn to defend against the forward roll escape from saddle. Recog
       "name": "When should you follow the roll to back control versus tighten the entanglement to maintain saddle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow the roll when your grips on the heel are loose or you have lost the figure-four finishing position—maintaining saddle is already compromised, so converting to back control offers the best outcome. Tighten the entanglement when you have secure heel control and can maintain structural integrity through the rotation. Critical safety note: if maintaining the grip generates rotational force on the knee during the roll, release immediately to prevent injuring your training partner."
+        "text": "Follow the roll when your legs are loose or you have lost the figure-four—maintaining saddle is already compromised, so converting to back control offers the best outcome. Tighten the entanglement when your legs still hold the thigh and can stay closed through the rotation. Critical safety note: use your legs alone and let go of the heel as the roll begins, because a held heel and a turning body injure the knee."
       }
     },
     {
@@ -90,7 +90,7 @@ description: "Learn to defend against the forward roll escape from saddle. Recog
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Forward Roll from Saddle Defender",
-  "description": "Learn to defend against the forward roll escape from saddle. Recognition cues, counter-timing for maintaining leg control or converting to back control when opponents attempt rolling escapes.",
+  "description": "Holding the Saddle, you stop the Forward Roll from Saddle by blocking their posting hand, or else ride the spin in your leg lock or follow to the back.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "Learn to defend against the forward roll escape from saddle. Recog
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -142,7 +142,7 @@ description: "Learn to defend against the forward roll escape from saddle. Recog
 
 <section id="overview" class="content-section">
 
-Defending against the forward roll escape requires the saddle top player to recognize early indicators of the roll attempt and respond with appropriate counter-measures before momentum is established. The primary defensive strategy centers on maintaining hip pressure and perpendicular alignment that prevents the trapped person from generating the forward momentum needed to initiate the roll. When the roll does begin, the defender faces a critical decision point: tighten the entanglement to prevent leg extraction, or release and follow the roll to transition to back control. This decision hinges on grip security—if the heel is controlled with a secure figure-four, riding the roll while maintaining the entanglement is preferred. If grips are loose, abandoning the leg attack and converting to a back take offers the highest positional return.
+Defending against the forward roll escape requires the saddle top player to recognize early indicators of the roll attempt and respond with appropriate counter-measures before momentum is established. The primary defensive strategy centers on maintaining hip pressure and perpendicular alignment that prevents the trapped person from generating the forward momentum needed to initiate the roll. When the roll does begin, the defender faces a critical decision point: tighten the entanglement to prevent leg extraction, or release and follow the roll to transition to back control. This decision hinges on how tight your legs are—if they hold, let go of the heel and ride the roll with your legs alone. If grips are loose, abandoning the leg attack and converting to a back take offers the highest positional return.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Saddle]] (Bottom)
 
@@ -176,7 +176,7 @@ Defending against the forward roll escape requires the saddle top player to reco
 - Maintain constant hip pressure into the trapped leg to eliminate the space needed for roll initiation
 - Recognize the forward weight shift and chin tuck that signal an impending roll attempt before it gains momentum
 - Choose decisively between tightening the entanglement or following to back control—hesitation loses both options
-- If grips on the heel are secure, ride the roll while maintaining leg control to re-enter saddle after failed extraction
+- If your legs hold tight, let go of the heel as the roll begins and ride it with your legs alone to re-enter saddle after failed extraction
 - If grips are loose, abandon the entanglement immediately and follow the roll to establish back control
 - Use your free arm to control the opponent's posting hand or wrist, removing the pivot point needed for the roll
 
@@ -208,7 +208,7 @@ Defending against the forward roll escape requires the saddle top player to reco
 - **When to use**: When you have a secure figure-four on the trapped leg and can maintain structural control through the rolling motion
 - **Targets**: [[Positions/Ashi Garami/Saddle]]
 - **If successful**: Opponent rolls but remains trapped in saddle with potentially worse positioning and less energy for subsequent escape attempts
-- **Risk**: Rotational forces during the roll can inadvertently apply heel hook mechanics if you maintain tight grip—be prepared to release to prevent training partner injury
+- **Risk**: A roll against a held heel turns the knee like a heel hook—let go of the heel before the roll begins
 
 
 
@@ -241,12 +241,12 @@ When the roll cannot be prevented, release the leg entanglement and follow the r
 ### 1. Hesitating between tightening the entanglement and following to back control
 
 - **Consequence**: Loses both options—the roll completes while you maintain a partial grip that prevents clean back take, resulting in the opponent escaping to turtle with no positional conversion for you
-- **Correction**: Make an immediate decision based on grip security. Secure heel grip means tighten and ride. Loose or no heel grip means release and follow to back control. The decision must be instant.
+- **Correction**: Make an immediate decision based on how tight your legs are. Legs that hold the thigh mean let go of the heel, tighten the legs and ride. Loose legs mean release and follow to back control. The decision must be instant.
 
 ### 2. Maintaining a tight heel hook grip during the rolling motion
 
 - **Consequence**: The rotational force of the roll combined with the heel hook grip creates dangerous torque on the training partner's knee, risking ACL or MCL injury even without intentional submission application
-- **Correction**: If you feel the roll generating rotational force through your heel hook grip, release the grip immediately. Positional advantage is never worth injuring a training partner through uncontrolled submission mechanics.
+- **Correction**: Open the heel grip as soon as the roll begins, before you feel it turn the heel. Positional advantage is never worth injuring a training partner through uncontrolled submission mechanics.
 
 ### 3. Attempting to pull the opponent backward against the direction of the roll
 
@@ -272,13 +272,13 @@ When the roll cannot be prevented, release the leg entanglement and follow the r
 Partner signals forward roll attempts at various stages while you practice reading the cues—weight shift, posting hand placement, reduced grip fighting, free leg frame. Develop the pattern recognition needed to respond before the roll gains momentum. Start with obvious signals and progress to subtle indicators.
 
 **Phase 2: Counter-Timing Development** - Appropriate response selection and execution timing
-Partner attempts forward rolls at controlled speed while you practice both counters—tightening the entanglement and following to back control. Focus on choosing the correct counter based on your grip security and committing to the decision without hesitation. Alternate between secure and loose grip scenarios.
+Partner attempts forward rolls at controlled speed while you practice both counters—tightening the entanglement and following to back control. Focus on choosing the correct counter based on how tight your legs are and committing to the decision without hesitation. Alternate between tight and loose legs.
 
 **Phase 3: Live Positional Sparring** - Full speed defense against all escape types
-Start in saddle top with partner allowed to attempt any escape including forward roll. Maintain control or successfully convert escapes into advantageous positions. Develop the ability to shut down roll attempts while maintaining submission pressure and seamlessly convert to back control when rolls succeed.
+Start in saddle top with partner allowed to attempt any escape including forward roll. Maintain control or successfully convert escapes into advantageous positions. Develop the ability to shut down roll attempts with hips and legs and seamlessly convert to back control when rolls succeed.
 
 **Phase 4: Saddle to Back Control Conversion** - Seamless transition from leg control to upper body control
-Specifically practice following the forward roll and establishing back control. Start with controlled rolls and progress to explosive full-speed attempts. Develop the ability to maintain chest-to-back connection during the dynamic transition and immediately insert hooks upon the opponent reaching turtle.
+Specifically practice following the forward roll and establishing back control. Start with controlled rolls and progress to faster ones, without a hand on the heel. Develop the ability to maintain chest-to-back connection during the dynamic transition and immediately insert hooks upon the opponent reaching turtle.
 
 
 

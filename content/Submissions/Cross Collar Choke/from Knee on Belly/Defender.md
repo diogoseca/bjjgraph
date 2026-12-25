@@ -33,7 +33,7 @@ description: "Defend against the cross collar choke from knee on belly. Complete
     {
       "@type": "HowToStep",
       "name": "Sit-up and close distance to deny choking leverage while pulling attacker into closed guard",
-      "text": "When both grips are already established and escape from the choke position is unlikely—closing distance prevents the drop finish If successful: Pulls attacker into closed guard where cross collar choke finishing leverage is significantly reduced",
+      "text": "As the second grip closes, before the choke is sealed: one try—closing distance prevents the drop finish. Once it presses on both sides of your neck, tap If successful: Pulls attacker into closed guard where cross collar choke finishing leverage is significantly reduced",
       "position": 3
     },
     {
@@ -67,7 +67,7 @@ description: "Defend against the cross collar choke from knee on belly. Complete
       "name": "Cross Collar Choke from Knee on Belly: when do you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral carotid compression and cannot strip either grip or create space. Signs that the choke is locked include tunnel vision, a rushing sensation in your ears, or lightheadedness. Do not wait for unconsciousness—tap early and tap clearly using a physical hand tap on the attacker's body, a verbal signal, or a foot tap on the mat. Tapping early in training preserves your health and allows you to drill the defensive sequence again. There is no benefit to going unconscious in practice."
+        "text": "Tap immediately when you feel bilateral carotid compression and cannot strip either grip or create space. Tunnel vision, a rushing sensation in your ears or lightheadedness mean you are already late. Do not wait for them—tap early and tap clearly using a physical hand tap on the attacker's body, a verbal signal, or a foot tap on the mat. Tapping early preserves your health and allows you to drill the defensive sequence again. There is no benefit to going unconscious in practice."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend against the cross collar choke from knee on belly. Complete
       "name": "Knee on Belly, both collar grips set: what is your best escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If both grips are set, your best option is to sit up explosively into the attacker and close the distance before they can drop to finishing position. Wrap your arms around their torso and pull them into you while working to recover closed guard with your legs. At close range, the collar grips lose their finishing leverage because the attacker cannot pull their elbows back toward their hips. From closed guard, you can work two-on-one grip strips from a more stable defensive position. This is a last-resort option that requires significant core strength under pressure."
+        "text": "If both grips are set, your best option is to sit up explosively into the attacker and close the distance before they can drop to finishing position. Wrap your arms around their torso and pull them into you while working to recover closed guard with your legs. At close range, the collar grips lose their finishing leverage because the attacker cannot pull their elbows back toward their hips. From closed guard, you can work two-on-one grip strips from a more stable defensive position. This is a last-resort option: if the choke presses on both sides of your neck and sitting up does not relieve it at once, tap."
       }
     }
   ]
@@ -129,19 +129,19 @@ description: "Defend against the cross collar choke from knee on belly. Complete
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Cross Collar Choke from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke-from-Knee-on-Belly/Defender"
+      "item": "https://bjjgraph.org/Submissions/Cross-Collar-Choke/from-Knee-on-Belly/Defender"
     }
   ]
 }
@@ -281,7 +281,7 @@ Defending the cross collar choke from knee on belly requires managing two simult
 
 ### 3. Sit-up and close distance to deny choking leverage while pulling attacker into closed guard
 
-- **When to use**: When both grips are already established and escape from the choke position is unlikely—closing distance prevents the drop finish
+- **When to use**: As the second grip closes, before the choke is sealed: one try—closing distance prevents the drop finish. Once it presses on both sides of your neck, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Pulls attacker into closed guard where cross collar choke finishing leverage is significantly reduced
 - **Risk**: Requires significant core strength against KOB pressure and may expose you to the attacker using the grips to push you back down
@@ -371,7 +371,7 @@ Partner establishes KOB at low resistance and slowly initiates collar grip inser
 Partner applies moderate KOB pressure while attempting collar grips. Practice keeping one hand on collar defense while using hip movement to manage pressure. Drill the decision between stripping grips and initiating hip escapes based on which threat is more immediate.
 
 **Phase 3: Full Defense Under Resistance** - Complete defensive sequence from recognition through escape
-Partner attacks the cross collar choke from KOB at full speed. Practice the complete defensive chain: recognize the setup, strip or prevent grips, create angle, and recover guard. Include the last-resort sit-up escape for scenarios where both grips are established. Build up to full-resistance positional sparring from bottom of KOB.
+Partner takes the grips from KOB at full speed but closes the choke slowly. Practice the complete defensive chain: recognize the setup, strip or prevent grips, create angle, and recover guard. Include the last-resort sit-up escape for scenarios where both grips are established but not pulled yet; once both sides of your neck are pressed, tap. Build up to full-resistance positional sparring from bottom of KOB.
 
 
 

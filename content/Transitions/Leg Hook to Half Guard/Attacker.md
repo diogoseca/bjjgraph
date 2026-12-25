@@ -4,7 +4,7 @@
 
 ---
 title: "Leg Hook to Half Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the Leg Hook to Half Guard consolidation from top position. Master weight transfer, upper body control maintenance, and systematic leg repositioning for stable passing progression."
+description: "Leg Hook to Half Guard moves your weight off the hooked leg a little at a time. Flatten them, block the far hip and post your free leg wide for base."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the Leg Hook to Half Guard consolidation from top
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Leg Hook to Half Guard Attacker",
-  "description": "Learn to execute the Leg Hook to Half Guard consolidation from top position. Master weight transfer, upper body control maintenance, and systematic leg repositioning for stable passing progression.",
+  "description": "Leg Hook to Half Guard moves your weight off the hooked leg a little at a time. Flatten them, block the far hip and post your free leg wide for base.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the Leg Hook to Half Guard consolidation from top
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

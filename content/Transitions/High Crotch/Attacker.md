@@ -4,7 +4,7 @@
 
 ---
 title: "High Crotch Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute the High Crotch takedown in BJJ. Penetration step mechanics, shoulder placement, finishing variations, and counters to common defenses."
+description: "The High Crotch is your wrestling shot from the Clinch. Drop your level, take the near leg with your head on the outside of it and drive them back and down."
 ---
 
 
@@ -124,7 +124,7 @@ description: "How to execute the High Crotch takedown in BJJ. Penetration step m
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "High Crotch Attacker",
-  "description": "How to execute the High Crotch takedown in BJJ. Penetration step mechanics, shoulder placement, finishing variations, and counters to common defenses.",
+  "description": "The High Crotch is your wrestling shot from the Clinch. Drop your level, take the near leg with your head on the outside of it and drive them back and down.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute the High Crotch takedown in BJJ. Penetration step m
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Spider Guard Pass | BJJ Technique | BJJ Graph"
-description: "Master the Spider Guard Pass in BJJ. Complete guide covering grip breaking, posture control, pressure passing, and defensive retention from both perspectives."
+description: "The Spider Guard Pass strips one of their grips at a time, pins the knee on each freed side and drives forward to flatten the hips and reach Side Control."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Spider Guard Pass in BJJ. Complete guide covering grip 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spider Guard Pass",
-  "description": "Master the Spider Guard Pass in BJJ. Complete guide covering grip breaking, posture control, pressure passing, and defensive retention from both perspectives.",
+  "description": "The Spider Guard Pass strips one of their grips at a time, pins the knee on each freed side and drives forward to flatten the hips and reach Side Control.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Spider Guard Pass in BJJ. Complete guide covering grip 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Spider Guard Pass", "item": "https://bjjgraph.org/Transitions/Spider-Guard-Pass" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Spider Guard Pass in BJJ. Complete guide covering grip 
   "@type": "DefinedTerm",
   "name": "Spider Guard Pass",
   "description": "The Spider Guard Pass is a gi guard-passing sequence where the top player systematically strips the bottom player's foot-on-bicep hooks and sleeve grips, then drives forward pressure to flatten the hips and pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Buggy Choke | BJJ Submission | BJJ Graph"
-description: "Master the Buggy Choke in BJJ. Powerful half guard compression choke targeting the carotid arteries from bottom position with detailed attack and defense."
+description: "With the Buggy Choke, a flattened Half Guard player attacks the passer. Hold their arm and head, bring your knee over and pull your shin to choke them."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Buggy Choke in BJJ. Powerful half guard compression cho
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Buggy Choke",
-  "description": "Master the Buggy Choke in BJJ. Powerful half guard compression choke targeting the carotid arteries from bottom position with detailed attack and defense.",
+  "description": "With the Buggy Choke, a flattened Half Guard player attacks the passer. Hold their arm and head, bring your knee over and pull your shin to choke them.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Buggy Choke in BJJ. Powerful half guard compression cho
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Buggy Choke", "item": "https://bjjgraph.org/Submissions/Buggy-Choke" }
   ]
 }
@@ -88,7 +88,7 @@ description: "Master the Buggy Choke in BJJ. Powerful half guard compression cho
   "@type": "DefinedTerm",
   "name": "Buggy Choke",
   "description": "The Buggy Choke is a deceptive bottom-position blood choke from half guard where the attacker traps the opponent's near arm and head, then closes a loop with their own same-side leg to compress the carotid arteries while seemingly being passed.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -306,7 +306,7 @@ For the purple-to-brown belt grappler, the value of the Buggy Choke is less abou
 **Buggy Choke to Electric Chair Combination**: If opponent defends the choke by freeing their trapped arm, immediately transition to the electric chair position by controlling their far leg and extending your lockdown. This creates a devastating submission chain. (When to use: When opponent successfully defends the initial choke attempt but remains in your half guard)
 
 
-**Rolling Buggy Choke**: If opponent attempts to roll away from the pressure, maintain all your grips and follow them through the roll. Often the submission actually tightens during the roll, or you can take the back if they complete the rotation. (When to use: Against explosive opponents who try to scramble out of bad positions)
+**Rolling Buggy Choke**: If opponent attempts to roll away from the pressure, keep your grips closed without squeezing and follow them through the roll: it tightens the choke by itself. Close it slowly when you both lie still, or take the back if they complete the rotation. (When to use: Against explosive opponents who try to scramble out of bad positions)
 
 
 

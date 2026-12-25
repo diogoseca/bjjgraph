@@ -4,7 +4,7 @@
 
 ---
 title: "Wrist Lock | BJJ Submission | BJJ Graph"
-description: "Finish the Wrist Lock (mão de vaca) from closed guard top: flexion mechanics on planted hands, finishing steps, and defense. Success: 30/45/60%."
+description: "The Wrist Lock, or mão de vaca, bends a planted hand toward the forearm. Pin the palm flat, trap the elbow and fold slowly: the joint is small."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard top: flexio
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Wrist Lock",
-  "description": "Finish the Wrist Lock (m\u00e3o de vaca) from closed guard top: flexion mechanics on planted hands, finishing steps, and defense. Success: 30/45/60%.",
+  "description": "The Wrist Lock, or m\u00e3o de vaca, bends a planted hand toward the forearm. Pin the palm flat, trap the elbow and fold slowly: the joint is small.",
   "alternateName": ["Wristlock", "M\u00e3o de Vaca", "Mao de Vaca", "Flexion Wristlock"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard top: flexio
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Wrist Lock", "item": "https://bjjgraph.org/Submissions/Wrist-Lock" }
   ]
 }
@@ -88,8 +88,8 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard top: flexio
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Wrist Lock",
-  "description": "The Wrist Lock (mão de vaca) is a joint lock that forces the opponent's hand into hyperflexion against the inner forearm, attacking the small wrist joint to force a fast tap; it is most accessible from closed guard top against an opponent's posting, planted hands.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Wrist Lock (mão de vaca) is a joint lock that forces the opponent's hand into hyperflexion against the inner forearm, attacking the small wrist joint to force a fast tap; it is most accessible from closed guard bottom against an opponent's posting, planted hands.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -98,7 +98,7 @@ description: "Finish the Wrist Lock (mão de vaca) from closed guard top: flexio
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Wrist Lock (mão de vaca) is a joint lock that forces the opponent's hand into hyperflexion against the inner forearm, attacking the small wrist joint to force a fast tap; it is most accessible from closed guard top against an opponent's posting, planted hands.**
+**The Wrist Lock (mão de vaca) is a joint lock that forces the opponent's hand into hyperflexion against the inner forearm, attacking the small wrist joint to force a fast tap; it is most accessible from closed guard bottom against an opponent's posting, planted hands.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Wrist Hyperflexion</span>
@@ -224,9 +224,9 @@ The Wrist Lock, known in Portuguese as mão de vaca ('cow's hand') and in judo a
 
 - **Add body weight or rotation**: Use your chest, hips, or a slight rotation of your torso to drive the fold rather than relying on ha...
 
-- **Close the angle to end range**: Continue the flexion smoothly until the opponent's wrist reaches its end range, keeping the elbow tr...
+- **Close the angle to firm resistance**: Continue the flexion smoothly until you feel firm resistance in the opponent's wrist, keeping the el...
 
-- **Finish and release on the tap**: Apply the final increment of flexion over a couple of seconds and release the instant the opponent t...
+- **Finish and release on the tap**: Hold there without adding flexion, wait for the tap, and release the instant it comes, allowing thei...
 
 
 ### Common Mistakes

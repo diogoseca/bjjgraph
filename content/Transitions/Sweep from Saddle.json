@@ -1,7 +1,7 @@
 {
   "name": "Sweep from Saddle",
   "summary": "The Sweep from Saddle is a high-risk reversal from the bottom of the saddle leg entanglement, using a coordinated bridge and rotation against the top player's compromised base to roll them over and emerge in side control.",
-  "description": "Master the sweep from saddle bottom in BJJ. Use leg entanglement leverage, precise timing, and explosive bridges to reverse position into side control.",
+  "description": "The Sweep from Saddle uses the tangled legs as a lever. Hide your heel, frame on their hip and shoulder, then bridge off your free foot and roll them over.",
   "tags": [
     "bjj",
     "transition",
@@ -117,7 +117,7 @@
   ],
   "attacker": {
     "name": "Sweep from Saddle Attacker",
-    "description": "Learn to execute the sweep from saddle bottom in BJJ. Step-by-step guide covering bridge mechanics, timing windows, frame establishment, and position consolidation for leg entanglement reversals.",
+    "description": "The Sweep from Saddle rolls the top player over from a leg lock. Hide your heel, frame on their hip, plant your free foot and bridge as their base slips.",
     "overview": "Executing the Sweep from Saddle requires the bottom player to transform a defensive crisis into an offensive opportunity. The attacker must read the top player's weight distribution, identify when their base is compromised during submission setups or grip transitions, and coordinate explosive bridge mechanics with directional rotation. Success depends on using the leg entanglement as a structural connector rather than fighting against it. The sweep is most effective when integrated into a broader defensive framework where grip fighting and frame creation precede the sweep attempt, ensuring the opponent cannot simply reset after a failed attempt. The psychological impact of threatening sweeps from bottom saddle is substantial—it forces the top player to divide attention between finishing and maintaining position.",
     "key_principles": [
       "Time sweep attempts to coincide with opponent's weight shifts during submission setups or grip transitions",
@@ -375,7 +375,7 @@
   },
   "defender": {
     "name": "Sweep from Saddle Defender",
-    "description": "Defend against sweeps from saddle top position in BJJ. Recognition cues, base maintenance during submissions, and counter techniques to prevent reversals from leg entanglements.",
+    "description": "Chasing the heel is when the Sweep from Saddle catches you. Keep your weight centered, one hand ready to post, and sink your hips when they frame.",
     "overview": "Defending against sweeps from saddle requires the top player to maintain base awareness while simultaneously attacking with leg submissions. The primary challenge is that submission setups naturally shift weight distribution in ways that compromise base stability, creating sweep opportunities for technically skilled bottom players. The top player must develop the ability to recognize pre-sweep indicators—frame establishment, free leg repositioning, and directional hip shifts—while maintaining enough positional awareness to post or adjust weight before the sweep generates full momentum. This defensive skill becomes increasingly important at higher belt levels where bottom players integrate sweep threats into their saddle defense systems, forcing the top player to balance aggression with positional security.",
     "key_principles": [
       "Maintain wide base with at least one hand ready to post during all submission attempts from saddle",

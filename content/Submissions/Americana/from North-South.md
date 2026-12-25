@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from North-South | BJJ Submission | BJJ Graph"
-description: "Master the Americana shoulder lock from North-South position. Complete guide covering unique perpendicular setup, grip mechanics, finishing details, and defenses."
+description: "The Americana from North-South traps their near elbow under your ribcage. With the figure four locked, you drive their hand to the mat in a smooth arc."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Americana shoulder lock from North-South position. Comp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from North-South",
-  "description": "Master the Americana shoulder lock from North-South position. Complete guide covering unique perpendicular setup, grip mechanics, finishing details, and defenses.",
+  "description": "The Americana from North-South traps their near elbow under your ribcage. With the figure four locked, you drive their hand to the mat in a smooth arc.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Americana shoulder lock from North-South position. Comp
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Americana from North-South", "item": "https://bjjgraph.org/Submissions/Americana-from-North-South" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Americana from North-South", "item": "https://bjjgraph.org/Submissions/Americana/from-North-South" }
   ]
 }
 </script>
@@ -87,8 +87,8 @@ description: "Master the Americana shoulder lock from North-South position. Comp
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Americana from North-South",
-  "description": "The Americana from North-South is a figure-four shoulder lock applied from the perpendicular North-South pin, where the top player traps the defender's near elbow with ribcage weight and paints the wrist toward the mat to force damaging external shoulder rotation.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Americana from North-South is a figure-four shoulder lock applied from the in-line North-South pin, where the top player traps the defender's near elbow with ribcage weight and paints the wrist toward the mat to force damaging external shoulder rotation.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -97,7 +97,7 @@ description: "Master the Americana shoulder lock from North-South position. Comp
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Americana from North-South is a figure-four shoulder lock applied from the perpendicular North-South pin, where the top player traps the defender's near elbow with ribcage weight and paints the wrist toward the mat to force damaging external shoulder rotation.**
+**The Americana from North-South is a figure-four shoulder lock applied from the in-line North-South pin, where the top player traps the defender's near elbow with ribcage weight and paints the wrist toward the mat to force damaging external shoulder rotation.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -114,9 +114,9 @@ description: "Master the Americana shoulder lock from North-South position. Comp
 
 <section id="overview" class="content-section">
 
-The Americana from North-South exploits the perpendicular body alignment unique to this position, creating a powerful angle for attacking the defender's shoulder through forced external rotation. Unlike mount or side control Americanas where the attacker and defender are roughly parallel, the North-South angle allows the attacker's chest to serve as an anchor point directly over the defender's elbow, creating exceptional mechanical advantage for the figure-four shoulder lock.
+The Americana from North-South exploits the in-line body alignment unique to this position, creating a powerful angle for attacking the defender's shoulder through forced external rotation. Unlike mount or side control Americanas where the attacker and defender are roughly parallel, the North-South angle allows the attacker's chest to serve as an anchor point directly over the defender's elbow, creating exceptional mechanical advantage for the figure-four shoulder lock.
 
-The setup opportunity most commonly arises when the bottom player extends an arm while attempting to frame against or escape the crushing North-South pressure. The top player capitalizes by pinning the exposed elbow with their ribcage weight and securing a figure-four wrist grip. The perpendicular alignment severely limits the defender's ability to employ standard Americana defenses such as grabbing their own belt or connecting their hands, because the top player's body weight compresses the defender's range of motion across the upper torso.
+The setup opportunity most commonly arises when the bottom player extends an arm while attempting to frame against or escape the crushing North-South pressure. The top player capitalizes by pinning the exposed elbow with their ribcage weight and securing a figure-four wrist grip. The in-line alignment severely limits the defender's ability to employ standard Americana defenses such as grabbing their own belt or connecting their hands, because the top player's body weight compresses the defender's range of motion across the upper torso.
 
 Strategically, this submission functions as a natural chain attack from North-South control. When the defender commits arms to framing against the chest pressure, one arm inevitably becomes more vulnerable to isolation. The finish requires the attacker to maintain constant downward pressure while painting the defender's hand toward the mat in an arc, creating the rotational force that attacks the glenohumeral joint and rotator cuff structures.
 
@@ -224,7 +224,7 @@ Strategically, this submission functions as a natural chain attack from North-So
 
 - **Apply Paint-Brush Finish**: Drive the defender's hand toward the mat in a smooth controlled arc by rotating your grip assembly w...
 
-- **Increase Leverage if Needed**: If the initial arc does not produce a tap, increase the rotational force by slightly walking your ba...
+- **Check the Lock if No Tap Comes**: If you feel firm resistance in the joint, add no force: hold there and wait for the tap. If the arm ...
 
 
 ### Common Mistakes
@@ -258,7 +258,7 @@ Strategically, this submission functions as a natural chain attack from North-So
 
 - Recognize the submission attempt early by feeling the attacker's weight shift toward your near arm and their hands beginning to work on your wrist
 
-- Use hip escapes to change your body angle relative to the attacker, reducing the effectiveness of their perpendicular alignment over your elbow
+- Use hip escapes to change your body angle relative to the attacker, reducing the effectiveness of their chest over your elbow
 
 - Fight the grip before the figure-four is completed because once both hands connect escape difficulty increases dramatically
 
@@ -286,7 +286,7 @@ Strategically, this submission functions as a natural chain attack from North-So
 
 - Hip escape to half guard by inserting knee between bodies during the attacker's grip transition when their weight shifts off center
 
-- Bridge and turn to turtle position when the attacker commits weight to the figure-four grip and creates a momentary balance vulnerability
+- Before the arm turns, bridge and turn to turtle position when the attacker commits weight to the figure-four grip and creates a momentary balance vulnerability
 
 - Straighten the arm and pull elbow tight to body before the figure-four completes, denying the grip configuration entirely
 

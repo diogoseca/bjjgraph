@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { heldReward, journey } from "../dsl"
 
 /**
  * U123 (owner, 2026-11-10, on the map's key): "also, in free roam there wouldn't be any article to show, nor ToC. there's no
@@ -75,7 +75,8 @@ const bareMap = (page: Page, within?: Box | null) => page.evaluate((b) => {
   try {
     for (let y = box.top + 6; y < box.bottom - 6; y += 23) for (let x = box.right - 6; x > box.left + 6; x -= 29) {
       if (document.elementFromPoint(x, y)?.tagName !== "CANVAS") continue
-      a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
+      a._hover = null
+      if (a._updateHover({ type: "pointerup", clientX: x, clientY: y })) continue   // (v1.427.0: true on a number of the edge line, which is no bare map: a press there shows more of it)
       if (!a._hover || a._hover.idx < 0) return [Math.round(x), Math.round(y)] as [number, number]
     }
     return null
@@ -171,7 +172,7 @@ for (const [width, height, touch] of [[390, 844, false], [390, 844, true], [1440
       await expect(page.locator(READY)).toBeVisible()
       await settle(j)
       // A patch earned at this landing shows its notice at the top; put it away first, so no tap below lands on it.
-      if (await page.evaluate(() => { const r = document.querySelector("[data-reward-close]")?.getBoundingClientRect(); return !!r && r.width > 0 })) {
+      if (await heldReward(page)) {
         await press(page, j, touch, "[data-reward-close]", "the reward notice's close"); await j.advance(600); await settle(j)
       }
       // The reading place, deep in the article, and a mark on the rendered article: a second render would not carry it.

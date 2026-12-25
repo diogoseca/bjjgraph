@@ -4,7 +4,7 @@
 
 ---
 title: "Carni to Gogoplata Setup Defender | BJJ Defense Guide | BJJ Graph"
-description: "Carni to Gogoplata Setup (defender): Use an inside forearm frame before the shin enters under the chin. Do not jerk the head upward while the high leg remains fixed."
+description: "Against Carni to Gogoplata Setup, get a forearm inside before the shin slides under your chin. Draw the elbow back as the lock opens. Never jerk your head up."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Carni to Gogoplata Setup (defender): Use an inside forearm frame b
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Carni to Gogoplata Setup Defender",
-  "description": "Carni to Gogoplata Setup (defender): Use an inside forearm frame before the shin enters under the chin. Do not jerk the head upward while the high leg remains fixed.",
+  "description": "Against Carni to Gogoplata Setup, get a forearm inside before the shin slides under your chin. Draw the elbow back as the lock opens. Never jerk your head up.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Carni to Gogoplata Setup (defender): Use an inside forearm frame b
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

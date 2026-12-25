@@ -4,7 +4,7 @@
 
 ---
 title: "Crackhead Control to Mission Control Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Crackhead Control to Mission Control (attacker): Maintain the original high leg and supporting hand before opening the second leg. Use the hip angle to support the raised knee without pulling on the foot."
+description: "For Crackhead Control to Mission Control, check your first high leg and hand, then let the second leg down. Use it as a lower frame and watch the arms inside."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Crackhead Control to Mission Control (attacker): Maintain the orig
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Crackhead Control to Mission Control Attacker",
-  "description": "Crackhead Control to Mission Control (attacker): Maintain the original high leg and supporting hand before opening the second leg. Use the hip angle to support the raised knee without pulling on the foot.",
+  "description": "For Crackhead Control to Mission Control, check your first high leg and hand, then let the second leg down. Use it as a lower frame and watch the arms inside.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Crackhead Control to Mission Control (attacker): Maintain the orig
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

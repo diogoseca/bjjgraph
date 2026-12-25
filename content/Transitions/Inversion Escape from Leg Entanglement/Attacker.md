@@ -4,7 +4,7 @@
 
 ---
 title: "Inversion Escape from Leg Entanglement Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the inversion escape from leg entanglement with proper rolling mechanics, heel protection, and butterfly guard recovery to safely exit ashi garami positions."
+description: "In the Inversion Escape from Leg Entanglement, guard your heel, post the free hand behind you and tuck your chin. Roll all the way to Butterfly Guard."
 ---
 
 
@@ -21,7 +21,7 @@ description: "Execute the inversion escape from leg entanglement with proper rol
     {
       "@type": "HowToStep",
       "name": "Assess entanglement and protect the heel",
-      "text": "Before initiating any movement, assess which leg is trapped, what configuration the opponent has established, and whether the heel is currently protected. Flex your foot and rotate your knee inward to hide the heel. Confirm that the opponent does not have a deep heel grip with finishing mechanics applied. If they do, address grips first or consider alternative escapes.",
+      "text": "Before initiating any movement, assess which leg is trapped, what configuration the opponent has established, and whether the heel is currently protected. Flex your foot and rotate your knee inward to hide the heel. Confirm that no hand holds your heel. If one does, do not roll: strip the grip with one try before it turns the heel, otherwise tap.",
       "position": 1
     },
     {
@@ -83,7 +83,7 @@ description: "Execute the inversion escape from leg entanglement with proper rol
       "name": "What safety check must you make before starting an inversion escape from a leg entanglement?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before initiating the inversion, you must verify that the opponent has not secured a deep heel grip with figure-four finishing configuration. If the heel is already controlled with rotational pressure being applied, the inversion will amplify the mechanical stress on the knee ligaments and can cause catastrophic injury. The heel must be hidden with your foot flexed and knee rotated inward before any rolling motion begins. If the heel is compromised, switch to grip fighting or an alternative non-rotational escape."
+        "text": "Before initiating the inversion, you must verify that the opponent has not secured a deep heel grip with figure-four finishing configuration. If the heel is already controlled with rotational pressure being applied, the inversion will amplify the mechanical stress on the knee ligaments and can cause catastrophic injury. The heel must be hidden with your foot flexed and knee rotated inward before any rolling motion begins. If a hand holds the heel, strip it with one try before it turns, otherwise tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Execute the inversion escape from leg entanglement with proper rol
       "name": "They're switching from ankle control to heel control: is this a good moment to invert?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, this is one of the optimal timing windows for the inversion escape. During grip transitions, the opponent's structural control is momentarily weakened because they have released one control point before fully establishing the next. The brief moment between releasing the ankle grip and securing the heel grip creates a gap in their control structure where the rotational force of the inversion can overcome their retention. You must be ready to exploit this window instantly, as it lasts less than a second against experienced leg lockers."
+        "text": "Yes, this is one of the optimal timing windows for the inversion escape. During grip transitions, the opponent's structural control is momentarily weakened because they have released one control point before fully establishing the next. The brief moment between releasing the ankle grip and securing the heel grip creates a gap in their control structure where the rotational force of the inversion can overcome their retention. You must be ready to exploit this window instantly, as it lasts less than a second against experienced leg lockers. If the new grip closes on the heel before you move or while you turn, stop: a roll against a held heel turns your own knee."
       }
     },
     {
@@ -136,7 +136,7 @@ description: "Execute the inversion escape from leg entanglement with proper rol
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Inversion Escape from Leg Entanglement Attacker",
-  "description": "Execute the inversion escape from leg entanglement with proper rolling mechanics, heel protection, and butterfly guard recovery to safely exit ashi garami positions.",
+  "description": "In the Inversion Escape from Leg Entanglement, guard your heel, post the free hand behind you and tuck your chin. Roll all the way to Butterfly Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the inversion escape from leg entanglement with proper rol
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -235,7 +235,7 @@ As the person executing the inversion escape, your objective is to use rotationa
 
 <p class="section-subtitle">How do you execute Inversion Escape from Leg Entanglement step by step?</p>
 
-1. **Assess entanglement and protect the heel**: Before initiating any movement, assess which leg is trapped, what configuration the opponent has established, and whether the heel is currently protected. Flex your foot and rotate your knee inward to hide the heel. Confirm that the opponent does not have a deep heel grip with finishing mechanics applied. If they do, address grips first or consider alternative escapes.
+1. **Assess entanglement and protect the heel**: Before initiating any movement, assess which leg is trapped, what configuration the opponent has established, and whether the heel is currently protected. Flex your foot and rotate your knee inward to hide the heel. Confirm that no hand holds your heel. If one does, do not roll: strip the grip with one try before it turns the heel, otherwise tap.
 2. **Establish free leg frame on opponent's hip**: Place your free foot on the opponent's hip on the same side as their body, pushing firmly to create separation between your hips and their control structure. This frame serves dual purposes: it creates the initial space needed for rotation and it prevents the opponent from driving forward to tighten the entanglement as you begin to move.
 3. **Post the free hand on the mat**: Place your free hand on the mat behind you on the side you intend to roll toward, with fingers pointing away from your body. This posting hand provides the directional control and initial push needed to begin the inversion. Your other hand should be protecting your trapped foot and ankle, maintaining heel protection throughout the movement.
 4. **Tuck chin and initiate the inversion roll**: Tuck your chin tightly to your chest to protect your neck during the roll. Push off your posting hand and free leg frame simultaneously, directing your hips up and over your shoulder on the trapped side. The roll should travel diagonally over the shoulder rather than straight backward, as the diagonal path creates the angular displacement needed to clear the knee line.
@@ -269,7 +269,7 @@ As the person executing the inversion escape, your objective is to use rotationa
 - **Opponent follows the inversion by maintaining hip pressure and rotating with the roll to stay attached** (Effectiveness: High) - Your Response: If the opponent follows your roll, abort the full inversion and use the partial rotation to create a scramble. Post on your hands, kick your legs free in the chaos, and immediately work to establish any guard position. The scramble is still preferable to a static entanglement. → Leads to [[Positions/Leg Entanglement]]
 - **Opponent preemptively tightens grips and pinches knees together to prevent the initial rotation from developing** (Effectiveness: High) - Your Response: Switch to an alternative escape such as boot scooting or systematic grip fighting. Use the inversion attempt as a feint to force the opponent to commit their grips to retention, then attack those grips while they are occupied preventing the roll. → Leads to [[Positions/Leg Entanglement]]
 - **Opponent releases the original entanglement during the inversion and backsteps to capture the saddle position as your legs become exposed mid-roll** (Effectiveness: Medium) - Your Response: If you recognize the backstep happening, immediately tuck both knees to your chest and curl into a defensive ball to prevent the saddle entry. If the saddle is partially established, address it as a new positional problem using saddle-specific escapes rather than continuing the original inversion. → Leads to [[Positions/Ashi Garami/Saddle]]
-- **Opponent attacks the heel during the moment of inversion when the rotational motion temporarily exposes the joint** (Effectiveness: High) - Your Response: This is the most dangerous counter. If you feel heel exposure during the roll, you must either accelerate through the inversion to clear the grip before rotation is applied, or immediately stop all movement and tap if rotational pressure is felt on the knee. Never fight through active heel hook pressure during an inversion. → Leads to [[Positions/Ashi Garami/Saddle]]
+- **Opponent attacks the heel during the moment of inversion when the rotational motion temporarily exposes the joint** (Effectiveness: High) - Your Response: This is the most dangerous counter. If a hand only touches the heel, pull the heel to you and finish the roll. As soon as the grip closes on the heel, stop all movement and tap: a roll against a held heel turns your own knee. Never fight through active heel hook pressure during an inversion. → Leads to [[Positions/Ashi Garami/Saddle]]
 
 
 </section>
@@ -283,12 +283,12 @@ As the person executing the inversion escape, your objective is to use rotationa
 ### 1. Attempting the inversion after the opponent has already secured a deep heel grip with figure-four configuration
 
 - **Consequence**: The rotational force of the inversion amplifies the mechanical stress on the knee ligaments, dramatically increasing injury risk and converting a survivable position into an immediate tap situation
-- **Correction**: Always verify that the heel is not controlled before initiating the inversion. If a deep heel grip exists, address the grip through two-on-one fighting or switch to a non-rotational escape method
+- **Correction**: Always verify that the heel is not controlled before initiating the inversion. If a hand holds the heel, strip the grip two-on-one with one try before it turns; if it stays closed, tap
 
 ### 2. Half-committing to the inversion and stopping midway through the roll with back exposed
 
 - **Consequence**: You end up in a worse position than you started, often with your back exposed and the opponent still controlling the leg, now with better angles for advancing to saddle or finishing
-- **Correction**: Once the inversion is initiated, commit fully to completing the roll to seated position. The technique has no safe midpoint - either complete it or do not start it
+- **Correction**: Once the inversion is initiated, commit fully to completing the roll to seated position. The technique has no safe midpoint - either complete it or do not start it. The one exception: if a grip closes on the heel, stop and tap
 
 ### 3. Rolling over the wrong shoulder, inverting away from the trapped leg instead of over the trapped side
 
@@ -330,10 +330,10 @@ Partner establishes a loose leg entanglement. Practice the complete escape seque
 Partner provides increasing levels of resistance: first holding position lightly, then actively maintaining grips, then attempting to tighten control during the escape. This phase develops the timing sensitivity needed to identify the correct moment for the inversion and builds the explosive commitment required against active opposition.
 
 **Phase 4: Counter Recognition and Adaptation** - Responding to opponent's counter-techniques
-Partner actively counters the inversion using the common responses: following the roll, tightening grips, and backstopping to saddle. Practice recognizing each counter and adapting - switching to alternative escapes when the inversion is blocked, or accelerating through when the opponent follows. Build decision-making under pressure.
+Partner actively counters the inversion using the common responses: following the roll, tightening grips, and backstopping to saddle. Practice recognizing each counter and adapting - switching to alternative escapes when the inversion is blocked, or turning the roll into a scramble when the opponent follows. Build decision-making under pressure.
 
 **Phase 5: Live Positional Sparring Integration** - Full speed application in realistic conditions
-Begin rounds starting in leg entanglement with full resistance from both partners. Bottom player works all escapes including inversion, while top player attacks with real submissions and follows escapes. Three-minute rounds with reset on escape or submission. Track success rate and refine timing based on live feedback.
+Begin rounds starting in leg entanglement with full resistance from both partners. Bottom player works all escapes including inversion, while top player attacks and follows escapes. A held heel ends the round; nobody turns it. Three-minute rounds with reset on escape. Track success rate and refine timing based on live feedback.
 
 
 

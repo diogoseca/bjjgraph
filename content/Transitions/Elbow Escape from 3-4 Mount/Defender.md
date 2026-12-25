@@ -4,7 +4,7 @@
 
 ---
 title: "Elbow Escape from 3-4 Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Prevent the Elbow Escape from 3-4 Mount as the top player. Learn to recognize escape attempts, maintain mount pressure, and counter with positional advancement or submission threats."
+description: "On top against the Elbow Escape from 3-4 Mount, wedge your mounted knee tight to their ribs. As they bridge, switch that knee over or settle into full mount."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Prevent the Elbow Escape from 3-4 Mount as the top player. Learn t
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Elbow Escape from 3-4 Mount Defender",
-  "description": "Prevent the Elbow Escape from 3-4 Mount as the top player. Learn to recognize escape attempts, maintain mount pressure, and counter with positional advancement or submission threats.",
+  "description": "On top against the Elbow Escape from 3-4 Mount, wedge your mounted knee tight to their ribs. As they bridge, switch that knee over or settle into full mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Prevent the Elbow Escape from 3-4 Mount as the top player. Learn t
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,6 +1,6 @@
 {
   "name": "Armbar on Free Arm",
-  "description": "Master the Armbar on Free Arm from Gift Wrap in BJJ. Detailed execution targeting opponent's defensive arm with systematic setup and finish.",
+  "description": "The Armbar on Free Arm comes from Gift Wrap, where one arm is already tied. When the other reaches to guard the neck, hold it and swing a leg over the face.",
   "summary": "Armbar on Free Arm is a back-attack submission setup from Gift Wrap top where the attacker isolates the opponent's lone untrapped arm and swings into an armbar, exploiting the dilemma between defending the neck and protecting the arm.",
   "tags": [
     "bjj",
@@ -98,7 +98,7 @@
   ],
   "attacker": {
     "name": "Armbar on Free Arm Attacker",
-    "description": "How to execute Armbar on Free Arm in BJJ. Attacking perspective with setup, execution steps, and counters from Gift Wrap.",
+    "description": "The Armbar on Free Arm plays neck against arm. Put your calf over their face, turn your hips to a right angle, clamp the upper arm and bridge upward.",
     "overview": "The Armbar on Free Arm is a high-percentage submission setup from the Gift Wrap position that capitalizes on the inherent vulnerability of the defender's untrapped arm. When you secure Gift Wrap control, one arm is trapped across the opponent's body, leaving their remaining arm as the sole defensive tool. This isolation creates a systematic opportunity to attack that free arm with an armbar while maintaining dominant back control.\n\nThis technique represents the convergence of positional dominance and limb isolation. The Gift Wrap already compromises the defender's ability to protect their neck and create frames. When they use their free arm to defend choke attempts or create space, they inadvertently expose it to armbar attacks. The attacking sequence flows naturally from back control principles while incorporating specialized arm isolation mechanics.\n\nFrom a strategic perspective, the Armbar on Free Arm creates a powerful dilemma for the defender. If they protect their neck with the free arm, they make it available for armbar attack. If they use the arm to frame or create escape angles, they expose their neck to choke threats. This forcing function makes the Gift Wrap to Armbar combination one of the most reliable submission chains from back control positions.",
     "key_principles": [
       "Maintain Gift Wrap arm trap throughout the armbar transition to preserve positional control and prevent defensive recovery",
@@ -141,12 +141,12 @@
       {
         "step_number": 5,
         "action": "Control elbow alignment",
-        "description": "Pull their wrist to your chest while ensuring their elbow is positioned directly over your hip line. Their arm should be straight with the elbow joint aligned against your pubic bone area for maximum leverage."
+        "description": "Pull their wrist to your chest while ensuring their elbow is positioned directly over your hip line. Their arm should be almost straight, with the elbow joint aligned against your pubic bone area for maximum leverage."
       },
       {
         "step_number": 6,
-        "action": "Apply breaking pressure",
-        "description": "Bridge your hips upward into the elbow joint while pulling their wrist toward your chest and squeezing your knees. The combination of hip elevation, wrist pull, and knee squeeze creates the hyperextension pressure."
+        "action": "Straighten the arm slowly",
+        "description": "Bridge your hips slowly upward into the elbow joint while pulling their wrist toward your chest and squeezing your knees. The combination of hip elevation, wrist pull, and knee squeeze straightens the arm. Stop when it is straight, or when it gives no more before that: hold, wait for the tap, and let go at once."
       }
     ],
     "common_counters": [
@@ -381,12 +381,12 @@
         "id": "f4909c36"
       }
     ],
-    "safety_considerations": "The armbar hyperextends the elbow joint and can cause serious ligament damage, dislocation, or fracture if applied too quickly or powerfully. Always apply pressure gradually in training, giving your partner adequate time to tap. Release immediately when you feel or hear a tap, and never hold through a tap during drilling. Partners should tap early before feeling significant pain, as joint damage can occur very quickly once the elbow begins extending past its natural range. Avoid explosive bridging during practice - save full-speed application for competition only. If your partner has elbow injuries or hyper-mobility issues, use extra caution or avoid this technique entirely. Never apply armbars on partners who are unfamiliar with proper tap protocols.",
+    "safety_considerations": "The armbar hyperextends the elbow joint and can cause serious ligament damage, dislocation, or fracture if applied too quickly or powerfully. Always apply pressure gradually in training, giving your partner adequate time to tap. Release immediately when you feel or hear a tap, and never hold through a tap during drilling. Partners should tap early before feeling significant pain, as joint damage can occur very quickly once the elbow begins extending past its natural range. Never bridge explosively into the finish: in competition too, extend steadily and never with a jerk. If your partner has elbow injuries or hyper-mobility issues, use extra caution or avoid this technique entirely. Never apply armbars on partners who are unfamiliar with proper tap protocols.",
     "clips": []
   },
   "defender": {
     "name": "Armbar on Free Arm Defender",
-    "description": "How to defend against Armbar on Free Arm in BJJ. Recognition cues, defensive options, and escape strategies from Gift Wrap armbar.",
+    "description": "Defending the Armbar on Free Arm, clamp your elbow to your ribs and grip your own body. Turn into their hip pivot, or spin out with a hitchhiker escape.",
     "overview": "Defending the Armbar on Free Arm requires understanding that you are already in a compromised position with one arm trapped in the Gift Wrap. Your free arm is your only remaining defensive tool, and the attacker is specifically targeting it. The fundamental defensive challenge is that using the free arm to defend the neck exposes it to armbar attack, while retracting it to prevent the armbar exposes the neck to chokes. Recognizing the attack early and responding before the attacker completes the hip pivot is critical.\n\nThe defender must prioritize arm retraction and elbow protection above all else once the armbar attempt is recognized. Keeping the free arm bent with the elbow tight to the ribs eliminates the extension angle the attacker needs. Simultaneously, the defender should work to recover the trapped arm from the Gift Wrap, since restoring two-handed defense transforms the situation entirely. The transition period during the attacker's hip pivot is the primary escape window, as the rotation temporarily loosens back control and creates opportunities to clear hooks or turn into the attacker.\n\nFrom a strategic perspective, the best defense begins before the armbar is attempted. Managing the free arm position, keeping it close to the body rather than extended, and working the Gift Wrap arm recovery sequence all reduce the attacker's opportunities. When the armbar is initiated, the defender must act decisively during the transition rather than waiting until the armbar position is fully established, as escape difficulty increases dramatically once the attacker's legs are clamped and hips are perpendicular.",
     "key_principles": [
       "Keep the free arm bent with elbow tight to ribs whenever not actively defending the neck to deny extension angles",
@@ -502,12 +502,12 @@
       },
       {
         "question": "Gift Wrap armbar, can't pull your free arm back: last-resort defense?",
-        "answer": "Rotate your forearm so your thumb points toward the ceiling, which strengthens the elbow joint's resistance to hyperextension. Simultaneously grip your own wrist with whatever reach your trapped Gift Wrap arm allows, or clasp your hands together if possible. Bridge your hips toward the attacker to stack them and compromise their finishing angle. If extension continues, tap before feeling a pop - preserving your elbow is more important than the round.",
-        "answer_line": "Thumb up, clasp hands, bridge",
+        "answer": "Grip your own wrist with whatever reach your trapped Gift Wrap arm allows, or clasp your hands together if possible. Bridge your hips toward the attacker to stack them and compromise their finishing angle. If they pull the arm straight and you cannot bend it again at once, tap - preserving your elbow is more important than the round.",
+        "answer_line": "Clasp hands, bridge toward them",
         "distractors": {
           "plausible": [
             "Pull arm back to your chest",
-            "Rotate palm down to resist"
+            "Lie flat and hold your breath"
           ],
           "trap": [
             "Push back with straight arm"
@@ -594,7 +594,7 @@
     },
     {
       "variant_name": "Armbar to triangle transition",
-      "description": "If armbar finish is defended, transition to triangle by bringing leg across throat and locking figure-four. Uses same arm isolation with different finishing mechanic.",
+      "description": "If armbar finish is defended, transition to triangle by bringing the leg under their neck and locking the figure-four. Uses same arm isolation with different finishing mechanic.",
       "when_to_use": "When opponent pulls arm free but head position allows triangle entry"
     }
   ],

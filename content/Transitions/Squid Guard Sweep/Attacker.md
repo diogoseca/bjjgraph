@@ -4,7 +4,7 @@
 
 ---
 title: "Squid Guard Sweep Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Squid Guard Sweep with precision. Step-by-step guide covering lapel control setup, hook placement, timing windows, and sweep finishing mechanics to reach mount."
+description: "For the Squid Guard Sweep, take the sleeve of their posting arm and hip escape to an angle. Load their weight forward with the lapel, then rotate to Mount."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Squid Guard Sweep with precision. Step-by-step guide c
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Squid Guard Sweep Attacker",
-  "description": "Execute the Squid Guard Sweep with precision. Step-by-step guide covering lapel control setup, hook placement, timing windows, and sweep finishing mechanics to reach mount.",
+  "description": "For the Squid Guard Sweep, take the sleeve of their posting arm and hip escape to an angle. Load their weight forward with the lapel, then rotate to Mount.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the Squid Guard Sweep with precision. Step-by-step guide c
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,6 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { resolve } from "node:path"
-import { journey, masterListSeam } from "../dsl"
+import { barTakes, journey, masterListSeam } from "../dsl"
+import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk"
 
 /** YOU AND YOUR BELT (v1.401.0; the owner's design lab "medal", 3-4 Dec 2026: #10, #11, #13, #26, #29, #30, #34, #37, #44, #46, #89).
  *
@@ -122,8 +123,8 @@ const drawn = (page: Page) => expect(page.locator(".ng-you-av .ng-belt-art"), "t
 test("the player opens the sidebar: on the foot avatar's very spot, and its press opens the drawer", async ({ page }) => {
   const j = journey(page)
   // the belt's drawing held for the whole test (it never lands): the drawer and its foot are read without it
-  await j.boot("/", { payloads: { "app/belt-art.js": { never: true } } })
-  await page.waitForFunction(() => !!(window as W).__neural?._progressLoaded)
+  await j.boot("/", { payloads: { "app/belt-art.js": { never: true } }, beforeNavigate: beforeNeuralAuthNavigate })
+  await waitNeuralAuthOwner(page, null)
   await expect(page.locator("[data-map-player]"), "the player holds the map's corner").toBeVisible()
   const shut = await page.evaluate(() => {
     const r = (s: string) => { const b = document.querySelector(s)!.getBoundingClientRect(); return [b.left, b.top, b.width, b.height] }
@@ -160,7 +161,16 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   })
   expect(open.disc, "on the very spot of the foot's avatar (#13)").toEqual(shut.disc)
   expect(shut.play[0] + shut.play[2] / 2, "the map's play is centred over the avatar").toBe(shut.disc[0] + shut.disc[2] / 2)
-  expect(shut.play[1] + shut.play[3] / 2, "at the height of the foot's play (#30)").toBe(open.play[1] + open.play[3] / 2)
+  // THE FOOT'S PLAY (#30) stands over the avatar signed in; a guest's goal is on the avatar's own row since v1.418.0, and what the
+  // map's play stands beside there is "Create account"
+  const join = await page.evaluate(() => { const b = document.querySelector(".ng-join")!.getBoundingClientRect(); return [b.top, b.bottom] })
+  const at = shut.play[1] + shut.play[3] / 2
+  expect(at > join[0] && at < join[1], `a guest's: at the height of Create account (${at} in ${join})`).toBe(true)
+  await signInNeuralAuthSDK(page, "belt-avatar-a", { email: "player@example.com", name: "Player" })
+  if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await j.clickByMouse(".ng-logo", "the drawer icon")
+  await expect(page.locator(".ngAcctChip b"), "premise: signed in, the drawer open").toHaveText("Player")
+  await expect.poll(() => page.evaluate(() => { const b = document.querySelector("[data-goal-slab] .ng-goal-play")!.getBoundingClientRect(); return b.top + b.height / 2 }),
+    { message: "signed in: at the height of the foot's play (#30)" }).toBe(at)
 })
 
 test("the player gives way to a hovered pair's name: on Mount's page at 1440, Elbow Escape from Back's name keeps the clear side and its star takes the press", async ({ page }) => {
@@ -347,7 +357,7 @@ test("the play opens Master the game, and the slab says a real practice count", 
   // back to the list: the slab's own words again, with the same count
   await j.clickByMouse(".ng-drawer-brand", "back to the drawer's list")
   await expect(page.locator("[data-goal-slab]")).not.toHaveAttribute("data-practicing", "")
-  await expect(page.locator("[data-goal-line]")).toHaveText((before.done + 1) + " of " + before.goal + " · reach today's goal")
+  await expect(page.locator("[data-goal-line]")).toHaveText((before.done + 1) + " of " + before.goal + " today")   // a guest's words (v1.418.0)
 })
 
 /** Master the game's list open with a number: the slab practising, the belt row's own words read, the deferred pace landed. */
@@ -367,47 +377,82 @@ async function practising(page: Page, j: ReturnType<typeof journey>) {
   expect(m, "the row names its next step: " + row).not.toBeNull()
   return { to: Number(m![1]), step: m![2] }
 }
-/** the slab's line and tooltip as shown, and what the app's own module makes of the state the page holds for that step */
-const forecast = (page: Page, to: number) => page.evaluate((to) => {
+/** the slab's line and tooltip as shown, and what the app's own module makes of the state the page holds for that step; `far`: the same
+ *  at each of that many distances, the line painted by the app with its next step put there */
+const forecast = (page: Page, to: number, far = 0) => page.evaluate(({ to, far }) => {
   const a = (window as W).__neural, A = a._beltArt, r = a._beltReading, line = document.querySelector("[data-goal-line]") as HTMLElement, today = a.practiceToday()
   // everything he holds as just answered: the app's own rating, asked on a day before every answer (it is asked again after)
   a._epochDay = () => 0
   let kept; try { kept = a.rating().points } finally { delete a._epochDay }
-  const due = A.ngBeltDue(a.srs, a.moves, a._epochDay()), pace = A.ngBeltPaceOf(r, a._days, today.goal, (d: Date) => a._dayKey(d), today.done)
-  const days = (x: object) => A.ngBeltForecast({ to, points: r.points, items: r.counts.weighted, kept, due, pace: pace.pace, ...x })
+  const due = A.ngBeltDue(a.srs, a.moves, a._epochDay()), paceOf = (stored: number) => A.ngBeltPaceOf(r, { ...a._days, [a._dayKey()]: stored }, today.goal, (d: Date) => a._dayKey(d)), right = (a._days || {})[a._dayKey()] || 0, pace = paceOf(right)
+  const days = (x: object) => A.ngBeltForecast({ to, points: r.points, items: r.counts.weighted, kept, due, pace: pace.pace, done: today.done, ...x })
   // the line until v1.413.0: the points over (cards a day over the last 14 completed days × what a held thing is worth)
   const now = new Date(), past = [...Array(14)].map((_, i) => a._days[a._dayKey(new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1 - i))] || 0)
   const before = Math.ceil(to / ((past.reduce((s, n) => s + n, 0) / 14) * (r.points - 1000) / r.counts.weighted))
-  return { line: line.textContent, tip: line.title, done: today.done, goal: today.goal, items: r.counts.weighted, points: r.points, kept, pace, days: days({}), before,
-    without: { reviews: days({ due: [] }), recalled: days({ kept: r.points }), today: days({ pace: A.ngBeltPaceOf(r, a._days, today.goal, (d: Date) => a._dayKey(d), 0).pace }) } }
-}, to)
+  const shown = { line: line.textContent, tip: line.title }, mid = Math.min(today.goal - 1, today.done + 19)
+  const at = [...Array(far)].map((_, i) => {
+    const step = { to: i + 1, label: "there" }
+    a._beltArt = { ...A, ngBeltNextStep: () => step }
+    try { a._paintGoal() } finally { a._beltArt = A }
+    return { to: step.to, line: line.textContent, days: days(step), over: days({ ...step, done: 0 }), mid: days({ ...step, done: mid }) }
+  })
+  if (far) a._paintGoal()
+  return { ...shown, at, right, done: today.done, goal: today.goal, items: r.counts.weighted, points: r.points, kept, pace, days: days({}), before,
+    without: { reviews: days({ due: [] }), recalled: days({ kept: r.points }), today: days({ pace: paceOf(0).pace }), missed: days({ pace: paceOf(today.done).pace }) } }
+}, { to, far })
 
 // TWO RECORDS AUTHORED BY RULE (tests/_rating_fixture.mjs `forecastFixture`: 110 things held and more, by the payload's own weights) on
 // which each thing the days are made of tells: after ten days away, the reviews owed and the faded points; on a big day after a
-// good week, his own pace and today's answers. Each is asserted to tell (`without`), so a slab that dropped one goes red here.
+// good week, his own pace, today's right answers and its misses. Each is asserted to tell (`without`), so a slab that dropped one goes red here.
+// (The first one's three weeks are of 15 cards a day since v1.423.0, 10 before: with a new thing counted at half a held one the days
+// came down from over 81 to 66, too near the old line's 54 at 10 a day; at 15 that line says 36. The ten days away leave the pace at the goal.)
 for (const v of [
-  { name: "three weeks of practice, then ten days away: the days if he meets the goal", away: 10, today: 0, days: [...Array(21).fill(10), ...Array(10).fill(0)], own: false },
-  { name: "a good week and a big day: the days at his own pace, today in it", away: 0, today: 70, days: [...Array(14).fill(10), ...Array(7).fill(20)], own: true },
+  { name: "three weeks of practice, then ten days away: the days if he meets the goal", away: 10, today: 0, days: [...Array(21).fill(15), ...Array(10).fill(0)], own: false, missed: 0 },
+  { name: "a good week and a big day: the days at his own pace, today in it", away: 0, today: 70, missed: 20, days: [...Array(14).fill(10), ...Array(7).fill(20)], own: true },
 ]) test(`with a number, practising: ${v.name}`, async ({ page }) => {
   const { forecastFixture } = await import("../../tests/_rating_fixture.mjs")
   const fx = forecastFixture(SERVED, v), now = new Date()
   const key = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`
   const days: Record<string, number> = {}
   v.days.forEach((n, i) => { if (n) days[key(new Date(now.getFullYear(), now.getMonth(), now.getDate() - v.days.length + i))] = n })
+  if (v.today) days[key(now)] = v.today - v.missed   // the store counts the right ones, the goal's count all of them
   Object.assign(fx.blob, { days })
   const { j } = await bootRecord(page, null, undefined, fx)
-  const { to, step } = await practising(page, j), got = await forecast(page, to)
+  const { to, step } = await practising(page, j), got = await forecast(page, to, 60)
   expect([got.done, got.goal], "premise: today's count, against the goal").toEqual([v.today, 20])
+  expect(got.right, "premise: today's right cards, as the app stores them").toBe(v.today - v.missed)
   expect(got.pace.source, "premise: whose pace the days hold at").toBe(v.own ? "own" : "goal")
   expect(got.days, "premise: the days are named").toBeGreaterThan(1)
   expect(got.days, "premise: the record tells the new days from the old line's").toBeGreaterThan(1.5 * got.before)
   expect(got.without.reviews, "premise: the reviews owed tell").toBeLessThan(got.days)
   if (v.own) expect(got.without.today, "premise: today's answers tell").toBeGreaterThan(got.days)
+  if (v.own) expect(got.without.missed, "premise: today's misses read as right would tell").toBeLessThan(got.days)
   else expect(got.without.recalled, "premise: reading the faded points as recalled tells").toBeGreaterThan(got.days)
   // THE LINE: the count, the goal as a pace, and the days to the step the belt row beside it names
   expect(got.line).toBe(`${v.today} of 20 a day · ${got.days} days to ${step}`)
   expect(got.tip, "the points behind the days, the belt row's (#42), and whose pace they hold at")
     .toBe(`${to} points to ${step} · ${got.days} days at ${v.own ? "your week's pace, " + Math.round(got.pace.pace) : "today's goal, 20"} a day`)
+  // TODAY'S ANSWERS, AT SIXTY DISTANCES (v1.423.0). What they change is a day's reviews at one end of the days, so at one step they
+  // tell or not by luck: on the big day at 21 of the first sixty points, and seldom further off (a point away the days are 8, and 1
+  // with today left out). So the app's own line is read at each distance, against the module's days with today's answers in
+  const tells = got.at.filter((x) => (v.own ? x.over : x.mid) !== x.days).length
+  expect(tells, v.own ? "premise: that today is over tells" : "premise: nineteen answers taken off a reading that does not hold them tell").toBeGreaterThan(10)
+  expect(got.at.map((x) => x.line), "the line at every distance").toEqual(got.at.map((x) => `${v.today} of 20 a day · ${x.days} day${x.days === 1 ? "" : "s"} to there`))
+  // THE DAYS NEVER GO UP IN THE MIDDLE OF A SESSION (v1.423.0): the count moves with every answer and the reading does not, so the days
+  // hold today's answers as of the reading. Painted at one and at nineteen answers more, all missed and all right, on the same reading
+  for (const more of [1, 19]) for (const right of [0, more]) {
+    const line = await page.evaluate(({ done, right }) => {
+      const a = (window as W).__neural, was = a.practiceToday(), days = a._days, k = a._dayKey(); a.practiceToday = () => ({ ...was, done })
+      a._days = { ...days, [k]: (days[k] || 0) + right }
+      try { a._paintGoal() } finally { delete a.practiceToday; a._days = days }
+      return document.querySelector("[data-goal-line]")!.textContent!
+    }, { done: v.today + more, right })
+    const m = /^(\d+) of 20 a day · (\d+) days? to /.exec(line)
+    expect(m, line).not.toBeNull()
+    expect(Number(m![1]), "premise: the count moved").toBe(v.today + more)
+    if (right) expect(Number(m![2]), "a higher pace, never more days: " + line).toBeLessThanOrEqual(got.days)
+    else expect(Number(m![2]), "a miss moves no day: " + line).toBe(got.days)
+  }
 })
 
 test("with a number but under 20 things held: the count alone, the points on its tooltip, against Master the game's own belt row", async ({ page }) => {
@@ -508,6 +553,7 @@ test("the belt follows real state: black wears no stripes, and its number on the
 
 /** a press the way a player makes it on a phone: a tap at the measured centre, nothing on top (save-lines.spec.ts' `press`) */
 async function tap(page: Page, sel: string, what: string) {
+  await barTakes(page)
   const at = await page.evaluate((s) => {
     const el = [...document.querySelectorAll(s)].find((e) => e.getClientRects().length) as HTMLElement | undefined
     if (!el) return null
@@ -660,7 +706,9 @@ test.describe("LAB PARITY (v1.401.0): the map's rail and the drawer's foot wear 
     playHover: { bg: "rgba(255, 255, 255, 0.06)", color: "rgb(255, 255, 255)", filter: "none" },
     playPressed: "matrix(0.95, 0, 0, 0.95, 0, 0)",
     mapDisc: "rgba(0, 0, 0, 0.32) 0px 0px 0px 1px",
-    footDisc: "rgba(0, 0, 0, 0.32) 0px 0px 0px 1px, rgba(0, 0, 0, 0.3) 0px 0px 3px 1px",
+    // a guest's disc is the quiet grey of v1.418.0; signed in it keeps the lab's glow (guest-foot.spec.ts claim 4 pins it:
+    // "rgba(0, 0, 0, 0.32) 0px 0px 0px 1px, rgba(0, 0, 0, 0.3) 0px 0px 3px 1px")
+    footDisc: "rgba(150, 170, 210, 0.2) 0px 0px 0px 1px inset",
     mapTag: "rgba(0, 0, 0, 0.55) 0px 1px 3px 0px",
     footTag: "rgba(0, 0, 0, 0.55) 0px 1px 2px 0px, rgba(255, 255, 255, 0.2) 0px 0px 0px 0.5px inset",
     foot: { bg: "rgba(0, 0, 0, 0)", image: "linear-gradient(rgba(15, 17, 30, 0.2), rgba(15, 17, 30, 0.6))" },
@@ -702,7 +750,7 @@ test.describe("LAB PARITY (v1.401.0): the map's rail and the drawer's foot wear 
     else await j.clickByMouse("[data-map-player]", "the player on the map")
     await expect.poll(() => page.evaluate(() => !!(window as W).__neural._beltArt && !!(window as W).__neural.deckShown && !document.querySelector(".ng-drill")!.hasAttribute("data-foot-wait")),
       { message: "premise: the drawer shows, the belt's drawing in (the foot's tag)" }).toBe(true)
-    expect.soft((await style(page, ".ngAcctChip .ng-badge-av")).shadow, "the foot's disc keeps its glow (the lab's #10)").toBe(LOOK.footDisc)
+    expect.soft((await style(page, ".ngAcctChip .ng-badge-av")).shadow, "the foot's disc, a guest's (signed in: the lab's #10)").toBe(LOOK.footDisc)
     expect.soft((await style(page, ".ngAcctChip [data-belt-tag]")).shadow, "the foot's tag keeps its own (the lab's #10)").toBe(LOOK.footTag)
     const wrap = await style(page, ".ng-acctwrap")
     expect.soft({ bg: wrap.bg, image: wrap.image }, "the foot: a band darkening downward (the lab's #2 under #10, #12)").toEqual(LOOK.foot)

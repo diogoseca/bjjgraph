@@ -4,7 +4,7 @@
 
 ---
 title: "Belly Down Armbar Transition Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the belly down armbar transition. Recognition cues, defensive timing windows, escape techniques, and guard recovery strategies from this dangerous position."
+description: "The Belly Down Armbar Transition loosens their hold as they follow your roll. Clasp your hands, keep the elbow bent and drive a shoulder into their hips."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the belly down armbar transition. Recognition cues,
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Belly Down Armbar Transition Defender",
-  "description": "Defend against the belly down armbar transition. Recognition cues, defensive timing windows, escape techniques, and guard recovery strategies from this dangerous position.",
+  "description": "The Belly Down Armbar Transition loosens their hold as they follow your roll. Clasp your hands, keep the elbow bent and drive a shoulder into their hips.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the belly down armbar transition. Recognition cues,
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

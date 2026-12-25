@@ -4,7 +4,7 @@
 
 ---
 title: "Knee Slice from Closed Guard Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Learn to execute the knee slice pass from closed guard top. Guard opening mechanics, knee placement, crossface control, and completing the pass to half guard."
+description: "Knee Slice from Closed Guard begins by sitting tall and breaking the ankles apart with a knee. Keep your hips low as you cut into Half Guard."
 ---
 
 
@@ -130,7 +130,7 @@ description: "Learn to execute the knee slice pass from closed guard top. Guard 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Knee Slice from Closed Guard Attacker",
-  "description": "Learn to execute the knee slice pass from closed guard top. Guard opening mechanics, knee placement, crossface control, and completing the pass to half guard.",
+  "description": "Knee Slice from Closed Guard begins by sitting tall and breaking the ankles apart with a knee. Keep your hips low as you cut into Half Guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "Learn to execute the knee slice pass from closed guard top. Guard 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -1,6 +1,6 @@
 {
   "name": "Complete Triangle Escape",
-  "description": "Master the complete triangle escape in BJJ. Step-by-step guide to posture recovery, stacking mechanics, and arm extraction for reliable triangle defense.",
+  "description": "The Complete Triangle Escape stacks forward and circles toward your trapped arm side until there is space to rotate the arm out and pull your head clear.",
   "tags": [
     "triangle escape",
     "triangle defense",
@@ -108,7 +108,7 @@
   ],
   "attacker": {
     "name": "Complete Triangle Escape Attacker",
-    "description": "Execute the complete triangle escape as the trapped practitioner. Step-by-step guide covering stacking pressure, circular stepping, arm extraction, and guard engagement.",
+    "description": "For the Complete Triangle Escape, pin your trapped elbow to your ribs with a hand on their hip and knees wide. Stack, circle and draw the arm out elbow first.",
     "overview": "As the person executing the Complete Triangle Escape, your objective is converting established defensive posture into full positional extraction from the triangle choke. You have already survived the initial danger phase by establishing posture and defensive frames, and now must systematically dismantle the triangle structure through coordinated stacking pressure, directional stepping, and controlled arm extraction. Your success depends on precise sequencing of these mechanics rather than explosive force, as each phase creates the conditions necessary for the next. The escape culminates in clean transition to closed guard top where you immediately shift from defensive survival to offensive guard passing, preventing your opponent from re-establishing any triangle threat. Every movement must account for the constant secondary threat of armbar transitions on your trapped arm, requiring disciplined elbow positioning throughout the extraction sequence.",
     "key_principles": [
       "Maintain relentless forward stacking pressure throughout the entire escape sequence to compromise opponent's hip structure",
@@ -131,7 +131,7 @@
       {
         "step_number": 1,
         "action": "Consolidate defensive posture and verify base stability",
-        "description": "Before initiating the escape sequence, verify that your spine is as vertical as possible, your trapped arm elbow is pinned tightly against your ribs, your free hand is controlling the opponent's hip, and your knees are spread wide for base. Take one controlled breath to confirm you have adequate blood flow and consciousness to execute the full sequence. This verification prevents initiating an escape from an unstable foundation that collapses mid-execution."
+        "description": "Before initiating the escape sequence, verify that your spine is as vertical as possible, your trapped arm elbow is pinned tightly against your ribs, your free hand is controlling the opponent's hip, and your knees are spread wide for base. Check that this posture relieves the pressure on both sides of your neck; if it does not, tap. That you can breathe proves nothing: a triangle stops the blood, not the breath. This verification prevents initiating an escape from an unstable foundation that collapses mid-execution."
       },
       {
         "step_number": 2,
@@ -366,7 +366,7 @@
       },
       {
         "question": "Your triangle escape fails and they re-lock tighter: what's the correct recovery sequence?",
-        "answer": "Immediately halt all escape movement and re-establish fundamental defensive posture: pin trapped arm elbow to ribs, re-post free hand on opponent's hip, drive posture upward, and re-establish wide base. Take a controlled breath to verify consciousness and blood flow. Do not attempt to continue a failed escape sequence. Reset completely and reinitiate the full escape from the beginning, treating each attempt as independent. Build systematic pressure through repeated correct technique rather than escalating desperation.",
+        "answer": "Immediately halt all escape movement and re-establish fundamental defensive posture: pin trapped arm elbow to ribs, re-post free hand on opponent's hip, drive posture upward, and re-establish wide base. If this does not relieve the pressure on both sides of your neck at once, tap; that you can breathe does not mean the blood is flowing. Do not attempt to continue a failed escape sequence. Reset completely and reinitiate the full escape from the beginning, treating each attempt as independent. Build systematic pressure through repeated correct technique rather than escalating desperation.",
         "answer_line": "Reset posture, restart fully",
         "distractors": {
           "plausible": [
@@ -379,7 +379,7 @@
         }
       }
     ],
-    "safety_considerations": "While the Complete Triangle Escape does not directly apply submission force, it occurs within an active triangle choke scenario where consciousness loss is a genuine risk. Practitioners must tap immediately if vision narrows, hearing distorts, or lightheadedness develops rather than continuing escape attempts. Training partners applying the triangle should maintain awareness of the defender's responsiveness and release immediately if the defender goes limp or stops actively defending. During drilling, partners should apply triangle pressure progressively and communicate openly about pressure levels. The stacking mechanics used in the escape can strain the opponent's cervical spine, so the escaping practitioner must stack gradually rather than explosively, particularly in training scenarios.",
+    "safety_considerations": "While the Complete Triangle Escape does not directly apply submission force, it occurs within an active triangle choke scenario where consciousness loss is a genuine risk. Practitioners must tap as soon as the choke is locked and they cannot relieve it, rather than continuing escape attempts. Narrowing vision, distorted hearing, or lightheadedness mean the tap is already late. Training partners applying the triangle should maintain awareness of the defender's responsiveness and release immediately if the defender goes limp or stops actively defending. During drilling, partners should apply triangle pressure progressively and communicate openly about pressure levels. The stacking mechanics used in the escape can strain the opponent's cervical spine, so the escaping practitioner must stack gradually rather than explosively, particularly in training scenarios.",
     "clips": [
       {
         "id": "dJOw0ZEyXXc",
@@ -402,7 +402,7 @@
   },
   "defender": {
     "name": "Complete Triangle Escape Defender",
-    "description": "Prevent the complete triangle escape as the attacking triangle holder. Guide to maintaining triangle integrity, countering escape attempts, and transitioning to secondary attacks.",
+    "description": "Holding the triangle against the Complete Triangle Escape, keep your hips high and at an angle. Scoot along as they circle, lock again or go for the armbar.",
     "overview": "As the person defending against the Complete Triangle Escape, you are the practitioner who has established the triangle choke and must now prevent your opponent from completing their extraction sequence. Your triangle has reached the phase where the trapped person has established defensive posture and is actively working to dismantle your submission, meaning your window for finishing the triangle through tightening alone is closing. Your defensive strategy shifts from pure finishing pressure to a combination of maintaining triangle integrity, disrupting escape mechanics at each phase, and threatening secondary attacks that punish escape attempts. Understanding the escape sequence your opponent is executing allows you to identify which phase they are in and apply the specific counter that disrupts that phase. The most effective defense combines active triangle maintenance with strategic transitions to armbar or omoplata when triangle integrity is compromised beyond recovery.",
     "key_principles": [
       "Maintain hip elevation and perpendicular angle to preserve maximum choking effectiveness against postural recovery",

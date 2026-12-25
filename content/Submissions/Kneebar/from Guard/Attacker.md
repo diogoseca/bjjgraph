@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Guard Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Kneebar from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "From the bottom, your Kneebar from Guard begins by breaking posture. Once they are bent, open up, swing square and use your free leg on their upper body."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute Kneebar from Guard in BJJ. Attacking perspective wi
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure through hip extension",
-      "text": "Slowly and progressively extend your hips upward while pulling their heel down toward your chest. The pressure point should be just above their kneecap, against the bottom of your abdomen or hip flexors. Engage your glutes and thrust your hips upward - do NOT arch your back excessively. The motion is controlled hip extension, creating hyperextension force on their knee joint. In training, apply pressure over 5-7 seconds minimum, stopping immediately at any tap signal.",
+      "text": "Slowly and progressively extend your hips upward while pulling their heel down toward your chest. The pressure point should be just above their kneecap, against the bottom of your abdomen or hip flexors. Engage your glutes and thrust your hips upward - do NOT arch your back excessively. The motion is controlled hip extension, creating hyperextension force on their knee joint. Apply pressure over 5-7 seconds minimum, in competition too. When the leg is straight or gives no more before that, hold there and wait for the tap, and release at once when it comes.",
       "position": 6
     }
   ],
@@ -124,7 +124,7 @@ description: "How to execute Kneebar from Guard in BJJ. Attacking perspective wi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Guard Attacker",
-  "description": "How to execute Kneebar from Guard in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "From the bottom, your Kneebar from Guard begins by breaking posture. Once they are bent, open up, swing square and use your free leg on their upper body.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Kneebar from Guard in BJJ. Attacking perspective wi
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Kneebar from Guard",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Guard"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Guard"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Kneebar-from-Guard/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Kneebar/from-Guard/Attacker"
     }
   ]
 }
@@ -220,7 +220,7 @@ description: "How to execute Kneebar from Guard in BJJ. Attacking perspective wi
 
 <section id="overview" class="content-section">
 
-The Kneebar from Guard represents a powerful attacking option from bottom positions, allowing the guard player to transition from defensive positioning to an immediate submission threat. This technique targets the knee joint through hyperextension, creating mechanical stress on the posterior cruciate ligament and collateral ligaments. The kneebar from guard is particularly effective because it capitalizes on the opponent's forward pressure and weight distribution, using their momentum against them. The technique can be executed from multiple guard variations including closed guard, butterfly guard, open guard, and De La Riva guard, each offering unique entry mechanics and control positions. Modern leg lock systems have elevated the kneebar from guard to a fundamental attacking position, with practitioners developing sophisticated entries that blend seamlessly with sweeps and back takes. The position requires precise timing, hip positioning, and leg control to prevent escape while maintaining offensive pressure. When executed correctly, the kneebar from guard creates an inescapable submission that forces immediate tap or results in serious injury.
+The Kneebar from Guard represents a powerful attacking option from bottom positions, allowing the guard player to transition from defensive positioning to an immediate submission threat. This technique targets the knee joint through hyperextension, creating mechanical stress on the posterior cruciate ligament and collateral ligaments. The kneebar from guard is particularly effective because it capitalizes on the opponent's forward pressure and weight distribution, using their momentum against them. The technique can be executed from multiple guard variations including closed guard, butterfly guard, open guard, and De La Riva guard, each offering unique entry mechanics and control positions. Modern leg lock systems have elevated the kneebar from guard to a fundamental attacking position, with practitioners developing sophisticated entries that blend seamlessly with sweeps and back takes. The position requires precise timing, hip positioning, and leg control to prevent escape while maintaining offensive pressure. When executed correctly, the kneebar from guard leaves hardly any escape, so extend slowly, stop when the leg is straight or gives no more, and wait for the tap.
 
 **From Position**: [[Positions/Closed Guard]] (Bottom)
 
@@ -276,7 +276,7 @@ The Kneebar from Guard represents a powerful attacking option from bottom positi
 - Break opponent's defensive grip structure before attempting leg isolation
 - Use your legs to control opponent's upper body and prevent them from sitting up or turning
 - The power comes from hip extension, not arm strength - engage glutes and core
-- Maintain constant pressure on the knee joint - any relaxation allows escape opportunities
+- Keep your legs and your heel grip tight all the time; the pressure on the knee builds slowly and stops when the leg is straight
 - Angle your body away from opponent's free leg to prevent them from establishing defensive hooks
 
 
@@ -311,7 +311,7 @@ The Kneebar from Guard represents a powerful attacking option from bottom positi
 3. **Isolate the leg and establish leg triangle**: Wrap your inside leg around opponent's trapped thigh and lock a figure-four position with your outside leg hooking behind your ankle. This leg triangle prevents them from extracting their leg. Simultaneously, your arms must control their heel, pulling it tightly to your chest with their toes pointing away from you. Your outside arm typically secures the heel while your inside arm reinforces. (Timing: 2-3 seconds)
 4. **Control upper body with remaining leg**: Your free leg (the one not in the leg triangle) must immediately establish control over opponent's upper body. Push against their shoulder, chest, or hips to prevent them from sitting up, turning into you, or stacking you. This is critical defensive structure - without upper body control, they can escape or counter-attack. (Timing: Simultaneous with step 3)
 5. **Adjust angle and tighten heel control**: Fine-tune your perpendicular angle by scooting your hips away from opponent's free leg. Pull their trapped heel even tighter to your chest, eliminating all space between their heel and your armpit. Their knee should be positioned just above your hips. Cup their heel with both hands in a 'prayer grip' position with thumbs together for maximum security. (Timing: 2-3 seconds)
-6. **Apply finishing pressure through hip extension**: Slowly and progressively extend your hips upward while pulling their heel down toward your chest. The pressure point should be just above their kneecap, against the bottom of your abdomen or hip flexors. Engage your glutes and thrust your hips upward - do NOT arch your back excessively. The motion is controlled hip extension, creating hyperextension force on their knee joint. In training, apply pressure over 5-7 seconds minimum, stopping immediately at any tap signal. (Timing: 5-7 seconds minimum in training)
+6. **Apply finishing pressure through hip extension**: Slowly and progressively extend your hips upward while pulling their heel down toward your chest. The pressure point should be just above their kneecap, against the bottom of your abdomen or hip flexors. Engage your glutes and thrust your hips upward - do NOT arch your back excessively. The motion is controlled hip extension, creating hyperextension force on their knee joint. Apply pressure over 5-7 seconds minimum, in competition too. When the leg is straight or gives no more before that, hold there and wait for the tap, and release at once when it comes. (Timing: 5-7 seconds minimum, in competition too)
 
 
 </section>
@@ -339,7 +339,7 @@ The Kneebar from Guard represents a powerful attacking option from bottom positi
 - **Grabbing their own knee or shin to prevent leg isolation** (Effectiveness: High) - Your Response: Use two-on-one grip breaking - both your hands should attack their weakest grip point (usually their fingers). Alternatively, threaten a sweep or back take to force them to release the defensive grip and post. → Leads to [[Positions/Closed Guard]]
 - **Stepping over your head with their free leg to establish a defensive hook** (Effectiveness: Medium) - Your Response: Angle your body further away from their free leg as you enter. If they do step over, you may need to transition to a different leg entanglement or sweep rather than forcing the kneebar finish. → Leads to [[Positions/Half Guard]]
 - **Stacking you by driving forward and putting weight on your shoulders** (Effectiveness: Medium) - Your Response: Your perpendicular angle and leg triangle should prevent effective stacking. If they begin to stack, use your free leg to push their hips away forcefully, or roll them over the top into a kneebar from top position. → Leads to [[Positions/Closed Guard]]
-- **Rolling in the direction of the kneebar to relieve pressure** (Effectiveness: Low) - Your Response: Maintain heel control and follow their roll, often ending in an even stronger finishing position. Be prepared to adjust your leg triangle and hip position as they roll. → Leads to [[game-over]]
+- **Rolling in the direction of the kneebar to relieve pressure** (Effectiveness: Low) - Your Response: Maintain heel control and follow their roll with your hips off the knee, because the roll loads it by itself. Adjust your leg triangle and hip position, and press again slowly only once they lie still. → Leads to [[game-over]]
 
 
 </section>
@@ -368,7 +368,7 @@ The Kneebar from Guard represents a powerful attacking option from bottom positi
 ### 4. Jerking or spiking the submission with sudden explosive pressure
 
 - **Consequence**: IMMEDIATE SEVERE KNEE INJURY to training partner - PCL tear, MCL rupture, or meniscus damage requiring surgery
-- **Correction**: ALWAYS apply progressive pressure over minimum 5-7 seconds in training. The submission should feel like slowly increasing tension, never a sudden spike. Your partner must have time to recognize the danger and tap.
+- **Correction**: ALWAYS apply progressive pressure over minimum 5-7 seconds, in training and in competition. The submission should feel like slowly increasing tension, never a sudden spike. When the leg is straight or gives no more, hold there and wait for the tap, in competition too.
 
 ### 5. Neglecting upper body control with your free leg
 
@@ -402,10 +402,10 @@ Drill the guard-to-perpendicular pivot repeatedly with a compliant partner. Focu
 After achieving the perpendicular position, drill locking the figure-four leg triangle, securing the prayer grip on the heel, and establishing the free leg push on opponent's upper body. Partner provides light resistance by attempting to sit up or extract their leg at 30% effort. Focus on eliminating all space and maintaining the three-point control structure simultaneously. No finishing pressure applied.
 
 **Phase 3: Controlled Finishing and Defense Chains** - Progressive pressure application with partner feedback
-Begin applying slow finishing pressure with verbal communication - partner signals pressure levels on a 1-10 scale and taps at their comfort threshold. Drill transitioning between kneebar finish and alternative attacks (sweeps, back takes, other leg locks) when partner successfully defends. Introduce common counters at 50% resistance and practice appropriate responses. Emphasize safety protocols throughout.
+Begin applying slow finishing pressure - stop when the leg is straight or gives no more, and partner taps as soon as they cannot bend the knee again, not when it hurts. Drill transitioning between kneebar finish and alternative attacks (sweeps, back takes, other leg locks) when partner successfully defends. Introduce common counters at 50% resistance and practice appropriate responses. Emphasize safety protocols throughout.
 
 **Phase 4: Live Positional Sparring** - Full-speed entries against progressive resistance
-Positional sparring rounds starting from various guard positions with kneebar as primary objective. Partner defends at 70-100% intensity while you work entries, control, and finishing sequences. Integrate kneebar attempts into broader guard attack chains including sweeps and other submissions. Track completion rates and identify patterns in defensive responses. Competition-speed entries with training-speed finishes.
+Positional sparring rounds starting from various guard positions with kneebar as primary objective. Partner defends at 70-100% intensity while you work entries, control, and finishing sequences. Integrate kneebar attempts into broader guard attack chains including sweeps and other submissions. Track completion rates and identify patterns in defensive responses. Competition-speed entries with training-speed finishes. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

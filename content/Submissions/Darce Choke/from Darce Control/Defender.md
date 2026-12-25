@@ -4,7 +4,7 @@
 
 ---
 title: "Darce Choke from Darce Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to defend and escape the Darce Choke from Darce Control. Recognition cues, escape timing windows, arm extraction methods, and recovery paths for survival."
+description: "Escaping the Darce Choke from Darce Control is urgent. Turn into the attacker, never away, pull your trapped arm free, or step over their head and roll."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Learn to defend and escape the Darce Choke from Darce Control. Rec
     {
       "@type": "HowToStep",
       "name": "Granby roll to guard—invert toward the choking arm and roll through to establish closed or half guard",
-      "text": "When opponent has committed to the finish and arm extraction has failed. This is a late-stage emergency escape that requires flexibility and timing. If successful: Established in closed guard with the Darce grip broken or significantly weakened by the position change",
+      "text": "As soon as the arm is through, before the choke is sealed: one try, which needs flexibility and timing. Once both sides of your neck are pressed, tap. If successful: Established in closed guard with the Darce grip broken or significantly weakened by the position change",
       "position": 3
     },
     {
@@ -67,7 +67,7 @@ description: "Learn to defend and escape the Darce Choke from Darce Control. Rec
       "name": "When should you tap to the Darce Choke to ensure safety in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel bilateral carotid compression with no active escape in progress. Specifically, if the attacker has completed the hip drop, locked the figure-four, and begun body extension while your arm remains trapped and you have no frame established, tap without hesitation. Blood chokes can cause unconsciousness in 4-6 seconds from full lock. In training, tap early and tap often—there is no training benefit to losing consciousness, and the positional learning comes from the escape attempts, not from enduring the finish."
+        "text": "Tap immediately when you feel pressure on both sides of your neck that you cannot relieve at once, even in the middle of an escape. Specifically, if the attacker has completed the hip drop, locked the figure-four, and begun body extension while your arm remains trapped and you have no frame established, tap without hesitation. Blood chokes can cause unconsciousness in 4-6 seconds from full lock. Tap early and tap often—there is no benefit to losing consciousness, and the positional learning comes from the escape attempts, not from enduring the finish."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Learn to defend and escape the Darce Choke from Darce Control. Rec
       "name": "Darce Control, you feel the grip tighten: what is your best defense?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Arm extraction is the highest-percentage defense because it removes the structural element that makes the Darce choke functional. Use your free hand to grip your trapped arm at the wrist or forearm and pull it toward your centerline while simultaneously turning your body into the attacker. The turn reduces compression angle while the pull works to slide the arm out of the choke loop. This must be initiated before the hip drop—once the attacker's hip hits the mat, the compression makes arm extraction extremely difficult."
+        "text": "Arm extraction is the highest-percentage defense because it removes the structural element that makes the Darce choke functional. Use your free hand to grip your trapped arm at the wrist or forearm and pull it toward your centerline while simultaneously turning your body into the attacker. The turn reduces compression angle while the pull works to slide the arm out of the choke loop. This must be initiated before the hip drop—once the attacker's hip hits the mat, the arm hardly comes out any more: if both sides of your neck are pressed, tap."
       }
     },
     {
@@ -96,7 +96,7 @@ description: "Learn to defend and escape the Darce Choke from Darce Control. Rec
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Darce Choke from Darce Control Defender",
-  "description": "Learn to defend and escape the Darce Choke from Darce Control. Recognition cues, escape timing windows, arm extraction methods, and recovery paths for survival.",
+  "description": "Escaping the Darce Choke from Darce Control is urgent. Turn into the attacker, never away, pull your trapped arm free, or step over their head and roll.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,19 +121,19 @@ description: "Learn to defend and escape the Darce Choke from Darce Control. Rec
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Darce Choke from Darce Control",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Darce-Control"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Darce-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Darce-Choke-from-Darce-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Darce-Choke/from-Darce-Control/Defender"
     }
   ]
 }
@@ -287,11 +287,11 @@ Defending the Darce Choke from established Darce Control is one of the most urge
 - **When to use**: When opponent commits to the hip walk and their head is low, creating space for your leg to clear. Effective when arm extraction has been blocked.
 - **Targets**: [[Positions/Darce Control]]
 - **If successful**: Scramble position where you can recover to guard or potentially reverse to top position
-- **Risk**: Mistiming the step-over can expose your back and tighten the choke if opponent follows the roll
+- **Risk**: Mistiming the step-over can expose your back and tighten the choke if opponent follows the roll; only before both sides of your neck are pressed, after that tap
 
 ### 3. Granby roll to guard—invert toward the choking arm and roll through to establish closed or half guard
 
-- **When to use**: When opponent has committed to the finish and arm extraction has failed. This is a late-stage emergency escape that requires flexibility and timing.
+- **When to use**: As soon as the arm is through, before the choke is sealed: one try, which needs flexibility and timing. Once both sides of your neck are pressed, tap.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Established in closed guard with the Darce grip broken or significantly weakened by the position change
 - **Risk**: A failed granby can accelerate the choke if opponent maintains grip through the roll and ends up in a stronger finishing position
@@ -314,7 +314,7 @@ Defending the Darce Choke from established Darce Control is one of the most urge
 <p class="section-subtitle">How do you escape Darce Choke from Darce Control?</p>
 
 - Arm extraction to turtle recovery—free the trapped arm and re-establish turtle or seated guard
-- Granby roll to closed guard—invert through the choke to break the grip angle and pull opponent into your guard
+- Granby roll to closed guard—before the choke is sealed, invert toward the choking arm to break the grip angle and pull opponent into your guard
 - Step over to scramble—clear your leg over opponent's head to create a reversal or guard recovery opportunity
 
 
@@ -328,7 +328,7 @@ Defending the Darce Choke from established Darce Control is one of the most urge
 
 ### → [[Positions/Closed Guard]]
 
-Execute a granby roll toward the choking arm, inverting through the position. As you roll, the grip angle changes dramatically and often breaks the figure-four. Pull opponent into your closed guard as you complete the inversion and immediately control their posture to prevent re-establishing the grip.
+Before the choke is sealed, execute a granby roll toward the choking arm, inverting through the position. As you roll, the grip angle changes dramatically and often breaks the figure-four. Pull opponent into your closed guard as you complete the inversion and immediately control their posture to prevent re-establishing the grip.
 
 ### → [[Positions/Darce Control]]
 
@@ -362,7 +362,7 @@ Extract the trapped arm before the hip drop by gripping your own wrist with your
 ### 4. Waiting too long to tap when the choke is fully locked
 
 - **Consequence**: Blood chokes can cause unconsciousness in 4-6 seconds once fully applied. Waiting to see if you can still escape after the hip drop and extension risks involuntary loss of consciousness.
-- **Correction**: If the hip drop is complete, body extension has begun, and you have no frame or arm extraction in progress, tap immediately. A submitted round is recoverable; brain hypoxia is not.
+- **Correction**: If the hip drop is complete and you cannot relieve the pressure at once, tap immediately. A submitted round is recoverable; brain hypoxia is not.
 
 
 
@@ -378,13 +378,13 @@ Extract the trapped arm before the hip drop by gripping your own wrist with your
 Partner establishes Darce Control and slowly initiates the finishing sequence. Defender calls out each cue as it occurs (hip walk, grip tighten, shoulder drop, hip drop). Build the habit of recognizing the sequence in order. No escape attempts yet—purely recognition and awareness training.
 
 **Phase 2: Escape Mechanics** - Drilling each escape path against cooperative resistance
-Practice arm extraction, step-over, and granby roll individually against 30% resistance. Partner holds the position and allows escape attempts, providing feedback on timing and mechanics. 10 reps each escape per side, focusing on correct body movement direction and arm extraction technique.
+Practice arm extraction, step-over, and granby roll individually against 30% resistance. Partner keeps the grip closed without squeezing and allows escape attempts, providing feedback on timing and mechanics. 10 reps each escape per side, focusing on correct body movement direction and arm extraction technique.
 
 **Phase 3: Timed Escape Sparring** - Executing escapes under progressive resistance with time pressure
-Partner applies the Darce finish at 50-75% intensity. Defender must escape or tap within 10 seconds. Track escape rate and identify which finishing variations cause the most difficulty. Increase resistance as escape rate improves above 40%. Emphasize tapping early when caught clean.
+Partner closes the Darce slowly. Defender makes one escape try, and taps as soon as both sides of the neck are pressed. Track escape rate and identify which finishing variations cause the most difficulty. Increase resistance as escape rate improves above 40%. Emphasize tapping early when caught clean.
 
 **Phase 4: Live Positional Rounds** - Full resistance defense starting from established Darce Control
-Positional sparring where attacker starts in locked Darce Control and works to finish while defender works to escape. Full resistance with safety emphasis. 2-minute rounds, reset after each finish or escape. Goal is recognizing defensive windows in real time and selecting the appropriate escape path based on attacker's positioning.
+Positional sparring where attacker starts in Darce Control with the grip closed but not squeezed, and works to finish slowly while defender works to escape. Full resistance with safety emphasis. 2-minute rounds, reset after each finish or escape. Goal is recognizing defensive windows in real time and selecting the appropriate escape path based on attacker's positioning.
 
 
 

@@ -28,7 +28,7 @@ Schema markup is generated automatically by Jinja2 templates during build.
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Hip Bump Sweep",
-  "description": "Learn how to execute Hip Bump Sweep from Closed Guard Bottom to Mount.",
+  "description": "The Hip Bump Sweep starts in Closed Guard. Sit up into the opponent, trap the posting arm and bump with the hip to come up in Mount.",
   "step": [
     {"@type": "HowToStep", "name": "Setup", "text": "Establish collar grip..."},
     {"@type": "HowToStep", "name": "Movement", "text": "Begin sit-up motion..."}
@@ -45,27 +45,30 @@ Test schema at: https://search.google.com/test/rich-results
 
 ## Keyword Strategy
 
-### Primary Targets
-
-| Keyword | Search Volume | Current Position | Priority |
-|---------|---------------|------------------|----------|
-| bjj positions | 2,200/mo | Page 1 target | HIGH |
-| bjj techniques | 1,600/mo | Page 1 target | HIGH |
-| bjj submissions | 5,400/mo | Page 1 target | HIGH |
-| bjj guards | 880/mo | Ranking | MEDIUM |
-| bjj sweeps | 720/mo | Ranking | MEDIUM |
+A page is written for the words a player uses for the thing it teaches: the name of the position or
+technique, and its other names (`aliases`). No search volume or ranking is kept in this file: such a figure
+is worth nothing without its source and its date.
 
 ### Hub Pages
 
-Dedicated aggregation pages for primary keywords:
+One index page per category, written by `npm run regenerate:hubs` from the category's own sources:
 
-| Hub Page | Target Keyword |
+| Hub page | What it lists |
 |----------|---------------|
-| `/BJJ-Positions` | bjj positions |
-| `/BJJ-Transitions` | bjj techniques |
-| `/BJJ-Submissions` | bjj submissions |
-| `/BJJ-Guard-Passing` | bjj guard passing |
-| `/BJJ-Escapes` | bjj escapes |
+| `/Positions` | every position, the guards included |
+| `/Transitions` | every transition: sweeps, passes, escapes, takedowns, entries |
+| `/Submissions` | every submission |
+| `/Systems` | every System guide |
+| `/Principles` | every principle |
+| `/Learning` | every learning page |
+
+The first three answer "bjj positions", "bjj techniques" and "bjj submissions". Guards, sweeps, guard passing
+and escapes have no index page of their own.
+
+### Pages Kept Out of Search
+
+They answer readers and carry `noindex, follow`: the tag pages (`tagPage.tsx`), a submission family's folder
+with no page of its own (`folderPage.tsx`), and a page whose frontmatter says `noindex: true` (`Head.tsx`).
 
 ---
 
@@ -80,28 +83,32 @@ Dedicated aggregation pages for primary keywords:
 Examples:
 - "Mount | BJJ Position Guide | BJJ Graph"
 - "Hip Bump Sweep | BJJ Technique | BJJ Graph"
-- "Triangle Choke | BJJ Submission | BJJ Graph"
+- "Armbar from Mount | BJJ Submission | BJJ Graph"
 
 ### Description Template
 
 **Positions:**
 ```
-Master [Position] in BJJ. Complete guide covering control, techniques, and transitions. Point value: [X]. Interactive visualization included.
+[Position] is [top, bottom or neutral]: [who is where, in one line]. [What holds it], and [two or three things that follow from it].
 ```
 
 **Transitions:**
 ```
-Learn [Technique] in BJJ. Step-by-step from [Start] to [End]. Success rates: Beginner X%, Intermediate Y%, Advanced Z%.
+The [Technique] starts in [Start]. [The one grip or act that makes it work], then [the movement] to [End].
 ```
+
+A description names no success rate at all, on any page: the page shows the one from `success_rate`, which moves with each calibration, and a sentence does not. `validate:json` fails on a percent sign in a description, names excepted (100% Sweep).
 
 **Submissions:**
 ```
-Master [Submission] safely. Complete guide with safety protocols, execution steps, and training progressions.
+The [Submission] attacks [the joint or the neck] from [Start]. [How the pressure is made]. [What to be careful with, in a few words].
 ```
+
+Say what it is and how it works, with facts from the page's own file. Do not open with Master, Learn or Complete guide: thousands of pages would start alike, and the first words are the ones a search result shows.
 
 ### Description Length
 
-- Target: 150-160 characters
+- Target: 140-160 characters
 - Never exceed 160 (truncated in search results)
 
 ---
@@ -210,6 +217,9 @@ drawer shut, the Path open), and a page closed before it lands send nothing. Pin
 
 ### The allowance's wall (v1.404.0, WALLEV1)
 
+**Since v1.418.0 the app no longer talks to the edge's hold** (`neural/src/meter.src.js`): `METER_HOLD` must not be switched on with
+this app. The app's own wall, and the events below, are as they were.
+
 While a monthly allowance of new pages is held (the app's own, `NG_METER` in `neural/src/meter.src.js`, or the edge's,
 `METER_HOLD` in `site/allowance-edge.mjs`; both off today), the wall says what happens at it. Sent by the reader
 (`wallSeen`, `wallPress` in `neural/src/reader.src.js`) through `app.track()`; with both holds off nothing is sent.
@@ -227,6 +237,15 @@ which the edge writes on its wall; null when not a whole number), and `variant: 
 and `link` (a link in the wall's opening paragraph). `section_toggle`, `section_undo` and `section_settings` were sent in
 v1.404.0 only: since v1.405.0 the reader's tile that holds the edge's wall always shows and carries no ✕, so they cannot
 happen. No page text, address or account id. Pinned by `e2e/journeys/wall-events.spec.ts` and `tests/meter.test.mjs`.
+
+### Lists and the free account (v1.418.0)
+
+`neural_list_picker_opened` (the list menu opens) carries `door`: true when a guest with no list met "Lists are kept in a free
+account." in its place, false when the menu itself opened. The door has two `surface` values of its own, `lists-head` (the + beside Your
+lists) and `shared-save` (Save on a received class): there the menu never opens, so both are always `door: true`. `signin` is the
+menu opening by itself after a sign-in made from the door. For the old series, count `door: false` and leave `signin` out.
+The save line on a guest's first list is gone, so `neural_save_line_shown`, `_saved` and `_hidden` say `line: belt` or `done` only.
+A guest's "Create account" in the sidebar's foot has no event of its own: its press is `button.ng-join` in the automatic capture.
 
 ### Settings and the sidebar's foot (v1.409.0, SIDE2)
 
@@ -322,9 +341,9 @@ The daily content improvement bot (`content-improvement-bot.yml`) applies SEO en
 ### Before Publishing Content
 
 - [ ] Title follows format: `[Name] | [Type] | BJJ Graph`
-- [ ] Description is 150-160 characters
+- [ ] Description is 140-160 characters
 - [ ] 3+ internal wikilinks included
-- [ ] Success rates in correct order (Beginner <= Intermediate <= Advanced)
+- [ ] No success rate by belt or experience level (rates are per ruleset, `{gi, nogi}`)
 - [ ] Schema markup will be auto-generated from template
 
 ### Monthly SEO Tasks
@@ -370,7 +389,7 @@ links point to the ordinary human-facing article. The API describes anonymous
 
 `npm run regenerate:sitemaps` runs right after the export and publishes the sitemap a
 second time: `sitemap-index.xml` and the ten files it names, one per family (the home,
-privacy and terms pages; learning; principles; systems; positions; transitions;
+privacy, terms and contact pages; learning; principles; systems; positions; transitions;
 submissions), with the Top/Bottom and Attacker/Defender pages in files of their own. A
 search engine reports its indexing per sitemap file, so the families can be read apart.
 `sitemap.xml` is unchanged and stays the full list every script and gate reads.

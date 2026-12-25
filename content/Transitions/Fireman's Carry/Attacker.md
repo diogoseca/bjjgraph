@@ -4,7 +4,7 @@
 
 ---
 title: "Fireman's Carry Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Fireman's Carry in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Fireman's Carry starts from a clinch: drop, step deep between their legs, put your head under the held arm, lift them on your shoulders and roll them off."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Fireman's Carry in BJJ. Attacking perspective with 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Fireman's Carry Attacker",
-  "description": "How to execute Fireman's Carry in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Fireman's Carry starts from a clinch: drop, step deep between their legs, put your head under the held arm, lift them on your shoulders and roll them off.",
   "alternateName": ["Kata Guruma", "Shoulder Wheel"],
   "isPartOf": {
     "@type": "WebSite",
@@ -156,7 +156,7 @@ description: "How to execute Fireman's Carry in BJJ. Attacking perspective with 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -327,7 +327,7 @@ The Fireman's Carry is a classical wrestling takedown that has found valuable ap
 
 - **Opponent sprawls and drives weight backward** (Effectiveness: High) - Your Response: If they sprawl early before you establish the carry position, immediately switch to a single leg or double leg finish, or transition to front headlock control. The key is recognizing the sprawl quickly and adapting rather than fighting through it. → Leads to [[Positions/Clinch]]
 - **Opponent whizzers the lifting arm** (Effectiveness: Medium) - Your Response: If they establish a strong whizzer (overhook) on your lifting arm, you can continue the technique by adjusting your grip lower on their leg and driving harder with your hips forward. Alternatively, use the whizzer position to transition to a duck under or back take. → Leads to [[Positions/Clinch]]
-- **Opponent posts their free hand on the ground** (Effectiveness: Medium) - Your Response: If they post during the descent phase, maintain control of their other arm and leg, then circle away from the posted hand while driving your shoulder into them. You can also attack the posted arm with a kimura grip as they try to base. → Leads to [[Positions/Clinch]]
+- **Opponent posts their free hand on the ground** (Effectiveness: Medium) - Your Response: If they post during the descent phase, maintain control of their other arm and leg, then circle away from the posted hand and set them down slowly on the side without one. You can also attack the posted arm with a kimura grip as they try to base. → Leads to [[Positions/Clinch]]
 - **Opponent drops their weight and lowers their hips** (Effectiveness: High) - Your Response: If they successfully lower their hips and base out before you can establish the carry, transition to alternative takedowns like ankle picks, snap downs to front headlock, or switch to pulling guard. Fighting against a well-defended lower base is inefficient. → Leads to [[Positions/Clinch]]
 - **Opponent grabs your leg during the lift** (Effectiveness: Low) - Your Response: If they grab your leg while you have them elevated, continue with the throw but prepare to pass their guard after landing. Their leg grab will be less effective once they're being driven to the mat. Focus on maintaining the rotational momentum. → Leads to [[Positions/Side Control]]
 - **Opponent hip switches and takes your back during level change** (Effectiveness: Medium) - Your Response: If the opponent circles behind you during your level change, immediately square your hips back toward them, establish a whizzer on the near side, and stand up into the clinch to reset. Keeping your head up and hips underneath you prevents the back take from completing. → Leads to [[Positions/Clinch]]

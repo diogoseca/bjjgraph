@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata Control | BJJ Position Guide | BJJ Graph"
-description: "Master gogoplata control in BJJ. Complete technical guide covering shin-across-throat positioning, submission mechanics, defensive maintenance, and strategic applications."
+description: "Gogoplata Control presses the bottom player's shin across the throat with that foot hooked at the head. From rubber guard, it holds and chokes at once."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master gogoplata control in BJJ. Complete technical guide covering
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata Control",
-  "description": "Master gogoplata control in BJJ. Complete technical guide covering shin-across-throat positioning, submission mechanics, defensive maintenance, and strategic applications.",
+  "description": "Gogoplata Control presses the bottom player\u0027s shin across the throat with that foot hooked at the head. From rubber guard, it holds and chokes at once.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master gogoplata control in BJJ. Complete technical guide covering
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions/" },
+    { "@type": "ListItem", "position": 2, "name": "Positions", "item": "https://bjjgraph.org/Positions" },
     { "@type": "ListItem", "position": 3, "name": "Gogoplata Control", "item": "https://bjjgraph.org/Positions/Gogoplata-Control" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master gogoplata control in BJJ. Complete technical guide covering
   "@type": "DefinedTerm",
   "name": "Gogoplata Control",
   "description": "Gogoplata Control is a submission-control hybrid where the bottom player presses a shin across the opponent's throat while hooking that same foot behind their head, simultaneously controlling and choking from rubber guard or high-guard positions.",
-  "inDefinedTermSet": "https://bjjgraph.org/Positions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Positions"
 }
 </script>
 

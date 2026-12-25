@@ -4,7 +4,7 @@
 
 ---
 title: "Outside Heel Hook from Leg Entanglement Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the outside heel hook from leg entanglement. Recognition cues, escape techniques, and safety-first defensive strategies for all BJJ practitioners."
+description: "Against the Outside Heel Hook from Leg Entanglement, curl your toes and turn the foot inward. Hip escape until your knee is free, and tap if it twists."
 ---
 
 
@@ -33,7 +33,7 @@ description: "Defend against the outside heel hook from leg entanglement. Recogn
     {
       "@type": "HowToStep",
       "name": "Roll with the rotation direction to relieve torsional stress on the knee joint",
-      "text": "During the rotation phase when pressure is already being applied and boot defense or knee clearing is no longer viable. This is a last-resort defensive measure before tapping. If successful: Reduces rotational force on knee ligaments and may create a scramble opportunity where the attacker's grip loosens during the transition",
+      "text": "Before the rotation reaches your knee, when boot defense or knee clearing is no longer viable. Once your knee is being turned, tap. If successful: Reduces rotational force on knee ligaments and may create a scramble opportunity where the attacker's grip loosens during the transition",
       "position": 3
     },
     {
@@ -83,7 +83,7 @@ description: "Defend against the outside heel hook from leg entanglement. Recogn
       "name": "They have the heel cup but no rotation yet; what is your highest-priority action?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your highest priority is to strip the heel cup grip before the figure-four reinforcement is locked. Use both hands to attack their cupping hand - grab their wrist and peel the grip off your heel while simultaneously working to hide your heel through boot defense (curling toes, rotating foot inward). If you cannot strip the grip within 2-3 seconds, immediately shift to clearing the knee line through hip escaping, because once the figure-four locks you will not be able to strip the grip with hand fighting alone. This is the last high-percentage defensive window - once rotation begins, your options narrow dramatically to rolling with the pressure or tapping."
+        "text": "Your highest priority is to strip the heel cup grip before the figure-four reinforcement is locked. Use both hands to attack their cupping hand - grab their wrist and peel the grip off your heel while simultaneously working to hide your heel through boot defense (curling toes, rotating foot inward). If you cannot strip the grip within 2-3 seconds, immediately shift to clearing the knee line through hip escaping, because once the figure-four locks you will not be able to strip the grip with hand fighting alone. This is the last high-percentage defensive window - once the rotation reaches your knee, tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend against the outside heel hook from leg entanglement. Recogn
       "name": "How do your defensive options change at each stage of an outside heel hook attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During the entanglement phase before heel cup: boot defense to hide the heel, knee line clearing through hip escape, and leg extraction to escape entirely. During the heel cup phase before figure-four: aggressive hand fighting to strip the grip, combined with boot defense and knee clearing. During the figure-four lock phase before rotation: last chance for knee line clearing and rolling preemptively with the anticipated rotation direction. During active rotation: roll with the rotation to relieve pressure, and if rolling fails, tap immediately without hesitation. The defensive window shrinks dramatically at each stage, which is why early recognition and immediate action are essential."
+        "text": "During the entanglement phase before heel cup: boot defense to hide the heel, knee line clearing through hip escape, and leg extraction to escape entirely. During the heel cup phase before figure-four: aggressive hand fighting to strip the grip, combined with boot defense and knee clearing. During the figure-four lock phase before rotation: last chance for knee line clearing and rolling preemptively with the anticipated rotation direction. Once the rotation reaches your knee: tap immediately without hesitation. The defensive window shrinks dramatically at each stage, which is why early recognition and immediate action are essential."
       }
     },
     {
@@ -99,7 +99,7 @@ description: "Defend against the outside heel hook from leg entanglement. Recogn
       "name": "When should you choose to tap rather than continue attempting to escape an outside heel hook?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap the moment you feel rotational pressure transmitting from your heel through to your knee joint. Unlike arm submissions where increasing pain gives you a progressive warning, heel hooks can cause catastrophic ligament tears with minimal pain preceding the structural failure. You should also tap if your boot defense and knee clearing have both failed and the opponent has a reinforced figure-four grip with hip extension developing. There is no safe margin for testing whether you can escape from a fully locked position. The principle is simple: if you are uncertain whether you can escape, tap. A round of training lost is infinitely better than months of surgical rehabilitation."
+        "text": "You should tap the moment you feel rotational pressure transmitting from your heel through to your knee joint. Heel hooks can cause catastrophic ligament tears with minimal pain preceding the structural failure. You should also tap if your boot defense and knee clearing have both failed and the opponent has a reinforced figure-four grip with hip extension developing. There is no safe margin for testing whether you can escape from a fully locked position. The principle is simple: if you are uncertain whether you can escape, tap. A round of training lost is infinitely better than months of surgical rehabilitation."
       }
     }
   ]
@@ -112,7 +112,7 @@ description: "Defend against the outside heel hook from leg entanglement. Recogn
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Outside Heel Hook from Leg Entanglement Defender",
-  "description": "Defend against the outside heel hook from leg entanglement. Recognition cues, escape techniques, and safety-first defensive strategies for all BJJ practitioners.",
+  "description": "Against the Outside Heel Hook from Leg Entanglement, curl your toes and turn the foot inward. Hip escape until your knee is free, and tap if it twists.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,19 +137,19 @@ description: "Defend against the outside heel hook from leg entanglement. Recogn
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Outside Heel Hook from Leg Entanglement",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Leg-Entanglement"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Leg-Entanglement"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook-from-Leg-Entanglement/Defender"
+      "item": "https://bjjgraph.org/Submissions/Outside-Heel-Hook/from-Leg-Entanglement/Defender"
     }
   ]
 }
@@ -270,7 +270,7 @@ Defending against the outside heel hook from leg entanglement demands early reco
 
 ### 3. Roll with the rotation direction to relieve torsional stress on the knee joint
 
-- **When to use**: During the rotation phase when pressure is already being applied and boot defense or knee clearing is no longer viable. This is a last-resort defensive measure before tapping.
+- **When to use**: Before the rotation reaches your knee, when boot defense or knee clearing is no longer viable. Once your knee is being turned, tap.
 - **Targets**: [[Positions/Leg Entanglement]]
 - **If successful**: Reduces rotational force on knee ligaments and may create a scramble opportunity where the attacker's grip loosens during the transition
 - **Risk**: Experienced attackers will follow your roll and maintain rotational pressure throughout. If the roll fails to relieve pressure, you must tap immediately.
@@ -294,7 +294,7 @@ Defending against the outside heel hook from leg entanglement demands early reco
 
 - Clear knee line by hip escaping away and pushing opponent's body above your knee, then extract your trapped leg and recover to open guard before they can re-establish the entanglement
 - Strip the heel cup grip early before the figure-four reinforcement is locked by using both hands to fight the cupping hand off your heel, then immediately pummel your leg free from the entanglement
-- Roll with the rotation direction to momentarily relieve torsional stress, then use the scramble momentum to pummel your leg free and disengage completely from the leg entanglement
+- Roll in the rotation direction before the rotation reaches your knee, then use the scramble momentum to pummel your leg free and disengage completely from the leg entanglement
 
 
 </section>
@@ -327,7 +327,7 @@ Clear the knee line by pushing the opponent's hips above your knee joint using h
 ### 2. Turning away from the opponent to escape, exposing the back
 
 - **Consequence**: Turning away increases the rotational angle available to the attacker for the outside heel hook and also exposes your back for a potential back take if they release the leg attack
-- **Correction**: Turn toward the opponent to reduce the available angle for outside rotation. If you must rotate, roll with the direction of the heel hook rotation, not away from the attacker.
+- **Correction**: Turn toward the opponent to reduce the available angle for outside rotation. If you must rotate, turn with the direction of the heel hook, not away from the attacker, and only before the heel turns. Once it turns, tap at once.
 
 ### 3. Waiting too long to tap when rotational pressure is being applied to the knee
 

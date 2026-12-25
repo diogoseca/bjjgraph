@@ -4,7 +4,7 @@
 
 ---
 title: "Gogoplata to Armbar Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the gogoplata to armbar chain attack. Learn recognition cues, arm protection timing, and escape strategies to survive this advanced rubber guard submission transition."
+description: "Gogoplata to Armbar opens a gap when their foot leaves your head. Tuck your arms, clasp your hands if a wrist is caught, and stack as they pivot."
 ---
 
 
@@ -75,7 +75,7 @@ description: "Defend against the gogoplata to armbar chain attack. Learn recogni
       "name": "They swing a leg over your head with partial armbar control from gogoplata: what do you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately implement standard armbar defense: bend the trapped arm forcefully, rotate your thumb toward the ceiling, grip your own wrist with your free hand to reinforce the bend, and begin stacking forward or executing a hitchhiker escape. The transition creates slightly loosened leg control compared to a standard armbar setup from mount, so your defensive window is narrow but real. Prioritize preventing full arm extension above all other concerns."
+        "text": "Immediately implement standard armbar defense: bend the trapped arm forcefully, grip your own wrist with your free hand to reinforce the bend, and begin stacking forward or executing a hitchhiker escape. The transition creates slightly loosened leg control compared to a standard armbar setup from mount, so your defensive window is narrow but real. Prioritize preventing full arm extension above all other concerns."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defend against the gogoplata to armbar chain attack. Learn recogni
       "name": "What body position should you take the instant you sense the gogoplata becoming an armbar?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately turn your body toward the side of the trapped arm while bending the elbow forcefully and rotating your thumb toward the ceiling. This combined action creates the strongest anatomical defense against arm extension while positioning your body to stack forward into the attacker. Avoid remaining square-shouldered to the attacker as this gives them optimal leverage for the finish. The side-turned position also facilitates the hitchhiker escape if standard armbar defense fails."
+        "text": "Immediately turn your body toward the side of the trapped arm while bending the elbow forcefully. This combined action creates the strongest anatomical defense against arm extension while positioning your body to stack forward into the attacker. Avoid remaining square-shouldered to the attacker as this gives them optimal leverage for the finish. The side-turned position also facilitates the hitchhiker escape if standard armbar defense fails."
       }
     },
     {
@@ -112,7 +112,7 @@ description: "Defend against the gogoplata to armbar chain attack. Learn recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Gogoplata to Armbar Defender",
-  "description": "Defend against the gogoplata to armbar chain attack. Learn recognition cues, arm protection timing, and escape strategies to survive this advanced rubber guard submission transition.",
+  "description": "Gogoplata to Armbar opens a gap when their foot leaves your head. Tuck your arms, clasp your hands if a wrist is caught, and stack as they pivot.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -137,7 +137,7 @@ description: "Defend against the gogoplata to armbar chain attack. Learn recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -200,7 +200,7 @@ Defending the gogoplata to armbar transition requires awareness of the chain att
 - Maintain forward pressure during the pivot phase to compromise the attacker's hip angle and prevent perpendicular alignment for the armbar
 - Address the armbar threat immediately during the pivot rather than waiting until armbar control is fully established when escape becomes exponentially harder
 - Use the brief reduction in control during the transition to attempt explosive posture recovery and escape from the entire submission chain
-- Bend the targeted arm immediately and rotate thumb toward ceiling if wrist control is established to create the strongest anatomical defense against extension
+- Bend the targeted arm immediately if wrist control is established, and clasp your hands to hold the bend
 
 
 </section>
@@ -276,7 +276,7 @@ Time your posture recovery for the exact moment the attacker releases the gogopl
 ### 3. Attempting to pull trapped arm straight backward once the attacker has secured wrist control
 
 - **Consequence**: The attacker's grip strengthens under linear tension and the pulling motion extends your own arm toward the armbar finishing position, effectively doing the attacker's work for them
-- **Correction**: Bend the arm forcefully and rotate it so the thumb points toward the ceiling. Pull your wrist toward your own chest rather than away from the attacker, using the stronger flexion muscles to resist extension.
+- **Correction**: Bend the arm forcefully and clasp your hands. Pull your wrist toward your own chest rather than away from the attacker, using the stronger flexion muscles to resist extension.
 
 ### 4. Failing to recognize the chain attack pattern and defending each submission as an isolated event
 

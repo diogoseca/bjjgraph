@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Triangle Control | BJJ Submission | BJJ Graph"
-description: "Learn Kimura from Triangle Control: retain the triangle entanglement while attacking the arm, recognize defensive responses, and connect the finish to other attacks."
+description: "The Kimura from Triangle Control switches the threat to a bent arm while your legs still hold the triangle. If the arm escapes, the choke may remain."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Learn Kimura from Triangle Control: retain the triangle entangleme
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Triangle Control",
-  "description": "Learn Kimura from Triangle Control: retain the triangle entanglement while attacking the arm, recognize defensive responses, and connect the finish to other attacks.",
+  "description": "The Kimura from Triangle Control switches the threat to a bent arm while your legs still hold the triangle. If the arm escapes, the choke may remain.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Learn Kimura from Triangle Control: retain the triangle entangleme
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Triangle Control", "item": "https://bjjgraph.org/Submissions/Kimura-from-Triangle-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Triangle Control", "item": "https://bjjgraph.org/Submissions/Kimura/from-Triangle-Control" }
   ]
 }
 </script>
@@ -66,7 +66,7 @@ description: "Learn Kimura from Triangle Control: retain the triangle entangleme
   "@type": "DefinedTerm",
   "name": "Kimura from Triangle Control",
   "description": "A bent arm with internal shoulder rotation attack from the bottom player’s established triangle entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -176,7 +176,7 @@ Kimura from Triangle Control is a distinct submission state: the bottom player r
 
 - **Address the defensive grip**: If the opponent connects their hands, preserve control and address the connection before adding pres...
 
-- **Apply controlled finishing pressure**: Increase pressure progressively only while the joint alignment and control remain established....
+- **Apply controlled finishing pressure**: Increase pressure progressively only while the joint alignment and control remain established. At fi...
 
 - **Release or follow the defense**: Release immediately on a tap. If the opponent successfully protects the arm, reassess the triangle c...
 

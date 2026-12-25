@@ -4,7 +4,7 @@
 
 ---
 title: "Kosoto Gari | BJJ Technique | BJJ Graph"
-description: "Master Kosoto Gari (Minor Outer Reap) in BJJ. Step-by-step execution from standing clinch to dominant position with setup, timing, and chain attacks."
+description: "Kosoto Gari is a minor outer reap from standing. Holding collar and sleeve, you pull them off balance, step outside and sweep the heel that bears their weight."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Kosoto Gari (Minor Outer Reap) in BJJ. Step-by-step executi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kosoto Gari",
-  "description": "Master Kosoto Gari (Minor Outer Reap) in BJJ. Step-by-step execution from standing clinch to dominant position with setup, timing, and chain attacks.",
+  "description": "Kosoto Gari is a minor outer reap from standing. Holding collar and sleeve, you pull them off balance, step outside and sweep the heel that bears their weight.",
   "alternateName": ["Minor Outer Reap", "Ko Soto Gari"],
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
@@ -28,7 +28,7 @@ description: "Master Kosoto Gari (Minor Outer Reap) in BJJ. Step-by-step executi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Kosoto Gari", "item": "https://bjjgraph.org/Transitions/Kosoto-Gari" }
   ]
 }
@@ -67,7 +67,7 @@ description: "Master Kosoto Gari (Minor Outer Reap) in BJJ. Step-by-step executi
   "@type": "DefinedTerm",
   "name": "Kosoto Gari",
   "description": "Kosoto Gari is a judo-derived minor outer reap that sweeps the opponent's weight-bearing heel backward while pulling their upper body to the rear corner, dropping them flat for an immediate pass to side control.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -261,7 +261,7 @@ As modern BJJ competition increasingly begins on the feet, Kosoto Gari has earne
 **Kosoto Gake (Hooking Variation)**: Instead of straight reap, your sweeping leg hooks behind opponent's heel and pulls forward while upper body pushes backward. Creates slightly different rotation angle. Often more effective against wider stances where traditional reap cannot reach heel effectively. (When to use: Against opponents with very wide base or when they defend traditional Kosoto Gari by stepping back)
 
 
-**Inside Grip Kosoto Gari**: Establish same-side collar grip (right hand to right collar) with deep underhook on opposite side. Creates superior upper body control and prevents opponent from framing. Reaping motion targets opposite leg from traditional version. Highly effective in gi. (When to use: When you secure dominant inside position in grip fighting, particularly effective in gi competition)
+**Inside Grip Kosoto Gari**: Establish same-side collar grip (right hand to left collar) with deep underhook on opposite side. Creates superior upper body control and prevents opponent from framing. Reaping motion targets opposite leg from traditional version. Highly effective in gi. (When to use: When you secure dominant inside position in grip fighting, particularly effective in gi competition)
 
 
 **Counter Kosoto Gari**: When opponent attempts forward throw, use their forward commitment to execute Kosoto Gari to their rear leg. Requires less setup since their weight is already forward - you simply redirect to rear corner. Very high percentage when timed correctly. (When to use: Reactive technique against aggressive opponents attempting forward throws like Seoi Nage or Uchi Mata)

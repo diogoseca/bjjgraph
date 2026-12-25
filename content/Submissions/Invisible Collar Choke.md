@@ -4,7 +4,7 @@
 
 ---
 title: "Invisible Collar Choke | BJJ Submission | BJJ Graph"
-description: "The bottom Invisible Collar holder applies the vascular choke from the established high-leg enclosure, using gradual pressure and immediate release without neck cranking."
+description: "The Invisible Collar Choke is a blood choke by the bottom player. High legs close around the shoulder line and pressure builds without cranking the neck."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invisible Collar Choke",
-  "description": "The bottom Invisible Collar holder applies the vascular choke from the established high-leg enclosure, using gradual pressure and immediate release without neck cranking.",
+  "description": "The Invisible Collar Choke is a blood choke by the bottom player. High legs close around the shoulder line and pressure builds without cranking the neck.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
     { "@type": "ListItem", "position": 3, "name": "Invisible Collar Choke", "item": "https://bjjgraph.org/Submissions/Invisible-Collar-Choke" }
   ]
 }
@@ -66,7 +66,7 @@ description: "The bottom Invisible Collar holder applies the vascular choke from
   "@type": "DefinedTerm",
   "name": "Invisible Collar Choke",
   "description": "The bottom Invisible Collar holder applies the vascular choke from the established high-leg enclosure, using gradual pressure and immediate release without neck cranking.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 

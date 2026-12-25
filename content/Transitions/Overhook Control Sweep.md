@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Control Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Overhook Control Sweep in BJJ. Complete guide to sweeping from bottom whizzer grip to mount with execution steps, counters, and defense strategies."
+description: "The Overhook Control Sweep starts with their arm clamped under your armpit. Add a butterfly hook, angle your hips to that side and roll them over into Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Overhook Control Sweep in BJJ. Complete guide to sweepi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Control Sweep",
-  "description": "Master the Overhook Control Sweep in BJJ. Complete guide to sweeping from bottom whizzer grip to mount with execution steps, counters, and defense strategies.",
+  "description": "The Overhook Control Sweep starts with their arm clamped under your armpit. Add a butterfly hook, angle your hips to that side and roll them over into Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Overhook Control Sweep in BJJ. Complete guide to sweepi
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook Control Sweep", "item": "https://bjjgraph.org/Transitions/Overhook-Control-Sweep" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Overhook Control Sweep in BJJ. Complete guide to sweepi
   "@type": "DefinedTerm",
   "name": "Overhook Control Sweep",
   "description": "The Overhook Control Sweep is a bottom guard sweep that traps the top player's arm with a tight overhook (whizzer) grip and uses coordinated hip and leg drive to topple them over the controlled side directly into mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

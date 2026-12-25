@@ -4,7 +4,7 @@
 
 ---
 title: "Escape Reverse Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "Learn to maintain Reverse Mount against escape attempts. Strategies for preventing guard recovery, controlling transitions, and capitalizing on escape timing errors."
+description: "Against the Escape Reverse Mount, you are on top. Sprawl your hips to flatten their angle, follow the movement, or take their back as they turn."
 ---
 
 
@@ -96,7 +96,7 @@ description: "Learn to maintain Reverse Mount against escape attempts. Strategie
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Escape Reverse Mount Defender",
-  "description": "Learn to maintain Reverse Mount against escape attempts. Strategies for preventing guard recovery, controlling transitions, and capitalizing on escape timing errors.",
+  "description": "Against the Escape Reverse Mount, you are on top. Sprawl your hips to flatten their angle, follow the movement, or take their back as they turn.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -121,7 +121,7 @@ description: "Learn to maintain Reverse Mount against escape attempts. Strategie
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",
@@ -167,7 +167,7 @@ As the top player in reverse mount facing an escape attempt, your role shifts fr
 - Bottom player's hips begin moving laterally away from your base — early shrimping signals escape initiation
 - Bottom player's shoulders shift and rotate underneath you as they prepare to turn and face you
 - Upward pressure through bridge lifting your weight momentarily, especially at an angle rather than straight up
-- Bottom player's hands move from neck defense to hip framing or mat posting, indicating escape commitment
+- Bottom player's hands move from their chest to hip framing or mat posting, indicating escape commitment
 - Increased core tension and breathing changes from bottom player signaling imminent explosive movement
 
 

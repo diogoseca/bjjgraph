@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Ushiro Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the toe hold finish from ushiro ashi-garami with complete grip mechanics, step-by-step execution, safety protocols, and proven defensive counters."
+description: "The Toe Hold from Ushiro Ashi-Garami meets an opponent who has partly inverted. You cup the foot with your same side hand and turn it toward their outside hip."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the toe hold finish from ushiro ashi-garami with complete g
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Ushiro Ashi-Garami",
-  "description": "Master the toe hold finish from ushiro ashi-garami with complete grip mechanics, step-by-step execution, safety protocols, and proven defensive counters.",
+  "description": "The Toe Hold from Ushiro Ashi-Garami meets an opponent who has partly inverted. You cup the foot with your same side hand and turn it toward their outside hip.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the toe hold finish from ushiro ashi-garami with complete g
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Ushiro-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Toe Hold from Ushiro Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Ushiro-Ashi-Garami" }
   ]
 }
 </script>
@@ -77,7 +77,7 @@ description: "Master the toe hold finish from ushiro ashi-garami with complete g
   "@type": "DefinedTerm",
   "name": "Toe Hold from Ushiro Ashi-Garami",
   "description": "The toe hold from ushiro ashi-garami is a rotational ankle lock applied from the reversed leg entanglement, using a figure-four foot grip to twist the trapped foot toward the opponent's outside hip when their inversion limits heel hook access.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -203,9 +203,9 @@ Strategically, the toe hold from ushiro serves as a critical secondary attack wh
 
 - **Compress elbows and begin rotation**: Draw both elbows tight against your ribs and begin slowly rotating the opponent's foot toward their ...
 
-- **Engage hip extension for the finish**: As the rotation reaches the point where the opponent's foot begins resisting further movement, add c...
+- **Engage hip extension for the finish**: While there is still slack, lean your torso slowly backward and maintain the rotational angle, so th...
 
-- **Monitor and control the finish**: Watch and feel for the tap signal while maintaining steady, incremental pressure. Do not jerk or pul...
+- **Monitor and control the finish**: Watch and feel for the tap signal while holding the foot where it resists, without adding to it. Do ...
 
 
 ### Common Mistakes
@@ -243,7 +243,7 @@ Strategically, the toe hold from ushiro serves as a critical secondary attack wh
 
 - Monitor the attacker's elbow position as the primary indicator of how close they are to finishing the submission
 
-- Create counter-entanglement threats on the attacker's free leg to force them to choose between offense and defense
+- Create counter-entanglement threats on the attacker's free leg while their hands are still changing grips; once the figure-four is closed, do not race them
 
 - Tap early and clearly when the rotation engages your ankle ligaments, as the ushiro angle makes this submission escalate rapidly
 
@@ -271,7 +271,7 @@ Strategically, the toe hold from ushiro serves as a critical secondary attack wh
 
 - Counter-entangle the attacker's free leg during their grip transition to reverse the positional advantage and create your own attacking position
 
-- Complete the inversion to turtle position by committing to full rotation, clearing the entanglement while the attacker is focused on the toe hold grip
+- Complete the inversion to turtle position before the figure-four is locked on your foot, clearing the entanglement while the attacker still reaches for the grip
 
 
 </section>

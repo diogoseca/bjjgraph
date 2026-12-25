@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Knee on Belly Defender | BJJ Defense Guide | BJJ Graph"
-description: "Master defending the armbar from knee on belly. Recognition cues, prevention strategies, escape sequences, and guard recovery techniques for this common submission threat."
+description: "Under Knee on Belly, the arm you use to push the knee is the armbar's target. Frame on their hips instead, and pull a caught arm back to your middle."
 ---
 
 
@@ -27,7 +27,7 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
     {
       "@type": "HowToStep",
       "name": "Clasp hands together in a defensive grip and turn your body toward the attacker to prevent arm extension",
-      "text": "When the attacker has completed the leg swing and is sitting back — clasping prevents the finish and turning reduces the extension angle If successful: You stall the submission and create time to work an escape by turning and extracting your elbow past their hip line",
+      "text": "When the attacker has completed the leg swing and is sitting back, while your elbow is still bent — clasping prevents the finish and turning reduces the extension angle If successful: You stall the submission and create time to work an escape by turning and extracting your elbow past their hip line",
       "position": 2
     },
     {
@@ -61,7 +61,7 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
       "name": "Locked armbar from Knee on Belly: what risk makes you tap early?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The elbow joint provides very little tactile warning before structural failure. Unlike chokes where you may feel gradually increasing pressure, the elbow can transition from uncomfortable but manageable to ligament tear in a fraction of a second, especially when the attacker has tight hips and good knee squeeze. The rapid entry speed of this particular armbar means the attacker may have maximum leverage before you realize escape is impossible. Tapping early preserves your training longevity — elbow ligament injuries take 4-12 weeks minimum to heal and may require surgery."
+        "text": "The elbow joint provides very little tactile warning before structural failure. The elbow can transition from uncomfortable but manageable to ligament tear in a fraction of a second, especially when the attacker has tight hips and good knee squeeze. The rapid entry speed of this particular armbar means the attacker may have maximum leverage before you realize escape is impossible. Tapping early preserves your training longevity — elbow ligament injuries take 4-12 weeks minimum to heal and may require surgery."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
       "name": "Armbar from Knee on Belly: when is bridging toward them safe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bridging toward the attacker is safe when there is visible space between the attacker's hips and your shoulder — this gap means they have not fully secured the lever position and your bridge can collapse their structure. Bridging is dangerous when the attacker's hips are tight against your shoulder with knees squeezed and your arm nearly extended, because the bridge drives your shoulder into their hips and can actually accelerate the extension. The decision point is simple: if you can see or feel space at the hip-to-shoulder junction, bridge immediately. If their hips are sealed against you, clasp and turn instead."
+        "text": "Bridging toward the attacker is safe when there is visible space between the attacker's hips and your shoulder — this gap means they have not fully secured the lever position and your bridge can collapse their structure. Bridging is dangerous when the attacker's hips are tight against your shoulder with knees squeezed and your arm nearly extended, because the bridge drives your shoulder into their hips and can actually accelerate the extension. The decision point is simple: if you can see or feel space at the hip-to-shoulder junction, bridge immediately. If their hips are sealed against you, clasp and turn instead; if your arm is already straight, tap."
       }
     }
   ]
@@ -90,7 +90,7 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Knee on Belly Defender",
-  "description": "Master defending the armbar from knee on belly. Recognition cues, prevention strategies, escape sequences, and guard recovery techniques for this common submission threat.",
+  "description": "Under Knee on Belly, the arm you use to push the knee is the armbar's target. Frame on their hips instead, and pull a caught arm back to your middle.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,19 +115,19 @@ description: "Master defending the armbar from knee on belly. Recognition cues, 
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Knee on Belly",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Knee-on-Belly"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Knee-on-Belly"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Knee-on-Belly/Defender"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Knee-on-Belly/Defender"
     }
   ]
 }
@@ -241,7 +241,7 @@ Defending the armbar from knee on belly requires understanding the attack's trig
 
 ### 2. Clasp hands together in a defensive grip and turn your body toward the attacker to prevent arm extension
 
-- **When to use**: When the attacker has completed the leg swing and is sitting back — clasping prevents the finish and turning reduces the extension angle
+- **When to use**: When the attacker has completed the leg swing and is sitting back, while your elbow is still bent — clasping prevents the finish and turning reduces the extension angle
 - **Targets**: [[Positions/Knee on Belly]]
 - **If successful**: You stall the submission and create time to work an escape by turning and extracting your elbow past their hip line
 - **Risk**: Medium — the attacker can break the grip or transition to belly-down armbar, so this is a temporary defense
@@ -282,7 +282,7 @@ Retract the arm before the leg swing completes or break free after clasping and 
 
 ### → [[Positions/Closed Guard]]
 
-Successfully stack the attacker during the finishing phase, collapsing their armbar structure and recovering to a neutral guard position
+Stack the attacker as they sit back, while there is still a gap between their hips and your shoulder, collapsing their armbar structure and recovering to a neutral guard position
 
 
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Americana from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Americana from Side Control in BJJ. Attacking perspective with setup, execution, and finishing mechanics."
+description: "Your cross face and hip control come first in the Side Control Americana. Then take wrist and elbow and keep their elbow on the mat while the hand turns."
 ---
 
 
@@ -33,7 +33,7 @@ description: "How to execute Americana from Side Control in BJJ. Attacking persp
     {
       "@type": "HowToStep",
       "name": "Secure Wrist and Elbow Control",
-      "text": "Grip the opponent's wrist with your near-side hand using a palm-to-palm grip, with your thumb positioned on the back of their hand. Simultaneously bring your far-side arm over their arm and grip your own wrist, creating a figure-four configuration. Your forearm should slide under their elbow, capturing it securely. The opponent's elbow should now be trapped between your two arms.",
+      "text": "Grip the opponent's wrist with your near-side hand using a palm-to-palm grip, with your thumb positioned on the back of their hand. Simultaneously slide your far-side arm under their arm and grip your own wrist, creating a figure-four configuration. Your forearm should slide under their elbow, capturing it securely. The opponent's elbow should now be trapped between your two arms.",
       "position": 3
     },
     {
@@ -51,7 +51,7 @@ description: "How to execute Americana from Side Control in BJJ. Attacking persp
     {
       "@type": "HowToStep",
       "name": "Complete the Shoulder Lock Rotation",
-      "text": "Continue rotating the opponent's hand toward their hip while keeping their elbow stationary near their shoulder. The rotation occurs at the shoulder joint through external rotation. Maintain steady, progressive pressure - NEVER jerk or spike the submission. Keep your chest pressure on their torso to prevent them from rolling with the lock. The submission is complete when their hand approaches their hip and the shoulder reaches maximum safe rotation.",
+      "text": "Continue rotating the opponent's hand toward their hip while keeping their elbow stationary near their shoulder. The rotation occurs at the shoulder joint through external rotation. Maintain steady, progressive pressure - NEVER jerk or spike the submission. Keep your chest pressure on their torso to prevent them from rolling with the lock. The submission is complete when the shoulder gives firm resistance, even if the hand is still away from the hip: hold there and wait for the tap.",
       "position": 6
     }
   ],
@@ -111,7 +111,7 @@ description: "How to execute Americana from Side Control in BJJ. Attacking persp
       "name": "Americana: how do you counter the three common defenses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The three most common defenses are grabbing their own belt or gi, straightening the arm completely, and rolling toward you to relieve shoulder pressure. Against the belt or gi grip that prevents arm isolation, counter by increasing cross-face pressure to break the grip or threatening mount to force them to release. Against the fully straightened arm that prevents the elbow bend, counter by using your body weight to collapse the straight arm or switching to a straight armbar. Against the roll toward you, counter by following their roll to mount or back control while maintaining your Americana grip, then finishing from the new position. Each defense requires you to maintain control while adapting to their movement rather than abandoning the attack."
+        "text": "The three most common defenses are grabbing their own belt or gi, straightening the arm completely, and rolling toward you to relieve shoulder pressure. Against the belt or gi grip that prevents arm isolation, counter by increasing cross-face pressure to break the grip or threatening mount to force them to release. Against the fully straightened arm that prevents the elbow bend, never put your weight on it; switch to a straight armbar and close it slowly. Against the roll toward you, counter by following their roll to mount or back control with your Americana grip closed but not turning, then finishing slowly from the new position. Each defense requires you to maintain control while adapting to their movement rather than abandoning the attack."
       }
     }
   ]
@@ -124,7 +124,7 @@ description: "How to execute Americana from Side Control in BJJ. Attacking persp
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Americana from Side Control Attacker",
-  "description": "How to execute Americana from Side Control in BJJ. Attacking perspective with setup, execution, and finishing mechanics.",
+  "description": "Your cross face and hip control come first in the Side Control Americana. Then take wrist and elbow and keep their elbow on the mat while the hand turns.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute Americana from Side Control in BJJ. Attacking persp
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Americana from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Americana-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Americana/from-Side-Control/Attacker"
     }
   ]
 }
@@ -294,10 +294,10 @@ The Americana from Side Control exemplifies the principle of positional dominanc
 
 1. **Establish Side Control Foundation**: Secure dominant side control position with your chest driving across the opponent's sternum. Your head should be positioned on the far side with heavy cross-face pressure. Your hips should be low and tight to their body, preventing space for escape. Distribute your weight so that approximately 70% is on their chest and 30% on your base. (Timing: Maintain for 2-3 seconds to ensure stability)
 2. **Bait and Isolate the Near Arm**: Create a reaction by increasing pressure or threatening to advance to mount. When the opponent frames with their near arm (pushing against your shoulder or hip), this is your opportunity. Alternatively, if their arm is already positioned defensively near their body, slide your near-side hand underneath their elbow to begin isolation. (Timing: React immediately when arm extends or moves)
-3. **Secure Wrist and Elbow Control**: Grip the opponent's wrist with your near-side hand using a palm-to-palm grip, with your thumb positioned on the back of their hand. Simultaneously bring your far-side arm over their arm and grip your own wrist, creating a figure-four configuration. Your forearm should slide under their elbow, capturing it securely. The opponent's elbow should now be trapped between your two arms. (Timing: Complete the grip connection within 1-2 seconds)
+3. **Secure Wrist and Elbow Control**: Grip the opponent's wrist with your near-side hand using a palm-to-palm grip, with your thumb positioned on the back of their hand. Simultaneously slide your far-side arm under their arm and grip your own wrist, creating a figure-four configuration. Your forearm should slide under their elbow, capturing it securely. The opponent's elbow should now be trapped between your two arms. (Timing: Complete the grip connection within 1-2 seconds)
 4. **Create the 90-Degree Configuration**: Walk your hands (while maintaining the figure-four grip) toward the opponent's head, bringing their elbow in line with their shoulder. Simultaneously, keep their wrist pinned to the mat near their ribs or slightly above. This creates the critical 90-degree angle between their upper arm and forearm. Their elbow must stay close to their body and in front of their shoulder line. (Timing: Adjust position over 2-3 seconds)
 5. **Drive the Elbow to the Mat**: Maintaining the wrist position, use your figure-four grip to drive their elbow down toward the mat. Keep your elbows tight to your body and use your core strength rather than arm strength. The opponent's hand should be moving toward their own hip while their elbow stays near their shoulder. This creates the beginning of external rotation in the shoulder joint. (Timing: Apply over 2-3 seconds progressively)
-6. **Complete the Shoulder Lock Rotation**: Continue rotating the opponent's hand toward their hip while keeping their elbow stationary near their shoulder. The rotation occurs at the shoulder joint through external rotation. Maintain steady, progressive pressure - NEVER jerk or spike the submission. Keep your chest pressure on their torso to prevent them from rolling with the lock. The submission is complete when their hand approaches their hip and the shoulder reaches maximum safe rotation. (Timing: Apply final pressure over 3-5 seconds minimum, stopping immediately on tap)
+6. **Complete the Shoulder Lock Rotation**: Continue rotating the opponent's hand toward their hip while keeping their elbow stationary near their shoulder. The rotation occurs at the shoulder joint through external rotation. Maintain steady, progressive pressure - NEVER jerk or spike the submission. Keep your chest pressure on their torso to prevent them from rolling with the lock. The submission is complete when the shoulder gives firm resistance, even if the hand is still away from the hip: hold there and wait for the tap. (Timing: Apply final pressure over 3-5 seconds minimum, stopping immediately on tap)
 
 
 </section>
@@ -322,9 +322,9 @@ The Americana from Side Control exemplifies the principle of positional dominanc
 <p class="section-subtitle">How might your opponent defend against Americana from Side Control?</p>
 
 - **Grabbing their own belt or gi pants to prevent arm isolation** (Effectiveness: High) - Your Response: Increase cross-face pressure to break their grip by making them uncomfortable. Alternatively, threaten mount transition to force them to release the defensive grip and address the more immediate positional threat. → Leads to [[Positions/Side Control]]
-- **Straightening the arm completely to prevent the elbow bend** (Effectiveness: Medium) - Your Response: Use your body weight to collapse their straight arm by driving your chest forward. Alternatively, switch to a straight armbar or transition to mount while they're extended and vulnerable. → Leads to [[Positions/Side Control]]
-- **Rolling toward you to relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Follow their roll and transition to mount or take their back as they turn. Maintain the Americana grip throughout the transition and finish from the new position. Keep your weight heavy to make the roll difficult. → Leads to [[Positions/Closed Guard]]
-- **Bridging explosively to create space** (Effectiveness: Low) - Your Response: Maintain low hips and wide base to counter the bridge. As they bridge, increase downward pressure and continue the rotation. Their bridge actually helps complete the submission by driving their shoulder into the lock. → Leads to [[Positions/Side Control]]
+- **Straightening the arm completely to prevent the elbow bend** (Effectiveness: Medium) - Your Response: Never put your weight on the straight arm: that breaks the elbow. Let the figure-four go and switch to a straight armbar, closed slowly, or transition to mount while they're extended and vulnerable. → Leads to [[Positions/Side Control]]
+- **Rolling toward you to relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Follow their roll and transition to mount or take their back as they turn. Keep the Americana grip without turning it while you both move, and finish slowly from the new position. Keep your weight heavy to make the roll difficult. → Leads to [[Positions/Closed Guard]]
+- **Bridging explosively to create space** (Effectiveness: Low) - Your Response: Maintain low hips and wide base to counter the bridge. As they bridge, stay heavy but do not turn the arm: their bridge drives the shoulder into the lock by itself. Go on slowly once they lie flat again. → Leads to [[Positions/Side Control]]
 - **Pushing your head away with their free arm** (Effectiveness: Low) - Your Response: This exposes their other arm for attack. Maintain position and continue the Americana while noting the opportunity to switch to an arm triangle or attack the pushing arm after completing the initial submission. → Leads to [[game-over]]
 
 

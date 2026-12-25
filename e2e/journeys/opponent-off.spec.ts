@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { journey } from "../dsl";
+import { handTakes, journey } from "../dsl";
 
 /**
  * THE OPPONENT'S "OFF" IS A STUDY (OFF1, v1.302.0; the owner's U218 b, 25 Nov 2026: "Two choices: Normal · Off (new)").
@@ -41,6 +41,12 @@ import { journey } from "../dsl";
  *     and winbar3-normal-view-unpublished, each killed at its claim). REMOVED with the bar: test 2's "the win bar is
  *     away", this control's "the win bar is not away" and "and it shows, unless its own 3 s faded it", and the two mutants that
  *     killed them (the bar away in every mode; `_paintWinThermometer` returning). "There is no bar" in Off is winbar-retired.spec.ts's.
+ *     ONE SETTLE SIGNAL FOR BOTH MODES (WINBAR-F, v1.416.1; the independent reader of PR #576, finding 6). Test 2 read the state's
+ *     Win % once, 200 ms after landing, where this control polls for up to 30 s, so a study that published a number late passed. Off
+ *     now waits as long as Normal needs: with the study landed, a Normal page boots, lands on the same place and gets its numbers
+ *     (`normalNumbers`, this control's own wait), and only then is Off read, so a solve asked for at its landing has long returned.
+ *     MUTANT winbarf-off-publishes-late (a study asks for the solve and publishes the state's number when it returns) -> test 2's
+ *     "the state's own Win % is blank" red; the 200 ms read let it SURVIVE (run on both forms).
  * The drawer's roll count (a closed study is never counted) is tests/study_uncounted.test.mjs's test 4, a unit.
  * NOT PINNED, a finding (reports/escapekey.md, OFF5): a study can earn the coin Tap and Carry On after a lost Normal roll (the
  * engine pays it on the next `roll_staged`, a beat a study counts). No test pins that fault; the fix is the owner's call.
@@ -60,6 +66,8 @@ const OPPONENT_BEATS = ["impact_fail", "opponent_move", "opponent_attack", "defe
 
 /** Press as a player does: the real mouse, or a touch tap at the control's measured centre, which must be its own. */
 async function press(page: Page, j: ReturnType<typeof journey>, sel: string, touch: boolean, what: string) {
+  await j.openingBoardIn();   // a page's opening keeps its board out of reach until it is whole
+  await handTakes(page);      // not in the half second after the sort (press-after-sort.spec.ts), and no sort between here and the press
   await page.locator(sel).first().scrollIntoViewIfNeeded();
   if (!touch) return j.clickByMouse(sel, what);
   const b = (await page.locator(sel).first().boundingBox())!;
@@ -84,6 +92,17 @@ const dealt = (page: Page, kind: "transitions" | "submissions") => page.evaluate
     .map((o: any) => { const r = a.resolveOutcomeTo(o.to); return r.idx >= 0 ? a.siteIdOf(a.nodes[a.canonicalState(r.idx, r.role || a.playerRole)].id) : null; });
   return { t: opt.node.t, to };
 }, kind);
+
+/** NORMAL'S NUMBERS ARE IN: every own card carries its Win %, and the state has its own. The one settle signal of rule 3, for the
+ *  Normal control and for the Off read alike. (Off has no signal of its own: it asks for no solve, and nothing in the app tells
+ *  "not asked yet" from "never asks". Normal's solve took 6.6 s from the landing here.) */
+async function normalNumbers(page: Page, j: ReturnType<typeof journey>) {
+  const read = () => page.evaluate(() => ({ wins: [...document.querySelectorAll('[data-choice-group="you"] [data-tech]')].map((c) => (c.querySelector("[data-choice-win]")?.textContent || "").trim()),
+    view: String((window as any).__neural.currentWinView().text) }));
+  await expect.poll(async () => { await j.advance(500); const r = await read(); return r.wins.length > 3 && r.wins.every((x) => /^\d+$/.test(x)); },
+    { message: "Normal's cards carry their Win %", timeout: 30000 }).toBe(true);
+  await expect.poll(async () => { await j.advance(100); return (await read()).view; }, { message: "the state gets its Win %", timeout: 30000 }).toMatch(/^\d+%$/);
+}
 
 const beatsSince = (page: Page, n: number) => page.evaluate((k) => ((window as any).__neural.beats || []).slice(k).map((b: any) => b.beat), n);
 const beatCount = (page: Page) => page.evaluate(() => ((window as any).__neural.beats || []).length);
@@ -136,7 +155,7 @@ for (const [w, h, touch] of [[1440, 900, false], [390, 631, true]] as [number, n
       expect(await W(page)(() => (window as any).__neural._studyRoll), "a Normal roll is not a study").toBe(false);
     });
 
-    test(`at ${w}x${h}: Off: every move lands, the opponent never moves, no Win % or threats, nothing counted, no budget`, async ({ page }) => {
+    test(`at ${w}x${h}: Off: every move lands, the opponent never moves, no Win % or threats, nothing counted, no budget`, async ({ page, browser }) => {
       const j = journey(page);
       await j.boot("/", { initialState: OFF, keepTutorial: true });
       await j.land("Mount Top");
@@ -152,8 +171,19 @@ for (const [w, h, touch] of [[1440, 900, false], [390, 631, true]] as [number, n
       expect(odds.length, "the hand's cards").toBeGreaterThan(3);
       expect(odds.filter((t) => !/^(\d+|<1|>99)$/.test(t)), "every card keeps its own %").toEqual([]);
       await expect(page.locator("[data-choice-value-status]"), "the value line says nothing").toHaveText("");
-      await j.advance(200);
-      expect(await W(page)(() => String((window as any).__neural.currentWinView().text)), "the state's own Win % is blank (what the film's seat row prints)").toBe("—");
+      // ...and once Normal's numbers are in, on a page of its own that landed on the same place after this one did: the signal the
+      // Normal control below waits on (WAS one read 200 ms after landing, which a number published late passed)
+      const beside = await browser.newContext({ viewport: { width: w, height: h }, hasTouch: touch, isMobile: touch });
+      const other = await beside.newPage(), k = journey(other);
+      await k.boot("/");
+      await k.land("Mount Top");
+      expect(await W(other)(() => (window as any).__neural._studyRoll), "premise: the page beside it plays Normal").toBe(false);
+      await normalNumbers(other, k);
+      await beside.close();
+      await j.advance(500);
+      expect(await W(page)(() => String((window as any).__neural.currentWinView().text)), "the state's own Win % is blank (what the film's seat row prints), Normal's being in").toBe("—");
+      await expect(page.locator("[data-choice-win]"), "and still no Win % on any card").toHaveCount(0);
+      await expect(page.locator("[data-choice-value-status]"), "and still nothing on the value line").toHaveText("");
       // FOLD (390x631): the first card's move % is on screen, under the fold line. READ BY A RETRYING POLL (PR #532, 15 Dec 2026):
       // `paintChoiceValues` rewrites each card's stats by innerHTML (app.src.jsx), so the `.ngodds` label is a new node at every
       // paint, with the same text, and a one-shot `boundingBox()` that resolved the old node measured a detached one: null, and
@@ -292,10 +322,10 @@ for (const [w, h, touch] of [[1440, 900, false], [390, 631, true]] as [number, n
     });
   });
 
-// OFF5 rule 3: the Off test above reads no Win % anywhere at this moment (land, then 200 ms); here Normal, at the same moment and
-// the same sizes, has a Win % on every own card and the state's own worked out (`_publishWinView`, `currentWinView`), so that
-// blank is the study's. (Until WINBAR3 this control read the win bar shown where Off had it away, at 1440 only: at 390x631 WINBAR1
-// had Normal's bar away too, under the phone's column.)
+// OFF5 rule 3: the Off test above reads no Win % anywhere at this moment (landed, then `normalNumbers` on a Normal page beside it);
+// here Normal, by the same wait and at the same sizes, has a Win % on every own card and the state's own worked out
+// (`_publishWinView`, `currentWinView`), so that blank is the study's. (Until WINBAR3 this control read the win bar shown where
+// Off had it away, at 1440 only: at 390x631 WINBAR1 had Normal's bar away too, under the phone's column.)
 for (const [w, h] of [[1440, 900], [390, 631]] as [number, number][]) {
   test(`OFF5: Normal control: at the moment Off shows no Win %, Normal's cards carry theirs and the state gets its own (${w}x${h})`, async ({ page }) => {
     await page.setViewportSize({ width: w, height: h });
@@ -304,11 +334,7 @@ for (const [w, h] of [[1440, 900], [390, 631]] as [number, number][]) {
     await j.land("Mount Top");
     expect(await W(page)(() => (window as any).__neural._studyRoll), "premise: a Normal roll").toBe(false);
     await j.advance(200);
-    const read = () => W(page)(() => ({ wins: [...document.querySelectorAll('[data-choice-group="you"] [data-tech]')].map((c) => (c.querySelector("[data-choice-win]")?.textContent || "").trim()),
-      view: String((window as any).__neural.currentWinView().text) }));
-    await expect.poll(async () => { await j.advance(500); const r = await read(); return r.wins.length > 3 && r.wins.every((x) => /^\d+$/.test(x)); },
-      { message: "Normal's cards carry their Win %", timeout: 30000 }).toBe(true);
-    await expect.poll(async () => { await j.advance(100); return (await read()).view; }, { message: "the state gets its Win %", timeout: 30000 }).toMatch(/^\d+%$/);
+    await normalNumbers(page, j);
   });
 }
 

@@ -27,7 +27,7 @@ description: "Escape Rubber Guard from top by recovering posture and extracting 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Rubber Guard Top Posture Escape", "item": "https://bjjgraph.org/Transitions/Rubber-Guard-Top-Posture-Escape" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Escape Rubber Guard from top by recovering posture and extracting 
   "@type": "DefinedTerm",
   "name": "Rubber Guard Top Posture Escape",
   "description": "The Rubber Guard Top Posture Escape is a top-position defensive transition that breaks 10th Planet Rubber Guard control by framing the controlling leg down, extracting the trapped arm in a circular path, and driving the hips back to recover posture and reach Open Guard top.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

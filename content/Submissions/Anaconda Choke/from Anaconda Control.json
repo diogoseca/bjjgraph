@@ -1,7 +1,7 @@
 {
   "name": "Anaconda Choke from Anaconda Control",
   "summary": "The Anaconda Choke from Anaconda Control is a front-headlock blood choke in which you thread an arm under the opponent's neck and trapped near-arm, lock a figure-four grip, and roll to your side to compress both carotid arteries simultaneously.",
-  "description": "Master the Anaconda Choke in BJJ. Complete guide covering setup from turtle and front headlock, finishing mechanics, safety protocols, and defensive strategies.",
+  "description": "From Anaconda Control, the Anaconda Choke threads your arm under their neck and near arm. Lock a figure four, roll to your side and drive your hips in.",
   "tags": [
     "bjj",
     "submission",
@@ -205,7 +205,7 @@
   ],
   "attacker": {
     "name": "Anaconda Choke Attacker",
-    "description": "How to execute Anaconda Choke in BJJ. Attacking perspective with setup from turtle and front headlock, execution steps, finishing mechanics, and submission chains.",
+    "description": "The Anaconda Choke makes their own trapped shoulder part of the choke. Take head and arm first, lock the figure four, then roll and squeeze your elbows.",
     "overview": "The Anaconda Choke is a front headlock blood choke that targets the carotid arteries through a figure-four configuration of the arms. This submission wraps around the opponent's neck and trapped arm, creating a constricting mechanism where the opponent's own shoulder becomes part of the choking apparatus. The technique is most commonly applied from turtle position or front headlock control when the opponent is defending with their head down. Unlike the rear naked choke which attacks from behind, the Anaconda approaches from the side, threading one arm under the opponent's neck and opposite armpit while the other arm completes the figure-four grip.\n\nThe submission's effectiveness comes from the combined pressure of the choking arm against one carotid artery while the opponent's own shoulder is driven into their opposite carotid. This dual-sided pressure creates a rapid loss of consciousness if not defended immediately. The Anaconda is particularly effective in no-gi grappling where the absence of collar grips forces opponents to defend with posture, creating the head-down position ideal for this attack. The critical finishing mechanic is the roll to the side followed by hip drive and elbow squeeze - without the roll, top-position finishing attempts lack the compression needed to close the choke. The Anaconda chains seamlessly with the Darce choke, making the two techniques a devastatingly effective paired system from front headlock control.",
     "key_principles": [
       "Head and arm control must be established before attempting the choke - the trapped arm is structurally essential, not optional",
@@ -259,13 +259,13 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure with hip extension and elbow squeeze",
-        "description": "From the rolled position, apply the finish by doing three simultaneous actions: (1) Squeeze your elbows together toward each other, tightening the figure-four noose; (2) Expand your chest by arching your back slightly, which pulls your arms tighter; (3) Drive your hips forward toward opponent's body, using hip pressure to compress the choke deeper. The pressure should be applied progressively over 3-5 seconds, allowing time for tap. Focus on steady constriction rather than explosive cranking.",
+        "description": "From the rolled position, apply the finish by doing three simultaneous actions: (1) Squeeze your elbows together toward each other, tightening the figure-four noose; (2) Expand your chest by arching your back slightly, which pulls your arms tighter; (3) Drive your hips forward toward opponent's body, using hip pressure to compress the choke deeper. The pressure should be applied progressively over 3-5 seconds, allowing time for tap. Focus on steady constriction rather than explosive cranking, and once the loop is closed on both sides of the neck, stop the hips and the elbows there and hold.",
         "timing": "Finishing phase: 3-5 seconds progressive pressure"
       },
       {
         "step_number": 7,
         "action": "Maintain control and monitor for tap",
-        "description": "As you apply finishing pressure, keep your body tight and compact. Your knees should stay near your chest to maintain hip pressure. Monitor your partner constantly for tap signals - watch their free hand, listen for verbal tap, feel for tapping on your body. If they attempt to defend by pushing your head or grabbing your arms, maintain your grip and pressure. If no tap comes within 3-5 seconds of full pressure, they are likely defending effectively - reassess position or release and restart.",
+        "description": "As you apply finishing pressure, keep your body tight and compact. Your knees should stay near your chest to maintain hip pressure. Monitor your partner constantly for tap signals - watch their free hand, listen for verbal tap, feel for tapping on your body. If they attempt to defend by pushing your head or grabbing your arms, keep your grip and the same pressure, not more. If they tap, go limp or go quiet, open the figure-four at once. If no tap comes within 3-5 seconds of full pressure, open it too and check that they respond: either the choke is not closed, or they have passed out.",
         "timing": "Sustained pressure: 3-5 seconds maximum before release or reassessment"
       }
     ],
@@ -285,13 +285,13 @@
       {
         "counter": "Pushing your head to create space and escape the choke",
         "effectiveness": "Medium",
-        "your_response": "Maintain tight connection between your head and your grip. If they push your head, use that moment to roll to your side more aggressively, using their push to help you rotate. Your grip is what matters, not your head position.",
+        "your_response": "Maintain tight connection between your head and your grip. If they push your head, use that moment to roll to your side, smoothly and without squeezing, using their push to help you rotate. Your grip is what matters, not your head position.",
         "targets_outcome": "Anaconda Control/Top"
       },
       {
         "counter": "Rolling toward you to relieve pressure and escape",
         "effectiveness": "Low",
-        "your_response": "If they roll toward you, they're actually helping you achieve the finishing position. Maintain your grip and allow the roll, then immediately bring your knees to chest and apply hip pressure. This defense usually accelerates the finish.",
+        "your_response": "If they roll toward you, they're actually helping you achieve the finishing position. Keep your grip without squeezing and allow the roll. Once both of you are still, bring your knees to chest and close the choke slowly. This defense usually accelerates the finish.",
         "targets_outcome": "game-over"
       },
       {
@@ -320,7 +320,7 @@
       {
         "error": "Jerking or cranking the choke with explosive force",
         "consequence": "Explosive application can cause neck injury, tracheal damage, and creates dangerous situation where opponent cannot tap in time. Can result in loss of consciousness without warning.",
-        "correction": "Apply pressure progressively over 3-5 seconds minimum. Squeeze smoothly and steadily, allowing time for tap. In training, never use explosive finishing pressure - smooth and controlled always."
+        "correction": "Apply pressure progressively over 3-5 seconds minimum. Squeeze smoothly and steadily, allowing time for tap. Never use explosive finishing pressure - smooth and controlled always."
       },
       {
         "error": "Continuing pressure after partner taps or shows distress",
@@ -473,7 +473,7 @@
       },
       {
         "question": "What is the point of no return indicator that tells you the Anaconda finish is imminent?",
-        "answer": "The point of no return occurs when you have successfully rolled to your side with knees pulled to chest, the figure-four grip is locked tight with no gaps, and you feel your opponent's trapped shoulder firmly compressed against their own neck. At this stage, even small adjustments in hip pressure and elbow squeeze will complete the choke. The opponent's breathing often becomes labored or they begin making urgent escape attempts - these are breaking point indicators signaling the finish is seconds away.",
+        "answer": "The point of no return occurs when you have successfully rolled to your side with knees pulled to chest, the figure-four grip is locked tight with no gaps, and you feel your opponent's trapped shoulder firmly compressed against their own neck. At this stage a small, slow squeeze completes the choke; hold it there and wait for the tap. Labored breathing, panicked sounds or frantic movement are no sign to hold on for: release at once, as at a tap.",
         "safety_critical": false,
         "answer_line": "Rolled, knees up, grip locked tight",
         "distractors": {
@@ -533,7 +533,7 @@
       },
       {
         "question": "In competition, what finishing strategy maximizes Anaconda success rate against a skilled opponent?",
-        "answer": "Against skilled opponents, the key is controlling the setup phase meticulously before committing to the finish. Ensure maximum arm threading depth before locking the figure-four - a deep arm position is much harder to defend. Trap their arm tightly against their neck before rolling. When you roll, commit fully and explosively so they cannot base out. Once in the finishing position, apply pressure immediately without pause - skilled opponents will escape any hesitation. Chain to Darce if they defend by straightening arm, or transition to back take if they roll away from pressure.",
+        "answer": "Against skilled opponents, the key is controlling the setup phase meticulously before committing to the finish. Ensure maximum arm threading depth before locking the figure-four - a deep arm position is much harder to defend. Trap their arm tightly against their neck before rolling. When you roll, commit fully and in one smooth turn so they cannot base out. Once in the finishing position, begin the squeeze without a pause, but build it as slowly as always. Chain to Darce if they defend by straightening arm, or transition to back take if they roll away from pressure.",
         "safety_critical": false,
         "answer_line": "Control setup before committing",
         "distractors": {
@@ -577,7 +577,7 @@
   },
   "defender": {
     "name": "Anaconda Choke Defender",
-    "description": "How to defend against Anaconda Choke in BJJ. Recognition cues, early prevention, escape paths, and systematic defensive strategies from the defender's perspective.",
+    "description": "The Anaconda Choke against you takes several steps to set, and each second after the roll counts. Fight the grip early and straighten your trapped arm.",
     "overview": "Defending the Anaconda Choke requires understanding that this submission operates on a timer - once the figure-four grip is locked and the roll is initiated, escape becomes exponentially more difficult with each passing second. The defender's primary advantage is that the Anaconda requires a multi-step setup process (arm threading, arm trapping, grip completion, roll), and each step presents a distinct defensive window. The most effective defense is early recognition and prevention during the threading phase, before the figure-four is established.\n\nThe defender must address the choking pressure as the first priority, not positional escape. Many practitioners make the critical error of trying to scramble free while ignoring the tightening grip around their neck, which accelerates the submission rather than preventing it. The correct defensive hierarchy is: prevent the arm from threading deep, fight the grip completion, prevent the roll, and only then work to escape the position entirely. Understanding which carotid artery is being compressed and where space must be created is essential for efficient defensive hand placement.\n\nThe Anaconda's bilateral compression mechanism means that both your opponent's arm and your own trapped shoulder are working against you. This makes the trapped arm the key defensive battleground - extracting or straightening that arm removes half the choking pressure and often forces your opponent to abandon the Anaconda entirely or transition to a different attack. Skilled defenders learn to use the arm extraction as an offensive counter, since a straightened arm opens guard recovery and scramble opportunities.",
     "key_principles": [
       "Recognize the Anaconda setup during the arm threading phase and defend before the figure-four is locked - early defense is ten times more effective than late escape",
@@ -585,8 +585,8 @@
       "Straighten your trapped arm to remove the shoulder-to-neck compression that creates bilateral carotid pressure - this eliminates half the choke",
       "Keep your chin tucked toward your free-side shoulder to minimize choking surface and protect the exposed carotid",
       "Move your hips away from your opponent's chest to reduce the driving pressure that tightens the figure-four grip",
-      "Never remain static under Anaconda control - constant defensive movement prevents your opponent from settling into the finishing position",
-      "If the figure-four is locked and the roll is initiated, focus on surviving the transition and attacking the grip during the positional chaos of the roll"
+      "Never remain static under Anaconda control - constant defensive movement prevents your opponent from settling into the finishing position; once the choke is closed, stop and tap",
+      "If the figure-four is locked and the roll begins, go with it and do not fight the grip on the way; as soon as both sides of your neck are pressed, tap"
     ],
     "recognition_cues": [
       "Opponent's arm begins threading under your neck from front headlock position, reaching deeper than standard headlock control toward your far shoulder",
@@ -619,7 +619,7 @@
       },
       {
         "action": "Post on opponent's hip to prevent the roll and deny the finishing position",
-        "when_to_use": "When opponent has the figure-four locked and is beginning to initiate the roll to their side - posting blocks the rotation that creates finishing pressure",
+        "when_to_use": "When opponent has the figure-four locked and is beginning to initiate the roll to their side - posting blocks the rotation that creates finishing pressure. That is one try; once both sides of your neck are pressed, tap",
         "targets_outcome": "Anaconda Control/Top",
         "if_successful": "Opponent cannot complete the roll and must either hold the position from top (where finishing is much harder) or release and reset",
         "risk": "Requires precise timing - if the roll has already begun, posting may be too late and you waste energy fighting momentum"
@@ -628,7 +628,7 @@
     "escape_paths": [
       "Straighten trapped arm to break bilateral compression, then circle away from the choke to recover turtle or half guard position",
       "Hand fight the choking wrist with your free hand to create neck space, then drive forward to posture up and disengage from front headlock",
-      "If rolled to the finishing position, bridge explosively toward opponent while attacking their grip with both hands, then scramble to top position or guard"
+      "If rolled to the finishing position, bridge toward opponent once while attacking their grip with both hands, then scramble to top position or guard; if the choke stays closed, tap"
     ],
     "favorable_outcomes": [
       {
@@ -686,9 +686,9 @@
       },
       {
         "question": "Anaconda Control, they roll and lock it fully: how do you escape?",
-        "answer": "First, use your free hand to attack the grip at the point where their hands connect - pull on their top wrist to create any space at all around your neck. Simultaneously, work to straighten your trapped arm even partially. If you can create breathing space, bridge explosively toward your opponent while continuing to attack their grip. Use the bridge momentum to turn into them and recover a scramble position. If the choke is fully locked with no space and you cannot effectively fight the grip, tap immediately - the Anaconda causes unconsciousness in 3-5 seconds once both carotids are compressed.",
+        "answer": "First, use your free hand to attack the grip at the point where their hands connect - pull on their top wrist to create any space at all around your neck. Simultaneously, work to straighten your trapped arm even partially. If you can create breathing space, bridge toward your opponent while continuing to attack their grip. Use the bridge momentum to turn into them and recover a scramble position. If the choke is fully locked with no space and you cannot effectively fight the grip, tap immediately - the Anaconda causes unconsciousness in 3-5 seconds once both carotids are compressed.",
         "safety_critical": true,
-        "answer_line": "Peel the grip, bridge, turn in",
+        "answer_line": "Peel once; no space left, then tap",
         "distractors": {
           "plausible": [
             "Pull your head backward out",
@@ -718,7 +718,7 @@
       },
       {
         "question": "Anaconda Control, defending, figure-four locked, no roll: what now?",
-        "answer": "This is a critical defensive window because the Anaconda is significantly harder to finish from the top position without the roll. Use your free hand to post on their hip or thigh to prevent the roll. Simultaneously, work to straighten your trapped arm. If you can prevent the roll and extract your arm, the choke collapses. Even if you cannot free the arm, denying the roll forces your opponent to hold the Anaconda from top where hip pressure is unavailable, giving you time to hand fight and eventually escape. Keep your base wide and low to resist the roll.",
+        "answer": "This is a critical defensive window because the Anaconda is significantly harder to finish from the top position without the roll. Use your free hand to post on their hip or thigh to prevent the roll. Simultaneously, work to straighten your trapped arm. If you can prevent the roll and extract your arm, the choke collapses. Even if you cannot free the arm, denying the roll forces your opponent to hold the Anaconda from top where hip pressure is unavailable, giving you time to hand fight. If both sides of your neck are already pressed, tap. Keep your base wide and low to resist the roll.",
         "safety_critical": false,
         "answer_line": "Post on hip, block the roll",
         "distractors": {
@@ -734,7 +734,7 @@
       },
       {
         "question": "Anaconda Control, defending: how should you breathe?",
-        "answer": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep panicked breaths expand your chest and neck, which can actually tighten the choke. Keep your breathing shallow and steady while you work defensive hand positions. Avoid spending energy on explosive movements that lack technical purpose - each failed explosive escape drains energy you need for sustained grip fighting. If you feel tunnel vision, lightheadedness, or the inability to effectively fight the grip, tap immediately. Training safely is more important than escaping every submission.",
+        "answer": "Take short, controlled breaths through your nose rather than gasping through your mouth. Deep panicked breaths expand your chest and neck, which can actually tighten the choke. Keep your breathing shallow and steady while you work defensive hand positions. Avoid spending energy on explosive movements that lack technical purpose - each failed explosive escape drains energy you need for sustained grip fighting. Once you cannot effectively fight the grip, tap immediately; tunnel vision or lightheadedness mean you are late. Training safely is more important than escaping every submission.",
         "safety_critical": true,
         "answer_line": "Small steady nasal breaths",
         "distractors": {
@@ -763,7 +763,7 @@
       {
         "phase": "Phase 3: Escape Sequences Under Pressure",
         "focus": "Full escape sequences from various stages of Anaconda control",
-        "description": "Partner applies Anaconda from three stages: early (threading only), mid (figure-four locked, no roll), and late (rolled to finishing position). Practice the appropriate defensive response for each stage with increasing resistance. Build the decision tree for which defense applies at each stage. 3-minute positional rounds with reset on escape or tap."
+        "description": "Partner applies Anaconda from three stages: early (threading only), mid (figure-four locked, no roll), and late (rolled to finishing position), always without squeezing the neck. Practice the appropriate defensive response for each stage with increasing resistance. Build the decision tree for which defense applies at each stage. 3-minute positional rounds with reset on escape or tap."
       },
       {
         "phase": "Phase 4: Live Defense with Counter-Attacks",

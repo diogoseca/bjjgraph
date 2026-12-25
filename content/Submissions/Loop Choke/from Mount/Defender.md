@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Mount Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against Loop Choke from Mount in BJJ. Recognition, escape paths, and defensive strategies."
+description: "Defending the Loop Choke from Mount begins before their hand slides past your throat. Tuck your chin, take their wrist with both hands and strip the grip."
 ---
 
 
@@ -67,7 +67,7 @@ description: "How to defend against Loop Choke from Mount in BJJ. Recognition, e
       "name": "Loop Choke, defending: at what point must you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel bilateral compression on both carotid arteries with the attacker's weight committed to the finish and both grips fully established in the diagonal configuration. Once the loop is locked with proper vectors and the attacker's chest weight is driving the pressure, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early."
+        "text": "You should tap immediately when you feel bilateral compression on both carotid arteries with the attacker's weight committed to the finish and both grips fully established in the diagonal configuration. Once the loop is locked with proper vectors and the attacker's chest weight is driving the pressure, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. Always err on the side of tapping early."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend against Loop Choke from Mount in BJJ. Recognition, e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Mount Defender",
-  "description": "How to defend against Loop Choke from Mount in BJJ. Recognition, escape paths, and defensive strategies.",
+  "description": "Defending the Loop Choke from Mount begins before their hand slides past your throat. Tuck your chin, take their wrist with both hands and strip the grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend against Loop Choke from Mount in BJJ. Recognition, e
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Mount",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Mount"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Mount"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Mount/Defender"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Mount/Defender"
     }
   ]
 }
@@ -358,7 +358,7 @@ From mount bottom, partner repeatedly attempts to insert the deep collar grip wh
 Partner establishes the deep collar grip but does not apply the choke. Practice stripping the grip using two-on-one control on their wrist, then immediately returning to defensive frames. Progress to stripping the secondary lapel grip when both grips are established. Partner provides 50% resistance. Focus on efficiency of movement and immediately re-establishing defensive position after the grip break.
 
 **Phase 3: Escape Timing Integration** - Combining bridge timing with grip defense against the full loop choke sequence
-Partner performs the complete loop choke setup at controlled speed. Practice timing explosive bridges to the moment they reach for the secondary grip. Alternate between bridge escapes and grip-stripping escapes based on the attacker's positioning. Partner applies light finishing pressure to create urgency without risk. Build the ability to choose the correct defensive response based on where the attacker is in their setup sequence.
+Partner performs the complete loop choke setup at controlled speed. Practice timing explosive bridges to the moment they reach for the secondary grip. Alternate between bridge escapes and grip-stripping escapes based on the attacker's positioning. Partner applies light finishing pressure and lets go at once at the tap. Build the ability to choose the correct defensive response based on where the attacker is in their setup sequence.
 
 **Phase 4: Live Defensive Sparring** - Defending the loop choke against full resistance within mount escape scenarios
 Start in mount bottom against a partner who is specifically hunting the loop choke along with other mount attacks. Defend using all trained responses: collar prevention, grip stripping, bridge timing, and turning escapes. Partner uses full resistance and chains the loop choke with cross collar chokes and arm attacks. Track how often you prevent the choke from being established versus how often you must escape a partially locked choke.

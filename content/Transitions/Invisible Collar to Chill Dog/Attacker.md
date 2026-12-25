@@ -4,7 +4,7 @@
 
 ---
 title: "Invisible Collar to Chill Dog Attacker | BJJ Technique Guide | BJJ Graph"
-description: "The bottom holder opens the second Invisible Collar leg while retaining the neck-cleared knee hug, returning to Chill Dog with the first high-leg connection supported."
+description: "For Invisible Collar to Chill Dog, drop the finishing pressure and keep your knee hug. Open the second leg; if the hug goes too, you have closed guard."
 ---
 
 
@@ -124,7 +124,7 @@ description: "The bottom holder opens the second Invisible Collar leg while reta
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Invisible Collar to Chill Dog Attacker",
-  "description": "The bottom holder opens the second Invisible Collar leg while retaining the neck-cleared knee hug, returning to Chill Dog with the first high-leg connection supported.",
+  "description": "For Invisible Collar to Chill Dog, drop the finishing pressure and keep your knee hug. Open the second leg; if the hug goes too, you have closed guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "The bottom holder opens the second Invisible Collar leg while reta
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

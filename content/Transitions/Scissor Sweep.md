@@ -4,7 +4,7 @@
 
 ---
 title: "Scissor Sweep | BJJ Technique | BJJ Graph"
-description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide with step-by-step execution, defense strategies, and systematic integration for sweeping to Mount."
+description: "The Scissor Sweep starts by breaking their posture in Closed Guard. You angle off, then drive one shin while chopping with the other leg to reach Mount."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Scissor Sweep",
-  "description": "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide with step-by-step execution, defense strategies, and systematic integration for sweeping to Mount.",
+  "description": "The Scissor Sweep starts by breaking their posture in Closed Guard. You angle off, then drive one shin while chopping with the other leg to reach Mount.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide 
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Scissor Sweep", "item": "https://bjjgraph.org/Transitions/Scissor-Sweep" }
   ]
 }
@@ -76,8 +76,8 @@ description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Scissor Sweep",
-  "description": "The Scissor Sweep is a fundamental closed-guard reversal where the bottom player breaks posture, angles off, and scissors the legs—one shin driving the hips back, the other knee chopping behind the shoulder—to topple the opponent into Mount.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "description": "The Scissor Sweep is a fundamental closed-guard reversal where the bottom player breaks posture, angles off, and scissors the legs—the top shin driving across the belt line, the bottom leg chopping back against the near knee—to topple the opponent into Mount.",
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -94,7 +94,7 @@ description: "Master the Scissor Sweep from Closed Guard in BJJ. Complete guide 
 
 <section id="overview" class="content-section">
 
-**The Scissor Sweep is a fundamental closed-guard reversal where the bottom player breaks posture, angles off, and scissors the legs—one shin driving the hips back, the other knee chopping behind the shoulder—to topple the opponent into Mount.**
+**The Scissor Sweep is a fundamental closed-guard reversal where the bottom player breaks posture, angles off, and scissors the legs—the top shin driving across the belt line, the bottom leg chopping back against the near knee—to topple the opponent into Mount.**
 
 Among the first sweeps every practitioner learns, the Scissor Sweep endures into advanced competition because it converts an opponent's forward posture into a clean reversal through leverage rather than strength. This classical closed-guard technique exploits an opponent's weight distribution and posture by using a scissoring leg motion combined with upper body control to reverse positions. The sweep derives its power from the biomechanical advantage created when one leg pushes while the other pulls, creating a lever system that off-balances even larger, stronger opponents.
 
@@ -191,11 +191,11 @@ The Scissor Sweep integrates seamlessly into the closed guard attack system, wor
 
 - **Open guard and create angle**: Release your closed guard by uncrossing your ankles. Simultaneously, use your grips to angle your bo...
 
-- **Position scissor legs**: Place your bottom leg (the leg on the collar grip side) across opponent's lower abdomen or belt line...
+- **Position scissor legs**: Place your top leg (the leg on the collar grip side) across opponent's lower abdomen or belt line wi...
 
-- **Pull opponent forward with grips**: Using your collar and sleeve grips, pull the opponent's upper body strongly toward the mat on your c...
+- **Pull opponent forward with grips**: Using your collar and sleeve grips, pull the opponent's upper body strongly toward the mat on your s...
 
-- **Execute scissor motion**: Simultaneously extend your bottom leg straight, pushing into opponent's abdomen to drive them backwa...
+- **Execute scissor motion**: Simultaneously drive your top shin across opponent's abdomen, while sweeping your bottom leg sharply...
 
 - **Follow through to mount**: As opponent falls backward, immediately come up on your knees while maintaining your grips. Follow t...
 
@@ -245,7 +245,7 @@ The Scissor Sweep integrates seamlessly into the closed guard attack system, wor
 
 - Opponent uncrosses ankles and opens their closed guard while maintaining strong collar and sleeve grips, beginning to angle their body perpendicular to yours
 
-- You feel a shin sliding across your lower abdomen or belt line while the opponent's other leg hooks behind your shoulder or upper back
+- You feel a shin sliding across your lower abdomen or belt line while the opponent's other leg drops to the mat against the outside of your knee
 
 - Strong lateral pulling force from the collar grip combined with sleeve control preventing you from posting your arm on the sweeping side
 
@@ -255,7 +255,7 @@ The Scissor Sweep integrates seamlessly into the closed guard attack system, wor
 
 - **Post free hand on the mat at a 45-degree angle behind you on the sweep side while widening your base and driving hips low** - When: When the scissor motion has begun and you feel yourself being tipped laterally - this is your primary emergency defense
 
-- **Step over the bottom leg (the shin across your abdomen) by driving your knee past their leg and re-establishing base on the other side** - When: When you recognize the shin placement across your abdomen early before the full scissor motion develops, and you have enough posture to move your hips
+- **Step over the top leg (the shin across your abdomen) by driving your knee past their leg and re-establishing base on the other side** - When: When you recognize the shin placement across your abdomen early before the full scissor motion develops, and you have enough posture to move your hips
 
 - **Strip the sleeve grip by yanking your controlled arm free, then immediately post that hand and drive your weight forward to collapse the sweep angle** - When: During the setup phase when you detect the grip sequence being established but before the guard is opened and legs are repositioned
 

@@ -4,7 +4,7 @@
 
 ---
 title: "50-50 Guard to Outside Ashi Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend against 50-50 Guard to Outside Ashi in BJJ. Recognition cues, defensive options, and escape strategies."
+description: "Defending the 50-50 Guard to Outside Ashi, keep your triangle tight so their leg stays in, strip their heel grip, or race them to Outside Ashi-Garami."
 ---
 
 
@@ -104,7 +104,7 @@ description: "How to defend against 50-50 Guard to Outside Ashi in BJJ. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "50-50 Guard to Outside Ashi Defender",
-  "description": "How to defend against 50-50 Guard to Outside Ashi in BJJ. Recognition cues, defensive options, and escape strategies.",
+  "description": "Defending the 50-50 Guard to Outside Ashi, keep your triangle tight so their leg stays in, strip their heel grip, or race them to Outside Ashi-Garami.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "How to defend against 50-50 Guard to Outside Ashi in BJJ. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

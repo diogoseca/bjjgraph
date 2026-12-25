@@ -4,7 +4,7 @@
 
 ---
 title: "Anaconda Choke from Anaconda Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute Anaconda Choke in BJJ. Attacking perspective with setup from turtle and front headlock, execution steps, finishing mechanics, and submission chains."
+description: "The Anaconda Choke makes their own trapped shoulder part of the choke. Take head and arm first, lock the figure four, then roll and squeeze your elbows."
 ---
 
 
@@ -51,13 +51,13 @@ description: "How to execute Anaconda Choke in BJJ. Attacking perspective with s
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure with hip extension and elbow squeeze",
-      "text": "From the rolled position, apply the finish by doing three simultaneous actions: (1) Squeeze your elbows together toward each other, tightening the figure-four noose; (2) Expand your chest by arching your back slightly, which pulls your arms tighter; (3) Drive your hips forward toward opponent's body, using hip pressure to compress the choke deeper. The pressure should be applied progressively over 3-5 seconds, allowing time for tap. Focus on steady constriction rather than explosive cranking.",
+      "text": "From the rolled position, apply the finish by doing three simultaneous actions: (1) Squeeze your elbows together toward each other, tightening the figure-four noose; (2) Expand your chest by arching your back slightly, which pulls your arms tighter; (3) Drive your hips forward toward opponent's body, using hip pressure to compress the choke deeper. The pressure should be applied progressively over 3-5 seconds, allowing time for tap. Focus on steady constriction rather than explosive cranking, and once the loop is closed on both sides of the neck, stop the hips and the elbows there and hold.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Maintain control and monitor for tap",
-      "text": "As you apply finishing pressure, keep your body tight and compact. Your knees should stay near your chest to maintain hip pressure. Monitor your partner constantly for tap signals - watch their free hand, listen for verbal tap, feel for tapping on your body. If they attempt to defend by pushing your head or grabbing your arms, maintain your grip and pressure. If no tap comes within 3-5 seconds of full pressure, they are likely defending effectively - reassess position or release and restart.",
+      "text": "As you apply finishing pressure, keep your body tight and compact. Your knees should stay near your chest to maintain hip pressure. Monitor your partner constantly for tap signals - watch their free hand, listen for verbal tap, feel for tapping on your body. If they attempt to defend by pushing your head or grabbing your arms, keep your grip and the same pressure, not more. If they tap, go limp or go quiet, open the figure-four at once. If no tap comes within 3-5 seconds of full pressure, open it too and check that they respond: either the choke is not closed, or they have passed out.",
       "position": 7
     }
   ],
@@ -130,7 +130,7 @@ description: "How to execute Anaconda Choke in BJJ. Attacking perspective with s
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Anaconda Choke from Anaconda Control Attacker",
-  "description": "How to execute Anaconda Choke in BJJ. Attacking perspective with setup from turtle and front headlock, execution steps, finishing mechanics, and submission chains.",
+  "description": "The Anaconda Choke makes their own trapped shoulder part of the choke. Take head and arm first, lock the figure four, then roll and squeeze your elbows.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "How to execute Anaconda Choke in BJJ. Attacking perspective with s
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Anaconda Choke from Anaconda Control",
-      "item": "https://bjjgraph.org/Submissions/Anaconda-Choke-from-Anaconda-Control"
+      "item": "https://bjjgraph.org/Submissions/Anaconda-Choke/from-Anaconda-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Anaconda-Choke-from-Anaconda-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Anaconda-Choke/from-Anaconda-Control/Attacker"
     }
   ]
 }
@@ -320,8 +320,8 @@ The submission's effectiveness comes from the combined pressure of the choking a
 3. **Trap opponent's arm against their neck**: As your choking arm threads through, ensure the opponent's near-side arm is trapped tightly against their own neck and shoulder. This arm becomes part of the choking mechanism - their own shoulder will compress their opposite carotid artery. If their arm is not trapped, reach across with your free hand and pull their wrist toward their opposite shoulder, folding the arm against their neck. This creates the essential dual-sided pressure. (Timing: Arm trapping: 1-2 seconds)
 4. **Complete figure-four grip**: Once your choking arm has threaded through and their arm is trapped, bring your free hand to meet your choking hand. Establish a Gable grip (palm to palm with fingers interlocked) or a rear naked choke grip (hand to bicep). The grip should be tight and close to your chest. Your choking-side elbow should be underneath their neck/throat area, while your other elbow hooks over their trapped arm and shoulder. This creates the figure-four configuration. (Timing: Grip completion: 1-2 seconds)
 5. **Roll to side and bring knees to chest**: With the figure-four established, perform a controlled roll to your side (the side of your choking arm), bringing the opponent with you. As you roll, pull your knees up toward your chest in a ball position. This accomplishes two critical elements: it removes your weight from blocking their escape path, and it allows you to use hip pressure to drive the choke. Your back should be on the mat with opponent on their side facing away from you. (Timing: Rolling phase: 1-2 seconds)
-6. **Apply finishing pressure with hip extension and elbow squeeze**: From the rolled position, apply the finish by doing three simultaneous actions: (1) Squeeze your elbows together toward each other, tightening the figure-four noose; (2) Expand your chest by arching your back slightly, which pulls your arms tighter; (3) Drive your hips forward toward opponent's body, using hip pressure to compress the choke deeper. The pressure should be applied progressively over 3-5 seconds, allowing time for tap. Focus on steady constriction rather than explosive cranking. (Timing: Finishing phase: 3-5 seconds progressive pressure)
-7. **Maintain control and monitor for tap**: As you apply finishing pressure, keep your body tight and compact. Your knees should stay near your chest to maintain hip pressure. Monitor your partner constantly for tap signals - watch their free hand, listen for verbal tap, feel for tapping on your body. If they attempt to defend by pushing your head or grabbing your arms, maintain your grip and pressure. If no tap comes within 3-5 seconds of full pressure, they are likely defending effectively - reassess position or release and restart. (Timing: Sustained pressure: 3-5 seconds maximum before release or reassessment)
+6. **Apply finishing pressure with hip extension and elbow squeeze**: From the rolled position, apply the finish by doing three simultaneous actions: (1) Squeeze your elbows together toward each other, tightening the figure-four noose; (2) Expand your chest by arching your back slightly, which pulls your arms tighter; (3) Drive your hips forward toward opponent's body, using hip pressure to compress the choke deeper. The pressure should be applied progressively over 3-5 seconds, allowing time for tap. Focus on steady constriction rather than explosive cranking, and once the loop is closed on both sides of the neck, stop the hips and the elbows there and hold. (Timing: Finishing phase: 3-5 seconds progressive pressure)
+7. **Maintain control and monitor for tap**: As you apply finishing pressure, keep your body tight and compact. Your knees should stay near your chest to maintain hip pressure. Monitor your partner constantly for tap signals - watch their free hand, listen for verbal tap, feel for tapping on your body. If they attempt to defend by pushing your head or grabbing your arms, keep your grip and the same pressure, not more. If they tap, go limp or go quiet, open the figure-four at once. If no tap comes within 3-5 seconds of full pressure, open it too and check that they respond: either the choke is not closed, or they have passed out. (Timing: Sustained pressure: 3-5 seconds maximum before release or reassessment)
 
 
 </section>
@@ -347,8 +347,8 @@ The submission's effectiveness comes from the combined pressure of the choking a
 
 - **Hand fighting to prevent figure-four completion** (Effectiveness: High) - Your Response: Use your body weight to pin their defending hand. Alternatively, complete a partial grip and use that pressure to force their hand away, then upgrade to full figure-four. Control their wrist with your legs if possible. → Leads to [[Positions/Anaconda Control]]
 - **Tucking chin to protect neck and carotid arteries** (Effectiveness: Medium) - Your Response: The chin tuck is less effective on Anaconda than rear naked choke since pressure comes from the side. Drive your forearm deeper and ensure their trapped shoulder is tight to their neck. Hip pressure will often overcome chin defense. → Leads to [[Positions/Anaconda Control]]
-- **Pushing your head to create space and escape the choke** (Effectiveness: Medium) - Your Response: Maintain tight connection between your head and your grip. If they push your head, use that moment to roll to your side more aggressively, using their push to help you rotate. Your grip is what matters, not your head position. → Leads to [[Positions/Anaconda Control]]
-- **Rolling toward you to relieve pressure and escape** (Effectiveness: Low) - Your Response: If they roll toward you, they're actually helping you achieve the finishing position. Maintain your grip and allow the roll, then immediately bring your knees to chest and apply hip pressure. This defense usually accelerates the finish. → Leads to [[game-over]]
+- **Pushing your head to create space and escape the choke** (Effectiveness: Medium) - Your Response: Maintain tight connection between your head and your grip. If they push your head, use that moment to roll to your side, smoothly and without squeezing, using their push to help you rotate. Your grip is what matters, not your head position. → Leads to [[Positions/Anaconda Control]]
+- **Rolling toward you to relieve pressure and escape** (Effectiveness: Low) - Your Response: If they roll toward you, they're actually helping you achieve the finishing position. Keep your grip without squeezing and allow the roll. Once both of you are still, bring your knees to chest and close the choke slowly. This defense usually accelerates the finish. → Leads to [[game-over]]
 - **Straightening trapped arm to create space in the choke** (Effectiveness: High) - Your Response: This is one of the most effective defenses. Immediately adjust by either transitioning to Darce choke (if their arm straightens completely), or use your legs to hook their straightening arm and pull it back into trapped position. Prevention is best - trap their arm securely before completing figure-four. → Leads to [[Positions/Front Headlock]]
 
 
@@ -378,7 +378,7 @@ The submission's effectiveness comes from the combined pressure of the choking a
 ### 4. Jerking or cranking the choke with explosive force
 
 - **Consequence**: Explosive application can cause neck injury, tracheal damage, and creates dangerous situation where opponent cannot tap in time. Can result in loss of consciousness without warning.
-- **Correction**: Apply pressure progressively over 3-5 seconds minimum. Squeeze smoothly and steadily, allowing time for tap. In training, never use explosive finishing pressure - smooth and controlled always.
+- **Correction**: Apply pressure progressively over 3-5 seconds minimum. Squeeze smoothly and steadily, allowing time for tap. Never use explosive finishing pressure - smooth and controlled always.
 
 ### 5. Continuing pressure after partner taps or shows distress
 

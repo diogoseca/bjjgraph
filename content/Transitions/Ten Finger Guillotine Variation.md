@@ -4,7 +4,7 @@
 
 ---
 title: "Ten Finger Guillotine Variation | BJJ Technique | BJJ Graph"
-description: "Master the Ten Finger Guillotine Variation from top control in BJJ. Expert guide to interlaced grip mechanics, finishing sequences, and counter defense."
+description: "The Ten Finger Guillotine Variation swaps your grip for interlaced fingers around their neck, then arches and drives your hips forward to finish."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Ten Finger Guillotine Variation from top control in BJJ
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ten Finger Guillotine Variation",
-  "description": "Master the Ten Finger Guillotine Variation from top control in BJJ. Expert guide to interlaced grip mechanics, finishing sequences, and counter defense.",
+  "description": "The Ten Finger Guillotine Variation swaps your grip for interlaced fingers around their neck, then arches and drives your hips forward to finish.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the Ten Finger Guillotine Variation from top control in BJJ
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Ten Finger Guillotine Variation", "item": "https://bjjgraph.org/Transitions/Ten-Finger-Guillotine-Variation" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the Ten Finger Guillotine Variation from top control in BJJ
   "@type": "DefinedTerm",
   "name": "Ten Finger Guillotine Variation",
   "description": "The Ten Finger Guillotine Variation is a front-headlock choke finish that locks both hands in a fully interlaced ten-finger grip around the opponent's neck, producing cage-like compression that resists hand-fighting defenses far better than standard palm-to-palm or gable grips.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -85,11 +85,11 @@ description: "Master the Ten Finger Guillotine Variation from top control in BJJ
 
 **The Ten Finger Guillotine Variation is a front-headlock choke finish that locks both hands in a fully interlaced ten-finger grip around the opponent's neck, producing cage-like compression that resists hand-fighting defenses far better than standard palm-to-palm or gable grips.**
 
-The Ten Finger Guillotine Variation is a specialized choking technique from top guillotine control that replaces traditional grip configurations with a fully interlaced ten-finger grip around the opponent's neck. This grip structure creates a cage-like compression mechanism that distributes squeezing force across all ten digits, producing intense and sustainable pressure against the trachea and carotid arteries. The variation is particularly effective against opponents who have developed strong hand-fighting defenses against standard palm-to-palm or gable grip guillotines, as the interlaced fingers create a lock that is significantly harder to peel apart.
+The Ten Finger Guillotine Variation is a specialized choking technique from top guillotine control that replaces traditional grip configurations with a fully interlaced ten-finger grip around the opponent's neck. This grip structure creates a cage-like compression mechanism that distributes squeezing force across all ten digits, producing intense and sustainable pressure against the two sides of the neck. The variation is particularly effective against opponents who have developed strong hand-fighting defenses against standard palm-to-palm or gable grip guillotines, as the interlaced fingers create a lock that is significantly harder to peel apart.
 
 Strategically, the ten finger variation functions as a secondary option within the guillotine finishing chain. When the initial guillotine grip is being effectively defended through chin tucking or grip fighting, the practitioner can transition to the ten finger configuration to change the pressure angle and grip mechanics. The transition itself requires careful timing and positional stability—releasing the current grip creates a brief window of vulnerability that skilled opponents will exploit. This makes the technique higher risk than maintaining the original grip but potentially higher reward when the standard finish has stalled.
 
-The finishing mechanics rely on structural compression rather than muscular strength. Once the fingers are fully interlaced, the practitioner drives pressure through back arch and hip drive while pulling the locked grip toward the sternum. This creates a closing mechanism that is energy-efficient and difficult for the defender to outlast. The technique is equally applicable in gi and no-gi contexts, though it sees more frequent use in no-gi where the absence of collar grips makes front headlock systems a primary attacking pathway.
+The finishing mechanics rely on structural compression rather than muscular strength. Once the fingers are fully interlaced, the practitioner closes the choke slowly with hips forward and chest tall while pulling the locked grip toward the sternum. This creates a closing mechanism that is energy-efficient. The technique is equally applicable in gi and no-gi contexts, though it sees more frequent use in no-gi where the absence of collar grips makes front headlock systems a primary attacking pathway.
 
 **From Position**: [[Positions/Guillotine Control]] (Top)
 **Success Rate**: 55%
@@ -152,11 +152,11 @@ The finishing mechanics rely on structural compression rather than muscular stre
 
 - Maintain constant head control and hip pressure throughout the grip transition to prevent any escape opportunity
 
-- Interlace fingers deeply past the second knuckle with wrist blade positioned across the trachea before beginning compression
+- Interlace fingers deeply past the second knuckle with the wrist past the windpipe and under the jaw before beginning compression
 
 - Stabilize base with increased sprawl pressure before committing to the grip change to ensure positional security
 
-- Apply finishing pressure through back arch and hip drive rather than isolated arm strength for sustainable compression
+- Close the choke slowly with hips forward and chest tall rather than isolated arm strength; once it is closed, hold it and do not add to it
 
 - Keep elbows tight to your body to eliminate space between the grip cage and the opponent's neck
 
@@ -168,15 +168,15 @@ The finishing mechanics rely on structural compression rather than muscular stre
 
 - **Verify control stability**: Confirm your guillotine control is secure with hip pressure driving the opponent's head down. Your w...
 
-- **Position choking arm depth**: Adjust your choking arm so the blade of the wrist or forearm sits directly across the front of the o...
+- **Position choking arm depth**: Adjust your choking arm so that the wrist passes the opponent's windpipe and lies under the jaw on t...
 
 - **Increase positional pressure**: Drive your hips forward and sprawl your legs back to maximize downward pressure on the opponent. Thi...
 
-- **Release and reconfigure grip**: Release your current grip configuration while maintaining forearm pressure against the throat. Bring...
+- **Release and reconfigure grip**: Release your current grip configuration while the forearm stays in place under the chin. Bring both ...
 
 - **Lock the ten finger cage**: Once fingers are fully interlaced, squeeze hands together and pull the locked grip tight against you...
 
-- **Apply finishing compression**: Arch your back while driving your hips forward and pulling the locked grip toward your sternum. The ...
+- **Apply finishing compression**: Bring your hips forward and your chest up while slowly pulling the locked grip toward your sternum. ...
 
 - **Follow through with sustained pressure**: Maintain constant compression while making micro-adjustments to angle and pressure. If the opponent ...
 
@@ -192,9 +192,9 @@ The finishing mechanics rely on structural compression rather than muscular stre
   - Consequence: The grip slides apart under resistance as the opponent hand fights, wasting the transition opportunity and leaving you without either grip configuration
   - Correction: Mesh fingers deeply past the second knuckle so the grip creates a solid structural lock. Practice the interlace motion repeatedly so it becomes automatic and complete in under one second.
 
-- **Pulling upward on the locked grip instead of compressing toward the sternum with back arch**
+- **Pulling upward on the locked grip instead of bringing it toward the sternum**
   - Consequence: Reduces mechanical advantage and allows the opponent to breathe by creating space beneath the forearm. Upward pull also lifts your own center of gravity, compromising base stability.
-  - Correction: Direct the pulling force backward toward your own sternum while simultaneously arching your back. Think of closing the gap between the grip and your chest rather than lifting the opponent's head.
+  - Correction: Direct the pulling force backward toward your own sternum while keeping your chest tall. Think of closing the gap between the grip and your chest rather than lifting the opponent's head.
 
 
 </section>
@@ -216,7 +216,7 @@ The finishing mechanics rely on structural compression rather than muscular stre
 
 - Use hip movement and guard retention to prevent opponent from establishing a stable finishing platform
 
-- Maintain breathing composure and avoid panic, which increases oxygen consumption and accelerates the submission effect
+- Maintain breathing composure and avoid panic, and tap once the grip is closed on both sides of your neck; do not wait until you feel dizzy
 
 - Time escape attempts to the moment of grip transition when the attacker's control is at its weakest
 
@@ -251,13 +251,13 @@ The finishing mechanics rely on structural compression rather than muscular stre
 ## Variations
 
 
-**Standing Ten Finger Guillotine**: Applied while standing over a turtled or bent-over opponent, using gravity and full bodyweight to enhance compression. The standing position allows maximum back arch and unrestricted downward pull, creating finishing angles unavailable from the ground. (When to use: When you catch the guillotine from a sprawl and remain standing with opponent bent forward at the waist)
+**Standing Ten Finger Guillotine**: Applied while standing over a turtled or bent-over opponent, with your weight on your own feet. The standing position lets you bring your hips in and your chest up; never hang on the neck or pull it down with your weight. (When to use: When you catch the guillotine from a sprawl and remain standing with opponent bent forward at the waist)
 
 
 **Ten Finger with Closed Guard Pull**: Applied after pulling the opponent into closed guard while maintaining the interlaced grip. Leg pressure breaks posture and controls distance while the ten finger cage provides maximum squeeze. The guard closure prevents the opponent from posturing out and adds a secondary compression layer through leg engagement. (When to use: When top control is compromised and pulling guard preserves the choke opportunity with added leg pressure)
 
 
-**Walking Ten Finger Finish**: From top guillotine control, the practitioner walks feet progressively toward the opponent's hips while applying ten finger compression. Each step incrementally tightens the choke angle and increases downward pressure without requiring explosive effort, creating a ratcheting finish. (When to use: When initial compression is insufficient and the opponent is surviving by a small margin, requiring progressive tightening)
+**Walking Ten Finger Finish**: From top guillotine control, the practitioner walks feet progressively toward the opponent's hips before closing the ten finger grip fully. Each step improves the angle of the choke without requiring explosive effort. Once the choke is closed, stop walking and hold it; do not add to it. (When to use: When the choke does not close yet and you need a better angle)
 
 
 

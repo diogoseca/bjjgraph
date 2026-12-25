@@ -1,7 +1,7 @@
 {
   "name": "Kimura from Kesa Gatame",
   "summary": "The Kimura from Kesa Gatame is a figure-four shoulder lock executed from the scarf hold, using the pre-trapped near arm to force internal rotation of the opponent's shoulder while crushing body pressure maintains the pin.",
-  "description": "Master the Kimura shoulder lock from Kesa Gatame. Complete guide covering grip transition mechanics, finishing rotation, defense, and safety for BJJ practitioners.",
+  "description": "The Kimura from Kesa Gatame begins with their near arm held under your armpit. Shift your weight, swap the headlock for a figure four and pull the wrist round.",
   "tags": [
     "bjj",
     "submission",
@@ -135,7 +135,7 @@
   ],
   "attacker": {
     "name": "Kimura from Kesa Gatame Attacker",
-    "description": "Learn to attack the Kimura from Kesa Gatame with expert grip transitions, rotational finishing mechanics, and submission chains for BJJ competition and training.",
+    "description": "For a Kimura from Kesa Gatame, keep your chest pressure heavy while you change grips. Your head side arm leaves the headlock and takes their wrist.",
     "overview": "Attacking the Kimura from Kesa Gatame leverages the position's built-in arm isolation to establish the figure-four grip with minimal risk. The perpendicular angle and chest pressure keep the opponent pinned while you transition from headlock control to the double wrist grip. The key is maintaining crushing top pressure throughout the grip change—your weight must compensate for the momentary loss of head control. Once the figure-four is locked, the finishing mechanics combine hip rotation with arm torque to attack the shoulder joint from an angle that is extremely difficult to defend. The submission chain from this position is particularly dangerous because failed Kimura attempts naturally flow into Americana, armbar, or positional advancement to mount.",
     "key_principles": [
       "Maintain crushing chest pressure throughout the grip transition to prevent escape during the vulnerable moment when head control is released",
@@ -187,13 +187,13 @@
         "step_number": 6,
         "action": "Execute Finishing Rotation",
         "description": "Begin the finishing rotation by pulling the opponent's wrist toward their hip while keeping their elbow clamped to your body. Drive the movement with your entire torso and hips rather than just your arms. The motion should feel like painting the mat with their hand, arcing it behind their back in a smooth progressive arc toward their opposite shoulder.",
-        "timing": "3-5 seconds of controlled progressive rotation in training"
+        "timing": "3-5 seconds of controlled progressive rotation"
       },
       {
         "step_number": 7,
         "action": "Complete the Submission",
-        "description": "Continue progressive rotation, monitoring opponent's resistance carefully. Increasing resistance indicates you are approaching the structural limit of the shoulder joint. Apply steady controlled pressure maintaining the elbow-to-body clamp throughout. Be prepared to release immediately upon any tap signal—verbal, hand tap, foot tap, or any distress sound. Never jerk or spike the final rotation.",
-        "timing": "2-4 seconds of final progressive pressure until tap"
+        "description": "Continue progressive rotation, monitoring opponent's resistance carefully. Increasing resistance indicates you are approaching the structural limit of the shoulder joint. Stop turning there, keep the elbow-to-body clamp, and wait for the tap. Be prepared to release immediately upon any tap signal—verbal, hand tap, foot tap, or any distress sound. Never jerk or spike the final rotation.",
+        "timing": "2-4 seconds of slow pressure, then hold"
       }
     ],
     "common_counters": [
@@ -309,7 +309,7 @@
       },
       {
         "question": "Your opponent clasps their hands together as you establish the figure-four—what are your options?",
-        "answer": "You have three primary options. First, use your knee or hip as a wedge between their hands to mechanically pry the grip apart, which works well when their grip is a loose S-grip. Second, transition to an Americana by reversing the rotational direction since their clasped hands actually facilitate the opposite rotation. Third, maintain the figure-four and wait—their grip will fatigue faster than your body position, and you can use small rotational pulses to incrementally break their connection.",
+        "answer": "You have three primary options. First, use your knee or hip as a wedge between their hands to mechanically pry the grip apart, which works well when their grip is a loose S-grip. Second, transition to an Americana by reversing the rotational direction since their clasped hands actually facilitate the opposite rotation. Third, maintain the figure-four and wait—their grip will fatigue faster than your body position, so hold it still, without pulses, and stop the moment the hands come apart.",
         "safety_critical": false,
         "answer_line": "Wedge knee or hip to pry hands",
         "distractors": {
@@ -384,7 +384,7 @@
       },
       {
         "question": "Your opponent straightens their arm to prevent the Kimura bend—how do you adjust your attack?",
-        "answer": "A straightened arm opens two high-percentage transitions. First, you can switch to an Americana by maintaining wrist control and reversing the rotation to push the arm toward the mat in external rotation, which works naturally with the straight arm angle. Second, you can transition to an armbar by shifting your hips over the straightened arm, using the extended elbow as the fulcrum. The key is recognizing the defense immediately and flowing to the counter rather than fighting to re-bend the arm.",
+        "answer": "A straightened arm opens two high-percentage transitions. First, you can switch to an Americana by maintaining wrist control and reversing the rotation to press the arm slowly toward the mat, only to the first firm resistance, because a straight arm loads elbow and shoulder at once. Second, you can transition to an armbar by bringing your hips close to the straightened arm slowly, without lifting them, because it is at its end already. The key is recognizing the defense immediately and flowing to the counter rather than fighting to re-bend the arm.",
         "safety_critical": false,
         "answer_line": "Switch to Americana or armbar",
         "distractors": {
@@ -450,7 +450,7 @@
   },
   "defender": {
     "name": "Kimura from Kesa Gatame Defender",
-    "description": "Complete defense guide for the Kimura from Kesa Gatame covering recognition cues, grip defense, escape timing, and safe tapping protocols for BJJ.",
+    "description": "Pinned in Kesa Gatame, expect the Kimura when they drop head control to take your wrist. Clasp your hands right then, or bridge and turn into them.",
     "overview": "Defending the Kimura from Kesa Gatame requires recognizing the grip transition early—the moment the opponent releases head control to grab your wrist signals the attack. Your primary defense window occurs during this grip change when positional control is temporarily weakened. Keeping your elbow tight to your body and gripping your own belt, pants, or opposite arm prevents the figure-four from being established. If the grip is already locked, you must address the rotation by turning into your opponent and fighting to straighten your arm before the shoulder reaches its rotational limit. Understanding when to defend and when to tap is critical—the Kimura attacks the shoulder joint which can sustain catastrophic damage extremely quickly once the structural limit is reached.",
     "key_principles": [
       "Recognize the grip transition moment—when opponent releases head control to grab your wrist, this is your primary escape window",
@@ -458,7 +458,7 @@
       "Establish defensive grip immediately when you feel the figure-four being applied by clasping hands or grabbing belt",
       "Turn into the opponent rather than away to reduce the rotational range available for the shoulder lock",
       "Use bridges timed to the grip transition to exploit the momentary loss of head control",
-      "Tap early and without hesitation when rotation approaches your shoulder's structural limit—the injury risk is not worth resistance"
+      "Tap early and without hesitation when you cannot stop the rotation—do not wait until it nears your shoulder's limit"
     ],
     "recognition_cues": [
       "Opponent shifts weight heavily onto chest and shoulder, signaling preparation to release head control for the grip change",
@@ -514,7 +514,7 @@
       {
         "error": "Trying to muscle out of a fully locked Kimura rotation rather than tapping",
         "consequence": "Severe shoulder injury including rotator cuff tear, labral damage, or dislocation requiring months of recovery and potential surgery",
-        "correction": "Tap immediately when you feel the rotation approaching your structural limit—there is no benefit to resisting a fully locked Kimura and the injury risk is severe"
+        "correction": "Tap immediately when you cannot stop the rotation—there is no benefit to resisting a fully locked Kimura and the injury risk is severe"
       },
       {
         "error": "Bridging away from opponent rather than into them during escape attempts",
@@ -541,7 +541,7 @@
       },
       {
         "question": "What is the safest way to tap to the Kimura from Kesa Gatame?",
-        "answer": "Tap clearly and emphatically using multiple signals simultaneously—verbal tap by saying 'tap' loudly, physical hand tap with your free hand tapping rapidly on your opponent or the mat, and foot taps if hands are not available. Tap early when you feel the rotation approaching your shoulder's range of motion limit, not after you feel pain. The shoulder joint can sustain catastrophic damage within fractions of a second once the structural limit is reached, making early recognition and immediate tapping essential for training safety.",
+        "answer": "Tap clearly and emphatically using multiple signals simultaneously—verbal tap by saying 'tap' loudly, physical hand tap with your free hand tapping rapidly on your opponent or the mat, and foot taps if hands are not available. Tap as soon as you cannot stop the rotation, not when your shoulder reaches its limit and not after you feel pain. The shoulder joint can sustain catastrophic damage within fractions of a second once the structural limit is reached, making early recognition and immediate tapping essential for training safety.",
         "safety_critical": true,
         "answer_line": "Tap early, verbal plus hand/foot",
         "distractors": {
@@ -556,7 +556,7 @@
       },
       {
         "question": "Kesa Gatame, Kimura figure-four set: what do you do to stop rotation?",
-        "answer": "Before the grip change: keep elbows tight to body to prevent arm isolation. During the grip transition: bridge into opponent to exploit the temporary loss of head control. After figure-four is established: immediately clasp hands together or grab your belt to prevent rotation. During early rotation: straighten arm forcefully or turn into opponent to reduce available rotational range. Once rotation is past midpoint: tap immediately, as defensive options are exhausted and injury risk becomes severe.",
+        "answer": "Before the grip change: keep elbows tight to body to prevent arm isolation. During the grip transition: bridge into opponent to exploit the temporary loss of head control. After figure-four is established: immediately clasp hands together or grab your belt to prevent rotation. During early rotation: turn into opponent to reduce available rotational range. Once you cannot stop the rotation: tap immediately, as defensive options are exhausted and injury risk becomes severe.",
         "safety_critical": false,
         "answer_line": "Clasp hands before rotation starts",
         "distractors": {
@@ -601,7 +601,7 @@
       {
         "phase": "Phase 3: Full Defense Flow Under Resistance",
         "focus": "Chaining defensive responses against full-speed Kimura attacks from Kesa Gatame",
-        "description": "Live positional sparring starting from Kesa Gatame. Defender works through the full defensive sequence: prevent arm isolation, establish defensive grip, time escape bridge, and recover guard. 3-minute rounds with emphasis on recognizing when defense has failed and tapping early."
+        "description": "Live positional sparring starting from Kesa Gatame. Defender works through the full defensive sequence: prevent arm isolation, establish defensive grip, time escape bridge, and recover guard. 3-minute rounds with emphasis on recognizing when defense has failed and tapping early. The partner closes and turns slowly in every round."
       }
     ],
     "clips": [

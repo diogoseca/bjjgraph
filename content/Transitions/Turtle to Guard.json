@@ -1,7 +1,7 @@
 {
   "name": "Turtle to Guard",
   "summary": "Turtle to Guard is a defensive recovery transition where the bottom player escapes the turtle position with an explosive lateral hip shift and rotation to face the opponent, re-establishing a guard before a back take or submission can be secured.",
-  "description": "Master Turtle to Guard recovery in BJJ. Essential defensive transition covering guard pull mechanics, hip rotation, and grip fighting from turtle position.",
+  "description": "Turtle to Guard keeps your elbows by your knees, fights off their grips, shifts your hips sideways and spins you to face them with legs in front.",
   "tags": [
     "bjj",
     "defensive-transition",
@@ -111,7 +111,7 @@
   ],
   "attacker": {
     "name": "Turtle to Guard Attacker",
-    "description": "How to execute Turtle to Guard recovery in BJJ. Complete attacking guide with setup, execution steps, grip fighting, and counter-responses.",
+    "description": "Turtle to Guard is your way back to closed or half guard. With knees under you, strip the grips, shift sideways away from their weight and turn to face them.",
     "overview": "The Turtle to Guard recovery is executed by the bottom player who is attempting to escape the vulnerable turtle position and re-establish an offensive guard. This transition requires precise timing of the explosive hip rotation, disciplined grip fighting to prevent opponent from establishing back control, and immediate guard structure upon completing the rotation. The technique is fundamentally about converting a defensive liability into an offensive platform. Success hinges on reading opponent's weight distribution, creating lateral space through hip shifting, and committing fully to the rotation with pre-loaded guard frames that activate the instant you face the opponent. The recovery must be treated as a single continuous chain from grip strip through rotation through guard establishment, not as separate sequential movements.",
     "key_principles": [
       "Maintain strong defensive posture with elbows tight to knees to prevent back exposure before initiating rotation",
@@ -420,7 +420,7 @@
   },
   "defender": {
     "name": "Turtle to Guard Defender",
-    "description": "How to prevent Turtle to Guard recovery in BJJ. Recognition cues, counter-strategies, and maintaining top control from turtle.",
+    "description": "Stopping Turtle to Guard means flattening them with your chest or following the turn with a near hook. You can also walk around to a front headlock.",
     "overview": "As the top player against the Turtle to Guard recovery, your objective is to prevent the bottom player from rotating to face you and establishing any guard position. You are the defender against their escape attempt, working to maintain your attacking position on their turtle or advance to back control. Your success depends on reading the bottom player's weight shifts and pre-rotation movements, maintaining heavy chest-to-back pressure that kills their hip mobility, and establishing grips and hooks that follow or block their rotation attempts. The position requires constant awareness of the bottom player's hip angle, hand positioning, and energy level. When you feel them load for a rotation, you must immediately counter by driving weight in the direction of their movement or by inserting hooks that convert their escape attempt into your back control entry. Understanding the mechanics of their escape allows you to time your counters precisely and turn their defensive movements into your offensive opportunities.",
     "key_principles": [
       "Maintain constant chest-to-back pressure to eliminate the lateral space needed for hip rotation",

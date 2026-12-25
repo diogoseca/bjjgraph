@@ -1,7 +1,7 @@
 {
   "name": "Escape Twister Side Control",
   "summary": "Escape Twister Side Control is a systematic bottom-player escape from the 10th Planet twister side pin that prioritizes spinal protection, then upper-body frames, then leg extraction to reach turtle or recover half guard.",
-  "description": "Master the escape from twister side control in BJJ. Complete guide covering frame creation, leg extraction, and systematic escape mechanics for bottom players.",
+  "description": "Escape Twister Side Control deals with your spine first: grab your own knee or thigh to stop the twist, then frame and start to free the trapped leg.",
   "tags": [
     "escape",
     "twister system",
@@ -114,7 +114,7 @@
   ],
   "attacker": {
     "name": "Escape Twister Side Control Attacker",
-    "description": "Execute the escape from twister side control with systematic frame creation, leg extraction, and positional recovery techniques for bottom position practitioners.",
+    "description": "Escape Twister Side Control works in layers. Once the twist stops, your near forearm frames the shoulder, your far arm the hip. Free the leg and go to turtle.",
     "overview": "Executing the escape from Twister Side Control requires disciplined layered problem-solving rather than explosive athleticism. The bottom player must address three simultaneous control elements—spinal torque, shoulder pressure, and leg entanglement—in the correct sequence to create viable escape pathways. Rushing any step or addressing threats out of order typically results in deeper entanglement or submission.\n\nThe escape is built on the principle that the top player cannot maintain all three control elements at maximum effectiveness simultaneously. By systematically attacking each layer—first neutralizing spinal threat, then reducing shoulder pressure through frames, and finally extracting the trapped leg—the bottom player creates cumulative positional advantages that eventually allow transition to turtle or guard. Success depends on patience, precise frame placement, and recognition of the optimal moment to commit to the final escape movement.",
     "key_principles": [
       "Protect the spine first—spinal integrity takes absolute priority over all other defensive concerns",
@@ -378,7 +378,7 @@
   },
   "defender": {
     "name": "Escape Twister Side Control Defender",
-    "description": "Prevent the escape from twister side control by maintaining leg entanglement, shoulder pressure, and recognizing escape patterns to retain top position or advance to back control.",
+    "description": "Against the Escape Twister Side Control, sink your knee deeper behind theirs and squeeze. Flatten each frame with your shoulder and follow a turn to the back.",
     "overview": "Defending against the escape from Twister Side Control means maintaining your top control while the bottom player systematically attempts to dismantle your positional structure. The top player must recognize the bottom player's escape sequence—spine protection, frame creation, leg extraction, transition—and apply targeted counter-pressure at each stage to prevent progression through the escape hierarchy.\n\nThe most effective defensive strategy combines active maintenance of leg entanglement with responsive shoulder pressure adjustments. Rather than passively holding position, the top player should create offensive dilemmas that force the bottom player to choose between defending submissions and pursuing escapes. This dual-threat approach significantly reduces escape probability while creating submission opportunities when the bottom player diverts attention to escape mechanics.",
     "key_principles": [
       "Maintain active leg entanglement by constantly adjusting hook depth and squeeze pressure",

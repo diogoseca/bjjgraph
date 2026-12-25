@@ -1,9 +1,9 @@
 import { expect, test, type Page } from "@playwright/test"
-import { journey } from "../dsl"
+import { barTakes, journey } from "../dsl"
 
-/** A PLAN LANDING NEVER TAKES A CONTROL FROM UNDER THE PLAYER (PLAN3, v1.399.2; restated for v1.400.0's card, M4). Practice
- * opens on its first card before its value is priced (PUX1, PLAN2); when the value lands, an untouched session takes the priced
- * plan (PLAN2 round 2, M1). Dev's own full run on v1.398.0 went red in gameplan-study-live.spec.ts with ≡ "not attached to the
+/** A PLAN LANDING NEVER TAKES A CONTROL FROM UNDER THE PLAYER (PLAN3, v1.399.2; restated for v1.400.0's card, M4; since v1.424.4
+ * the card itself stays too). Practice opens on its first card before its value is priced (PUX1, PLAN2; this player owes two
+ * cards, so nothing waits for a price); when the value lands, an untouched session takes the priced plan behind that card. Dev's own full run on v1.398.0 went red in gameplan-study-live.spec.ts with ≡ "not attached to the
  * DOM": the landing drew the whole page again (`renderSession`), ≡ included. Measured on dev (9 Dec 2026, real time, 4x CPU,
  * the study spec's review-day fixture): the landing came 1 to 9 s after the open and replaced ≡, the button, Session details
  * and More; a mouse press on ≡ held across it lost its click 6 of 6, because the press latch (`_panePress`, which owes a
@@ -24,7 +24,7 @@ import { journey } from "../dsl"
  * 4x CPU from the open on (CDP) and the clock real: no clock is installed and no rail holds the landing. A held press ends on
  * the landing itself: a count on `_practiceValueLanded` that calls straight through, then three tasks and a frame.
  *   1. the landing keeps the card's dock and the page's controls: the dock and its bar, the button, the belt, Belt lessons,
- *      More new cards and Session details are the elements they were, and a card is open again (both sizes)
+ *      More new cards and Session details are the elements they were, and the same card is open (both sizes)
  *   2. a mouse press on the open card's › held across the landing steps to the next ask, and the session keeps its rows: the
  *      press touched it (1440x900; dev's 2 pressed ≡ and opened the list, which this card does not have)
  *   3. a mouse press on the open card's Show held across the landing shows the answer, and the session keeps its rows: the
@@ -74,6 +74,7 @@ async function centre(page: Page, selector: string, what: string) {
 }
 
 async function press(page: Page, selector: string, what: string, touch: boolean) {
+  await barTakes(page)
   const at = await centre(page, selector, what)
   if (touch) await page.touchscreen.tap(at.x, at.y)
   else await page.mouse.click(at.x, at.y)
@@ -118,11 +119,12 @@ async function openOnCard(page: Page, touch: boolean) {
   const j = journey(page, { answerMode: "classic" } as const)
   await j.answerMode("classic")
   await j.knowsPlanMoves()   // the first ask is a card (its Show in the bar), not the cloze
-  // the landing, counted: the app's own method, called straight through (no rail: it neither holds nor hurries the landing)
+  // the landing, counted: the app's own method, called straight through (no rail: it neither holds nor hurries the landing). The
+  // WHOLE price's alone (v1.424.4: the first price lands before it, one solve of about five, too soon for a press to beat)
   await page.evaluate(() => {
     const w = window as W, a = w.__neural, f = a._practiceValueLanded
     a.__landings = 0
-    a._practiceValueLanded = function (this: W, ...x: W[]) { a.__landings++; return f.apply(this, x) }
+    a._practiceValueLanded = function (this: W, ...x: W[]) { if (!a._gameplanRuntime.ngPracticeCounts().pending) a.__landings++; return f.apply(this, x) }
     w.__state = () => {
       const s = a._session, c = a._gameplanRuntime.ngPracticeCounts()
       return { value: s.plan && s.plan.value ? s.plan.value.status : null, touched: a._practiceTouched(s), list: !!s.list, keys: s.keys.slice(), warmed: c.warmed,
@@ -143,7 +145,8 @@ async function openOnCard(page: Page, touch: boolean) {
     return { ...w.__state(), there: Object.fromEntries(Object.entries(w.__kept).map(([k, el]) => [k, !!el])) }
   }, KEPT)
   // the premise of every claim here: the page opened before its value was priced, and nobody has touched it
-  expect([pre.value, pre.touched, pre.list, pre.landings], "the open came before the value; the session untouched; a card open").toEqual(["pending", false, false, 0])
+  expect(["pending", "first"], "the open came before the whole price").toContain(pre.value)
+  expect([pre.touched, pre.list, pre.landings], "the session untouched; a card open").toEqual([false, false, 0])
   expect(pre.there, "premise: each control is on the page before the landing").toEqual(Object.fromEntries(Object.keys(KEPT).map((k) => [k, true])))
   return { cdp, pre }
 }
@@ -168,9 +171,11 @@ const KEPT = { "the dock": "[data-master-dock]", "its bar": "[data-master-dock] 
 for (const z of [{ name: "1440x900, mouse", vp: { width: 1440, height: 900 }, touch: false }, { name: "390x631, touch", vp: { width: 390, height: 631 }, touch: true }]) {
   test.describe(z.name, () => {
     test.use({ viewport: z.vp, hasTouch: z.touch, isMobile: z.touch })
-    test("the value landing keeps the card's dock and the page's controls: the same elements, and a card open again", async ({ page }) => {
+    test("the value landing keeps the card's dock and the page's controls: the same elements, and the same card open", async ({ page }) => {
       test.setTimeout(180_000)
-      const { cdp } = await openOnCard(page, z.touch)
+      const { cdp, pre } = await openOnCard(page, z.touch)
+      const asked = () => page.locator("[data-master-ask]:not([hidden]) [data-mini-deck]").innerText()
+      const was = await asked()
       await landed(page)
       await expect.poll(async () => (await state(page)).value, { timeout: 30_000, message: "the untouched session took the priced plan" }).toBe("ok")
       const same = await page.evaluate((kept) => Object.fromEntries(Object.entries(kept).map(([k, sel]) => {
@@ -178,7 +183,9 @@ for (const z of [{ name: "1440x900, mouse", vp: { width: 1440, height: 900 }, to
         return [k, !!was && was.isConnected && was === document.querySelector(sel as string)]
       })), KEPT)
       expect(same, "each control is the element it was before the landing").toEqual(Object.fromEntries(Object.keys(KEPT).map((k) => [k, true])))
-      await expect(page.locator("[data-master-dock] .mr:not([disabled])"), "and a card is open again, its Show live").toBeVisible()
+      await expect(page.locator("[data-master-dock] .mr:not([disabled])"), "and a card is open, its Show live").toBeVisible()
+      // what has been shown stays (v1.424.4): until then the landing opened the priced plan's first place
+      expect([(await state(page)).face, await asked()], "the card it had open, word for word").toEqual([pre.face, was])
       await cdp.send("Emulation.setCPUThrottlingRate", { rate: 1 })
     })
   })
@@ -239,7 +246,7 @@ test.describe("1440x900, mouse: a press held across the landing", () => {
     await page.mouse.move(off.x, off.y, { steps: 4 })
     await landed(page)
     const held = await state(page)
-    expect([held.value, held.touched], "the landing is owed to the press: the value still pending under it, the session untouched").toEqual(["pending", false])
+    expect([held.value === "ok", held.touched], "the landing is owed to the press: the whole price not taken under it, the session untouched").toEqual([false, false])
     await page.mouse.up()
     await expect.poll(async () => (await state(page)).value, { timeout: 15_000, message: "the owed landing ran after the release: the session took the priced plan" }).toBe("ok")
     const clicks = await page.evaluate(() => (window as W).__clicks as string[])

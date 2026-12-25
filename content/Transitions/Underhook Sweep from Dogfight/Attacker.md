@@ -4,7 +4,7 @@
 
 ---
 title: "Underhook Sweep from Dogfight Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Underhook Sweep from Dogfight to reverse position in BJJ. Step-by-step guide to using deep underhook control for sweeping opponents from the dogfight position."
+description: "Your deep underhook is the lever in the Underhook Sweep from Dogfight. Press your head into their chest and drive them diagonally over their trapped knee."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Underhook Sweep from Dogfight Attacker",
-  "description": "Execute the Underhook Sweep from Dogfight to reverse position in BJJ. Step-by-step guide to using deep underhook control for sweeping opponents from the dogfight position.",
+  "description": "Your deep underhook is the lever in the Underhook Sweep from Dogfight. Press your head into their chest and drive them diagonally over their trapped knee.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the Underhook Sweep from Dogfight to reverse position in B
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

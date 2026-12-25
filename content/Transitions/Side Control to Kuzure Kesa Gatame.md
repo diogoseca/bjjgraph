@@ -4,7 +4,7 @@
 
 ---
 title: "Side Control to Kuzure Kesa Gatame | BJJ Technique | BJJ Graph"
-description: "Master the side control to Kuzure Kesa Gatame transition in BJJ. Step-by-step guide to arm isolation, hip shift, and establishing the modified scarf hold pin."
+description: "Side Control to Kuzure Kesa Gatame scoops their near arm across their own body, clamps it under your armpit and angles your hips toward their head."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the side control to Kuzure Kesa Gatame transition in BJJ. S
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Side Control to Kuzure Kesa Gatame",
-  "description": "Master the side control to Kuzure Kesa Gatame transition in BJJ. Step-by-step guide to arm isolation, hip shift, and establishing the modified scarf hold pin.",
+  "description": "Side Control to Kuzure Kesa Gatame scoops their near arm across their own body, clamps it under your armpit and angles your hips toward their head.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master the side control to Kuzure Kesa Gatame transition in BJJ. S
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Side Control to Kuzure Kesa Gatame", "item": "https://bjjgraph.org/Transitions/Side-Control-to-Kuzure-Kesa-Gatame" }
   ]
 }
@@ -66,7 +66,7 @@ description: "Master the side control to Kuzure Kesa Gatame transition in BJJ. S
   "@type": "DefinedTerm",
   "name": "Side Control to Kuzure Kesa Gatame",
   "description": "Side Control to Kuzure Kesa Gatame is a top-game positional transition where the player shifts from chest-to-chest side control into the modified scarf hold by isolating and trapping the opponent's near arm across their own torso for crushing control and immediate armlock threats.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 
@@ -271,7 +271,7 @@ The critical element of this transition is the arm isolation paired with a small
 
 ## Position Integration
 
-Side Control to Kuzure Kesa Gatame occupies a lateral branch within the side control positional family, functioning as a control-and-submission expansion rather than a vertical advance up the dominance hierarchy. It shares the 3-point side control value but trades the head wrap of classical Kesa Gatame for an isolated arm, which front-loads submission proximity. Within a systematic top game, it forms part of a multi-threat dilemma: from standard side control the opponent must defend the mount step-over, the north-south circle, the classical head-wrap scarf hold, and this arm-trap scarf hold simultaneously, and each defensive commitment opens the others. The modified scarf hold itself serves as a hub, connecting to mount when the opponent turns in, to north-south when they shrimp away, to armbar, americana, and kimura when the trapped arm reacts, and back to standard side control when the base is challenged. Advanced practitioners cycle between these side control variations as a pressure tool, capturing the arm via this transition whenever the opponent's near arm becomes available during their defense of other threats.
+Side Control to Kuzure Kesa Gatame occupies a lateral branch within the side control positional family, functioning as a control-and-submission expansion rather than a vertical advance up the dominance hierarchy. It is a pin like side control but trades the head wrap of classical Kesa Gatame for an isolated arm, which front-loads submission proximity. Within a systematic top game, it forms part of a multi-threat dilemma: from standard side control the opponent must defend the mount step-over, the north-south circle, the classical head-wrap scarf hold, and this arm-trap scarf hold simultaneously, and each defensive commitment opens the others. The modified scarf hold itself serves as a hub, connecting to mount when the opponent turns in, to north-south when they shrimp away, to armbar, americana, and kimura when the trapped arm reacts, and back to standard side control when the base is challenged. Advanced practitioners cycle between these side control variations as a pressure tool, capturing the arm via this transition whenever the opponent's near arm becomes available during their defense of other threats.
 
 </section>
 

@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold from Estima Lock Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the toe hold from Estima Lock in BJJ. Recognition cues, escape techniques, and defensive protocols to protect your ankle from this dangerous leg lock chain attack."
+description: "Defending the first lock can open you to the Toe Hold from Estima Lock. As the grip changes, pull your knee to your chest and turn the foot against the twist."
 ---
 
 
@@ -20,7 +20,7 @@ description: "Defend the toe hold from Estima Lock in BJJ. Recognition cues, esc
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Retract foot during grip transition window by pulling knee toward chest while counter-rotating ankle",
+      "name": "Retract foot during grip transition window by pulling knee toward chest",
       "text": "Immediately when you feel the attacker release the Estima Lock forearm position and before the toe hold figure-four is established If successful: Return to Estima Lock defensive position where the submission threat is reduced and better escape options are available",
       "position": 1
     },
@@ -77,7 +77,7 @@ description: "Defend the toe hold from Estima Lock in BJJ. Recognition cues, esc
       "name": "Why is pulling straight back against the toe hold a dangerous defensive error?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pulling straight back creates a linear force that aligns directly with the rotational axis of the toe hold, which paradoxically increases the mechanical advantage of the submission rather than reducing it. The straight pull also tenses the ankle ligaments in the worst possible orientation for resisting rotational force. Instead, circular hip movement perpendicular to the submission direction reduces pressure while creating escape angles that the attacker's grip cannot easily follow."
+        "text": "Pulling straight back creates a linear force that aligns directly with the rotational axis of the toe hold, which paradoxically increases the mechanical advantage of the submission rather than reducing it. The straight pull also tenses the ankle ligaments in the worst possible orientation for resisting rotational force. Instead, before the foot turns, a circular hip movement across the direction of the lock creates escape angles that the attacker's grip cannot easily follow. Once the foot turns, do not move it: tap."
       }
     },
     {
@@ -106,7 +106,7 @@ description: "Defend the toe hold from Estima Lock in BJJ. Recognition cues, esc
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold from Estima Lock Defender",
-  "description": "Defend the toe hold from Estima Lock in BJJ. Recognition cues, escape techniques, and defensive protocols to protect your ankle from this dangerous leg lock chain attack.",
+  "description": "Defending the first lock can open you to the Toe Hold from Estima Lock. As the grip changes, pull your knee to your chest and turn the foot against the twist.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -131,19 +131,19 @@ description: "Defend the toe hold from Estima Lock in BJJ. Recognition cues, esc
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Toe Hold from Estima Lock",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Estima-Lock"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Estima-Lock"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Toe-Hold-from-Estima-Lock/Defender"
+      "item": "https://bjjgraph.org/Submissions/Toe-Hold/from-Estima-Lock/Defender"
     }
   ]
 }
@@ -180,7 +180,7 @@ description: "Defend the toe hold from Estima Lock in BJJ. Recognition cues, esc
 
 <section id="overview" class="content-section">
 
-Defending the toe hold from Estima Lock requires immediate recognition of the grip transition and proactive foot protection before the figure-four is fully established. The defender faces a dual threat where defending the primary Estima Lock can expose them to the toe hold, requiring simultaneous awareness of both attacks. Early intervention during the grip change provides the best escape window, as the attacker momentarily reduces their control completeness to transition between submission configurations. Understanding the rotational mechanics allows the defender to counter-rotate effectively and protect the vulnerable ankle and foot structures while working toward leg extraction or guard recovery.
+Defending the toe hold from Estima Lock requires immediate recognition of the grip transition and proactive foot protection before the figure-four is fully established. The defender faces a dual threat where defending the primary Estima Lock can expose them to the toe hold, requiring simultaneous awareness of both attacks. Early intervention during the grip change provides the best escape window, as the attacker momentarily reduces their control completeness to transition between submission configurations. Understanding the rotational mechanics allows the defender to turn the right way, with the hold and before the foot turns, and protect the vulnerable ankle and foot structures while working toward leg extraction or guard recovery.
 
 **Opponent's Starting Position**: [[Positions/Estima Lock Control]] (Top)
 
@@ -230,8 +230,8 @@ Defending the toe hold from Estima Lock requires immediate recognition of the gr
 <p class="section-subtitle">What are the key principles for defending Toe Hold from Estima Lock?</p>
 
 - Recognize the grip transition from Estima Lock to toe hold immediately—the moment between grips is your best and often only viable escape window
-- Counter-rotate your foot against the direction of the toe hold pressure to reduce strain on ankle ligaments and buy time for escape
-- Keep your toes pointed together and foot actively flexed to present a compact surface that is difficult to cup with the figure-four grip
+- Before the foot turns, turn your knee and body in the direction of the toe hold, never the foot against it; once it turns, tap
+- Keep your toes together and pulled up toward your shin to present a compact surface that is difficult to cup with the figure-four grip
 - Use your free leg actively to push the attacker's hips and create the distance needed for leg extraction before the grip solidifies
 - Address body position and hip framing before fighting individual grips—space creation makes grip maintenance structurally difficult
 - Tap immediately when rotational pressure reaches the ankle joint—small foot joints have extremely low injury thresholds and damage occurs rapidly
@@ -247,7 +247,7 @@ Defending the toe hold from Estima Lock requires immediate recognition of the gr
 
 <p class="section-subtitle">What can you do to defend against Toe Hold from Estima Lock?</p>
 
-### 1. Retract foot during grip transition window by pulling knee toward chest while counter-rotating ankle
+### 1. Retract foot during grip transition window by pulling knee toward chest
 
 - **When to use**: Immediately when you feel the attacker release the Estima Lock forearm position and before the toe hold figure-four is established
 - **Targets**: [[Positions/Estima Lock Control]]
@@ -278,7 +278,7 @@ Defending the toe hold from Estima Lock requires immediate recognition of the gr
 
 <p class="section-subtitle">How do you escape Toe Hold from Estima Lock?</p>
 
-- Foot retraction through coordinated hip movement and counter-rotation during the grip transition window before the figure-four is consolidated
+- Foot retraction through coordinated hip movement during the grip transition window before the figure-four is consolidated
 - Guard recovery by establishing frames on the attacker's hips, pushing to create distance with both hands and free leg, then threading legs to closed guard
 
 
@@ -307,7 +307,7 @@ Frame on attacker's hips during the grip transition, push with both hands and fr
 ### 1. Pulling straight back against the toe hold grip in a linear tug-of-war
 
 - **Consequence**: Linear pulling directly into the rotational axis increases pressure on ankle and foot joints, accelerating the submission and potentially causing self-inflicted injury
-- **Correction**: Use circular hip movement and counter-rotation rather than straight pulls—move perpendicular to the submission force to reduce pressure while creating viable escape angles
+- **Correction**: Before the foot turns, use circular hip movement in the direction of the hold rather than straight pulls. Once it turns, tap
 
 ### 2. Continuing to defend the Estima Lock without recognizing the grip transition to toe hold
 
@@ -317,7 +317,7 @@ Frame on attacker's hips during the grip transition, push with both hands and fr
 ### 3. Relaxing or spreading toes during the toe hold grip establishment
 
 - **Consequence**: Spread toes create gaps that allow the attacker to establish a deeper, more secure cupping grip with better mechanical advantage for rotation
-- **Correction**: Keep toes pointed together and foot actively flexed throughout the entire defense, presenting the most compact and difficult-to-grip surface possible
+- **Correction**: Keep your toes together and pulled up toward your shin throughout the entire defense, presenting the most compact and difficult-to-grip surface possible
 
 ### 4. Waiting too long to tap when rotational pressure reaches the ankle joint
 
@@ -340,8 +340,8 @@ Partner alternates between maintaining Estima Lock and transitioning to toe hold
 **Phase 2: Escape Mechanics** - Executing defensive techniques during the grip transition window
 Partner performs the Estima Lock to toe hold transition at 30% speed while you practice the foot retraction, counter-rotation, and framing sequence. Focus on timing your escape to the grip transition moment. Progress to free leg activation drills where you practice pushing the attacker's hips while simultaneously counter-rotating your trapped foot.
 
-**Phase 3: Pressure Tolerance and Tap Awareness** - Understanding tap thresholds and safe defense under controlled pressure
-Partner applies the completed toe hold at gradually increasing pressure levels while you practice both escape attempts and tap recognition. Learn your personal tap threshold—the point where escape is no longer viable and tapping preserves joint health. This phase builds the judgment needed to make fast decisions under submission pressure in live training.
+**Phase 3: Early Tap Awareness** - Tapping before anything hurts
+Partner closes the complete toe hold and then turns the foot very slowly. Escape attempts belong before the foot turns: the moment it turns, you tap and partner lets go. Repeat until the tap comes before any discomfort. Never use this drill to find out how much pressure you can take.
 
 **Phase 4: Live Positional Defense** - Defending the complete Estima Lock to toe hold chain in sparring
 Full resistance positional sparring starting from Estima Lock bottom. Defend against the complete two-attack chain, recognizing which submission the attacker is pursuing and selecting the appropriate defensive response. Practice transitioning between Estima Lock defense and toe hold defense as the attacker flows between attacks.

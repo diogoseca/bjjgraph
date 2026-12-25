@@ -1,6 +1,6 @@
 {
   "name": "Half Butterfly Sweep",
-  "description": "Master the Half Butterfly Sweep in BJJ. Step-by-step guide to this sweep combining butterfly hook elevation with half guard control for side control top.",
+  "description": "The Half Butterfly Sweep loads their weight with your underhook, lifts their free thigh with your hook and keeps the trapped leg, toppling them over.",
   "tags": [
     "sweep",
     "half-butterfly",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "Half Butterfly Sweep Attacker",
-    "description": "Master executing the Half Butterfly Sweep. Step-by-step guide covering underhook mechanics, butterfly hook elevation, sweep timing, and follow-through to side control top position.",
+    "description": "The Half Butterfly Sweep shifts your hips to an angle, loads their weight onto your hook, then lifts and pulls at once so you follow them on top.",
     "overview": "As the attacker executing the Half Butterfly Sweep, your objective is to use the butterfly hook's upward elevation combined with half guard leg anchoring to topple your opponent diagonally and land in side control. Success requires precise coordination between your underhook pull, butterfly hook drive, and hip extension, all fired as a single unified movement rather than sequential steps. The critical insight is that the sweep must be loaded before it is launched: pulling the opponent's weight forward onto your butterfly hook before initiating the elevation creates the mechanical conditions where even a moderate drive topples them. Attempting to lift an opponent whose weight is distributed evenly or sprawled back requires far more force and is easily defended. Reading weight distribution and timing the sweep to coincide with the opponent's forward commitment is the difference between a high-percentage technique and a wasted effort.",
     "key_principles": [
       "Load the opponent's weight onto the butterfly hook through underhook pulling before initiating the sweep drive",
@@ -412,7 +412,7 @@
   },
   "defender": {
     "name": "Half Butterfly Sweep Defender",
-    "description": "Defend and counter the Half Butterfly Sweep in BJJ. Recognition cues, defensive strategies, and counter-techniques for the top player facing butterfly hook elevation from half butterfly.",
+    "description": "Against the Half Butterfly Sweep, deny the underhook or whizzer the arm that has it. Keep your hips back and low so the hook cannot lift, then crossface.",
     "overview": "Defending the Half Butterfly Sweep requires the top player to recognize the sweep setup early and apply specific defensive measures before the bottom player can coordinate their elevation drive with upper body pulling mechanics. The primary defensive strategy centers on preventing the conditions necessary for the sweep: disrupting the butterfly hook's elevation capacity through low hip pressure, neutralizing the underhook through whizzer or overhook control, and managing weight distribution to avoid being loaded forward over the hook. Early recognition of the sweep setup through tactile cues allows the defender to choose between defensive responses ranging from conservative sprawling to aggressive counter-passing, each with different risk-reward profiles depending on the bottom player's grip configuration and commitment level.",
     "key_principles": [
       "Deny the underhook on the butterfly side through active hand fighting and whizzer control to eliminate the opponent's upper body pulling power",

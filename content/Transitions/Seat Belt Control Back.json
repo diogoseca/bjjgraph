@@ -1,7 +1,7 @@
 {
   "name": "Seat Belt Control Back",
   "summary": "Seat Belt Control Back is the transition from mounted crucifix to full back control, where you establish an over-under harness grip before releasing the leg entanglement and sliding your hips behind the opponent to secure hooks or a body triangle.",
-  "description": "Master the Seat Belt Control transition from Mounted Crucifix in BJJ. Step-by-step grip establishment for securing Back Control with immediate submission threat.",
+  "description": "Seat Belt Control Back moves you from Mounted Crucifix to their back. The over-under grip is locked before your legs let go and go in as hooks.",
   "tags": [
     "bjj",
     "transition",
@@ -81,7 +81,7 @@
   ],
   "attacker": {
     "name": "Seat Belt Control Back Attacker",
-    "description": "How to execute Seat Belt Control Back in BJJ. Attacking perspective with setup, execution steps, and counters from mounted crucifix to back control.",
+    "description": "Seat Belt Control Back starts as they turn their back in your crucifix. Reach over one shoulder and under the other arm, connect the hands and move behind.",
     "overview": "The Seat Belt Control Back transition represents a critical link between mounted crucifix dominance and full back control. When you have achieved the mounted crucifix position with arm isolation established, transitioning to seat belt back control allows you to capitalize on that control while securing one of the highest-percentage finishing positions in jiu-jitsu.\n\nThis transition exploits the opponent's compromised defensive structure. With arms trapped or recently extracted from crucifix control, the opponent cannot effectively defend the seat belt grip establishment. The key strategic insight is recognizing when crucifix control begins to degrade - perhaps through opponent movement or your own attack attempts - and converting that moment into a smooth back take rather than fighting to maintain the original position.\n\nThe seat belt grip configuration (one arm over the shoulder, one under the armpit, hands clasped at the sternum) provides the structural foundation for maintaining back control through opponent's escape attempts. Establishing this grip during the transition from mounted crucifix ensures you arrive at back control with immediate offensive potential rather than scrambling to establish control after the position change.",
     "key_principles": [
       "Recognize degrading crucifix control as the trigger for back take initiation rather than fighting to maintain position",
@@ -395,7 +395,7 @@
   },
   "defender": {
     "name": "Seat Belt Control Back Defender",
-    "description": "How to defend against Seat Belt Control Back in BJJ. Recognition cues, defensive options, and escape strategies from mounted crucifix.",
+    "description": "Facing Seat Belt Control Back from their crucifix, keep your elbows tight, bridge and turn in as the legs let go, or frame on the hip to stop the slide.",
     "overview": "Defending the Seat Belt Control Back transition requires understanding that your opponent is attempting to convert an already dominant mounted crucifix into the even more dangerous back control position. Your window for effective defense is narrow - once the seat belt grip is locked and your opponent's hips slide behind yours, escape difficulty increases dramatically. The critical defensive moment occurs during the transition itself, when your opponent must release crucifix leg control and reposition their body.\n\nYour defensive strategy centers on three priorities in sequence: first, prevent the seat belt grip from being established by keeping your arms tight and controlling the space around your neck and armpits; second, if the grip locks, prevent the hip slide by framing and creating structural barriers; third, if back exposure occurs, immediately address the most dangerous control points before your opponent completes hook insertion. Each phase has specific technical responses, and recognizing which phase you are in determines which defensive tools apply.\n\nThe defender's primary advantage is that this transition requires the attacker to release their crucifix leg control to complete the back take. This release creates a brief but exploitable window where the attacker's lower body control is compromised. Timing your defensive explosion to coincide with this release maximizes your chance of recovering to half guard or forcing a scramble rather than conceding full back control.",
     "key_principles": [
       "Deny the seat belt grip by keeping elbows tight to your body and hands positioned to intercept the over-arm threading across your chest",
@@ -572,7 +572,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "Body Triangle Entry Variation",
-      "description": "Instead of inserting hooks, immediately establish body triangle as your hips slide behind opponent. Cross your top leg over their waist and lock ankles in figure-four configuration for stronger control against larger or more athletic opponents.",
+      "description": "Instead of inserting hooks, immediately establish body triangle as your hips slide behind opponent. Cross your top leg over their waist and lock its foot behind your other knee in a figure-four configuration for stronger control against larger or more athletic opponents.",
       "when_to_use": "When opponent has dangerous hip escape skills or when you prefer body triangle control for sustained pressure and submission hunting"
     },
     {

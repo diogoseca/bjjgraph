@@ -4,7 +4,7 @@
 
 ---
 title: "Arm Extraction and Pass Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Arm Extraction and Pass (attacker): Avoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem."
+description: "Arm Extraction and Pass starts with your head or arm caught in Crackhead Control. Keep inside frames, make slack at the hip and thigh, then draw the elbow out."
 ---
 
 
@@ -124,7 +124,7 @@ description: "Arm Extraction and Pass (attacker): Avoid extending an arm between
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Arm Extraction and Pass Attacker",
-  "description": "Arm Extraction and Pass (attacker): Avoid extending an arm between the high legs where it can be isolated. A second leg climbing behind your head increases the posture-control problem.",
+  "description": "Arm Extraction and Pass starts with your head or arm caught in Crackhead Control. Keep inside frames, make slack at the hip and thigh, then draw the elbow out.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "Arm Extraction and Pass (attacker): Avoid extending an arm between
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

@@ -4,7 +4,7 @@
 
 ---
 title: "Rolling Back Take Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute Rolling Back Take in BJJ. Attacking perspective with setup, execution steps, and counters."
+description: "The Rolling Back Take loads your weight onto a turtled opponent and pulls the far shoulder as you go over. On landing, the near leg hooks inside first."
 ---
 
 
@@ -130,7 +130,7 @@ description: "How to execute Rolling Back Take in BJJ. Attacking perspective wit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Rolling Back Take Attacker",
-  "description": "How to execute Rolling Back Take in BJJ. Attacking perspective with setup, execution steps, and counters.",
+  "description": "The Rolling Back Take loads your weight onto a turtled opponent and pulls the far shoulder as you go over. On landing, the near leg hooks inside first.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,7 +155,7 @@ description: "How to execute Rolling Back Take in BJJ. Attacking perspective wit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

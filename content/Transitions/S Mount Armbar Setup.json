@@ -1,6 +1,6 @@
 {
   "name": "S Mount Armbar Setup",
-  "description": "Master the S Mount Armbar Setup in BJJ. Complete guide to transitioning from S Mount control into armbar position with expert mechanics and defense strategies.",
+  "description": "The S Mount Armbar Setup gives up S Mount to lean back with their bent arm. You keep the wrist, pinch your knees and bring your leg across their face.",
   "summary": "The S Mount Armbar Setup is the committing fall-back transition where the top player drops from perpendicular S Mount control into armbar control, converting isolated near-arm trapping into direct elbow-hyperextension leverage.",
   "tags": [
     "bjj",
@@ -42,7 +42,7 @@
     "gi": 55,
     "nogi": 55
   },
-  "overview": "Within BJJ's mount-based attacking hierarchy, the S Mount Armbar Setup represents the commitment point where the top practitioner transitions from a seated perpendicular control position into the supine armbar control configuration, sacrificing mount stability in exchange for direct joint attack leverage. The setup demands precise timing and mechanical execution because once initiated, returning to mount becomes increasingly difficult if the armbar attempt fails.\n\nFrom a strategic standpoint, the S Mount Armbar Setup exploits the arm isolation that S Mount naturally creates. The perpendicular seating position already has one leg over the opponent's head and the other across their torso, with the near arm trapped between the attacker's legs. The setup completes this architecture by falling back into the armbar finishing position while maintaining continuous wrist control and hip-to-shoulder pressure. The technique's high success rate reflects the fact that S Mount provides perhaps the most mechanically advantaged entry into armbar control in the entire BJJ positional hierarchy.\n\nThe critical decision in executing this setup is timing: commit too early before establishing proper arm control and the opponent escapes during transition; wait too long and the opponent creates defensive frames that prevent the fall-back. Elite practitioners treat this transition as a fluid continuation of S Mount control rather than a separate technique, maintaining constant pressure and arm isolation from mount through S Mount through armbar control as one continuous attacking sequence.",
+  "overview": "Within BJJ's mount-based attacking hierarchy, the S Mount Armbar Setup represents the commitment point where the top practitioner transitions from a seated perpendicular control position into the supine armbar control configuration, sacrificing mount stability in exchange for direct joint attack leverage. The setup demands precise timing and mechanical execution because once initiated, returning to mount becomes increasingly difficult if the armbar attempt fails.\n\nFrom a strategic standpoint, the S Mount Armbar Setup exploits the arm isolation that S Mount naturally creates. The perpendicular seating position already has one leg over the opponent's head and the other across their torso, with the near arm trapped between the attacker's legs. The setup completes this architecture by leaning back into the armbar finishing position, with the arm still bent, while maintaining continuous wrist control and hip-to-shoulder pressure. The technique's high success rate reflects the fact that S Mount provides perhaps the most mechanically advantaged entry into armbar control in the entire BJJ positional hierarchy.\n\nThe critical decision in executing this setup is timing: commit too early before establishing proper arm control and the opponent escapes during transition; wait too long and the opponent creates defensive frames that prevent the fall-back. Elite practitioners treat this transition as a fluid continuation of S Mount control rather than a separate technique, maintaining constant pressure and arm isolation from mount through S Mount through armbar control as one continuous attacking sequence.",
   "conditions": [
     "Established S Mount control with perpendicular body position and stable base",
     "Near arm isolated between legs with secure wrist control maintained",
@@ -53,8 +53,8 @@
   "variants_and_adaptations": [
     {
       "variant_name": "Quick Commitment Fall-Back",
-      "description": "Explosive lean back when the trapped arm is already extended and defenseless. Bypasses the gradual transition and immediately secures armbar control through rapid weight transfer.",
-      "when_to_use": "When the opponent's arm straightens momentarily during a failed escape attempt or positional adjustment, providing an immediate finishing opportunity"
+      "description": "A quick lean back as soon as the arm is isolated, still bent and only held by your hands. Straighten it slowly once you sit. Never drop back on an arm that is already straight.",
+      "when_to_use": "When the opponent's arm comes loose for a moment during a failed escape attempt or positional adjustment"
     },
     {
       "variant_name": "Controlled Squeeze Transition",
@@ -112,7 +112,7 @@
   ],
   "attacker": {
     "name": "S Mount Armbar Setup Attacker",
-    "description": "Execute the S Mount Armbar Setup in BJJ. Step-by-step guide covering arm isolation, fall-back mechanics, grip management, and submission chains from this dominant attacking transition.",
+    "description": "The S Mount Armbar Setup begins with the arm trapped between your thighs. Pin their free arm with your knee, seal your hips to their shoulder and lean back.",
     "overview": "The S Mount Armbar Setup from the attacker's perspective is about converting superior positional control into a high-percentage submission opportunity. As the attacker, you have already achieved S Mount - one of BJJ's most dominant positions - and your objective is to transition into armbar control while maintaining continuous arm isolation and pressure. The key challenge is committing to the fall-back without creating escape windows. This setup rewards patience and precision: rushing the transition creates space for escape, while methodical execution makes the armbar nearly inevitable. The attacker must coordinate wrist control, hip pressure, knee pinch, and weight transfer as a unified sequence rather than isolated steps.",
     "key_principles": [
       "Maintain unbroken wrist control from S Mount through the entire fall-back into armbar control",
@@ -120,7 +120,7 @@
       "Pinch knees together before committing to the lean-back to secure the arm between your thighs",
       "Control or neutralize the opponent's free arm before committing to the fall-back",
       "Commit fully once the transition begins - partial commitment creates defensive windows",
-      "Use gravitational body weight during the fall-back rather than arm pulling strength",
+      "Lower yourself with your hips during the lean-back rather than pulling on the arm",
       "Keep the trapped arm angled across your centerline throughout the entire setup sequence"
     ],
     "setup_requirements": [
@@ -134,7 +134,7 @@
       {
         "step_number": 1,
         "action": "Confirm arm isolation and wrist control",
-        "description": "Verify that the trapped arm is securely between your legs with both hands maintaining firm wrist control. The arm should be extended or semi-extended across your body with your hip bone pressing directly into the opponent's shoulder joint to prevent retraction."
+        "description": "Verify that the trapped arm is securely between your legs with both hands maintaining firm wrist control. The arm should lie across your body, still bent at the elbow, with your hip bone pressing directly into the opponent's shoulder joint to prevent retraction."
       },
       {
         "step_number": 2,
@@ -154,7 +154,7 @@
       {
         "step_number": 5,
         "action": "Initiate controlled lean-back",
-        "description": "Begin shifting your weight posteriorly while maintaining hip-to-shoulder contact. Lead with your hips rather than your shoulders to keep constant pressure on the trapped arm. The descent should be controlled and deliberate, not a sudden collapse."
+        "description": "Begin shifting your weight posteriorly while maintaining hip-to-shoulder contact. Lead with your hips rather than your shoulders to stay sealed to the shoulder, and do not pull the arm straight on the way. The descent should be controlled and deliberate, not a sudden collapse."
       },
       {
         "step_number": 6,
@@ -164,19 +164,19 @@
       {
         "step_number": 7,
         "action": "Complete the transition to supine position",
-        "description": "Fall into the supine armbar control position with the trapped arm extended across your hips, both legs controlling the opponent's upper body, and your hips positioned as the fulcrum against their shoulder joint. Maintain constant arm tension throughout."
+        "description": "Fall into the supine armbar control position with the trapped arm across your hips and still bent, both legs controlling the opponent's upper body, and your hips positioned as the fulcrum against their shoulder joint. Hold the wrist throughout without pulling the arm straight."
       },
       {
         "step_number": 8,
         "action": "Establish armbar control finishing position",
-        "description": "Pull the trapped wrist to your chest centerline while squeezing your knees together and elevating your hips slightly. Confirm all five control points: two hands on the arm, one leg across the face, one leg across the chest, and hips sealed against the shoulder."
+        "description": "Bring the trapped wrist to your chest centerline while squeezing your knees together, with your hips still down. Confirm all five control points: two hands on the arm, one leg across the face, one leg across the chest, and hips sealed against the shoulder. Only then straighten the arm slowly, until it is straight or gives no more; hold there, wait for the tap and let go at once."
       }
     ],
     "common_counters": [
       {
         "counter": "Opponent bends trapped arm and grips own collar or lapel to prevent extension",
         "effectiveness": "High",
-        "your_response": "Break the grip by prying fingers from collar one at a time, or wedge your forearm under their wrist to lever the grip open. If grip is unbreakable, transition to mounted triangle by threading your leg under their chin.",
+        "your_response": "Break the grip by prying fingers from collar one at a time, or wedge your forearm under their wrist to lever the grip open. If grip is unbreakable, transition to mounted triangle by threading your leg under their neck.",
         "targets_outcome": "S Mount/Top"
       },
       {
@@ -275,7 +275,7 @@
       },
       {
         "question": "S-Mount Armbar, they grab their collar: what do you do?",
-        "answer": "Address the collar grip before continuing the transition. Use both hands to pry their fingers off the collar one at a time, or wedge your forearm under their wrist to lever the grip open. If the grip is too strong to break, switch to a mounted triangle by threading your leg under their chin, as the bent arm creates the necessary opening for the triangle configuration.",
+        "answer": "Address the collar grip before continuing the transition. Use both hands to pry their fingers off the collar one at a time, or wedge your forearm under their wrist to lever the grip open. If the grip is too strong to break, switch to a mounted triangle by threading your leg under their neck, as the bent arm creates the necessary opening for the triangle configuration.",
         "answer_line": "Pry grip off or switch triangle",
         "distractors": {
           "plausible": [
@@ -305,7 +305,7 @@
       },
       {
         "question": "S Mount armbar, they bridge and create space: what do you do?",
-        "answer": "Immediately assess whether you can complete the armbar from the adjusted position. If wrist control is intact and the arm remains between your legs, follow their movement and finish from the new angle. If space is too great and control is compromised, abandon the armbar attempt and recover mount position before the opponent can fully escape. Remaining in a compromised half-committed position is the worst option.",
+        "answer": "Immediately assess whether you can complete the armbar from the adjusted position. If wrist control is intact and the arm remains between your legs, follow their movement without pulling on the arm and finish slowly from the new angle. If space is too great and control is compromised, abandon the armbar attempt and recover mount position before the opponent can fully escape. Remaining in a compromised half-committed position is the worst option.",
         "answer_line": "Follow if secure else reset mount",
         "distractors": {
           "plausible": [
@@ -432,7 +432,7 @@
   },
   "defender": {
     "name": "S Mount Armbar Setup Defender",
-    "description": "Defend the S Mount Armbar Setup in BJJ. Recognition cues, escape timing, arm protection strategies, and recovery techniques when opponent transitions from S Mount to armbar control.",
+    "description": "Against the S Mount Armbar Setup, never let the trapped arm go straight. Grip your own collar, frame on their hips and bridge toward their legs as they fall.",
     "overview": "Defending the S Mount Armbar Setup requires recognizing the transition from positional control to submission attack and disrupting it during the narrow window of opportunity. As the defender, you are already in S Mount bottom - one of BJJ's most compromised positions - and your opponent is now converting that positional dominance into a direct armbar threat. The critical defensive insight is that the transition from S Mount to armbar control creates a brief moment of reduced stability as the attacker shifts weight and commits to the fall-back. This window is your primary escape opportunity. Successful defense demands keeping the trapped arm bent, timing defensive actions to the transition moment, and creating enough disruption to prevent the attacker from establishing full armbar control.",
     "key_principles": [
       "Never allow the trapped arm to straighten - maintain bent elbow with hand gripping own collar at all times",
@@ -463,7 +463,7 @@
         "when_to_use": "The moment the attacker begins leaning backward and their weight shifts off your torso",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "You create enough space to extract your arm and recover to half guard or open guard position",
-        "risk": "If poorly timed, the bridge may extend your arm and accelerate the armbar finish"
+        "risk": "If poorly timed, the bridge may extend your arm and accelerate the armbar finish; bridge only while the elbow is bent"
       },
       {
         "action": "Frame against attacker's hips with free arm to prevent them from falling back fully",
@@ -494,7 +494,7 @@
       {
         "error": "Straightening the trapped arm in an attempt to pull it free during the setup",
         "consequence": "Creates the exact arm position the attacker needs for the armbar - full extension is indefensible against proper control",
-        "correction": "Keep elbow bent at 90 degrees or greater with hand gripping own collar, never straighten the arm under any circumstances"
+        "correction": "Keep elbow bent at a right angle or tighter with hand gripping own collar, never straighten the arm under any circumstances"
       },
       {
         "error": "Waiting passively until the attacker has completed the full transition to armbar control",
@@ -575,12 +575,12 @@
       },
       {
         "question": "S Mount Armbar, defending: when do you tap instead of keep defending?",
-        "answer": "Tap immediately if your arm reaches full extension with the attacker's hips tight against your shoulder and their legs controlling your upper body. At that point, the armbar is mechanically complete and further resistance risks serious elbow ligament damage. Also tap if you feel any sharp pain or popping sensation in the elbow joint. Training safety always takes absolute priority over positional survival.",
-        "answer_line": "Full extension or sharp pain",
+        "answer": "Tap immediately when your arm is pulled straight and you cannot bend it again at once. At that point, the armbar is mechanically complete and further resistance risks serious elbow ligament damage. Do not wait for sharp pain or a popping sensation in the elbow joint: these mean you are already late. Training safety always takes absolute priority over positional survival.",
+        "answer_line": "Arm straight and you can't bend it",
         "distractors": {
           "plausible": [
-            "When you feel any discomfort",
-            "When your shoulder feels stretched"
+            "After one more bridge attempt",
+            "When your arm goes numb"
           ],
           "trap": [
             "Wait to see if it truly breaks"

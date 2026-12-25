@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine Choke from Guillotine Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for finishing the guillotine choke from established guillotine control. Step-by-step finishing mechanics and counter-responses."
+description: "Finishing a Guillotine Choke from Guillotine Control means leaving no gap. Set the forearm blade across their neck and follow with your hips if they move."
 ---
 
 
@@ -21,7 +21,7 @@ description: "Complete attacking guide for finishing the guillotine choke from e
     {
       "@type": "HowToStep",
       "name": "Verify and optimize grip depth",
-      "text": "Confirm that the blade of your forearm sits directly across the front of the opponent's throat, not against the chin or jaw. The wrist bone should be positioned over the trachea with the forearm pressing both carotid arteries. If grip is shallow, use a quick circular adjustment to walk the arm deeper before committing to the finish.",
+      "text": "Confirm that the blade of your forearm goes under the chin, not against the chin or jaw. The wrist bone reaches past the windpipe to the side of the neck, so that the arm closes on the two carotid arteries and not on the throat. If grip is shallow, use a quick circular adjustment to walk the arm deeper before committing to the finish.",
       "position": 1
     },
     {
@@ -39,25 +39,25 @@ description: "Complete attacking guide for finishing the guillotine choke from e
     {
       "@type": "HowToStep",
       "name": "Break remaining posture and control direction",
-      "text": "Pull the opponent's head down toward your hip pocket on the choking side while using your shoulder and chest to direct their upper body. From top, sprawl hips forward and drop weight onto their upper back. From bottom, close your guard high on their back and angle your hips toward the choking side to create a finishing wedge.",
+      "text": "Pull the opponent's head down toward your hip pocket on the choking side while using your shoulder and chest to direct their upper body. From top, sprawl your hips and lower your weight slowly onto their upper back. From bottom, close your guard high on their back and angle your hips toward the choking side to create a finishing wedge.",
       "position": 4
     },
     {
       "@type": "HowToStep",
       "name": "Apply finishing torque",
-      "text": "Curl your choking wrist upward into the throat while simultaneously pulling your elbow back toward your own hip. This creates a shearing force across the carotid arteries that is distinct from simple squeezing. From top, arch your back slightly while maintaining hip pressure. From bottom, extend your hips away while pulling the head in, creating opposing forces across the neck.",
+      "text": "Curl your choking wrist upward into the side of the neck while simultaneously pulling your elbow back toward your own hip. This creates a shearing force across the carotid arteries that is distinct from simple squeezing. From top, arch your back slightly while maintaining hip pressure. From bottom, bring your hips forward slowly while the head stays held against your chest; do not pull head and body apart.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Angle adjustment for maximum compression",
-      "text": "Rotate your body slightly toward the choking side to optimize the angle of forearm pressure against the neck. This small directional change can transform a defended choke into a finishing one by redirecting compression onto the carotid arteries. The rotation also loads your bodyweight into the choking structure for additional pressure without muscular effort.",
+      "text": "Rotate your body slightly toward the choking side to optimize the angle of forearm pressure against the neck. This small directional change can transform a defended choke into a finishing one by redirecting compression onto the carotid arteries. Turn slowly, and let none of your body weight hang on the neck.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Maintain and follow through finish",
-      "text": "Hold steady pressure as the choke takes effect. Maintain the exact position and pressure that is working. Monitor for tap signals constantly and be prepared for immediate release. If the opponent attempts last-ditch escapes, follow their movement with your hips while keeping the choking structure locked.",
+      "text": "Hold steady pressure as the choke takes effect. Maintain the exact position and pressure that is working; more is not needed. Monitor for tap signals constantly and open your hands at once at the tap, or if they go limp, twitch, gurgle or go quiet. If the opponent attempts last-ditch escapes, follow their movement with your hips and keep the grip closed without squeezing more.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Complete attacking guide for finishing the guillotine choke from e
       "name": "What does the guillotine attack, and how does forearm placement set blood versus air choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The guillotine primarily targets the carotid arteries on both sides of the neck for a blood choke, and secondarily the trachea for an airway choke. Forearm placement determines which mechanism dominates: when the blade of the forearm crosses the front of the throat with the wrist bone centered, both carotids and the trachea are compressed. A slightly higher placement with the forearm angled upward emphasizes blood choke mechanics, while direct frontal pressure creates more tracheal compression. The high-elbow variation specifically targets the carotids by attacking behind the chin."
+        "text": "The guillotine primarily targets the carotid arteries on both sides of the neck for a blood choke, and secondarily the trachea for an airway choke. Forearm placement determines which mechanism dominates: when the blade of the forearm crosses the front of the throat with the wrist bone centered, both carotids and the trachea are compressed. A slightly higher placement with the forearm angled upward emphasizes blood choke mechanics, while direct frontal pressure creates more tracheal compression: so take the wrist past the windpipe to the side of the neck. The high-elbow variation specifically targets the carotids by attacking behind the chin."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "Complete attacking guide for finishing the guillotine choke from e
       "name": "When applying the guillotine, at what point must you release regardless of context?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The guillotine choke must always be applied with slow, progressive pressure over 3-5 seconds minimum—never snapped or jerked. Release immediately upon any tap signal (verbal, hand tap, foot tap) or any sign of distress including loss of resistance, color change, gurgling sounds, or sudden limpness. In training, release at the first tap without exception. Even in competition, release the moment the referee intervenes. Tracheal damage from forceful application can cause permanent injury, and continued pressure after unconsciousness risks brain damage."
+        "text": "The guillotine choke must always be applied with slow, progressive pressure over 3-5 seconds minimum—never snapped or jerked. Release immediately upon any tap signal (verbal, hand tap, foot tap) or any sign of distress including loss of resistance, color change, gurgling sounds, or sudden limpness. Release at the first tap without exception. Even in competition, release the moment the referee intervenes. Tracheal damage from forceful application can cause permanent injury, and continued pressure after unconsciousness risks brain damage."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Complete attacking guide for finishing the guillotine choke from e
       "name": "What top body position best finishes the guillotine, and why does the hip sprawl matter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From top, the strongest finishing platform combines hip sprawl with forward weight distribution through the chest and shoulders onto the opponent's upper back. Sprawling the hips backward drops your center of gravity and prevents the opponent from closing guard, which would neutralize your top position advantage. The sprawl also amplifies downward pressure on the opponent's head and neck through gravity loading. Drive your hip on the choking side slightly forward and angle your body toward that side to create maximum compression through the choking structure."
+        "text": "From top, the strongest finishing platform combines hip sprawl with forward weight distribution through the chest and shoulders onto the opponent's upper back. Sprawling the hips backward drops your center of gravity and prevents the opponent from closing guard, which would neutralize your top position advantage. Lower your weight slowly. Drive your hip on the choking side slightly forward and angle your body toward that side to create maximum compression through the choking structure."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Complete attacking guide for finishing the guillotine choke from e
       "name": "Your opponent drives forward into your bottom guillotine—what stops you being stacked and passed?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Convert their forward drive into a hip bump sweep, extending your hips upward and rolling them over to mount while keeping the guillotine grip. Their committed forward drive provides the momentum for the sweep. If the sweep angle is not available, angle your hips away from their pressure direction and use butterfly hooks to redirect their weight laterally. Never fight their forward drive head-on from bottom—redirect it."
+        "text": "Convert their forward drive into a hip bump sweep, extending your hips upward and rolling them over to mount with the guillotine grip closed but not squeezed. Their committed forward drive provides the momentum for the sweep. If the sweep angle is not available, angle your hips away from their pressure direction and use butterfly hooks to redirect their weight laterally. Never fight their forward drive head-on from bottom—redirect it."
       }
     }
   ]
@@ -130,7 +130,7 @@ description: "Complete attacking guide for finishing the guillotine choke from e
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine Choke from Guillotine Control Attacker",
-  "description": "Complete attacking guide for finishing the guillotine choke from established guillotine control. Step-by-step finishing mechanics and counter-responses.",
+  "description": "Finishing a Guillotine Choke from Guillotine Control means leaving no gap. Set the forearm blade across their neck and follow with your hips if they move.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Complete attacking guide for finishing the guillotine choke from e
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Guillotine Choke from Guillotine Control",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Guillotine-Control"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Guillotine-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke-from-Guillotine-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Guillotine-Choke/from-Guillotine-Control/Attacker"
     }
   ]
 }
@@ -204,7 +204,7 @@ description: "Complete attacking guide for finishing the guillotine choke from e
 
 <section id="overview" class="content-section">
 
-Executing the guillotine choke from established guillotine control shifts the challenge from initial entry to precise finishing mechanics. With the grip already secured and posture broken, the attacker must systematically eliminate remaining defensive space, optimize forearm placement across the neck structures, and apply progressive tightening until the opponent submits. The key advantage of finishing from established control is that you can invest full attention in compression mechanics rather than splitting focus between grip acquisition and positioning. Success requires understanding how different grip configurations—standard, high-elbow, and arm-in—each attack the neck from different angles, allowing seamless transitions when the defender adjusts. The attacker must also remain alert to positional advancement opportunities, using the choke threat to open pathways to mount, back control, or side control when the direct finish stalls.
+Executing the guillotine choke from established guillotine control shifts the challenge from initial entry to precise finishing mechanics. With the grip already secured and posture broken, the attacker must systematically eliminate remaining defensive space, optimize forearm placement across the neck structures, and tighten progressively until the choke is sealed, then hold it for the tap. The key advantage of finishing from established control is that you can invest full attention in compression mechanics rather than splitting focus between grip acquisition and positioning. Success requires understanding how different grip configurations—standard, high-elbow, and arm-in—each attack the neck from different angles, allowing seamless transitions when the defender adjusts. The attacker must also remain alert to positional advancement opportunities, using the choke threat to open pathways to mount, back control, or side control when the direct finish stalls.
 
 **From Position**: [[Positions/Guillotine Control]] (Top)
 
@@ -256,7 +256,7 @@ Executing the guillotine choke from established guillotine control shifts the ch
 
 <p class="section-subtitle">What do you need before attempting Guillotine Choke from Guillotine Control?</p>
 
-- Choking arm wrapped around opponent's neck with forearm blade crossing the front of the throat targeting carotid arteries
+- Choking arm wrapped around opponent's neck with the forearm under the chin and the wrist past the windpipe at the side of the neck
 - Hands clasped together in secure grip configuration creating a closed loop that cannot be easily peeled
 - Opponent's posture fully broken with head pulled below hip level and controlled against your chest or torso
 - Lower body positioning established to prevent opponent from creating space, whether through top sprawl, closed guard, or half guard
@@ -273,13 +273,13 @@ Executing the guillotine choke from established guillotine control shifts the ch
 
 <p class="section-subtitle">How do you execute Guillotine Choke from Guillotine Control step by step?</p>
 
-1. **Verify and optimize grip depth**: Confirm that the blade of your forearm sits directly across the front of the opponent's throat, not against the chin or jaw. The wrist bone should be positioned over the trachea with the forearm pressing both carotid arteries. If grip is shallow, use a quick circular adjustment to walk the arm deeper before committing to the finish. (Timing: 1-2 seconds)
+1. **Verify and optimize grip depth**: Confirm that the blade of your forearm goes under the chin, not against the chin or jaw. The wrist bone reaches past the windpipe to the side of the neck, so that the arm closes on the two carotid arteries and not on the throat. If grip is shallow, use a quick circular adjustment to walk the arm deeper before committing to the finish. (Timing: 1-2 seconds)
 2. **Seal the choking loop**: Clasp your hands together in your chosen grip configuration—palm-to-palm for maximum compression, gable grip for durability, or S-grip for versatility. Pull the clasped hands tight against the back of the opponent's neck to eliminate any slack in the loop. Your forearm and bicep should form a complete ring with no daylight visible. (Timing: 1 second)
 3. **Pin elbows and eliminate space**: Drive both elbows tight against your own ribcage, using lat engagement to pull the choking structure into your torso. This eliminates the gap between your arm and body that the opponent needs for hand fighting defense. Your chest becomes part of the choking mechanism by pressing against the back of the opponent's skull. (Timing: Simultaneous with step 2)
-4. **Break remaining posture and control direction**: Pull the opponent's head down toward your hip pocket on the choking side while using your shoulder and chest to direct their upper body. From top, sprawl hips forward and drop weight onto their upper back. From bottom, close your guard high on their back and angle your hips toward the choking side to create a finishing wedge. (Timing: 2-3 seconds)
-5. **Apply finishing torque**: Curl your choking wrist upward into the throat while simultaneously pulling your elbow back toward your own hip. This creates a shearing force across the carotid arteries that is distinct from simple squeezing. From top, arch your back slightly while maintaining hip pressure. From bottom, extend your hips away while pulling the head in, creating opposing forces across the neck. (Timing: 2-4 seconds progressive application)
-6. **Angle adjustment for maximum compression**: Rotate your body slightly toward the choking side to optimize the angle of forearm pressure against the neck. This small directional change can transform a defended choke into a finishing one by redirecting compression onto the carotid arteries. The rotation also loads your bodyweight into the choking structure for additional pressure without muscular effort. (Timing: 1-2 seconds)
-7. **Maintain and follow through finish**: Hold steady pressure as the choke takes effect. Maintain the exact position and pressure that is working. Monitor for tap signals constantly and be prepared for immediate release. If the opponent attempts last-ditch escapes, follow their movement with your hips while keeping the choking structure locked. (Timing: 3-8 seconds until tap)
+4. **Break remaining posture and control direction**: Pull the opponent's head down toward your hip pocket on the choking side while using your shoulder and chest to direct their upper body. From top, sprawl your hips and lower your weight slowly onto their upper back. From bottom, close your guard high on their back and angle your hips toward the choking side to create a finishing wedge. (Timing: 2-3 seconds)
+5. **Apply finishing torque**: Curl your choking wrist upward into the side of the neck while simultaneously pulling your elbow back toward your own hip. This creates a shearing force across the carotid arteries that is distinct from simple squeezing. From top, arch your back slightly while maintaining hip pressure. From bottom, bring your hips forward slowly while the head stays held against your chest; do not pull head and body apart. (Timing: 2-4 seconds progressive application)
+6. **Angle adjustment for maximum compression**: Rotate your body slightly toward the choking side to optimize the angle of forearm pressure against the neck. This small directional change can transform a defended choke into a finishing one by redirecting compression onto the carotid arteries. Turn slowly, and let none of your body weight hang on the neck. (Timing: 1-2 seconds)
+7. **Maintain and follow through finish**: Hold steady pressure as the choke takes effect. Maintain the exact position and pressure that is working; more is not needed. Monitor for tap signals constantly and open your hands at once at the tap, or if they go limp, twitch, gurgle or go quiet. If the opponent attempts last-ditch escapes, follow their movement with your hips and keep the grip closed without squeezing more. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>
@@ -307,7 +307,7 @@ Executing the guillotine choke from established guillotine control shifts the ch
 - **Chin tuck to block forearm access to carotids** (Effectiveness: Medium) - Your Response: Transition to high-elbow guillotine variation which attacks behind and above the chin rather than through it. The elevated elbow angle bypasses the chin defense entirely. Alternatively, apply sustained jaw pressure that forces the chin open over time. → Leads to [[Positions/Guillotine Control]]
 - **Von Flue choke counter from top position** (Effectiveness: High) - Your Response: Recognize the shoulder pressure building on your own neck. Immediately release the guillotine and re-frame, or transition to a sweep attempt using their committed forward pressure. Never hold a guillotine from bottom when the opponent drives shoulder-to-shoulder pressure into your neck. → Leads to [[Positions/Closed Guard]]
 - **Turn into the choke and extract head by rotating shoulders** (Effectiveness: Medium) - Your Response: Use their rotation to transition to anaconda or darce choke entries. As they turn, thread your arm deeper and change the angle of attack. Their turning motion actually exposes them to head-and-arm choke variations that are more dangerous than the original guillotine. → Leads to [[Positions/Guillotine Control]]
-- **Drive forward aggressively to stack and pass guard** (Effectiveness: Medium) - Your Response: From bottom, use their forward pressure for a hip bump sweep to mount while maintaining the guillotine grip throughout the sweep. From top, redirect their drive laterally using angle changes and sprawl pressure rather than fighting their momentum head-on. → Leads to [[Positions/Closed Guard]]
+- **Drive forward aggressively to stack and pass guard** (Effectiveness: Medium) - Your Response: From bottom, use their forward pressure for a hip bump sweep to mount with the grip closed but not squeezed throughout the sweep. From top, redirect their drive laterally using angle changes and sprawl pressure rather than fighting their momentum head-on. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -321,22 +321,22 @@ Executing the guillotine choke from established guillotine control shifts the ch
 ### 1. Squeezing with maximum grip strength immediately rather than applying progressive pressure
 
 - **Consequence**: Rapid forearm fatigue within 15-20 seconds, grip failure, and loss of finishing ability for the remainder of the exchange
-- **Correction**: Apply pressure gradually using body positioning and angle adjustments rather than raw grip strength. Let skeletal alignment and body weight do the compression work while the grip simply maintains position.
+- **Correction**: Apply pressure gradually using body positioning and angle adjustments rather than raw grip strength. Let skeletal alignment do the compression work while the grip simply maintains position.
 
 ### 2. Allowing space between the choking arm and your torso during the finish
 
 - **Consequence**: Choking pressure dissipates entirely because the opponent can breathe through the gap, and hand fighting defense becomes much more effective
 - **Correction**: Pin elbows to ribs using lat engagement and keep the forearm pulled tight against your sternum. The connection between arm and body is what creates the compression chamber.
 
-### 3. Gripping too shallow with forearm across the chin or jaw rather than the throat
+### 3. Gripping too shallow with forearm across the chin or jaw rather than under the chin
 
 - **Consequence**: No blood flow restriction occurs, opponent experiences discomfort but not submission threat, and stalling results in wasted energy
-- **Correction**: Verify forearm blade placement crosses the front of the throat before committing to the finish. If shallow, use a quick circular re-entry to walk the arm deeper around the neck.
+- **Correction**: Check that the forearm is under the chin and the wrist bone past the windpipe at the side of the neck before committing to the finish. If shallow, use a quick circular re-entry to walk the arm deeper around the neck.
 
-### 4. Pulling straight upward on the head instead of curling the wrist into the throat
+### 4. Pulling straight upward on the head instead of curling the wrist into the side of the neck
 
 - **Consequence**: Creates a neck crank rather than a choke, reduces effectiveness, and may allow the opponent to posture out as the pulling direction creates space
-- **Correction**: Focus on curling the choking wrist upward into the throat while pulling the elbow back toward your hip. The shearing force across the neck is what compresses the arteries.
+- **Correction**: Focus on curling the choking wrist upward into the side of the neck while pulling the elbow back toward your hip. The shearing force across the neck is what compresses the arteries.
 
 ### 5. Neglecting lower body control while focusing solely on the choke finish
 
@@ -364,7 +364,7 @@ Executing the guillotine choke from established guillotine control shifts the ch
 <p class="section-subtitle">How do you train Guillotine Choke from Guillotine Control (Attacker)?</p>
 
 **Phase 1: Grip Mechanics Isolation** - Building correct choking structure and forearm placement
-Practice establishing and adjusting guillotine grips on a compliant partner without resistance. Cycle through palm-to-palm, gable grip, and S-grip configurations. Focus on forearm blade placement across the throat and the feeling of zero space between arm and torso. 5 minutes per partner, 3 sets.
+Practice establishing and adjusting guillotine grips on a compliant partner without resistance. Cycle through palm-to-palm, gable grip, and S-grip configurations. Focus on forearm placement under the chin, the wrist at the side of the neck, and the feeling of zero space between arm and torso. 5 minutes per partner, 3 sets.
 
 **Phase 2: Finishing Sequences with Light Defense** - Executing the full finish against progressive resistance
 Start from established guillotine control with partner providing 30-50% defensive resistance (chin tuck, hand fighting, posture attempts). Work through the complete 7-step finishing sequence. Partner signals when choke is effective. Develop smooth transitions between standard and high-elbow variations. 3-minute rounds.
@@ -373,7 +373,7 @@ Start from established guillotine control with partner providing 30-50% defensiv
 Partner provides full defensive effort but does not attempt escapes that break the position entirely. Practice recognizing when to commit to the finish versus transitioning to mount, side control, or anaconda/darce alternatives. Develop the ability to use the choke threat as a positional weapon. 4-minute rounds.
 
 **Phase 4: Live Positional Sparring** - Applying finishing mechanics under full resistance conditions
-Start from established guillotine control with both partners competing at full intensity. Attacker wins by submission or positional advancement. Defender wins by escaping to a neutral or dominant position. Reset after each resolution. Build timing, pressure management, and decision-making under stress. 2-minute rounds, 6-8 rounds.
+Start from established guillotine control with both partners competing at full intensity; the choke itself always closes slowly. Attacker wins by submission or positional advancement. Defender wins by escaping to a neutral or dominant position. Reset after each resolution. Build timing, pressure management, and decision-making under stress. 2-minute rounds, 6-8 rounds.
 
 **Phase 5: Full Sparring with Entry Focus** - Connecting entries to finishes in live rolling
 During regular sparring rounds, prioritize securing guillotine control from natural exchanges (sprawls, clinch, scrambles) and immediately executing finishing sequences. Track finish rate to measure improvement. Develops the ability to transition from chaotic exchanges to controlled finishing positions. Full 5-minute rounds.

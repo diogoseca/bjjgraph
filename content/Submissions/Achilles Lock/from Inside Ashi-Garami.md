@@ -4,7 +4,7 @@
 
 ---
 title: "Achilles Lock from Inside Ashi-Garami | BJJ Submission | BJJ Graph"
-description: "Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade placement, hip extension mechanics, safety protocols, and defensive counters from the entanglement."
+description: "The Achilles Lock from Inside Ashi-Garami lays the forearm edge across the tendon above their heel. Extend your hips slowly to press the bone into it."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade pla
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Achilles Lock from Inside Ashi-Garami",
-  "description": "Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade placement, hip extension mechanics, safety protocols, and defensive counters from the entanglement.",
+  "description": "The Achilles Lock from Inside Ashi-Garami lays the forearm edge across the tendon above their heel. Extend your hips slowly to press the bone into it.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade pla
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Achilles Lock from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Achilles-Lock-from-Inside-Ashi-Garami" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Achilles Lock from Inside Ashi-Garami", "item": "https://bjjgraph.org/Submissions/Achilles-Lock/from-Inside-Ashi-Garami" }
   ]
 }
 </script>
@@ -76,8 +76,8 @@ description: "Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade pla
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Achilles Lock from Inside Ashi-Garami",
-  "description": "The Achilles Lock from Ashi Garami wedges the forearm blade across the Achilles tendon of the trapped leg and extends the hips, compressing the tendon and hyperextending the ankle to force the tap from the entanglement.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Achilles Lock from Ashi Garami wedges the forearm blade across the Achilles tendon of the trapped leg and extends the hips, compressing the tendon to force the tap from the entanglement.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -86,7 +86,7 @@ description: "Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade pla
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Achilles Lock from Ashi Garami wedges the forearm blade across the Achilles tendon of the trapped leg and extends the hips, compressing the tendon and hyperextending the ankle to force the tap from the entanglement.**
+**The Achilles Lock from Ashi Garami wedges the forearm blade across the Achilles tendon of the trapped leg and extends the hips, compressing the tendon to force the tap from the entanglement.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Leg Lock</span>
@@ -106,7 +106,7 @@ description: "Master the Achilles Lock from Inside Ashi-Garami in BJJ. Blade pla
 
 <section id="overview" class="content-section">
 
-The Achilles Lock is the compression finish of the straight-ankle family, and the inside ashi garami entanglement is where the corpus declares it. Where the Straight Ankle Lock hyperextends the ankle joint, the Achilles Lock drives the blade of the forearm or the wrist bone across the Achilles tendon itself and compresses it against the heel — the disambiguation the corpus draws between the two is a mechanism difference, not a naming preference, and the finishing details follow from it.
+The Achilles Lock is the compression finish of the straight-ankle family, here from the inside ashi garami entanglement. Where the Straight Ankle Lock hyperextends the ankle joint, the Achilles Lock drives the blade of the forearm or the wrist bone across the Achilles tendon itself and compresses it against the heel — the two differ in mechanism, not only in name, and the finishing details follow from that.
 
 From inside ashi garami the attacker has the opponent's leg threaded between their own with the foot trapped high against the ribs or armpit. The finishing sequence is a chain of small commitments: the foot must be captured above the level of your own hip line, the blade must sit on the tendon rather than the soft calf, your own knees must close to remove the escape lane, and only then do the hips extend. Extending before the blade is placed converts a submission into a leg-strength contest that a bigger opponent wins.
 

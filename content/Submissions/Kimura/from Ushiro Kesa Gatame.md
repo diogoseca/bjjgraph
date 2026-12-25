@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Ushiro Kesa Gatame | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Ushiro Kesa Gatame with expert finishing mechanics, grip transitions, and defensive counters for this high-percentage shoulder lock."
+description: "The Kimura from Ushiro Kesa Gatame has you facing their legs with the far arm in reach. Take the wrist, pin the elbow to your hip and turn the forearm down."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Ushiro Kesa Gatame with expert finishing me
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Ushiro Kesa Gatame",
-  "description": "Master the Kimura from Ushiro Kesa Gatame with expert finishing mechanics, grip transitions, and defensive counters for this high-percentage shoulder lock.",
+  "description": "The Kimura from Ushiro Kesa Gatame has you facing their legs with the far arm in reach. Take the wrist, pin the elbow to your hip and turn the forearm down.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Ushiro Kesa Gatame with expert finishing me
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura-from-Ushiro-Kesa-Gatame" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Ushiro Kesa Gatame", "item": "https://bjjgraph.org/Submissions/Kimura/from-Ushiro-Kesa-Gatame" }
   ]
 }
 </script>
@@ -65,8 +65,8 @@ description: "Master the Kimura from Ushiro Kesa Gatame with expert finishing me
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kimura from Ushiro Kesa Gatame",
-  "description": "The Kimura from Ushiro Kesa Gatame is a shoulder lock that exploits the reverse scarf hold's built-in far-arm isolation, using a figure-four grip and hip-driven rotation to force the shoulder past its internal-rotation limit.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Kimura from Ushiro Kesa Gatame is a shoulder lock that exploits the reverse scarf hold's built-in far-arm isolation, using a figure-four grip and hip-driven rotation to turn the shoulder to its internal-rotation limit.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -75,7 +75,7 @@ description: "Master the Kimura from Ushiro Kesa Gatame with expert finishing me
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Kimura from Ushiro Kesa Gatame is a shoulder lock that exploits the reverse scarf hold's built-in far-arm isolation, using a figure-four grip and hip-driven rotation to force the shoulder past its internal-rotation limit.**
+**The Kimura from Ushiro Kesa Gatame is a shoulder lock that exploits the reverse scarf hold's built-in far-arm isolation, using a figure-four grip and hip-driven rotation to turn the shoulder to its internal-rotation limit.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -184,7 +184,7 @@ Strategically, this Kimura variant functions as both a direct finishing tool and
 
 - **Apply progressive rotational pressure**: Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotatio...
 
-- **Complete the finish and release on tap**: Drive the opponent's forearm past the plane of their back while maintaining the elbow pinned securel...
+- **Complete the finish and release on tap**: If the arm still turns freely, bring the opponent's forearm a little further behind their back, slow...
 
 
 ### Common Mistakes
@@ -248,7 +248,7 @@ Strategically, this Kimura variant functions as both a direct finishing tool and
 
 - Straighten the trapped arm and circle it toward your body to break the figure-four configuration, then immediately frame and shrimp to recover guard
 
-- Turn into the attacker during an explosive bridge to recover turtle position, then work standard turtle escapes to standing or guard
+- Before the figure-four is locked, turn into the attacker during an explosive bridge to recover turtle position, then work standard turtle escapes to standing or guard
 
 
 </section>

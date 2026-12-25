@@ -4,7 +4,7 @@
 
 ---
 title: "Kimura from Butterfly Guard | BJJ Submission | BJJ Graph"
-description: "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, hook leverage, finishing mechanics, and counters for this high-percentage bottom submission."
+description: "The Kimura from Butterfly Guard uses your hooks to unbalance them while you sit up. Catch the exposed wrist, lock the figure four and turn it behind their back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, h
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kimura from Butterfly Guard",
-  "description": "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, hook leverage, finishing mechanics, and counters for this high-percentage bottom submission.",
+  "description": "The Kimura from Butterfly Guard uses your hooks to unbalance them while you sit up. Catch the exposed wrist, lock the figure four and turn it behind their back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, h
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Kimura from Butterfly Guard", "item": "https://bjjgraph.org/Submissions/Kimura-from-Butterfly-Guard" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Kimura from Butterfly Guard", "item": "https://bjjgraph.org/Submissions/Kimura/from-Butterfly-Guard" }
   ]
 }
 </script>
@@ -87,8 +87,8 @@ description: "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, h
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kimura from Butterfly Guard",
-  "description": "The Kimura from Butterfly Guard is a bottom-position shoulder lock that uses butterfly hooks to off-balance the opponent while a figure-four grip rotates their trapped arm behind their back, forcing internal rotation past the shoulder's safe range.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "description": "The Kimura from Butterfly Guard is a bottom-position shoulder lock that uses butterfly hooks to off-balance the opponent while a figure-four grip rotates their trapped arm behind their back, turning it slowly to the end of the shoulder's range.",
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -97,7 +97,7 @@ description: "Master the Kimura from Butterfly Guard in BJJ. Learn grip setup, h
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Kimura from Butterfly Guard is a bottom-position shoulder lock that uses butterfly hooks to off-balance the opponent while a figure-four grip rotates their trapped arm behind their back, forcing internal rotation past the shoulder's safe range.**
+**The Kimura from Butterfly Guard is a bottom-position shoulder lock that uses butterfly hooks to off-balance the opponent while a figure-four grip rotates their trapped arm behind their back, turning it slowly to the end of the shoulder's range.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>
@@ -289,9 +289,9 @@ Advanced practitioners chain the Kimura attempt directly off failed or feinted b
 
 - Drive forward to stack and pass while the attacker is committed to the grip, transitioning to top position
 
-- Circle away from the Kimura side to reduce rotation while peeling the figure-four grip with your free hand
+- Before your arm turns, circle away from the Kimura side to reduce rotation while peeling the figure-four grip with your free hand
 
-- Posture up explosively while keeping the trapped arm close to your body to create distance and break the grip
+- Before the figure-four is closed, posture up while keeping the trapped arm close to your body to create distance and break the grip
 
 
 </section>

@@ -1,6 +1,6 @@
 {
   "name": "Arm Triangle from Twister Side Control",
-  "description": "Learn the Arm Triangle from Twister Side Control in BJJ. Complete guide covering grip transitions, finishing mechanics, and defensive counters.",
+  "description": "From Twister Side Control, the Arm Triangle traps the arm they frame with. Pin it with your chest, swim to head and arm and drop your hip to the mat.",
   "tags": [
     "bjj",
     "submission",
@@ -150,7 +150,7 @@
   ],
   "attacker": {
     "name": "from Twister Side Control Attacker",
-    "description": "Step-by-step guide to finishing the Arm Triangle from Twister Side Control. Learn grip transitions, finishing angles, and how to capitalize on defensive reactions.",
+    "description": "In Twister Side Control a near-side frame against your shoulder opens the Arm Triangle. Hold the head as you switch grips, then free your legs and walk around.",
     "overview": "The Arm Triangle from Twister Side Control attacks the carotid arteries using the opponent's own trapped shoulder combined with your forearm pressure. This finish capitalizes on one of the most common defensive reactions in Twister Side Control: the near-side arm frame against shoulder pressure and lateral torque. When your opponent pushes their arm across to relieve pressure, they inadvertently position their arm against their own neck, creating the head-and-arm configuration. Your task is to recognize this moment, pin the trapped arm with chest pressure, establish the head-and-arm grip, and finish with progressive chest-to-chest compression while controlling the angle. The key advantage of attacking from Twister Side Control is that the rotational torque and leg entanglement already break the opponent's posture and alignment, making the arm triangle finish more accessible than from traditional side control positions.",
     "key_principles": [
       "Recognize the frame defense as the trigger to transition to the arm triangle rather than fighting the defense",
@@ -207,8 +207,8 @@
       {
         "step_number": 7,
         "action": "Apply progressive squeeze",
-        "description": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. Wait for the tap.",
-        "timing": "3-8 seconds to finish"
+        "description": "Expand your chest while pulling your elbows together toward your own centerline. The opponent's trapped shoulder compresses one carotid artery while your forearm compresses the other. Apply slow, steady, progressive pressure rather than explosive squeezing. Once both sides of the neck are closed, add neither squeeze nor twist and wait for the tap. Let go of the arms first and the legs after, at once when they tap, go limp or go quiet.",
+        "timing": "Close slowly over 3-5 seconds, then hold for the tap; if limp, let go"
       }
     ],
     "common_counters": [
@@ -221,7 +221,7 @@
       {
         "counter": "Opponent bridges and rolls toward the choking arm side",
         "effectiveness": "Medium",
-        "your_response": "Post your far-side hand and widen your base on the rolling side. If rolled, maintain the grip and finish from bottom using a guard arm triangle configuration.",
+        "your_response": "Post your far-side hand and widen your base on the rolling side. If rolled, keep the grip without squeezing and finish slowly from bottom using a guard arm triangle configuration.",
         "targets_outcome": "Twister Side Control/Top"
       },
       {
@@ -369,9 +369,9 @@
       },
       {
         "question": "What tells you the arm triangle is locked and your opponent is past the point of no escape?",
-        "answer": "The choke is properly locked when you can feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face will begin changing color as blood flow restricts. Their defensive movements become weaker and less coordinated. If they cannot create any frame with their free hand and cannot bridge effectively, they have passed the point of no escape.",
+        "answer": "The choke is properly locked when you can feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face will begin changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out. If they cannot create any frame with their free hand and cannot bridge effectively, they have passed the point of no escape.",
         "safety_critical": false,
-        "answer_line": "No gap, weakening resistance",
+        "answer_line": "No gap, and no frame or bridge left",
         "distractors": {
           "plausible": [
             "Their free hand still frames in",
@@ -414,7 +414,7 @@
       },
       {
         "question": "Your opponent bridges and starts rolling you during the arm triangle attempt—how do you respond?",
-        "answer": "Post your far-side hand immediately and widen your base to absorb the bridge. If the roll succeeds and you end up on bottom, do not release the head-and-arm grip. The arm triangle can be finished from bottom guard position by squeezing your elbows together and using a closed guard to control their posture. The key is maintaining the grip integrity throughout the roll rather than panicking and releasing.",
+        "answer": "Post your far-side hand immediately and widen your base to absorb the bridge. If the roll succeeds and you end up on bottom, keep the head-and-arm grip without squeezing. Once both of you are still, the arm triangle can be finished from bottom guard position by bringing your elbows together slowly and using a closed guard to control their posture. The key is maintaining the grip integrity throughout the roll rather than panicking and releasing.",
         "safety_critical": false,
         "answer_line": "Post, widen base, keep the grip",
         "distractors": {
@@ -467,7 +467,7 @@
   },
   "defender": {
     "name": "from Twister Side Control Defender",
-    "description": "Learn to defend the Arm Triangle from Twister Side Control. Recognize the grip transition, prevent the head-and-arm lock, and escape to safe positions.",
+    "description": "Framing on the twist in Twister Side Control is what hands over the Arm Triangle. Pull that frame back before their grip changes, or turn in to your knees.",
     "overview": "Defending the Arm Triangle from Twister Side Control requires recognizing the critical transition moment when the attacker shifts from shoulder pressure to head-and-arm control. The primary danger window occurs when you frame against the lateral torque, as this frame can be trapped and used against you. Successful defense demands awareness of arm positioning, immediate reactions to prevent the grip switch, and knowledge of escape timing. Early defense during the transition is far more effective than trying to escape a fully locked arm triangle, so understanding the attacker's sequence is essential for mounting an effective defense. The key defensive insight is that the arm triangle from Twister Side Control requires a specific arm position from you, and controlling where your arm goes is your primary defensive tool.",
     "key_principles": [
       "Defend the arm position first - keep your near arm either fully retracted against your body or fully extended away, never crossing your own neck",
@@ -599,7 +599,7 @@
       },
       {
         "question": "In Twister Side Control the head-and-arm lock is on but not yet perpendicular—what escapes remain?",
-        "answer": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees. Simultaneously frame against their hips with your free arm to prevent them from walking to the perpendicular angle. If you can get your knees under you and face into the attacker, they cannot generate the chest compression needed to finish. Alternatively, bridge toward the trapped-arm side and pull them into closed guard.",
+        "answer": "This is your last high-percentage escape window. Turn into the attacker toward your trapped-arm side and fight to get to your knees. Simultaneously frame against their hips with your free arm to prevent them from walking to the perpendicular angle. If you can get your knees under you and face into the attacker, they cannot generate the chest compression needed to finish. Alternatively, bridge toward the trapped-arm side and pull them into closed guard. If both sides of your neck are already pressed, tap instead.",
         "safety_critical": false,
         "answer_line": "Turn in, get to knees, frame hips",
         "distractors": {
@@ -642,7 +642,7 @@
       {
         "phase": "Phase 3: Escape from locked position",
         "focus": "Turning into the attacker and disrupting the finishing angle when caught",
-        "description": "Start with the arm triangle already locked but not finished. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips, and working to recover guard or get to knees. Build the timing for when to bridge versus when to turn in. 3-minute rounds."
+        "description": "Start with the arm triangle grip already closed, but not squeezed, and tap as soon as both sides of your neck are pressed. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips, and working to recover guard or get to knees. Build the timing for when to bridge versus when to turn in. 3-minute rounds."
       },
       {
         "phase": "Phase 4: Live defensive sparring",

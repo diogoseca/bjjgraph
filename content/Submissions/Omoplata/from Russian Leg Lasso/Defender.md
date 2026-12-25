@@ -38,8 +38,8 @@ description: "Defend against the omoplata from Russian Leg Lasso. Recognition cu
     },
     {
       "@type": "HowToStep",
-      "name": "Clasp hands together and resist shoulder rotation during the finish",
-      "text": "Last resort—when the attacker has fully consolidated the omoplata position with hip control and begun applying pressure If successful: Buys time for a training partner to call time, or creates a stalemate that may cause the attacker to adjust and open an escape window",
+      "name": "Clasp hands together and resist the shoulder rotation before the finish",
+      "text": "Last resort—when the attacker is taking hip control but has not begun the finish; once there is pressure on your shoulder that you cannot relieve, tap If successful: Creates a stalemate that may cause the attacker to adjust and open an escape window",
       "position": 4
     }
   ],
@@ -83,7 +83,7 @@ description: "Defend against the omoplata from Russian Leg Lasso. Recognition cu
       "name": "What defensive options are available at each stage of the omoplata from Russian Leg Lasso?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Early stage during hip pivot: posture up aggressively and retract trapped arm before leg crosses back. Mid-stage during leg transition: stack weight forward to flatten opponent and prevent sit-up. Late stage after sit-up: forward roll escape before hip control is established. Last resort after consolidation: clasp hands together to stall and create scramble opportunity. Each stage has progressively lower success rates, making early recognition and immediate response critical for successful defense."
+        "text": "Early stage during hip pivot: posture up aggressively and retract trapped arm before leg crosses back. Mid-stage during leg transition: stack weight forward to flatten opponent and prevent sit-up. Late stage after sit-up: forward roll escape before hip control is established. Last resort as they consolidate: clasp hands together to stall and create a scramble opportunity; once there is pressure on your shoulder that you cannot relieve, tap. Each stage has progressively lower success rates, making early recognition and immediate response critical for successful defense."
       }
     },
     {
@@ -129,19 +129,19 @@ description: "Defend against the omoplata from Russian Leg Lasso. Recognition cu
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Omoplata from Russian Leg Lasso",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Russian-Leg-Lasso"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Russian-Leg-Lasso"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Omoplata-from-Russian-Leg-Lasso/Defender"
+      "item": "https://bjjgraph.org/Submissions/Omoplata/from-Russian-Leg-Lasso/Defender"
     }
   ]
 }
@@ -266,11 +266,11 @@ Defending the omoplata from Russian Leg Lasso requires recognizing the attack ea
 - **If successful**: You escape the omoplata and may end up in a scramble position or the opponent's closed guard
 - **Risk**: If the attacker has already secured hip control, the roll will be blocked and you will have wasted energy in a failed escape attempt
 
-### 4. Clasp hands together and resist shoulder rotation during the finish
+### 4. Clasp hands together and resist the shoulder rotation before the finish
 
-- **When to use**: Last resort—when the attacker has fully consolidated the omoplata position with hip control and begun applying pressure
+- **When to use**: Last resort—when the attacker is taking hip control but has not begun the finish; once there is pressure on your shoulder that you cannot relieve, tap
 - **Targets**: [[Positions/Lasso Guard/Russian Leg Lasso]]
-- **If successful**: Buys time for a training partner to call time, or creates a stalemate that may cause the attacker to adjust and open an escape window
+- **If successful**: Creates a stalemate that may cause the attacker to adjust and open an escape window
 - **Risk**: This is a stalling defense that delays but rarely prevents the finish against a skilled attacker who will walk their hips to increase the angle
 
 
@@ -351,7 +351,7 @@ Partner establishes Russian Leg Lasso and slowly initiates the omoplata transiti
 Partner establishes omoplata position after the leg transition and begins sitting up. Defender practices the forward roll escape with focus on timing the roll to the window before hip control. Partner gradually increases speed of hip control establishment to narrow the window. Build confidence in committing to the roll when the window is available.
 
 **Phase 3: Full Defense with Progressive Resistance** - Complete defensive sequence from recognition through escape
-Partner works the full omoplata from Russian Leg Lasso sequence with 50-75% resistance. Defender must choose and execute appropriate defense based on which stage they recognize the attack. Three-minute positional rounds with resets. Develops real-time decision-making about which defensive option to deploy based on how far the attack has progressed.
+Partner works the full omoplata from Russian Leg Lasso sequence with 50-75% resistance. Defender must choose and execute appropriate defense based on which stage they recognize the attack. Three-minute positional rounds with resets. Develops real-time decision-making about which defensive option to deploy based on how far the attack has progressed. Roll only before your shoulder is under pressure; once it is, tap.
 
 **Phase 4: Live Defensive Sparring** - Defending under full competition conditions
 Full resistance positional sparring starting from Russian Leg Lasso. Top player must defend all attacks including omoplata, triangle, and sweep threats. Bottom player uses full offensive system. Develops the ability to distinguish omoplata attempts from other attacks and apply the correct defensive response under pressure.

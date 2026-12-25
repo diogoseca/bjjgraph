@@ -4,7 +4,7 @@
 
 ---
 title: "Kesa Gatame to Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the Kesa Gatame to Side Control transition in BJJ. Recognize grip change windows, exploit transitional instability, and recover guard during positional rotation."
+description: "Kesa Gatame to Side Control loosens the pin while they change grips. Slip a knee shield in then, or turn into them and frame as their hips rotate."
 ---
 
 
@@ -90,7 +90,7 @@ description: "Defend against the Kesa Gatame to Side Control transition in BJJ. 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kesa Gatame to Side Control Defender",
-  "description": "Defend against the Kesa Gatame to Side Control transition in BJJ. Recognize grip change windows, exploit transitional instability, and recover guard during positional rotation.",
+  "description": "Kesa Gatame to Side Control loosens the pin while they change grips. Slip a knee shield in then, or turn into them and frame as their hips rotate.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -115,7 +115,7 @@ description: "Defend against the Kesa Gatame to Side Control transition in BJJ. 
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

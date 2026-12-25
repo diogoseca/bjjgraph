@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar from Side Control Attacker | BJJ Submission Guide | BJJ Graph"
-description: "How to execute the Armbar from Side Control in BJJ. Attacking perspective covering setup, arm isolation, step-over transition, and finishing mechanics."
+description: "The Armbar from Side Control starts by trapping the near arm. Step over the head only once it is fully isolated, and keep your hips tight to the shoulder."
 ---
 
 
@@ -51,7 +51,7 @@ description: "How to execute the Armbar from Side Control in BJJ. Attacking pers
     {
       "@type": "HowToStep",
       "name": "Extend hips for the finish",
-      "text": "With the arm secured and thumb pointing up, initiate the finish by lifting your hips smoothly upward while pulling their wrist toward your chest. The extension should come primarily from hip elevation, not from pulling with your arms. Apply pressure gradually and progressively, giving your training partner ample time to tap. Squeeze your knees together to prevent rolling or arm extraction. The moment you feel the elbow beginning to straighten, slow your application and be ready to release immediately upon the tap.",
+      "text": "With the arm secured and thumb pointing up, initiate the finish by lifting your hips smoothly upward while pulling their wrist toward your chest. The extension should come primarily from hip elevation, not from pulling with your arms. Apply pressure gradually and progressively, giving your training partner ample time to tap. Squeeze your knees together to prevent rolling or arm extraction. As the elbow straightens, slow down; when it is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap, ready to release at once.",
       "position": 6
     }
   ],
@@ -79,7 +79,7 @@ description: "How to execute the Armbar from Side Control in BJJ. Attacking pers
       "name": "Armbar from Side Control: what does the finish do to their arm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The armbar attacks the elbow joint, specifically hyperextending it beyond its natural range of motion. The humerus (upper arm bone) is fixed against your hips while the radius and ulna (forearm bones) are controlled at the wrist. Your hip elevation creates a fulcrum that forces the elbow joint open against its natural hinge direction, applying pressure to the ligaments and joint capsule until submission or injury occurs."
+        "text": "The armbar attacks the elbow joint, straightening it to the end of its range of motion. The humerus (upper arm bone) is fixed against your hips while the radius and ulna (forearm bones) are controlled at the wrist. Your hip elevation creates a fulcrum that forces the elbow joint open against its natural hinge direction, applying pressure to the ligaments and joint capsule: stop when the arm is straight, hold and wait for the tap."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "How to execute the Armbar from Side Control in BJJ. Attacking pers
       "name": "Side Control Armbar, they stack you: how do you keep the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When stacked, immediately angle your body away from the stack direction while maintaining arm control. Use your leg across their face to prevent them from fully closing distance. If the stack is severe, transition to a belly-down armbar by rotating your hips and extending while on your stomach. The key is keeping their arm controlled and your hips as the fulcrum point regardless of your body angle."
+        "text": "When stacked, immediately angle your body away from the stack direction while maintaining arm control. Use your leg across their face to prevent them from fully closing distance. If the stack is severe, let the arm bend, turn onto your stomach with it, and extend slowly only once you both lie still. The key is keeping their arm controlled and your hips as the fulcrum point regardless of your body angle."
       }
     },
     {
@@ -111,7 +111,7 @@ description: "How to execute the Armbar from Side Control in BJJ. Attacking pers
       "name": "Armbar, your training partner taps: what are your release steps?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately stop all extension pressure, release hip pressure by lowering your hips, open your legs to allow the arm to bend naturally, maintain light control while removing all finishing pressure, and verbally check with your partner before resuming training. The release must be as controlled as the application—never just let go suddenly as this can also cause injury from the rapid change in forces on the joint."
+        "text": "Immediately stop all extension pressure, release hip pressure by lowering your hips, open your legs to allow the arm to bend naturally, maintain light control while removing all finishing pressure, and verbally check with your partner before resuming training. The pressure ends at once; only the rest of the release is calm."
       }
     }
   ]
@@ -124,7 +124,7 @@ description: "How to execute the Armbar from Side Control in BJJ. Attacking pers
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar from Side Control Attacker",
-  "description": "How to execute the Armbar from Side Control in BJJ. Attacking perspective covering setup, arm isolation, step-over transition, and finishing mechanics.",
+  "description": "The Armbar from Side Control starts by trapping the near arm. Step over the head only once it is fully isolated, and keep your hips tight to the shoulder.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,19 +149,19 @@ description: "How to execute the Armbar from Side Control in BJJ. Attacking pers
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Armbar from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Armbar-from-Side-Control/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Armbar/from-Side-Control/Attacker"
     }
   ]
 }
@@ -274,7 +274,7 @@ The Armbar from Side Control represents a high-percentage submission from one of
 3. **Step over the head**: While maintaining control of the isolated arm, step your leg nearest to the opponent's head over their face. Your shin should rest across their forehead or neck area, with your knee pointing toward their far shoulder. This step must be deliberate and controlled—do not jump or rush. Keep constant downward pressure with your chest to prevent them from following you or sitting up. Your other leg may post out temporarily for base during this transition. (Timing: 1-2 seconds for controlled transition)
 4. **Secure the arm across your hips**: Bring the opponent's arm across your lower abdomen and hips with their thumb pointing upward. Grip their wrist with both hands, pulling it tight to your body. Your legs should now be in position with one leg across their face and the other positioned to control their far side. Ensure the back of their elbow (tricep side) presses against your hips, not the front. Pinch your knees together to control their head and prevent them from turning into you. (Timing: 1-2 seconds to secure proper position)
 5. **Position hips perpendicular**: Adjust your body position so your hips are perpendicular to the opponent's torso, forming a T-shape. Your back should be near or on the mat with the opponent's arm extended across your hips. Ensure your hips are as high on their shoulder as possible while maintaining control. The opponent's elbow should be positioned directly over your hip bones, creating the fulcrum point for the submission. Keep their wrist pulled tight to your chest. (Timing: 1 second adjustment)
-6. **Extend hips for the finish**: With the arm secured and thumb pointing up, initiate the finish by lifting your hips smoothly upward while pulling their wrist toward your chest. The extension should come primarily from hip elevation, not from pulling with your arms. Apply pressure gradually and progressively, giving your training partner ample time to tap. Squeeze your knees together to prevent rolling or arm extraction. The moment you feel the elbow beginning to straighten, slow your application and be ready to release immediately upon the tap. (Timing: 3-5 seconds of progressive pressure)
+6. **Extend hips for the finish**: With the arm secured and thumb pointing up, initiate the finish by lifting your hips smoothly upward while pulling their wrist toward your chest. The extension should come primarily from hip elevation, not from pulling with your arms. Apply pressure gradually and progressively, giving your training partner ample time to tap. Squeeze your knees together to prevent rolling or arm extraction. As the elbow straightens, slow down; when it is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap, ready to release at once. (Timing: 3-5 seconds of progressive pressure)
 
 
 </section>
@@ -302,7 +302,7 @@ The Armbar from Side Control represents a high-percentage submission from one of
 - **Turning into you to regain guard** (Effectiveness: High) - Your Response: Maintain heavy crossface pressure and control of the far hip throughout the setup. If they begin turning, abandon the armbar and secure side control or mount instead. Prevention is key—establish strong positional control first. → Leads to [[Positions/Closed Guard]]
 - **Bridging explosively as you step over** (Effectiveness: High) - Your Response: Keep your weight low and distribute it across their chest during the transition. If they bridge, ride the bridge by posting your free leg and maintaining chest pressure. Wait for them to lower back down before continuing the submission. → Leads to [[Positions/Side Control]]
 - **Pulling arm out as you transition** (Effectiveness: Medium) - Your Response: Maintain constant grip on the wrist throughout the entire transition. If the arm starts escaping, use your legs to trap it against your body. Control both the wrist and the elbow area if possible. Move your hips closer to their shoulder to reduce the space for arm extraction. → Leads to [[Positions/Side Control]]
-- **Rolling through to stack position** (Effectiveness: Low) - Your Response: Keep your legs active and controlling. If they attempt to roll, use your leg across their face to prevent rotation. Extend the arm slightly to limit their mobility. Your bottom leg should hook their far side to prevent the roll from completing. → Leads to [[Positions/Closed Guard]]
+- **Rolling through to stack position** (Effectiveness: Low) - Your Response: Keep your legs active and controlling. If they attempt to roll, use your leg across their face to prevent rotation. Keep the arm where it is and straighten it no further while they roll. Your bottom leg should hook their far side to prevent the roll from completing. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -346,7 +346,7 @@ The Armbar from Side Control represents a high-percentage submission from one of
 ### 7. Releasing control too early in training
 
 - **Consequence**: Creates unsafe training habits and potential for injury if timing is misjudged
-- **Correction**: Maintain all control positions and pressure until the tap is complete and acknowledged. Only then release in the prescribed protocol. Never rush the release.
+- **Correction**: At the first tap take all pressure off at once, then lower your hips, open your legs, and guide the arm down with your hands so that it does not drop.
 
 
 

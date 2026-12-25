@@ -4,7 +4,7 @@
 
 ---
 title: "Loop Choke from Side Control Defender | BJJ Defense Guide | BJJ Graph"
-description: "How to defend the Loop Choke from Side Control in BJJ. Recognition cues, collar grip defense, escape timing, and recovery strategies from bottom."
+description: "Defending the Loop Choke from Side Control means watching their crossface hand. Block it with your near hand and chin before it slides into your collar."
 ---
 
 
@@ -67,7 +67,7 @@ description: "How to defend the Loop Choke from Side Control in BJJ. Recognition
       "name": "Loop Choke from Side Control: when should you stop escaping and tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when you feel bilateral carotid compression with both grips established in the loop configuration and the attacker's sprawl committed to the finish. Once the horizontal sprawl tension is applied with proper grip depth and diagonal vectors, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics from side control. The sprawl-based finish creates stretching tension that only increases as you resist. In training, always err on the side of tapping early—the cost of resetting is negligible compared to the risk of losing consciousness."
+        "text": "You should tap immediately when you feel bilateral carotid compression with both grips established in the loop configuration and the attacker's sprawl committed to the finish. Once the horizontal sprawl tension is applied with proper grip depth and diagonal vectors, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the choke is fully applied with correct mechanics from side control. The sprawl-based finish creates stretching tension that only increases as you resist. Always err on the side of tapping early—the cost of resetting is negligible compared to the risk of losing consciousness."
       }
     },
     {
@@ -104,7 +104,7 @@ description: "How to defend the Loop Choke from Side Control in BJJ. Recognition
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Loop Choke from Side Control Defender",
-  "description": "How to defend the Loop Choke from Side Control in BJJ. Recognition cues, collar grip defense, escape timing, and recovery strategies from bottom.",
+  "description": "Defending the Loop Choke from Side Control means watching their crossface hand. Block it with your near hand and chin before it slides into your collar.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,19 +129,19 @@ description: "How to defend the Loop Choke from Side Control in BJJ. Recognition
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Loop Choke from Side Control",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Side-Control"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Side-Control"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Defender",
-      "item": "https://bjjgraph.org/Submissions/Loop-Choke-from-Side-Control/Defender"
+      "item": "https://bjjgraph.org/Submissions/Loop-Choke/from-Side-Control/Defender"
     }
   ]
 }
@@ -378,7 +378,7 @@ From side control bottom, partner repeatedly transitions their crossface hand to
 Partner establishes the deep collar grip but pauses before applying the choke. Practice stripping the secondary lapel grip using two-on-one control, then immediately re-establish defensive frames. Also practice timing explosive bridges to the moment the attacker releases hip control for the lapel grip. Partner provides 50% resistance. Alternate between grip-stripping and bridge-timing responses to build decision-making under pressure.
 
 **Phase 3: Full Defense Against Controlled Choke Attempts** - Integrating all defensive responses against the complete loop choke sequence
-Partner performs the complete loop choke from side control at controlled speed. Practice the full defensive hierarchy: prevent collar insertion, strip lapel grip if collar is established, bridge during grip transitions, and turn in as a last resort. Partner applies light finishing pressure to create urgency without risk. Build the ability to select the correct defensive response based on where the attacker is in their setup sequence.
+Partner performs the complete loop choke from side control at controlled speed. Practice the full defensive hierarchy: prevent collar insertion, strip lapel grip if collar is established, bridge during grip transitions, and turn in as a last resort. Partner applies light finishing pressure and lets go at once at the tap. Build the ability to select the correct defensive response based on where the attacker is in their setup sequence.
 
 **Phase 4: Live Defensive Sparring Against Side Control Attacks** - Defending the loop choke within the full context of side control escape
 Start in side control bottom against a partner who hunts the loop choke alongside Americanas, kimuras, and arm triangles. Defend using all trained responses while also working standard side control escapes. Partner uses full resistance and chains the loop choke with other submissions. Track prevention rate versus late-escape rate to measure improvement in early recognition.

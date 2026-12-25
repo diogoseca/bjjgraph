@@ -4,7 +4,7 @@
 
 ---
 title: "Armbar Setup from Double Sleeve Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend against the armbar setup from double sleeve guard. Recognition cues, defensive timing, grip breaking strategies, and escape techniques for neutralizing guard-based armbar entries."
+description: "A foot on your bicep announces the Armbar Setup from Double Sleeve. Stay upright, pull that elbow back and down and strip both sleeve grips early."
 ---
 
 
@@ -104,7 +104,7 @@ description: "Defend against the armbar setup from double sleeve guard. Recognit
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Armbar Setup from Double Sleeve Defender",
-  "description": "Defend against the armbar setup from double sleeve guard. Recognition cues, defensive timing, grip breaking strategies, and escape techniques for neutralizing guard-based armbar entries.",
+  "description": "A foot on your bicep announces the Armbar Setup from Double Sleeve. Stay upright, pull that elbow back and down and strip both sleeve grips early.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -129,7 +129,7 @@ description: "Defend against the armbar setup from double sleeve guard. Recognit
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

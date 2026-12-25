@@ -4,7 +4,7 @@
 
 ---
 title: "North-South to Kimura Attacker | BJJ Technique Guide | BJJ Graph"
-description: "How to execute North-South to Kimura in BJJ. Attacking perspective with setup, execution steps, and counters for securing the Kimura Trap."
+description: "North-South to Kimura uses your hand under their near arm to isolate it. Pull the wrist across their body, take the figure four and shift toward their head."
 ---
 
 
@@ -95,7 +95,7 @@ description: "How to execute North-South to Kimura in BJJ. Attacking perspective
       "name": "North-South Kimura: what makes it stronger than from side control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The North-South position provides several unique advantages for Kimura attacks: your entire body weight is distributed across the opponent's chest and shoulders in perpendicular alignment, severely limiting their ability to hip escape or bridge; their shoulders are pinned flat against the mat, making it easier to manipulate their arm; the perpendicular angle gives you superior leverage because your hips can create the finishing angle without needing to reposition your entire body; and the opponent cannot use their legs or hips to create frames or generate momentum, unlike from side control where hip escapes are more accessible."
+        "text": "The North-South position provides several unique advantages for Kimura attacks: your entire body weight is distributed across the opponent's chest and shoulders with the two bodies in one line, severely limiting their ability to hip escape or bridge; their shoulders are pinned flat against the mat, making it easier to manipulate their arm; the in-line angle gives you superior leverage because your hips can create the finishing angle without needing to reposition your entire body; and the opponent cannot use their legs or hips to create frames or generate momentum, unlike from side control where hip escapes are more accessible."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "How to execute North-South to Kimura in BJJ. Attacking perspective
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "North-South to Kimura Attacker",
-  "description": "How to execute North-South to Kimura in BJJ. Attacking perspective with setup, execution steps, and counters for securing the Kimura Trap.",
+  "description": "North-South to Kimura uses your hand under their near arm to isolate it. Pull the wrist across their body, take the figure four and shift toward their head.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -149,7 +149,7 @@ description: "How to execute North-South to Kimura in BJJ. Attacking perspective
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

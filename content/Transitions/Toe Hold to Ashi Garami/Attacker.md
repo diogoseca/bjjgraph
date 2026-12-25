@@ -4,7 +4,7 @@
 
 ---
 title: "Toe Hold to Ashi Garami Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Execute the Toe Hold to Ashi Garami transition. Step-by-step guide covering grip changes, leg repositioning, and attack chain expansion from top leg entanglement position."
+description: "Decide first if the toe hold can still finish. If not, Toe Hold to Ashi Garami brings your inside leg across their hip before you open the figure four grip."
 ---
 
 
@@ -136,7 +136,7 @@ description: "Execute the Toe Hold to Ashi Garami transition. Step-by-step guide
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Toe Hold to Ashi Garami Attacker",
-  "description": "Execute the Toe Hold to Ashi Garami transition. Step-by-step guide covering grip changes, leg repositioning, and attack chain expansion from top leg entanglement position.",
+  "description": "Decide first if the toe hold can still finish. If not, Toe Hold to Ashi Garami brings your inside leg across their hip before you open the figure four grip.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -161,7 +161,7 @@ description: "Execute the Toe Hold to Ashi Garami transition. Step-by-step guide
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

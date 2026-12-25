@@ -4,7 +4,7 @@
 
 ---
 title: "Short Choke from Back Control | BJJ Submission | BJJ Graph"
-description: "Master the Short Choke from Back Control in BJJ. Learn cross-collar grip mechanics, finishing sequences, and defensive counters for this tight gi blood choke."
+description: "The Short Choke from Back Control starts with a Rear Naked Choke threat that draws hands up. You set one collar grip deep, add the other and open your chest."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master the Short Choke from Back Control in BJJ. Learn cross-colla
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Short Choke from Back Control",
-  "description": "Master the Short Choke from Back Control in BJJ. Learn cross-collar grip mechanics, finishing sequences, and defensive counters for this tight gi blood choke.",
+  "description": "The Short Choke from Back Control starts with a Rear Naked Choke threat that draws hands up. You set one collar grip deep, add the other and open your chest.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,8 +27,8 @@ description: "Master the Short Choke from Back Control in BJJ. Learn cross-colla
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions/" },
-    { "@type": "ListItem", "position": 3, "name": "Short Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Short-Choke-from-Back-Control" }
+    { "@type": "ListItem", "position": 2, "name": "Submissions", "item": "https://bjjgraph.org/Submissions" },
+    { "@type": "ListItem", "position": 3, "name": "Short Choke from Back Control", "item": "https://bjjgraph.org/Submissions/Short-Choke/from-Back-Control" }
   ]
 }
 </script>
@@ -88,7 +88,7 @@ description: "Master the Short Choke from Back Control in BJJ. Learn cross-colla
   "@type": "DefinedTerm",
   "name": "Short Choke from Back Control",
   "description": "The Short Choke from Back Control is a gi blood choke that closes two cross-collar grips a short distance apart behind the opponent's neck, occluding both carotid arteries through chest expansion to force a rapid tap.",
-  "inDefinedTermSet": "https://bjjgraph.org/Submissions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
 
@@ -224,7 +224,7 @@ Strategically, the Short Choke serves as a high-percentage complement to the Rea
 
 - **Apply finishing pressure**: With both collar grips set, expand your chest forward into the opponent's back while simultaneously ...
 
-- **Monitor and adjust**: If the choke is not producing a tap, micro-adjust by walking your dominant grip slightly deeper or s...
+- **Monitor and adjust**: If they are still fighting and the choke is not closed, micro-adjust by walking your dominant grip s...
 
 
 ### Common Mistakes

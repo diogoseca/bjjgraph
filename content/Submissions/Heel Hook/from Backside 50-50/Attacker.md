@@ -4,7 +4,7 @@
 
 ---
 title: "Heel Hook from Backside 50-50 Attacker | BJJ Submission Guide | BJJ Graph"
-description: "Complete attacking guide for the heel hook from Backside 50-50 bottom. Learn opportunistic timing, grip mechanics, finishing sequences, and how to manage risk while attacking from a disadvantaged leg entanglement position."
+description: "Backside 50-50 bottom leaves you turned away, so your Heel Hook is a timed counter. Grab the heel fast, or drop the attempt and recover at once."
 ---
 
 
@@ -45,13 +45,13 @@ description: "Complete attacking guide for the heel hook from Backside 50-50 bot
     {
       "@type": "HowToStep",
       "name": "Apply Controlled Rotational Force",
-      "text": "With grips secured and body properly aligned, begin applying rotational force to the heel by arching your back slightly and rotating the heel toward the outside of the opponent's knee for an inside heel hook. The force must come from your entire posterior chain and core, not isolated arm strength. Apply pressure progressively rather than explosively to give the opponent time to recognize danger and tap. The progressive application also allows you to feel the resistance and adjust your angle for maximum mechanical advantage on the knee ligaments.",
+      "text": "With grips secured and body properly aligned, begin applying rotational force to the heel by arching your back slightly and rotating the heel toward the outside of the opponent's knee for an inside heel hook. The force must come from your entire posterior chain and core, not isolated arm strength. Turn slowly, never explosively, so that you feel when the slack is gone: that first resistance is where you stop.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Control the Finish and Monitor for Tap",
-      "text": "Maintain constant progressive pressure while monitoring for verbal or physical tap signals. If the opponent attempts to roll with the heel hook to relieve rotational pressure on the knee, follow their rotation while maintaining your grip configuration and adjusting your body angle to preserve the breaking mechanism. Keep your legs actively squeezing their entangled leg to prevent extraction. Be sensitive to your partner's resistance threshold and release immediately upon any tap signal.",
+      "text": "Once the slack is gone, add nothing: hold there and wait for a verbal or physical tap. If the opponent rolls to relieve the knee, follow them without turning the heel further, and let go if you cannot keep up. Keep your legs actively squeezing their entangled leg to prevent extraction. Be sensitive to your partner's resistance threshold and release immediately upon any tap signal.",
       "position": 6
     },
     {
@@ -130,7 +130,7 @@ description: "Complete attacking guide for the heel hook from Backside 50-50 bot
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Heel Hook from Backside 50-50 Attacker",
-  "description": "Complete attacking guide for the heel hook from Backside 50-50 bottom. Learn opportunistic timing, grip mechanics, finishing sequences, and how to manage risk while attacking from a disadvantaged leg entanglement position.",
+  "description": "Backside 50-50 bottom leaves you turned away, so your Heel Hook is a timed counter. Grab the heel fast, or drop the attempt and recover at once.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -155,19 +155,19 @@ description: "Complete attacking guide for the heel hook from Backside 50-50 bot
       "@type": "ListItem",
       "position": 2,
       "name": "Submissions",
-      "item": "https://bjjgraph.org/Submissions/"
+      "item": "https://bjjgraph.org/Submissions"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Heel Hook from Backside 50-50",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Backside-50-50"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Backside-50-50"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Attacker",
-      "item": "https://bjjgraph.org/Submissions/Heel-Hook-from-Backside-50-50/Attacker"
+      "item": "https://bjjgraph.org/Submissions/Heel-Hook/from-Backside-50-50/Attacker"
     }
   ]
 }
@@ -226,7 +226,7 @@ description: "Complete attacking guide for the heel hook from Backside 50-50 bot
 
 <section id="overview" class="content-section">
 
-Attacking the heel hook from Backside 50-50 bottom demands a fundamentally different mindset than attacking from dominant leg entanglement positions. You are operating from a positional deficit where you are turned away from the opponent behind your trapped leg, your frames are your primary survival tool, and committing to the heel hook means temporarily abandoning those frames. The attack succeeds through precise timing and rapid execution rather than sustained pressure. Your goal is to recognize the narrow window when the opponent's heel becomes accessible, commit decisively to the grip, apply finishing mechanics with urgency, and either finish or disengage before the top player can capitalize on your frame abandonment. This is a sniper's attack, not a grinding positional tool.
+Attacking the heel hook from Backside 50-50 bottom demands a fundamentally different mindset than attacking from dominant leg entanglement positions. You are operating from a positional deficit where you are turned away from the opponent behind your trapped leg, your frames are your primary survival tool, and committing to the heel hook means temporarily abandoning those frames. The attack succeeds through precise timing and a quick grip; the turn itself is always slow. Your goal is to recognize the narrow window when the opponent's heel becomes accessible, commit decisively to the grip, turn slowly until the slack is gone, and let go before the top player can capitalize on your frame abandonment. This is a sniper's attack, not a grinding positional tool.
 
 **From Position**: [[Positions/Ashi Garami/Backside 50-50]] (Bottom)
 
@@ -314,8 +314,8 @@ Attacking the heel hook from Backside 50-50 bottom demands a fundamentally diffe
 2. **Secure Initial Heel Access**: As the opening presents itself, redirect your bottom hand from its framing position toward the opponent's exposed heel on the entangled leg. Your fingers should curl around the Achilles tendon area, establishing initial contact that becomes your primary control point. Speed is critical here because every second without frames increases your vulnerability to positional advancement. If initial heel contact fails or heel is booted, abort immediately and return to frames rather than chasing the grip. (Timing: Under 1 second from window recognition to initial contact)
 3. **Establish the Figure-Four Grip**: Once initial heel contact is secured, bring your second hand to complete a figure-four grip configuration around the heel. Your wrist-to-wrist or palm-to-back-of-hand connection should trap the heel tightly against your chest or inner forearm. The figure-four provides the mechanical leverage necessary for rotational finishing force. Ensure the heel is captured deep in the crook of your elbow for maximum control and minimum slippage during the finishing sequence. (Timing: 1-2 seconds after initial heel contact)
 4. **Configure Hip and Body Angle**: Rotate your hips to align your body as perpendicular as possible to the opponent's trapped leg. Your hips create the fulcrum point that amplifies the rotational force transmitted to the knee joint. Squeeze your knees together firmly to clamp the opponent's entangled leg and prevent extraction. Your body angle determines whether you can generate sufficient finishing force from this bottom position. Being too parallel to the trapped leg significantly reduces your mechanical advantage and allows defensive rotation. (Timing: Simultaneous with grip establishment)
-5. **Apply Controlled Rotational Force**: With grips secured and body properly aligned, begin applying rotational force to the heel by arching your back slightly and rotating the heel toward the outside of the opponent's knee for an inside heel hook. The force must come from your entire posterior chain and core, not isolated arm strength. Apply pressure progressively rather than explosively to give the opponent time to recognize danger and tap. The progressive application also allows you to feel the resistance and adjust your angle for maximum mechanical advantage on the knee ligaments. (Timing: Progressive application over 2-3 seconds in training)
-6. **Control the Finish and Monitor for Tap**: Maintain constant progressive pressure while monitoring for verbal or physical tap signals. If the opponent attempts to roll with the heel hook to relieve rotational pressure on the knee, follow their rotation while maintaining your grip configuration and adjusting your body angle to preserve the breaking mechanism. Keep your legs actively squeezing their entangled leg to prevent extraction. Be sensitive to your partner's resistance threshold and release immediately upon any tap signal. (Timing: 1-3 seconds of controlled finishing pressure)
+5. **Apply Controlled Rotational Force**: With grips secured and body properly aligned, begin applying rotational force to the heel by arching your back slightly and rotating the heel toward the outside of the opponent's knee for an inside heel hook. The force must come from your entire posterior chain and core, not isolated arm strength. Turn slowly, never explosively, so that you feel when the slack is gone: that first resistance is where you stop. (Timing: At least 5-7 seconds, until the slack is gone)
+6. **Control the Finish and Monitor for Tap**: Once the slack is gone, add nothing: hold there and wait for a verbal or physical tap. If the opponent rolls to relieve the knee, follow them without turning the heel further, and let go if you cannot keep up. Keep your legs actively squeezing their entangled leg to prevent extraction. Be sensitive to your partner's resistance threshold and release immediately upon any tap signal. (Timing: Hold at the first resistance for 1-3 seconds, adding nothing)
 7. **Manage Post-Attempt Recovery**: If the counterattack fails or you abandon it, immediately protect your own heel and address the controlling inside foot and leg clamp. Work to recover the knee line or a facing angle before attempting another counterattack. (Timing: Immediate transition within 1 second of abort decision)
 
 
@@ -343,7 +343,7 @@ Attacking the heel hook from Backside 50-50 bottom demands a fundamentally diffe
 - **Opponent boots the heel by dorsiflexing aggressively and pulling toes toward shin to deny grip access** (Effectiveness: High) - Your Response: Switch to toe hold on the exposed forefoot, or abandon and return to frames if the heel is fully hidden. Do not chase a properly booted heel as this wastes time and energy. → Leads to [[Positions/Ashi Garami/Backside 50-50]]
 - **Opponent strips the initial grip before the figure-four is established and recovers the knee-line clamp and inside-foot frame** (Effectiveness: Medium) - Your Response: If grip is stripped early, return to frames immediately rather than fighting for re-grip. Wait for the next timing window when opponent re-engages their offense. Forcing a second attempt against an alert opponent dramatically increases counter risk. → Leads to [[Positions/Ashi Garami/Backside 50-50]]
 - **Opponent abandons leg entanglement entirely and advances to full back control while both your hands are committed to heel grip** (Effectiveness: High) - Your Response: This is the highest-risk counter. Prevention requires keeping your attack window short. If you feel their hips walking up your body toward back control, release the heel immediately and address the back take. Finishing the heel hook is secondary to preventing back control. → Leads to [[Positions/Back Control]]
-- **Opponent counter-rotates their body in the direction of the heel hook to relieve pressure on knee ligaments and neutralize the breaking mechanism** (Effectiveness: Medium) - Your Response: Follow their rotation and adjust your hip angle to maintain the breaking mechanism. If they rotate far enough, the position may transition and you may need to reconfigure. Alternatively, use their rotation to improve your own position within the entanglement. → Leads to [[Positions/Ashi Garami/Backside 50-50]]
+- **Opponent counter-rotates their body in the direction of the heel hook to relieve pressure on knee ligaments and neutralize the breaking mechanism** (Effectiveness: Medium) - Your Response: Follow their rotation with your hips and hold the heel without turning it any further: their own movement already twists the knee. If they rotate far enough, the position may transition and you may need to reconfigure. Alternatively, use their rotation to improve your own position within the entanglement. → Leads to [[Positions/Ashi Garami/Backside 50-50]]
 
 
 </section>
@@ -401,7 +401,7 @@ Partner holds backside 50-50 top and performs various actions: adjusting pressur
 Partner holds backside 50-50 top passively with heel accessible. Bottom player practices releasing frames, acquiring heel grip with figure-four configuration, then releasing and returning to frames. Time each repetition. Goal is reducing frame-to-grip-to-frame cycle to under 3 seconds. 20 repetitions per side.
 
 **Phase 3: Finishing Mechanics Under Pressure** - Body rotation and breaking mechanics with partner resistance
-Start with heel grip already secured in backside 50-50 bottom. Partner provides progressive resistance to the finishing mechanics. Focus on proper body angle, knee squeeze, and rotational force generation from full body not arms. Partner increases resistance gradually across rounds. 3-minute rounds, 4 rounds each side.
+Start with heel grip already secured in backside 50-50 bottom. Partner resists with hands and hips, never by holding out against a turning heel, and taps at the first pressure. Focus on proper body angle, knee squeeze, and a slow turn of the whole body that stops when the slack is gone. 3-minute rounds, 4 rounds each side.
 
 **Phase 4: Full Sequence Integration** - Complete attack-or-recover decision making under live pressure
 Live positional sparring from backside 50-50 starting position. Bottom player works complete sequence: maintain defense, recognize opening, commit to attack or abort, manage recovery. Top player works normally with full offensive tools. Focus on making correct commit-or-abort decisions rather than forcing finishes. 5-minute rounds with role switching.

@@ -4,7 +4,7 @@
 
 ---
 title: "Overhook Extraction | BJJ Technique | BJJ Graph"
-description: "Master Overhook Extraction from New York Top. Step-by-step arm extraction against rubber guard control with corkscrew mechanics and guard passing chains."
+description: "Overhook Extraction gets your arm out of the New York overhook. Set a wide base, point your elbow at your own hip and corkscrew it free, never straight back."
 ---
 
 
@@ -16,7 +16,7 @@ description: "Master Overhook Extraction from New York Top. Step-by-step arm ext
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Overhook Extraction",
-  "description": "Master Overhook Extraction from New York Top. Step-by-step arm extraction against rubber guard control with corkscrew mechanics and guard passing chains.",
+  "description": "Overhook Extraction gets your arm out of the New York overhook. Set a wide base, point your elbow at your own hip and corkscrew it free, never straight back.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -27,7 +27,7 @@ description: "Master Overhook Extraction from New York Top. Step-by-step arm ext
   "@type": "BreadcrumbList",
   "itemListElement": [
     { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bjjgraph.org/" },
-    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions/" },
+    { "@type": "ListItem", "position": 2, "name": "Transitions", "item": "https://bjjgraph.org/Transitions" },
     { "@type": "ListItem", "position": 3, "name": "Overhook Extraction", "item": "https://bjjgraph.org/Transitions/Overhook-Extraction" }
   ]
 }
@@ -44,7 +44,7 @@ description: "Master Overhook Extraction from New York Top. Step-by-step arm ext
   "@type": "DefinedTerm",
   "name": "Overhook Extraction",
   "description": "Overhook Extraction is the New York top player's escape that frees the trapped arm from a deep rubber-guard overhook by corkscrewing the elbow down toward the hip rather than pulling straight back, opening the path to recover posture and pass.",
-  "inDefinedTermSet": "https://bjjgraph.org/Transitions/"
+  "inDefinedTermSet": "https://bjjgraph.org/Transitions"
 }
 </script>
 

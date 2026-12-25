@@ -1,7 +1,7 @@
 {
   "name": "Step Over to Mount",
-  "summary": "Step Over to Mount is a guard pass in which the top player, facing the inverted Inverted Guard, clears the bottom player's transitioning leg and steps directly over the torso to establish Mount, the most dominant top position.",
-  "description": "Learn Step Over to Mount from Inverted Guard in BJJ. Step-by-step passing technique to achieve mount. Success rates: Beginner 30%, Intermediate 50%, Advanced 65%.",
+  "summary": "Step Over to Mount is a guard pass in which the top player, facing the Inverted Guard, clears the bottom player's transitioning leg and steps directly over the torso to establish Mount, the most dominant top position.",
+  "description": "Step Over to Mount beats Inverted Guard while the legs are moving. Hold the near leg, clear the far one, step over and let your hips settle.",
   "tags": [
     "bjj",
     "transition",
@@ -95,7 +95,7 @@
   ],
   "attacker": {
     "name": "Step Over to Mount Attacker",
-    "description": "How to execute Step Over to Mount in BJJ. Attacking perspective with setup, execution steps, and counters.",
+    "description": "Step Over to Mount starts from the top of Inverted Guard. Pin the near leg, lift your lead leg high over their hips and then bring the trailing leg.",
     "overview": "The Step Over to Mount is a direct positional advancement technique used by the top player when facing Inverted Guard. When the bottom player maintains an inverted guard with one leg hooking while the other leg searches for entanglements, a window opens for the top player to clear the secondary leg and step directly over into mount. The technique capitalizes on the asymmetry created when the bottom player commits one leg to attack while the other is momentarily out of position.\n\nThis pass works because the inverted guard's inverted structure relies on both legs working in concert. When the bottom player extends or repositions one leg to thread for a kneebar or ankle lock entry, their remaining hook alone cannot prevent the top player from stepping across. The pass requires precise timing - executing during the transition between leg configurations rather than when both legs are actively engaged.\n\nStrategically, the Step Over to Mount functions as a high-reward option within the broader toolkit for dealing with inverted guards. Unlike the back step pass which creates lateral separation, or the leg drag which redirects the bottom player's legs to one side, the step over commits fully forward through the center line to achieve the most dominant positional outcome. This directness is both its strength and its vulnerability - if the bottom player reads the step over and catches the stepping leg, they can transition into leg entanglements. The technique pairs naturally with leg drag and back step passes as part of a three-option passing system against inverted guard, where each option covers the defensive response to the others.",
     "key_principles": [
       "Time the step over during the bottom player's leg transition, not when both legs are actively controlling",
@@ -392,7 +392,7 @@
   },
   "defender": {
     "name": "Step Over to Mount Defender",
-    "description": "How to defend against Step Over to Mount in BJJ. Recognition cues, defensive options, and escape strategies.",
+    "description": "Stopping Step Over to Mount from Inverted Guard, you can entangle the stepping leg, catch it with a knee shield or invert again to upset their balance.",
     "overview": "Defending the Step Over to Mount from inverted guard bottom requires understanding the specific moments when the top player can exploit your inverted positioning. The step over typically occurs when you have committed one leg to an attack or transition, leaving your remaining hook insufficient to block the pass. Your defensive strategy centers on maintaining bilateral leg engagement, recognizing the step-over initiation early, and converting the top player's committed forward motion into leg entanglement opportunities.\n\nThe critical defensive window is narrow. Once the top player's lead foot clears your hips and lands on the far side, your ability to prevent mount drops dramatically. Effective defense therefore prioritizes early recognition and pre-emptive action over reactive escapes. Your inverted position actually provides a mechanical advantage for catching the stepping leg if you read the attempt early enough - the top player must lift their leg high to clear your hips, and during that lifting phase their base is compromised and your legs are positioned to intercept.\n\nFrom a systems perspective, your defense against the step over should integrate with your overall inverted guard offense. The threat of catching the stepping leg into ashi garami forces the top player to be cautious with the step over, which in turn gives you more time to work your preferred leg attacks and sweeps. When you can make the step over costly for the top player, they are forced into the slower back step and leg drag options, which play more into your preferred engagement range.",
     "key_principles": [
       "Maintain bilateral leg engagement at all times - never leave one leg idle while the other attacks, as this creates the asymmetric window the passer needs",

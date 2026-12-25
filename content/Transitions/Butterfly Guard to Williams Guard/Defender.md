@@ -4,7 +4,7 @@
 
 ---
 title: "Butterfly Guard to Williams Guard Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defend the entry into Williams Guard from Butterfly Guard. Recognition cues, arm-retraction and underhook defenses, and how to pass or stay neutral against the shoulder-lock setup."
+description: "Butterfly Guard to Williams Guard needs your arm. If they overhook it deep, pull your elbow back to your hip, or underhook with the free arm and drive forward."
 ---
 
 
@@ -82,7 +82,7 @@ description: "Defend the entry into Williams Guard from Butterfly Guard. Recogni
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Butterfly Guard to Williams Guard Defender",
-  "description": "Defend the entry into Williams Guard from Butterfly Guard. Recognition cues, arm-retraction and underhook defenses, and how to pass or stay neutral against the shoulder-lock setup.",
+  "description": "Butterfly Guard to Williams Guard needs your arm. If they overhook it deep, pull your elbow back to your hip, or underhook with the free arm and drive forward.",
   "alternateName": ["Butterfly to Shoulder Lock Guard"],
   "isPartOf": {
     "@type": "WebSite",
@@ -108,7 +108,7 @@ description: "Defend the entry into Williams Guard from Butterfly Guard. Recogni
       "@type": "ListItem",
       "position": 2,
       "name": "Transitions",
-      "item": "https://bjjgraph.org/Transitions/"
+      "item": "https://bjjgraph.org/Transitions"
     },
     {
       "@type": "ListItem",

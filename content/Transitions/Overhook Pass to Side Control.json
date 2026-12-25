@@ -1,6 +1,6 @@
 {
   "name": "Overhook Pass to Side Control",
-  "description": "Master the Overhook Pass to Side Control in BJJ. Complete guide to converting whizzer grip into dominant side position through systematic pressure passing.",
+  "description": "The Overhook Pass to Side Control keeps your armpit sealed on their arm. Flatten them with your hips, walk toward their head and clear the legs to Side Control.",
   "summary": "Overhook Pass to Side Control is a pressure-passing transition that exploits the whizzer grip to trap and elevate the opponent's arm, flatten them, walk the hips around their guard, and settle into dominant perpendicular side control.",
   "tags": [
     "bjj",
@@ -105,7 +105,7 @@
   ],
   "attacker": {
     "name": "Overhook Pass to Side Control Attacker",
-    "description": "Master executing the Overhook Pass to Side Control. Systematic guide covering setup, hip mechanics, leg clearance, and consolidation for converting whizzer control into dominant side position.",
+    "description": "Overhook Pass to Side Control flattens them with your hips while the whizzer holds their arm. Walk toward their head, clear the guard and change grips.",
     "overview": "Executing the Overhook Pass to Side Control requires methodical progression through four distinct phases: maintaining the armpit seal, driving forward pressure to flatten the opponent, walking the hips around their guard structure, and consolidating into side control. The pass exploits the mechanical advantage of the overhook by keeping the opponent's arm trapped and elevated throughout the transition, denying them the frames and underhooks needed for effective guard retention. Unlike explosive passing attempts, this technique rewards patient pressure application and systematic positional improvement that gradually eliminates the opponent's defensive options until the pass becomes inevitable. The key insight is that the overhook has already done most of the work by removing one of the opponent's arms from the defensive equation, so the pass itself is about capitalizing on that structural advantage through correct hip positioning and weight distribution rather than speed or athleticism.",
     "key_principles": [
       "Maintain the armpit seal throughout the entire pass - the overhook grip is the foundation that makes all subsequent passing mechanics possible",
@@ -363,7 +363,7 @@
   },
   "defender": {
     "name": "Overhook Pass to Side Control Defender",
-    "description": "Defend the Overhook Pass to Side Control in BJJ. Recognition cues, frame-based defense, sweep counters, and guard recovery techniques to prevent being passed from whizzer control.",
+    "description": "Under the Overhook Pass to Side Control one arm is trapped, so your free arm must frame on their hip. Stay on your side and slide a knee shield in between.",
     "overview": "Defending the Overhook Pass to Side Control requires early recognition and proactive response before the passer can complete the flattening and hip-walking phases that make the pass increasingly difficult to stop. The defender's primary challenge is operating with one arm trapped and elevated by the overhook, which removes a significant portion of their defensive toolkit. Success depends on using the free arm effectively for framing, maintaining hip mobility to create angles, and recognizing the narrow windows where the passer's base is compromised enough to attempt sweeps or guard recovery. The earlier the defense begins in the passing sequence, the higher the success rate - once the passer has achieved the flattening and begun walking their hips, defensive options decrease dramatically with each incremental step they complete.",
     "key_principles": [
       "Recognize the pass initiation early through pressure and hip movement cues before the passer commits to the arc",
