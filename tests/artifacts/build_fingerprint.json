@@ -3,9 +3,9 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "e40c556c2df745274c75f8514f424c22108d723a",
+   "git_head": "197a2fa897c02bcf7b54e99be140336aa09cc4df",
    "inputs": {
-    "tree": "a6acc9147155c9dd58cb6eb88e16e69bddba84ce"
+    "tree": "03e62101d2c78d27a450de8fdec65f38e48b8bc0"
    },
    "package_version": "1.428.0",
    "rows_from": "neural/dist",
@@ -70,8 +70,8 @@
     "sha256": "1e32cfd87fcea9c9e2955da520df48a6a58c8db95f1d4b06153e600edd5d0066"
    },
    "static/neural/app/edge-line.js": {
-    "bytes": 6252,
-    "sha256": "110c75e8df958417f32ee5506bb9d10bb075db404ef1f4608be38f0c53427221"
+    "bytes": 6279,
+    "sha256": "db98a60d762bc1af6165c422a9116c2ed90bf8a1e54c73e01d7185651f49515c"
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
