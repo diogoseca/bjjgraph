@@ -4,7 +4,7 @@
 // ingest and the real `draw()`, on a recording context: what is held to the rule is what the frame DREW, at rest and in every frame of
 // a drag and of a zoom. In the page itself, under a real hand: e2e/journeys/edge-line.spec.ts.
 //
-// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 79 RED (six of them on 25 Dec):
+// MUTANTS of the source, each run through EDGE_LINE_APP or EDGE_LINE_FILE after a neutral control that stayed green, 24 Dec 2026; all 80 RED (seven of them on 25 Dec):
 //   where: the nearest edge wrong · the cards' top no edge · the drawer's edge taken as the screen's, or as the eased one · an edge kept under
 //     a page scrolled over the map · the index taken for a card · a control, a corner button or the place's name not kept clear, or the
 //     name on its usual side alone
@@ -24,7 +24,7 @@
 //   the press: a number lights as a dot · its edge given to a dot lying under it · the second tap goes on · a number shuts the drawer ·
 //     where it was: forgotten, or kept only when it showed more map · the half second for ever, on the map's clock, or anywhere on the map ·
 //     a control under the finger hears the second tap, gets its click, or loses a key's or its own next one · a link there is followed ·
-//     past the wheel's limit · not twice the map · away from its dots · not held
+//     asked before the map is there · past the wheel's limit · not twice the map · away from its dots · not held
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -401,7 +401,7 @@ function hand(f, live = true) {
     stageRollAt: (i) => did.push("a roll at " + a.nodes[i].t), openDossier: (i) => did.push("opened " + a.nodes[i].t), _tapBackground: () => did.push("the bare map's press"), setDeckOpen: (v) => did.push(v ? "drawer open" : "drawer shut") });
   if (live) Object.assign(a, { paused: false, _played: true, _roam: false, optionIdxs: [] });
   a.attachInput();
-  return { did, press: (type, x, y, more = {}) => { for (const fn of on[type]) fn({ type, clientX: x, clientY: y, pointerId: 1, pointerType: "touch", timeStamp: stamp = Math.max(stamp + 1, a.now * 1000), target: a.canvas, button: 0, preventDefault() {}, stopPropagation() {}, ...more }); } };
+  return { did, on, press: (type, x, y, more = {}) => { for (const fn of on[type]) fn({ type, clientX: x, clientY: y, pointerId: 1, pointerType: "touch", timeStamp: stamp = Math.max(stamp + 1, a.now * 1000), target: a.canvas, button: 0, preventDefault() {}, stopPropagation() {}, ...more }); } };
 }
 // (the map moves from the first tap on, so the second finger often comes down where the number has gone: that is the case, not one to skip)
 test("a double tap on a number deals nothing and starts no roll, in a live roll or at rest, wherever the first tap has carried the map", () => {
@@ -441,6 +441,28 @@ test("a finger on a number that the browser gives to a control is the number's w
   assert.equal(seen("click", m.y, t + 100, 0), true, "a key on the control right after it is the control's");
   assert.deepEqual(tap(m.y + 9, t + 300), [false, false], "the second tap where the number was"); assert.equal(shown, 1); assert.deepEqual(h.did, [], "no roll, no page");
   assert.deepEqual(tap(m.y + 40, t + 500), [true, true], "a tap on the control itself, 40 px away"); assert.deepEqual(tap(m.y, t + 1200), [true, true], "and at the same point later");
+});
+test("before the map is there nothing asks it of the edge line: every way in is walked, and once it has landed a number takes a press", () => {
+  // The first press of a visit fetches this file, so on a slow line it is here before the graph's data: a second press there threw. The app alone, without the file, says what
+  // may be asked in that state: whatever it answers, it answers with the file too. The ways in are read, not listed: every listener on the wrap, and every function the file
+  // puts on the app; one that is in neither table fails the test
+  const map = ["nodes", "links", "adj", "cam", "camTarget"], STATES = { "no map": map, "no camera": ["cam", "camTarget"], "no nodes": ["nodes", "links", "adj"] }, box = { closest: () => null }; let walked = 0; const bad = [];
+  const ASKS = { draw: (a) => a.draw(), _pickAt: (a) => a._pickAt(200, 200), _pressSelects: (a) => a._pressSelects(3), _updateHover: (a) => [a._updateHover({ clientX: 200, clientY: 200, target: a.canvas, pointerType: "mouse" }), a._updateHover({ clientX: 200, clientY: 200, target: a.canvas, pointerType: "touch" }, 1)],
+    _nameBlocks: (a) => a._nameBlocks(), _nodeHalfW: (a) => a._nodeHalfW({ r: 4, ty: "positions" }, 1, 1, 0, true), _drawLight: (a) => a._drawLight(a.ctx, { LY: (n) => n.y }) };
+  const INSIDE = ["_edge", "_edgeShow"];   // (asked by a frame that has nodes, and by a press on a number: neither is there before the map)
+  for (const [state, gone] of Object.entries(STATES)) {
+    let kept, own; const [alone, both] = [() => {}, (a) => { const was = new Map(Object.entries(a)); installEdgeLine(a); own = Object.keys(a).filter((k) => typeof a[k] === "function" && a[k] !== was.get(k)); }].map((install) => { let h; const f = stand("side-control", "top", "390x691", (a) => { a.ctx = blank(); h = hand({ a, W: 390, H: 691 }, false); kept = Object.fromEntries(map.map((k) => [k, a[k]])); for (const k of gone) a[k] = undefined; }, install); return { f, a: f.a, h }; });
+    assert.deepEqual(own.filter((k) => !ASKS[k] && !INSIDE.includes(k)), [], "a function of the file's that is not walked");
+    const can = (fn) => { try { fn(); return ""; } catch (e) { return e.message; } }, ask = (what, fn) => { const [p, q] = [alone, both].map((z) => can(() => fn(z))); if (!p) walked++; if (!p && q) bad.push(`${state}, ${what}: ${q}`); if (p && state === "no map" && !what.startsWith("_")) bad.push(`premise: the app alone fails at ${what}: ${p}`); };
+    for (const type of new Set([alone, both].flatMap((z) => Object.keys(z.h.on)))) for (const pointerType of ["touch", "mouse"]) for (const target of ["canvas", "control"])
+      ask(`${type}, ${pointerType} on the ${target}`, ({ a, h }) => { h.press(type, 200, 200, { pointerType, target: target === "canvas" ? a.canvas : box, deltaY: 40, deltaMode: 0, detail: 1, touches: [], changedTouches: [] }); });
+    for (const pointerType of ["touch", "mouse"]) for (const [what, hands] of [["a drag", [1]], ["a pinch", [1, 2]]]) ask(`${what}, ${pointerType}`, ({ a, h }) => { for (const [type, d] of [["pointerdown", 0], ["pointermove", 9], ["pointermove", 40], ["pointerup", 40]]) for (const pointerId of hands) h.press(type, 150 * pointerId + d, 200, { pointerType, pointerId }); a.draw(); });
+    ask("resize", ({ a }) => a.resize()); for (const [k, fn] of Object.entries(ASKS)) ask(k, ({ a }) => fn(a));
+    // ...and it lands
+    const { a, f, h } = both; Object.assign(a, kept); a._cancelGraphInput(); let shown = 0; a._edgeShow = () => { shown++; }; const m = f.rest().marks.find((q) => q.count > 1); assert.ok(m, `${state}: the marks come with the map`);
+    a.now += 2; h.press("pointerdown", m.x, m.y); h.press("pointerup", m.x, m.y); assert.equal(shown, 1, `${state}: then a number takes a press`);
+  }
+  assert.ok(walked > 80, `premise: ${walked} ways in that the app alone answers`); assert.deepEqual(bad, []);
 });
 test("a number pressed beside the open drawer leaves it open", () => {
   let h; const f = stand("side-control", "top", "1280x800", (a) => { drawer(a, 1); a.cards = [B(560, 330, 1130, 560), B(560, 575, 1130, 1200)]; h = hand({ a, W: 1280, H: 800 }, false); }), { a } = f, m = f.rest().marks.find((q) => q.count > 1); assert.ok(m, "premise: a number");
