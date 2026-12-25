@@ -280,7 +280,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura attack when applied from flattened half guard?",
-        "answer": "The Kimura primarily attacks the shoulder joint through forced internal rotation beyond its normal range of motion. The specific structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments that stabilize the shoulder capsule, and the glenoid labrum. Secondary stress is placed on the bicep tendon at its attachment point. The flattened position amplifies these forces because the opponent cannot use hip movement to relieve the rotational pressure on the joint.",
+        "answer": "The Kimura primarily attacks the shoulder joint through internal rotation to the end of its range of motion. The specific structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments that stabilize the shoulder capsule, and the glenoid labrum. Secondary stress is placed on the bicep tendon at its attachment point. The flattened position amplifies these forces because the opponent cannot use hip movement to relieve the rotational pressure on the joint.",
         "safety_critical": false,
         "answer_line": "Shoulder joint, internal rotation",
         "distractors": {

@@ -212,7 +212,7 @@
         "step_number": 7,
         "action": "Apply Progressive Armbar Extension",
         "description": "Pull the captured wrist tight to your chest with both hands while elevating your hips upward into the back of the opponent's elbow. The extension pressure comes from hip bridge mechanics, not arm pulling. Raise hips smoothly and progressively; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap without bouncing or jerking.",
-        "timing": "2-4 seconds of progressive pressure—never rush the finish"
+        "timing": "2-4 seconds, slowly, then hold"
       }
     ],
     "common_counters": [
@@ -645,7 +645,7 @@
       },
       {
         "action": "Stack forward by driving weight onto the attacker once the leg is over your head",
-        "when_to_use": "After the attacker has swung the leg over but before they have elevated hips for the finish",
+        "when_to_use": "After the attacker has swung the leg over but before they have elevated hips for the finish, and while your arm is still bent",
         "targets_outcome": "Gift Wrap/Top",
         "if_successful": "Compresses the attacker's hips and prevents the bridge needed for the finishing extension, potentially allowing you to work free",
         "risk": "If the attacker angles away from the stack, your forward weight commitment can actually extend your arm further"
@@ -654,7 +654,7 @@
     "escape_paths": [
       "Turn toward the attacker before the leg crosses your face, collapsing the armbar angle and recovering to a scramble or guard position",
       "Stack forward and drive your weight onto the attacker to prevent hip elevation, then work to extract the arm while maintaining forward pressure",
-      "Hitchhiker escape by rotating toward the trapped arm and spinning your elbow out of the hyperextension plane, though this is harder with the gift wrap limiting support from the trapped arm"
+      "While your arm is still bent: hitchhiker escape by rotating toward the trapped arm and spinning your elbow out of the hyperextension plane, though this is harder with the gift wrap limiting support from the trapped arm"
     ],
     "favorable_outcomes": [
       {

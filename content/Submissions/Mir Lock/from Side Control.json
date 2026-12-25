@@ -209,7 +209,7 @@
       {
         "step_number": 5,
         "action": "Elevate the elbow while maintaining wrist control",
-        "description": "Using your figure-four grip, lift the opponent's elbow upward and slightly away from the mat while keeping their wrist controlled and driving it toward the mat. This creates the hyperextension angle at the shoulder joint. The elevation should be progressive and controlled - imagine lifting their elbow 2-3 inches off the mat rather than yanking it upward violently.",
+        "description": "Using your figure-four grip, lift the opponent's elbow upward and slightly away from the mat while keeping their wrist controlled and driving it toward the mat. This creates the hyperextension angle at the shoulder joint. If the shoulder resists firmly here, stop and hold. The elevation should be progressive and controlled - imagine lifting their elbow 2-3 inches off the mat rather than yanking it upward violently.",
         "timing": "3-4 seconds progressive elevation"
       },
       {
@@ -439,7 +439,7 @@
       },
       {
         "question": "Which signs show the Mir Lock is nearing the breaking point and a tap is coming?",
-        "answer": "Key indicators include: the opponent's face showing visible strain or pain, their body tensing significantly, audible grunting or sharp breathing, cessation of defensive movement as they focus on the joint pressure, and subtle attempts to relieve pressure by turning the shoulder or adjusting their body. The arm may also begin to rotate more freely as the muscles fail to protect the joint. Crucially, in training you should never reach the actual breaking point - at these early indicators stop adding pressure, hold and wait for the tap. A sound of distress is a tap: let go at once.",
+        "answer": "Key indicators include: the opponent's face showing visible strain or pain, their body tensing significantly, audible grunting or sharp breathing, cessation of defensive movement as they focus on the joint pressure, and subtle attempts to relieve pressure by turning the shoulder or adjusting their body. If the arm suddenly turns more freely, the muscles no longer protect the joint: let go at once. Crucially, in training you should never reach the actual breaking point - at these early indicators stop adding pressure, hold and wait for the tap. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Strain, tensing, grunt, stops moving",
         "distractors": {
@@ -528,7 +528,7 @@
       "Keep elbows tight to your torso at all times when under side control to prevent arm isolation",
       "Recognize the arm capture and figure-four grip setup early before the submission is locked",
       "Fight the grip before the elbow elevation - once the elbow is lifted, defensive options narrow dramatically",
-      "Use explosive bridging timed with the attacker's weight shift to create escape angles",
+      "Before the elbow is lifted, use explosive bridging timed with the attacker's weight shift to create escape angles",
       "Turn your body toward the trapped arm to reduce the hyperextension angle on the shoulder",
       "Tap early and decisively - the Mir Lock can cause catastrophic injury with minimal warning once the breaking angle is achieved",
       "Chain defensive responses together rather than relying on a single escape attempt"
