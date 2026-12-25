@@ -41,7 +41,7 @@
     "gi": 58,
     "nogi": 58
   },
-  "overview": "Gift Wrap Control is a powerful arm-trapping technique that transforms the already dominant Kuzure Kesa Gatame position into an even more controlling configuration. By wrapping the opponent's far arm across their own throat and securing it with your grip, you eliminate their primary defensive tool while creating multiple submission and transition opportunities. This technique represents a critical evolution in pinning control, moving beyond simple pressure maintenance to active limb immobilization.\n\nThe strategic value of the Gift Wrap lies in its dual function as both a control enhancement and a submission platform. Once established, the wrapped arm prevents effective framing, eliminates bridge power (since the opponent cannot post), and creates immediate access to chokes, back takes, and mounted attacks. The position exemplifies the principle of using the opponent's own body against them—their trapped arm becomes a lever that restricts their movement and breathing while exposing their neck and back.\n\nIn competition and training contexts, the Gift Wrap serves as a transitional hub position. From here, you can advance to mount with virtually no resistance, take the back by rolling the opponent toward their trapped arm, or finish with collar chokes and arm attacks. Understanding when and how to establish this control—particularly reading the opponent's defensive arm positioning—separates intermediate practitioners from advanced ones who can systematically shut down escape attempts.",
+  "overview": "Gift Wrap Control is a powerful arm-trapping technique that transforms the already dominant Kuzure Kesa Gatame position into an even more controlling configuration. By wrapping the opponent's far arm across their own throat and securing it with your grip, you eliminate their primary defensive tool while creating multiple submission and transition opportunities. This technique represents a critical evolution in pinning control, moving beyond simple pressure maintenance to active limb immobilization.\n\nThe strategic value of the Gift Wrap lies in its dual function as both a control enhancement and a submission platform. Once established, the wrapped arm prevents effective framing, eliminates bridge power (since the opponent cannot post), and creates immediate access to chokes, back takes, and mounted attacks. The position exemplifies the principle of using the opponent's own body against them—their trapped arm becomes a lever that restricts their movement while exposing their neck and back.\n\nIn competition and training contexts, the Gift Wrap serves as a transitional hub position. From here, you can advance to mount with virtually no resistance, take the back by rolling the opponent toward their trapped arm, or finish with collar chokes and arm attacks. Understanding when and how to establish this control—particularly reading the opponent's defensive arm positioning—separates intermediate practitioners from advanced ones who can systematically shut down escape attempts.",
   "related_content": [
     {
       "name": "Kuzure Kesa Gatame",
@@ -111,7 +111,7 @@
       {
         "step_number": 3,
         "action": "Thread arm across throat",
-        "description": "Pull opponent's wrist toward their near shoulder while your chest pins their elbow. Their forearm should cross directly over their throat, with their elbow pointing toward their trapped-arm side."
+        "description": "Pull opponent's wrist toward their near shoulder while your chest pins their elbow. Their forearm should cross their neck under the chin, without pressing on the windpipe, with their elbow pointing toward their trapped-arm side."
       },
       {
         "step_number": 4,
@@ -126,7 +126,7 @@
       {
         "step_number": 6,
         "action": "Tighten and settle",
-        "description": "Squeeze your elbows together to compress the wrap while resettling your hip pressure. The opponent should feel significant pressure across their throat from their own arm, plus restricted breathing from your hip."
+        "description": "Squeeze your elbows together to compress the wrap while resettling your hip pressure. The opponent should feel that their arm is held close and cannot come back. It is a hold, not a choke: keep the forearm off the windpipe and leave their breath free."
       }
     ],
     "common_counters": [
@@ -168,8 +168,8 @@
       },
       {
         "error": "Wrapping arm across opponent's chest instead of throat",
-        "consequence": "Significantly reduced control effectiveness—opponent can still breathe and create frames",
-        "correction": "Ensure wrapped forearm crosses directly over throat line, applying pressure to trachea area"
+        "consequence": "Significantly reduced control effectiveness—opponent can still straighten the arm and create frames",
+        "correction": "Ensure wrapped forearm crosses high, under the chin and against the side of the neck, and does not press on the windpipe"
       },
       {
         "error": "Head positioned above opponent rather than past their far shoulder",
@@ -256,8 +256,8 @@
       },
       {
         "question": "Gift Wrap: what does crossing their throat do that the chest does not?",
-        "answer": "Crossing the throat maximizes control by restricting breathing and creating discomfort that limits defensive movement. Chest placement allows relatively free breathing and space to work frames. The throat position also sets up collar chokes and adds psychological pressure that makes opponents more likely to give up position.",
-        "answer_line": "Restricts breath, limits defense",
+        "answer": "Crossing high at the neck maximizes control because the arm stays folded and can neither straighten nor frame. Chest placement leaves space to work frames. The high position also sets up collar chokes and the back. It is a hold, not a choke: keep the forearm off the windpipe and leave their breath free.",
+        "answer_line": "Keeps the arm folded, no frames",
         "distractors": {
           "plausible": [
             "Chest wrap controls better",
@@ -581,7 +581,7 @@
     },
     {
       "variant_name": "Deep Gift Wrap (Shoulder Lock Variation)",
-      "description": "Thread arm deeper so opponent's wrist reaches past their near shoulder. This creates shoulder lock pressure in addition to control, potentially finishing without further transition.",
+      "description": "Thread arm deeper so opponent's wrist reaches past their near shoulder. This creates shoulder lock pressure in addition to control. Go slowly to the first firm resistance, hold there, wait for the tap and let go at once.",
       "when_to_use": "Against flexible opponents who tolerate standard wrap pressure without tapping"
     }
   ],

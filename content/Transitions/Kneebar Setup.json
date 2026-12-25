@@ -156,19 +156,19 @@
       {
         "counter": "Opponent grabs their own leg and pulls knee toward chest to relieve pressure",
         "effectiveness": "Medium",
-        "your_response": "Increase hip elevation and pull ankle harder, or if grip is strong, switch to inside heel hook by rotating and attacking the now-exposed heel",
+        "your_response": "Hold the leg and straighten it slowly with your hips, or if grip is strong, switch to inside heel hook by rotating and attacking the now-exposed heel",
         "targets_outcome": "Outside Ashi-Garami/Bottom"
       },
       {
         "counter": "Opponent rolls through the kneebar attempting to relieve pressure and escape",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll maintaining leg control, often ending in a mounted or top position kneebar with improved leverage",
+        "your_response": "Follow the roll maintaining leg control and without pressure on the knee, often ending in a mounted or top position kneebar with improved leverage",
         "targets_outcome": "Kneebar Control/Top"
       },
       {
         "counter": "Opponent posts with free leg and creates distance by pushing away, then extracts trapped leg",
         "effectiveness": "Low",
-        "your_response": "Maintain ankle control and follow their retreat, using their pushing momentum to increase extension pressure on the knee",
+        "your_response": "Maintain ankle control and follow their retreat with your hips; do not let their push straighten the knee against you, and go on slowly once both of you are still",
         "targets_outcome": "Half Guard/Bottom"
       }
     ],
@@ -327,7 +327,7 @@
       },
       {
         "question": "Your opponent begins rolling through your kneebar attempt—should you release or follow?",
-        "answer": "Follow the roll while maintaining ankle and leg control. Rolling often improves your position rather than escaping the submission—you may end up in a mounted or top-position kneebar with superior leverage. Release only if maintaining control would expose you to counter attack or injury.",
+        "answer": "Follow the roll while maintaining ankle and leg control, without pressure on the knee until both of you are still. Rolling often improves your position rather than escaping the submission—you may end up in a mounted or top-position kneebar with superior leverage. Release only if maintaining control would expose you to counter attack or injury.",
         "answer_line": "Follow the roll, keep control",
         "distractors": {
           "plausible": [
@@ -368,7 +368,7 @@
         }
       }
     ],
-    "safety_considerations": "The kneebar attacks the knee joint through hyperextension, which can cause severe ligament damage (ACL, PCL, MCL) if applied too quickly or without proper control. In training, apply pressure gradually and progressively—never explosively. Partners should tap early when they feel the extension begin, not wait for pain. The knee joint gives no reliable warning before injury occurs. Avoid this technique if your partner has pre-existing knee injuries. Never attempt to straighten a bent knee by force. When drilling, establish clear communication about pressure levels. In competition, be prepared for opponents who do not tap—release rather than cause permanent injury. This technique should only be trained in environments where leg locks are permitted and partners understand the risks involved.",
+    "safety_considerations": "The kneebar attacks the knee joint through hyperextension, which can cause severe ligament damage (ACL, PCL, MCL) if applied too quickly or without proper control. Apply pressure gradually and progressively—never explosively. Partners should tap early when they feel the extension begin, not wait for pain. The knee joint gives no reliable warning before injury occurs. Avoid this technique if your partner has pre-existing knee injuries. Never attempt to straighten a bent knee by force. When drilling, establish clear communication about pressure levels. In competition, be prepared for opponents who do not tap—release rather than cause permanent injury. This technique should only be trained in environments where leg locks are permitted and partners understand the risks involved.",
     "clips": []
   },
   "defender": {
@@ -561,7 +561,7 @@
     },
     {
       "variant_name": "Belly-Down Kneebar Finish",
-      "description": "After securing kneebar control, roll to your stomach while maintaining ankle control, finishing the kneebar from a prone position with increased hip pressure and control.",
+      "description": "After securing kneebar control, turn to your stomach while maintaining ankle control and without pressure on the knee. Finish the kneebar slowly from a prone position once both of you are still, until the leg is straight or gives no more.",
       "when_to_use": "When opponent is rolling or resisting supine kneebar, or to prevent their rolling escape"
     },
     {

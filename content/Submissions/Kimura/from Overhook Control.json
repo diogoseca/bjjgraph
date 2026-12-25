@@ -46,7 +46,7 @@
         "recovery_time": "6-12 weeks for strain, 3-6 months for rupture"
       }
     ],
-    "application_speed": "SLOW and progressive - 3-5 seconds minimum in training, allowing partner time to recognize danger and tap",
+    "application_speed": "SLOW and progressive - 3-5 seconds minimum, allowing partner time to recognize danger and tap",
     "tap_signals": [
       "Verbal tap (saying 'tap' or making any verbal distress sound)",
       "Physical hand tap (multiple taps with free hand)",
@@ -72,7 +72,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Standing Overhook Kimura",
-      "description": "From standing clinch with overhook established, drop your level while maintaining the armpit seal, capture the wrist with your free hand, and sit through to the mat to finish. The standing version uses gravity and your bodyweight dropping to assist the grip transition and generates finishing torque through hip rotation on the ground.",
+      "description": "From standing clinch with overhook established, drop your level while maintaining the armpit seal, capture the wrist with your free hand, and sit through to the mat to finish. In the standing version, go to the ground slowly with the grip only holding the arm, and turn it only once both of you are settled.",
       "when_to_use": "When you have a strong overhook in the clinch and opponent is resisting takedown attempts by pulling their arm back"
     },
     {
@@ -199,7 +199,7 @@
       {
         "step_number": 5,
         "action": "Adjust hip position for torque generation",
-        "description": "Sprawl your hips away from their body or step over with your far leg to create the angle needed for rotational torque. Your hips should be close to their trapped shoulder with your bodyweight driving through the figure-four grip. If standing or on turtle, drop your level so your hips are below their shoulder line. The angle between your body and theirs determines your mechanical advantage.",
+        "description": "Sprawl your hips away from their body or step over with your far leg to create the angle needed for rotational torque. Your hips should be close to their trapped shoulder with your bodyweight on the shoulder and not on the grip. If standing or on turtle, drop your level so your hips are below their shoulder line. The angle between your body and theirs determines your mechanical advantage.",
         "timing": "1-2 seconds"
       },
       {
@@ -211,7 +211,7 @@
       {
         "step_number": 7,
         "action": "Complete the finish with progressive pressure",
-        "description": "As you feel resistance increase, slow down; never jerk or spike. If opponent attempts to roll, follow their rotation while maintaining the figure-four and hip angle. At firm resistance in the joint, hold there and wait for the tap or verbal submission. In training, apply pressure slowly enough that your partner has clear time to recognize danger and tap before any structural damage occurs.",
+        "description": "As you feel resistance increase, slow down; never jerk or spike. If opponent attempts to roll, follow their rotation while maintaining the figure-four and hip angle. At firm resistance in the joint, hold there and wait for the tap or verbal submission. Apply pressure slowly enough that your partner has clear time to recognize danger and tap before any structural damage occurs.",
         "timing": "2-5 seconds"
       }
     ],
@@ -225,13 +225,13 @@
       {
         "counter": "Opponent straightens their arm and extends it to prevent the bend needed for figure-four",
         "effectiveness": "Medium",
-        "your_response": "Use your bodyweight to collapse their extended arm by driving your shoulder into their elbow. Once the arm bends, immediately lock the figure-four. A fully extended arm is actually vulnerable to an Americana-style finish if you redirect the rotation.",
+        "your_response": "Do not press on the elbow of a straight arm. Keep the overhook tight and your weight on their shoulder until the arm bends again, then lock the figure-four. If the arm stays straight, stay in overhook control or change to another attack.",
         "targets_outcome": "Overhook Control/Top"
       },
       {
         "counter": "Opponent pulls guard and uses closed guard to control your posture and prevent finishing mechanics",
         "effectiveness": "Medium",
-        "your_response": "If they pull closed guard before you establish the figure-four, the Kimura attempt is largely neutralized from top. Disengage the submission attempt, posture up to break their guard, and work to pass. If the figure-four is already locked, posture up within their guard and stack them to finish.",
+        "your_response": "If they pull closed guard before you establish the figure-four, the Kimura attempt is largely neutralized from top. Disengage the submission attempt, posture up to break their guard, and work to pass. If the figure-four is already locked, posture up within their guard and finish slowly from there, without stacking them.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -255,7 +255,7 @@
       {
         "error": "Attempting to finish using only arm strength without engaging hips and body positioning",
         "consequence": "Insufficient torque to complete the rotation against a resisting opponent. Forearms fatigue rapidly while opponent's larger shoulder muscles resist effectively. Finish rate drops significantly.",
-        "correction": "Position your hips close to their trapped shoulder and use hip rotation and bodyweight to drive the finishing pressure. Sprawl away or step over to create the mechanical angle. The finish is a whole-body movement, not an arm isolation exercise."
+        "correction": "Position your hips close to their trapped shoulder and use slow hip rotation for the finishing pressure. Sprawl away or step over to create the mechanical angle. The finish is a whole-body movement, not an arm isolation exercise."
       },
       {
         "error": "Pulling the arm straight upward instead of rotating it behind opponent's back first",
@@ -270,7 +270,7 @@
       {
         "error": "Applying the submission with jerky or explosive movements during training",
         "consequence": "Shoulder injuries including rotator cuff tears and labral damage that require months of recovery and potentially surgery. Destroys trust with training partners.",
-        "correction": "Apply smooth, progressive rotational pressure over 3-5 seconds minimum in training. The shoulder joint provides very little warning between discomfort and structural failure. Controlled application is a non-negotiable safety requirement."
+        "correction": "Apply smooth, progressive rotational pressure over 3-5 seconds minimum. The shoulder joint provides very little warning between discomfort and structural failure. Controlled application is a non-negotiable safety requirement."
       }
     ],
     "training_progressions": [
@@ -348,7 +348,7 @@
       },
       {
         "question": "How does hip position create mechanical advantage when finishing the Kimura from overhook control?",
-        "answer": "Your hips must be close to their trapped shoulder and positioned perpendicular to their body to maximize rotational torque. If your hips are too far away, you lose leverage and must rely on arm strength. If your hips are parallel to theirs instead of perpendicular, the rotational angle is reduced. Sprawling your hips away from their body while keeping them close to the shoulder creates the ideal angle where your bodyweight and hip rotation drive the figure-four through the finishing arc.",
+        "answer": "Your hips must be close to their trapped shoulder and positioned perpendicular to their body to maximize rotational torque. If your hips are too far away, you lose leverage and must rely on arm strength. If your hips are parallel to theirs instead of perpendicular, the rotational angle is reduced. Sprawling your hips away from their body while keeping them close to the shoulder creates the ideal angle where slow hip rotation takes the figure-four through the finishing arc.",
         "safety_critical": false,
         "answer_line": "Hips close & perpendicular",
         "distractors": {
