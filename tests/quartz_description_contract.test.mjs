@@ -13,9 +13,15 @@
 // plausible, wrong site.
 //
 // THE 150 IN THIS FILE IS THE CONTRACT'S NUMBER, not a copy of an implementation detail:
-// `defaultOptions.descriptionLength = 150` and `Plugin.Description()` at `quartz.config.ts:124`
-// is the ONLY instantiation in the tree, with no arguments. Test 1 derives the expected word
-// count FROM that number rather than hard-coding the answer, so the rule is what is asserted.
+// `defaultOptions.descriptionLength = 150` and the `Plugin.Description()` inside
+// `quartz.config.ts`'s `DescriptionAsWritten` is the ONLY instantiation in the tree, with no
+// arguments. Test 1 derives the expected word count FROM that number rather than hard-coding the
+// answer, so the rule is what is asserted.
+//
+// SINCE v1.426.3 THE RULE IS FOR BODY TEXT ONLY. `DescriptionAsWritten` puts a page's own
+// (frontmatter) description back after the plugin's step. Until then 470 of 4,539 pages closed a
+// complete description with " ...", and two cases here pinned that treatment of an authored text
+// (a full stop added, a link's scheme stripped). They say the opposite now.
 //
 // WHAT THIS FILE DOES NOT CLAIM (§6.9):
 //  · It does not assert the exact character length at which branch A takes over. Measured, the
@@ -29,14 +35,21 @@
 //
 // MUTANTS RUN, all killed, `description.ts` restored byte-identical after each and confirmed by
 // `npm run validate:frozen-surfaces`:
+//   (DS-A to DS-H: the plugin's own rule, numbered as the tests stood before v1.426.3)
 //   DS-A  `descriptionLength` 150 -> 5                      -> RED (test 1)  <- the known survivor
 //   DS-B  `descriptionLength` 150 -> 500                    -> RED (test 1)
 //   DS-C  branch A's `finalDesc.push("...")` removed        -> RED (test 2)
 //   DS-D  branch B's `.` re-append removed                  -> RED (test 3)
 //   DS-E  `frontMatterDescription ?? text` -> `text`        -> RED (test 4)
+//         SURVIVES since v1.426.3: the page's own words come back whatever the plugin chose, so
+//         this mutant changes no output any more.
 //   DS-F  `escapeHTML(...)` dropped from `text`             -> RED (test 5)
 //   DS-G  `replaceExternalLinks` default true -> false      -> RED (test 6)
 //   DS-H  Description moved BEFORE SchemaExtractor in quartz.config.ts -> RED (test 7)
+// and of `DescriptionAsWritten` (v1.426.3), each RED on the cases named:
+//   its step removed, or run before the plugin's own  -> the four "EXACTLY AS WRITTEN" cases
+//   its step without `?? file.data.description`       -> tests 1 to 3 and "THE SAME TEXT AS A BODY"
+//   its text cut at 150 characters                    -> "one long sentence", "a sentence after ..."
 import { test } from "node:test"
 import assert from "node:assert/strict"
 import { harnessAvailable, runPipeline } from "./_quartz_pipeline.mjs"
@@ -110,6 +123,40 @@ test("FRONTMATTER description WINS over body text", async (t) => {
   console.log(`  coverage: both fields on one page, from different sources`)
 })
 
+// A PAGE'S OWN DESCRIPTION GOES OUT AS WRITTEN. The four fixtures are the four things
+// `description.ts` does to any text it is given: dots after a first sentence of 150 characters or
+// more, nothing after the sentence that crosses 150, a full stop at the end, no scheme on a link.
+const OWN = {
+  "one long sentence":
+    "Study BJJ positions from both sides, choose a useful next goal, and tell practical control " +
+    "from the actions that competition points reward in a match, with drills for each.",
+  "a sentence after the 150th character":
+    "The first sentence of this fixture stays below the limit at which a text from the body " +
+    "stops. The second one is long enough to carry the count well past that limit. The third one " +
+    "still belongs to the page.",
+  "no full stop": "Explore the graph as an expandable tree",
+  "a link with its scheme": "Read https://example.com/a/b?c=d first.",
+}
+
+for (const [what, own] of Object.entries(OWN)) {
+  test(`A PAGE'S OWN description GOES OUT EXACTLY AS WRITTEN: ${what}`, async (t) => {
+    if (skip) return t.skip("harness unavailable")
+    const d = await data(`description: ${JSON.stringify(own)}\n`, "Body text here.")
+    assert.equal(d.description, own)
+  })
+}
+
+test("THE SAME TEXT AS A BODY keeps the body's rule: dots, and nothing after the limit", async (t) => {
+  if (skip) return t.skip("harness unavailable")
+  const long = OWN["one long sentence"]
+  const fromBody = (await data("", long)).description
+  assert.match(fromBody, / \.\.\.$/, "a long first sentence taken from the body still ends in dots")
+  const cut = (await data("", OWN["a sentence after the 150th character"])).description
+  assert.match(cut, /past that limit\.$/, "and the body's later sentences still stay out")
+  // `description:` with nothing after it is no description: YAML reads null, and the body speaks.
+  assert.equal((await data("description:\n", long)).description, fromBody)
+})
+
 test("escapeHTML APPLIES TO `text` AND NOT TO A FRONTMATTER description — incumbent", async (t) => {
   if (skip) return t.skip("harness unavailable")
   // The asymmetry is real and is reproduced, not corrected (D-03). `text` is escaped because it
@@ -122,20 +169,19 @@ test("escapeHTML APPLIES TO `text` AND NOT TO A FRONTMATTER description — incu
   const fromFm = await data('description: "5 < 6 & 7 > 2"\n', "Body.")
   assert.equal(
     fromFm.description,
-    "5 < 6 & 7 > 2.",
+    "5 < 6 & 7 > 2",
     "an AUTHORED description is never passed through escapeHTML — only `text` is",
   )
   console.log(`  coverage: both sides of the escaping asymmetry`)
 })
 
-test("replaceExternalLinks — the scheme is stripped in BOTH text and frontmatter", async (t) => {
+test("replaceExternalLinks — the scheme is stripped from the body's text", async (t) => {
   if (skip) return t.skip("harness unavailable")
   const fromBody = await data("", "Visit https://example.com/a/b now.")
   assert.match(fromBody.text, /Visit example\.com\/a\/b now\./, "`text` loses the scheme")
   assert.doesNotMatch(fromBody.text, /https:\/\//, "…entirely")
-  const fromFm = await data('description: "See https://example.com/a/b"\n', "Body.")
-  assert.match(fromFm.description, /See example\.com\/a\/b\./, "so does an authored description")
-  console.log(`  coverage: urlRegex on both inputs (replaceExternalLinks defaults true)`)
+  assert.match(fromBody.description, /Visit example\.com\/a\/b now\./, "…and so does a description taken from it")
+  console.log(`  coverage: urlRegex on the body (replaceExternalLinks defaults true); an authored link keeps its scheme, above`)
 })
 
 test("ORDER — SchemaExtractor runs FIRST, so hoisted JSON-LD never enters searchable text", async (t) => {
