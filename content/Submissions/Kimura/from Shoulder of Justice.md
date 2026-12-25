@@ -222,7 +222,7 @@ Strategically, this submission creates a powerful dilemma: the opponent must cho
 
 - **Transition weight for rotational clearance**: Release your shoulder pressure from their jaw and sit your hips back slightly to create the rotation...
 
-- **Apply controlled finishing rotation**: Drive their hand in a slow, controlled arc toward their opposite hip. The rotation forces internal r...
+- **Apply controlled finishing rotation**: Drive their hand in a slow, controlled arc toward their opposite hip. The arc turns the shoulder inw...
 
 - **Counter clasped-hands defense or secure the tap**: If the opponent clasps their hands together to resist the rotation, step your far leg over their hea...
 
@@ -302,7 +302,7 @@ Strategically, this submission creates a powerful dilemma: the opponent must cho
 **Traditional Paint-Brush Kimura**: Standard finish rotating the opponent's forearm behind their back toward the opposite hip. The attacker maintains side position with their chest over the opponent while driving the figure-four rotation using upper body torque and hip pressure. (When to use: When you have a secure figure-four grip and the opponent is not clasping their hands or has weak grip defense)
 
 
-**Belly-Down Kimura Finish**: Step the far leg over the opponent's head and drop to a belly-down position to generate significantly greater rotational leverage. The prone position uses hip extension and full body weight to break even the strongest clasped-hands defense. (When to use: When the opponent clasps their hands together to defend and the traditional finish lacks sufficient leverage to break the grip)
+**Belly-Down Kimura Finish**: Step the far leg over the opponent's head and drop to a belly-down position to generate significantly greater rotational leverage. The prone position uses hip extension to open a clasped-hands defense. Go slowly, and stop the moment the hands come apart. (When to use: When the opponent clasps their hands together to defend and the traditional finish lacks sufficient leverage to break the grip)
 
 
 **Kimura to Back Take**: Use the kimura grip as a control handle to rotate the opponent to their side or stomach, then release the submission grip and transition to back control with hooks. The figure-four grip prevents the opponent from defending the rotation. (When to use: When the opponent successfully defends the submission finish but you maintain the grip and can use it to manipulate their body position)

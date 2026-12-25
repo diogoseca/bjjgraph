@@ -57,7 +57,7 @@ description: "Your crossface and underhook set up the Belly Down Armbar from Sid
     {
       "@type": "HowToStep",
       "name": "Apply controlled extension for the finish",
-      "text": "Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. Never jerk or spike the extension.",
+      "text": "Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure slowly, and when the arm is straight or gives no more before that, hold there and wait for the tap. Never jerk or spike the extension.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Your crossface and underhook set up the Belly Down Armbar from Sid
       "name": "Belly down armbar from side control: which joint does it attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The technique primarily attacks the elbow joint through hyperextension, targeting the ulnar collateral ligament and the joint capsule. The belly down position creates a fulcrum at the elbow by positioning the hip bones directly against the elbow crease while pulling the wrist in the opposite direction, generating extension force that exceeds the joint's physiological range of motion."
+        "text": "The technique primarily attacks the elbow joint through hyperextension, targeting the ulnar collateral ligament and the joint capsule. The belly down position creates a fulcrum at the elbow by positioning the hip bones directly against the elbow crease while pulling the wrist in the opposite direction, which straightens the arm; past straight the joint is hyperextended."
       }
     },
     {
@@ -226,7 +226,7 @@ description: "Your crossface and underhook set up the Belly Down Armbar from Sid
 
 <section id="overview" class="content-section">
 
-Attacking the belly down armbar from side control requires methodical arm isolation before committing to the rotation. The side control position provides a stable platform where you can work systematically to separate one arm from the opponent's defensive structure using crossface pressure, underhook manipulation, or kimura grip conversions. The critical moment is the transition from side control to the prone armbar position, where you must step over the head while maintaining constant wrist control. Once belly down with the arm trapped between your thighs and the elbow positioned against your hips, the finish is nearly inevitable because the opponent cannot stack, bridge, or rotate to relieve pressure. Your body weight dropping directly onto the hyperextension line makes this one of the most mechanically efficient armbar finishes in the entire art.
+Attacking the belly down armbar from side control requires methodical arm isolation before committing to the rotation. The side control position provides a stable platform where you can work systematically to separate one arm from the opponent's defensive structure using crossface pressure, underhook manipulation, or kimura grip conversions. The critical moment is the transition from side control to the prone armbar position, where you must step over the head while maintaining constant wrist control. Once belly down with the arm trapped between your thighs and the elbow positioned against your hips, the finish is nearly inevitable because the opponent cannot stack, bridge, or rotate to relieve pressure. Your body weight lies directly on the line of the elbow, so press slowly and never drop onto it.
 
 **From Position**: [[Positions/Side Control]] (Top)
 
@@ -316,7 +316,7 @@ Attacking the belly down armbar from side control requires methodical arm isolat
 4. **Step over the head**: With the wrist secured tightly against your chest, post your far foot over the opponent's face and head, placing it on the far side of their head. Drive your shin and foot into the mat, using the weight of your leg across their face to prevent them from sitting up or following your movement. Keep your grip tight throughout this transition. (Timing: 1-2 seconds)
 5. **Rotate to belly down position**: Pivot on your knees to face the mat, rotating your body so that your chest faces downward with the opponent's arm trapped between your thighs. The elbow joint must be positioned directly against your hip line. Squeeze your knees together firmly around the opponent's upper arm to create a vice grip that prevents extraction. (Timing: 1-2 seconds)
 6. **Secure the prone control**: Settle your weight onto the trapped arm with your hips heavy and your chest flat toward the mat. The opponent's thumb should point toward the ceiling with the elbow crease facing your hips. Adjust your knee squeeze and hip position until the arm is completely immobilized with no slack in any direction. (Timing: 1-2 seconds)
-7. **Apply controlled extension for the finish**: Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. Never jerk or spike the extension. (Timing: 2-5 seconds, slow and controlled)
+7. **Apply controlled extension for the finish**: Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure slowly, and when the arm is straight or gives no more before that, hold there and wait for the tap. Never jerk or spike the extension. (Timing: 2-5 seconds, slow and controlled)
 
 
 </section>
@@ -343,7 +343,7 @@ Attacking the belly down armbar from side control requires methodical arm isolat
 - **Opponent clasps hands together to prevent arm isolation** (Effectiveness: High) - Your Response: Attack the kimura grip to separate the hands, or switch to attacking the other arm. You can also drive your knee into the gap between their clasped hands to wedge them apart. → Leads to [[Positions/Side Control]]
 - **Opponent turns into you and recovers half guard during the step-over** (Effectiveness: Medium) - Your Response: Maintain wrist control and continue the rotation even from half guard. If the arm is isolated, the belly down finish can still be completed by sprawling your legs free. Alternatively, abandon and re-establish side control. → Leads to [[Positions/Closed Guard]]
 - **Opponent straightens the arm and stiff-arms to prevent you from stepping over the head** (Effectiveness: Medium) - Your Response: Use the extended arm against them by immediately locking the armbar position. A straight arm is easier to attack than a bent one. Secure the wrist and drop into the belly down position directly over the extended arm. → Leads to [[Positions/Side Control]]
-- **Opponent rolls toward you to relieve pressure once belly down** (Effectiveness: Low) - Your Response: Follow the roll while maintaining your knee squeeze and wrist grip. Their roll actually assists the hyperextension if you maintain control. Stay chest-to-mat and let their movement work against them. → Leads to [[Positions/Side Control]]
+- **Opponent rolls toward you to relieve pressure once belly down** (Effectiveness: Low) - Your Response: Follow the roll while maintaining your knee squeeze and wrist grip. Their roll loads the elbow by itself, so take your hips off the arm while they move. Stay chest-to-mat and press again slowly once they lie still. → Leads to [[Positions/Side Control]]
 
 
 </section>

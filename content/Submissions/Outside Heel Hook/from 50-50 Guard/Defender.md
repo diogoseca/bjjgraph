@@ -33,13 +33,13 @@ description: "Defend the outside heel hook from 50-50 guard. Recognition cues, h
     {
       "@type": "HowToStep",
       "name": "Full body spin toward the rotation direction",
-      "text": "When the figure-four is locked and rotational pressure is beginning but knee line control is not fully established If successful: Completely relieves rotational pressure on the knee by aligning your body with the rotation direction, forcing the attacker to re-establish the finishing angle",
+      "text": "As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once If successful: Completely relieves rotational pressure on the knee by aligning your body with the rotation direction, forcing the attacker to re-establish the finishing angle",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Leg extraction and disengage to standing",
-      "text": "When grip fighting is failing and you cannot prevent heel exposure, or when the positional battle is clearly lost If successful: Removes your leg from the entanglement entirely and resets to a neutral standing or guard position",
+      "text": "Early, while their hands are still fighting for your heel and do not hold it. Once they hold it, do not pull the leg: tap when the heel begins to turn If successful: Removes your leg from the entanglement entirely and resets to a neutral standing or guard position",
       "position": 4
     }
   ],
@@ -231,7 +231,7 @@ Defending the outside heel hook from 50-50 guard demands immediate heel protecti
 - Heel hiding is the absolute first priority: rotate your knee inward immediately upon recognizing heel hook intent, tucking the heel behind your opposite leg before the attacker can establish a cupping grip
 - Grip denial prevents the submission before it starts: fight the attacker's hands aggressively to prevent the figure-four lock, as breaking grips early requires far less effort than escaping a locked submission
 - Early recognition determines survival: identify the heel hook setup within the first two to three seconds by reading grip fighting patterns, hip angle changes, and foot control attempts
-- Spinning defense relieves rotational pressure: rotating your entire body toward the direction of heel rotation neutralizes the rotational force on your knee when the figure-four is partially established
+- Spin early: rotating your entire body toward the direction of heel rotation takes the force off your knee only while the figure-four is partially established and the heel has not begun to turn. Once it turns, tap
 - Know when to disengage versus reverse: if you cannot match inside position within five seconds, prioritize leg extraction and standing over fighting for reversal from a disadvantaged position
 - Tap early without hesitation: heel hooks damage ligaments before you feel pain, making a slightly early tap infinitely better than a torn ACL from delayed recognition
 
@@ -262,14 +262,14 @@ Defending the outside heel hook from 50-50 guard demands immediate heel protecti
 
 ### 3. Full body spin toward the rotation direction
 
-- **When to use**: When the figure-four is locked and rotational pressure is beginning but knee line control is not fully established
+- **When to use**: As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once
 - **Targets**: [[Positions/Ashi Garami/50-50 Guard]]
 - **If successful**: Completely relieves rotational pressure on the knee by aligning your body with the rotation direction, forcing the attacker to re-establish the finishing angle
 - **Risk**: If the attacker has strong knee line control through knee pinching, the spin is blocked and you remain in the locked submission
 
 ### 4. Leg extraction and disengage to standing
 
-- **When to use**: When grip fighting is failing and you cannot prevent heel exposure, or when the positional battle is clearly lost
+- **When to use**: Early, while their hands are still fighting for your heel and do not hold it. Once they hold it, do not pull the leg: tap when the heel begins to turn
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Removes your leg from the entanglement entirely and resets to a neutral standing or guard position
 - **Risk**: Partial extraction while the attacker maintains heel control can expose your knee to even greater rotational stress during the extraction movement
@@ -285,7 +285,7 @@ Defending the outside heel hook from 50-50 guard demands immediate heel protecti
 <p class="section-subtitle">How do you escape Outside Heel Hook from 50-50 Guard?</p>
 
 - Rotate knee inward to hide the heel, strip attacker's grips with two-on-one fighting, and recover to neutral 50-50 position with defensive grips re-established
-- Spin entire body toward the direction of heel rotation to relieve knee torque, then strip the figure-four grip and recover to 50-50 neutral
+- Before the heel turns, spin your entire body toward the direction of heel rotation, then strip the figure-four grip and recover to 50-50 neutral
 - Extract the trapped leg from the entanglement by straightening the leg and pushing off the attacker's hip to create distance, transitioning to standing or guard
 
 

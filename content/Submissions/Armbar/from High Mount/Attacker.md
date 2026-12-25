@@ -57,7 +57,7 @@ description: "Execute the Armbar from High Mount in BJJ. Step-by-step mechanics 
     {
       "@type": "HowToStep",
       "name": "Elevate hips for controlled finish",
-      "text": "With the arm properly secured, slowly elevate your hips upward against the back of the defender's elbow joint. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. Your legs maintain pinched position around the arm and your hands pull the wrist toward your chest while hips drive upward. The lever action creates the submission pressure.",
+      "text": "With the arm properly secured, slowly elevate your hips upward against the back of the defender's elbow joint. Apply pressure slowly, and when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Your legs maintain pinched position around the arm and your hands pull the wrist toward your chest while hips drive upward. The lever action creates the submission pressure.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Execute the Armbar from High Mount in BJJ. Step-by-step mechanics 
       "name": "What anatomical structure does the Armbar from High Mount primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The armbar attacks the elbow joint through controlled hyperextension. The hips drive upward against the posterior aspect of the elbow while the wrist is anchored to the chest, creating a lever that forces the joint beyond its natural range of extension. The primary structures at risk are the ulnar collateral ligament, the annular ligament, and the joint capsule itself. Secondary stress is placed on the shoulder girdle when the defender resists by pulling the arm."
+        "text": "The armbar attacks the elbow joint through controlled hyperextension. The hips drive upward against the posterior aspect of the elbow while the wrist is anchored to the chest, creating a lever that straightens the arm; past straight the joint is hyperextended. The primary structures at risk are the ulnar collateral ligament, the annular ligament, and the joint capsule itself. Secondary stress is placed on the shoulder girdle when the defender resists by pulling the arm."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Execute the Armbar from High Mount in BJJ. Step-by-step mechanics 
       "name": "What signs show the high mount armbar is at the breaking point and you must slow down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the defender's arm reaching full extension with the elbow crease aligned against your hips, the defender's body beginning to rise off the mat as they follow the pressure, visible straightening of the arm with the defender unable to re-bend it, and the defender's verbal or physical reactions indicating pain. At this point, any additional hip elevation must be slow and controlled. If the defender has not tapped and the arm is fully extended, hold the position rather than driving further."
+        "text": "Key indicators include the defender's arm reaching full extension with the elbow crease aligned against your hips, the defender's body beginning to rise off the mat as they follow the pressure, visible straightening of the arm with the defender unable to re-bend it, and the defender's verbal or physical reactions indicating pain. At this point lift no further: hold and wait for the tap. A cry or any other sound of distress is a tap: let go at once."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Execute the Armbar from High Mount in BJJ. Step-by-step mechanics 
       "name": "What is the point of no escape in the Armbar from High Mount, and how do you recognize it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs when the defender's arm is fully extended with their thumb pointing upward, your knees are pinched tightly around their upper arm controlling rotation, your hips are positioned directly beneath their elbow joint, and the leg over their head prevents them from sitting up or turning. At this stage, any hip elevation produces immediate joint pressure. The defender's only remaining option is to tap. Attempting to resist from this position risks self-injury because the elbow is already loaded."
+        "text": "The point of no escape occurs when the defender's arm is fully extended with their thumb pointing upward, your knees are pinched tightly around their upper arm controlling rotation, your hips are positioned directly beneath their elbow joint, and the leg over their head prevents them from sitting up or turning. At this stage the elbow is at its end already: do not lift your hips, hold and wait for the tap. The defender's only remaining option is to tap. Attempting to resist from this position risks self-injury because the elbow is already loaded."
       }
     },
     {
@@ -316,7 +316,7 @@ Attacking the Armbar from High Mount is a systematic process that begins well be
 4. **Swing your far leg over the defender's head**: Using your posted hand and planted foot as a stable base, swing your far leg over the defender's face and head in a controlled arc. The leg should clear the head completely and the calf should land across the defender's throat and upper chest area. Keep the swing tight to your body to avoid losing balance or creating space for the defender to sit up or turn away. (Timing: 1-2 seconds for leg swing)
 5. **Sit back while pinching knees together**: Lower your hips to the mat while maintaining the trapped arm between your thighs. Pinch your knees together firmly to control the arm angle and prevent the defender from rotating their elbow to escape. Your sitting motion should be controlled and progressive—do not throw yourself backward as this creates space for escape. The defender's thumb should be pointing toward the ceiling. (Timing: 2-3 seconds for controlled descent)
 6. **Secure the arm across your chest with both hands**: Clasp both hands around the defender's wrist, pulling the arm tight to your chest just below your chin. The arm should be positioned so the elbow joint rests directly against your hip line. Verify that the defender's thumb is pointing upward and that the elbow crease faces your hips. This alignment ensures the hyperextension force is applied correctly to the joint. (Timing: 1-2 seconds for grip consolidation)
-7. **Elevate hips for controlled finish**: With the arm properly secured, slowly elevate your hips upward against the back of the defender's elbow joint. Apply pressure slowly, and when the arm is straight, hold there and wait for the tap. Your legs maintain pinched position around the arm and your hands pull the wrist toward your chest while hips drive upward. The lever action creates the submission pressure. (Timing: 2-4 seconds for controlled application)
+7. **Elevate hips for controlled finish**: With the arm properly secured, slowly elevate your hips upward against the back of the defender's elbow joint. Apply pressure slowly, and when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. Your legs maintain pinched position around the arm and your hands pull the wrist toward your chest while hips drive upward. The lever action creates the submission pressure. (Timing: 2-4 seconds for controlled application)
 
 
 </section>

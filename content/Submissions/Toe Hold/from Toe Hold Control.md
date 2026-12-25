@@ -201,7 +201,7 @@ Within the modern leg lock hierarchy, the toe hold from Toe Hold Control functio
 
 - **Begin Progressive Rotation**: Initiate the toe hold finish by slowly turning your wrists inward while simultaneously applying mild...
 
-- **Layer Chest Compression**: As wrist rotation continues, layer additional finishing pressure by dropping your chest weight onto ...
+- **Layer Chest Compression**: As wrist rotation continues, layer additional finishing pressure by letting your chest weight sink s...
 
 - **Monitor Defensive Reactions and Adjust**: Watch for defensive reactions throughout the finishing sequence and adjust accordingly. If the oppon...
 
@@ -267,7 +267,7 @@ Within the modern leg lock hierarchy, the toe hold from Toe Hold Control functio
 
 - Break figure-four grip with two-on-one wrist control, extract leg through angular movement circling the knee toward your chest, and immediately recover closed guard to prevent re-entry to leg entanglement
 
-- Counter-rotate body to neutralize the ankle torque angle, transition into 50-50 Guard to create a symmetrical entanglement where the toe hold threat is neutralized
+- Before the foot turns, turn your body with the hold, never against it, and transition into 50-50 Guard to create a symmetrical entanglement where the toe hold threat is neutralized
 
 - Use free leg to frame on opponent's hips and push to create distance, pull endangered leg free with controlled angular extraction, recover to open guard with defensive hooks in place
 

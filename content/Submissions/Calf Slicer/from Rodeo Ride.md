@@ -76,7 +76,7 @@ description: "From Rodeo Ride, the Calf Slicer threatens the leg of a turtled op
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Calf Slicer from Rodeo Ride",
-  "description": "The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, crushing the calf against the shinbone and forcing the folded knee until the opponent taps.",
+  "description": "The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, pressing the calf against the shinbone until it is fully compressed, then holding for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "From Rodeo Ride, the Calf Slicer threatens the leg of a turtled op
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, crushing the calf against the shinbone and forcing the folded knee until the opponent taps.**
+**The Calf Slicer from Rodeo Ride is a leg-compression submission where the rider threads a shin behind a turtled opponent's bent knee and extends the hips, pressing the calf against the shinbone until it is fully compressed, then holding for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Compression</span>
 <span class="meta-chip">Calf Crush</span>
@@ -242,7 +242,7 @@ The calf slicer from this position requires precise leg threading mechanics and 
 
 - Prioritize leg straightening over all other defensive actions once the shin thread begins
 
-- Roll toward the attacker rather than away to reduce compression angle and create scramble opportunities
+- Before the figure-four is locked, roll toward the attacker rather than away to reduce compression angle and create scramble opportunities
 
 - Use the free leg actively to push off the attacker's hip, create leverage for escape, or hook their leg to prevent hip extension
 
@@ -270,7 +270,7 @@ The calf slicer from this position requires precise leg threading mechanics and 
 
 - Straighten the trapped leg before the figure-four is locked—this is the highest percentage defense and must be attempted immediately upon recognizing the shin threading
 
-- Roll toward the attacker to collapse the compression angle and create a scramble, then extract the leg during the positional chaos
+- Before the figure-four is locked, roll toward the attacker to collapse the compression angle and create a scramble, then extract the leg during the positional chaos
 
 - Use the free leg to hook the attacker's far leg and prevent them from generating the hip extension needed to finish the compression
 

@@ -181,13 +181,13 @@ The top kneebar serves dual purposes: as a finishing submission and as a positio
 
 - **Leg Isolation Before Commitment**: Securing definitive leg control (typically through leg weave, step-over, or entanglement) BEFORE transitioning bodyweight prevents opponent leg extraction—premature commitment creates scramble opportunities that favor the bottom opponent
 
-- **Graduated Pressure**: Training methodology emphasizes building pressure progressively from 0% to tap threshold over minimum 5-7 seconds—competition finishing speed represents final application stage only after extensive controlled practice establishes proper mechanics
+- **Graduated Pressure**: Training methodology emphasizes building pressure progressively from 0% to tap threshold over minimum 5-7 seconds; in competition too the last stretch stays slow and stops when the leg is straight
 
 - **Upper Body Connection Maintenance**: While leg control dominates submission mechanics, maintaining connection through opponent's upper body (chest contact, shoulder pressure, or head control) during entry phases prevents opponent from sitting up or creating defensive angles
 
 - **Exit Strategy Preparation**: Every top kneebar entry requires predetermined contingency planning—if opponent defends successfully, advanced practitioners transition immediately to alternative leg attacks, positional recovery, or back exposure rather than stubbornly pursuing failed submissions
 
-- **Competition vs Training Distinction**: Training kneebarring emphasizes technical precision, control maintenance, and partner safety through slow application; competition application involves faster entries, tighter control, and finish-oriented mechanics—conflating these contexts creates injury risk
+- **Competition vs Training Distinction**: Training kneebarring emphasizes technical precision, control maintenance, and partner safety through slow application; competition application involves faster entries and tighter control, but the same slow finish—conflating these contexts creates injury risk
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -205,7 +205,7 @@ The top kneebar serves dual purposes: as a finishing submission and as a positio
 
 - **Break opponent's knee bend defensive posture**: Opponents typically defend by bending their knee maximally, bringing their heel toward their buttock...
 
-- **Extend hips for submission finish**: Once opponent's leg is straightened (or maximally straightened given their defense), initiate the fi...
+- **Extend hips for submission finish**: Once opponent's leg is nearly straight, finish by extending your hips slowly upward while simultaneo...
 
 
 ### Common Mistakes
@@ -213,7 +213,7 @@ The top kneebar serves dual purposes: as a finishing submission and as a positio
 
 - **Spiking or explosive application during training**
   - Consequence: IMMEDIATE INJURY RISK—explosive kneebar application in training causes ACL tears, meniscus damage, and ligament ruptures before partners can tap safely
-  - Correction: Implement mandatory 5-7 second progressive application during all training scenarios—build pressure gradually from 0% to tap threshold, allowing partner continuous opportunity to tap. Reserve faster application speeds exclusively for competition contexts.
+  - Correction: Implement mandatory 5-7 second progressive application during all training scenarios—build pressure gradually from 0% to tap threshold, allowing partner continuous opportunity to tap. In competition too, lift slowly and hold when the leg is straight.
 
 - **Abandoning top position prematurely without secure leg control**
   - Consequence: Opponent extracts leg during transition, resulting in scramble situations where opponent may achieve superior position or escape entirely—position loss without submission gain represents failed technique execution

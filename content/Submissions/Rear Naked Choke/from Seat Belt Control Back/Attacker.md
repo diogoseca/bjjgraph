@@ -57,7 +57,7 @@ description: "The Rear Naked Choke from Seat Belt Control Back moves your over a
     {
       "@type": "HowToStep",
       "name": "Apply progressive bilateral squeeze",
-      "text": "Expand your chest outward while simultaneously pulling both elbows back toward your own body. This creates bilateral compression on both carotid arteries without relying on arm strength. Maintain steady progressive pressure rather than pulsing or jerking. The opponent should feel mounting pressure that builds over 2-3 seconds, allowing them time to recognize the choke and tap. If they do not tap, maintain pressure until they signal, then release immediately.",
+      "text": "Expand your chest outward while simultaneously pulling both elbows back toward your own body. This creates bilateral compression on both carotid arteries without relying on arm strength. Maintain steady progressive pressure rather than pulsing or jerking. The opponent should feel mounting pressure that builds over 2-3 seconds, allowing them time to recognize the choke and tap. When it has built up, hold it there without adding more. Release immediately when they tap, and just as fast when they go limp or quiet: someone who has passed out gives no signal.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "The Rear Naked Choke from Seat Belt Control Back moves your over a
       "name": "What tells you the RNC sits on the carotids rather than dangerously on the trachea?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A properly positioned choke sits in the soft tissue grooves on either side of the trachea — you should feel soft muscle tissue under the forearm blade rather than the hard midline cartilage ridge of the windpipe. The opponent will feel mounting head pressure and visual changes (tunnel vision) rather than pain or coughing. If you feel the hard tracheal ridge under your forearm, or if the opponent is coughing, gagging, or making strained breathing sounds rather than quietly fading, the choke is mispositioned and must be adjusted laterally immediately."
+        "text": "A properly positioned choke sits in the soft tissue grooves on either side of the trachea — you should feel soft muscle tissue under the forearm blade rather than the hard midline cartilage ridge of the windpipe. The opponent feels even pressure on both sides of the neck, without pain or coughing. If you feel the hard tracheal ridge under your forearm, or if the opponent is coughing, gagging, or making strained breathing sounds, the choke is mispositioned and must be adjusted laterally immediately. If they fade quietly, let go at once: they are passing out."
       }
     },
     {
@@ -317,7 +317,7 @@ The Rear Naked Choke from Seat Belt Control Back represents the single highest-p
 4. **Sink forearm blade to proper depth**: Continue threading the choking arm until the crook of your elbow is centered directly under the opponent's chin. The forearm blade should rest across the carotid artery on one side while the bicep muscle compresses the carotid on the other. Verify positioning by feel — if you sense the hard ridge of the trachea under your forearm, adjust laterally until the forearm sits in the soft tissue groove beside it. (Timing: 1-2 seconds)
 5. **Establish the figure-four lock behind the head**: Bring the free hand behind the opponent's head and place it on or near your choking arm's bicep. Thread the choking hand behind your own head or onto your opposite shoulder to complete the figure-four circuit. The locking arm's forearm presses against the back of the opponent's head, driving it forward into the choking arm. Ensure the lock is tight with no slack in either arm before applying pressure. (Timing: 1-2 seconds)
 6. **Set body alignment for maximum compression**: Arch your back slightly to increase chest-to-back pressure, driving the opponent's body forward into the choke. Position your head beside the opponent's head on the choking-arm side. Ensure your hooks or body triangle remain secure to prevent last-second escape attempts. Your entire body should form a unified compression structure around the opponent's neck and torso. (Timing: 1 second)
-7. **Apply progressive bilateral squeeze**: Expand your chest outward while simultaneously pulling both elbows back toward your own body. This creates bilateral compression on both carotid arteries without relying on arm strength. Maintain steady progressive pressure rather than pulsing or jerking. The opponent should feel mounting pressure that builds over 2-3 seconds, allowing them time to recognize the choke and tap. If they do not tap, maintain pressure until they signal, then release immediately. (Timing: 2-5 seconds to finish)
+7. **Apply progressive bilateral squeeze**: Expand your chest outward while simultaneously pulling both elbows back toward your own body. This creates bilateral compression on both carotid arteries without relying on arm strength. Maintain steady progressive pressure rather than pulsing or jerking. The opponent should feel mounting pressure that builds over 2-3 seconds, allowing them time to recognize the choke and tap. When it has built up, hold it there without adding more. Release immediately when they tap, and just as fast when they go limp or quiet: someone who has passed out gives no signal. (Timing: 2-5 seconds to finish)
 
 
 </section>
@@ -358,7 +358,7 @@ The Rear Naked Choke from Seat Belt Control Back represents the single highest-p
 ### 1. Squeezing the choke with arm muscles instead of chest expansion and elbow retraction
 
 - **Consequence**: Rapid forearm and bicep fatigue within 10-15 seconds, resulting in failed finish and exhausted grips that compromise seat belt re-establishment and subsequent control
-- **Correction**: Generate pressure by expanding the ribcage and pulling elbows back toward your own body using back muscles. The arms maintain position while the torso generates force, allowing sustained squeeze for 30+ seconds without grip fatigue.
+- **Correction**: Generate pressure by expanding the ribcage and pulling elbows back toward your own body using back muscles. The arms maintain position while the torso generates force, so a small, steady squeeze is enough and your grips stay fresh.
 
 ### 2. Placing the forearm across the trachea instead of the carotid arteries
 

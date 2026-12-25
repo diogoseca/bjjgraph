@@ -246,7 +246,7 @@ Strategically, this submission fits within a larger Gift Wrap attack system wher
 
 - Straighten trapped arm during grip transition to prevent figure-four lock, then work standard Gift Wrap arm recovery sequence
 
-- Bridge and hip escape toward Kimura side when attacker commits to the finish, creating space to recover closed guard
+- Bridge and hip escape toward Kimura side when attacker commits to the finish but before the arm turns, creating space to recover closed guard
 
 - Grip anchor with trapped hand while using free arm and hip movement to address back control and remove hooks
 

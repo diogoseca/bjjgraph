@@ -57,7 +57,7 @@ description: "Step-by-step guide to finishing the paper cutter choke from kuzure
     {
       "@type": "HowToStep",
       "name": "Monitor for tap and release immediately",
-      "text": "Watch and feel for tap signals throughout the finishing sequence. Blood chokes can produce unconsciousness within 8-10 seconds of full bilateral compression. The moment you feel or hear a tap, release the lapel grip and remove your forearm from the neck completely. Check your partner's responsiveness before resetting.",
+      "text": "Watch and feel for tap signals throughout the finishing sequence. Blood chokes can produce unconsciousness within 8-10 seconds of full bilateral compression. Once both sides of the neck are closed, hold and add nothing. The moment you feel or hear a tap, or if they go limp, release the lapel grip and remove your forearm from the neck completely. Check your partner's responsiveness before resetting.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "Step-by-step guide to finishing the paper cutter choke from kuzure
       "name": "Which indicators show the paper cutter choke is fully locked and must force a tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The choke is fully locked when the forearm blade is seated flush against the near-side neck with no gap, and the lapel behind the neck has zero slack. You will feel the opponent's pulse against your forearm weaken or disappear. Their defensive hand fighting becomes weaker and less coordinated. From full lock, unconsciousness can occur within 8-10 seconds of sustained bilateral compression."
+        "text": "The choke is fully locked when the forearm blade is seated flush against the near-side neck with no gap, and the lapel behind the neck has zero slack. Hold there, add nothing and wait for the tap. If their hand fighting becomes weak and uncoordinated, let go at once: they are passing out. From full lock, unconsciousness can occur within 8-10 seconds of sustained bilateral compression."
       }
     },
     {
@@ -336,7 +336,7 @@ Attacking with the paper cutter choke from kuzure kesa-gatame requires precise s
 4. **Position your forearm blade across the throat**: Rotate your forearm so the bony ulnar edge faces the opponent's neck. Slide this forearm across the front of their throat, positioning it perpendicular to the neck so the blade sits directly over the near-side carotid artery. Your elbow should point toward their far hip to create the correct cutting angle. (Timing: 2-3 seconds)
 5. **Lock the choking structure and remove slack**: Tighten your lapel grip by pulling the fabric toward your own hip while simultaneously pressing your forearm blade into the neck. Remove all slack from the lapel behind the neck so the fabric acts as a rigid choking surface on the far-side carotid. Both carotid arteries are now under simultaneous threat from forearm and lapel. (Timing: 2-3 seconds)
 6. **Finish with shoulder drive and rotation**: Drop your shoulder weight forward and rotate your torso slightly toward the opponent's head. This drives the forearm blade deeper into the near-side carotid while the lapel tension compresses the far-side carotid. The finish comes from structural body weight and angular pressure, not arm squeezing. Maintain hip pressure to prevent escape. (Timing: 3-5 seconds to tap)
-7. **Monitor for tap and release immediately**: Watch and feel for tap signals throughout the finishing sequence. Blood chokes can produce unconsciousness within 8-10 seconds of full bilateral compression. The moment you feel or hear a tap, release the lapel grip and remove your forearm from the neck completely. Check your partner's responsiveness before resetting. (Timing: Ongoing throughout finish)
+7. **Monitor for tap and release immediately**: Watch and feel for tap signals throughout the finishing sequence. Blood chokes can produce unconsciousness within 8-10 seconds of full bilateral compression. Once both sides of the neck are closed, hold and add nothing. The moment you feel or hear a tap, or if they go limp, release the lapel grip and remove your forearm from the neck completely. Check your partner's responsiveness before resetting. (Timing: Ongoing throughout finish)
 
 
 </section>
@@ -386,7 +386,7 @@ Attacking with the paper cutter choke from kuzure kesa-gatame requires precise s
 
 ### 3. Trying to finish the choke by squeezing the forearm into the neck with arm strength
 
-- **Consequence**: Rapid forearm fatigue and inability to sustain the choke for the 8-10 seconds needed, allowing the opponent to outlast the squeeze and escape
+- **Consequence**: Rapid forearm fatigue before the choke is closed, allowing the opponent to outlast the squeeze and escape
 - **Correction**: Finish with shoulder drive and body rotation, using structural weight rather than muscular effort. Your torso rotation and forward pressure create the compression.
 
 ### 4. Placing the forearm parallel to the neck instead of perpendicular across it

@@ -285,7 +285,7 @@ Defending the Can Opener is among the most safety-critical defensive skills in B
 - **When to use**: When neck compression has begun building and you cannot break the hand clasp or posture - prioritize safety over position
 - **Targets**: [[Positions/Open Guard]]
 - **If successful**: Immediately relieves all cervical pressure by removing the mechanical trap that your own closed guard creates, allowing you to establish safe distance
-- **Risk**: You sacrifice closed guard position, but this is always the correct trade when cervical spine safety is at stake - you can recover guard or work from open guard
+- **Risk**: You sacrifice closed guard position, but this is always the correct trade when cervical spine safety is at stake - you can recover guard or work from open guard. If the pressure does not leave your neck at once, tap: never wait for pain
 
 ### 4. Hand fight to strip finger interlace and break the grip structure behind your head
 

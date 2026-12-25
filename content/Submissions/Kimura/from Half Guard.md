@@ -209,7 +209,7 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 
 - **Applying sudden or jerking rotation to the shoulder joint**
   - Consequence: High risk of causing rotator cuff tear, shoulder dislocation, or labral damage. This is the most dangerous error in Kimura execution
-  - Correction: Always apply rotation progressively over 3-5 seconds minimum in training. Smoothly increase pressure and monitor partner's reactions. In competition, faster application is acceptable but never jerking motions
+  - Correction: Always apply rotation progressively over 3-5 seconds minimum in training. Smoothly increase pressure and monitor partner's reactions. In competition too the turn stays slow and stops at the first firm resistance
 
 - **Losing hip connection while attempting the submission**
   - Consequence: Opponent can granby roll forward over their shoulder, escaping the submission and potentially reversing position

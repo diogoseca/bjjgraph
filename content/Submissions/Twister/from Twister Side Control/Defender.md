@@ -61,7 +61,7 @@ description: "Defend the Twister spinal lock from Twister Side Control with reco
       "name": "What is the safest way to tap to the Twister and when should you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap verbally as the primary signal since your hands may be trapped or restricted by the submission mechanics. Supplement with physical taps on the opponent's body or the mat with whichever hand is accessible. Tap immediately when you feel rotational pressure on the spine that you cannot structurally resist—do not wait to see if you can escape. The twister attacks the cervical and thoracic spine where injuries can be permanent, so the threshold for tapping should be much lower than for joint locks on the limbs."
+        "text": "Tap verbally as the primary signal since your hands may be trapped or restricted by the submission mechanics. Supplement with physical taps on the opponent's body or the mat with whichever hand is accessible. Tap immediately when you feel rotational pressure on the spine—do not wait to see if you can resist it or escape. The twister attacks the cervical and thoracic spine where injuries can be permanent, so the threshold for tapping should be much lower than for joint locks on the limbs."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Defend the Twister spinal lock from Twister Side Control with reco
       "name": "They already have the clasping grip behind your head — what defensive options remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Options are severely limited at this stage. The primary defense is an explosive bridge timed with the attacker's initial rotation to disrupt their base before full torque is applied. You can attempt to strip the grip by prying at the clasped hands with your free hand if one is available. If you feel spinal pressure beginning, tap immediately—do not attempt to power through the rotation. At this point, successful defense probability is very low, which is why blocking the arm thread earlier is so critical."
+        "text": "Options are severely limited at this stage. Before they begin to turn you have one try: a bridge to disrupt their base. You can also attempt to strip the grip by prying at the clasped hands with your free hand if one is available. Once the turn begins, do not bridge: tap immediately, before you feel pressure in the spine. At this point, successful defense probability is very low, which is why blocking the arm thread earlier is so critical."
       }
     },
     {
@@ -314,7 +314,7 @@ Successfully block the arm thread, establish frames against the shoulder pressur
 ### 4. Failing to tap when feeling spinal rotation pressure, hoping to escape at the last moment
 
 - **Consequence**: Cervical and thoracic spine injuries can occur suddenly and may be permanent—the twister has one of the highest injury potentials of any submission in grappling
-- **Correction**: Tap early and without hesitation when you feel rotational pressure on the spine that you cannot structurally resist. There is no shame in tapping to a spinal lock—the risk-reward calculation never favors fighting through it.
+- **Correction**: Tap early and without hesitation when you feel rotational pressure on the spine. There is no shame in tapping to a spinal lock—the risk-reward calculation never favors fighting through it.
 
 
 

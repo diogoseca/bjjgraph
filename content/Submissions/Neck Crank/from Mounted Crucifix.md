@@ -203,7 +203,7 @@ Strategically, the neck crank serves dual purpose from this position. As a prima
 
 - **Apply lateral flexion**: Using your locked grip, slowly drive the opponent's head laterally toward one shoulder while your bo...
 
-- **Increase pressure to finish**: Maintain the lateral or forward drive while simultaneously sinking your hips lower to add body weigh...
+- **Stop at the first resistance**: Maintain the lateral or forward drive while slowly sinking your hips lower to keep their chest pinne...
 
 
 ### Common Mistakes
@@ -265,7 +265,7 @@ Strategically, the neck crank serves dual purpose from this position. As a prima
 
 - Extract one arm through hip movement, use it to frame against attacker's head grip, then shrimp to recover half guard or closed guard
 
-- Explosive bridge to create space, turn to turtle position with arms freed during the scramble, then rebuild guard from turtle
+- While no grip holds your head: explosive bridge to create space, turn to turtle position with arms freed during the scramble, then rebuild guard from turtle
 
 
 </section>

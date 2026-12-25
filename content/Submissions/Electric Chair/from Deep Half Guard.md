@@ -186,7 +186,7 @@ Historically developed and refined within the 10th Planet system, the Electric C
 
 - **Add rotational torque**: While maintaining hip extension, increase your spinal rotation by continuing to turn your shoulders ...
 
-- **Maximize extension and control finish**: Continue progressive hip extension while maintaining all controls. Your body should be nearly invert...
+- **Extend slowly and control the finish**: Continue progressive hip extension while maintaining all controls. Your body is nearly inverted, and...
 
 - **Release safely upon tap or transition to sweep**: Upon receiving tap signal, immediately cease all extension pressure and begin controlled release of ...
 
@@ -230,7 +230,7 @@ Historically developed and refined within the 10th Planet system, the Electric C
 
 - When the attacker begins inversion, immediately address their rotation by turning into them rather than allowing them to create the finishing angle
 
-- Tap early when compression reaches significant intensity - the Electric Chair attacks multiple structures simultaneously and injury can occur rapidly once past the threshold
+- Tap early, as soon as the stretch begins and you cannot stop it - the Electric Chair attacks multiple structures simultaneously and injury can occur rapidly once past the threshold
 
 
 ### Recognition Cues
@@ -258,7 +258,7 @@ Historically developed and refined within the 10th Planet system, the Electric C
 
 - Turn into opponent's rotation to neutralize the rotational torque component, then work to re-establish half guard top position with crossface control
 
-- If inversion is complete but extension not yet maximum, bridge explosively toward opponent while pulling your leg back to create enough slack to extract from lockdown before compression reaches finishing threshold
+- If inversion is complete but the extension has only begun, bridge once toward the opponent, without a jerk, while you pull your leg back to create slack; if that does not free the leg, tap
 
 
 </section>

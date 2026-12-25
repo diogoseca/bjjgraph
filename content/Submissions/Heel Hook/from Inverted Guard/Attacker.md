@@ -51,7 +51,7 @@ description: "The Heel Hook from Inverted Guard depends on holding the heel befo
     {
       "@type": "HowToStep",
       "name": "Apply controlled rotational pressure",
-      "text": "Bridge your hips upward while simultaneously rotating the heel laterally using your entire body, not just your arms. The rotation should come from your hip bridge and torso twist working together as a unified system. Apply pressure progressively over several seconds, never jerking or snapping. Monitor your partner's reactions continuously throughout.",
+      "text": "Bridge your hips upward while simultaneously rotating the heel laterally using your entire body, not just your arms. The rotation should come from your hip bridge and torso twist working together as a unified system. Turn slowly over several seconds, never jerking or snapping, and only until the slack is gone: then hold there and wait for the tap. Monitor your partner's reactions continuously throughout.",
       "position": 6
     },
     {
@@ -85,7 +85,7 @@ description: "The Heel Hook from Inverted Guard depends on holding the heel befo
       "name": "What physical indicators signal that you have reached the breaking point and should expect a tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary indicator is feeling the opponent's foot begin to rotate freely without muscular resistance, meaning their defensive tension has been overcome. You may also feel a slight give in the knee joint alignment or hear vocalization. At this point, stop increasing pressure immediately and wait for the tap, as the joint is at its structural limit and further force causes irreversible damage."
+        "text": "The sign to act on is the first resistance once the slack is gone: stop there, hold and wait for the tap. If the foot suddenly turns freely, or you feel a slight give in the knee, the joint is past its limit already: let go at once, because further force causes irreversible damage. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -296,8 +296,8 @@ Attacking with the heel hook from inverted guard requires precise timing of the 
 3. **Capture the heel with two-on-one grip**: Reach both hands to secure the opponent's heel, cupping it with your primary hand while your secondary hand reinforces the grip on the foot and ankle. The heel must be captured before any rotation begins, as attempting to rotate without secure grip control results in a lost position and wasted energy. Pull the heel tight to your chest. (Timing: 1-2 seconds)
 4. **Hip switch to ashi garami**: Rotate your hips from the inverted position into an inside ashi garami configuration, clamping the opponent's trapped leg between your thighs. This transition must flow as one continuous motion that maintains heel control throughout. Your outside leg crosses over their hip to prevent them from posturing away or creating distance. (Timing: 1-2 seconds)
 5. **Lock leg triangle and align the knee**: Close your legs in a figure-four or triangle configuration around the opponent's trapped leg and squeeze your knees together to eliminate all space. Ensure the opponent's knee is aligned with your chest centerline. This alignment is critical because the rotational force must travel directly through the knee ligaments for the submission to function properly. (Timing: 1-2 seconds)
-6. **Apply controlled rotational pressure**: Bridge your hips upward while simultaneously rotating the heel laterally using your entire body, not just your arms. The rotation should come from your hip bridge and torso twist working together as a unified system. Apply pressure progressively over several seconds, never jerking or snapping. Monitor your partner's reactions continuously throughout. (Timing: 3-5 seconds progressive application)
-7. **Complete the finish or transition**: If the opponent does not tap, hold without adding rotation, and check that your knee pinch and heel grip still hold. If they begin escaping, be prepared to transition to alternative leg attacks such as a straight ankle lock or kneebar rather than forcing a deteriorating heel hook. Never increase application speed to compensate for positional deterioration. Stop immediately upon any tap signal. (Timing: Ongoing until tap or transition)
+6. **Apply controlled rotational pressure**: Bridge your hips upward while simultaneously rotating the heel laterally using your entire body, not just your arms. The rotation should come from your hip bridge and torso twist working together as a unified system. Turn slowly over several seconds, never jerking or snapping, and only until the slack is gone: then hold there and wait for the tap. Monitor your partner's reactions continuously throughout. (Timing: 3-5 seconds progressive application)
+7. **Complete the finish or transition**: If the opponent does not tap, hold without adding rotation, and check that your knee pinch and heel grip still hold. If they begin escaping, be prepared to transition to alternative leg attacks such as a straight ankle lock or kneebar rather than forcing a deteriorating heel hook. Never increase application speed to compensate for positional deterioration. Stop immediately upon any tap signal. (Timing: Hold without adding rotation until the tap or a transition)
 
 
 </section>

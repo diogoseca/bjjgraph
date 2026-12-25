@@ -77,7 +77,7 @@ description: "A grip on your wrist warns of the Belly Down Armbar from Mounted T
       "name": "How should you signal the tap when caught in the belly down armbar from mounted triangle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use any available method immediately: verbal tap by clearly saying 'tap,' physical hand tap on the attacker's body or the mat with your free hand, or foot tap on the mat with either leg. If your free hand is trapped or out of position, use verbal and foot taps simultaneously. Do not wait to see if you can escape once significant pressure is applied to the elbow."
+        "text": "Use any available method immediately: verbal tap by clearly saying 'tap,' physical hand tap on the attacker's body or the mat with your free hand, or foot tap on the mat with either leg. If your free hand is trapped or out of position, use verbal and foot taps simultaneously. Do not wait to see if you can escape once there is pressure on the elbow."
       }
     },
     {
@@ -310,7 +310,7 @@ Turn your body into the attacker during the rotation phase, following their mome
 ### 2. Attempting to bench press or push the attacker off once they are fully belly down
 
 - **Consequence**: Exhausts energy rapidly against an unbeatable mechanical advantage while doing nothing to address the arm extension threat
-- **Correction**: If the attacker reaches full belly-down position with proper hip placement, focus on gripping your own wrist to delay the finish and tap early if the grip breaks.
+- **Correction**: If the attacker reaches full belly-down position with proper hip placement, tap. Do not hold on to your own wrist until the grip breaks: the arm shoots straight then.
 
 ### 3. Straightening the trapped arm while fighting the rotation
 

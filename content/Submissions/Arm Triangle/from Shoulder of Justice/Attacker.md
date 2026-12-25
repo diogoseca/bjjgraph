@@ -57,7 +57,7 @@ description: "Jaw pressure sets up the Arm Triangle from Shoulder of Justice. Ke
     {
       "@type": "HowToStep",
       "name": "Drop hip, seal position, and apply progressive squeeze",
-      "text": "Drop your hip closest to the trapped arm to the mat, sprawling your weight onto the opponent. Place your head on the mat on the far side of their head to seal the space. Expand your chest while pulling your elbows toward your own centerline. The opponent's trapped shoulder compresses one carotid while your forearm compresses the other. Apply slow, steady, progressive pressure and wait for the tap.",
+      "text": "Drop your hip closest to the trapped arm to the mat, sprawling your weight onto the opponent. Place your head on the mat on the far side of their head to seal the space. Expand your chest while pulling your elbows toward your own centerline. The opponent's trapped shoulder compresses one carotid while your forearm compresses the other. Apply slow, steady, progressive pressure until their shoulder and your forearm close both sides, then add nothing and wait for the tap. With your head on the mat you do not see their face, so feel for their free hand and their breathing: open the grip at once at the tap, or if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -117,7 +117,7 @@ description: "Jaw pressure sets up the Arm Triangle from Shoulder of Justice. Ke
       "name": "With the arm triangle locked from Shoulder of Justice, what shows escape is no longer possible?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with zero space between your chest and their body. Their face may begin changing color as blood flow restricts. Their defensive movements become weaker and less coordinated. If they cannot create any frame with their free hand and cannot bridge effectively to disrupt your angle, they have passed the point of no escape and the finish is imminent."
+        "text": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with zero space between your chest and their body. Their face may begin changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out. If they cannot create any frame with their free hand and cannot bridge effectively to disrupt your angle, they have passed the point of no escape and the finish is imminent."
       }
     }
   ]
@@ -335,7 +335,7 @@ Executing the Arm Triangle from Shoulder of Justice requires recognizing when th
 4. **Swim to head-and-arm control**: Release your cross-face grip and immediately thread your choking arm over the opponent's trapped far arm and behind the back of their neck. Your forearm blade crosses behind their neck with the bone pressing against the far-side carotid. Move smoothly and maintain chest pressure throughout to prevent the arm from escaping during the transition. (Timing: 1-2 seconds, must be fluid)
 5. **Lock the figure-four or gable grip**: Connect your hands by gripping your own bicep with the choking hand while your free hand cups behind the opponent's head, creating a figure-four lock. Alternatively, use a tight gable grip with palms together. The grip must lock the opponent's head and trapped arm together as a single unit with no slack in the configuration. (Timing: 1 second)
 6. **Walk to the finishing angle**: Disengage your hips from the side control position and walk them around toward the opponent's trapped-arm side until you are perpendicular to their body. Your chest should end up directly over their face. Each step tightens the choke by removing available space and improving the compression angle. Keep the grip locked throughout the movement. (Timing: 2-4 seconds)
-7. **Drop hip, seal position, and apply progressive squeeze**: Drop your hip closest to the trapped arm to the mat, sprawling your weight onto the opponent. Place your head on the mat on the far side of their head to seal the space. Expand your chest while pulling your elbows toward your own centerline. The opponent's trapped shoulder compresses one carotid while your forearm compresses the other. Apply slow, steady, progressive pressure and wait for the tap. (Timing: 3-8 seconds to finish)
+7. **Drop hip, seal position, and apply progressive squeeze**: Drop your hip closest to the trapped arm to the mat, sprawling your weight onto the opponent. Place your head on the mat on the far side of their head to seal the space. Expand your chest while pulling your elbows toward your own centerline. The opponent's trapped shoulder compresses one carotid while your forearm compresses the other. Apply slow, steady, progressive pressure until their shoulder and your forearm close both sides, then add nothing and wait for the tap. With your head on the mat you do not see their face, so feel for their free hand and their breathing: open the grip at once at the tap, or if they go limp or quiet. (Timing: 3-8 seconds to finish)
 
 
 </section>

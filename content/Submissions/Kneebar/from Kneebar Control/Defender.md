@@ -27,7 +27,7 @@ description: "Facing the Kneebar from Kneebar Control, keep your knee bent with 
     {
       "@type": "HowToStep",
       "name": "Rotate hips toward the attacker to change the extension angle and reduce hyperextension pressure on the knee",
-      "text": "When bent-knee defense is weakening or attacker is making progress toward straightening your leg through rhythmic pressure If successful: Disrupts attacker's finishing angle and may create enough space to begin leg extraction or transition to a more neutral position",
+      "text": "Between their pulses, while your knee is still bent; once they straighten the leg, tap If successful: Disrupts attacker's finishing angle and may create enough space to begin leg extraction or transition to a more neutral position",
       "position": 2
     },
     {
@@ -61,7 +61,7 @@ description: "Facing the Kneebar from Kneebar Control, keep your knee bent with 
       "name": "What is the safest way to tap to a kneebar to prevent knee injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately using any available signal: verbal tap by clearly saying 'tap,' physical hand tap on the opponent's body or mat, foot tap if hands are trapped, or any clear vocalization of distress. Tap before you feel sharp pain in the knee—the sensation of increasing pressure near your tolerance threshold should trigger the tap, not acute pain. The knee joint can sustain permanent damage within fractions of a second once the hyperextension threshold is breached. Never try to 'tough it out' against a locked kneebar in training."
+        "text": "Tap immediately using any available signal: verbal tap by clearly saying 'tap,' physical hand tap on the opponent's body or mat, foot tap if hands are trapped, or any clear vocalization of distress. Tap before you feel sharp pain in the knee—a leg you can no longer keep bent should trigger the tap, not the first pain. The knee joint can sustain permanent damage within fractions of a second once the hyperextension threshold is breached. Never try to 'tough it out' against a locked kneebar in training."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Facing the Kneebar from Kneebar Control, keep your knee bent with 
       "name": "Kneebar Control, bent knee, they pulse their hips: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Counter rhythmic hip pulses by timing your hip rotation with their pulses—as they drive forward, rotate your hips toward them to redirect the force away from direct hyperextension. Simultaneously, use your free leg to push against their hip during each pulse to create incremental separation. If their pulses are weakening your defense over time, prioritize immediate escape attempts during the brief relaxation phase between pulses rather than waiting until your hamstring endurance fails completely."
+        "text": "Keep the knee bent through each pulse and move only between the pulses: rotate your hips toward them when the pressure eases, never while they press. Simultaneously, use your free leg to push against their hip during each pulse to create incremental separation. If their pulses are weakening your defense over time, prioritize immediate escape attempts during the brief relaxation phase between pulses and tap as soon as they straighten the leg."
       }
     }
   ]
@@ -267,7 +267,7 @@ Defending against the kneebar from kneebar control demands immediate recognition
 
 ### 2. Rotate hips toward the attacker to change the extension angle and reduce hyperextension pressure on the knee
 
-- **When to use**: When bent-knee defense is weakening or attacker is making progress toward straightening your leg through rhythmic pressure
+- **When to use**: Between their pulses, while your knee is still bent; once they straighten the leg, tap
 - **Targets**: [[Positions/Kneebar Control]]
 - **If successful**: Disrupts attacker's finishing angle and may create enough space to begin leg extraction or transition to a more neutral position
 - **Risk**: Rotation may expose heel for heel hook if attacker reads the movement; must be combined with grip fighting

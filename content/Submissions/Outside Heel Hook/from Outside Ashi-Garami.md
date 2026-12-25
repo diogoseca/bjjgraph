@@ -221,7 +221,7 @@ Unlike finishing from saddle or inside ashi where both legs are controlled, outs
 
 - **Explosive rotation instead of progressive pressure**
   - Consequence: Serious risk of knee injury to training partner due to the speed at which heel hooks cause damage, and the explosive motion telegraphs the finish allowing experienced opponents to defend
-  - Correction: Apply slow steady rotation over a minimum of 5-7 seconds in training, feel for resistance gradually increasing, and stop immediately upon any tap signal
+  - Correction: Apply slow steady rotation over a minimum of 5-7 seconds in training, stop turning at the first firm resistance and hold there, and let go immediately upon any tap signal
 
 
 </section>
@@ -273,7 +273,7 @@ Unlike finishing from saddle or inside ashi where both legs are controlled, outs
 
 - Grip strip on partially established heel cup, immediate leg straightening and extraction before the attacker can re-establish the figure-four lock
 
-- Counter-entangle by establishing your own leg control on the attacker's exposed leg while rolling to neutralize rotational pressure
+- Before the heel turns, counter-entangle by establishing your own leg control on the attacker's exposed leg while rolling with the hold
 
 
 </section>

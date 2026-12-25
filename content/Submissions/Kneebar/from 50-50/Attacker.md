@@ -51,7 +51,7 @@ description: "For a Kneebar from 50-50, trap their foot under your armpit, squee
     {
       "@type": "HowToStep",
       "name": "Apply hip extension for finish",
-      "text": "With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. When the leg is straight, hold there and wait for the tap: if you go on, the knee bends backward.",
+      "text": "With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. When the leg is straight or gives no more before that, hold there and wait for the tap: if you go on, the knee bends backward.",
       "position": 6
     },
     {
@@ -101,7 +101,7 @@ description: "For a Kneebar from 50-50, trap their foot under your armpit, squee
       "name": "What physical sensation indicates you have reached the point of no escape for your opponent?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape occurs when you feel your opponent's leg become completely rigid against your hip as your extension begins. At this moment, their thigh is pinned by your leg entanglement, their foot is locked in your armpit preventing rotation, and your hip is positioned across their knee joint. Any additional hip extension will immediately hyperextend the joint. Experienced practitioners recognize this feeling—once you achieve this locked configuration, the opponent must tap or suffer injury. In training, this is when you pause and check for the tap rather than completing the extension."
+        "text": "The point of no escape occurs when you feel your opponent's leg become completely rigid against your hip as your extension begins. At this moment, their thigh is pinned by your leg entanglement, their foot is locked in your armpit preventing rotation, and your hip is positioned across their knee joint. Any additional hip extension will immediately hyperextend the joint. Experienced practitioners recognize this feeling—once you achieve this locked configuration, the opponent must tap or suffer injury. This is where you stop, hold and wait for the tap, in training and in competition."
       }
     },
     {
@@ -322,8 +322,8 @@ This submission represents a critical component of modern leg lock systems and i
 3. **Position hip across knee joint**: Adjust your body angle so your hip bone is positioned directly across opponent's knee joint. Think of your hip as the fulcrum of a lever system. Scoot your hips closer to their knee, eliminating all space. Your body should be roughly perpendicular to opponent's trapped leg. This positioning determines the efficiency of your leverage. (Timing: 2-3 seconds positioning)
 4. **Lock leg entanglement**: Squeeze your legs together tightly, using your top leg (over their thigh) to pin their hip and prevent escape. Your bottom leg (inside leg) should hook deeply behind their far hip. This creates a box-frame that immobilizes their entire lower body. Think of your legs as a vice grip around their thigh. (Timing: 1-2 seconds)
 5. **Secure upper body control**: Establish a grip on opponent's belt, pants at the hip, or their far leg to prevent them from sitting up or creating an angle. This control is essential—if they can sit up and face you, they can escape or counter-attack. Keep your chest low and pressure forward slightly to maintain their compromised posture. (Timing: 1-2 seconds)
-6. **Apply hip extension for finish**: With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. When the leg is straight, hold there and wait for the tap: if you go on, the knee bends backward. (Timing: 5-7 seconds progressive pressure)
-7. **Maintain until tap or adjust**: Hold the position with steady pressure until opponent taps. Do not pump or jerk the submission. If opponent begins to escape, first focus on reclaiming positional control (hip position, foot control) rather than desperately finishing. In training, if 5 seconds of steady pressure produces no tap, consider releasing and resetting rather than forcing through resistance. (Timing: Until tap or reset)
+6. **Apply hip extension for finish**: With all controls established, slowly extend your hips backward while keeping opponent's foot locked in your armpit. Imagine pushing your hips toward the ceiling while pulling their foot down. The pressure should be progressive and controlled—start at 20% pressure and gradually increase over 5-7 seconds. When the leg is straight or gives no more before that, hold there and wait for the tap: if you go on, the knee bends backward. (Timing: 5-7 seconds progressive pressure)
+7. **Maintain until tap or adjust**: Hold the position with steady pressure until opponent taps. Do not pump or jerk the submission. If opponent begins to escape, first focus on reclaiming positional control (hip position, foot control) rather than desperately finishing. In training, if 5 seconds of steady pressure produces no tap, consider releasing and resetting rather than forcing through resistance. (Timing: Hold without adding pressure until the tap or a reset)
 
 
 </section>
@@ -349,9 +349,9 @@ This submission represents a critical component of modern leg lock systems and i
 
 - **Opponent sits up and faces you, establishing cross-face or grip fighting** (Effectiveness: High) - Your Response: Before they can establish upper body control, use your grip on their belt/pants to pull them back down to the mat. Alternatively, transition to inside heel hook if their rotation creates the angle. Never allow them to square up to you. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
 - **Opponent straightens their trapped leg explosively, trying to clear knee line** (Effectiveness: Medium) - Your Response: Immediately pull their foot deeper into your armpit and redirect your hips to stay across the knee joint. If they succeed in straightening completely, transition to outside ashi or straight ankle lock rather than losing position entirely. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
-- **Opponent attacks your exposed leg with counter kneebar or heel hook** (Effectiveness: High) - Your Response: This is the primary danger of 50-50. If opponent establishes control on your foot, you must simultaneously finish your attack quickly (competition) or release and defend (training). Never ignore counter-attacks to your own leg. Consider preemptively hiding your heel by turning it away. → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
+- **Opponent attacks your exposed leg with counter kneebar or heel hook** (Effectiveness: High) - Your Response: This is the primary danger of 50-50. If opponent establishes control on your foot, release your attack and defend your own leg first; never press faster to win the race. Never ignore counter-attacks to your own leg. Consider preemptively hiding your heel by turning it away. → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
 - **Opponent bridges and rolls, attempting to invert or stack you** (Effectiveness: Medium) - Your Response: Maintain your leg entanglement and follow their movement. If they invert, you may end up in top position with even better finishing mechanics. Keep your foot control throughout the scramble—this is your anchor point. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
-- **Opponent grabs the mat or your gi/body, creating a frame to prevent hip extension** (Effectiveness: Low) - Your Response: Use proper leverage—their grips cannot overcome correct hip extension mechanics. Adjust your angle slightly and continue progressive pressure. Break their grips methodically if necessary by increasing the kneebar pressure slightly (their grips will release to tap). → Leads to [[game-over]]
+- **Opponent grabs the mat or your gi/body, creating a frame to prevent hip extension** (Effectiveness: Low) - Your Response: Use proper leverage—their grips cannot overcome correct hip extension mechanics. Adjust your angle slightly and continue progressive pressure. Open their grips with your hands if necessary, never by pressing harder on the knee. → Leads to [[game-over]]
 
 
 </section>
@@ -380,7 +380,7 @@ This submission represents a critical component of modern leg lock systems and i
 ### 4. Neglecting to defend your own exposed leg in 50-50 while attacking
 
 - **Consequence**: Opponent counter-attacks your knee or heel, potentially injuring you or forcing you to abandon your submission
-- **Correction**: Maintain defensive awareness throughout the attack sequence. Keep your heel hidden (turned away) and monitor opponent's hand position on your foot. If they establish control, immediately assess whether to finish fast or release and defend.
+- **Correction**: Maintain defensive awareness throughout the attack sequence. Keep your heel hidden (turned away) and monitor opponent's hand position on your foot. If they establish control, release your attack at once and defend your own leg.
 
 ### 5. Losing leg entanglement by not squeezing legs together tightly
 

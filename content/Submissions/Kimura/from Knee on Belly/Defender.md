@@ -27,7 +27,7 @@ description: "Defend the Kimura from Knee on Belly in BJJ. Recognition cues, gri
     {
       "@type": "HowToStep",
       "name": "Bridge toward attacker and turn to knees",
-      "text": "When the figure-four is partially secured but elbow is not yet pinned — bridge explosively toward the attacker If successful: Creates enough angle to extract the arm from the figure-four or forces the attacker off balance for guard recovery",
+      "text": "When the figure-four is partially secured and your elbow is not yet pinned — one bridge toward the attacker. Once your arm turns, tap If successful: Creates enough angle to extract the arm from the figure-four or forces the attacker off balance for guard recovery",
       "position": 2
     },
     {
@@ -67,7 +67,7 @@ description: "Defend the Kimura from Knee on Belly in BJJ. Recognition cues, gri
       "name": "When should you tap to the Kimura from Knee on Belly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel rotational pressure on your shoulder that you cannot reverse through technique. Do not wait for pain — once your forearm passes the plane of your back, injury is imminent. In training, tap early and often to protect your shoulder. Use verbal taps, hand taps on the attacker or mat, or foot taps. There is no shame in tapping early — shoulders do not recover quickly from rotator cuff injuries."
+        "text": "Tap immediately when you feel rotational pressure on your shoulder and one quick try has not stopped it. Do not wait for pain — once your forearm passes the plane of your back, injury is imminent. In training, tap early and often to protect your shoulder. Use verbal taps, hand taps on the attacker or mat, or foot taps. There is no shame in tapping early — shoulders do not recover quickly from rotator cuff injuries."
       }
     },
     {
@@ -246,7 +246,7 @@ Defending the Kimura from Knee on Belly requires addressing two simultaneous thr
 
 ### 2. Bridge toward attacker and turn to knees
 
-- **When to use**: When the figure-four is partially secured but elbow is not yet pinned — bridge explosively toward the attacker
+- **When to use**: When the figure-four is partially secured and your elbow is not yet pinned — one bridge toward the attacker. Once your arm turns, tap
 - **Targets**: [[Positions/Knee on Belly]]
 - **If successful**: Creates enough angle to extract the arm from the figure-four or forces the attacker off balance for guard recovery
 - **Risk**: If the attacker maintains grip through the bridge, you may end in a worse position with the kimura still locked
@@ -277,7 +277,7 @@ Defending the Kimura from Knee on Belly requires addressing two simultaneous thr
 
 - Bridge toward the attacker and extract arm from the figure-four before the elbow pin is established, then immediately frame and shrimp to recover guard
 - Use the attacker's weight commitment to the kimura grip as an opportunity to shrimp away and recover half guard or closed guard
-- Roll toward the attacker in the direction of the kimura rotation to relieve shoulder pressure and scramble to turtle position
+- Before your arm turns, roll once toward the attacker in the direction of the kimura rotation to relieve shoulder pressure and scramble to turtle position
 
 
 </section>
@@ -314,7 +314,7 @@ Prevent the grip capture entirely through early recognition and arm retraction. 
 ### 2. Focusing on grip fighting after the figure-four is locked instead of addressing body position
 
 - **Consequence**: The attacker has mechanical advantage in the grip exchange and will eventually secure the elbow pin while you waste energy
-- **Correction**: Once caught, immediately bridge toward the attacker to create slack and work to extract the entire arm rather than fighting grip-versus-grip
+- **Correction**: Once caught, immediately bridge toward the attacker to create slack and work to extract the entire arm rather than fighting grip-versus-grip. That is one try; if your arm turns already, tap
 
 ### 3. Pulling the captured arm away from the attacker instead of toward them
 

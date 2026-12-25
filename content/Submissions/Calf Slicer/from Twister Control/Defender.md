@@ -272,7 +272,7 @@ Defending against the calf slicer from twister control is exceptionally challeng
 
 - Straighten the targeted leg and resist folding to neutralize compression, then work systematic extraction from the twister control entanglement
 - Extract the trapped leg from entanglement during the opponent's transition to calf slicer, recovering to half guard bottom
-- Roll toward the compression side to change the angle and reduce fulcrum effectiveness while creating a scramble opportunity
+- Before the shin is wedged behind your knee, turn toward the compression side to change the angle. Once it presses, never roll: tap
 
 
 </section>

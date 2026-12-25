@@ -27,7 +27,7 @@ description: "Without your arms, the Choke from Crucifix is fought with chin and
     {
       "@type": "HowToStep",
       "name": "Hip escape and rolling attempt to disrupt attacker's base and create arm extraction opportunity",
-      "text": "When attacker commits both hands to the choke and reduces leg pressure on your trapped arms during the finishing attempt. Time the explosive hip movement to the moment of their weight shift. If successful: Disrupts attacker's position enough to extract one or both arms, transitioning to standard back control defense where hands are available for grip fighting",
+      "text": "When attacker commits both hands to the choke and reduces leg pressure on your trapped arms, before the choke is sealed. Once it is sealed, tap. Time the explosive hip movement to the moment of their weight shift. If successful: Disrupts attacker's position enough to extract one or both arms, transitioning to standard back control defense where hands are available for grip fighting",
       "position": 2
     },
     {
@@ -77,7 +77,7 @@ description: "Without your arms, the Choke from Crucifix is fought with chin and
       "name": "You feel the crucifix choke dimming your vision - what should you do?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If you feel the choke taking effect - indicated by dimming vision, tunnel vision, warmth spreading through your face, or lightheadedness - you must tap immediately. Do not attempt to tough it out or wait for an escape opportunity. Blood chokes can produce unconsciousness within 4-8 seconds of full bilateral carotid compression. The window between feeling the effects and losing consciousness is extremely narrow and unreliable. Tap using whatever method is available: verbal tap, foot tap on mat, or any vocalization. Continuing to resist at this point risks unconsciousness and potential injury. In training, there is zero shame in tapping to a properly applied choke from crucifix."
+        "text": "Tap immediately: dimming vision, tunnel vision, warmth spreading through your face or lightheadedness mean that you are already late. The time to tap is earlier, when the choke is closed and you cannot open it. Do not attempt to tough it out or wait for an escape opportunity. Blood chokes can produce unconsciousness within 4-8 seconds of full bilateral carotid compression. The window between feeling the effects and losing consciousness is extremely narrow and unreliable. Tap using whatever method is available: verbal tap, foot tap on mat, or any vocalization. Continuing to resist at this point risks unconsciousness and potential injury. In training, there is zero shame in tapping to a properly applied choke from crucifix."
       }
     },
     {
@@ -272,7 +272,7 @@ Energy management is paramount because the crucifix is inherently exhausting for
 
 ### 2. Hip escape and rolling attempt to disrupt attacker's base and create arm extraction opportunity
 
-- **When to use**: When attacker commits both hands to the choke and reduces leg pressure on your trapped arms during the finishing attempt. Time the explosive hip movement to the moment of their weight shift.
+- **When to use**: When attacker commits both hands to the choke and reduces leg pressure on your trapped arms, before the choke is sealed. Once it is sealed, tap. Time the explosive hip movement to the moment of their weight shift.
 - **Targets**: [[Positions/Back Control]]
 - **If successful**: Disrupts attacker's position enough to extract one or both arms, transitioning to standard back control defense where hands are available for grip fighting
 - **Risk**: If poorly timed, can actually help attacker flatten you further and expose your neck more. Requires precise timing with attacker's weight commitment.

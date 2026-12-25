@@ -45,13 +45,13 @@ description: "The Toe Hold from Cross Ashi-Garami has your top hand reach over t
     {
       "@type": "HowToStep",
       "name": "Begin controlled rotational pressure",
-      "text": "Initiate the finish by rotating your entire upper body away from the opponent while curling their toes toward their buttock. The rotation comes from your core and shoulders turning as a unit, not from wrist flexion or arm strength. Apply pressure extremely slowly in training, pausing frequently to allow the opponent time to tap. The ankle reaches its structural limit well before maximum pain is felt.",
+      "text": "Initiate the finish by rotating your entire upper body away from the opponent while curling their toes toward their buttock. The rotation comes from your core and shoulders turning as a unit, not from wrist flexion or arm strength. Apply pressure extremely slowly, and only until the slack is gone: then hold there and wait for the tap. The ankle reaches its structural limit well before maximum pain is felt.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish with hip reinforcement",
-      "text": "As the opponent's ankle approaches its breaking threshold, reinforce the rotational pressure by extending your hips slightly forward while maintaining the torso rotation. This dual-vector force creates inescapable pressure on the ankle complex. Maintain your leg control throughout the finish to prevent last-second hip escape. Release immediately upon feeling or hearing the tap.",
+      "text": "Your hips are only for slack that is still left: extend them slightly forward while keeping the torso as it is. As soon as the ankle resists (if it already does, do not extend at all), add nothing, hold there and wait for the tap. Maintain your leg control throughout the finish to prevent last-second hip escape. Release immediately upon feeling or hearing the tap.",
       "position": 6
     }
   ],
@@ -269,8 +269,8 @@ Attacking with the toe hold from cross ashi-garami requires integrating your leg
 2. **Release heel grip and redirect to foot**: Transition your grip from the heel position to the opponent's foot. Your bottom hand (closest to the mat) slides under the sole of the opponent's foot, cupping the forefoot with your palm across the ball of the foot. Keep your elbow tight to your body during the transition to maintain connection and prevent the foot from being pulled away. (Timing: 1-2 seconds)
 3. **Establish figure-four grip**: Your top hand reaches over the opponent's toes and grips your own bottom wrist, creating a figure-four configuration identical to a kimura grip. The opponent's foot is now trapped between your forearms with the sole pressed against your chest or shoulder. Ensure the grip locks across multiple toes and the ball of the foot, never individual toes. (Timing: 1-2 seconds)
 4. **Seat the foot against your body**: Pull the opponent's foot snugly against your chest or shoulder to eliminate any slack in the grip. The ball of the foot should press firmly into your torso, creating a fixed fulcrum point. This connection point is essential because it converts your torso rotation directly into rotational force on the ankle joint without energy loss. (Timing: 1 second)
-5. **Begin controlled rotational pressure**: Initiate the finish by rotating your entire upper body away from the opponent while curling their toes toward their buttock. The rotation comes from your core and shoulders turning as a unit, not from wrist flexion or arm strength. Apply pressure extremely slowly in training, pausing frequently to allow the opponent time to tap. The ankle reaches its structural limit well before maximum pain is felt. (Timing: 3-5 seconds minimum)
-6. **Complete the finish with hip reinforcement**: As the opponent's ankle approaches its breaking threshold, reinforce the rotational pressure by extending your hips slightly forward while maintaining the torso rotation. This dual-vector force creates inescapable pressure on the ankle complex. Maintain your leg control throughout the finish to prevent last-second hip escape. Release immediately upon feeling or hearing the tap. (Timing: 1-2 seconds)
+5. **Begin controlled rotational pressure**: Initiate the finish by rotating your entire upper body away from the opponent while curling their toes toward their buttock. The rotation comes from your core and shoulders turning as a unit, not from wrist flexion or arm strength. Apply pressure extremely slowly, and only until the slack is gone: then hold there and wait for the tap. The ankle reaches its structural limit well before maximum pain is felt. (Timing: 3-5 seconds minimum)
+6. **Complete the finish with hip reinforcement**: Your hips are only for slack that is still left: extend them slightly forward while keeping the torso as it is. As soon as the ankle resists (if it already does, do not extend at all), add nothing, hold there and wait for the tap. Maintain your leg control throughout the finish to prevent last-second hip escape. Release immediately upon feeling or hearing the tap. (Timing: 1-2 seconds, slowly, then hold)
 
 
 </section>

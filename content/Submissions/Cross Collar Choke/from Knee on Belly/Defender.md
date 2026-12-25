@@ -33,7 +33,7 @@ description: "Defend against the cross collar choke from knee on belly. Complete
     {
       "@type": "HowToStep",
       "name": "Sit-up and close distance to deny choking leverage while pulling attacker into closed guard",
-      "text": "When both grips are already established and escape from the choke position is unlikely—closing distance prevents the drop finish If successful: Pulls attacker into closed guard where cross collar choke finishing leverage is significantly reduced",
+      "text": "As the second grip closes, before the choke is sealed: one try—closing distance prevents the drop finish. Once it presses on both sides of your neck, tap If successful: Pulls attacker into closed guard where cross collar choke finishing leverage is significantly reduced",
       "position": 3
     },
     {
@@ -281,7 +281,7 @@ Defending the cross collar choke from knee on belly requires managing two simult
 
 ### 3. Sit-up and close distance to deny choking leverage while pulling attacker into closed guard
 
-- **When to use**: When both grips are already established and escape from the choke position is unlikely—closing distance prevents the drop finish
+- **When to use**: As the second grip closes, before the choke is sealed: one try—closing distance prevents the drop finish. Once it presses on both sides of your neck, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Pulls attacker into closed guard where cross collar choke finishing leverage is significantly reduced
 - **Risk**: Requires significant core strength against KOB pressure and may expose you to the attacker using the grips to push you back down

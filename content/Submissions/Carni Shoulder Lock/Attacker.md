@@ -45,7 +45,7 @@ description: "You finish the Carni Shoulder Lock from below. Keep their triceps 
     {
       "@type": "HowToStep",
       "name": "Take up the shoulder slack",
-      "text": "Use a small controlled adjustment through the leg-assisted arm clamp. Stop before pain or forced joint movement.",
+      "text": "Use a small controlled adjustment through the leg-assisted arm clamp. Stop before pain or forced joint movement: at the first firm resistance in the shoulder keep the clamp still and wait for the tap.",
       "position": 5
     },
     {
@@ -235,7 +235,7 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 2. **Retain the triceps**: Keep control of the triceps so the opponent cannot freely withdraw the upper arm.
 3. **Control the wrist**: Secure the wrist while keeping the shoulder and elbow within a comfortable, controlled range.
 4. **Support the knee**: Turn through the hip to support the raised knee; never pull the foot against a fixed knee.
-5. **Take up the shoulder slack**: Use a small controlled adjustment through the leg-assisted arm clamp. Stop before pain or forced joint movement.
+5. **Take up the shoulder slack**: Use a small controlled adjustment through the leg-assisted arm clamp. Stop before pain or forced joint movement: at the first firm resistance in the shoulder keep the clamp still and wait for the tap.
 6. **Release completely**: Release at any tap or verbal signal. Remove wrist leverage and shoulder pressure before unwinding the leg connection.
 
 

@@ -109,7 +109,7 @@ description: "The Kimura from Front Headlock takes the near arm when they defend
       "name": "What indicators show the shoulder is nearing its rotational limit during the Kimura?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Watch for increasing mechanical resistance in the rotation as the joint approaches end range, the opponent's entire body beginning to twist and contort to create slack, audible distress sounds or sharp breathing changes, visible tension in the shoulder and upper arm muscles, and the opponent's free hand reaching desperately toward the trapped arm. In training, stop at the first firm resistance, before the shoulder reaches its anatomical limit. Hold there and wait for the tap."
+        "text": "Watch for increasing mechanical resistance in the rotation as the joint approaches end range, the opponent's entire body beginning to twist and contort to create slack, audible distress sounds or sharp breathing changes, visible tension in the shoulder and upper arm muscles, and the opponent's free hand reaching desperately toward the trapped arm. In training, stop at the first firm resistance, before the shoulder reaches its anatomical limit. Hold there and wait for the tap. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "The Kimura from Front Headlock takes the near arm when they defend
       "name": "They grab their own wrist to block the front headlock Kimura — what grip adjustments work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Insert your top hand deeper into the crook of their elbow and use a prying motion to break the defensive grip apart. Alternatively, maintain the figure-four and step over to mount position, which changes the leverage angle and adds gravitational force to your advantage, often breaking their defensive grip. You can also create a pumping motion by quickly pulling the wrist away then driving it back toward their hip to shock the grip open. Never try to muscle through their clasped defense with a static sustained pull."
+        "text": "Insert your top hand deeper into the crook of their elbow and use a prying motion to break the defensive grip apart. Alternatively, maintain the figure-four and step over to mount position, which changes the leverage angle and adds gravitational force to your advantage, often opening their defensive grip. Never pump or jerk the wrist to shock the grip open, and stop the moment it opens: otherwise the arm shoots into the lock. Never try to muscle through their clasped defense with a static sustained pull."
       }
     }
   ]
@@ -321,9 +321,9 @@ The Kimura from front headlock attacks the near arm when the opponent successful
 <p class="section-subtitle">How might your opponent defend against Kimura from Front Headlock?</p>
 
 - **Opponent straightens their arm to prevent figure-four lock from being secured** (Effectiveness: High) - Your Response: Push their wrist toward their hip to force the elbow to bend, or switch back to a choke threat since their straight arm is no longer protecting their neck, forcing them to bend it defensively → Leads to [[Positions/Front Headlock]]
-- **Opponent grabs their own wrist or shorts to block shoulder rotation after figure-four is locked** (Effectiveness: Medium) - Your Response: Insert your top hand deeper into the crook of their elbow with a prying motion, or step over to mount while maintaining the Kimura grip to change the leverage angle and break their defensive hold → Leads to [[Positions/Front Headlock]]
-- **Opponent rolls toward you during the rotation to relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Follow their roll by stepping over with your far leg and transitioning to a belly-down Kimura finish, or step to mount while keeping the grip intact to gain gravity-assisted leverage → Leads to [[Positions/Front Headlock]]
-- **Opponent shoots hips forward and sits through while you are transitioning grips** (Effectiveness: Medium) - Your Response: If they sit through before the figure-four is locked, follow them down and re-establish top control; if the grip is already secured, maintain the Kimura and finish from the new angle as their movement extends the shoulder further → Leads to [[Positions/Closed Guard]]
+- **Opponent grabs their own wrist or shorts to block shoulder rotation after figure-four is locked** (Effectiveness: Medium) - Your Response: Insert your top hand deeper into the crook of their elbow with a prying motion, or step over to mount while maintaining the Kimura grip to change the leverage angle and open their defensive hold; stop the moment it opens → Leads to [[Positions/Front Headlock]]
+- **Opponent rolls toward you during the rotation to relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Without turning the arm while they roll, follow by stepping over with your far leg and transitioning to a belly-down Kimura finish, or step to mount while keeping the grip intact to gain gravity-assisted leverage → Leads to [[Positions/Front Headlock]]
+- **Opponent shoots hips forward and sits through while you are transitioning grips** (Effectiveness: Medium) - Your Response: If they sit through before the figure-four is locked, follow them down and re-establish top control; if the grip is already secured, hold the Kimura still while they move, because their movement already turns the shoulder, and finish slowly from the new angle → Leads to [[Positions/Closed Guard]]
 
 
 </section>

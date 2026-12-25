@@ -63,7 +63,7 @@ description: "Threaten sweeps from Lasso Guard to make them commit weight, then 
     {
       "@type": "HowToStep",
       "name": "Apply controlled extension for the finish",
-      "text": "Lift the wrist slowly and progressively by arching your back gently and pressing your hips down while keeping the arm pinned at the elbow against your pelvis. Apply extension gradually — the mechanical advantage is extreme. When the arm is straight, hold there, watch for the tap, and release immediately at any sign of it.",
+      "text": "Lift the wrist slowly and progressively by arching your back gently and pressing your hips down while keeping the arm pinned at the elbow against your pelvis. Apply extension gradually — the mechanical advantage is extreme. When the arm is straight or gives no more before that, hold there, watch for the tap, and release immediately at any sign of it.",
       "position": 8
     }
   ],
@@ -83,7 +83,7 @@ description: "Threaten sweeps from Lasso Guard to make them commit weight, then 
       "name": "What anatomical structure does the belly down armbar from lasso guard primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The submission primarily attacks the elbow joint, targeting hyperextension of the ulnar collateral ligament and the joint capsule. The controlled extension against the natural range of motion creates pressure at the elbow that forces the tap before structural damage occurs. Secondary stress is placed on the biceps tendon as it resists the forced extension."
+        "text": "The submission primarily attacks the elbow joint, targeting hyperextension of the ulnar collateral ligament and the joint capsule. The controlled extension against the natural range of motion creates pressure at the elbow: stop when the arm is straight and wait for the tap, because the damage can come before the pain. Secondary stress is placed on the biceps tendon as it resists the forced extension."
       }
     },
     {
@@ -285,7 +285,7 @@ Attacking the belly down armbar from lasso guard leverages the pre-existing arm 
 5. **Release lasso and transition to wrist control**: Only now release the lasso threading by withdrawing your shin from across the arm. Immediately switch to two-handed wrist control, gripping the opponent's wrist with both hands and pulling it tight to your chest. Your legs maintain the clamp around the arm throughout this grip transition. (Timing: 1-2 seconds)
 6. **Rotate to belly down position**: Roll toward the opponent's legs while maintaining wrist control and knee squeeze. Your chest should rotate to face the mat as your body weight transfers onto the opponent's back and trapped arm. Keep the wrist pulled tight against your chest throughout the rotation to prevent any slack in the arm. (Timing: 1-3 seconds)
 7. **Settle weight and establish base**: Once belly down, spread your legs slightly for base and press your hips down to pin the opponent flat. Your body weight should be centered over the trapped arm. Ensure the elbow joint remains aligned against your hip crease and the opponent cannot create any rotational movement. (Timing: 1-2 seconds)
-8. **Apply controlled extension for the finish**: Lift the wrist slowly and progressively by arching your back gently and pressing your hips down while keeping the arm pinned at the elbow against your pelvis. Apply extension gradually — the mechanical advantage is extreme. When the arm is straight, hold there, watch for the tap, and release immediately at any sign of it. (Timing: 2-5 seconds, progressive)
+8. **Apply controlled extension for the finish**: Lift the wrist slowly and progressively by arching your back gently and pressing your hips down while keeping the arm pinned at the elbow against your pelvis. Apply extension gradually — the mechanical advantage is extreme. When the arm is straight or gives no more before that, hold there, watch for the tap, and release immediately at any sign of it. (Timing: 2-5 seconds, progressive)
 
 
 </section>

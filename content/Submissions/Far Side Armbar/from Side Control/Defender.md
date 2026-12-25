@@ -39,7 +39,7 @@ description: "Against the Far Side Armbar from Side Control, keep your elbows to
     {
       "@type": "HowToStep",
       "name": "Hitchhiker escape by rotating your thumb toward your head and spinning your body",
-      "text": "When the armbar is nearly locked and you cannot prevent arm extension, as a last-resort escape If successful: Relieves hyperextension pressure and allows you to spin to your knees, recovering to turtle or top position",
+      "text": "When the armbar is nearly locked but your elbow is still bent, as a last resort; once the arm is straight, do not spin: tap If successful: Relieves hyperextension pressure and allows you to spin to your knees, recovering to turtle or top position",
       "position": 4
     }
   ],
@@ -312,7 +312,7 @@ From a strategic perspective, the best defense against the far side armbar is ne
 
 ### 4. Hitchhiker escape by rotating your thumb toward your head and spinning your body
 
-- **When to use**: When the armbar is nearly locked and you cannot prevent arm extension, as a last-resort escape
+- **When to use**: When the armbar is nearly locked but your elbow is still bent, as a last resort; once the arm is straight, do not spin: tap
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: Relieves hyperextension pressure and allows you to spin to your knees, recovering to turtle or top position
 - **Risk**: High risk of injury if performed too late or against an opponent with excellent thumb-direction control; only effective when thumb is not properly controlled toward your feet
@@ -328,7 +328,7 @@ From a strategic perspective, the best defense against the far side armbar is ne
 <p class="section-subtitle">How do you escape Far Side Armbar from Side Control?</p>
 
 - Clasp hands and turn into attacker to collapse the perpendicular angle, then work back to side control bottom and recover guard
-- Hitchhiker escape by rotating thumb toward head and spinning body to relieve pressure, recovering to turtle or top position
+- Hitchhiker escape while the elbow is still bent, by rotating thumb toward head and spinning body to relieve pressure, recovering to turtle or top position
 - Bridge and roll over the trapped arm side during the attacker's transition phase to reverse into their guard
 - Stack the attacker by driving forward if they sit back, collapsing their leg control and recovering top pressure
 

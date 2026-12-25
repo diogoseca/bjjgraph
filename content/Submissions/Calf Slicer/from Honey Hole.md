@@ -222,7 +222,7 @@ Strategically, the calf slicer adds a compression dimension to the rotational at
 
 - **Drive hips forward for compression**: Extend your hips forward and slightly upward, driving your shin deeper across the back of their knee...
 
-- **Apply progressive finishing pressure**: Maintain steady, increasing compression by continuing to fold the foot while driving hips forward. T...
+- **Apply progressive finishing pressure**: Go on folding the foot slowly while driving your hips forward; at firm resistance add nothing, hold ...
 
 
 ### Common Mistakes
@@ -262,7 +262,7 @@ Strategically, the calf slicer adds a compression dimension to the rotational at
 
 - Use your free leg to push against the attacker's hip and create space for leg extraction
 
-- Never fight through significant compression pain, as calf tears occur before peak pain is reached
+- Never wait for pain: the calf tears before the pain peaks
 
 
 ### Recognition Cues

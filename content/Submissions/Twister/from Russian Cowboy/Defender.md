@@ -39,7 +39,7 @@ description: "Defending the Twister from Russian Cowboy, grip your own leg to bl
     {
       "@type": "HowToStep",
       "name": "Tuck both arms tight to your body and deny the attacker's top arm access to your far wrist or shoulder, preventing the cross-body pull needed for spinal rotation",
-      "text": "When the figure-four is locked and the attacker releases the seatbelt to establish head and shoulder control for the finish If successful: The attacker cannot create the opposed rotational force needed for the Twister without controlling your far shoulder, stalling the submission and forcing them to hand fight or transition to alternative attacks",
+      "text": "When the figure-four is locked and the attacker releases the seatbelt to establish head and shoulder control for the finish. Once they have your head or your far arm and your trunk begins to turn, tap If successful: The attacker cannot create the opposed rotational force needed for the Twister without controlling your far shoulder, stalling the submission and forcing them to hand fight or transition to alternative attacks",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defending the Twister from Russian Cowboy, grip your own leg to bl
       "name": "They locked the figure-four but have no head control — what is your best defensive sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With the figure-four locked but head control absent, immediately tuck both arms tight to your body to deny access to your far wrist and shoulder. Simultaneously, work to break the figure-four by straightening your body explosively and pushing the hooking leg away with both hands. If the figure-four loosens, immediately extract your trapped leg and turn to face the attacker to recover half guard. If the figure-four holds despite your efforts, maintain arm tuck discipline and force the attacker to hand fight, buying time while you continue working leg extraction. The worst option is reaching away from your body, which exposes your far arm to the cross-body pull."
+        "text": "With the figure-four locked but head control absent, immediately tuck both arms tight to your body to deny access to your far wrist and shoulder. Simultaneously, work to break the figure-four by straightening your body and pushing the hooking leg away with both hands. If the figure-four loosens, immediately extract your trapped leg and turn to face the attacker to recover half guard. If the figure-four holds despite your efforts, keep your arms tucked and go on freeing the leg only while your trunk still turns freely. As soon as they have your head or your far arm as well, tap. The worst option is reaching away from your body, which exposes your far arm to the cross-body pull."
       }
     },
     {
@@ -292,7 +292,7 @@ Critically, the Twister is a submission where tapping early is not optional but 
 
 ### 4. Tuck both arms tight to your body and deny the attacker's top arm access to your far wrist or shoulder, preventing the cross-body pull needed for spinal rotation
 
-- **When to use**: When the figure-four is locked and the attacker releases the seatbelt to establish head and shoulder control for the finish
+- **When to use**: When the figure-four is locked and the attacker releases the seatbelt to establish head and shoulder control for the finish. Once they have your head or your far arm and your trunk begins to turn, tap
 - **Targets**: [[Positions/Russian Cowboy]]
 - **If successful**: The attacker cannot create the opposed rotational force needed for the Twister without controlling your far shoulder, stalling the submission and forcing them to hand fight or transition to alternative attacks
 - **Risk**: Arm tucking alone does not address the hip anchor and the attacker can maintain the figure-four indefinitely while working to pry your arms open
@@ -308,7 +308,7 @@ Critically, the Twister is a submission where tapping early is not optional but 
 <p class="section-subtitle">How do you escape Twister from Russian Cowboy?</p>
 
 - Turn into the attacker before the figure-four completes to recover half guard or closed guard
-- Break the figure-four leg lock through explosive body extension and leg extraction to recover half guard or turtle
+- Before head and shoulder are held, break the figure-four leg lock by extending the body and pulling the leg out to recover half guard or turtle
 
 
 </section>

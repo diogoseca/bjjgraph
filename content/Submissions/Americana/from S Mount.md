@@ -76,7 +76,7 @@ description: "In S Mount, the Americana starts by sliding your near hand under t
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Americana from S Mount",
-  "description": "The Americana from S Mount is a figure-four shoulder lock that uses the perpendicular S Mount angle to pin the opponent's bent near arm and paint the wrist toward the mat, torquing the shoulder joint until they tap.",
+  "description": "The Americana from S Mount is a figure-four shoulder lock that uses the perpendicular S Mount angle to pin the opponent's bent near arm and paint the wrist toward the mat to firm resistance in the shoulder, held there for the tap.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "In S Mount, the Americana starts by sliding your near hand under t
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Americana from S Mount is a figure-four shoulder lock that uses the perpendicular S Mount angle to pin the opponent's bent near arm and paint the wrist toward the mat, torquing the shoulder joint until they tap.**
+**The Americana from S Mount is a figure-four shoulder lock that uses the perpendicular S Mount angle to pin the opponent's bent near arm and paint the wrist toward the mat to firm resistance in the shoulder, held there for the tap.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>

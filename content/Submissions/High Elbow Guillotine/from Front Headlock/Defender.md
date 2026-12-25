@@ -276,7 +276,7 @@ Defending the High Elbow Guillotine from Front Headlock requires early recogniti
 
 <p class="section-subtitle">How do you escape High Elbow Guillotine from Front Headlock?</p>
 
-- Posture up forcefully and extract your head while opponent's grip fatigues from holding the elevated position
+- Posture up forcefully and extract your head before the elbow is fully raised and the grip is set
 - Drive Von Flue shoulder pressure to force the grip release and achieve top position
 - Pass guard laterally to side control, changing the angle to relieve the choking pressure
 - Frame with near-side arm to break the seal, then work head extraction while controlling opponent's hips
@@ -316,7 +316,7 @@ Recover posture and extract your head during the grip transition window before t
 ### 2. Panicking and using explosive jerking movements to escape
 
 - **Consequence**: Accelerates oxygen depletion and cardiovascular stress, reducing your time to defend. Explosive movements also risk neck injury against the locked rotational pressure.
-- **Correction**: Stay calm and work systematic defense. Methodical posture recovery and controlled frame establishment are far more effective than explosive escapes against a locked high elbow guillotine.
+- **Correction**: Stay calm and work systematic defense. Methodical posture recovery and controlled frame establishment are far more effective than explosive escapes while the elbow is still rising. Once it is locked, tap.
 
 ### 3. Defending only the grip while ignoring the opponent's hip angle and leg control
 

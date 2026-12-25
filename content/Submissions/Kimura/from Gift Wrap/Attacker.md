@@ -51,7 +51,7 @@ description: "With the Kimura from Gift Wrap, you skip much of the grip fight. S
     {
       "@type": "HowToStep",
       "name": "Apply controlled rotational pressure for the finish",
-      "text": "Execute the paint-brush rotation by driving the opponent's wrist toward their back and spine while keeping their elbow pinned. Apply pressure progressively and smoothly, allowing time for your partner to recognize the danger and tap. The rotation loads the rotator cuff and shoulder capsule. Stop immediately upon feeling or hearing any tap signal.",
+      "text": "Execute the paint-brush rotation by driving the opponent's wrist toward their back and spine while keeping their elbow pinned. Turn slowly and smoothly to the first firm resistance in the shoulder; stop there, hold and wait for the tap. The rotation loads the rotator cuff and shoulder capsule. Let go immediately upon feeling or hearing any tap signal.",
       "position": 6
     }
   ],
@@ -95,7 +95,7 @@ description: "With the Kimura from Gift Wrap, you skip much of the grip fight. S
       "name": "They grab their own shorts to block the Kimura from gift wrap — how do you break it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drive their elbow upward first to change the angle and reduce their grip strength, then resume rotational pressure. You can also use your legs and body weight to create additional hip pressure that overwhelms the grip anchor. If the grip holds, transition to an alternative attack like the rear naked choke while their hand is occupied with anchoring rather than defending the neck."
+        "text": "Drive their elbow upward first to change the angle and reduce their grip strength, then go on turning slowly once the grip is open. Do not turn the arm against the grip: when it gives way, the arm shoots into the lock. If the grip holds, transition to an alternative attack like the rear naked choke while their hand is occupied with anchoring rather than defending the neck."
       }
     },
     {
@@ -271,7 +271,7 @@ Attacking the Kimura from Gift Wrap leverages the inherent arm isolation that th
 3. **Secure redundant wrist control with free hand**: Bring your free hand to grip the opponent's trapped wrist or lower forearm, establishing redundant wrist control before releasing the threading arm. This ensures the wrist remains controlled throughout the grip transition. Grip firmly on the wrist bone for maximum purchase and reliability. (Timing: 1 second to secure secondary grip)
 4. **Establish the figure-four Kimura grip**: Release the threading arm from under the armpit and bring it over the top of the opponent's forearm to grip your own wrist, completing the classic figure-four configuration. This transition must be smooth and quick since the moment between releasing the Gift Wrap and locking the figure-four is the primary vulnerability window for the attacker. (Timing: 1-2 seconds for grip transition)
 5. **Pin the elbow and create the lever**: Clamp the opponent's elbow tight against your body or their own torso using your forearms and chest pressure. The elbow becomes the fulcrum of the submission. Without the elbow pinned, the opponent can straighten their arm or rotate their shoulder to relieve pressure entirely. Your figure-four pulls the wrist while the elbow stays fixed. (Timing: 1-2 seconds to establish lever position)
-6. **Apply controlled rotational pressure for the finish**: Execute the paint-brush rotation by driving the opponent's wrist toward their back and spine while keeping their elbow pinned. Apply pressure progressively and smoothly, allowing time for your partner to recognize the danger and tap. The rotation loads the rotator cuff and shoulder capsule. Stop immediately upon feeling or hearing any tap signal. (Timing: 3-5 seconds of controlled rotation in training)
+6. **Apply controlled rotational pressure for the finish**: Execute the paint-brush rotation by driving the opponent's wrist toward their back and spine while keeping their elbow pinned. Turn slowly and smoothly to the first firm resistance in the shoulder; stop there, hold and wait for the tap. The rotation loads the rotator cuff and shoulder capsule. Let go immediately upon feeling or hearing any tap signal. (Timing: 3-5 seconds of controlled rotation in training)
 
 
 </section>
@@ -296,8 +296,8 @@ Attacking the Kimura from Gift Wrap leverages the inherent arm isolation that th
 <p class="section-subtitle">How might your opponent defend against Kimura from Gift Wrap?</p>
 
 - **Straightening the trapped arm during grip transition to prevent figure-four lock** (Effectiveness: High) - Your Response: If they straighten before you lock the figure-four, abandon the Kimura and reestablish Gift Wrap control or attack the straightened arm with an armbar. The extended arm is vulnerable to armbar from the Gift Wrap angle. → Leads to [[Positions/Gift Wrap]]
-- **Gripping own belt, shorts, or gi with trapped hand to anchor against rotation** (Effectiveness: Medium) - Your Response: Use your legs and body weight to create hip pressure that breaks the grip anchor. Alternatively, peel their grip by driving their elbow upward first, then resuming rotation. In no-gi, sweat makes grip anchors less effective over time. → Leads to [[Positions/Gift Wrap]]
-- **Rolling toward the Kimura side to relieve rotational pressure** (Effectiveness: Medium) - Your Response: Follow their roll and transition to a mounted Kimura position. Their roll actually helps you achieve a stronger finishing angle with their belly down and you on top. Maintain the figure-four through the roll. → Leads to [[Positions/Gift Wrap]]
+- **Gripping own belt, shorts, or gi with trapped hand to anchor against rotation** (Effectiveness: Medium) - Your Response: Do not turn the arm against the grip. Peel it by driving their elbow upward first, and go on turning slowly only once the grip is open. In no-gi, sweat makes grip anchors less effective over time. → Leads to [[Positions/Gift Wrap]]
+- **Rolling toward the Kimura side to relieve rotational pressure** (Effectiveness: Medium) - Your Response: Follow their roll and transition to a mounted Kimura position. Their roll actually helps you achieve a stronger finishing angle with their belly down and you on top. Maintain the figure-four through the roll without turning the arm. → Leads to [[Positions/Gift Wrap]]
 - **Explosive bridge and hip escape to create space and recover to guard** (Effectiveness: Low) - Your Response: Ride the bridge by flattening your hips and maintaining tight chest connection. Use your hooks to absorb the hip movement. The figure-four grip holds through bridging if your elbow control is solid. Resume pressure once they settle. → Leads to [[Positions/Closed Guard]]
 
 

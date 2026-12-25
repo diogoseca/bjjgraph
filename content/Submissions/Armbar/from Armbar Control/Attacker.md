@@ -39,7 +39,7 @@ description: "On the Armbar from Armbar Control, your hips rise while your hands
     {
       "@type": "HowToStep",
       "name": "Initiate hip elevation",
-      "text": "Drive your hips toward the ceiling using a powerful glute bridge, pressing your pubic bone upward into the back of the opponent's elbow joint. The force vector is perpendicular to their forearm, creating direct hyperextension pressure across the joint's weakest plane.",
+      "text": "Raise your hips slowly, pressing your pubic bone upward into the back of the opponent's elbow joint, only until the arm is straight or gives no more; if it is straight already, do not lift. The force is perpendicular to their forearm, so past straight it hyperextends the joint at once.",
       "position": 4
     },
     {
@@ -51,7 +51,7 @@ description: "On the Armbar from Armbar Control, your hips rise while your hands
     {
       "@type": "HowToStep",
       "name": "Apply progressive pressure",
-      "text": "Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, and when the arm is straight, hold there and wait for the tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again.",
+      "text": "Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, and when the arm is straight or gives no more before that, hold there and wait for the tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again.",
       "position": 6
     },
     {
@@ -215,7 +215,7 @@ description: "On the Armbar from Armbar Control, your hips rise while your hands
 
 <section id="overview" class="content-section">
 
-The Armbar Finish is the terminal submission phase from Armbar Control, converting positional dominance into a forced tap through hyperextension of the elbow joint. The attacker coordinates hip elevation, wrist control, and knee-pinch mechanics to generate breaking pressure that exceeds the structural tolerance of the elbow's collateral ligaments. This is not a single explosive motion but a systematic tightening sequence where each adjustment removes one more degree of defensive freedom from the trapped limb.
+The Armbar Finish is the terminal submission phase from Armbar Control, converting positional dominance into a forced tap through hyperextension of the elbow joint. The attacker coordinates hip elevation, wrist control, and knee-pinch mechanics to straighten the arm slowly to its end, where the elbow's collateral ligaments begin to take the load. This is not a single explosive motion but a systematic tightening sequence where each adjustment removes one more degree of defensive freedom from the trapped limb.
 
 Strategically, the Armbar Finish operates as the highest-percentage terminal option from Armbar Control, but its success depends entirely on the quality of the preceding positional work. Rushing the finish from a loose control position is the primary reason armbars fail at all skill levels. The attacker must confirm five checkpoints before committing to the extension: hip-to-shoulder proximity, thumb-up arm orientation, leg control over the head and chest, wrist grip below the elbow line, and knees pinched to eliminate defensive space. Missing any single checkpoint creates an escape window.
 
@@ -300,9 +300,9 @@ The finish itself requires coordinated opposing vectors: hips drive toward the c
 1. **Verify control checkpoints**: Before initiating the finish, confirm hip-to-shoulder proximity, thumb-up arm orientation, leg control over head and chest, secure wrist grip below elbow, and pinched knees eliminating lateral space. If any checkpoint fails, correct it before proceeding.
 2. **Secure final wrist grip**: Position both hands on the opponent's wrist with your thumbs on the radial (thumb) side of their forearm. Pull their wrist tight against your sternum so the forearm blade presses firmly against your pubic bone, creating the fulcrum point for elbow hyperextension.
 3. **Tighten knee pinch**: Squeeze both knees together with adductor engagement, trapping the opponent's upper arm between your thighs. The top leg presses their face away while the bottom leg blocks chest rotation. This unified leg structure prevents any lateral arm movement during the finish.
-4. **Initiate hip elevation**: Drive your hips toward the ceiling using a powerful glute bridge, pressing your pubic bone upward into the back of the opponent's elbow joint. The force vector is perpendicular to their forearm, creating direct hyperextension pressure across the joint's weakest plane.
+4. **Initiate hip elevation**: Raise your hips slowly, pressing your pubic bone upward into the back of the opponent's elbow joint, only until the arm is straight or gives no more; if it is straight already, do not lift. The force is perpendicular to their forearm, so past straight it hyperextends the joint at once.
 5. **Pull wrist to chest**: Simultaneously pull both hands toward your sternum centerline while maintaining the hip bridge. This opposing force—hips up, hands down—creates a scissoring action across the elbow. Do not pull laterally or toward your shoulder; the vector must be straight to your midline.
-6. **Apply progressive pressure**: Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, and when the arm is straight, hold there and wait for the tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again.
+6. **Apply progressive pressure**: Increase pressure gradually over 2-3 seconds rather than a single explosive motion. Maintain the bridge and wrist pull, and when the arm is straight or gives no more before that, hold there and wait for the tap. If they defend by bending the arm, readjust grip higher and re-tighten before attempting again.
 7. **Complete or transition**: If the opponent taps, release immediately by lowering hips and releasing grip. If they successfully defend by extracting space or bending the arm deeply, maintain control and transition to triangle setup, omoplata, or re-establish tighter armbar control rather than forcing a deteriorating position.
 
 

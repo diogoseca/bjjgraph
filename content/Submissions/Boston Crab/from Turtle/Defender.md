@@ -75,7 +75,7 @@ description: "Stopping the Boston Crab is about your legs. Stay compact in Turtl
       "name": "When should you tap to a Boston Crab in training, and why is early tapping critical here?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap as soon as you feel legitimate lower back pressure that you cannot reduce through active defensive movement such as knee retraction or rolling. Early tapping is critical because there is very little margin between discomfort and structural damage: disc herniation can occur without any dramatic pain signal. Additionally, the damage may not be immediately apparent - you might feel only moderate discomfort during the submission but develop significant symptoms hours or days later. Training is never worth a spinal injury."
+        "text": "You should tap as soon as you feel pressure in your lower back. Pulling the knees in and rolling belong before the attacker sits back. Early tapping is critical because there is very little margin between discomfort and structural damage: disc herniation can occur without any dramatic pain signal. Additionally, the damage may not be immediately apparent - you might feel only moderate discomfort during the submission but develop significant symptoms hours or days later. Training is never worth a spinal injury."
       }
     },
     {
@@ -247,7 +247,7 @@ From a tactical standpoint, defense against the Boston Crab operates on a timeli
 <p class="section-subtitle">How do you escape Boston Crab from Turtle?</p>
 
 - Extract one or both legs from attacker's control and immediately recover to strong turtle position with knees underneath hips
-- Roll through the submission attempt to disrupt attacker's base and scramble to guard recovery or neutral standing position
+- Roll during the step-over, before the attacker sits back, to disrupt attacker's base and scramble to guard recovery or neutral standing position
 - Forward crawl explosively before step-over completes to break the entire attack chain and return to standard turtle defense
 
 
@@ -295,7 +295,7 @@ Time a rolling escape during the step-over transition when attacker's balance is
 ### 4. Failing to tap early when spinal pressure is felt
 
 - **Consequence**: Spinal compression has a narrow window between discomfort and structural damage. Waiting too long to tap risks disc herniation or muscle tears that may not be immediately apparent.
-- **Correction**: Tap as soon as you feel legitimate lower back pressure that you cannot reduce through defensive movement. There is no ego benefit to absorbing spinal compression. In training, tap early and reset. In competition, tap when defense has failed rather than risking long-term spinal injury.
+- **Correction**: Tap as soon as you feel pressure in your lower back. There is no ego benefit to absorbing spinal compression. That holds in competition too: no match is worth a spinal injury.
 
 
 

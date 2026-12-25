@@ -51,13 +51,13 @@ description: "The Heel Hook from Honey Hole blocks their escape spin with the in
     {
       "@type": "HowToStep",
       "name": "Apply Rotational Breaking Pressure",
-      "text": "Rotate the heel toward the opponent's little toe by turning your wrists and forearms as a unit while simultaneously drawing your elbows toward your own chest. Engage your lats and back muscles rather than relying on arm strength alone. The rotation should be slow and progressive in training.",
+      "text": "Rotate the heel toward the opponent's little toe by turning your wrists and forearms as a unit while simultaneously drawing your elbows toward your own chest. Engage your lats and back muscles rather than relying on arm strength alone. Turn slowly, and only until the slack is gone: then hold there and wait for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Hip Bridge to Complete Finish",
-      "text": "Bridge your hips upward while maintaining the rotational grip to amplify breaking pressure through your entire posterior chain. The hip extension creates force multiplication that makes the finish nearly impossible to resist. In training, this is where the tap occurs — release immediately upon any tap signal.",
+      "text": "The bridge is only for slack that is still left: if the heel already resists, do not bridge at all. It multiplies the force, so raise your hips slowly while keeping the grip, stop at the first resistance, hold and wait for the tap — release immediately upon any tap signal.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "The Heel Hook from Honey Hole blocks their escape spin with the in
       "name": "How do you recognize the point of no escape when finishing the heel hook from Honey Hole?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The finish becomes inevitable when three conditions align simultaneously: your cup grip is fully seated on the heel bone with the blade of the wrist contacting directly, your elbows are clamped together trapping the foot against your chest, and your hip bridge begins extending. At this stage, the opponent cannot grip-fight effectively because both your arms form a unified structure, and the rotational force from the hip bridge overwhelms any remaining resistance. This is also the point where training partners should be tapping."
+        "text": "The finish becomes inevitable when three conditions align simultaneously: your cup grip is fully seated on the heel bone with the blade of the wrist contacting directly, your elbows are clamped together trapping the foot against your chest, and your hip bridge begins extending. At this stage, the opponent cannot grip-fight effectively because both your arms form a unified structure, and the rotational force from the hip bridge overwhelms any remaining resistance. Here you stop and hold: training partners should be tapping by now."
       }
     },
     {
@@ -315,8 +315,8 @@ The heel hook from Honey Hole is the premier finishing technique in modern leg l
 3. **Expose the Heel**: Use your free hand to strip the opponent's foot from any tucked or hidden position. Pry their toes away from your body by pushing on the ball of their foot, rotating the heel toward you. The heel must be fully accessible before committing to the finishing grip. (Timing: 1-3 seconds)
 4. **Establish Cup Grip on Heel**: Cup the opponent's heel with your primary hand — four fingers wrap over the top of the heel and thumb hooks underneath the Achilles tendon. The blade of your wrist seats firmly against the heel bone. This grip creates the fulcrum point for rotational breaking pressure. (Timing: 1 second)
 5. **Secure Secondary Hand Position**: Place your secondary hand on the opponent's ankle or wrist-ride their forearm to prevent grip fighting. Clamp their foot tight against your chest by squeezing your elbows together. The foot should be trapped between your forearms with the heel fully captured and immobilized. (Timing: 1 second)
-6. **Apply Rotational Breaking Pressure**: Rotate the heel toward the opponent's little toe by turning your wrists and forearms as a unit while simultaneously drawing your elbows toward your own chest. Engage your lats and back muscles rather than relying on arm strength alone. The rotation should be slow and progressive in training. (Timing: 2-4 seconds in training, controlled progression)
-7. **Hip Bridge to Complete Finish**: Bridge your hips upward while maintaining the rotational grip to amplify breaking pressure through your entire posterior chain. The hip extension creates force multiplication that makes the finish nearly impossible to resist. In training, this is where the tap occurs — release immediately upon any tap signal. (Timing: 1-2 seconds)
+6. **Apply Rotational Breaking Pressure**: Rotate the heel toward the opponent's little toe by turning your wrists and forearms as a unit while simultaneously drawing your elbows toward your own chest. Engage your lats and back muscles rather than relying on arm strength alone. Turn slowly, and only until the slack is gone: then hold there and wait for the tap. (Timing: 5-7 seconds at least, slowly, then hold)
+7. **Hip Bridge to Complete Finish**: The bridge is only for slack that is still left: if the heel already resists, do not bridge at all. It multiplies the force, so raise your hips slowly while keeping the grip, stop at the first resistance, hold and wait for the tap — release immediately upon any tap signal. (Timing: 1-2 seconds, slowly, then hold)
 
 
 </section>
@@ -343,7 +343,7 @@ The heel hook from Honey Hole is the premier finishing technique in modern leg l
 - **Hip rotation escape — opponent explosively rotates their hips toward you to align their knee with the rotational force and extract their leg from the triangle** (Effectiveness: High) - Your Response: Drive your outside leg deeper across their hip before they initiate rotation. Follow their rotation with your hips, maintaining perpendicular alignment. If they commit heavily, immediately tighten the triangle and accelerate your grip sequence on the heel. → Leads to [[Positions/Closed Guard]]
 - **Boot hiding — opponent tucks their heel deep into their own armpit or behind your body, denying access to the heel for the cup grip** (Effectiveness: Medium) - Your Response: Transition to kneebar attack by extending their leg and applying downward pressure on the knee joint. The boot-hiding position actually exposes the knee for kneebar finish. Alternatively, pry the foot free by pushing on the ball of the foot to rotate the heel back toward you. → Leads to [[Positions/Ashi Garami/Honey Hole]]
 - **Grip fighting — opponent uses both hands to strip your heel grip or prevent you from establishing the cup grip on the heel** (Effectiveness: Medium) - Your Response: Use two-on-one grip breaking to clear their hands, then immediately re-establish the cup grip. If they persist in grip fighting, threaten the kneebar to force them to address a different attack, then return to the heel when their hands move to defend the knee. → Leads to [[Positions/Ashi Garami/Honey Hole]]
-- **Counter-entangle into 50-50 — opponent rotates their body and threads their free leg to establish symmetrical 50-50 entanglement, neutralizing your inside position advantage** (Effectiveness: High) - Your Response: Prevent the rotation by maintaining heavy hip pressure through your outside leg. If they begin threading their leg, immediately attack the heel hook before the 50-50 is established — the transition creates a momentary window where their heel is exposed. → Leads to [[Positions/Closed Guard]]
+- **Counter-entangle into 50-50 — opponent rotates their body and threads their free leg to establish symmetrical 50-50 entanglement, neutralizing your inside position advantage** (Effectiveness: High) - Your Response: Prevent the rotation by maintaining heavy hip pressure through your outside leg. If they begin threading their leg, take the heel before the 50-50 is established — the transition creates a momentary window where it is exposed — and turn it as slowly as always. → Leads to [[Positions/Closed Guard]]
 
 
 </section>

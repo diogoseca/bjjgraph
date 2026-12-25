@@ -33,7 +33,7 @@ description: "The Kimura from Shoulder of Justice needs your near arm to reach o
     {
       "@type": "HowToStep",
       "name": "Shrimp hips away explosively to create distance and recover knee shield or half guard",
-      "text": "When the attacker sits back to create rotational clearance for the finish, momentarily disconnecting their hips from yours If successful: Creates enough distance to insert knee and recover half guard, removing the submission threat entirely",
+      "text": "When the attacker sits back before the finish, momentarily disconnecting their hips from yours; once the arm turns and you cannot stop it, tap If successful: Creates enough distance to insert knee and recover half guard, removing the submission threat entirely",
       "position": 3
     }
   ],
@@ -274,7 +274,7 @@ Defending the Kimura from Shoulder of Justice requires early recognition and dis
 
 ### 3. Shrimp hips away explosively to create distance and recover knee shield or half guard
 
-- **When to use**: When the attacker sits back to create rotational clearance for the finish, momentarily disconnecting their hips from yours
+- **When to use**: When the attacker sits back before the finish, momentarily disconnecting their hips from yours; once the arm turns and you cannot stop it, tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Creates enough distance to insert knee and recover half guard, removing the submission threat entirely
 - **Risk**: If attacker follows your hips and maintains grip, you may end up in a worse position with the kimura still locked

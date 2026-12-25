@@ -27,7 +27,7 @@ description: "Your own foot is the target when the Toe Hold from Outside Ashi co
     {
       "@type": "HowToStep",
       "name": "Rotate hips in the direction of the twist to collapse rotational angle and relieve ankle pressure",
-      "text": "When the figure-four is established but rotational pressure has not yet reached dangerous angles and you need immediate pressure relief If successful: Neutralizes rotational force on ankle and knee, creates window to retract foot or strip grip while pressure is relieved",
+      "text": "When the figure-four is established but the foot has not begun to turn: one try. Once it turns, tap at once If successful: Neutralizes rotational force on ankle and knee, creates window to retract foot or strip grip while pressure is relieved",
       "position": 2
     },
     {
@@ -67,7 +67,7 @@ description: "Your own foot is the target when the Toe Hold from Outside Ashi co
       "name": "Toe hold defense: how do you split grip stripping and your hooks?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The correct priority depends on the toe hold's progression stage. If you detect the grip attempt early before figure-four establishment, you can often strip the grip with one hand while maintaining your entanglement with your legs—no positional sacrifice needed. If the figure-four is locked but rotation has not started, address it immediately by stripping the cupping hand while keeping your hooks active. Only abandon your entanglement entirely if the toe hold is fully locked with active rotation that you cannot relieve through hip rotation or grip stripping. Critically, the opponent's commitment to the toe hold actually creates advancement opportunities because their hands leave their defensive positioning."
+        "text": "The correct priority depends on the toe hold's progression stage. If you detect the grip attempt early before figure-four establishment, you can often strip the grip with one hand while maintaining your entanglement with your legs—no positional sacrifice needed. If the figure-four is locked but rotation has not started, address it immediately by stripping the cupping hand while keeping your hooks active. Once the foot begins to turn, neither matters any more: tap. Critically, the opponent's commitment to the toe hold actually creates advancement opportunities because their hands leave their defensive positioning."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Your own foot is the target when the Toe Hold from Outside Ashi co
       "name": "Toe hold, defending: when should you tap rather than keep defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel rotational pressure on your ankle or knee that you cannot relieve at once through hip rotation or grip fighting. Do not wait for sharp pain. The toe hold's primary danger is its ability to cause structural ligament damage before pain becomes unbearable—the ankle's structural failure threshold and pain threshold are dangerously close. If the figure-four is fully locked, your foot is pressed against their chest, and your hip rotation is blocked by their leg control, the structural risk is extreme and the submission is essentially complete. In training, always err heavily on the side of tapping early. No training roll justifies ligament surgery."
+        "text": "Tap immediately when you feel your foot begin to turn. Hip rotation and grip fighting belong before that. Do not wait for sharp pain. The toe hold's primary danger is its ability to cause structural ligament damage before pain becomes unbearable—the ankle's structural failure threshold and pain threshold are dangerously close. If the figure-four is fully locked, your foot is pressed against their chest, and your hip rotation is blocked by their leg control, the structural risk is extreme and the submission is essentially complete. In training, always err heavily on the side of tapping early. No training roll justifies ligament surgery."
       }
     },
     {
@@ -83,7 +83,7 @@ description: "Your own foot is the target when the Toe Hold from Outside Ashi co
       "name": "Toe hold, defending, rotation already started: what escapes it best?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rotating your hips in the same direction the opponent is twisting your foot provides the most immediate pressure relief because it collapses the rotational angle between your foot and your leg. This hip rotation buys critical time to strip the figure-four grip. Combine the hip rotation with two-on-one grip fighting targeting the cupping hand (the hand wrapped around your toes and ball of foot) specifically. Once you break that cupping grip, the figure-four loses its structural integrity and you can retract your foot. The combination of hip rotation plus targeted grip stripping is significantly more effective than either technique applied alone."
+        "text": "Nothing does it safely: once the foot turns, the ankle can be damaged before it hurts, so tap immediately. What works belongs a moment earlier, when the grip is closed but the foot is still: rotate your hips in the direction in which they want to twist your foot, never against it, and strip the figure-four at the same time with two-on-one grip fighting on the cupping hand (the hand wrapped around your toes and the ball of your foot). Once that cupping grip breaks, the figure-four loses its hold and you can retract your foot."
       }
     },
     {
@@ -99,7 +99,7 @@ description: "Your own foot is the target when the Toe Hold from Outside Ashi co
       "name": "Toe hold, defending: which joints are at risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The toe hold threatens the lateral ankle ligaments (anterior talofibular, calcaneofibular) through direct rotational force, plus the metatarsal joints through compression and twist. Critically, rotational torque transmits through the tibial-fibular connection to the knee, threatening the MCL and meniscus. This multi-joint kinetic chain means that even if your ankle feels manageable, your knee may be approaching structural failure simultaneously. You cannot rely solely on ankle pain as your warning system. If you feel any rotational pressure that you cannot immediately relieve through hip rotation or grip fighting, treat it as an emergency requiring instant defensive response or immediate tap."
+        "text": "The toe hold threatens the lateral ankle ligaments (anterior talofibular, calcaneofibular) through direct rotational force, plus the metatarsal joints through compression and twist. Critically, rotational torque transmits through the tibial-fibular connection to the knee, threatening the MCL and meniscus. This multi-joint kinetic chain means that even if your ankle feels manageable, your knee may be approaching structural failure simultaneously. You cannot rely solely on ankle pain as your warning system. If you feel any rotational pressure, tap immediately."
       }
     }
   ]
@@ -263,7 +263,7 @@ Defending the toe hold from Outside Ashi-Garami requires immediate recognition o
 
 ### 2. Rotate hips in the direction of the twist to collapse rotational angle and relieve ankle pressure
 
-- **When to use**: When the figure-four is established but rotational pressure has not yet reached dangerous angles and you need immediate pressure relief
+- **When to use**: When the figure-four is established but the foot has not begun to turn: one try. Once it turns, tap at once
 - **Targets**: [[Positions/Ashi Garami/Outside Ashi-Garami]]
 - **If successful**: Neutralizes rotational force on ankle and knee, creates window to retract foot or strip grip while pressure is relieved
 - **Risk**: Medium—excessive rolling may compromise your leg entanglement position and hooks
@@ -293,7 +293,7 @@ Defending the toe hold from Outside Ashi-Garami requires immediate recognition o
 <p class="section-subtitle">How do you escape Toe Hold from Outside Ashi?</p>
 
 - Strip the figure-four grip through aggressive two-on-one hand fighting targeting the cupping hand first, retract your foot behind the opponent's body out of reach, and re-establish your leg entanglement hooks for continued offensive control
-- Roll with the rotational direction of the toe hold twist to collapse the pressure angle, extract your foot during the momentum shift when rotational tension is relieved, and re-engage from a neutral or improved leg entanglement position
+- Before the foot turns, roll with the rotational direction of the toe hold twist to collapse the pressure angle, extract your foot during the momentum shift when rotational tension is relieved, and re-engage from a neutral or improved leg entanglement position
 - Advance your entanglement to Inside Ashi-Garami or Saddle while the opponent's hands are committed to the toe hold, forcing them to abandon the submission attempt to address the worsening positional disadvantage
 
 
@@ -341,7 +341,7 @@ Capitalize on the opponent's commitment to the toe hold by advancing your entang
 ### 4. Failing to tap early when the toe hold is fully locked with rotation past the point of no escape
 
 - **Consequence**: Ankle ligament tears, potential knee ligament damage from transmitted torque, and extended recovery time that could have been avoided with a timely tap
-- **Correction**: Tap immediately when you feel rotational pressure on your ankle that you cannot relieve at once through hip rotation or grip stripping—the structural damage threshold is dangerously close to the pain threshold
+- **Correction**: Tap immediately when you feel your foot begin to turn; hip rotation and grip stripping belong before that—the structural damage threshold is dangerously close to the pain threshold
 
 
 

@@ -77,7 +77,7 @@ description: "For a Side Control Kimura, reach under the near arm, set your knee
       "name": "Side Control Kimura in training: what is the minimum finishing time?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "3-5 seconds minimum from position establishment to submission pressure. The shoulder joint is extremely vulnerable to injury from sudden or explosive movements. Progressive, slow application allows the training partner adequate time to recognize the submission, process the danger, and tap before injury occurs. Competition speed should never be used during training applications."
+        "text": "3-5 seconds minimum from position establishment to submission pressure. The shoulder joint is extremely vulnerable to injury from sudden or explosive movements. Progressive, slow application allows the training partner adequate time to recognize the submission, process the danger, and tap before injury occurs. In competition too the turn stays this slow."
       }
     },
     {

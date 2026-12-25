@@ -57,7 +57,7 @@ description: "With the Flying Kneebar from Standing Position, jump off your back
     {
       "@type": "HowToStep",
       "name": "Finishing Extension (Training Speed)",
-      "text": "Apply progressive extension by arching your back and driving your hip upward into the front of the opponent's leg, just above the kneecap. The extension comes from hip elevation and spinal arch, NOT from pulling the ankle - the ankle pull only maintains zero slack in the system. Apply pressure gradually over 3-5 seconds minimum in training, watching for tap signals continuously. The knee hyperextension should be felt immediately by the opponent. In training, stop at the FIRST sign of discomfort and wait for verbal confirmation before adding pressure. Never jerk or spike the finish. The submission is achieved when the knee is forced into slight hyperextension against the hip fulcrum point. Release immediately upon tap signal.",
+      "text": "Apply progressive extension by arching your back and driving your hip upward into the front of the opponent's leg, just above the kneecap. The extension comes from hip elevation and spinal arch, NOT from pulling the ankle - the ankle pull only maintains zero slack in the system. Apply pressure gradually over 3-5 seconds minimum in training, watching for tap signals continuously. When the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap, in competition too. A sound of distress is a tap: let go at once. Never jerk or spike the finish. Release immediately upon tap signal.",
       "position": 7
     }
   ],
@@ -245,7 +245,7 @@ The Flying Kneebar is an advanced, dynamic leg lock submission that involves jum
 - Maintain tight connection throughout rotation - gap between your hip and opponent's knee destroys finishing leverage
 - Hip positioning determines effectiveness - your hip must be just above opponent's kneecap at the moment of extension
 - Rotation must be complete before finishing - attempting to finish mid-rotation causes injury and escape opportunities
-- Progressive pressure application - even in competition, ramp pressure over 2-3 seconds to allow tap response time
+- Progressive pressure application - slowly, in competition too, and hold when the leg is straight or gives no more, so that there is time to tap
 
 
 </section>
@@ -282,7 +282,7 @@ The Flying Kneebar is an advanced, dynamic leg lock submission that involves jum
 4. **Landing and Position Consolidation**: Complete your rotation and land on your back/shoulders with proper breakfall mechanics - chin tucked, impact distributed across upper back, never landing on head or neck. The opponent's leg should now be trapped between your legs in classic kneebar configuration. Your inside leg is across their hip, outside leg over their torso, and their knee is positioned directly against your hip bone. Immediately upon landing, make micro-adjustments: ensure the knee is perfectly aligned with your hip, verify both hands control the ankle/foot, check that your hip makes full contact just above their kneecap. Take 1-2 seconds to consolidate position before any pressure application. (Timing: 1.5-2.5 seconds)
 5. **Leg Configuration Adjustment**: Refine your leg positioning for maximum control and finishing power. Your inside leg (across opponent's hip) should have the foot hooked behind their far hip to prevent them turning into you. Your outside leg (over torso) should be heavy and slightly toward their head to prevent them sitting up or rolling forward. Adjust your hip so it sits just above their kneecap - too high targets the thigh (ineffective), too low allows knee bend (escape). The opponent's toes should point upward or slightly toward you. Squeeze your knees together to immobilize their leg and prevent rotation. This configuration must be locked before attempting to finish. (Timing: 2.5-4.0 seconds)
 6. **Ankle Control and Alignment**: Establish proper ankle control to isolate the knee joint. Pull the ankle to your chest/armpit area using both hands with equal grip pressure. The ankle should be pinned against your torso, eliminating slack in the system. Adjust the foot angle - for maximum effectiveness, plantarflex the ankle slightly (push toes away from their shin) to remove slack from the posterior chain. Verify that your chest and the trapped ankle create one rigid unit. Common error to avoid: allowing the ankle to drift away from center creates gaps and reduces finishing pressure. (Timing: 4.0-5.0 seconds)
-7. **Finishing Extension (Training Speed)**: Apply progressive extension by arching your back and driving your hip upward into the front of the opponent's leg, just above the kneecap. The extension comes from hip elevation and spinal arch, NOT from pulling the ankle - the ankle pull only maintains zero slack in the system. Apply pressure gradually over 3-5 seconds minimum in training, watching for tap signals continuously. The knee hyperextension should be felt immediately by the opponent. In training, stop at the FIRST sign of discomfort and wait for verbal confirmation before adding pressure. Never jerk or spike the finish. The submission is achieved when the knee is forced into slight hyperextension against the hip fulcrum point. Release immediately upon tap signal. (Timing: 5.0-10.0 seconds (training), 2.0-4.0 seconds (competition))
+7. **Finishing Extension (Training Speed)**: Apply progressive extension by arching your back and driving your hip upward into the front of the opponent's leg, just above the kneecap. The extension comes from hip elevation and spinal arch, NOT from pulling the ankle - the ankle pull only maintains zero slack in the system. Apply pressure gradually over 3-5 seconds minimum in training, watching for tap signals continuously. When the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap, in competition too. A sound of distress is a tap: let go at once. Never jerk or spike the finish. Release immediately upon tap signal. (Timing: 5.0-10.0 seconds (training), 2.0-4.0 seconds (competition))
 
 
 </section>
@@ -355,7 +355,7 @@ The Flying Kneebar is an advanced, dynamic leg lock submission that involves jum
 ### 7. Jerking or spiking the finish with sudden explosive pressure
 
 - **Consequence**: Catastrophic knee injury (PCL/MCL tear), permanent damage, and training partner lost
-- **Correction**: Even in competition, ramp pressure progressively over 2-3 seconds. In training, 5-7 second minimum ramp time. Think 'squeeze and extend' not 'rip and tear'.
+- **Correction**: Ramp the pressure over 5-7 seconds at least, in competition too, and hold when the leg is straight. Think 'squeeze and extend' not 'rip and tear'.
 
 ### 8. Practicing at full speed/resistance before mastering controlled entries
 

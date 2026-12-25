@@ -111,7 +111,7 @@ description: "The Twister from Twister Control is a no-gi spinal lock. Pin their
       "name": "Twister, they turn into you to ease the twist: how do you respond?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Increase pressure through your leg entanglement to resist their hip rotation and maintain the spinal torque angle. If they successfully reduce some rotation, recognize that their neck becomes more exposed as they turn toward you, opening opportunities for guillotine variations or front headlock transitions. The key is to exploit what the defensive reaction gives you rather than fighting exclusively to maintain the original Twister angle."
+        "text": "Keep your legs closed around theirs so that their hips stay where they are, and pull nothing while they turn: their own turn already loads the spine. If they successfully reduce some rotation, recognize that their neck becomes more exposed as they turn toward you, opening opportunities for guillotine variations or front headlock transitions. The key is to exploit what the defensive reaction gives you rather than fighting exclusively to maintain the original Twister angle."
       }
     }
   ]
@@ -316,9 +316,9 @@ Attacking with the Twister from Twister Control requires mastery of the sequenti
 <p class="section-subtitle">How might your opponent defend against Twister from Twister Control?</p>
 
 - **Early hand fighting to prevent chin strap grip establishment** (Effectiveness: High) - Your Response: Control the far-side wrist first before attempting any head control. Pin their defensive hand against their body using chest pressure, then thread the chin strap with their primary defense neutralized. → Leads to [[Positions/Twister Control]]
-- **Turning into you to reduce spinal rotation and square hips** (Effectiveness: Medium) - Your Response: Increase leg entanglement pressure to prevent hip rotation. If they successfully reduce rotation, consider transitioning to a guillotine as their neck becomes exposed when they turn toward you. → Leads to [[Positions/Twister Control]]
+- **Turning into you to reduce spinal rotation and square hips** (Effectiveness: Medium) - Your Response: Keep your legs closed around theirs to stop the hip rotation, and pull nothing while they turn: their own turn already loads the spine. If they successfully reduce rotation, consider transitioning to a guillotine as their neck becomes exposed when they turn toward you. → Leads to [[Positions/Twister Control]]
 - **Chin tucking and jaw clamping to prevent forearm from seating under chin** (Effectiveness: Medium) - Your Response: Use your free hand to frame against their forehead and create separation between their chin and chest. Alternatively, switch to a neck crank variation targeting the side of the head rather than under the chin. → Leads to [[Positions/Twister Control]]
-- **Explosive bridge and roll attempting to invert the position entirely** (Effectiveness: Low) - Your Response: Stay heavy and ride the bridge maintaining all control points. The leg entanglement prevents effective bridging when properly established. Use the failed bridge momentum to deepen your chin strap position. → Leads to [[Positions/Closed Guard]]
+- **Explosive bridge and roll attempting to invert the position entirely** (Effectiveness: Low) - Your Response: Stay heavy and ride the bridge maintaining all control points. The leg entanglement prevents effective bridging when properly established. Do not pull on the chin strap during the bridge; go on slowly once they are down again. → Leads to [[Positions/Closed Guard]]
 
 
 </section>

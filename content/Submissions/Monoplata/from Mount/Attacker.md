@@ -339,7 +339,7 @@ The Monoplata from Mount is an advanced shoulder lock submission that combines e
 - **Grabbing your threading leg with their free hand to prevent the figure-four** (Effectiveness: High) - Your Response: Control their far arm proactively before threading your leg. If they grab your leg, use your free hand to strip their grip by prying their fingers or controlling their wrist. You can also switch to an armbar on the grabbing arm if the opportunity presents. → Leads to [[Positions/Mount]]
 - **Bridging explosively to disrupt your balance during leg threading** (Effectiveness: Medium) - Your Response: Keep your weight distributed and post your hand for base during the transition. If they bridge, ride the movement and wait for them to come back down before continuing. Alternatively, transition to traditional mount attacks like armbar or triangle if they create space. → Leads to [[Positions/Mount]]
 - **Tucking their trapped arm close to their body to prevent isolation** (Effectiveness: High) - Your Response: Use framing pressure and chest weight to extend their arm before attempting the monoplata. Create reactions by threatening other attacks (cross collar choke, armbar setup) that force them to extend the arm defensively. Be patient and don't force the position if the arm isn't properly isolated. → Leads to [[Positions/Mount]]
-- **Rolling to their side toward the trapped arm** (Effectiveness: Low) - Your Response: This actually helps complete the submission as it loads more pressure on their shoulder. Follow their roll and maintain the figure-four lock. Adjust your hip position to stay perpendicular to their body. The roll eliminates their bridge escape and typically forces the tap faster. → Leads to [[game-over]]
+- **Rolling to their side toward the trapped arm** (Effectiveness: Low) - Your Response: Their roll loads the shoulder by itself, so add nothing while they turn. Follow their roll and maintain the figure-four lock. Adjust your hip position to stay perpendicular to their body, and go on slowly once they lie still. → Leads to [[game-over]]
 - **Straightening their arm aggressively to create space** (Effectiveness: Medium) - Your Response: If they fully extend their arm, this can actually disrupt your control. Counter by switching your grip to their wrist or elbow to maintain connection. You can also transition to a straight armbar if they create enough extension. Keep your legs ready to lock as soon as they stop extending. → Leads to [[Positions/Closed Guard]]
 
 
@@ -379,7 +379,7 @@ The Monoplata from Mount is an advanced shoulder lock submission that combines e
 ### 6. Jerking or cranking the shoulder when partner doesn't tap immediately
 
 - **Consequence**: Severe shoulder injuries including rotator cuff tears and dislocations
-- **Correction**: If partner doesn't tap after 5-7 seconds of gradual pressure, they may not understand the position. Stop, reset, and communicate. NEVER increase speed or force dramatically. In competition this may finish faster, but training requires patience.
+- **Correction**: If partner doesn't tap after 5-7 seconds of gradual pressure, they may not understand the position. Stop, reset, and communicate. NEVER increase speed or force dramatically. In competition too, hold at the first firm resistance instead of adding more.
 
 ### 7. Attempting monoplata when opponent's arm is not properly isolated
 

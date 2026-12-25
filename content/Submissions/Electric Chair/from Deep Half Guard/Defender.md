@@ -75,7 +75,7 @@ description: "Stopping the Electric Chair from Deep Half Guard means acting earl
       "name": "They have fully inverted and are extending the Electric Chair — what is your last option?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At this late stage, your best option is an explosive bridge toward the attacker combined with pulling your leg back to create momentary slack in the lockdown. This must be timed precisely during a brief gap in their extension pressure. If you can create enough slack, immediately use circular hip motion to begin leg extraction. However, if the attacker has achieved full extension with rotational torque and tight lockdown, this window is extremely small. Recognize when the position is fully locked and tap safely rather than risking knee or hip injury attempting a low-percentage escape."
+        "text": "At this late stage, your best option is one bridge toward the attacker, without a jerk, combined with pulling your leg back to create momentary slack in the lockdown. This must be timed precisely during a brief gap in their extension pressure. If you can create enough slack, immediately use circular hip motion to begin leg extraction. However, if the attacker has achieved full extension with rotational torque and tight lockdown, this window is extremely small. Recognize when the position is fully locked and tap safely rather than risking knee or hip injury attempting a low-percentage escape."
       }
     },
     {
@@ -238,7 +238,7 @@ When defense fails to prevent the submission entry, the defender must recognize 
 - Recognize the submission progression stages and apply appropriate defense for each: posture defense, inversion prevention, extension resistance, and safe tapping
 - Keep your hips low and weight driving forward into the attacker to compress their space and prevent the hip extension that generates finishing pressure
 - When the attacker begins inversion, immediately address their rotation by turning into them rather than allowing them to create the finishing angle
-- Tap early when compression reaches significant intensity - the Electric Chair attacks multiple structures simultaneously and injury can occur rapidly once past the threshold
+- Tap early, as soon as the stretch begins and you cannot stop it - the Electric Chair attacks multiple structures simultaneously and injury can occur rapidly once past the threshold
 
 
 </section>
@@ -292,7 +292,7 @@ When defense fails to prevent the submission entry, the defender must recognize 
 - Extract trapped leg from lockdown by using circular hip pressure (hip in, knee up, leg out) combined with heavy shoulder pressure on opponent to prevent them from maintaining tight lockdown configuration
 - Drive forward aggressively to compress opponent's space and prevent hip extension, then work to strip underhook and flatten them back to standard half guard position
 - Turn into opponent's rotation to neutralize the rotational torque component, then work to re-establish half guard top position with crossface control
-- If inversion is complete but extension not yet maximum, bridge explosively toward opponent while pulling your leg back to create enough slack to extract from lockdown before compression reaches finishing threshold
+- If inversion is complete but the extension has only begun, bridge once toward the opponent, without a jerk, while you pull your leg back to create slack; if that does not free the leg, tap
 
 
 </section>
@@ -339,7 +339,7 @@ When attacker overcommits to inversion, turn into them aggressively and use the 
 ### 4. Refusing to tap when compression reaches significant intensity
 
 - **Consequence**: The Electric Chair attacks multiple anatomical structures simultaneously (MCL, PCL, hip flexors, IT band); injury can occur rapidly and affect multiple areas with recovery times of weeks to months
-- **Correction**: Recognize that compression submissions have a narrow window between discomfort and injury; tap early when you feel significant pressure across your knee and hip rather than trying to ride out the pain
+- **Correction**: Recognize that compression submissions have a narrow window between discomfort and injury; tap early when you feel any pressure across your knee and hip rather than trying to ride out the pain
 
 ### 5. Focusing only on the leg while ignoring upper body positioning
 

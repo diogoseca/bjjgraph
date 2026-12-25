@@ -33,7 +33,7 @@ description: "Against a Kimura from Kimura Trap, keep your elbow on your ribs an
     {
       "@type": "HowToStep",
       "name": "Bridge explosively toward the Kimura side to disrupt the attacker's angle and create positional scramble",
-      "text": "When the attacker commits weight forward to create finishing pressure, narrowing their base and becoming vulnerable to being rolled If successful: Relieves immediate shoulder pressure, disrupts the finishing angle, and may create opportunity to recover position or reverse",
+      "text": "When the attacker commits weight forward before the arm turns, narrowing their base and becoming vulnerable to being rolled; once it turns, do not bridge: tap If successful: Relieves immediate shoulder pressure, disrupts the finishing angle, and may create opportunity to recover position or reverse",
       "position": 3
     }
   ],
@@ -77,7 +77,7 @@ description: "Against a Kimura from Kimura Trap, keep your elbow on your ribs an
       "name": "Your clasped grip is being peeled apart: what is your next defensive option?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before your grip is fully broken, transition to your next defensive layer. Bridge explosively toward the Kimura side to disrupt the attacker's angle while simultaneously attempting to straighten your trapped arm to slip through the figure-four. If the arm straightens, immediately pull it to your chest and begin guard recovery through knee shield insertion. If the bridge fails to create separation, tuck the elbow tight to your ribs and use body rotation to face the attacker."
+        "text": "Before your grip is fully broken, transition to your next defensive layer. Bridge explosively toward the Kimura side to disrupt the attacker's angle while simultaneously attempting to straighten your trapped arm to slip through the figure-four. If the arm straightens, immediately pull it to your chest and begin guard recovery through knee shield insertion. If the bridge fails to create separation, tuck the elbow tight to your ribs and use body rotation to face the attacker. Once the arm turns, stop all this and tap."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "Against a Kimura from Kimura Trap, keep your elbow on your ribs an
       "name": "Why roll toward the attacker rather than away when their north-south figure-four is locked?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rolling toward the attacker (into the Kimura) follows the direction of rotational force, which reduces the angle of stress on your shoulder joint. Rolling away from the attacker moves your body in the same direction they are applying rotational pressure, which compounds the torque and accelerates the submission. By rolling into them, you effectively take away their leverage angle and may force them to release the grip to maintain position. Additionally, rolling toward the attacker can expose their back, creating a reversal opportunity. This is counterintuitive for many practitioners who instinctively try to move away from danger, but the biomechanics of the Kimura make rolling toward the attacker the safer and more effective defensive option."
+        "text": "Rolling toward the attacker (into the Kimura) follows the direction of rotational force, which reduces the angle of stress on your shoulder joint. Rolling away from the attacker moves your body in the same direction they are applying rotational pressure, which compounds the torque and accelerates the submission. By rolling into them, you effectively take away their leverage angle and may force them to release the grip to maintain position. Additionally, rolling toward the attacker can expose their back, creating a reversal opportunity. This is counterintuitive for many practitioners who instinctively try to move away from danger, but the biomechanics of the Kimura make rolling toward the attacker the safer and more effective defensive option. Do it before the arm turns; if the pressure on your shoulder stays, tap."
       }
     }
   ]
@@ -263,7 +263,7 @@ Defending the Kimura from Kimura Trap requires early recognition that the attack
 
 ### 3. Bridge explosively toward the Kimura side to disrupt the attacker's angle and create positional scramble
 
-- **When to use**: When the attacker commits weight forward to create finishing pressure, narrowing their base and becoming vulnerable to being rolled
+- **When to use**: When the attacker commits weight forward before the arm turns, narrowing their base and becoming vulnerable to being rolled; once it turns, do not bridge: tap
 - **Targets**: [[Positions/Kimura Trap]]
 - **If successful**: Relieves immediate shoulder pressure, disrupts the finishing angle, and may create opportunity to recover position or reverse
 - **Risk**: Attacker may follow the roll and transition to back control while maintaining the Kimura grip
@@ -279,7 +279,7 @@ Defending the Kimura from Kimura Trap requires early recognition that the attack
 <p class="section-subtitle">How do you escape Kimura from Kimura Trap?</p>
 
 - Straighten the trapped arm to break the figure-four grip configuration, then immediately pull the arm to your chest and recover half guard by inserting a knee shield between your body and the attacker
-- Bridge and roll toward the Kimura side while the attacker is focused on the finishing angle, using the momentum to create a scramble and recover to a neutral or guard position
+- Before the arm turns, bridge and roll toward the Kimura side while the attacker is focused on the finishing angle, using the momentum to create a scramble and recover to a neutral or guard position
 - Use your free arm to push the attacker's hip away while shrimping in the opposite direction, creating enough space to extract your trapped arm or insert your legs for guard recovery
 
 

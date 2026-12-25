@@ -232,7 +232,7 @@ Defending the outside heel hook from Honey Hole requires recognizing the grip tr
 - Never rotate your knee inward when you suspect the outside heel hook setup, as this exposes the lateral angle the attack targets
 - Fight grips before the heel cup is established - two-on-one grip fighting is more effective than attempting to escape after the lock
 - Tap immediately when rotational pressure begins on the lateral side of your knee - LCL damage occurs faster than you can perceive it
-- Maintain free leg mobility at all costs because your free leg is your primary tool for creating space and initiating counter-rotation
+- Maintain free leg mobility at all costs because your free leg is your primary tool for creating space and for turning your body with the hold, never against it
 - When in doubt, tap early - the outside heel hook attacks structures with minimal pain warning before catastrophic failure occurs
 
 

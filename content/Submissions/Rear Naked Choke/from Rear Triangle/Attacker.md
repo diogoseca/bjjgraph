@@ -45,13 +45,13 @@ description: "The Rear Naked Choke from Rear Triangle leaves both your hands fre
     {
       "@type": "HowToStep",
       "name": "Set Finishing Angle",
-      "text": "Pull your elbows tight together while expanding your chest forward into the opponent's back. Angle your hips slightly to create a twisting pressure that enhances the carotid compression. The triangle legs should simultaneously squeeze tighter to compound the choking effect from the leg pressure with the arm pressure.",
+      "text": "Pull your elbows tight together while expanding your chest forward into the opponent's back. Angle your hips slightly so that forearm and biceps lie evenly on both sides, without twisting the neck. The triangle legs should simultaneously squeeze tighter to compound the choking effect from the leg pressure with the arm pressure.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Apply Progressive Pressure",
-      "text": "Finish the choke by driving your chest into their back while pulling elbows toward each other. Breathe out and expand your torso to increase pressure. Simultaneously tighten the triangle squeeze. The dual compression from arms and legs creates overwhelming pressure on both carotid arteries. Apply slowly in training and wait for the tap.",
+      "text": "Finish the choke by driving your chest into their back while pulling elbows toward each other. Breathe out and expand your torso to increase pressure. Simultaneously tighten the triangle squeeze. The dual compression from arms and legs creates overwhelming pressure on both carotid arteries. Apply slowly in training. Because the arms and the legs press together, the neck closes early: from then on tighten neither, and wait for the tap. Open your arms and then your legs at once when it comes, or if they go limp or quiet.",
       "position": 6
     }
   ],
@@ -289,8 +289,8 @@ Attacking with the RNC from rear triangle is fundamentally different from a stan
 2. **Control the Free Arm**: Use your non-choking hand to grab your opponent's free wrist or bicep. Pin it to their body or push it away from their neck to prevent them from establishing a defensive grip under their chin. This control window is critical—once you release it to lock the RNC, they cannot recover defensive grips. (Timing: 1-2 seconds)
 3. **Thread Choking Arm Under Chin**: Slide your choking forearm under the opponent's chin from the trapped-arm side. Drive your wrist bone across the throat line until your elbow is centered directly under their chin. The deeper you thread, the tighter the finish. Use a swimming motion if they tuck their chin—work the hand along the jawline until the forearm passes underneath. (Timing: 2-4 seconds)
 4. **Establish Figure-Four Grip**: Release the free-arm control and immediately place that hand on the back of the opponent's head or your own bicep. Lock the figure-four by gripping your choking arm's bicep with the supporting hand while the supporting hand presses behind the head. The blade of your forearm should sit across both carotid arteries. (Timing: 1-2 seconds)
-5. **Set Finishing Angle**: Pull your elbows tight together while expanding your chest forward into the opponent's back. Angle your hips slightly to create a twisting pressure that enhances the carotid compression. The triangle legs should simultaneously squeeze tighter to compound the choking effect from the leg pressure with the arm pressure. (Timing: 1-2 seconds)
-6. **Apply Progressive Pressure**: Finish the choke by driving your chest into their back while pulling elbows toward each other. Breathe out and expand your torso to increase pressure. Simultaneously tighten the triangle squeeze. The dual compression from arms and legs creates overwhelming pressure on both carotid arteries. Apply slowly in training and wait for the tap. (Timing: 3-5 seconds)
+5. **Set Finishing Angle**: Pull your elbows tight together while expanding your chest forward into the opponent's back. Angle your hips slightly so that forearm and biceps lie evenly on both sides, without twisting the neck. The triangle legs should simultaneously squeeze tighter to compound the choking effect from the leg pressure with the arm pressure. (Timing: 1-2 seconds)
+6. **Apply Progressive Pressure**: Finish the choke by driving your chest into their back while pulling elbows toward each other. Breathe out and expand your torso to increase pressure. Simultaneously tighten the triangle squeeze. The dual compression from arms and legs creates overwhelming pressure on both carotid arteries. Apply slowly in training. Because the arms and the legs press together, the neck closes early: from then on tighten neither, and wait for the tap. Open your arms and then your legs at once when it comes, or if they go limp or quiet. (Timing: 3-5 seconds)
 
 
 </section>
@@ -331,7 +331,7 @@ Attacking with the RNC from rear triangle is fundamentally different from a stan
 ### 1. Releasing triangle leg pressure when transitioning to the arm choke
 
 - **Consequence**: Opponent extracts the trapped arm and recovers two-on-one grip defense, neutralizing the primary advantage of the rear triangle RNC
-- **Correction**: Maintain or increase triangle squeeze throughout the entire RNC finishing sequence—the legs handle control so the arms can attack
+- **Correction**: Keep the triangle closed throughout the entire RNC finishing sequence, but tighten it no further once the neck is closed—the legs handle control so the arms can attack
 
 ### 2. Attempting to close the figure-four grip before threading the choking arm deep enough under the chin
 

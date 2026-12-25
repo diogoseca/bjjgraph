@@ -33,7 +33,7 @@ description: "Defend the Omoplata from Butterfly Guard with early recognition, p
     {
       "@type": "HowToStep",
       "name": "Forward roll over the trapped shoulder to relieve rotational pressure and scramble to neutral",
-      "text": "Late stage when the omoplata is partially locked but attacker has not yet secured your far hip with their grip If successful: Relieve all shoulder pressure and scramble back to neutral position in the opponent's guard",
+      "text": "Late stage when the omoplata is partially locked but attacker has not yet secured your far hip with their grip and your shoulder is not under pressure yet; once it is, do not roll: tap If successful: Relieve all shoulder pressure and scramble back to neutral position in the opponent's guard",
       "position": 3
     }
   ],
@@ -265,7 +265,7 @@ Defending the Omoplata from Butterfly Guard requires recognizing the attack earl
 
 ### 3. Forward roll over the trapped shoulder to relieve rotational pressure and scramble to neutral
 
-- **When to use**: Late stage when the omoplata is partially locked but attacker has not yet secured your far hip with their grip
+- **When to use**: Late stage when the omoplata is partially locked but attacker has not yet secured your far hip with their grip and your shoulder is not under pressure yet; once it is, do not roll: tap
 - **Targets**: [[Positions/Butterfly Guard]]
 - **If successful**: Relieve all shoulder pressure and scramble back to neutral position in the opponent's guard
 - **Risk**: Medium; if attacker follows the roll with maintained hip control, you may end up in a worse finishing position

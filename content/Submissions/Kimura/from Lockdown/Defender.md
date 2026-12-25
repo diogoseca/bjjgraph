@@ -39,7 +39,7 @@ description: "Defend against the Kimura from Lockdown half guard in BJJ. Recogni
     {
       "@type": "HowToStep",
       "name": "Roll toward the Kimura side to relieve rotational pressure and potentially expose opponent's back",
-      "text": "When the Kimura rotation is advancing and grip defense alone is insufficient to prevent the finish If successful: Relieves shoulder pressure and may create scramble opportunity where you can recover position",
+      "text": "At once when the rotation begins, while the shoulder still moves freely; one try, and if the pressure does not go, tap If successful: Relieves shoulder pressure and may create scramble opportunity where you can recover position",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend against the Kimura from Lockdown half guard in BJJ. Recogni
       "name": "What defensive options are available at each stage of the Kimura from Lockdown attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During the posture-break stage, fight to maintain posture and prevent the overhook by keeping elbows tight. During the grip-transition stage, immediately clasp hands together to prevent wrist isolation. During the hip-escape stage, drive weight forward to deny the finishing angle. During the rotation stage, roll toward the Kimura to relieve pressure and create a scramble. Throughout all stages, work on extracting the trapped leg from the lockdown, as this removes the control foundation that makes every other defense harder."
+        "text": "During the posture-break stage, fight to maintain posture and prevent the overhook by keeping elbows tight. During the grip-transition stage, immediately clasp hands together to prevent wrist isolation. During the hip-escape stage, drive weight forward to deny the finishing angle. When the rotation begins, roll toward the Kimura at once; if that does not take the pressure off, tap. Throughout all stages, work on extracting the trapped leg from the lockdown, as this removes the control foundation that makes every other defense harder."
       }
     },
     {
@@ -261,7 +261,7 @@ Defending the Kimura from Lockdown requires addressing both the shoulder lock th
 
 ### 4. Roll toward the Kimura side to relieve rotational pressure and potentially expose opponent's back
 
-- **When to use**: When the Kimura rotation is advancing and grip defense alone is insufficient to prevent the finish
+- **When to use**: At once when the rotation begins, while the shoulder still moves freely; one try, and if the pressure does not go, tap
 - **Targets**: [[Positions/Half Guard/Lockdown]]
 - **If successful**: Relieves shoulder pressure and may create scramble opportunity where you can recover position
 - **Risk**: Opponent may follow the roll and finish from a different angle, or transition to back control with the Kimura grip maintained

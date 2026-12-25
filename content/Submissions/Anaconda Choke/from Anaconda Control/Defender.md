@@ -39,7 +39,7 @@ description: "The Anaconda Choke against you takes several steps to set, and eac
     {
       "@type": "HowToStep",
       "name": "Post on opponent's hip to prevent the roll and deny the finishing position",
-      "text": "When opponent has the figure-four locked and is beginning to initiate the roll to their side - posting blocks the rotation that creates finishing pressure If successful: Opponent cannot complete the roll and must either hold the position from top (where finishing is much harder) or release and reset",
+      "text": "When opponent has the figure-four locked and is beginning to initiate the roll to their side - posting blocks the rotation that creates finishing pressure. That is one try; once both sides of your neck are pressed, tap If successful: Opponent cannot complete the roll and must either hold the position from top (where finishing is much harder) or release and reset",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "The Anaconda Choke against you takes several steps to set, and eac
       "name": "Anaconda Control, they roll and lock it fully: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First, use your free hand to attack the grip at the point where their hands connect - pull on their top wrist to create any space at all around your neck. Simultaneously, work to straighten your trapped arm even partially. If you can create breathing space, bridge explosively toward your opponent while continuing to attack their grip. Use the bridge momentum to turn into them and recover a scramble position. If the choke is fully locked with no space and you cannot effectively fight the grip, tap immediately - the Anaconda causes unconsciousness in 3-5 seconds once both carotids are compressed."
+        "text": "First, use your free hand to attack the grip at the point where their hands connect - pull on their top wrist to create any space at all around your neck. Simultaneously, work to straighten your trapped arm even partially. If you can create breathing space, bridge toward your opponent while continuing to attack their grip. Use the bridge momentum to turn into them and recover a scramble position. If the choke is fully locked with no space and you cannot effectively fight the grip, tap immediately - the Anaconda causes unconsciousness in 3-5 seconds once both carotids are compressed."
       }
     },
     {
@@ -274,7 +274,7 @@ The Anaconda's bilateral compression mechanism means that both your opponent's a
 
 ### 4. Post on opponent's hip to prevent the roll and deny the finishing position
 
-- **When to use**: When opponent has the figure-four locked and is beginning to initiate the roll to their side - posting blocks the rotation that creates finishing pressure
+- **When to use**: When opponent has the figure-four locked and is beginning to initiate the roll to their side - posting blocks the rotation that creates finishing pressure. That is one try; once both sides of your neck are pressed, tap
 - **Targets**: [[Positions/Anaconda Control]]
 - **If successful**: Opponent cannot complete the roll and must either hold the position from top (where finishing is much harder) or release and reset
 - **Risk**: Requires precise timing - if the roll has already begun, posting may be too late and you waste energy fighting momentum
@@ -291,7 +291,7 @@ The Anaconda's bilateral compression mechanism means that both your opponent's a
 
 - Straighten trapped arm to break bilateral compression, then circle away from the choke to recover turtle or half guard position
 - Hand fight the choking wrist with your free hand to create neck space, then drive forward to posture up and disengage from front headlock
-- If rolled to the finishing position, bridge explosively toward opponent while attacking their grip with both hands, then scramble to top position or guard
+- If rolled to the finishing position, bridge toward opponent once while attacking their grip with both hands, then scramble to top position or guard; if the choke stays closed, tap
 
 
 </section>

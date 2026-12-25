@@ -51,13 +51,13 @@ description: "With their posture broken, the High Elbow Guillotine from Guilloti
     {
       "@type": "HowToStep",
       "name": "Squeeze and contract",
-      "text": "With the elbow at maximum height, contract both arms and pull the opponent's head tightly into your chest while maintaining hip extension. The finish should produce rapid bilateral carotid occlusion—watch for tap signals within three to five seconds of full application.",
+      "text": "With the elbow at maximum height, contract both arms and pull the opponent's head tightly into your chest while maintaining hip extension. The finish should produce rapid bilateral carotid occlusion—watch for tap signals within three to five seconds of full application. As soon as it is closed, keep your elbow at that height and pull no harder. Let go at once at the tap, or if they go limp or quiet.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Micro-adjust angle if resisted",
-      "text": "If the opponent survives the initial squeeze, walk your hips slightly toward the choking side to increase the lever arm, or switch between marcelotine and standard high elbow grips. Small rotational adjustments of the forearm often find the artery when the initial angle is slightly off.",
+      "text": "If the opponent is still fighting after the first squeeze, the choke is not closed yet: walk your hips slightly toward the choking side to increase the lever arm, or switch between marcelotine and standard high elbow grips. Small rotational adjustments of the forearm often find the artery when the initial angle is slightly off. If they no longer move, adjust nothing: let go and check that they respond.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "With their posture broken, the High Elbow Guillotine from Guilloti
       "name": "Which signs show the high elbow choke is set and escape is nearly impossible?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's hand fighting becoming weaker or less coordinated, a visible color change in the face (reddening or darkening), the opponent's breathing becoming labored or producing gurgling sounds, and the cessation of active escape attempts replaced by static tension. The point of no escape occurs when the elbow reaches full ceiling height with zero gap between forearm and neck—at this point even releasing one hand from the grip maintains enough compression to produce unconsciousness."
+        "text": "The sign is the position, not the partner. If their hand fighting weakens, they gurgle or they stop trying to escape, let go at once: they are passing out. The point of no escape occurs when the elbow reaches full ceiling height with zero gap between forearm and neck—at this point the choke holds with very little force, so add nothing and wait for the tap."
       }
     },
     {
@@ -277,8 +277,8 @@ Attacking with the High Elbow Guillotine from Guillotine Control means you alrea
 3. **Close or tighten guard**: Lock closed guard high on the opponent's back or establish tight butterfly hooks. Pull your knees toward your chest to break their posture downward and prevent any space creation during the grip transition phase. (Timing: Simultaneous with step 2)
 4. **Elevate the choking elbow**: Drive your choking elbow toward the ceiling by rotating your shoulder forward and up. This motion rolls the forearm blade into the near-side carotid while your chest and shoulder close over the far-side artery, creating bilateral compression. (Timing: 1-2 seconds)
 5. **Extend hips and arch**: Push your hips forward and slightly arch your back to create separation between your chest and the opponent's trapped head. This shearing force amplifies the choke by pulling the neck into the forearm blade while your body structure compresses from the opposite side. (Timing: 1-2 seconds)
-6. **Squeeze and contract**: With the elbow at maximum height, contract both arms and pull the opponent's head tightly into your chest while maintaining hip extension. The finish should produce rapid bilateral carotid occlusion—watch for tap signals within three to five seconds of full application. (Timing: 3-5 seconds progressive application)
-7. **Micro-adjust angle if resisted**: If the opponent survives the initial squeeze, walk your hips slightly toward the choking side to increase the lever arm, or switch between marcelotine and standard high elbow grips. Small rotational adjustments of the forearm often find the artery when the initial angle is slightly off. (Timing: 2-3 seconds)
+6. **Squeeze and contract**: With the elbow at maximum height, contract both arms and pull the opponent's head tightly into your chest while maintaining hip extension. The finish should produce rapid bilateral carotid occlusion—watch for tap signals within three to five seconds of full application. As soon as it is closed, keep your elbow at that height and pull no harder. Let go at once at the tap, or if they go limp or quiet. (Timing: 3-5 seconds progressive application)
+7. **Micro-adjust angle if resisted**: If the opponent is still fighting after the first squeeze, the choke is not closed yet: walk your hips slightly toward the choking side to increase the lever arm, or switch between marcelotine and standard high elbow grips. Small rotational adjustments of the forearm often find the artery when the initial angle is slightly off. If they no longer move, adjust nothing: let go and check that they respond. (Timing: 2-3 seconds)
 
 
 </section>

@@ -39,7 +39,7 @@ description: "Defend against the Electric Chair in BJJ. Recognition cues, escape
     {
       "@type": "HowToStep",
       "name": "Turn hips and roll into attacker to neutralize the perpendicular split",
-      "text": "When split pressure is building but has not yet reached maximum intensity If successful: Reduces the effectiveness of the perpendicular splitting angle and limits submission pressure",
+      "text": "When the split pressure begins: one try, and if it does not ease at once, tap If successful: Reduces the effectiveness of the perpendicular splitting angle and limits submission pressure",
       "position": 4
     }
   ],
@@ -278,7 +278,7 @@ Defending the Electric Chair requires early recognition and immediate defensive 
 
 ### 4. Turn hips and roll into attacker to neutralize the perpendicular split
 
-- **When to use**: When split pressure is building but has not yet reached maximum intensity
+- **When to use**: When the split pressure begins: one try, and if it does not ease at once, tap
 - **Targets**: [[Positions/Half Guard/Electric Chair]]
 - **If successful**: Reduces the effectiveness of the perpendicular splitting angle and limits submission pressure
 - **Risk**: May expose your back if attacker anticipates the roll and transitions to Truck position

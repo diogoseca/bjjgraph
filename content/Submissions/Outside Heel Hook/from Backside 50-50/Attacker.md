@@ -91,7 +91,7 @@ description: "In Backside 50-50 you sit behind the trapped leg for the Outside H
       "name": "Which cues signal the outside heel hook is nearing the breaking point for their knee?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Reliable breaking point indicators include feeling the heel rotation suddenly become easier as ligamentous resistance decreases, hearing or feeling a subtle pop or shift in the knee joint, and the defender's body suddenly stiffening or jerking. However, the critical safety point is that these indicators may appear simultaneously with or after structural damage has already occurred. This is why the attacker must apply rotation progressively and the defender must tap at the first sensation of rotational pressure on their knee, not wait for pain."
+        "text": "The sign to act on is the end of the slack: the heel meets its first resistance and the defender's body stiffens. A heel that suddenly turns more easily, or a pop or a shift in the knee, means that something is tearing already: let go at once. This is why the attacker must turn slowly, stop when the slack is gone and hold, and the defender must tap at the first sensation of rotational pressure on their knee, not wait for pain."
       }
     },
     {

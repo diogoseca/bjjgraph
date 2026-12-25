@@ -305,7 +305,7 @@ Defending the Bow and Arrow Choke from Rodeo Ride demands early recognition of t
 - Sit-back to closed guard recovery during the attacker's grip transition phase when near-arm control is released
 - Granby roll away from the choking direction to invert and face the attacker, breaking the bow and arrow angle
 - Two-on-one collar grip strip followed by immediate turtle re-establishment with improved defensive posture
-- Explosive stand-up when the attacker commits both hands to collar and leg grips, sacrificing their Rodeo Ride base
+- Stand-up in the moment the attacker lets go to reach for the leg, while the collar grip is still shallow; once both grips are in, tap
 
 
 </section>

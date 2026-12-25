@@ -39,7 +39,7 @@ description: "For the Invisible Collar Choke you are underneath, facing them. Ch
     {
       "@type": "HowToStep",
       "name": "Apply the choke carefully",
-      "text": "Use only the demonstrated vascular-choke configuration; do not substitute a neck crank when alignment is missing.",
+      "text": "Use only the demonstrated vascular-choke configuration; do not substitute a neck crank when alignment is missing. Close it slowly, and once both sides of the neck are closed keep your legs and hands still and wait for the signal; if they go limp or quiet, release without one.",
       "position": 4
     },
     {
@@ -274,7 +274,7 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 1. **Identify the holding side**: Begin as the bottom holder of the established Invisible Collar enclosure, facing the opponent.
 2. **Confirm the enclosure**: Confirm the high-leg and arm connections before attempting any finishing pressure.
 3. **Support the high legs**: Keep both raised knees supported through the hip angle while maintaining the enclosure.
-4. **Apply the choke carefully**: Use only the demonstrated vascular-choke configuration; do not substitute a neck crank when alignment is missing.
+4. **Apply the choke carefully**: Use only the demonstrated vascular-choke configuration; do not substitute a neck crank when alignment is missing. Close it slowly, and once both sides of the neck are closed keep your legs and hands still and wait for the signal; if they go limp or quiet, release without one.
 5. **Recognize an interrupted finish**: An interrupted finish may leave Invisible Collar intact; opening the second leg can return to Chill Dog.
 6. **Release immediately**: Stop at a hand tap, foot tap, verbal signal or distress. Remove choke pressure before opening the legs.
 

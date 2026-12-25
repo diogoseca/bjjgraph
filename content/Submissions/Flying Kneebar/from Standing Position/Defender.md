@@ -39,7 +39,7 @@ description: "Facing a Flying Kneebar from Standing Position, pull the lead leg 
     {
       "@type": "HowToStep",
       "name": "Grab the attacker's outside leg (over your torso) with both hands and push it toward your feet while simultaneously sitting up and rotating",
-      "text": "When the attacker has established position but you can still move your upper body - effective when their leg configuration is imperfect with loose outside leg control If successful: Removing their outside leg eliminates half their control structure, allowing you to step over their body and extract your trapped leg to recover standing or top position",
+      "text": "When the attacker has established position but your knee is still bent and you can move your upper body - effective when their leg configuration is imperfect with loose outside leg control If successful: Removing their outside leg eliminates half their control structure, allowing you to step over their body and extract your trapped leg to recover standing or top position",
       "position": 4
     }
   ],
@@ -287,7 +287,7 @@ Defending the Flying Kneebar requires a two-phase approach: pre-contact recognit
 
 ### 4. Grab the attacker's outside leg (over your torso) with both hands and push it toward your feet while simultaneously sitting up and rotating
 
-- **When to use**: When the attacker has established position but you can still move your upper body - effective when their leg configuration is imperfect with loose outside leg control
+- **When to use**: When the attacker has established position but your knee is still bent and you can move your upper body - effective when their leg configuration is imperfect with loose outside leg control
 - **Targets**: [[Positions/Standing Guard]]
 - **If successful**: Removing their outside leg eliminates half their control structure, allowing you to step over their body and extract your trapped leg to recover standing or top position
 - **Risk**: Medium - requires releasing any defensive grips on your own knee, briefly exposing you to the finish if the leg removal fails
@@ -351,7 +351,7 @@ After being caught, turn into the kneebar and use the rotation to face the attac
 ### 4. Delaying the tap when the kneebar is fully locked with proper hip alignment and ankle control established
 
 - **Consequence**: The flying kneebar's momentum can create sudden pressure spikes that damage PCL, MCL, and LCL simultaneously. There is no gradual warning - ligament damage occurs rapidly and irreversibly once hyperextension begins
-- **Correction**: Tap immediately when you feel your knee approaching full extension and your escape attempts have failed. No competition result is worth a 6-12 month knee reconstruction. If you cannot bend the knee again at once, tap.
+- **Correction**: Tap immediately when you feel your knee approaching full extension. No competition result is worth a 6-12 month knee reconstruction. If you cannot bend the knee again at once, tap.
 
 
 

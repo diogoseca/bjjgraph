@@ -20,7 +20,7 @@ description: "Defend the heel hook from kneebar control in BJJ. Recognition cues
   "step": [
     {
       "@type": "HowToStep",
-      "name": "Boot defense — forcefully straighten your leg during the grip transition window to remove the heel from reach and re-expose the knee to extension rather than rotation",
+      "name": "Boot defense — straighten your leg without a jerk during the grip transition window, and stop before the knee is locked to remove the heel from reach and re-expose the knee to extension rather than rotation",
       "text": "The moment you feel the attacker's kneebar pressure release as they begin reaching for your heel — this narrow window is when their arm control is weakest If successful: Returns to kneebar defense position where you must now defend the extension threat, but you have eliminated the more dangerous heel hook",
       "position": 1
     },
@@ -33,7 +33,7 @@ description: "Defend the heel hook from kneebar control in BJJ. Recognition cues
     {
       "@type": "HowToStep",
       "name": "Full leg extraction — explosively pull your entire leg free from the entanglement while the attacker's grips are transitioning",
-      "text": "When the attacker releases kneebar pressure to reach for the heel and their leg entanglement is momentarily loose — requires explosive movement If successful: Complete escape from the leg entanglement, recovering to a neutral or dominant position depending on scramble outcome",
+      "text": "When the attacker releases kneebar pressure to reach for the heel and their leg entanglement is momentarily loose — only while no hand holds your heel If successful: Complete escape from the leg entanglement, recovering to a neutral or dominant position depending on scramble outcome",
       "position": 3
     }
   ],
@@ -61,7 +61,7 @@ description: "Defend the heel hook from kneebar control in BJJ. Recognition cues
       "name": "When should you tap to a heel hook from kneebar control to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel rotational pressure on your knee that you cannot counter by rotating your hips in the same direction. Do not wait for pain — heel hooks cause ligament damage before pain signals arrive. If the attacker has a locked grip on your heel with elbows tight and begins any rotational movement you cannot neutralize, tap immediately. It is far better to tap early and train again tomorrow than to suffer an ACL tear requiring months of rehabilitation."
+        "text": "Tap immediately when the grip on your heel is locked and the heel begins to turn. Turning your hips the same way helps only before that. Do not wait for pain — heel hooks cause ligament damage before pain signals arrive. It is far better to tap early and train again tomorrow than to suffer an ACL tear requiring months of rehabilitation."
       }
     },
     {
@@ -69,7 +69,7 @@ description: "Defend the heel hook from kneebar control in BJJ. Recognition cues
       "name": "What are the primary defensive techniques against the heel hook from kneebar control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three primary defenses exist: First, straighten your leg forcefully during the grip transition window to prevent the attacker from capturing your heel and restore kneebar defense positioning. Second, rotate your hips in the same direction as the heel hook torque to relieve rotational pressure on your knee. Third, fight the heel grip actively before it locks by pulling your foot free, prying their hands apart, or tucking your heel behind their body where they cannot access it."
+        "text": "Three primary defenses exist: First, straighten your leg without a jerk, not quite to the end, during the grip transition window to prevent the attacker from capturing your heel and restore kneebar defense positioning. Second, before the grip is locked, rotate your hips in the same direction as the heel hook, never against it. Third, fight the heel grip actively before it locks by pulling your foot free, prying their hands apart, or tucking your heel behind their body where they cannot access it."
       }
     },
     {
@@ -77,7 +77,7 @@ description: "Defend the heel hook from kneebar control in BJJ. Recognition cues
       "name": "Why is the grip transition from kneebar to heel hook a critical defensive window?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During the grip transition, the attacker must release their standard kneebar arm configuration and re-grip the heel, momentarily reducing their control strength. This creates a brief window where arm control is compromised and only the leg entanglement is maintaining position. An explosive leg straightening or hip escape during this window has the highest success probability because the attacker cannot simultaneously maintain kneebar pressure and secure the heel hook grip."
+        "text": "During the grip transition, the attacker must release their standard kneebar arm configuration and re-grip the heel, momentarily reducing their control strength. This creates a brief window where arm control is compromised and only the leg entanglement is maintaining position. A quick hip escape, or straightening the leg without locking the knee, has the highest success probability in this window because the attacker cannot simultaneously maintain kneebar pressure and secure the heel hook grip."
       }
     },
     {
@@ -184,7 +184,7 @@ Defending the heel hook from kneebar control requires awareness that your kneeba
 - Recognize that your bent-knee kneebar defense directly exposes your heel — defending one attack must not create another
 - The grip transition window is your best escape opportunity — act decisively when the attacker releases kneebar pressure to reach for the heel
 - Protect the heel actively by tucking your foot behind the attacker's body or between their legs where hands cannot reach
-- Control your own hip rotation — if a heel hook grip is established, rotate your hips in the direction of torque to relieve pressure
+- Control your own hip rotation — while the heel hook grip is not locked yet, turn your hips the same way as the twist, never against it
 - Tap early and without hesitation if the heel hook grip locks and rotation begins — ligament damage occurs before pain
 - Fight hands before the grip consolidates rather than trying to escape after the figure-four is locked
 
@@ -199,7 +199,7 @@ Defending the heel hook from kneebar control requires awareness that your kneeba
 
 <p class="section-subtitle">What can you do to defend against Heel Hook from Kneebar Control?</p>
 
-### 1. Boot defense — forcefully straighten your leg during the grip transition window to remove the heel from reach and re-expose the knee to extension rather than rotation
+### 1. Boot defense — straighten your leg without a jerk during the grip transition window, and stop before the knee is locked to remove the heel from reach and re-expose the knee to extension rather than rotation
 
 - **When to use**: The moment you feel the attacker's kneebar pressure release as they begin reaching for your heel — this narrow window is when their arm control is weakest
 - **Targets**: [[Positions/Kneebar Control]]
@@ -215,7 +215,7 @@ Defending the heel hook from kneebar control requires awareness that your kneeba
 
 ### 3. Full leg extraction — explosively pull your entire leg free from the entanglement while the attacker's grips are transitioning
 
-- **When to use**: When the attacker releases kneebar pressure to reach for the heel and their leg entanglement is momentarily loose — requires explosive movement
+- **When to use**: When the attacker releases kneebar pressure to reach for the heel and their leg entanglement is momentarily loose — only while no hand holds your heel
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Complete escape from the leg entanglement, recovering to a neutral or dominant position depending on scramble outcome
 - **Risk**: If extraction fails halfway, you may end up in a worse entanglement with the attacker now having partial heel hook grip
@@ -230,8 +230,8 @@ Defending the heel hook from kneebar control requires awareness that your kneeba
 
 <p class="section-subtitle">How do you escape Heel Hook from Kneebar Control?</p>
 
-- Straighten leg forcefully during grip transition to prevent heel capture, then work to clear the leg entanglement entirely
-- Rotate hips in the direction of heel hook torque to relieve pressure, then extract leg while attacker adjusts angle
+- Straighten the leg without a jerk during the grip transition to prevent heel capture, stopping before the knee is locked, then work to clear the leg entanglement entirely
+- Before the grip is locked, rotate your hips the way they will turn the heel, never against it, and pull the leg out; once the heel turns, tap at once
 - Strip attacker's hands from heel before the figure-four grip locks, using both hands to pry and peel their fingers
 
 
@@ -245,7 +245,7 @@ Defending the heel hook from kneebar control requires awareness that your kneeba
 
 ### → [[Positions/Closed Guard]]
 
-Explode out of the leg entanglement during the grip transition window when the attacker's control is weakest, then consolidate top position before they can re-engage
+Get out of the leg entanglement during the grip transition window, while no hand holds your heel, then consolidate top position before they can re-engage
 
 ### → [[Positions/Kneebar Control]]
 
@@ -264,7 +264,7 @@ Successfully defend the heel hook redirect by tucking heel or straightening leg,
 ### 1. Waiting to feel pain before tapping to the heel hook
 
 - **Consequence**: ACL, MCL, or LCL damage occurs before significant pain is felt, potentially requiring surgical reconstruction and 6-12 months of recovery
-- **Correction**: Tap immediately when you feel rotational pressure on your knee that you cannot relieve by rotating your hips. Do not wait for pain — the absence of pain does not mean the submission is not working
+- **Correction**: Tap immediately when the grip is locked and you feel the heel begin to turn. Do not wait for pain — the absence of pain does not mean the submission is not working
 
 ### 2. Defending only the kneebar without protecting the heel, leaving the foot floating freely when knee is bent
 

@@ -51,13 +51,13 @@ description: "Finish the Rear Naked Choke from Body Triangle with systematic han
     {
       "@type": "HowToStep",
       "name": "Finish the choke with coordinated squeeze",
-      "text": "Squeeze your elbows together while expanding your chest behind their head. Simultaneously pulse your body triangle squeeze to prevent any last-second escape attempts. The combined leg and arm pressure produces a tap within 3-5 seconds of the full lock being secured. Maintain steady progressive pressure without jerking or cranking.",
+      "text": "Squeeze your elbows together while expanding your chest behind their head. Simultaneously keep your body triangle closed to prevent any last-second escape attempts. The combined leg and arm pressure produces a tap within 3-5 seconds of the full lock being secured. Build the pressure without jerking or cranking, and once both sides of the neck are closed, keep arms and legs as they are.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Release upon tap and ensure partner safety",
-      "text": "The instant you feel or hear a tap signal, immediately release your choking arm and open your body triangle. Guide your partner to a side-lying recovery position and monitor their consciousness and breathing for at least 30 seconds. Never hold the choke past the tap for any reason.",
+      "text": "The instant you feel or hear a tap signal, or feel them go limp or quiet, immediately release your choking arm and open your body triangle. Guide your partner to a side-lying recovery position and monitor their consciousness and breathing for at least 30 seconds. Never hold the choke past the tap for any reason.",
       "position": 7
     }
   ],
@@ -277,8 +277,8 @@ Attacking with the Rear Naked Choke from Body Triangle represents the convergenc
 3. **Thread the choking arm under the chin**: Slide your choking forearm under their chin at a slight angle from the side rather than attacking straight through the center. The blade of your forearm should cross the front of the throat with the crook of your elbow centered directly under the chin. Keep your elbow tight against their chest to prevent them from pulling the arm down. (Timing: 2-4 seconds — commit decisively once the window opens)
 4. **Secure the rear hand connection on bicep**: Bring your non-choking hand behind their head and connect it to the bicep of your choking arm. Your palm should cup your own bicep while your choking hand grabs your opposite shoulder or bicep, creating the classic figure-four choking configuration that compresses both carotid arteries simultaneously. (Timing: 1-2 seconds — fast transition once forearm is seated)
 5. **Set the head trap behind the skull**: Place the back of your non-choking hand against the back of their skull, pushing their head forward into the choke. This eliminates the space they need to tuck their chin and creates forward pressure that increases the arterial compression on both carotid arteries. (Timing: 1 second — immediate after grip connection)
-6. **Finish the choke with coordinated squeeze**: Squeeze your elbows together while expanding your chest behind their head. Simultaneously pulse your body triangle squeeze to prevent any last-second escape attempts. The combined leg and arm pressure produces a tap within 3-5 seconds of the full lock being secured. Maintain steady progressive pressure without jerking or cranking. (Timing: 3-5 seconds to tap with proper lock)
-7. **Release upon tap and ensure partner safety**: The instant you feel or hear a tap signal, immediately release your choking arm and open your body triangle. Guide your partner to a side-lying recovery position and monitor their consciousness and breathing for at least 30 seconds. Never hold the choke past the tap for any reason. (Timing: Immediate release — zero delay)
+6. **Finish the choke with coordinated squeeze**: Squeeze your elbows together while expanding your chest behind their head. Simultaneously keep your body triangle closed to prevent any last-second escape attempts. The combined leg and arm pressure produces a tap within 3-5 seconds of the full lock being secured. Build the pressure without jerking or cranking, and once both sides of the neck are closed, keep arms and legs as they are. (Timing: 3-5 seconds to tap with proper lock)
+7. **Release upon tap and ensure partner safety**: The instant you feel or hear a tap signal, or feel them go limp or quiet, immediately release your choking arm and open your body triangle. Guide your partner to a side-lying recovery position and monitor their consciousness and breathing for at least 30 seconds. Never hold the choke past the tap for any reason. (Timing: Immediate release — zero delay)
 
 
 </section>

@@ -224,11 +224,11 @@ The side triangle is particularly valuable in no-gi grappling and MMA contexts w
 
 - Create space inside the triangle - if locked, immediately work to insert your free hand between your neck and the attacker's thigh to relieve carotid compression and buy time
 
-- Address the perpendicular angle - turn your body toward or away from the attacker to disrupt their 90-degree alignment, which weakens the choking pressure significantly
+- Address the perpendicular angle - turn your body toward the attacker, never away, to disrupt their 90-degree alignment, which weakens the choking pressure significantly
 
 - Protect the free arm at all costs - your free hand is your primary escape tool; if both arms are controlled, escape options become extremely limited and submission is imminent
 
-- Stay calm under pressure - blood chokes create urgency but panic burns oxygen faster; controlled breathing and systematic escape attempts are more effective than explosive scrambling
+- Stay calm under pressure - blood chokes create urgency but panic burns oxygen faster; controlled breathing and systematic escape attempts are more effective than explosive scrambling, as long as the choke is not closed; then tap
 
 
 ### Recognition Cues

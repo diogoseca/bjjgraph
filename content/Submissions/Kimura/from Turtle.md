@@ -311,7 +311,7 @@ Capitalizing on the natural arm exposure of the defensive turtle, the Kimura fro
 
 - Explosively stand while clamping the elbow tight, using the elevation change to break the attacker's chest connection and transition to a standing grappling position
 
-- Granby roll away from the trapped arm, using the rotation to extract the arm and recover a defensive guard position
+- Granby roll toward the trapped arm side, chin tucked, before the arm turns, and recover a defensive guard position
 
 
 </section>

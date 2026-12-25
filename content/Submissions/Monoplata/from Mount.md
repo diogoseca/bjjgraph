@@ -280,7 +280,7 @@ The Monoplata from Mount is an advanced shoulder lock submission that combines e
 
 - Hip escape away from the trapped arm while maintaining grip defense, creating enough distance to extract your arm from the figure-four and recover to half guard or open guard
 
-- If the attacker commits fully to the monoplata and rolls to their side for finishing pressure, follow the roll and scramble to turtle position, then work to recover guard from turtle
+- If the attacker rolls to their side while the lock is still open, follow the roll and scramble to turtle position, then work to recover guard from turtle
 
 
 </section>

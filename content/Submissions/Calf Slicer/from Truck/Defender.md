@@ -33,7 +33,7 @@ description: "Caught in the Truck, straighten your leg to take the squeeze out o
     {
       "@type": "HowToStep",
       "name": "Clear the boot (attacker's foot on your hip) to destabilize truck control",
-      "text": "When you have at least one hand free and the compression is not yet at tap-level intensity - this is a preventive defense that removes the positional foundation rather than fighting the submission directly If successful: Removes the torque engine of the truck position; without boot pressure, attacker loses the ability to maintain hip twist and prevent your escape movements",
+      "text": "When you have at least one hand free and the shin wedge is not yet locked in - this is a preventive defense that removes the positional foundation rather than fighting the submission directly If successful: Removes the torque engine of the truck position; without boot pressure, attacker loses the ability to maintain hip twist and prevent your escape movements",
       "position": 3
     },
     {
@@ -221,7 +221,7 @@ Defending the calf slicer from truck requires addressing two simultaneous proble
 
 ### 3. Clear the boot (attacker's foot on your hip) to destabilize truck control
 
-- **When to use**: When you have at least one hand free and the compression is not yet at tap-level intensity - this is a preventive defense that removes the positional foundation rather than fighting the submission directly
+- **When to use**: When you have at least one hand free and the shin wedge is not yet locked in - this is a preventive defense that removes the positional foundation rather than fighting the submission directly
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Removes the torque engine of the truck position; without boot pressure, attacker loses the ability to maintain hip twist and prevent your escape movements
 - **Risk**: Reaching for the boot with your hand temporarily reduces your ability to defend upper body attacks and may expose your neck if attacker transitions to choke
@@ -244,7 +244,7 @@ Defending the calf slicer from truck requires addressing two simultaneous proble
 <p class="section-subtitle">How do you escape Calf Slicer from Truck?</p>
 
 - Before the shin wedge is locked in, straighten the trapped leg forcefully while simultaneously protecting your neck and far arm from the Twister transition, then work to clear the boot pressure and recover to half guard or turtle
-- Roll toward the attacker with committed momentum to break the hip twist, accepting the scramble and using the rotation to either recover guard or reach turtle position before they can re-establish the truck
+- Before the shin wedge is locked in, roll toward the attacker with committed momentum to break the hip twist, accepting the scramble and using the rotation to either recover guard or reach turtle position before they can re-establish the truck
 - Clear the boot (attacker's foot on your hip) using your free hand, then use the resulting space to rotate your hips back to neutral alignment and extract your leg from the entanglement to recover half guard
 
 
@@ -262,7 +262,7 @@ Straighten the trapped leg early before full compression is established, prevent
 
 ### → [[Positions/Half Guard]]
 
-Successfully roll toward attacker or clear boot pressure to break the truck structure, then use the resulting scramble to recover half guard with your hips squared and knee shield established
+Before the shin wedge is locked in, roll toward attacker or clear boot pressure to break the truck structure, then use the resulting scramble to recover half guard with your hips squared and knee shield established
 
 
 

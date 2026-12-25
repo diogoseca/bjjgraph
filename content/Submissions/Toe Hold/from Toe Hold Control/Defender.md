@@ -27,7 +27,7 @@ description: "Defend the toe hold from Toe Hold Control. Complete guide to recog
     {
       "@type": "HowToStep",
       "name": "Internal knee rotation to hide the heel and reduce rotational leverage on the ankle",
-      "text": "When grip breaking attempts are failing and rotational pressure is beginning to build, as a damage mitigation measure If successful: Significantly reduces the mechanical advantage of the toe hold by changing the ankle's orientation relative to the applied force, potentially stalling the finish",
+      "text": "Before the turn begins, when grip breaking attempts are failing; once the foot turns, tap If successful: Significantly reduces the mechanical advantage of the toe hold by changing the ankle's orientation relative to the applied force, potentially stalling the finish",
       "position": 2
     },
     {
@@ -67,7 +67,7 @@ description: "Defend the toe hold from Toe Hold Control. Complete guide to recog
       "name": "When should you tap to a toe hold and what signals should you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel significant rotational stress on the ankle joint with no viable escape available—do not wait until pain becomes severe, as ligament damage can occur within fractions of a second at the breaking point. Use loud verbal tap saying 'tap' clearly, physical hand tapping on the opponent or mat with multiple rapid taps, or foot tapping with your free leg. Any verbal distress signal should also be treated as a tap by your training partner. The ankle's injury timeline is extremely short, making early tapping essential for career longevity."
+        "text": "Tap immediately when you feel the foot begin to turn—do not wait for pain, as ligament damage can occur within fractions of a second at the breaking point. Use loud verbal tap saying 'tap' clearly, physical hand tapping on the opponent or mat with multiple rapid taps, or foot tapping with your free leg. Any verbal distress signal should also be treated as a tap by your training partner. The ankle's injury timeline is extremely short, making early tapping essential for career longevity."
       }
     },
     {
@@ -254,7 +254,7 @@ Defending the toe hold from an established Toe Hold Control position is one of t
 
 ### 2. Internal knee rotation to hide the heel and reduce rotational leverage on the ankle
 
-- **When to use**: When grip breaking attempts are failing and rotational pressure is beginning to build, as a damage mitigation measure
+- **When to use**: Before the turn begins, when grip breaking attempts are failing; once the foot turns, tap
 - **Targets**: [[Positions/Toe Hold Control]]
 - **If successful**: Significantly reduces the mechanical advantage of the toe hold by changing the ankle's orientation relative to the applied force, potentially stalling the finish
 - **Risk**: Does not address the grip or positional control, meaning the opponent can adjust angle to follow your rotation and re-establish effective finishing mechanics
@@ -284,7 +284,7 @@ Defending the toe hold from an established Toe Hold Control position is one of t
 <p class="section-subtitle">How do you escape Toe Hold from Toe Hold Control?</p>
 
 - Break figure-four grip with two-on-one wrist control, extract leg through angular movement circling the knee toward your chest, and immediately recover closed guard to prevent re-entry to leg entanglement
-- Counter-rotate body to neutralize the ankle torque angle, transition into 50-50 Guard to create a symmetrical entanglement where the toe hold threat is neutralized
+- Before the foot turns, turn your body with the hold, never against it, and transition into 50-50 Guard to create a symmetrical entanglement where the toe hold threat is neutralized
 - Use free leg to frame on opponent's hips and push to create distance, pull endangered leg free with controlled angular extraction, recover to open guard with defensive hooks in place
 
 
@@ -328,7 +328,7 @@ Successfully break the attacker's figure-four grip using two-on-one wrist contro
 ### 4. Waiting too long to tap when ankle is under severe rotational stress with no viable escape remaining
 
 - **Consequence**: Severe ankle ligament tears, potential fractures, Lisfranc joint damage, or chronic instability requiring surgery and months of rehabilitation that could permanently affect training capacity
-- **Correction**: Develop a clear tap-early protocol: if rotational pressure is building, grips cannot be broken, and no escape path is available, tap immediately. Career longevity is more valuable than any single training round or competition match
+- **Correction**: Develop a clear tap-early protocol: as soon as the foot begins to turn, tap immediately, whatever your grips are doing. Career longevity is more valuable than any single training round or competition match
 
 
 

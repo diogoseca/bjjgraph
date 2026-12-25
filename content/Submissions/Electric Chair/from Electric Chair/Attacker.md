@@ -63,7 +63,7 @@ description: "Execute the Electric Chair from lockdown half guard. Step-by-step 
     {
       "@type": "HowToStep",
       "name": "Maintain Control Through Submission",
-      "text": "Keep all three control points active and maintain steady pressure until the opponent taps. At any tap signal, take the pressure off at once while maintaining positional control. Bring the opponent's legs back together carefully before releasing the lockdown configuration completely to prevent post-tap injury from sudden movement.",
+      "text": "Keep all three control points active and keep the pressure as it is, without adding to it, until the opponent taps. At any tap signal, take the pressure off at once while maintaining positional control. Bring the opponent's legs back together carefully before releasing the lockdown configuration completely to prevent post-tap injury from sudden movement.",
       "position": 8
     }
   ],
@@ -83,7 +83,7 @@ description: "Execute the Electric Chair from lockdown half guard. Step-by-step 
       "name": "What anatomical structures does the Electric Chair primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Electric Chair primarily attacks the hip joint through forced hyperabduction, stretching the adductor muscles of the inner thigh, hip flexors, and the hip joint capsule itself. The groin region experiences the most acute pressure as the legs are split beyond their natural range of motion. Secondary stress is placed on the medial collateral ligament of the trapped knee due to rotational forces transmitted through the lockdown configuration."
+        "text": "The Electric Chair primarily attacks the hip joint through forced hyperabduction, stretching the adductor muscles of the inner thigh, hip flexors, and the hip joint capsule itself. The groin region experiences the most acute pressure as the legs are split to the end of their range. Secondary stress is placed on the medial collateral ligament of the trapped knee due to rotational forces transmitted through the lockdown configuration."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Execute the Electric Chair from lockdown half guard. Step-by-step 
       "name": "Finishing the Electric Chair, what tells you the breaking point is close?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include increasing rigidity in the opponent's resistance as they approach their flexibility limit, visible distress in facial expression or body tension, the opponent's free leg beginning to scramble or push desperately against the mat, and a noticeable change in their breathing pattern becoming rapid or shallow. The attacker should feel progressively more structural resistance followed by a point where the hip structure begins to give."
+        "text": "Key indicators include increasing rigidity in the opponent's resistance as they approach their flexibility limit, visible distress in facial expression or body tension, the opponent's free leg beginning to scramble or push desperately against the mat, and a noticeable change in their breathing pattern becoming rapid or shallow. Do not wait for these signs, and never for the hip to give: stop at the first firm resistance, hold and wait for the tap. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -123,7 +123,7 @@ description: "Execute the Electric Chair from lockdown half guard. Step-by-step 
       "name": "They squeeze their knees together to resist your Electric Chair split — how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When the opponent squeezes knees to resist, first verify your lockdown is tight by re-engaging the heel pull and ankle cross. Then adjust the splitting angle by hip escaping further to create a more perpendicular line of force against their knee squeeze. Pulsate the pressure by briefly reducing and then rapidly re-engaging the split to find gaps in their defensive contraction. If knee squeeze defense remains strong, transition to the Old School sweep to capitalize on their defensive commitment to keeping legs together."
+        "text": "When the opponent squeezes knees to resist, first verify your lockdown is tight by re-engaging the heel pull and ankle cross. Then adjust the splitting angle by hip escaping further to create a more perpendicular line of force against their knee squeeze. Take up the slack only when their squeeze eases, slowly and never with a jerk. If knee squeeze defense remains strong, transition to the Old School sweep to capitalize on their defensive commitment to keeping legs together."
       }
     }
   ]
@@ -269,7 +269,7 @@ Executing the Electric Chair requires precise coordination of three control syst
 - Maintain constant lockdown tension throughout the entire finishing sequence to prevent the opponent from extracting their leg
 - Create the correct perpendicular angle with your body relative to the opponent before committing to the splitting pressure
 - Use the underhook to create opposing upper body force that amplifies the splitting pressure on the hip and groin
-- Monitor opponent's resistance and flexibility to gauge appropriate pressure levels and recognize the breaking point
+- Feel for the first firm resistance in the hip and stop there; flexibility differs from person to person and from day to day
 - Chain the submission threat with Old School sweep setups to prevent single-dimensional defense
 
 
@@ -305,7 +305,7 @@ Executing the Electric Chair requires precise coordination of three control syst
 5. **Create Perpendicular Splitting Angle**: Angle your body approximately 45 to 90 degrees relative to the opponent by hip escaping away while maintaining all three control points simultaneously. This angle maximizes the mechanical advantage of the split by directing force perpendicular to the opponent's leg alignment rather than along it, dramatically increasing submission pressure. (Timing: 2-3 seconds of controlled hip movement)
 6. **Apply Progressive Splitting Force**: Begin the submission by simultaneously extending the lockdown, pulling the ankle toward your hip, and stretching with the underhook in the opposite direction. Apply force gradually and progressively, increasing the split over several seconds. Never jerk or spike the pressure as this risks catastrophic groin or hip injury to your partner. (Timing: 3-5 seconds of gradually increasing pressure)
 7. **Hold the Split at Firm Resistance**: Widen the split slowly, and at firm resistance in their hip hold there and wait for the tap. Adjust the angle only if the leg slips. Keep your core tight so that the three-point control system holds without more force. (Timing: 2-4 seconds, without adding pressure)
-8. **Maintain Control Through Submission**: Keep all three control points active and maintain steady pressure until the opponent taps. At any tap signal, take the pressure off at once while maintaining positional control. Bring the opponent's legs back together carefully before releasing the lockdown configuration completely to prevent post-tap injury from sudden movement. (Timing: Immediate release upon tap signal)
+8. **Maintain Control Through Submission**: Keep all three control points active and keep the pressure as it is, without adding to it, until the opponent taps. At any tap signal, take the pressure off at once while maintaining positional control. Bring the opponent's legs back together carefully before releasing the lockdown configuration completely to prevent post-tap injury from sudden movement. (Timing: Immediate release upon tap signal)
 
 
 </section>

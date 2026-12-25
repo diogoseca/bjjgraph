@@ -76,7 +76,7 @@ description: "From Side Control, the Americana isolates their near arm under a h
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Americana from Side Control",
-  "description": "The Americana from Side Control is a figure-four shoulder lock that pins the opponent's bent near arm to the mat and externally rotates the shoulder until they tap, while you maintain a heavy cross-body pin.",
+  "description": "The Americana from Side Control is a figure-four shoulder lock that pins the opponent's bent near arm to the mat and externally rotates the shoulder to firm resistance, while you maintain a heavy cross-body pin.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "From Side Control, the Americana isolates their near arm under a h
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Americana from Side Control is a figure-four shoulder lock that pins the opponent's bent near arm to the mat and externally rotates the shoulder until they tap, while you maintain a heavy cross-body pin.**
+**The Americana from Side Control is a figure-four shoulder lock that pins the opponent's bent near arm to the mat and externally rotates the shoulder to firm resistance, while you maintain a heavy cross-body pin.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>

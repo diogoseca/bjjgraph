@@ -217,7 +217,7 @@ From armbar control specifically, this finish is particularly accessible because
 
 - **Rotating too slowly and allowing the opponent to follow and recover guard**
   - Consequence: The opponent tracks your rotation, hip escapes underneath, and recovers to closed guard, negating the armbar control position entirely
-  - Correction: Commit to the rotation with decisive speed once initiated. The transition should be one fluid explosive movement, not a cautious incremental rotation that gives the defender time to react.
+  - Correction: Commit to the rotation with decisive speed once initiated. The transition should be one fluid, decisive movement, not a cautious incremental rotation that gives the defender time to react.
 
 - **Landing with hips too far from the opponent's shoulder in the prone position**
   - Consequence: Insufficient leverage for the finish because the fulcrum point is displaced from the elbow joint, requiring excessive arm strength to generate extension pressure

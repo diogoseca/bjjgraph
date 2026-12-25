@@ -33,7 +33,7 @@ description: "Defend against the Kimura from Armbar Control in BJJ. Recognition 
     {
       "@type": "HowToStep",
       "name": "Bridge and roll toward the kimura side to relieve rotational pressure and create scramble",
-      "text": "When the figure-four is secured and rotation has begun but has not reached the point of no return If successful: Disrupts the attacker's base and hip anchor, potentially creating enough space to extract your arm and recover to guard",
+      "text": "At once when the rotation begins: one try, and if the pressure does not go, tap If successful: Disrupts the attacker's base and hip anchor, potentially creating enough space to extract your arm and recover to guard",
       "position": 3
     }
   ],
@@ -255,7 +255,7 @@ Defending the Kimura from Armbar Control requires rapid recognition of the grip 
 
 ### 3. Bridge and roll toward the kimura side to relieve rotational pressure and create scramble
 
-- **When to use**: When the figure-four is secured and rotation has begun but has not reached the point of no return
+- **When to use**: At once when the rotation begins: one try, and if the pressure does not go, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Disrupts the attacker's base and hip anchor, potentially creating enough space to extract your arm and recover to guard
 - **Risk**: If the attacker follows the roll and maintains grip, you may end up in a worse position with the kimura still locked
@@ -271,7 +271,7 @@ Defending the Kimura from Armbar Control requires rapid recognition of the grip 
 <p class="section-subtitle">How do you escape Kimura from Armbar Control?</p>
 
 - Straighten the trapped arm decisively to return to armbar defense dynamics, then execute a standard hitchhiker escape or stack defense from the armbar position
-- Bridge explosively toward the kimura side while simultaneously pulling your elbow tight to your ribs, creating rotational space to extract the arm and recover to closed guard
+- Before the figure-four is closed, bridge toward the kimura side while simultaneously pulling your elbow tight to your ribs, creating rotational space to extract the arm and recover to closed guard
 
 
 </section>

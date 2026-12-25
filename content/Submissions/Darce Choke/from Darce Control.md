@@ -166,7 +166,7 @@ From a strategic standpoint, the Darce finish from established control carries a
 
 - Extension finishes the choke: after the hip drop, straighten your body to elongate the choking structure and maximize carotid compression
 
-- Continuous micro-adjustments: small positional changes in response to defensive movement keep tightening the choke rather than maintaining static pressure
+- Micro-adjustments only while there is still space: small positional changes answer their defensive movement, and once both sides of the neck are closed you hold still
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -186,7 +186,7 @@ From a strategic standpoint, the Darce finish from established control carries a
 
 - **Extend body to finish**: Straighten your body by extending your legs away from opponent while maintaining the grip and should...
 
-- **Monitor and release**: Watch for tap signals including hand tap, foot tap, verbal tap, or body going limp. Release immediat...
+- **Monitor and release**: Watch for tap signals including hand tap, foot tap, verbal tap, or the body going limp or quiet. Rel...
 
 
 ### Common Mistakes
@@ -248,7 +248,7 @@ From a strategic standpoint, the Darce finish from established control carries a
 
 - Arm extraction to turtle recovery—free the trapped arm and re-establish turtle or seated guard
 
-- Granby roll to closed guard—invert through the choke to break the grip angle and pull opponent into your guard
+- Granby roll to closed guard—before the choke is sealed, invert toward the choking arm to break the grip angle and pull opponent into your guard
 
 - Step over to scramble—clear your leg over opponent's head to create a reversal or guard recovery opportunity
 

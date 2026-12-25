@@ -51,7 +51,7 @@ description: "With the Estima Lock already held in Estima Lock Control, check yo
     {
       "@type": "HowToStep",
       "name": "Coordinate final dorsiflexion",
-      "text": "At the resistance point, coordinate a final increase in both hip drive and grip tightening simultaneously. The combined upward forefoot drive and fulcrum pressure creates the distinctive Estima Lock dorsiflexion on the talocrural joint. Maintain this pressure steadily rather than pulsing—constant force is more effective and safer than repeated spikes of pressure.",
+      "text": "At the resistance point, stop both the hip drive and the grip, hold the foot there and wait for the tap. The upward forefoot drive and the fulcrum together create the distinctive Estima Lock dorsiflexion on the talocrural joint. Keep this pressure where it is rather than pulsing—holding still is more effective and safer than repeated spikes of pressure.",
       "position": 6
     },
     {
@@ -93,7 +93,7 @@ description: "With the Estima Lock already held in Estima Lock Control, check yo
       "name": "They counter-rotate the ankle against your Estima Lock — what adjustment saves the angle?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately deepen the forearm fulcrum by sliding it further toward the toes to increase your mechanical advantage against their counter-rotation. Simultaneously increase hip drive pressure into their calf to prevent their leg from creating the space needed for effective counter-rotation. If these adjustments fail and the angle is neutralized, transition to a toe hold by adjusting your grip to attack the now-exposed toe line rather than forcing a compromised Estima Lock angle."
+        "text": "Immediately deepen the forearm fulcrum by sliding it further toward the toes to increase your mechanical advantage against their counter-rotation. Keep your hip close to their calf, and lift nothing while they turn: their own turn already loads the ankle. When the foot is quiet, go on slowly to the first resistance. If these adjustments fail and the angle is neutralized, transition to a toe hold by adjusting your grip to attack the now-exposed toe line rather than forcing a compromised Estima Lock angle."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "With the Estima Lock already held in Estima Lock Control, check yo
       "name": "In the Estima Lock, what tells you the defender has passed the point of no escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The point of no escape is indicated by the forearm fulcrum being fully seated across the mid-foot with no slack in the figure-four grip, the opponent's heel locked immobile in the crook of your grip hand, hip pressure maintaining continuous contact with their calf eliminating retraction space, and the opponent's free leg either controlled or unable to create sufficient frame pressure to displace your hips. When all four of these conditions are simultaneously met and you feel resistance through the ankle ligaments during the dorsiflexion drive, the mechanical completion is imminent."
+        "text": "The point of no escape is indicated by the forearm fulcrum being fully seated across the mid-foot with no slack in the figure-four grip, the opponent's heel locked immobile in the crook of your grip hand, hip pressure maintaining continuous contact with their calf eliminating retraction space, and the opponent's free leg either controlled or unable to create sufficient frame pressure to displace your hips. When all four of these conditions are simultaneously met and you feel resistance through the ankle ligaments during the dorsiflexion drive, the lock is at its end: hold there and wait for the tap."
       }
     },
     {
@@ -277,7 +277,7 @@ Finishing the Estima Lock from an already-established control position provides 
 3. **Neutralize the free leg**: Use your legs or body position to pin or redirect the opponent's free leg before applying finishing pressure. Their free leg is the primary tool for creating defensive frames, pushing your hips, and generating the escape angles that relieve submission pressure. Trapping it removes their strongest defensive asset. (Timing: 2-3 seconds)
 4. **Drive hips forward into calf fulcrum**: Initiate the finish by driving your hips forward and slightly downward into the opponent's calf. This hip drive serves as the primary power source for the submission by creating the fulcrum point that converts your grip tension into upward dorsiflexion force on the ankle joint. The hip pressure prevents the opponent from retracting their leg. (Timing: 1-2 seconds)
 5. **Apply progressive dorsiflexion pressure**: With the fulcrum established, begin driving the forefoot upward toward the opponent's shin by tightening the figure-four grip while maintaining hip drive. The dorsiflexion should be gradual and controlled, increasing by small increments rather than jerking. Feel for the resistance point where the ankle ligaments engage and pressure becomes mechanically significant. (Timing: 3-5 seconds)
-6. **Coordinate final dorsiflexion**: At the resistance point, coordinate a final increase in both hip drive and grip tightening simultaneously. The combined upward forefoot drive and fulcrum pressure creates the distinctive Estima Lock dorsiflexion on the talocrural joint. Maintain this pressure steadily rather than pulsing—constant force is more effective and safer than repeated spikes of pressure. (Timing: 2-3 seconds)
+6. **Coordinate final dorsiflexion**: At the resistance point, stop both the hip drive and the grip, hold the foot there and wait for the tap. The upward forefoot drive and the fulcrum together create the distinctive Estima Lock dorsiflexion on the talocrural joint. Keep this pressure where it is rather than pulsing—holding still is more effective and safer than repeated spikes of pressure. (Timing: 2-3 seconds)
 7. **Monitor for tap and release**: Throughout steps 5 and 6, actively monitor for any tap signal including verbal, physical hand tap, foot tap, or distress sounds. The moment any tap signal is detected, immediately release the grip and allow the foot to return to neutral position. Never apply additional pressure after a tap under any circumstances. In training, err on the side of releasing early. (Timing: Continuous throughout finish)
 
 
@@ -302,7 +302,7 @@ Finishing the Estima Lock from an already-established control position provides 
 
 <p class="section-subtitle">How might your opponent defend against Estima Lock from Estima Lock Control?</p>
 
-- **Counter-rotating the ankle to neutralize the inverted lock angle** (Effectiveness: High) - Your Response: Deepen your forearm fulcrum placement and increase hip pressure to prevent the counter-rotation from creating slack. If they successfully neutralize the angle, transition to a toe hold by adjusting your grip to attack the now-exposed toe line. → Leads to [[Positions/Estima Lock Control]]
+- **Counter-rotating the ankle to neutralize the inverted lock angle** (Effectiveness: High) - Your Response: Seat your forearm again and keep your hip close, without lifting the foot while they turn: their own turn already loads the ankle. If they successfully neutralize the angle, transition to a toe hold by adjusting your grip to attack the now-exposed toe line. → Leads to [[Positions/Estima Lock Control]]
 - **Pushing your hips away with the free leg to break the fulcrum connection** (Effectiveness: Medium) - Your Response: Trap or redirect the free leg before it can establish a frame on your hips. Use your own legs to pin theirs, or scoot your hips forward to maintain contact against their calf despite the push. If they create significant distance, re-establish the fulcrum before continuing. → Leads to [[Positions/Estima Lock Control]]
 - **Rolling toward the trapped leg to relieve dorsiflexion pressure and recover guard** (Effectiveness: Low) - Your Response: Follow the roll while maintaining your grip and hip pressure. Their rolling motion often exposes the foot to deeper grip penetration. If they complete the roll to guard, maintain the grip and transition to a standing Estima Lock finish with gravity assistance. → Leads to [[Positions/Closed Guard]]
 - **Grip fighting on the figure-four to strip the heel control hand** (Effectiveness: Medium) - Your Response: Squeeze your elbows tight to your body to protect the grip structure. Use your chest and shoulder to shield the grip from their hand fighting. If they break the heel control, immediately re-grip before the foot can retract, or transition to ashi garami to maintain leg control. → Leads to [[Positions/Estima Lock Control]]

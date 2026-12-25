@@ -65,7 +65,7 @@ description: "An Arm Triangle from Ushiro Kesa Gatame uses the far arm already u
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Arm Triangle from Ushiro Kesa Gatame",
-  "description": "The Arm Triangle from Ushiro Kesa Gatame is a head-and-arm blood choke that exploits the reverse scarf hold's natural far-arm isolation, driving the opponent's trapped arm across their neck so their own shoulder and your forearm compress both carotid arteries until they tap.",
+  "description": "The Arm Triangle from Ushiro Kesa Gatame is a head-and-arm blood choke that exploits the reverse scarf hold's natural far-arm isolation, driving the opponent's trapped arm across their neck so their own shoulder and your forearm close both sides of the neck.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -75,7 +75,7 @@ description: "An Arm Triangle from Ushiro Kesa Gatame uses the far arm already u
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Arm Triangle from Ushiro Kesa Gatame is a head-and-arm blood choke that exploits the reverse scarf hold's natural far-arm isolation, driving the opponent's trapped arm across their neck so their own shoulder and your forearm compress both carotid arteries until they tap.**
+**The Arm Triangle from Ushiro Kesa Gatame is a head-and-arm blood choke that exploits the reverse scarf hold's natural far-arm isolation, driving the opponent's trapped arm across their neck so their own shoulder and your forearm close both sides of the neck.**
 <div class="principle-meta">
 <span class="meta-chip">Choke</span>
 <span class="meta-chip">Blood Choke</span>

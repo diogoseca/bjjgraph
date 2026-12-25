@@ -51,13 +51,13 @@ description: "The Toe Hold from Saddle is a second threat behind the Heel Hook. 
     {
       "@type": "HowToStep",
       "name": "Apply Controlled Rotational Pressure",
-      "text": "Use your entire upper body to apply gradual twisting pressure on the foot. Drive the rotation with your chest and shoulders, not just your arms. Maintain hip pressure through the saddle throughout to prevent the opponent from rolling or straightening their leg to relieve the stress.",
+      "text": "Use your entire upper body to twist the foot gradually, only until the slack is gone from the ankle. Drive the rotation with your chest and shoulders, not just your arms. Maintain hip pressure through the saddle throughout to prevent the opponent from rolling or straightening their leg to relieve the stress.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Complete the Finish",
-      "text": "Continue controlled rotational pressure while adding slight hip extension to increase mechanical advantage on the ankle ligaments. Monitor the opponent closely for tap signals. Release immediately upon any verbal or physical tap, maintaining light contact until your partner confirms they are okay.",
+      "text": "When the slack is gone, add nothing, neither rotation nor hip extension: hold there, watch the opponent closely and wait for the tap. Release immediately upon any verbal or physical tap, maintaining light contact until your partner confirms they are okay.",
       "position": 7
     }
   ],
@@ -296,8 +296,8 @@ Attacking with the toe hold from saddle requires understanding its role as a sec
 3. **Establish Initial Foot Grip**: Reach your near-side hand over the top of the opponent's foot, wrapping your fingers around the outside edge near the ball of the foot and toes. Your grip should cover multiple toes and the ball of the foot, never isolating individual toes. (Timing: 1-2 seconds from recognition to initial grip)
 4. **Lock the Figure-Four Grip**: Thread your far-side hand under your gripping forearm to create a kimura-style figure-four configuration. Pull the captured foot tight against your chest while maintaining hip pressure on the opponent's leg through the saddle entanglement. (Timing: 1-2 seconds to complete the figure-four lock)
 5. **Set the Rotational Angle**: Adjust your upper body angle so the direction of rotation targets the opponent's ankle ligaments at their weakest point. The twist should direct the foot toward the opponent's centerline, not away from their body, maximizing the mechanical stress on the joint. (Timing: Simultaneous with grip establishment)
-6. **Apply Controlled Rotational Pressure**: Use your entire upper body to apply gradual twisting pressure on the foot. Drive the rotation with your chest and shoulders, not just your arms. Maintain hip pressure through the saddle throughout to prevent the opponent from rolling or straightening their leg to relieve the stress. (Timing: 5-7 seconds minimum from start of pressure to finish)
-7. **Complete the Finish**: Continue controlled rotational pressure while adding slight hip extension to increase mechanical advantage on the ankle ligaments. Monitor the opponent closely for tap signals. Release immediately upon any verbal or physical tap, maintaining light contact until your partner confirms they are okay. (Timing: Continue until tap or release)
+6. **Apply Controlled Rotational Pressure**: Use your entire upper body to twist the foot gradually, only until the slack is gone from the ankle. Drive the rotation with your chest and shoulders, not just your arms. Maintain hip pressure through the saddle throughout to prevent the opponent from rolling or straightening their leg to relieve the stress. (Timing: 5-7 seconds minimum from start of pressure to finish)
+7. **Complete the Finish**: When the slack is gone, add nothing, neither rotation nor hip extension: hold there, watch the opponent closely and wait for the tap. Release immediately upon any verbal or physical tap, maintaining light contact until your partner confirms they are okay. (Timing: Hold at the first resistance until the tap, or let go)
 
 
 </section>
@@ -324,7 +324,7 @@ Attacking with the toe hold from saddle requires understanding its role as a sec
 - **Straightening the trapped leg to reduce rotational leverage and prevent the figure-four grip from generating torque** (Effectiveness: High) - Your Response: Maintain tight figure-four grip and increase hip pressure to prevent full extension. If the leg straightens completely, transition to straight ankle lock attack on the now-extended foot. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Rotating the foot and flexing toes to strip the kimura grip off the ball of the foot** (Effectiveness: Medium) - Your Response: Deepen your grip toward the heel side of the foot and tighten the figure-four. If the grip partially breaks, reset immediately rather than chasing a loose grip that risks losing saddle control. → Leads to [[Positions/Ashi Garami/Saddle]]
 - **Framing on your hips and beginning leg extraction from the saddle during your grip transition** (Effectiveness: High) - Your Response: Abandon the toe hold attempt and re-tighten saddle control by increasing hip pressure and addressing frames. Preserving the dominant position is more valuable than forcing a submission from compromised control. → Leads to [[Positions/Closed Guard]]
-- **Rolling in the direction of the twist to relieve rotational pressure on the ankle joint** (Effectiveness: Medium) - Your Response: Follow the roll with your body weight while maintaining grip tension. The roll can actually tighten your saddle control if you ride it correctly, and you can reapply rotational pressure once the roll stalls. → Leads to [[Positions/Ashi Garami/Saddle]]
+- **Rolling in the direction of the twist to relieve rotational pressure on the ankle joint** (Effectiveness: Medium) - Your Response: Follow the roll with your body weight and keep the grip without turning the foot. The roll can actually tighten your saddle control if you ride it correctly, and you can go on slowly once the roll stalls. → Leads to [[Positions/Ashi Garami/Saddle]]
 
 
 </section>

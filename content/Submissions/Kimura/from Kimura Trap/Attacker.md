@@ -85,7 +85,7 @@ description: "With the Kimura Trap grip underneath, your legs anchor the Kimura.
       "name": "What signs show their shoulder is nearing its limit during the Kimura finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Primary indicators include involuntary facial grimacing, verbal distress signals, the opponent's body beginning to rotate involuntarily toward the direction of pressure, and visible strain in the shoulder musculature. The trapped arm begins to move more freely as soft tissue resistance decreases near the structural limit. You must release before reaching actual failure—the tap should come well before the breaking point, and you must apply pressure slowly enough to allow it."
+        "text": "Primary indicators include involuntary facial grimacing, verbal distress signals, the opponent's body beginning to rotate involuntarily toward the direction of pressure, and visible strain in the shoulder musculature. Do not wait for these signs: turn slowly, stop at the first firm resistance, hold and wait for the tap. A sound of distress is a tap, and an arm that suddenly moves more freely is close to tearing: at either, let go at once."
       }
     },
     {
@@ -302,9 +302,9 @@ Executing the Kimura from Kimura Trap means finishing a shoulder lock from under
 
 <p class="section-subtitle">How might your opponent defend against Kimura from Kimura Trap?</p>
 
-- **Opponent clasps hands together using gable grip or S-grip to prevent arm rotation** (Effectiveness: High) - Your Response: Use systematic grip breaks: insert knee between their hands, peel top hand with your free hand, or apply stepover pressure. If grip persists, walk angle further toward their head to increase baseline shoulder pressure even without rotation. → Leads to [[Positions/Kimura Trap]]
+- **Opponent clasps hands together using gable grip or S-grip to prevent arm rotation** (Effectiveness: High) - Your Response: Use systematic grip breaks: insert knee between their hands, peel top hand with your free hand, or apply stepover pressure. If grip persists, walk angle further toward their head to make the clasp harder to hold. Stop the moment the hands come apart. → Leads to [[Positions/Kimura Trap]]
 - **Opponent straightens trapped arm and attempts to extract from figure-four grip** (Effectiveness: Medium) - Your Response: Maintain wrist control and immediately switch to armbar by swinging your leg over their face while keeping the wrist trapped. Their straightened arm actually facilitates the armbar transition. If armbar is not available, re-bend the arm and re-establish figure-four depth. → Leads to [[Positions/Half Guard]]
-- **Opponent bridges and rolls toward the Kimura side to relieve shoulder pressure and create scramble** (Effectiveness: Medium) - Your Response: Follow their roll by maintaining the Kimura grip and transitioning to back control as they expose their back. Use their rolling momentum to swing your top leg over and establish hooks. The grip ensures offensive threat throughout the transition. → Leads to [[Positions/Kimura Trap]]
+- **Opponent bridges and rolls toward the Kimura side to relieve shoulder pressure and create scramble** (Effectiveness: Medium) - Your Response: Follow their roll by maintaining the Kimura grip, without turning the arm, and transitioning to back control as they expose their back. Use their rolling momentum to swing your top leg over and establish hooks. The grip ensures offensive threat throughout the transition. → Leads to [[Positions/Kimura Trap]]
 - **Opponent tucks elbow extremely tight to their ribcage preventing any finishing angle development** (Effectiveness: High) - Your Response: Walk feet further toward their head to create an even sharper angle that gradually pries the elbow away from the body. Alternatively, transition to north-south position where the different leverage angle often opens the elbow. Use the Kimura threat to advance position to mount if the finish stalls. → Leads to [[Positions/Kimura Trap]]
 
 

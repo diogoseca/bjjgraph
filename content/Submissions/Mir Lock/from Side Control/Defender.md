@@ -27,7 +27,7 @@ description: "Defending the Mir Lock from Side Control means keeping your elbows
     {
       "@type": "HowToStep",
       "name": "Explosive bridge toward the trapped arm while turning your body into the attacker to close the hyperextension angle",
-      "text": "When the attacker commits their weight forward to apply finishing pressure, creating a momentary balance vulnerability If successful: The bridge disrupts the attacker's base and the body turn reduces the shoulder angle, allowing you to extract your arm and recover half guard or close guard",
+      "text": "Before the elbow is lifted, when the attacker shifts their weight; once their weight is on the shoulder, do not bridge, tap If successful: The bridge disrupts the attacker's base and the body turn reduces the shoulder angle, allowing you to extract your arm and recover half guard or close guard",
       "position": 2
     },
     {
@@ -39,7 +39,7 @@ description: "Defending the Mir Lock from Side Control means keeping your elbows
     {
       "@type": "HowToStep",
       "name": "Roll toward the trapped arm to invert the shoulder angle and reduce hyperextension pressure",
-      "text": "When the lock is partially applied and you cannot break the grip - this is an emergency defense to buy time If successful: Rolling inverts the mechanical angle and can cause the attacker to lose their figure-four grip, potentially allowing you to come to top position",
+      "text": "One try, at once, while your elbow is still down; if the pressure does not go, tap If successful: Rolling inverts the mechanical angle and can cause the attacker to lose their figure-four grip, potentially allowing you to come to top position",
       "position": 4
     }
   ],
@@ -256,7 +256,7 @@ Defending the Mir Lock requires early recognition and immediate preventive actio
 
 ### 2. Explosive bridge toward the trapped arm while turning your body into the attacker to close the hyperextension angle
 
-- **When to use**: When the attacker commits their weight forward to apply finishing pressure, creating a momentary balance vulnerability
+- **When to use**: Before the elbow is lifted, when the attacker shifts their weight; once their weight is on the shoulder, do not bridge, tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: The bridge disrupts the attacker's base and the body turn reduces the shoulder angle, allowing you to extract your arm and recover half guard or close guard
 - **Risk**: Medium risk - if mistimed, the bridge can actually accelerate the submission by driving your shoulder further into the lock
@@ -270,7 +270,7 @@ Defending the Mir Lock requires early recognition and immediate preventive actio
 
 ### 4. Roll toward the trapped arm to invert the shoulder angle and reduce hyperextension pressure
 
-- **When to use**: When the lock is partially applied and you cannot break the grip - this is an emergency defense to buy time
+- **When to use**: One try, at once, while your elbow is still down; if the pressure does not go, tap
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: Rolling inverts the mechanical angle and can cause the attacker to lose their figure-four grip, potentially allowing you to come to top position
 - **Risk**: High risk - if the attacker follows the roll while maintaining grip, the submission can be finished from the new angle
@@ -287,7 +287,7 @@ Defending the Mir Lock requires early recognition and immediate preventive actio
 
 - Bridge and turn into the attacker to close the shoulder angle, then fight the grip to free your arm and recover half guard with an immediate knee shield
 - Grip your own clothing to anchor the arm, then use hip escape movement to create distance and extract the arm once the attacker adjusts their grip
-- Roll toward the trapped arm as an emergency escape, using the momentum to come to turtle or top position if the attacker releases the grip during the scramble
+- Before the elbow is lifted: roll toward the trapped arm to come to turtle or top position if the attacker releases the grip during the scramble
 
 
 </section>
@@ -300,11 +300,11 @@ Defending the Mir Lock requires early recognition and immediate preventive actio
 
 ### → [[Positions/Half Guard]]
 
-Time an explosive bridge during the attacker's weight commitment, turn into them to close the shoulder angle, extract the trapped arm, and immediately insert your knee to establish half guard with knee shield before they can re-isolate the arm
+Time an explosive bridge before the elbow is lifted, when the attacker shifts their weight, turn into them to close the shoulder angle, extract the trapped arm, and immediately insert your knee to establish half guard with knee shield before they can re-isolate the arm
 
 ### → [[Positions/Side Control]]
 
-When the attacker overcommits their weight forward during the finishing sequence, use a perfectly timed bridge and roll toward the trapped arm to reverse position, coming to top as the attacker loses their grip during the scramble
+When the attacker overcommits their weight forward before the elbow is lifted, use a perfectly timed bridge and roll toward the trapped arm to reverse position, coming to top as the attacker loses their grip during the scramble
 
 
 

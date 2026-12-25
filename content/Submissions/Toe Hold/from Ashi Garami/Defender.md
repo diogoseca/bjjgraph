@@ -33,13 +33,13 @@ description: "Defend against the toe hold from Ashi Garami with early recognitio
     {
       "@type": "HowToStep",
       "name": "Leg straightening with hip escape - extend your trapped leg forcefully while shrimping away to break the knee line clamp",
-      "text": "When both the figure-four grip and knee line control are established but the finish has not progressed past initial rotation If successful: Extended leg denies the bent-knee angle required for toe hold mechanics, potentially leading to full disengagement from the entanglement",
+      "text": "When both the figure-four grip and knee line control are established but the foot does not turn yet; once it turns, tap If successful: Extended leg denies the bent-knee angle required for toe hold mechanics, potentially leading to full disengagement from the entanglement",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Roll toward the attacker to neutralize the rotational angle and relieve pressure on the ankle ligaments",
-      "text": "At the first rotation, before the figure-four is fully locked; if the roll does not relieve the pressure at once, tap If successful: Rolling toward the attacker removes the medial rotational force from the ankle and may create enough slack to begin grip stripping",
+      "text": "Before the figure-four is fully locked and before the foot turns; once it turns, tap If successful: Rolling toward the attacker removes the medial rotational force from the ankle and may create enough slack to begin grip stripping",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend against the toe hold from Ashi Garami with early recognitio
       "name": "What defensive options are available against the toe hold at different stages of the attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before grip contact: retract foot and curl toes. After cup grip but before figure-four: strip the single hand grip. After figure-four establishment: use both hands to pry the wrist connection apart. After knee line is clamped: straighten your leg with a hip escape to deny bent-knee mechanics. At the first rotation: roll toward the attacker to neutralize the angle; if that does not relieve the pressure at once, tap."
+        "text": "Before grip contact: retract foot and curl toes. After cup grip but before figure-four: strip the single hand grip. After figure-four establishment: use both hands to pry the wrist connection apart. After knee line is clamped: straighten your leg with a hip escape to deny bent-knee mechanics. Before the foot turns: roll toward the attacker to neutralize the angle. Once it turns, tap."
       }
     },
     {
@@ -261,14 +261,14 @@ Defending the toe hold from Ashi Garami requires immediate recognition of the fi
 
 ### 3. Leg straightening with hip escape - extend your trapped leg forcefully while shrimping away to break the knee line clamp
 
-- **When to use**: When both the figure-four grip and knee line control are established but the finish has not progressed past initial rotation
+- **When to use**: When both the figure-four grip and knee line control are established but the foot does not turn yet; once it turns, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Extended leg denies the bent-knee angle required for toe hold mechanics, potentially leading to full disengagement from the entanglement
 - **Risk**: The straightened leg may be vulnerable to a straight ankle lock transition if the opponent releases the toe hold and switches attacks
 
 ### 4. Roll toward the attacker to neutralize the rotational angle and relieve pressure on the ankle ligaments
 
-- **When to use**: At the first rotation, before the figure-four is fully locked; if the roll does not relieve the pressure at once, tap
+- **When to use**: Before the figure-four is fully locked and before the foot turns; once it turns, tap
 - **Targets**: [[Positions/Ashi Garami]]
 - **If successful**: Rolling toward the attacker removes the medial rotational force from the ankle and may create enough slack to begin grip stripping
 - **Risk**: The roll can expose your heel to a heel hook transition if the attacker reads the movement and releases the toe hold grip
@@ -286,7 +286,7 @@ Defending the toe hold from Ashi Garami requires immediate recognition of the fi
 - Retract foot and curl toes to prevent figure-four grip establishment before rotational pressure begins
 - Strip the figure-four grip at the wrist connection using both hands while the knee line is still loose
 - Straighten the trapped leg with a hip escape to deny the bent-knee mechanics required for the toe hold finish
-- Roll toward the attacker to neutralize the rotational angle and create space for grip disengagement
+- Before the foot turns, roll toward the attacker to neutralize the rotational angle and create space for grip disengagement
 
 
 </section>
@@ -333,7 +333,7 @@ Straighten your leg and hip escape to fully disengage from the leg entanglement,
 ### 4. Using only one hand to strip a fully established figure-four grip
 
 - **Consequence**: Insufficient force to break the wrist-to-wrist connection, wasting time and energy while the rotational pressure continues building
-- **Correction**: Commit both hands to grip stripping when the figure-four is locked. Accept the temporary loss of your own offensive grips to address the immediate submission threat
+- **Correction**: Commit both hands to grip stripping when the figure-four is locked and the foot does not turn yet; once it turns, tap. Accept the temporary loss of your own offensive grips to address the immediate submission threat
 
 
 

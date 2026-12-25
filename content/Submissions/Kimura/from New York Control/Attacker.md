@@ -57,7 +57,7 @@ description: "The New York Control Kimura is a backup when they post. It is not 
     {
       "@type": "HowToStep",
       "name": "Complete the finish",
-      "text": "Continue driving the wrist toward the mat while maintaining your hip escape angle and active leg pressure across their back. The combination of figure-four leverage, rotational force, and positional control isolates the shoulder joint and produces the tap through controlled progressive pressure.",
+      "text": "Continue the same turn slowly while maintaining your hip escape angle and active leg pressure across their back. The combination of figure-four leverage, rotational force, and positional control isolates the shoulder joint, so little force is needed. Where the shoulder first resists firmly, stop your hands and your hips, hold and wait for the tap. When it comes, take the pressure off before you unlock the figure-four.",
       "position": 7
     }
   ],
@@ -316,7 +316,7 @@ Attacking with the Kimura from New York Control capitalizes on the rubber guard 
 4. **Hip escape to create finishing angle**: Perform a sharp hip escape toward the trapped arm side, creating approximately a forty-five degree angle relative to the opponent. This lateral displacement generates the mechanical advantage needed for rotational force on the shoulder while maintaining leg control across their back. (Timing: 1-2 seconds)
 5. **Break defensive grip connections**: If the opponent clasps their hands together or grabs their own body, use combined leg pressure and hip driving to peel their defensive grip apart. Push your knee into their arm while pulling the figure-four toward your hip to separate their hands and expose the shoulder. (Timing: 3-8 seconds)
 6. **Apply controlled rotational pressure**: With proper angle established and defensive grips broken, rotate the opponent's wrist toward the mat in a paintbrush motion while lifting their elbow away from their body. Apply steady progressive pressure to the shoulder joint, allowing your partner time to recognize the danger and tap. (Timing: 2-5 seconds)
-7. **Complete the finish**: Continue driving the wrist toward the mat while maintaining your hip escape angle and active leg pressure across their back. The combination of figure-four leverage, rotational force, and positional control isolates the shoulder joint and produces the tap through controlled progressive pressure. (Timing: 1-3 seconds)
+7. **Complete the finish**: Continue the same turn slowly while maintaining your hip escape angle and active leg pressure across their back. The combination of figure-four leverage, rotational force, and positional control isolates the shoulder joint, so little force is needed. Where the shoulder first resists firmly, stop your hands and your hips, hold and wait for the tap. When it comes, take the pressure off before you unlock the figure-four. (Timing: 1-3 seconds to firm resistance, then hold)
 
 
 </section>

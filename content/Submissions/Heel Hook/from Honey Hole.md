@@ -224,7 +224,7 @@ This submission is the primary reason Honey Hole is considered one of the most d
 
 - **Apply Rotational Breaking Pressure**: Rotate the heel toward the opponent's little toe by turning your wrists and forearms as a unit while...
 
-- **Hip Bridge to Complete Finish**: Bridge your hips upward while maintaining the rotational grip to amplify breaking pressure through y...
+- **Hip Bridge to Complete Finish**: The bridge is only for slack that is still left: if the heel already resists, do not bridge at all. ...
 
 
 ### Common Mistakes
@@ -258,7 +258,7 @@ This submission is the primary reason Honey Hole is considered one of the most d
 
 - Prevent heel exposure at all costs by tucking your foot and curling your toes toward your own body, denying the attacker access to the cup grip
 
-- Commit fully to escape attempts with explosive force — half-committed escapes fail and burn critical energy while the attacker tightens control
+- Commit fully to escape attempts before the heel is held — half-committed escapes fail and burn critical energy while the attacker tightens control; once the heel turns, an explosive move injures the knee: tap
 
 - Recognize when escape is no longer viable and tap immediately — the knee provides no pain warning before structural failure occurs
 
@@ -288,9 +288,9 @@ This submission is the primary reason Honey Hole is considered one of the most d
 ### Escape Paths
 
 
-- Explosive hip rotation into 50-50 guard — rotate your entire body toward opponent's legs to establish symmetrical entanglement and neutralize their inside position
+- Explosive hip rotation into 50-50 guard before the heel is held — rotate your entire body toward opponent's legs to establish symmetrical entanglement and neutralize their inside position
 
-- Inversion escape to turtle or open guard — roll away from the opponent while threading your free leg to disrupt the triangle configuration
+- Inversion escape to turtle or open guard, only before the heel is held — roll away from the opponent while threading your free leg to disrupt the triangle configuration
 
 - Grip strip to standing — clear the heel grip with two-on-one fighting, extract your leg during the brief window, and stand up to disengage completely
 

@@ -39,7 +39,7 @@ description: "Defending the Kneebar from Toe Hold Control starts as they release
     {
       "@type": "HowToStep",
       "name": "Roll toward trapped leg — roll in the direction of your trapped leg to relieve hyperextension angle and create a scramble",
-      "text": "When the kneebar is partially locked and knee curl alone is insufficient to prevent hyperextension pressure from building If successful: The roll disrupts the attacker's hip positioning and may allow you to extract your leg or reach a neutral position during the scramble",
+      "text": "When the kneebar is partially locked and your knee is still bent; once the leg straightens, do not roll: tap If successful: The roll disrupts the attacker's hip positioning and may allow you to extract your leg or reach a neutral position during the scramble",
       "position": 4
     }
   ],
@@ -67,7 +67,7 @@ description: "Defending the Kneebar from Toe Hold Control starts as they release
       "name": "When should you tap to a kneebar rather than continuing to fight the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel progressive hyperextension pressure building and your defensive options are exhausted — meaning your knee curl is being overcome, grip fighting has failed, and you cannot create distance with your free leg. Knee ligaments can tear within fractions of a second once the breaking threshold is reached, and the injury timeline is far shorter than your brain's ability to evaluate options. No training round justifies risking knee reconstruction surgery."
+        "text": "Tap as soon as your knee curl is being overcome and the leg begins to straighten. Do not try every other option first: grip fighting and pushing with the free leg belong before that. Knee ligaments can tear within fractions of a second once the breaking threshold is reached, and the injury timeline is far shorter than your brain's ability to evaluate options. No training round justifies risking knee reconstruction surgery."
       }
     },
     {
@@ -287,7 +287,7 @@ Defending the kneebar from toe hold control demands recognition of the transitio
 
 ### 4. Roll toward trapped leg — roll in the direction of your trapped leg to relieve hyperextension angle and create a scramble
 
-- **When to use**: When the kneebar is partially locked and knee curl alone is insufficient to prevent hyperextension pressure from building
+- **When to use**: When the kneebar is partially locked and your knee is still bent; once the leg straightens, do not roll: tap
 - **Targets**: [[Positions/Toe Hold Control]]
 - **If successful**: The roll disrupts the attacker's hip positioning and may allow you to extract your leg or reach a neutral position during the scramble
 - **Risk**: If the attacker follows the roll and maintains hip contact, you may end up in a worse position with the kneebar still applied from a different angle
@@ -342,7 +342,7 @@ Execute a strong hip escape combined with free leg framing after disrupting the 
 ### 3. Waiting too long to tap when hyperextension pressure builds progressively
 
 - **Consequence**: Knee ligament damage including PCL and MCL tears that require surgery and 6-12 months recovery, potentially ending competitive careers
-- **Correction**: Tap immediately when you feel hyperextension pressure building and your defensive options are exhausted. No training round is worth a knee reconstruction. Develop the habit of early tapping for all hyperextension attacks
+- **Correction**: Tap as soon as the leg begins to straighten against your curl, before anything hurts. No training round is worth a knee reconstruction. Develop the habit of early tapping for all hyperextension attacks
 
 ### 4. Focusing entirely on defending the kneebar while ignoring the toe hold threat that may return
 

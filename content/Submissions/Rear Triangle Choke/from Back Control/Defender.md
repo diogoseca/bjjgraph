@@ -33,7 +33,7 @@ description: "Defending the Rear Triangle Choke from Back Control is about actin
     {
       "@type": "HowToStep",
       "name": "Stack and pressure walk to relieve choking angle",
-      "text": "When triangle is fully locked and the choke is beginning to set in - emergency defense when other options have been exhausted If successful: Reduce the choke pressure by stacking your weight onto the attacker and denying them the perpendicular angle needed for bilateral carotid compression",
+      "text": "As the legs lock, before the choke sets in: one try. Once both sides of your neck are pressed, tap If successful: Reduce the choke pressure by stacking your weight onto the attacker and denying them the perpendicular angle needed for bilateral carotid compression",
       "position": 3
     },
     {
@@ -83,7 +83,7 @@ description: "Defending the Rear Triangle Choke from Back Control is about actin
       "name": "How does turning into the attacker help you escape a rear triangle, and what position results?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Turning into the attacker converts the rear triangle into a front-facing triangle, which is a significantly more escapable position. From the rear, the attacker has both the triangle and back control working together, giving you almost no leverage for escape. When you turn to face them, you gain the ability to posture (straighten your spine), stack your weight onto them, and apply standard triangle escape techniques that work from inside closed guard. The turn also disrupts the perpendicular angle the attacker needs for the choke to function. You typically end up in their closed guard with the triangle still locked, but now have access to the full defensive toolkit including posture, stack-and-pass sequences, and arm extraction methods."
+        "text": "Turning into the attacker converts the rear triangle into a front-facing triangle, which is a significantly more escapable position. From the rear, the attacker has both the triangle and back control working together, giving you almost no leverage for escape. When you turn to face them, you gain the ability to posture (straighten your spine), stack your weight onto them, and apply standard triangle escape techniques that work from inside closed guard. The turn also disrupts the perpendicular angle the attacker needs for the choke to function. You typically end up in their closed guard with the triangle still locked, but now have access to the full defensive toolkit including posture, stack-and-pass sequences, and arm extraction methods. Turn while the angle is not cut yet; once both sides of your neck are pressed, tap."
       }
     },
     {
@@ -226,7 +226,7 @@ Defense against this submission requires understanding both the prevention phase
 
 ### 3. Stack and pressure walk to relieve choking angle
 
-- **When to use**: When triangle is fully locked and the choke is beginning to set in - emergency defense when other options have been exhausted
+- **When to use**: As the legs lock, before the choke sets in: one try. Once both sides of your neck are pressed, tap
 - **Targets**: [[Positions/Back Control]]
 - **If successful**: Reduce the choke pressure by stacking your weight onto the attacker and denying them the perpendicular angle needed for bilateral carotid compression
 - **Risk**: Requires significant energy expenditure and may not fully relieve the choke if attacker has excellent angle control
@@ -292,7 +292,7 @@ Turn fully into the attacker during the triangle transition, converting the rear
 ### 3. Panicking and making explosive random movements once the triangle locks around your neck
 
 - **Consequence**: Wastes energy rapidly while the blood choke is active, accelerating unconsciousness through elevated heart rate and oxygen consumption without addressing the choke mechanics
-- **Correction**: Stay calm and assess whether the choke is actually biting (you will feel blood pressure in your head). If the angle is not perfect, you have more time than you think. Work methodically on posture, arm extraction, or turning into the attacker.
+- **Correction**: Stay calm. While the angle is not yet set, work methodically on posture, arm extraction, or turning into the attacker. Once both sides of your neck are pressed and one escape does not open it, tap at once.
 
 ### 4. Ignoring the hip shift and only reacting once the leg is already over your shoulder
 

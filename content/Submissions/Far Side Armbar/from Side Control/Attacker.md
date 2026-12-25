@@ -57,7 +57,7 @@ description: "For a Far Side Armbar from Side Control, clamp the stretched arm t
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "Drive your hips forward and upward toward the ceiling while pulling the wrist toward your chest. The breaking pressure comes from hip extension, not arm strength. The opponent's elbow hyperextends as your hips create a fulcrum point. Apply pressure slowly and progressively over 3-5 seconds, stopping immediately upon tap.",
+      "text": "Drive your hips forward and upward toward the ceiling while pulling the wrist toward your chest. The breaking pressure comes from hip extension, not arm strength. Your hips are the fulcrum, so a small lift is enough. Apply pressure slowly over 3-5 seconds; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "For a Far Side Armbar from Side Control, clamp the stretched arm t
       "name": "Far Side Armbar: what minimum time do you take to finish in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should apply finishing pressure progressively over a minimum of 3-5 seconds in training. This slow, controlled application allows your training partner adequate time to recognize the danger and tap safely, preventing sudden hyperextension injuries to the elbow joint. Competition timing may be faster, but training should always prioritize partner safety."
+        "text": "You should apply finishing pressure progressively over a minimum of 3-5 seconds in training. This slow, controlled application allows your training partner adequate time to recognize the danger and tap safely, preventing sudden hyperextension injuries to the elbow joint. In competition too the last stretch stays slow and stops when the arm is straight."
       }
     },
     {
@@ -101,7 +101,7 @@ description: "For a Far Side Armbar from Side Control, clamp the stretched arm t
       "name": "Far Side Armbar, they clasp hands in prayer: how do you break it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When opponent clasps hands in prayer defense, you have several options: systematically peel their fingers apart by isolating and breaking individual grips; use your legs and body torque to stress their grip until it breaks; transition to attacking their near arm with kimura or americana; or transition to mount/other positions. Never use sudden explosive force to break the grip as this can cause finger or wrist injuries."
+        "text": "When opponent clasps hands in prayer defense, you have several options: systematically peel their fingers apart by isolating and breaking individual grips; use your legs and body torque to stress their grip until it breaks; transition to attacking their near arm with kimura or americana; or transition to mount/other positions. Never use sudden explosive force to break the grip as this can cause finger or wrist injuries, and stop the moment it opens, so that the arm does not shoot straight."
       }
     },
     {
@@ -284,7 +284,7 @@ This submission appears frequently in both gi and no-gi competition at all level
 4. **Position your hips**: Begin rotating your hips to create perpendicular alignment with the opponent's shoulder. Your hips should be positioned near their head, with your body forming a 'T' shape relative to theirs. Maintain chest-to-arm connection throughout this movement. (Timing: 2-3 seconds)
 5. **Establish leg control**: Swing your near leg over the opponent's head or face, or step it across to the far side of their body. Your far leg should base out for stability or hook under their far side for control. This leg positioning prevents them from turning into you or sitting up to escape. (Timing: 1-2 seconds)
 6. **Secure the arm position**: Adjust your grip to control the wrist with both hands if possible, or maintain one hand on the wrist and use your chest/shoulder to pin their tricep. The opponent's thumb should point toward their feet, and their elbow should be facing upward (in the direction you'll apply breaking pressure). (Timing: 1 second)
-7. **Apply finishing pressure**: Drive your hips forward and upward toward the ceiling while pulling the wrist toward your chest. The breaking pressure comes from hip extension, not arm strength. The opponent's elbow hyperextends as your hips create a fulcrum point. Apply pressure slowly and progressively over 3-5 seconds, stopping immediately upon tap. (Timing: 3-5 seconds)
+7. **Apply finishing pressure**: Drive your hips forward and upward toward the ceiling while pulling the wrist toward your chest. The breaking pressure comes from hip extension, not arm strength. Your hips are the fulcrum, so a small lift is enough. Apply pressure slowly over 3-5 seconds; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap. (Timing: 3-5 seconds)
 
 
 </section>
@@ -312,7 +312,7 @@ This submission appears frequently in both gi and no-gi competition at all level
 - **Turning toward you to hide the arm** (Effectiveness: Medium) - Your Response: Use your legs and hips to prevent the turn, or allow the turn and transition to back control or alternative submissions like the crucifix → Leads to [[Positions/Side Control]]
 - **Pulling the arm back toward their body** (Effectiveness: Medium) - Your Response: Maintain firm grip on the wrist and use your body weight to keep the arm extended; if they succeed in bending it, transition to mounted position or other attacks → Leads to [[Positions/Side Control]]
 - **Bridging explosively to roll attacker over** (Effectiveness: Low) - Your Response: Maintain heavy hip pressure and low center of gravity; use your legs to base out and prevent being rolled; their bridging often exposes the arm even more → Leads to [[Positions/Closed Guard]]
-- **Grabbing your gi or leg to create frames** (Effectiveness: Low) - Your Response: These grips typically don't prevent the finish if your position is sound; continue applying pressure and their grips will break as the armbar tightens → Leads to [[Positions/Side Control]]
+- **Grabbing your gi or leg to create frames** (Effectiveness: Low) - Your Response: These grips typically don't prevent the finish if your position is sound; peel the grip open first instead of pressing through it: when it breaks under pressure, the arm shoots straight → Leads to [[Positions/Side Control]]
 
 
 </section>

@@ -338,7 +338,7 @@ Attacking the heel hook from Inside Sankaku demands systematic positional develo
 
 - **Boot defense - opponent hides heel by pressing it against their own hip and turning toes inward** (Effectiveness: High) - Your Response: Maintain constant hip pressure forward and use your inside leg to elevate their knee slightly, creating tension on their hip flexor that makes the boot position unsustainable. If the heel remains hidden, transition to a toe hold attack on the exposed forefoot to create a submission dilemma. → Leads to [[Positions/Inside Sankaku]]
 - **Rolling escape - opponent rolls away attempting to clear the knee line and extract their leg through rotation** (Effectiveness: Medium) - Your Response: Follow the rotation by adjusting your outside leg to maintain the knee line barrier and drive your hips forward to stay connected. If they commit fully to the roll, follow them and transition to Saddle position where you gain even tighter control with both legs trapped in the entanglement. → Leads to [[Positions/Inside Sankaku]]
-- **Counter leg entanglement - opponent reaches for your legs attempting to establish 50-50 or their own ashi garami to neutralize your positional advantage** (Effectiveness: Medium) - Your Response: Maintain your grip on the heel and prioritize finishing the submission before they can establish meaningful counter control. Use your free hand to strip their grips on your legs. If they establish 50-50, your pre-existing grip advantage means you finish first. → Leads to [[Positions/Closed Guard]]
+- **Counter leg entanglement - opponent reaches for your legs attempting to establish 50-50 or their own ashi garami to neutralize your positional advantage** (Effectiveness: Medium) - Your Response: Keep your grip on the heel without turning faster, and use your free hand to strip their grips on your legs. If they establish 50-50, do not race them: let the heel go and free your own leg first. → Leads to [[Positions/Closed Guard]]
 - **Stiff-arming the knee - opponent posts both hands on their own knee to prevent heel exposure and create a structural barrier** (Effectiveness: Low) - Your Response: This defense is energy-intensive for the opponent and creates a dilemma because their hands are occupied. Continue hip pressure to fatigue their arms, then strip one hand at a time while maintaining entanglement. The position is unsustainable for the defender. → Leads to [[Positions/Inside Sankaku]]
 
 
@@ -373,7 +373,7 @@ Attacking the heel hook from Inside Sankaku demands systematic positional develo
 ### 5. Applying explosive or jerking rotational force rather than slow progressive pressure during the finish
 
 - **Consequence**: Risk of causing serious ligament damage to training partners before they can tap, and loss of grip control from the sudden force that allows defensive scrambling
-- **Correction**: Apply rotation through your torso in a slow continuous arc, pausing at each increment of pressure to allow tap time. In competition, the pace can increase but should still be controlled and deliberate.
+- **Correction**: Apply rotation through your torso in a slow continuous arc, pausing at each increment of pressure to allow tap time. In competition the pace is the same.
 
 ### 6. Using arm strength alone to generate rotational force instead of engaging the entire torso in the rotation
 

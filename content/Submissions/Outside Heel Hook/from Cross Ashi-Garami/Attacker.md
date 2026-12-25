@@ -45,13 +45,13 @@ description: "The Outside Heel Hook from Cross Ashi-Garami limits their hip esca
     {
       "@type": "HowToStep",
       "name": "Initiate controlled external rotation",
-      "text": "Begin the finish by rotating the heel away from the opponent's body (external rotation relative to their knee). Generate this rotation through your entire body—turn your shoulders, bridge your hips upward, and twist your torso rather than relying on arm strength alone. The rotation should be slow and progressive in training, increasing pressure gradually. You will feel the ligaments load before the tap comes.",
+      "text": "Begin the finish by rotating the heel away from the opponent's body (external rotation relative to their knee). Generate this rotation through your entire body—turn your shoulders, bridge your hips upward, and twist your torso rather than relying on arm strength alone. The rotation should be slow and progressive in training, increasing pressure gradually. Once the slack is gone the knee ligaments are loaded: do not turn any further.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Complete the finish with hip extension",
-      "text": "As the opponent's resistance increases, add hip extension by bridging upward while maintaining rotational pressure. This dual-vector force—rotation plus extension—is what separates a controlling heel hook from a finishing one. Keep your elbows glued to your ribs throughout. The moment you feel the tap or hear a verbal signal, immediately release all rotational pressure and allow the leg to return to a neutral position. Never continue applying force after the tap.",
+      "text": "If there is still slack, take it up by bridging your hips upward slowly while keeping the rotation where it is. When it is gone, hold there and wait for the tap. Rotation and extension together load the knee much faster than either alone: never add one when the other is already at its end. Keep your elbows glued to your ribs throughout. The moment you feel the tap or hear a verbal signal, immediately release all rotational pressure and allow the leg to return to a neutral position. Never continue applying force after the tap.",
       "position": 6
     }
   ],
@@ -270,8 +270,8 @@ Attacking the outside heel hook from cross ashi-garami requires precise coordina
 2. **Expose the heel**: Use your bottom hand (closest to the mat) to cup underneath the opponent's heel, fingers wrapping toward the toes and palm across the Achilles tendon. If the heel is hidden because the opponent is pointing their toes inward, use your outside leg cross to apply outward pressure on their shin, rotating the foot to expose the heel. Do not force exposure—adjust leg pressure until the heel becomes accessible. (Timing: 2-4 seconds)
 3. **Establish the heel cup grip**: Layer your top hand over the bottom hand to create a deep two-handed heel cup. Your wrists should stack with the heel seated firmly in your palms. Draw your elbows tight to your ribcage—this connects your grip to your core and prevents the opponent from stripping your hands apart. The grip should feel locked before you proceed to rotation. (Timing: 1-2 seconds)
 4. **Clamp and control the knee line**: Squeeze your knees together firmly around the opponent's lower leg just above the ankle. This clamp prevents them from pulling the leg free or straightening it to relieve pressure. Simultaneously, extend your hips slightly forward to take slack out of the leg, creating tension through the entire chain from your grip to their knee joint. The leg should feel taut, not loose. (Timing: 1-2 seconds)
-5. **Initiate controlled external rotation**: Begin the finish by rotating the heel away from the opponent's body (external rotation relative to their knee). Generate this rotation through your entire body—turn your shoulders, bridge your hips upward, and twist your torso rather than relying on arm strength alone. The rotation should be slow and progressive in training, increasing pressure gradually. You will feel the ligaments load before the tap comes. (Timing: 3-5 seconds (training pace))
-6. **Complete the finish with hip extension**: As the opponent's resistance increases, add hip extension by bridging upward while maintaining rotational pressure. This dual-vector force—rotation plus extension—is what separates a controlling heel hook from a finishing one. Keep your elbows glued to your ribs throughout. The moment you feel the tap or hear a verbal signal, immediately release all rotational pressure and allow the leg to return to a neutral position. Never continue applying force after the tap. (Timing: 1-3 seconds to finish)
+5. **Initiate controlled external rotation**: Begin the finish by rotating the heel away from the opponent's body (external rotation relative to their knee). Generate this rotation through your entire body—turn your shoulders, bridge your hips upward, and twist your torso rather than relying on arm strength alone. The rotation should be slow and progressive in training, increasing pressure gradually. Once the slack is gone the knee ligaments are loaded: do not turn any further. (Timing: 5-7 seconds)
+6. **Complete the finish with hip extension**: If there is still slack, take it up by bridging your hips upward slowly while keeping the rotation where it is. When it is gone, hold there and wait for the tap. Rotation and extension together load the knee much faster than either alone: never add one when the other is already at its end. Keep your elbows glued to your ribs throughout. The moment you feel the tap or hear a verbal signal, immediately release all rotational pressure and allow the leg to return to a neutral position. Never continue applying force after the tap. (Timing: Slowly until the slack is gone, then hold)
 
 
 </section>
@@ -297,8 +297,8 @@ Attacking the outside heel hook from cross ashi-garami requires precise coordina
 
 - **Boot defense—opponent flexes knee and pulls heel to their hip to hide it** (Effectiveness: High) - Your Response: Use your outside leg cross to apply outward rotational pressure on their shin while pulling their foot toward you with an ankle grip. If the boot is strong, transition to a toe hold or kneebar to attack the bent leg configuration directly. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
 - **Grip fighting—opponent uses both hands to strip your heel cup before it locks** (Effectiveness: High) - Your Response: Accelerate your grip establishment by securing the heel cup from underneath first, making it harder to strip. If they break one hand free, immediately re-engage with a figure-four or S-grip variation. Use your leg pressure to keep them occupied while re-gripping. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
-- **Turning into the entanglement—opponent rotates their body toward you to relieve rotational pressure** (Effectiveness: Medium) - Your Response: Follow their rotation by scooting your hips and adjusting your cross. Their inward turn often exposes the transition to saddle or inside ashi-garami, giving you a more dominant position. Alternatively, maintain heel grip and continue rotation as their body catches up. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
-- **Counter leg entanglement—opponent threads their free leg to enter their own ashi garami** (Effectiveness: Medium) - Your Response: Prioritize finishing your heel hook before they complete the counter-entangle. If their control becomes established, release the heel hook attempt and focus on winning the positional exchange by securing deeper inside hook or transitioning to saddle. → Leads to [[Positions/Closed Guard]]
+- **Turning into the entanglement—opponent rotates their body toward you to relieve rotational pressure** (Effectiveness: Medium) - Your Response: Follow their rotation by scooting your hips and adjusting your cross. Their inward turn often exposes the transition to saddle or inside ashi-garami, giving you a more dominant position. Alternatively, keep the heel grip without turning further until their body has caught up. → Leads to [[Positions/Ashi Garami/Cross Ashi-Garami]]
+- **Counter leg entanglement—opponent threads their free leg to enter their own ashi garami** (Effectiveness: Medium) - Your Response: Block the counter-entangle with your legs first; do not turn the heel faster to beat it. If their control becomes established, release the heel hook attempt and focus on winning the positional exchange by securing deeper inside hook or transitioning to saddle. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -337,7 +337,7 @@ Attacking the outside heel hook from cross ashi-garami requires precise coordina
 ### 6. Applying sudden explosive rotation in training
 
 - **Consequence**: Causes serious knee ligament damage to your training partner—ACL and MCL tears can require surgery and 9-12 months recovery
-- **Correction**: Always apply rotation progressively over 5-7 seconds in training. Competition finishing speed should never be replicated in the gym.
+- **Correction**: Always apply rotation progressively over 5-7 seconds in training. In competition too, turn slowly until the slack is gone and hold there.
 
 
 

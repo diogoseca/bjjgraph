@@ -69,7 +69,7 @@ description: "The Kimura from Knee Shield Half Guard comes from below at an arm 
       "name": "Knee Shield top, their Kimura: what defense fits each stage?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "In the early stage before the figure-four locks, immediately retract the arm and tuck the elbow tight to the body. In the mid stage after the grip is established, clasp hands in a gable grip and drive forward with heavy pressure to prevent the finishing angle. In the late stage when rotation begins, roll toward the kimura direction to relieve pressure while working to separate the attacker's grip. Prevention is always easier than late-stage escape."
+        "text": "In the early stage before the figure-four locks, immediately retract the arm and tuck the elbow tight to the body. In the mid stage after the grip is established, clasp hands in a gable grip and drive forward with heavy pressure to prevent the finishing angle. In the late stage when rotation begins, roll toward the kimura direction at once to relieve the pressure: one try, and if your arm still turns, tap. Prevention is always easier than late-stage escape."
       }
     },
     {

@@ -286,7 +286,7 @@ Successfully break the lockdown figure-four through circular knee extraction or 
 ### 3. Waiting too long to tap when caught in the compression
 
 - **Consequence**: Unlike joint locks where you feel increasing mechanical tension before failure, compression submissions can damage muscle tissue at any point on the pressure spectrum. Waiting creates risk of groin strain or adductor tear requiring weeks of recovery.
-- **Correction**: Tap early when you feel significant groin compression and your escape attempts are not progressing. There is no mechanical warning before tissue damage with compression submissions. Re-drill the defense later rather than risking injury now.
+- **Correction**: Tap early: as soon as you feel the groin compression and cannot take it off at once. There is no mechanical warning before tissue damage with compression submissions. Re-drill the defense later rather than risking injury now.
 
 ### 4. Grabbing the attacking leg with both hands to push it away
 

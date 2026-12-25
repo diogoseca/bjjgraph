@@ -146,7 +146,7 @@ The technique is especially valuable in no-gi contexts where maintaining traditi
 
 - **Apply Hip Drive and Arch**: Drive your hips forward into the back of the opponent's elbow while simultaneously pulling their wri...
 
-- **Complete the Finish**: Hold steady hip pressure and wait for the tap. If they resist, keep the hip fulcrum and add no force...
+- **Complete the Finish**: Keep your hips where they are and wait for the tap. If they resist, keep the hip fulcrum and add no ...
 
 
 ### Common Mistakes
@@ -158,7 +158,7 @@ The technique is especially valuable in no-gi contexts where maintaining traditi
 
 - **Attempting the crush with the arm still bent at the elbow rather than fully straightened**
   - Consequence: The compression force disperses through the bent joint without creating hyperextension pressure, and the opponent easily retracts their arm
-  - Correction: Fully straighten the arm by pulling the wrist while pushing the shoulder before attempting any hip pressure—the arm must be completely extended for the fulcrum to function
+  - Correction: Fully straighten the arm by pulling the wrist while pushing the shoulder before attempting any hip pressure—when it is fully straight, your hips only hold it there and do not push
 
 - **Positioning the elbow against soft tissue (stomach or thigh) rather than bone (hip or iliac crest)**
   - Consequence: The fulcrum compresses into your own body rather than creating rigid hyperextension force, resulting in zero submission pressure on the opponent's elbow

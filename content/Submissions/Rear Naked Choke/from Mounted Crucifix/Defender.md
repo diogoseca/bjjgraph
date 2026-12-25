@@ -67,7 +67,7 @@ description: "Defensive guide for surviving and escaping the rear naked choke fr
       "name": "Why tap as soon as the figure-four locks from mounted crucifix in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Once the figure-four lock completes behind your head with the choking arm deep across both carotids, the blood choke finishes in approximately 4-10 seconds. From mounted crucifix, you have no hands available to fight the grip. Unconsciousness from bilateral carotid compression occurs suddenly without gradual warning - you feel fine one moment and are unconscious the next. In training, tapping at grip completion rather than full squeeze prevents the risk of being caught by this rapid onset."
+        "text": "Once the figure-four lock completes behind your head with the choking arm deep across both carotids, the blood choke finishes in approximately 4-10 seconds. From mounted crucifix, you have no hands available to fight the grip. Unconsciousness from bilateral carotid compression occurs suddenly without gradual warning - you feel fine one moment and are unconscious the next. Your hands are trapped, so tap with your voice or a foot. Tapping at grip completion rather than full squeeze prevents the risk of being caught by this rapid onset."
       }
     },
     {

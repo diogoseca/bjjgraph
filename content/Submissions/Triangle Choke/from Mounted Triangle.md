@@ -260,7 +260,7 @@ Strategically, this submission represents the culmination of a mount attack sequ
 
 - Use your free arm to create structural frames against the attacker's hip rather than pushing on their legs, which wastes energy
 
-- Time explosive escape attempts for moments when the attacker shifts weight forward to finish, which compromises their base
+- Bridge when the attacker shifts weight forward to close the lock, which compromises their base: one try, before both sides of your neck are pressed, then tap
 
 - Move laterally through hip escapes rather than trying to lift or push the attacker vertically — you cannot out-muscle gravity from bottom
 
@@ -284,7 +284,7 @@ Strategically, this submission represents the culmination of a mount attack sequ
 ### Escape Paths
 
 
-- Bridge and roll toward the triangle lock side when attacker overcommits weight forward, sweeping to top position inside their closed guard
+- Bridge and roll toward the triangle lock side when the attacker overcommits weight forward, before the choke is closed, sweeping to top position inside their closed guard
 
 - Frame on hip, shrimp laterally, extract trapped arm, and recover to half guard or closed guard through systematic space creation
 

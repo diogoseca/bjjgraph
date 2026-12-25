@@ -33,7 +33,7 @@ description: "The Armbar from Side Control takes time to build, so act as your a
     {
       "@type": "HowToStep",
       "name": "Stack and drive forward from the finished position",
-      "text": "As a last resort when caught in the completed armbar position with hips perpendicular and arm extended—drive your weight over them immediately If successful: You close the angle needed for hip extension, relieve pressure on the elbow, and can begin extracting your arm to recover top position",
+      "text": "When their legs and hips are in place but your elbow is still bent; once the arm is straight, do not drive into it: tap If successful: You close the angle needed for hip extension, relieve pressure on the elbow, and can begin extracting your arm to recover top position",
       "position": 3
     },
     {
@@ -320,7 +320,7 @@ Defending the Armbar from Side Control requires understanding the attack's seque
 
 ### 3. Stack and drive forward from the finished position
 
-- **When to use**: As a last resort when caught in the completed armbar position with hips perpendicular and arm extended—drive your weight over them immediately
+- **When to use**: When their legs and hips are in place but your elbow is still bent; once the arm is straight, do not drive into it: tap
 - **Targets**: [[Positions/Side Control]]
 - **If successful**: You close the angle needed for hip extension, relieve pressure on the elbow, and can begin extracting your arm to recover top position
 - **Risk**: If the attacker has strong leg control and tight knees, stacking may not relieve enough pressure and you remain in the submission

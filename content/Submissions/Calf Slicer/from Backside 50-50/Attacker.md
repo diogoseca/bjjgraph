@@ -57,7 +57,7 @@ description: "The Calf Slicer from Backside 50-50 starts when they bend the knee
     {
       "@type": "HowToStep",
       "name": "Apply controlled finishing pressure",
-      "text": "Increase compression gradually by extending your hips further while maintaining foot control and figure-four lock. Monitor your partner's response for tap signals. The finish comes from steady folding pressure, never from jerking or spiking.",
+      "text": "Increase compression gradually by extending your hips a little further while maintaining foot control and figure-four lock, never jerking or spiking. When the calf is firmly pressed against your shin and the fold gives no more, hold there and wait for the tap.",
       "position": 7
     }
   ],
@@ -117,7 +117,7 @@ description: "The Calf Slicer from Backside 50-50 starts when they bend the knee
       "name": "What are the key indicators that the calf slicer is reaching dangerous levels of compression?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Watch for the opponent's body stiffening as pain increases, verbal distress signals or gasping, frantic hand movement searching for a tap surface, and their free leg kicking or pushing against you. The trapped calf will visibly deform against your shin bone. If the opponent's foot begins involuntarily pointing as compression deepens, significant force is being applied and tissue damage is imminent. Always give partners time to tap before these late-stage indicators appear."
+        "text": "Watch for the opponent's body stiffening as pain increases, verbal distress signals or gasping, frantic hand movement searching for a tap surface, and their free leg kicking or pushing against you. The trapped calf will visibly deform against your shin bone. If the opponent's foot begins involuntarily pointing as compression deepens, significant force is being applied and tissue damage is imminent. Do not wait for these signs: stop as soon as the calf is firmly pressed, hold, and wait for the tap. A gasp or a sound of distress is a tap: let go at once."
       }
     }
   ]
@@ -316,7 +316,7 @@ Attacking the calf slicer from backside 50-50 requires threading your shin behin
 4. **Consolidate knee-line control**: Maintain control of the bent leg while placing the shin behind the knee and securing the foot. Keep the target leg connected to your hips during the transfer so the opponent cannot simply straighten it or pull the knee free. (Timing: Maintain throughout, increase before finishing)
 5. **Lock the figure-four reinforcement**: Hook your outside leg over the top of your attacking shin in a figure-four configuration to reinforce the compression structure. This prevents your shin from being pushed out and amplifies the force applied to the calf. (Timing: 2-3 seconds to secure properly)
 6. **Extend hips to generate compression**: Bridge your hips forward and upward while pulling the opponent's foot toward your chest. This folding action compresses their calf against your shin bone, creating intense pressure on the muscle tissue and Achilles tendon area. (Timing: Slow and controlled, 3-5 seconds minimum)
-7. **Apply controlled finishing pressure**: Increase compression gradually by extending your hips further while maintaining foot control and figure-four lock. Monitor your partner's response for tap signals. The finish comes from steady folding pressure, never from jerking or spiking. (Timing: 5-7 seconds, allowing time for tap recognition)
+7. **Apply controlled finishing pressure**: Increase compression gradually by extending your hips a little further while maintaining foot control and figure-four lock, never jerking or spiking. When the calf is firmly pressed against your shin and the fold gives no more, hold there and wait for the tap. (Timing: 5-7 seconds, allowing time for tap recognition)
 
 
 </section>
@@ -343,7 +343,7 @@ Attacking the calf slicer from backside 50-50 requires threading your shin behin
 - **Straighten the trapped leg before figure-four locks** (Effectiveness: High) - Your Response: Immediately transition to heel hook on the now-exposed straight leg, as their heel becomes accessible when they extend → Leads to [[Positions/Ashi Garami/Backside 50-50]]
 - **Roll toward the attacker to change the compression angle** (Effectiveness: Medium) - Your Response: Follow their roll and maintain knee-line control, adjusting your shin position to keep compression effective as you settle into the new angle → Leads to [[Positions/Ashi Garami/Backside 50-50]]
 - **Bridge and rotate to face the attacker, breaking the backside angle entirely** (Effectiveness: Medium) - Your Response: If they turn before the figure-four is locked, abandon the calf slicer and transition to the heel hook or back take opportunity their rotation creates → Leads to [[Positions/Closed Guard]]
-- **Pull knee to chest to create slack and extract the trapped leg** (Effectiveness: Low) - Your Response: Tighten your figure-four grip and drive hips forward to absorb the slack, then increase compression to punish their movement → Leads to [[Positions/Ashi Garami/Backside 50-50]]
+- **Pull knee to chest to create slack and extract the trapped leg** (Effectiveness: Low) - Your Response: Tighten your figure-four grip and drive hips forward to absorb the slack, then hold still while they move: their own movement already presses the calf → Leads to [[Positions/Ashi Garami/Backside 50-50]]
 
 
 </section>

@@ -201,7 +201,7 @@ From a systems perspective, the Gift Wrap RNC sits at the apex of the back attac
   - Correction: Align the crook of your elbow with the center of the throat so the radial bone compresses one carotid and the bicep compresses the other—no bone should press on the trachea
 
 - **Squeezing the choke with bicep strength instead of chest and back mechanics**
-  - Consequence: Arms fatigue rapidly, choke lacks sufficient pressure to produce unconsciousness, and opponent has time to escape
+  - Consequence: Arms fatigue rapidly, choke stays loose, and opponent has time to escape
   - Correction: Expand your chest, retract your shoulder blades, and pull elbows together using your lats and back muscles. The arms create the structure but the torso generates the force
 
 

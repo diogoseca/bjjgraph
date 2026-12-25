@@ -267,7 +267,7 @@ The Kimura from Side Control is one of the most fundamental and high-percentage 
 
 - Turn into the attacker to reduce shoulder rotation, fight the grip to break the figure-four, and recover to closed guard or half guard as the attacker's base is disrupted
 
-- Bridge explosively toward the Kimura side when the attacker shifts weight to finish, using the reversal momentum to break free and recover guard or achieve top position
+- Before the arm turns, bridge explosively toward the Kimura side when the attacker shifts weight, using the reversal momentum to break free and recover guard or achieve top position
 
 - Straighten the arm to break the figure-four grip structure, immediately reconnect the elbow to the ribs, and use the reset to initiate standard side control escape sequences
 

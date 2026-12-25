@@ -366,7 +366,7 @@ Strip the first collar grip before the second is established using two-on-one wr
 ### 3. Panicking and bridging wildly when both grips are already deep
 
 - **Consequence**: Explosive movement with established grips often tightens the choke by pulling your neck into the grips. Energy is wasted on ineffective escape
-- **Correction**: If both grips are deep, focus on inserting hands as a barrier between their forearms and your neck first. Only bridge after disrupting the choking angle
+- **Correction**: If both grips are deep, focus on inserting hands as a barrier between their forearms and your neck first. Only bridge after disrupting the choking angle. If your hands do not open it at once, tap
 
 ### 4. Turning the head away from the choke to expose the side of the neck
 

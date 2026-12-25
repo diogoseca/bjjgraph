@@ -75,7 +75,7 @@ description: "Stopping the Americana from Mount is about your wrist: keep your e
       "name": "Locked Americana, pressure starting: what is your emergency sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When caught in a locked americana with pressure being applied, execute the following sequence: First, attempt to straighten your trapped arm fully to remove the 90-degree angle required for the submission - this buys immediate time. Second, if you cannot straighten the arm, clasp your hands together or grab your own lapel to create a connection point that resists the rotation. Third, simultaneously bridge explosively toward the trapped arm side to disrupt the attacker's base. Fourth, use any momentary space created by the bridge to begin hip escaping. You must accept that this is an emergency situation and prioritize immediate action over energy conservation."
+        "text": "When caught in a locked americana with pressure being applied, execute the following sequence: First, attempt to straighten your trapped arm fully to remove the 90-degree angle required for the submission - this buys immediate time. Second, if you cannot straighten the arm, clasp your hands together or grab your own lapel to create a connection point that resists the rotation. Third, bridge toward the trapped arm side at the same time, without a jerk, to disrupt the attacker's base. Fourth, use any momentary space created by the bridge to begin hip escaping. Try this once, and at once. If your wrist still moves toward your hip, or your shoulder will not turn any further, tap: do not wait for pain."
       }
     },
     {
@@ -270,7 +270,7 @@ From a strategic perspective, the most effective americana defense creates offen
 - **When to use**: When the figure-four grip is established but finishing pressure has not yet been applied - this is a late-stage emergency defense
 - **Targets**: [[Positions/Mount]]
 - **If successful**: Neutralizes the americana threat, though it exposes you to armbar transition if the attacker is aware of the counter
-- **Risk**: Straightening the arm directly opens the mounted armbar transition - only use this if you are prepared to defend the armbar
+- **Risk**: Straightening the arm directly opens the mounted armbar transition - only use this if you are prepared to defend the armbar. If the arm does not straighten and your wrist keeps moving toward your hip, tap
 
 ### 4. Grab your own lapel, belt, or clasp hands together to create a connection point that prevents the attacker from completing the wrist isolation
 

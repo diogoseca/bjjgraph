@@ -51,13 +51,13 @@ description: "The Toe Hold from Ushiro Ashi-Garami adjusts for a reversed leg. P
     {
       "@type": "HowToStep",
       "name": "Engage hip extension for the finish",
-      "text": "As the rotation reaches the point where the opponent's foot begins resisting further movement, add controlled hip extension by leaning your torso backward while maintaining the rotational angle. This combines twisting and extension forces on the ankle simultaneously, creating the breaking pressure that forces the tap.",
+      "text": "While there is still slack, lean your torso slowly backward and maintain the rotational angle, so that your whole body holds the foot and not your arms alone. Where the opponent's foot first resists, stop both the turn and the lean: hold there and wait for the tap.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Monitor and control the finish",
-      "text": "Watch and feel for the tap signal while maintaining steady, incremental pressure. Do not jerk or pulse the grip. If the opponent begins defending actively, assess whether to continue the toe hold or transition to a heel hook by adjusting your grip upward toward the heel while maintaining the figure-four structure.",
+      "text": "Watch and feel for the tap signal while holding the foot where it resists, without adding to it. Do not jerk or pulse the grip. If the opponent begins defending actively, assess whether to continue the toe hold or transition to a heel hook by adjusting your grip upward toward the heel while maintaining the figure-four structure.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "The Toe Hold from Ushiro Ashi-Garami adjusts for a reversed leg. P
       "name": "What indicators show your opponent is nearing their breaking point during the toe hold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's leg becoming rigid and resisting further rotation, a noticeable change in their breathing pattern such as holding breath or sharp exhales, their free hand abandoning grip fighting to tap, verbal signals of distress, and the ankle reaching the end range of its natural rotation where the ligaments begin to stretch. When you feel the ankle reaching maximum rotation resistance, stop there, hold, and wait for the tap."
+        "text": "Key indicators include the opponent's leg becoming rigid and resisting further rotation, a noticeable change in their breathing pattern such as holding breath or sharp exhales, their free hand abandoning grip fighting to tap, verbal signals of distress, and the ankle reaching the end range of its natural rotation where the ligaments begin to stretch. Do not wait for these signs: stop when the slack is gone, hold, and wait for the tap. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -295,8 +295,8 @@ Executing the toe hold from ushiro ashi-garami requires precise grip placement o
 3. **Thread the figure-four arm**: Pass your opposite arm underneath the opponent's Achilles tendon and ankle from the outside, threading it through until you can grip your own wrist on the hand cupping the toes. This creates the figure-four lock around the foot and ankle that serves as the primary finishing mechanism. (Timing: 2-3 seconds)
 4. **Set hip alignment**: Angle your hips so that your centerline points toward the opponent's outside hip. This alignment ensures the rotational force from the toe hold travels along the lateral ankle ligaments rather than dissipating through inefficient angles. Sit your weight back slightly to load the grip. (Timing: 1-2 seconds)
 5. **Compress elbows and begin rotation**: Draw both elbows tight against your ribs and begin slowly rotating the opponent's foot toward their outside hip. The rotation should come from your entire upper body turning as a unit, not from isolated wrist or hand movement. Maintain constant leg pressure throughout to prevent escape. (Timing: 2-3 seconds)
-6. **Engage hip extension for the finish**: As the rotation reaches the point where the opponent's foot begins resisting further movement, add controlled hip extension by leaning your torso backward while maintaining the rotational angle. This combines twisting and extension forces on the ankle simultaneously, creating the breaking pressure that forces the tap. (Timing: 2-4 seconds)
-7. **Monitor and control the finish**: Watch and feel for the tap signal while maintaining steady, incremental pressure. Do not jerk or pulse the grip. If the opponent begins defending actively, assess whether to continue the toe hold or transition to a heel hook by adjusting your grip upward toward the heel while maintaining the figure-four structure. (Timing: Ongoing until tap)
+6. **Engage hip extension for the finish**: While there is still slack, lean your torso slowly backward and maintain the rotational angle, so that your whole body holds the foot and not your arms alone. Where the opponent's foot first resists, stop both the turn and the lean: hold there and wait for the tap. (Timing: 2-4 seconds)
+7. **Monitor and control the finish**: Watch and feel for the tap signal while holding the foot where it resists, without adding to it. Do not jerk or pulse the grip. If the opponent begins defending actively, assess whether to continue the toe hold or transition to a heel hook by adjusting your grip upward toward the heel while maintaining the figure-four structure. (Timing: Hold without adding rotation until the tap)
 
 
 </section>
@@ -321,7 +321,7 @@ Executing the toe hold from ushiro ashi-garami requires precise grip placement o
 <p class="section-subtitle">How might your opponent defend against Toe Hold from Ushiro Ashi-Garami?</p>
 
 - **Grip strip by prying the figure-four apart at the wrist connection** (Effectiveness: High) - Your Response: Deepen your wrist grip before they can separate the figure-four by pulling your gripping hand closer to your body. If they break the grip, immediately re-establish or transition to a heel hook attempt while the foot is still exposed. → Leads to [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
-- **Counter-entanglement on your free leg during the grip establishment phase** (Effectiveness: Medium) - Your Response: Use your outside leg to actively push their attacking leg away from your center. If they succeed in establishing counter-entanglement, accelerate your toe hold finish before they can load their own submission pressure. → Leads to [[Positions/Ashi Garami]]
+- **Counter-entanglement on your free leg during the grip establishment phase** (Effectiveness: Medium) - Your Response: Use your outside leg to actively push their attacking leg away from your center. If they succeed in establishing counter-entanglement, let the toe hold go and free your own leg first; never turn the foot faster to win the race. → Leads to [[Positions/Ashi Garami]]
 - **Straightening the trapped foot by forcefully dorsiflexing and pulling toes toward shin** (Effectiveness: Medium) - Your Response: Adjust your cupping grip to catch the metatarsal heads rather than the toe tips. A deeper grip on the ball of the foot makes dorsiflexion less effective at defeating the rotational mechanics of the toe hold. → Leads to [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
 - **Rolling toward the rotation direction to relieve ankle pressure** (Effectiveness: Low) - Your Response: Follow their roll with your hips, maintaining the same relative angle. The ushiro configuration limits how far they can rotate because your leg entanglement restricts their hip movement, making this defense less effective than from standard positions. → Leads to [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
 

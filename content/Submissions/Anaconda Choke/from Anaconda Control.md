@@ -294,7 +294,7 @@ The technique has become a staple in modern BJJ competition, with the Anaconda-t
 
 - Hand fight the choking wrist with your free hand to create neck space, then drive forward to posture up and disengage from front headlock
 
-- If rolled to the finishing position, bridge explosively toward opponent while attacking their grip with both hands, then scramble to top position or guard
+- If rolled to the finishing position, bridge toward opponent once while attacking their grip with both hands, then scramble to top position or guard; if the choke stays closed, tap
 
 
 </section>

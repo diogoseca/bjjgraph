@@ -186,7 +186,7 @@ The strategic value lies in converting escape attempts into finishing opportunit
 
 - **Apply progressive rotational torque**: Slowly extend your hips forward while rotating the heel laterally using your figure-four grip. The t...
 
-- **Complete the finish with hip bridge**: If the initial torque does not produce a tap, add a controlled hip bridge to increase extension forc...
+- **Complete the finish with hip bridge**: The bridge is only for slack that is still left: raise your hips slowly, straight up rather than arc...
 
 
 ### Common Mistakes
@@ -224,7 +224,7 @@ The strategic value lies in converting escape attempts into finishing opportunit
 
 - Recognize the point of no return and tap immediately when rotational pressure establishes on the knee
 
-- Prioritize completing escape rotation to turtle over fighting the grip from a static inverted position
+- While nobody holds your heel, prioritize completing escape rotation to turtle over fighting the grip from a static inverted position
 
 - Control the attacker's inside wrist with both hands to prevent them from threading under the heel
 

@@ -57,7 +57,7 @@ description: "The Gift Wrap Armbar asks you to hold their trapped arm while your
     {
       "@type": "HowToStep",
       "name": "Apply Progressive Armbar Extension",
-      "text": "Pull the captured wrist tight to your chest with both hands while elevating your hips upward into the back of the opponent's elbow. The extension pressure comes from hip bridge mechanics, not arm pulling. Raise hips smoothly and progressively, creating hyperextension pressure against the elbow joint. Maintain the hip bridge and wait for the tap without bouncing or jerking the extension.",
+      "text": "Pull the captured wrist tight to your chest with both hands while elevating your hips upward into the back of the opponent's elbow. The extension pressure comes from hip bridge mechanics, not arm pulling. Raise hips smoothly and progressively; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap without bouncing or jerking.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "The Gift Wrap Armbar asks you to hold their trapped arm while your
       "name": "During the gift wrap armbar extension, what visible signs show the elbow is near breaking?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The elbow nears breaking when the arm is fully straight, the bicep and forearm visibly tense in resistance, and the opponent shows sudden distress. The arm may also tremble under the extension pressure, and audible distress vocalizations or sudden body tension are further signals. At this stage, stop lifting your hips, hold, and wait for the tap: going on past these signs risks injury."
+        "text": "The elbow nears breaking when the arm is fully straight, the bicep and forearm visibly tense in resistance, and the opponent shows sudden distress. The arm may also tremble under the extension pressure, and audible distress vocalizations or sudden body tension are further signals. At this stage, stop lifting your hips, hold, and wait for the tap: going on past these signs risks injury. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -297,7 +297,7 @@ The Gift Wrap Armbar from the attacker's perspective demands precise coordinatio
 4. **Begin Hip Transition to Armbar Angle**: Shift your hips toward the side of the free arm you are attacking, sliding laterally while keeping the wrist secured tight to your chest. Your hips need to travel underneath the opponent's elbow joint. If coming from back control, begin rotating your body to face the same direction as the opponent while maintaining leg contact. (Timing: 2-3 seconds for the hip shift)
 5. **Swing Far Leg Over Opponent's Head**: Bring your far-side leg across the opponent's face and jaw, placing the hamstring snug across their cheekbone or forehead. This leg acts as the upper barrier preventing the opponent from sitting up or posturing out of the armbar. Keep the leg heavy and the knee slightly bent to maintain pressure on the head throughout the movement. (Timing: 1-2 seconds for the leg swing—commit decisively)
 6. **Clamp Legs and Position Hips as Fulcrum**: Squeeze both knees together with the opponent's arm trapped between your thighs, their thumb pointing toward the ceiling to ensure the elbow faces your hips. Position your hip bones directly beneath their elbow joint. Your bottom leg should press against their ribcage or shoulder to prevent them from rolling toward you to relieve pressure. (Timing: 1-2 seconds to finalize clamping position)
-7. **Apply Progressive Armbar Extension**: Pull the captured wrist tight to your chest with both hands while elevating your hips upward into the back of the opponent's elbow. The extension pressure comes from hip bridge mechanics, not arm pulling. Raise hips smoothly and progressively, creating hyperextension pressure against the elbow joint. Maintain the hip bridge and wait for the tap without bouncing or jerking the extension. (Timing: 2-4 seconds of progressive pressure—never rush the finish)
+7. **Apply Progressive Armbar Extension**: Pull the captured wrist tight to your chest with both hands while elevating your hips upward into the back of the opponent's elbow. The extension pressure comes from hip bridge mechanics, not arm pulling. Raise hips smoothly and progressively; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap without bouncing or jerking. (Timing: 2-4 seconds of progressive pressure—never rush the finish)
 
 
 </section>

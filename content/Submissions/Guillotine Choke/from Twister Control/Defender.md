@@ -33,7 +33,7 @@ description: "Defend against the guillotine choke from Twister Control. Recognit
     {
       "@type": "HowToStep",
       "name": "Spin through toward the choking arm side to relieve carotid pressure and scramble to top position",
-      "text": "When the guillotine is locked but the attacker has not established guard or maintained leg control If successful: You pass to a dominant position with the attacker on bottom, forcing them to finish from a weaker guard position or release the grip entirely",
+      "text": "As the grip closes, before the choke is sealed and while the attacker has no guard or leg control: one try. Once it is sealed, tap If successful: You pass to a dominant position with the attacker on bottom, forcing them to finish from a weaker guard position or release the grip entirely",
       "position": 3
     }
   ],
@@ -274,7 +274,7 @@ Defending the guillotine from Twister Control requires recognizing that your esc
 
 ### 3. Spin through toward the choking arm side to relieve carotid pressure and scramble to top position
 
-- **When to use**: When the guillotine is locked but the attacker has not established guard or maintained leg control
+- **When to use**: As the grip closes, before the choke is sealed and while the attacker has no guard or leg control: one try. Once it is sealed, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You pass to a dominant position with the attacker on bottom, forcing them to finish from a weaker guard position or release the grip entirely
 - **Risk**: The spin can tighten the choke momentarily before relieving it. If you stall mid-spin, the choke becomes worse than the starting position.
@@ -291,7 +291,7 @@ Defending the guillotine from Twister Control requires recognizing that your esc
 
 - Strip the guillotine grip with two-on-one wrist control before the attacker clasps their hands, then return to defending Twister Control
 - Posture aggressively by driving hips forward and extending the spine to create space, then pull your head free from the loosened grip
-- Spin through toward the choking arm side to pass the opponent's legs and relieve neck pressure while transitioning to top position
+- Before the choke is sealed, spin through toward the choking arm side to pass the opponent's legs and relieve neck pressure while transitioning to top position
 
 
 </section>
@@ -304,7 +304,7 @@ Defending the guillotine from Twister Control requires recognizing that your esc
 
 ### → [[Positions/Closed Guard]]
 
-Spin through the guillotine toward the choking arm side, passing the opponent's legs and establishing top position inside their guard. The attacker ends up on bottom with a weakened guillotine grip that you can strip from the top.
+Before the choke is sealed, spin through toward the choking arm side, passing the opponent's legs and establishing top position inside their guard. The attacker ends up on bottom with a weakened guillotine grip that you can strip from the top.
 
 ### → [[Positions/Twister Control]]
 

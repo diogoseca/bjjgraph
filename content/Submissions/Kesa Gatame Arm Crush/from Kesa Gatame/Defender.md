@@ -33,7 +33,7 @@ description: "A bent arm stops the Kesa Gatame Arm Crush. Grip your own lapel to
     {
       "@type": "HowToStep",
       "name": "Rotate forearm and wrist to slide elbow off the hip fulcrum",
-      "text": "When the arm is already extended and the attacker is positioning the elbow against their hip but has not yet applied full crushing pressure If successful: Elbow slides off the bone fulcrum, reducing the crush to ineffective soft-tissue pressure and allowing arm recovery",
+      "text": "When the arm is already extended and the attacker is positioning the elbow against their hip but does not press yet; if the elbow does not slide off at once, tap If successful: Elbow slides off the bone fulcrum, reducing the crush to ineffective soft-tissue pressure and allowing arm recovery",
       "position": 3
     },
     {
@@ -221,7 +221,7 @@ Defending the Kesa Gatame Arm Crush requires early recognition and immediate act
 
 ### 3. Rotate forearm and wrist to slide elbow off the hip fulcrum
 
-- **When to use**: When the arm is already extended and the attacker is positioning the elbow against their hip but has not yet applied full crushing pressure
+- **When to use**: When the arm is already extended and the attacker is positioning the elbow against their hip but does not press yet; if the elbow does not slide off at once, tap
 - **Targets**: [[Positions/Side Control/Kesa Gatame]]
 - **If successful**: Elbow slides off the bone fulcrum, reducing the crush to ineffective soft-tissue pressure and allowing arm recovery
 - **Risk**: The rotation window is narrow—once the attacker applies hip pressure with bone-on-bone contact, rotation is no longer possible

@@ -39,7 +39,7 @@ description: "Defend the toe hold from ushiro ashi-garami with early recognition
     {
       "@type": "HowToStep",
       "name": "Roll toward the rotation direction to relieve ankle pressure while working to clear the entanglement",
-      "text": "At the first rotation, before the figure-four is fully locked; if the roll does not relieve the pressure at once, tap If successful: Temporarily relieves rotational pressure on the ankle and may create enough space to strip the grip or extract the foot",
+      "text": "Before the figure-four is fully locked and before the foot turns; once it turns, tap If successful: Temporarily relieves rotational pressure on the ankle and may create enough space to strip the grip or extract the foot",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defend the toe hold from ushiro ashi-garami with early recognition
       "name": "What are your toe hold defenses at each stage of the attack from ushiro ashi-garami?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Before grip establishment: control the attacker's wrists to prevent the figure-four and work systematic leg extraction. During grip establishment: forceful dorsiflexion combined with pulling your foot toward your body to deny rotation angle. After grip is locked: counter-entangle the attacker's free leg to create a positional reversal, or roll toward the rotation direction to relieve pressure while stripping the grip. If the rotation starts and you cannot relieve it at once: tap immediately to prevent injury."
+        "text": "Before grip establishment: control the attacker's wrists to prevent the figure-four and work systematic leg extraction. During grip establishment: forceful dorsiflexion combined with pulling your foot toward your body to deny rotation angle. After grip is locked, but before the foot turns: counter-entangle the attacker's free leg to create a positional reversal, or roll toward the rotation direction to relieve pressure while stripping the grip. If the rotation starts and you cannot relieve it at once: tap immediately to prevent injury."
       }
     },
     {
@@ -156,7 +156,7 @@ description: "Defend the toe hold from ushiro ashi-garami with early recognition
 
 <section id="overview" class="content-section">
 
-Defending the toe hold from ushiro ashi-garami presents unique challenges because the reversed hip orientation limits your ability to use standard toe hold defenses that rely on hip rotation to relieve pressure. The inverted position means your foot is exposed from an unusual angle, making early recognition and grip prevention far more important than in standard entanglements. The defender must focus on controlling the attacker's wrists before the figure-four grip can be fully established, while simultaneously working to clear the leg entanglement. If the figure-four grip is already locked, the primary defense shifts to straightening the foot and fighting the rotational pressure while attempting to extract the leg or counter-entangle the attacker's own legs to create a positional reversal.
+Defending the toe hold from ushiro ashi-garami presents unique challenges because the reversed hip orientation limits your ability to use standard toe hold defenses that rely on hip rotation to relieve pressure. The inverted position means your foot is exposed from an unusual angle, making early recognition and grip prevention far more important than in standard entanglements. The defender must focus on controlling the attacker's wrists before the figure-four grip can be fully established, while simultaneously working to clear the leg entanglement. If the figure-four grip is already locked, you have one try, at once: straighten the foot and extract the leg, or counter-entangle the attacker's own legs. Once the foot begins to turn, tap at once.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]] (Top)
 
@@ -229,7 +229,7 @@ Defending the toe hold from ushiro ashi-garami presents unique challenges becaus
 
 ### 4. Roll toward the rotation direction to relieve ankle pressure while working to clear the entanglement
 
-- **When to use**: At the first rotation, before the figure-four is fully locked; if the roll does not relieve the pressure at once, tap
+- **When to use**: Before the figure-four is fully locked and before the foot turns; once it turns, tap
 - **Targets**: [[Positions/Ashi Garami/Ushiro Ashi-Garami]]
 - **If successful**: Temporarily relieves rotational pressure on the ankle and may create enough space to strip the grip or extract the foot
 - **Risk**: Less effective from ushiro than standard positions because the entanglement restricts hip rotation range
@@ -246,7 +246,7 @@ Defending the toe hold from ushiro ashi-garami presents unique challenges becaus
 
 - Strip the figure-four grip at the wrist connection before rotation begins, then work systematic leg extraction from ushiro ashi-garami
 - Counter-entangle the attacker's free leg during their grip transition to reverse the positional advantage and create your own attacking position
-- Complete the inversion to turtle position by committing to full rotation, clearing the entanglement while the attacker is focused on the toe hold grip
+- Complete the inversion to turtle position before the figure-four is locked on your foot, clearing the entanglement while the attacker still reaches for the grip
 
 
 </section>

@@ -307,7 +307,7 @@ The key strategic consideration is grip sequencing. The first grip must be deep 
 **Guard Pass to Immediate Choke**: Establish the first collar grip during the guard pass sequence before settling into KOB. As you clear the legs and transition through side control to knee on belly, the first grip is already in place. Only the second grip needs to be inserted from KOB, cutting the attack time in half. (When to use: When you anticipate establishing KOB after a guard pass and want to minimize the opponent's defensive preparation time)
 
 
-**Drop-and-Finish Variation**: Set both collar grips from KOB with rapid sequencing, then immediately drop your full weight into low side control to finish. This explosive variation sacrifices the slow pressure build for speed and surprise, catching opponents who expect more time to mount their defense. (When to use: Against experienced defenders who are quick to strip grips—speed compensates for the shorter pressure window)
+**Drop-and-Finish Variation**: Set both collar grips from KOB with rapid sequencing, then drop into low side control to finish. Only the grips are fast here, catching opponents who expect more time to mount their defense: land without pulling on the collar, then build the choke as slowly as always. (When to use: Against experienced defenders who are quick to strip grips—speed compensates for the shorter pressure window)
 
 
 

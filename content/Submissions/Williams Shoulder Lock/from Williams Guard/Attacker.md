@@ -117,7 +117,7 @@ description: "The Williams Shoulder Lock from Williams Guard rotates the shoulde
       "name": "They drive forward instead of pulling back in Williams guard — how do you convert that to a finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Forward drive is advantageous for your attack chains. Use their momentum to accelerate the omoplata transition—swing your outside leg over their shoulder as they drive forward, converting their force into rotational energy that either finishes the original shoulder lock at a sharper angle or transitions directly to omoplata control. Never fight forward pressure statically; redirect it into your submission and sweep chains where their energy works for you."
+        "text": "Forward drive is advantageous for your attack chains. Use their momentum to accelerate the omoplata transition—swing your outside leg over their shoulder as they drive forward, without turning the trapped arm while they drive, because that loads the shoulder suddenly. Settle in omoplata control, or go back slowly to the original shoulder lock. Never fight forward pressure statically; redirect it into your submission and sweep chains where their energy works for you."
       }
     }
   ]
@@ -303,9 +303,9 @@ The Williams Shoulder Lock from Williams Guard attacks the glenohumeral joint th
 
 <p class="section-subtitle">How might your opponent defend against Williams Shoulder Lock from Williams Guard?</p>
 
-- **Posture and stack to compress guard space and relieve shoulder pressure** (Effectiveness: High) - Your Response: Use outside leg to push their hip and restore distance, then re-angle hips further to restore shoulder lock torque before they can settle → Leads to [[Positions/Williams Guard]]
+- **Posture and stack to compress guard space and relieve shoulder pressure** (Effectiveness: High) - Your Response: Use outside leg to push their hip and restore distance, then re-angle your hips and take up the shoulder lock again slowly → Leads to [[Positions/Williams Guard]]
 - **Circle toward controlled arm to reduce the rotation angle** (Effectiveness: Medium) - Your Response: Follow their movement with hip angle adjustment and transition to omoplata if they over-commit to the circle—their rotation feeds the leg-over entry → Leads to [[Positions/Williams Guard]]
-- **Drive forward aggressively to bulldoze through guard structure** (Effectiveness: Medium) - Your Response: Use their forward momentum to accelerate omoplata or triangle transition rather than fighting the pressure directly—forward drive feeds your attack chains → Leads to [[Positions/Closed Guard]]
+- **Drive forward aggressively to bulldoze through guard structure** (Effectiveness: Medium) - Your Response: Use their forward momentum to accelerate omoplata or triangle transition without turning the trapped arm while they drive, rather than fighting the pressure directly—forward drive feeds your attack chains → Leads to [[Positions/Closed Guard]]
 - **Pull trapped arm back forcefully to break figure-four grip** (Effectiveness: Low) - Your Response: Follow their arm pull momentum—if they extend the arm transition to armbar control immediately, if they bend re-tighten figure-four before they can fully extract → Leads to [[Positions/Williams Guard]]
 
 

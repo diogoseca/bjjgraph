@@ -93,7 +93,7 @@ description: "The Omoplata from Rubber Guard builds from broken posture, step by
       "name": "Rubber guard omoplata: they roll forward under your pressure — what adjustment stops the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Follow their roll by driving your hips forward and maintaining wrist control on the trapped arm. As they complete the roll, transition to mount while keeping the wrist trapped, converting the escape attempt into a positional advancement to mount with continued submission threat on the arm."
+        "text": "Follow their roll with your hips, without leaning on the shoulder, and maintain wrist control on the trapped arm. As they complete the roll, transition to mount while keeping the wrist trapped, converting the escape attempt into a positional advancement to mount with continued submission threat on the arm."
       }
     },
     {
@@ -302,7 +302,7 @@ Attacking the omoplata from Rubber Guard demands systematic progression through 
 
 <p class="section-subtitle">How might your opponent defend against Omoplata from Rubber Guard?</p>
 
-- **Forward roll escape over the trapped shoulder to relieve rotational pressure** (Effectiveness: High) - Your Response: Follow their roll by driving your hips forward and maintaining wrist control on the trapped arm. As they complete the roll, transition to mount while keeping the arm trapped, converting the escape into positional advancement. → Leads to [[Positions/Rubber Guard]]
+- **Forward roll escape over the trapped shoulder to relieve rotational pressure** (Effectiveness: High) - Your Response: Follow their roll with your hips, without leaning on the shoulder, and maintain wrist control on the trapped arm. As they complete the roll, transition to mount while keeping the arm trapped, converting the escape into positional advancement. → Leads to [[Positions/Rubber Guard]]
 - **Posture up and extract the trapped arm before hip rotation completes** (Effectiveness: Medium) - Your Response: As their arm begins to clear, immediately switch to triangle by bringing your opposite leg across their neck. The arm extraction creates the space needed for the triangle lock, turning their escape into a worse position. → Leads to [[Positions/Rubber Guard]]
 - **Stack and drive forward to flatten the attacker and prevent hip rotation** (Effectiveness: Low) - Your Response: Use their forward momentum to accelerate your hip rotation. Their stacking pressure actually assists the perpendicular alignment. Secure the waist grip as they drive forward and redirect their energy into the finishing position. → Leads to [[Positions/Closed Guard]]
 - **Grab own belt or pants to prevent arm extension and block the shoulder rotation** (Effectiveness: Medium) - Your Response: Use both hands to pry the defensive grip open by attacking the fingers or wrist. Alternatively, apply a wrist lock threat on the gripping hand to force the release, then immediately re-establish finishing pressure. → Leads to [[Positions/Rubber Guard]]

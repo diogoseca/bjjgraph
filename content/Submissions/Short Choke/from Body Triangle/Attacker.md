@@ -51,7 +51,7 @@ description: "The Short Choke from Body Triangle frees both hands for the gi. Pu
     {
       "@type": "HowToStep",
       "name": "Finish with coordinated squeeze",
-      "text": "Pull both hands toward your own chest while expanding your chest away from the opponent's back, creating a scissoring action across the carotid arteries. Simultaneously squeeze the body triangle to restrict breathing and prevent any last-second escape attempt. Apply pressure progressively over three to five seconds in training, monitoring for the tap signal throughout the finish.",
+      "text": "Pull both hands toward your own chest while expanding your chest away from the opponent's back, creating a scissoring action across the carotid arteries. Simultaneously squeeze the body triangle to restrict breathing and prevent any last-second escape attempt. Apply pressure progressively over three to five seconds in training, monitoring for the tap signal throughout the finish. When the lapel lies tight on both sides of the neck, hold your hands there and squeeze the legs no harder. Let go of the lapel at once at the tap, or if they go limp or quiet.",
       "position": 6
     }
   ],
@@ -198,7 +198,7 @@ description: "The Short Choke from Body Triangle frees both hands for the gi. Pu
 
 <section id="overview" class="content-section">
 
-Executing the short choke from body triangle requires patient lapel manipulation from the most mechanically secure back control variant in BJJ. The body triangle eliminates positional maintenance concerns entirely, freeing both hands for systematic grip work on the collar and lapel. Your tactical advantage is a dual pressure system where legs compress the ribcage while arms constrict the carotid arteries, forcing the defender into an unsolvable dilemma between breathing defense and choke defense. The lapel feed must be precise—work the material diagonally across the throat, seating it in the grooves alongside the trachea where the carotid arteries run closest to the surface. Timing the choke finish with a body triangle squeeze creates compounding pressure that dramatically shortens the window to unconsciousness, making this one of the most reliable gi finishes from back control.
+Executing the short choke from body triangle requires patient lapel manipulation from the most mechanically secure back control variant in BJJ. The body triangle eliminates positional maintenance concerns entirely, freeing both hands for systematic grip work on the collar and lapel. Your tactical advantage is a dual pressure system where legs compress the ribcage while arms constrict the carotid arteries, forcing the defender into an unsolvable dilemma between breathing defense and choke defense. The lapel feed must be precise—work the material diagonally across the throat, seating it in the grooves alongside the trachea where the carotid arteries run closest to the surface. Timing the choke finish with a body triangle squeeze creates compounding pressure that dramatically shortens the time to the tap, so build it slowly; that makes this one of the most reliable gi finishes from back control.
 
 **From Position**: [[Positions/Back Control/Body Triangle]] (Top)
 
@@ -236,7 +236,7 @@ Executing the short choke from body triangle requires patient lapel manipulation
 - Establish complete body triangle lock before initiating any collar work—the position must be settled and secure before you commit hands to the choke
 - Feed the lapel along the jawline, not across the windpipe—proper diagonal placement targets both carotid arteries simultaneously for a clean blood choke
 - Maintain chest-to-back connection throughout the entire grip sequence to prevent the defender from creating rotation space
-- Use the body triangle squeeze as a finishing amplifier—pulse leg pressure during the final tightening phase to compound arterial compression with breathing restriction
+- Use the body triangle squeeze as a finishing amplifier—close the legs evenly during the final tightening phase, without pulsing, and squeeze no harder once the neck is closed
 - Keep elbows tight to your body during the choke finish to prevent grip stripping and maximize pulling leverage
 - Be patient with the lapel feed rather than forcing it—rushed attempts telegraph your intention and give the defender time to tuck their chin
 
@@ -271,7 +271,7 @@ Executing the short choke from body triangle requires patient lapel manipulation
 3. **Feed lapel under the chin**: Thread the lapel material under the opponent's chin along the jawline using your fingertips. Work the fabric from one side of the neck diagonally across to the other side, keeping it seated against the skin rather than floating above the throat. The feed follows the mandible to avoid the chin tuck defense. (Timing: 2-5 seconds for a clean feed)
 4. **Secure cross-grip on the fed lapel**: Your opposite hand catches the lapel material on the far side of the neck, gripping with four fingers inside the fabric and thumb outside. Pull any remaining slack out of the lapel so it sits tight against both sides of the throat. The grip should be close to the neck—short distance means maximum mechanical advantage. (Timing: 1-3 seconds to secure grip)
 5. **Set the choking angle**: Adjust the lapel position so it crosses both carotid arteries diagonally. You should feel the fabric pressing into the grooves on either side of the trachea, not sitting on the windpipe itself. Rotate your wrists slightly to seat the lapel deeper into the neck contours before applying finishing pressure. (Timing: 1-2 seconds for final positioning)
-6. **Finish with coordinated squeeze**: Pull both hands toward your own chest while expanding your chest away from the opponent's back, creating a scissoring action across the carotid arteries. Simultaneously squeeze the body triangle to restrict breathing and prevent any last-second escape attempt. Apply pressure progressively over three to five seconds in training, monitoring for the tap signal throughout the finish. (Timing: 3-5 seconds progressive squeeze in training)
+6. **Finish with coordinated squeeze**: Pull both hands toward your own chest while expanding your chest away from the opponent's back, creating a scissoring action across the carotid arteries. Simultaneously squeeze the body triangle to restrict breathing and prevent any last-second escape attempt. Apply pressure progressively over three to five seconds in training, monitoring for the tap signal throughout the finish. When the lapel lies tight on both sides of the neck, hold your hands there and squeeze the legs no harder. Let go of the lapel at once at the tap, or if they go limp or quiet. (Timing: 3-5 seconds progressive squeeze in training)
 
 
 </section>
@@ -337,7 +337,7 @@ Executing the short choke from body triangle requires patient lapel manipulation
 ### 6. Failing to squeeze the body triangle during the finishing phase of the choke
 
 - **Consequence**: Misses the compounding effect of dual pressure, gives the defender full breathing capacity to outlast the choke attempt, and allows them to focus entirely on stripping the collar grip
-- **Correction**: Coordinate the body triangle squeeze with the choke finish—as you tighten the lapel, pulse the leg pressure to restrict breathing simultaneously. The dual pressure forces the defender to split defensive resources between two threats
+- **Correction**: Coordinate the body triangle squeeze with the choke finish—as you tighten the lapel, close the legs evenly with it, without pulsing. The dual pressure forces the defender to split defensive resources between two threats
 
 
 

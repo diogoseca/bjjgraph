@@ -377,12 +377,12 @@ Follow the attacker's rotation and drive forward aggressively, using their commi
 ### 4. Turning away from the attacker after they land in armbar position, exposing your back
 
 - **Consequence**: Turning away gives the attacker additional leverage for the armbar finish and may also expose back take opportunities if they release the armbar
-- **Correction**: Always turn into the attacker when escaping a landed spinning armbar. Drive your shoulder toward their chest and walk around toward their head. Turning into them compresses their space and creates the angles you need for arm extraction.
+- **Correction**: Always turn into the attacker when escaping a landed spinning armbar, and only while your arm is still bent; once it is straight, tap. Drive your shoulder toward their chest and walk around toward their head. Turning into them compresses their space and creates the angles you need for arm extraction.
 
 ### 5. Panicking and attempting explosive jerky movements to free the arm during the spin
 
 - **Consequence**: Uncontrolled movements during the spinning phase can cause self-inflicted elbow injury as your arm jerks against the attacker's grip at awkward angles, and wastes the energy needed for systematic defense
-- **Correction**: Stay calm and focus on keeping your arm bent and connected to your body. Use controlled, purposeful movements - follow the rotation, stack forward, or posture up. Save explosive movement for a single committed escape attempt once you have identified your defensive option.
+- **Correction**: Stay calm and focus on keeping your arm bent and connected to your body. Use controlled, purposeful movements - follow the rotation, stack forward, or posture up. Make one committed escape attempt while the arm is still bent; once it is straight, tap.
 
 
 

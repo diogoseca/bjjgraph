@@ -290,7 +290,7 @@ This submission demands meticulous attention to safety in training. The mechanis
 
 - Counter-entanglement entry to Inside Ashi-Garami or 50-50 Guard by threading your free leg when the attacker's inside leg becomes exposed
 
-- Spinning escape when the cross configuration is compromised, rotating in the direction of the heel hook to relieve torque and recover guard
+- Spinning escape when the cross configuration is compromised and your heel does not turn yet, rotating in the direction of the heel hook to relieve torque and recover guard
 
 
 </section>

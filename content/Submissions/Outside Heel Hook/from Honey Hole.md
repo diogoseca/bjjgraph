@@ -186,7 +186,7 @@ The strategic value of this technique lies in its complementary relationship wit
 
 - **Apply Progressive Rotational Finish**: Drive the heel laterally away from the opponent's centerline by rotating your entire torso with elbo...
 
-- **Complete Submission and Release**: Maintain steady progressive rotational pressure while monitoring your opponent for any tap signal in...
+- **Complete Submission and Release**: Once the slack is gone, add nothing: hold there and wait for any tap signal, verbal, physical, or a ...
 
 
 ### Common Mistakes
@@ -224,7 +224,7 @@ The strategic value of this technique lies in its complementary relationship wit
 
 - Tap immediately when rotational pressure begins on the lateral side of your knee - LCL damage occurs faster than you can perceive it
 
-- Maintain free leg mobility at all costs because your free leg is your primary tool for creating space and initiating counter-rotation
+- Maintain free leg mobility at all costs because your free leg is your primary tool for creating space and for turning your body with the hold, never against it
 
 - When in doubt, tap early - the outside heel hook attacks structures with minimal pain warning before catastrophic failure occurs
 

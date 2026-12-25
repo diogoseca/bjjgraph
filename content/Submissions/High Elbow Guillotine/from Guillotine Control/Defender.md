@@ -33,7 +33,7 @@ description: "Defend against the High Elbow Guillotine from Guillotine Control. 
     {
       "@type": "HowToStep",
       "name": "Turn into the choking arm and drive shoulder across to reduce bilateral compression",
-      "text": "When the elbow is already elevated and posture recovery is not immediately possible, as a survival tactic to buy time If successful: Reduces dual carotid compression to single-side pressure, extending your survival window and potentially opening a path to extract the head",
+      "text": "As soon as the elbow comes up and you cannot posture, before the choke is sealed: one try. Once it is sealed, tap If successful: Reduces dual carotid compression to single-side pressure, extending your survival window and potentially opening a path to extract the head",
       "position": 3
     },
     {
@@ -261,10 +261,10 @@ Defending the High Elbow Guillotine from Guillotine Control requires recognizing
 
 ### 3. Turn into the choking arm and drive shoulder across to reduce bilateral compression
 
-- **When to use**: When the elbow is already elevated and posture recovery is not immediately possible, as a survival tactic to buy time
+- **When to use**: As soon as the elbow comes up and you cannot posture, before the choke is sealed: one try. Once it is sealed, tap
 - **Targets**: [[Positions/Guillotine Control]]
 - **If successful**: Reduces dual carotid compression to single-side pressure, extending your survival window and potentially opening a path to extract the head
-- **Risk**: Turning into the choke exposes you to anaconda and darce transitions if the attacker reads the rotation and re-threads their arm
+- **Risk**: Turning into the choke exposes you to anaconda and darce transitions if the attacker reads the rotation and re-threads their arm. One try only: if the choke does not loosen at once, tap
 
 ### 4. Open attacker's guard and pass while defending the neck to threaten Von Flue counter
 

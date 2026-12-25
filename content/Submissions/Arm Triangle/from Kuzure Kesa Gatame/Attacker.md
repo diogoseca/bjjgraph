@@ -57,7 +57,7 @@ description: "Kuzure Kesa Gatame has one arm caught between your armpit and ches
     {
       "@type": "HowToStep",
       "name": "Apply progressive chest compression",
-      "text": "Expand your chest while pulling your elbows together toward your centerline. The opponent's own trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure over 3-5 seconds rather than explosive squeezing. Wait for the tap signal before releasing.",
+      "text": "Expand your chest while pulling your elbows together toward your centerline. The opponent's own trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure over 3-5 seconds rather than explosive squeezing. After that hold what you have, without squeezing further, and wait for the tap. Release at once when it comes, and do not wait for it if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -117,7 +117,7 @@ description: "Kuzure Kesa Gatame has one arm caught between your armpit and ches
       "name": "What shows the Kuzure Kesa arm triangle is locked and they're near the point of no return?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face will begin changing color as blood flow restricts. Their defensive movements become weaker and less coordinated. If they cannot create any frame with their free hand, cannot bridge effectively, and cannot turn their head away from the choking pressure, they have passed the point where escape becomes extremely unlikely."
+        "text": "The choke is properly locked when you feel the opponent's trapped shoulder bone pressing firmly into their neck with no space between your chest and their body. Their face will begin changing color as blood flow restricts. If their movements become weak and uncoordinated, let go at once: they are passing out. If they cannot create any frame with their free hand, cannot bridge effectively, and cannot turn their head away from the choking pressure, they have passed the point where escape becomes extremely unlikely."
       }
     }
   ]
@@ -278,7 +278,7 @@ Attacking the arm triangle from Kuzure Kesa Gatame leverages the position's buil
 4. **Lock the figure-four or gable grip**: Connect your hands by gripping your own bicep with the choking hand while your free hand cups behind the opponent's head, forming a figure-four lock. Alternatively, use a tight gable grip for maximum compression. The configuration must lock the opponent's head and trapped arm together as a single unit with zero slack in the system. (Timing: 1 second)
 5. **Walk to the perpendicular finishing angle**: Disengage your hips from the scarf hold position and walk them around toward the opponent's trapped-arm side until you reach a perpendicular angle relative to their body. Your chest should be directly over their face. Each step around tightens the head-and-arm configuration by progressively removing available space between your bodies. (Timing: 2-4 seconds)
 6. **Drop hip and seal the position**: Drop your hip closest to the trapped arm to the mat, sprawling your weight onto the opponent's upper body. Lower your head to the mat on the far side of their head to create a complete seal that prevents the opponent from turning their head away from the choke or creating any breathing space. (Timing: 1-2 seconds)
-7. **Apply progressive chest compression**: Expand your chest while pulling your elbows together toward your centerline. The opponent's own trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure over 3-5 seconds rather than explosive squeezing. Wait for the tap signal before releasing. (Timing: 3-8 seconds to finish)
+7. **Apply progressive chest compression**: Expand your chest while pulling your elbows together toward your centerline. The opponent's own trapped shoulder compresses one carotid artery while your forearm blade compresses the other. Apply slow, steady, progressive pressure over 3-5 seconds rather than explosive squeezing. After that hold what you have, without squeezing further, and wait for the tap. Release at once when it comes, and do not wait for it if they go limp or quiet. (Timing: 3-8 seconds to finish)
 
 
 </section>

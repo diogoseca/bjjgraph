@@ -27,13 +27,13 @@ description: "Defending the Toe Hold from 50-50 starts with breaking their figur
     {
       "@type": "HowToStep",
       "name": "Rotate your entire body in the direction of the toe hold pressure to alleviate torque while maintaining leg hooks",
-      "text": "When the figure-four grip is already established and you feel rotational pressure beginning—this is the primary escape once the grip is locked If successful: Alleviates ankle pressure and can lead to position scramble; your rotation may expose opponent's heel for your counter-attack or disentangle legs entirely",
+      "text": "As soon as the grip closes, before the foot turns: one try. Once it turns, tap at once If successful: Alleviates ankle pressure and can lead to position scramble; your rotation may expose opponent's heel for your counter-attack or disentangle legs entirely",
       "position": 2
     },
     {
       "@type": "HowToStep",
-      "name": "Immediately counter-attack opponent's trapped leg with your own toe hold or straight ankle lock to force a mutual release or race to finish",
-      "text": "When you have solid access to opponent's foot and they are committed to their own toe hold attempt—best when your positional structure is strong If successful: Forces opponent to choose between finishing their submission and defending yours; often leads to mutual release and position reset at high levels",
+      "name": "Counter-attack opponent's trapped leg with your own toe hold or straight ankle lock while your own foot is still free",
+      "text": "Only while your own foot is still free. Once their figure-four is locked, never race: tap when the foot turns If successful: Forces opponent to choose between finishing their submission and defending yours; often leads to mutual release and position reset at high levels",
       "position": 3
     },
     {
@@ -67,7 +67,7 @@ description: "Defending the Toe Hold from 50-50 starts with breaking their figur
       "name": "Why rotate with 50-50 toe hold pressure instead of against it, and what does that achieve?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rotating with the pressure reduces the relative rotation between your foot and your lower leg, which is the mechanism that damages lateral ankle ligaments. When you resist the rotation, your body stays fixed while your foot rotates, creating maximum torque on the talocrural joint. By rotating your entire body in the same direction as the applied force, you reduce the differential rotation to near zero, buying time to escape or counter. This is biomechanically identical to the principle of 'going with the throw' in judo—absorbing force rather than opposing it reduces damage and creates escape opportunities."
+        "text": "Rotating with the pressure reduces the relative rotation between your foot and your lower leg, which is the mechanism that damages lateral ankle ligaments. When you resist the rotation, your body stays fixed while your foot rotates, creating maximum torque on the talocrural joint. By rotating your entire body in the same direction as the applied force, you reduce the differential rotation. That is one try as the grip closes; once the foot turns, tap. This is biomechanically identical to the principle of 'going with the throw' in judo—absorbing force rather than opposing it reduces damage and creates escape opportunities."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defending the Toe Hold from 50-50 starts with breaking their figur
       "name": "Defending a 50-50 toe hold: how do you choose between grip fighting and counter-attacking?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The decision depends on two factors: (1) how far along the opponent's toe hold progression is, and (2) the relative quality of your access to their legs. If the opponent is still in early grip establishment phase, grip fighting is highest percentage because you can deny the submission entirely. If the figure-four is already locked and you have solid access to their foot, counter-attacking creates a mutual threat that often forces a release. However, if their toe hold is locked and your access to their legs is poor, you must prioritize rotation escape and tapping rather than gambling on a counter-attack you may not finish in time."
+        "text": "The decision depends on two factors: (1) how far along the opponent's toe hold progression is, and (2) the relative quality of your access to their legs. If the opponent is still in early grip establishment phase, grip fighting is highest percentage because you can deny the submission entirely. Counter-attack only while your own foot is still free. Once the figure-four is locked, do not race them: turn with them once, before the foot turns; once it turns, tap rather than gambling on a counter-attack you may not finish in time."
       }
     },
     {
@@ -239,7 +239,7 @@ The bilateral nature of 50-50 creates a unique defensive dynamic: your best defe
 
 - Deny the figure-four grip before it locks—this is the single most important defensive window, as the submission becomes exponentially harder to escape once the closed grip system is established
 - Use active foot retraction and ankle flexion to prevent perpendicular foot alignment—pull your toes up toward your shin rather than allowing them to position your foot sideways
-- Rotate with the pressure rather than against it when the toe hold is partially locked—fighting the rotation increases torque and injury risk while following it relieves pressure
+- Rotate with the pressure rather than against it as soon as the toe hold closes: one try, before the foot turns. Once it turns, tap at once
 - Maintain your own offensive threats throughout the defense—threatening counter toe holds or heel hooks forces the attacker to compromise their setup to defend
 - Tap early and decisively when the three-point control is established—ankle ligament damage occurs rapidly and permanent injury can happen in under one second of excessive force
 - Use your free leg actively to create frames, block hip movement, and establish counter-entanglement rather than leaving it passive
@@ -264,14 +264,14 @@ The bilateral nature of 50-50 creates a unique defensive dynamic: your best defe
 
 ### 2. Rotate your entire body in the direction of the toe hold pressure to alleviate torque while maintaining leg hooks
 
-- **When to use**: When the figure-four grip is already established and you feel rotational pressure beginning—this is the primary escape once the grip is locked
+- **When to use**: As soon as the grip closes, before the foot turns: one try. Once it turns, tap at once
 - **Targets**: [[Positions/Ashi Garami/Inside Ashi-Garami]]
 - **If successful**: Alleviates ankle pressure and can lead to position scramble; your rotation may expose opponent's heel for your counter-attack or disentangle legs entirely
 - **Risk**: If opponent follows your rotation effectively with their leg hooks, the toe hold may tighten rather than release; must commit fully to the rotation
 
-### 3. Immediately counter-attack opponent's trapped leg with your own toe hold or straight ankle lock to force a mutual release or race to finish
+### 3. Counter-attack opponent's trapped leg with your own toe hold or straight ankle lock while your own foot is still free
 
-- **When to use**: When you have solid access to opponent's foot and they are committed to their own toe hold attempt—best when your positional structure is strong
+- **When to use**: Only while your own foot is still free. Once their figure-four is locked, never race: tap when the foot turns
 - **Targets**: [[game-over]]
 - **If successful**: Forces opponent to choose between finishing their submission and defending yours; often leads to mutual release and position reset at high levels
 - **Risk**: Creates a double-submission scenario where both practitioners are in danger; if opponent's control is superior, you may tap before they do
@@ -293,9 +293,9 @@ The bilateral nature of 50-50 creates a unique defensive dynamic: your best defe
 
 <p class="section-subtitle">How do you escape Toe Hold from 50-50?</p>
 
-- Full body rotation in the direction of the toe hold pressure combined with hip escape to disentangle legs and recover to neutral position or establish your own leg entanglement
-- Aggressive grip stripping of the figure-four followed by immediate foot retraction and transition to counter toe hold or heel hook on opponent's exposed leg
-- Boot the opponent away by straightening your trapped leg explosively while breaking their chest-to-foot connection, then immediately retract your foot and establish defensive 50-50 structure
+- Before the foot turns: full body rotation in the direction of the toe hold pressure combined with hip escape to disentangle legs and recover to neutral position or establish your own leg entanglement
+- Before the foot turns: strip the figure-four with both hands, then retract the foot at once; attack their leg only when your own foot is free
+- Before the figure-four is locked, boot the opponent away by straightening your trapped leg explosively while breaking their chest-to-foot connection, then immediately retract your foot and establish defensive 50-50 structure
 
 
 </section>
@@ -312,7 +312,7 @@ Successfully strip the figure-four grip before rotation begins and immediately e
 
 ### → [[Positions/Ashi Garami/Inside Ashi-Garami]]
 
-Rotate with the toe hold pressure to alleviate torque, then use the rotational momentum to disentangle from 50-50 and establish inside ashi-garami on opponent's leg, converting their attack into your own dominant leg entanglement position
+Before the foot turns, rotate with the hold to take the torque away, then use the rotational momentum to disentangle from 50-50 and establish inside ashi-garami on opponent's leg, converting their attack into your own dominant leg entanglement position
 
 
 
@@ -337,7 +337,7 @@ Rotate with the toe hold pressure to alleviate torque, then use the rotational m
 ### 3. Fighting the rotational pressure by resisting in the opposite direction rather than rotating with it
 
 - **Consequence**: Dramatically increases torque on your ankle ligaments and joint capsule, accelerating ligament damage and making the submission tighter rather than looser
-- **Correction**: Always rotate your body in the same direction as the applied pressure. Your entire body should follow the rotation of your foot to alleviate torque. This is counterintuitive but biomechanically essential for ankle safety.
+- **Correction**: Always rotate your body in the same direction as the applied pressure. Your entire body should follow the rotation of your foot to alleviate torque. That is one try, before the foot turns. Once it turns, tap at once.
 
 ### 4. Tapping too late or trying to be tough through ankle pressure in training
 

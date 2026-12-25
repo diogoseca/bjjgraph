@@ -224,7 +224,7 @@ Strategically, this finish sits at the apex of a submission chain from rear tria
 
 - **Extend hips to finish**: With knees compressed and posture broken, extend your hips away from the opponent in a controlled, p...
 
-- **Monitor and micro-adjust**: If the initial squeeze does not produce a tap, maintain pressure and make micro-adjustments. Walk yo...
+- **Monitor and micro-adjust**: If they are still fighting and space has opened, make micro-adjustments: walk your hips slightly to ...
 
 
 ### Common Mistakes
@@ -292,7 +292,7 @@ Strategically, this finish sits at the apex of a submission chain from rear tria
 
 - Break the figure-four by peeling the locking ankle, then fight back to standard back defense positioning
 
-- Roll toward the non-choking leg side during the attacker's hip extension to collapse the triangle and scramble to guard
+- Roll toward the non-choking leg side before the attacker's hips extend, to collapse the triangle and scramble to guard
 
 
 </section>

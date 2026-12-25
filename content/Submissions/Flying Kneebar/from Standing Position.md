@@ -164,7 +164,7 @@ The Flying Kneebar combines athleticism, timing, and technical precision to catc
 
 - Rotation must be complete before finishing - attempting to finish mid-rotation causes injury and escape opportunities
 
-- Progressive pressure application - even in competition, ramp pressure over 2-3 seconds to allow tap response time
+- Progressive pressure application - slowly, in competition too, and hold when the leg is straight or gives no more, so that there is time to tap
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)

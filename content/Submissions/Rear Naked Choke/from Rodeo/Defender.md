@@ -83,7 +83,7 @@ description: "The Rear Naked Choke from Rodeo reaches your turtle with little wa
       "name": "Defending in Rodeo Ride: how do you respond when the RNC grip is partly locked but not tight?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately engage two-on-one grip control on the choking arm, pulling it away from your neck while turning your head toward the crook of the opponent's elbow to create space and prevent the squeeze from being effective. Simultaneously, work to create an angle change by moving your hips—since the opponent lacks hooks, you have the mobility to shift your body position. If you can prevent the figure-four from being completed, the choke cannot generate maximum pressure, giving you time to strip the grip entirely or transition to an escape."
+        "text": "Immediately engage two-on-one grip control on the choking arm, pulling it away from your neck while turning your head toward the crook of the opponent's elbow to create space and prevent the squeeze from being effective. Simultaneously, work to create an angle change by moving your hips—since the opponent lacks hooks, you have the mobility to shift your body position. If you can prevent the figure-four from being completed, the choke cannot generate maximum pressure, giving you time to strip the grip entirely or transition to an escape. If it closes behind your head and you cannot open it at once, tap; do not wait until you feel dizzy."
       }
     },
     {

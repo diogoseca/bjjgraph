@@ -39,7 +39,7 @@ description: "Caught in Armbar Control, keep the arm bent and hold your own hand
     {
       "@type": "HowToStep",
       "name": "Bridge and roll toward the trapped arm side: explosively bridge toward the side of your trapped arm to roll the attacker over and potentially land in top position",
-      "text": "When the attacker's base is narrow or they have committed heavily to the hip bridge, creating an off-balance moment that a well-timed explosive bridge can exploit If successful: You roll through to top position, potentially ending in a scramble or passing situation where you can disengage and recover to a neutral or advantageous position",
+      "text": "When the attacker's base is narrow and your arm is still bent; once the arm is straight, do not roll: tap If successful: You roll through to top position, potentially ending in a scramble or passing situation where you can disengage and recover to a neutral or advantageous position",
       "position": 4
     }
   ],
@@ -83,7 +83,7 @@ description: "Caught in Armbar Control, keep the arm bent and hold your own hand
       "name": "Armbar, grip failing as they bridge: what is your emergency escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "When grip defense is failing, you must immediately commit to a positional escape rather than trying to re-strengthen the grip. Your two emergency options are: (1) explosive stack—plant your feet and drive your hips forward into the attacker to fold their body and neutralize the bridge angle, or (2) bridge and roll toward the trapped arm side to invert the position. Both require full commitment and explosive movement. Half-measures at this stage lead to arm extension and submission. If neither escape is available because your mobility is fully compromised, tap immediately."
+        "text": "When grip defense is failing, you must immediately commit to a positional escape rather than trying to re-strengthen the grip. Your two emergency options are: (1) explosive stack—plant your feet and drive your hips forward into the attacker to fold their body and neutralize the bridge angle, or (2) bridge and roll toward the trapped arm side to invert the position. Both require full commitment and explosive movement. Half-measures at this stage lead to arm extension and submission. Both work only while your arm is still bent. Once it is straight, or if neither works at once, tap immediately."
       }
     },
     {
@@ -301,7 +301,7 @@ Strategically, the defender must recognize the difference between early-phase de
 
 ### 4. Bridge and roll toward the trapped arm side: explosively bridge toward the side of your trapped arm to roll the attacker over and potentially land in top position
 
-- **When to use**: When the attacker's base is narrow or they have committed heavily to the hip bridge, creating an off-balance moment that a well-timed explosive bridge can exploit
+- **When to use**: When the attacker's base is narrow and your arm is still bent; once the arm is straight, do not roll: tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You roll through to top position, potentially ending in a scramble or passing situation where you can disengage and recover to a neutral or advantageous position
 - **Risk**: The attacker may maintain grip through the roll and finish a belly-down armbar, which is often a stronger finishing position than the standard configuration

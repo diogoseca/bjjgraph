@@ -203,9 +203,9 @@ Technically, the saddle amplifies the toe hold's effectiveness compared to other
 
 - **Set the Rotational Angle**: Adjust your upper body angle so the direction of rotation targets the opponent's ankle ligaments at ...
 
-- **Apply Controlled Rotational Pressure**: Use your entire upper body to apply gradual twisting pressure on the foot. Drive the rotation with y...
+- **Apply Controlled Rotational Pressure**: Use your entire upper body to twist the foot gradually, only until the slack is gone from the ankle....
 
-- **Complete the Finish**: Continue controlled rotational pressure while adding slight hip extension to increase mechanical adv...
+- **Complete the Finish**: When the slack is gone, add nothing, neither rotation nor hip extension: hold there, watch the oppon...
 
 
 ### Common Mistakes
@@ -269,7 +269,7 @@ Technically, the saddle amplifies the toe hold's effectiveness compared to other
 
 - Frame on opponent's hips during the grip transition to create space for leg extraction, recovering to closed guard or open guard
 
-- Roll in the direction of rotational pressure to temporarily relieve ankle stress, then pummel legs to escape the saddle entanglement
+- Before the foot turns, roll in the direction of rotational pressure to relieve ankle stress, then pummel legs to escape the saddle entanglement
 
 
 </section>

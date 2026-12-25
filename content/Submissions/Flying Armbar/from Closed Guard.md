@@ -226,7 +226,7 @@ While spectacular when successful, the Flying Armbar carries significant risks i
 
 - **Establish armbar control position**: Once on the ground, adjust your hips perpendicular to opponent's body. Ensure their thumb is pointin...
 
-- **Apply finishing pressure (SLOWLY in training)**: With position secured, lift your hips while pulling opponent's wrist down toward your chest. The elb...
+- **Apply finishing pressure (SLOWLY in training)**: With position secured, lift your hips while pulling opponent's wrist down toward your chest. Your hi...
 
 
 ### Common Mistakes
@@ -292,7 +292,7 @@ While spectacular when successful, the Flying Armbar carries significant risks i
 
 - Stack and drive forward: Once the attacker has landed, drive your weight forward onto their chest and shoulders while keeping your trapped arm bent. Walk your feet toward their head to increase stacking pressure. As they compress, extract your elbow by pulling it toward your own hip while maintaining forward pressure.
 
-- Hitchhiker escape: If the attacker has secured a strong armbar position, rotate your body by turning your thumb toward your own head and rolling over your trapped shoulder toward the attacker's legs. This rotation relieves the hyperextension pressure and allows you to extract your arm as you come to a kneeling position on the far side.
+- Hitchhiker escape: If the attacker has secured a strong armbar position but your elbow is still bent, rotate your body by turning your thumb toward your own head and rolling over your trapped shoulder toward the attacker's legs. This rotation relieves the hyperextension pressure and allows you to extract your arm as you come to a kneeling position on the far side. Once the arm is straight, do not roll: tap.
 
 - Turn and stack to guard: Rotate your body 90 degrees toward the attacker while clasping your hands together. Drive your weight forward to stack them, then use the stacking pressure to free your elbow and drive it to the mat beside their hip. Once your arm clears their hip line, immediately pass to side control or re-establish guard top position.
 

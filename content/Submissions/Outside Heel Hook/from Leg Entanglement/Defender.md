@@ -327,7 +327,7 @@ Clear the knee line by pushing the opponent's hips above your knee joint using h
 ### 2. Turning away from the opponent to escape, exposing the back
 
 - **Consequence**: Turning away increases the rotational angle available to the attacker for the outside heel hook and also exposes your back for a potential back take if they release the leg attack
-- **Correction**: Turn toward the opponent to reduce the available angle for outside rotation. If you must rotate, roll with the direction of the heel hook rotation, not away from the attacker.
+- **Correction**: Turn toward the opponent to reduce the available angle for outside rotation. If you must rotate, turn with the direction of the heel hook, not away from the attacker, and only before the heel turns. Once it turns, tap at once.
 
 ### 3. Waiting too long to tap when rotational pressure is being applied to the knee
 

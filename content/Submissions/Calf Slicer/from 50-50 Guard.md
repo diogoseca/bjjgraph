@@ -267,7 +267,7 @@ The technique carries significant injury risk due to simultaneous compression of
 
 - Use two-on-one grip fighting to strip foot control, then push off the attacker's hips and extract the trapped leg entirely from the entanglement
 
-- Roll toward the attacking leg to stack the attacker and reduce hip extension leverage, then use the scramble to disengage legs
+- Before the lock closes, roll toward the attacking leg to stack the attacker and reduce hip extension leverage, then use the scramble to disengage legs
 
 
 </section>

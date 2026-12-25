@@ -57,7 +57,7 @@ description: "For the Darce Choke from Leg Drag, your crossface makes them turn 
     {
       "@type": "HowToStep",
       "name": "Monitor opponent response and adjust angle",
-      "text": "Watch for tap signals including hand taps, foot taps, or verbal signals. If the opponent is defending effectively by posturing or creating space, adjust by tightening the grip, changing angle, or driving hips lower. If the choke is not producing effect after 8-10 seconds of sustained pressure, consider repositioning rather than forcing an ineffective angle.",
+      "text": "Watch for tap signals including hand taps, foot taps, or verbal signals. If the opponent is defending effectively by posturing or creating space, adjust by tightening the grip, changing angle, or driving hips lower. If no tap comes within a few seconds and they still fight, reposition rather than forcing an ineffective angle. If they go limp or quiet, let go at once.",
       "position": 7
     }
   ],
@@ -85,7 +85,7 @@ description: "For the Darce Choke from Leg Drag, your crossface makes them turn 
       "name": "What signs show your Darce has reached the point where they must tap or go out?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Key indicators include the opponent's defensive movements becoming weaker or more frantic, their face changing color, their grip strength on your arms weakening noticeably, and any gurgling or unusual breathing sounds. The opponent may also stop actively defending and become still. At this point, maintain awareness for a tap signal but also be prepared for unconsciousness without a tap. The transition from active defense to passive acceptance happens rapidly with blood chokes, so constant vigilance is essential."
+        "text": "Key indicators: no space is left on either side of the neck, their trapped arm cannot be pulled out, and their face changes color. Hold there, add nothing and wait for the tap. If their movements or their grip on your arms weaken, they gurgle or breathe strangely, or they become still, let go at once, without waiting for a tap: they are passing out. With blood chokes this happens rapidly, so constant vigilance is essential."
       }
     },
     {
@@ -335,7 +335,7 @@ Attacking the Darce choke from leg drag control requires precise timing and unde
 4. **Secure the figure-four grip**: With your threading arm through the neck-armpit channel, clasp the palm of your free hand against the bicep of the threading arm. Then place the threading hand behind the opponent's head or on their far shoulder. This creates the figure-four lock that distributes choking pressure across both carotid arteries. Ensure the opponent's near arm remains trapped inside the triangle formed by your arms and their neck. (Timing: 1-2 seconds to establish secure grip)
 5. **Transition body position for finishing angle**: Release your leg drag control on the lower body and begin walking your hips toward the opponent's head while sprawling your legs back. Your chest should drive into the opponent's upper back or shoulder area. The goal is to create a perpendicular angle to their spine where your choking arm can compress both carotid arteries simultaneously. Keep your elbows tight to your body throughout. (Timing: 2-3 seconds of controlled repositioning)
 6. **Apply finishing pressure**: With the grip locked and your body perpendicular, apply finishing pressure by driving your hips toward the mat while squeezing your elbows together. The primary pressure vector comes from your chest and hips driving into the opponent, not from arm squeezing alone. Walk slightly toward the opponent's head to increase compression. The choke should produce bilateral carotid compression within seconds. (Timing: 3-6 seconds to produce tap)
-7. **Monitor opponent response and adjust angle**: Watch for tap signals including hand taps, foot taps, or verbal signals. If the opponent is defending effectively by posturing or creating space, adjust by tightening the grip, changing angle, or driving hips lower. If the choke is not producing effect after 8-10 seconds of sustained pressure, consider repositioning rather than forcing an ineffective angle. (Timing: Ongoing until submission or decision to reposition)
+7. **Monitor opponent response and adjust angle**: Watch for tap signals including hand taps, foot taps, or verbal signals. If the opponent is defending effectively by posturing or creating space, adjust by tightening the grip, changing angle, or driving hips lower. If no tap comes within a few seconds and they still fight, reposition rather than forcing an ineffective angle. If they go limp or quiet, let go at once. (Timing: Ongoing until submission or decision to reposition)
 
 
 </section>

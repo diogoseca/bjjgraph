@@ -27,7 +27,7 @@ description: "Defend the heel hook from Inside Ashi-Garami with early recognitio
     {
       "@type": "HowToStep",
       "name": "Knee rotation toward attacker - turn trapped knee inward toward opponent to align leg with rotational direction and relieve ligament stress",
-      "text": "When rotational pressure is already being applied and you need to reduce stress on knee ligaments while working toward escape If successful: Relieves rotational stress on knee ligaments and creates alignment that reduces submission effectiveness, allowing time to work on grip stripping or leg extraction",
+      "text": "As soon as they reach for the heel, before the turn begins; once it turns, tap If successful: Relieves rotational stress on knee ligaments and creates alignment that reduces submission effectiveness, allowing time to work on grip stripping or leg extraction",
       "position": 2
     },
     {
@@ -75,7 +75,7 @@ description: "Defend the heel hook from Inside Ashi-Garami with early recognitio
       "name": "What are your options once they have the figure-four locked and begin rotating your heel?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At this late stage, your safest option is to tap immediately rather than risk ligament damage. If you choose to defend, turn your entire body toward the attacker to align your knee with the rotational force, reducing ligament stress. Simultaneously grip-fight the figure-four by attacking the wrist connection point. However, understand that late-stage escapes from a fully locked heel hook carry significant injury risk, and the cost-benefit analysis strongly favors tapping early and learning to defend earlier in the sequence."
+        "text": "At this late stage there is one: tap immediately. Turning your body toward the attacker and attacking the wrist connection of the figure-four belong before the heel turns. Late-stage escapes from a fully locked heel hook carry a high risk of injury, so tap early and learn to defend earlier in the sequence."
       }
     },
     {
@@ -265,7 +265,7 @@ The critical defensive window exists between the attacker's initial heel capture
 
 ### 2. Knee rotation toward attacker - turn trapped knee inward toward opponent to align leg with rotational direction and relieve ligament stress
 
-- **When to use**: When rotational pressure is already being applied and you need to reduce stress on knee ligaments while working toward escape
+- **When to use**: As soon as they reach for the heel, before the turn begins; once it turns, tap
 - **Targets**: [[Positions/Ashi Garami/Inside Ashi-Garami]]
 - **If successful**: Relieves rotational stress on knee ligaments and creates alignment that reduces submission effectiveness, allowing time to work on grip stripping or leg extraction
 - **Risk**: Turning too aggressively can expose your heel from a new angle or allow the attacker to transition to a different entanglement with better control
@@ -295,7 +295,7 @@ The critical defensive window exists between the attacker's initial heel capture
 <p class="section-subtitle">How do you escape Heel Hook from Inside Ashi-Garami?</p>
 
 - Strip the heel grip during C-grip to figure-four transition window, then retract your leg by sitting up and pushing attacker's hips away with your free leg to recover to closed guard or standing
-- Turn your entire body toward the attacker to align your knee with the rotational force, then use the created angle to backstep your trapped leg free while posting on your opposite hand for base
+- Before the heel turns, turn your entire body toward the attacker to align your knee with the rotational force, then use the created angle to backstep your trapped leg free while posting on your opposite hand for base
 
 
 </section>

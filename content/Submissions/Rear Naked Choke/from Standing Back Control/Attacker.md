@@ -45,13 +45,13 @@ description: "Your Rear Naked Choke from Standing Back Control needs chest on ba
     {
       "@type": "HowToStep",
       "name": "Apply progressive structural squeeze",
-      "text": "Expand your chest and squeeze your elbows together using your back muscles rather than pulling with arm strength. The compression comes from the structural closing of the figure-four. Keep your hips tight against the opponent to prevent them from creating downward space to escape.",
+      "text": "Expand your chest and squeeze your elbows together using your back muscles rather than pulling with arm strength. The compression comes from the structural closing of the figure-four. Keep your hips tight against the opponent to prevent them from creating downward space to escape. Once both sides of the neck are closed, add nothing and wait for the tap; open your arms at once when it comes, and also if they go limp or quiet, and hold their body so that they do not fall.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Manage the descent and finish",
-      "text": "If the opponent drops their weight or the finish is not immediate, follow them to the ground while maintaining the choking grip. Establish hooks during the descent and continue the squeeze from grounded back control. The transition often tightens the choke as the opponent's defensive options decrease with the mat behind them.",
+      "text": "If the opponent drops their weight or the finish is not immediate, follow them to the ground while maintaining the choking grip. Establish hooks during the descent and continue the squeeze from grounded back control. The transition often tightens the choke as the opponent's defensive options decrease with the mat behind them, so add nothing of your own once both sides of the neck are closed. If their whole weight suddenly hangs in your arms, they may have passed out: open the choke at once, just as you do at the tap, and lower them to the mat.",
       "position": 6
     }
   ],
@@ -95,7 +95,7 @@ description: "Your Rear Naked Choke from Standing Back Control needs chest on ba
       "name": "What tells you the standing RNC is on the carotids rather than the trachea?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A properly positioned blood choke produces steady bilateral pressure without significant pain complaints from the training partner. The opponent will feel lightheaded and their vision may narrow before feeling unable to breathe. If the opponent reports sharp pain in the throat, coughs, or gags, the forearm is likely on the trachea. The elbow should be centered on the sternum with the forearm blade sitting in the soft tissue lateral to the windpipe on the choking side."
+        "text": "A properly positioned blood choke produces steady bilateral pressure without significant pain complaints from the training partner. Do not wait for them to feel lightheaded: that comes late, just before they pass out. If the opponent reports sharp pain in the throat, coughs, or gags, the forearm is likely on the trachea. The elbow should be centered on the sternum with the forearm blade sitting in the soft tissue lateral to the windpipe on the choking side."
       }
     },
     {
@@ -269,8 +269,8 @@ Attacking the rear naked choke from standing back control requires coordinating 
 2. **Clear the defending hands**: Use the control arm (underhook side) to strip or redirect the opponent's nearest defending hand away from their neck. Drag their wrist across their body or pin it to their chest using two-on-one control momentarily. This creates the gap your choking arm needs to thread. (Timing: 1-2 seconds)
 3. **Thread the choking arm under the chin**: Slide the choking arm (overhook side) under the opponent's chin with the blade of your forearm crossing both carotid arteries. The forearm should sit in the groove between the chin and the collarbone. Keep your elbow centered on their sternum, not off to one side. (Timing: 1-2 seconds)
 4. **Secure the figure-four lock behind the head**: Place your choking hand on the bicep of your free arm. Bring your free hand behind the opponent's head and press it forward into the choking forearm. The lock should feel structural — your arms form a closed triangle around the neck with the head acting as a wedge. (Timing: 1-2 seconds)
-5. **Apply progressive structural squeeze**: Expand your chest and squeeze your elbows together using your back muscles rather than pulling with arm strength. The compression comes from the structural closing of the figure-four. Keep your hips tight against the opponent to prevent them from creating downward space to escape. (Timing: 2-4 seconds progressive)
-6. **Manage the descent and finish**: If the opponent drops their weight or the finish is not immediate, follow them to the ground while maintaining the choking grip. Establish hooks during the descent and continue the squeeze from grounded back control. The transition often tightens the choke as the opponent's defensive options decrease with the mat behind them. (Timing: 1-3 seconds)
+5. **Apply progressive structural squeeze**: Expand your chest and squeeze your elbows together using your back muscles rather than pulling with arm strength. The compression comes from the structural closing of the figure-four. Keep your hips tight against the opponent to prevent them from creating downward space to escape. Once both sides of the neck are closed, add nothing and wait for the tap; open your arms at once when it comes, and also if they go limp or quiet, and hold their body so that they do not fall. (Timing: 2-4 seconds progressive)
+6. **Manage the descent and finish**: If the opponent drops their weight or the finish is not immediate, follow them to the ground while maintaining the choking grip. Establish hooks during the descent and continue the squeeze from grounded back control. The transition often tightens the choke as the opponent's defensive options decrease with the mat behind them, so add nothing of your own once both sides of the neck are closed. If their whole weight suddenly hangs in your arms, they may have passed out: open the choke at once, just as you do at the tap, and lower them to the mat. (Timing: 1-3 seconds)
 
 
 </section>

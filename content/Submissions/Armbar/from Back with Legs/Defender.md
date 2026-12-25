@@ -33,7 +33,7 @@ description: "Defending the Armbar from Back with Legs, read the warnings: a hoo
     {
       "@type": "HowToStep",
       "name": "Roll forward over your trapped shoulder to relieve arm extension pressure",
-      "text": "When the armbar is nearly locked and turning into the attacker is no longer viable. The forward roll disrupts their hip alignment and may create space to extract the arm. If successful: You escape the armbar entirely and may end up in a scramble or top position if you follow through on the roll",
+      "text": "When turning into the attacker is no longer viable, and only while your arm is still bent. Once it is straight, do not roll: tap. The forward roll disrupts their hip alignment and may create space to extract the arm. If successful: You escape the armbar entirely and may end up in a scramble or top position if you follow through on the roll",
       "position": 3
     },
     {
@@ -286,7 +286,7 @@ The most critical defensive principle is urgency during the transition combined 
 
 ### 3. Roll forward over your trapped shoulder to relieve arm extension pressure
 
-- **When to use**: When the armbar is nearly locked and turning into the attacker is no longer viable. The forward roll disrupts their hip alignment and may create space to extract the arm.
+- **When to use**: When turning into the attacker is no longer viable, and only while your arm is still bent. Once it is straight, do not roll: tap. The forward roll disrupts their hip alignment and may create space to extract the arm.
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You escape the armbar entirely and may end up in a scramble or top position if you follow through on the roll
 - **Risk**: A prepared attacker will follow the roll and finish from the top, potentially ending in an even tighter armbar position
@@ -309,7 +309,7 @@ The most critical defensive principle is urgency during the transition combined 
 <p class="section-subtitle">How do you escape Armbar from Back with Legs?</p>
 
 - Turn into attacker and stack their hips during the transition phase before leg configuration is complete, driving forward to compress their space and nullify the armbar angle
-- Forward roll over the trapped shoulder when the armbar is partially locked, using momentum to disrupt the attacker's hip alignment and create scramble opportunities
+- Forward roll over the trapped shoulder while the arm is still bent, using momentum to disrupt the attacker's hip alignment and create scramble opportunities
 - Hitchhiker escape by rotating the thumb downward and turning belly-down, threading the elbow out between the attacker's legs while they lose the proper finishing angle
 - Hand clasping defense combined with systematic grip breaking of the attacker's wrist control, followed by arm extraction once their grip weakens from sustained effort
 

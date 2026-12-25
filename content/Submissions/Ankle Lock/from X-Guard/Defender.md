@@ -67,7 +67,7 @@ description: "Against the Ankle Lock from X-Guard, act when they drop their uppe
       "name": "They have a figure-four grip on your ankle — what is your defensive sequence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Begin boot defense by flexing your foot and pulling your toes toward your shin to create space between the Achilles tendon and the attacker's wrist blade. Simultaneously rotate your knee inward toward the attacker to reduce ankle extension leverage. With your free leg, post on the attacker's hip or bicep to create a frame preventing them from achieving full hip extension. If these defenses stall the submission, work to strip the figure-four grip by inserting your free hand between their clasped hands and peeling the top hand away. Throughout this sequence remain ready to tap immediately if pressure becomes dangerous to your ankle or Achilles tendon."
+        "text": "Begin boot defense by flexing your foot and pulling your toes toward your shin to create space between the Achilles tendon and the attacker's wrist blade. Simultaneously rotate your knee inward toward the attacker to reduce ankle extension leverage. With your free leg, post on the attacker's hip or bicep to create a frame preventing them from achieving full hip extension. If these defenses stall the submission, work to strip the figure-four grip by inserting your free hand between their clasped hands and peeling the top hand away. Do all this before their hips extend. Once the foot gives no more, tap at once: the Achilles tendon gives very little warning, so do not wait for pain."
       }
     },
     {

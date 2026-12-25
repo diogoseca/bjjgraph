@@ -186,7 +186,7 @@ Strategically, the high elbow variation is the primary answer to the chin tuck d
 
 - **Squeeze and contract**: With the elbow at maximum height, contract both arms and pull the opponent's head tightly into your ...
 
-- **Micro-adjust angle if resisted**: If the opponent survives the initial squeeze, walk your hips slightly toward the choking side to inc...
+- **Micro-adjust angle if resisted**: If the opponent is still fighting after the first squeeze, the choke is not closed yet: walk your hi...
 
 
 ### Common Mistakes
@@ -267,7 +267,7 @@ Strategically, the high elbow variation is the primary answer to the chin tuck d
 **Short choke high elbow from half guard top**: When the opponent has half guard and you are in guillotine control from top, thread the choking arm shallow and use elbow elevation combined with hip sprawl pressure to compress the neck against your own chest. Requires less depth than the full wrap. (When to use: When the opponent's half guard prevents full guard closure and you cannot achieve deep arm penetration)
 
 
-**Standing high elbow guillotine drop**: From standing guillotine control, elevate the elbow to the ceiling position and sit back to closed guard, using the fall and hip extension to generate finishing pressure. The momentum of the sit-back amplifies the choke tightening. (When to use: When you have the guillotine secured standing and the opponent is defending the standard finish by keeping their hips low and base wide)
+**Standing high elbow guillotine drop**: From standing guillotine control, elevate the elbow to the ceiling position and sit back to closed guard under control. Do not squeeze while you sit: their neck comes down with you and the choke tightens by itself. Finish slowly once you both lie still. (When to use: When you have the guillotine secured standing and the opponent is defending the standard finish by keeping their hips low and base wide)
 
 
 

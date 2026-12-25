@@ -286,7 +286,7 @@ Defending the heel hook from Inside Sankaku is one of the most urgent defensive 
 
 - Hip escape and leg extraction - create distance by pumping hips away from opponent while maintaining heel protection, then extract the trapped leg through the weakened entanglement once sufficient space is created
 - Counter-entangle to 50-50 Guard - thread your free leg into a 50-50 configuration around the opponent's leg to neutralize the dominant Inside Sankaku position into a symmetrical entanglement
-- Granby roll to guard recovery - perform a shoulder roll away from the opponent to create rotational escape momentum, extracting the leg during the inversion phase and recovering to turtle or guard
+- Granby roll to guard recovery, only while nobody holds your heel - perform a shoulder roll away from the opponent to create rotational escape momentum, extracting the leg during the inversion phase and recovering to turtle or guard
 
 
 </section>

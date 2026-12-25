@@ -192,7 +192,7 @@ Defending against the Kimura from S Mount is one of the most challenging defensi
 - Use your free hand to control the opponent's near hip, creating frames that enable hip escape movement
 - Time defensive actions to the opponent's grip transitions when their control is momentarily weakened
 - Hip escape toward opponent's legs to create distance and disrupt the perpendicular S Mount angle
-- Tap immediately if the figure-four is locked and rotation has begun past your comfortable range of motion
+- Tap immediately if the figure-four is locked and the rotation begins
 
 
 </section>

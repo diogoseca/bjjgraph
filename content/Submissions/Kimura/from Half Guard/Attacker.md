@@ -51,7 +51,7 @@ description: "From bottom Half Guard, your Kimura can finish, sweep or take the 
     {
       "@type": "HowToStep",
       "name": "Finish or Transition Based on Defense",
-      "text": "If opponent remains stationary and doesn't tap: stop at firm resistance (about 70-80% of the rotation), hold, and wait for the tap. If they turn into you to relieve pressure: release half guard, secure seat belt grip, and take the back. If they post their free hand to prevent rotation: use that posting as a pivot point to execute the Kimura sweep to top position. If they roll forward: follow them over, maintaining the Kimura grip and establishing top control or continuing submission in the scramble.",
+      "text": "If opponent remains stationary and doesn't tap: stop at firm resistance (about 70-80% of the rotation), hold, and wait for the tap. If they turn into you to relieve pressure: release half guard, secure seat belt grip, and take the back. If they post their free hand to prevent rotation: use that posting as a pivot point to execute the Kimura sweep to top position. If they roll forward: follow them over, maintaining the Kimura grip and establishing top control. Do not turn the arm while you both roll.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "From bottom Half Guard, your Kimura can finish, sweep or take the 
       "name": "Kimura: how long should shoulder rotation take in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum application time is 3-5 seconds of progressive, smooth rotation. This is critical because the shoulder joint is extremely vulnerable to sudden torque, and rapid application can cause rotator cuff tears, shoulder dislocation, or labral damage before the partner has time to recognize the danger and tap. Slow application in training protects your partner's long-term health while still teaching proper finishing mechanics. Competition speed is faster but should never involve jerking motions."
+        "text": "The minimum application time is 3-5 seconds of progressive, smooth rotation. This is critical because the shoulder joint is extremely vulnerable to sudden torque, and rapid application can cause rotator cuff tears, shoulder dislocation, or labral damage before the partner has time to recognize the danger and tap. Slow application in training protects your partner's long-term health while still teaching proper finishing mechanics. In competition too the turn stays this slow."
       }
     },
     {
@@ -293,7 +293,7 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 3. **Secure Figure-Four and Hip Connection**: Lock in the figure-four grip configuration with your palm-to-palm or wrist-to-wrist connection. Simultaneously close distance and reconnect your chest to their chest, eliminating space they could use to roll forward. Your half guard legs should be actively controlling their trapped leg. This hip-to-hip connection is critical - without it, they can granby roll forward and escape before you can apply pressure. (Timing: 1-2 seconds)
 4. **Walk Shoulders to Perpendicular Angle**: Using small hip movements and shoulder walking, begin to angle your body perpendicular to your opponent (creating an 'L' shape with your bodies). This changes the angle of attack on their shoulder joint and prepares multiple finishing options. Keep their elbow isolated close to their ribs throughout this movement. If they resist by driving into you, this creates the back take opportunity; if they pull away, it opens the sweep. (Timing: 2-3 seconds)
 5. **Create Shoulder Rotation Decision Point**: Begin applying slow, controlled rotation to their shoulder by pulling their wrist toward their back while keeping their elbow stationary near their ribs. In training, this rotation should be extremely progressive (3-5 seconds). The opponent faces a trilemma: defend the Kimura (exposing their back), base out with their free hand (opening sweep), or roll with the pressure (entering the submission sequence). Monitor their reactions carefully. (Timing: 3-5 seconds progressive application)
-6. **Finish or Transition Based on Defense**: If opponent remains stationary and doesn't tap: stop at firm resistance (about 70-80% of the rotation), hold, and wait for the tap. If they turn into you to relieve pressure: release half guard, secure seat belt grip, and take the back. If they post their free hand to prevent rotation: use that posting as a pivot point to execute the Kimura sweep to top position. If they roll forward: follow them over, maintaining the Kimura grip and establishing top control or continuing submission in the scramble. (Timing: Variable based on opponent response)
+6. **Finish or Transition Based on Defense**: If opponent remains stationary and doesn't tap: stop at firm resistance (about 70-80% of the rotation), hold, and wait for the tap. If they turn into you to relieve pressure: release half guard, secure seat belt grip, and take the back. If they post their free hand to prevent rotation: use that posting as a pivot point to execute the Kimura sweep to top position. If they roll forward: follow them over, maintaining the Kimura grip and establishing top control. Do not turn the arm while you both roll. (Timing: Variable based on opponent response)
 
 
 </section>
@@ -335,7 +335,7 @@ The **Kimura from Half Guard** is one of the most versatile shoulder locks in Br
 ### 1. Applying sudden or jerking rotation to the shoulder joint
 
 - **Consequence**: High risk of causing rotator cuff tear, shoulder dislocation, or labral damage. This is the most dangerous error in Kimura execution
-- **Correction**: Always apply rotation progressively over 3-5 seconds minimum in training. Smoothly increase pressure and monitor partner's reactions. In competition, faster application is acceptable but never jerking motions
+- **Correction**: Always apply rotation progressively over 3-5 seconds minimum in training. Smoothly increase pressure and monitor partner's reactions. In competition too the turn stays slow and stops at the first firm resistance
 
 ### 2. Losing hip connection while attempting the submission
 

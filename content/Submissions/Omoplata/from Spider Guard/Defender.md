@@ -39,7 +39,7 @@ description: "Defending the Omoplata from Spider Guard starts when one arm is pu
     {
       "@type": "HowToStep",
       "name": "Clasp hands together to prevent arm extension and buy time for escape",
-      "text": "Late stage - omoplata is established and you need to delay the finish while working an escape If successful: Prevents immediate tap and creates time window for other escape attempts or grip breaks",
+      "text": "Late stage - omoplata is established but there is no pressure on your shoulder yet; once there is and you cannot relieve it, tap If successful: Prevents immediate tap and creates time window for other escape attempts or grip breaks",
       "position": 4
     }
   ],
@@ -261,7 +261,7 @@ Defending the Omoplata from Spider Guard requires understanding both early preve
 
 ### 4. Clasp hands together to prevent arm extension and buy time for escape
 
-- **When to use**: Late stage - omoplata is established and you need to delay the finish while working an escape
+- **When to use**: Late stage - omoplata is established but there is no pressure on your shoulder yet; once there is and you cannot relieve it, tap
 - **Targets**: [[Positions/Omoplata Control]]
 - **If successful**: Prevents immediate tap and creates time window for other escape attempts or grip breaks
 - **Risk**: High - this is a stalling defense only, and skilled attackers will break the clasp through wrist locks or leverage
@@ -321,7 +321,7 @@ Disrupt the entry early by posturing aggressively and stripping the sleeve grip 
 ### 3. Allowing the torso to be flattened chest-down on the mat without fighting the pressure
 
 - **Consequence**: Once flattened, all escape options are eliminated and the omoplata finish becomes nearly inevitable
-- **Correction**: Fight the flattening pressure by keeping your knees under you and driving your hips upward. If you feel yourself being flattened, immediately initiate the forward roll before it is too late.
+- **Correction**: Fight the flattening pressure by keeping your knees under you and driving your hips upward. While they do not hold your far hip yet, roll forward at once. Once you are flattened and the shoulder is loaded, do not roll: tap.
 
 ### 4. Ignoring the early warning signs in spider guard and not addressing the asymmetric pull before the entry develops
 

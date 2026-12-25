@@ -33,7 +33,7 @@ description: "Two hands on your wrist in Turtle warn of the Belly Down Armbar. K
     {
       "@type": "HowToStep",
       "name": "Turn toward the trapped arm and bridge explosively into the attacker to disrupt the prone base and create a scramble",
-      "text": "When the belly-down position is already established and prevention is no longer possible — this is the last-resort escape If successful: You disrupt the attacker's prone base and create enough space to retract the arm or recover to closed guard as they lose the finishing angle",
+      "text": "When the belly-down position is established but your elbow is still bent; once the arm is straight, do not turn or bridge: tap If successful: You disrupt the attacker's prone base and create enough space to retract the arm or recover to closed guard as they lose the finishing angle",
       "position": 3
     }
   ],
@@ -85,7 +85,7 @@ description: "Two hands on your wrist in Turtle warn of the Belly Down Armbar. K
       "name": "Why does stacking fail against the belly down armbar, and what should you do instead?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Stacking works against the standard supine armbar because it disrupts the attacker's hip bridge and finishing angle when they are face-up. In the belly-down position, the attacker's weight already drives downward with gravity, so driving forward into them actually increases compression on your trapped arm rather than relieving it. Instead, turn toward your trapped arm and bridge laterally or roll into the attacker to disrupt their prone alignment. The effective defensive movement is rotational, aimed at breaking the angle between their hips and your elbow, not linear forward pressure."
+        "text": "Stacking works against the standard supine armbar because it disrupts the attacker's hip bridge and finishing angle when they are face-up. In the belly-down position, the attacker's weight already drives downward with gravity, so driving forward into them actually increases compression on your trapped arm rather than relieving it. Instead, turn toward your trapped arm and bridge laterally or roll into the attacker to disrupt their prone alignment. This works only while your elbow is still bent. Once the arm is straight, do not turn or bridge against it: tap."
       }
     }
   ]
@@ -274,7 +274,7 @@ Defending the belly down armbar from turtle requires maintaining the fundamental
 
 ### 3. Turn toward the trapped arm and bridge explosively into the attacker to disrupt the prone base and create a scramble
 
-- **When to use**: When the belly-down position is already established and prevention is no longer possible — this is the last-resort escape
+- **When to use**: When the belly-down position is established but your elbow is still bent; once the arm is straight, do not turn or bridge: tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You disrupt the attacker's prone base and create enough space to retract the arm or recover to closed guard as they lose the finishing angle
 - **Risk**: The turn can expose your arm to additional extension pressure if not executed with proper timing and commitment
@@ -308,7 +308,7 @@ Prevent arm isolation by maintaining tight elbows-to-knees turtle structure, or 
 
 ### → [[Positions/Closed Guard]]
 
-If caught in the belly-down position, turn toward the trapped arm and bridge explosively into the attacker to disrupt their prone base, creating enough space to retract the arm and recover to closed guard
+If caught in the belly-down position with your elbow still bent, turn toward the trapped arm and bridge explosively into the attacker to disrupt their prone base, creating enough space to retract the arm and recover to closed guard
 
 
 

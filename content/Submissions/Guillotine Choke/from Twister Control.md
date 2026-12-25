@@ -186,7 +186,7 @@ Strategically, this submission functions as a trap within the broader Twister sy
 
 - **Apply progressive choking pressure**: Curl your torso forward and pull your elbows toward your ribcage, using your entire upper body to co...
 
-- **Complete the finish**: Continue tightening by shrinking the space between your elbows and your body. If the opponent attemp...
+- **Complete the finish**: Tighten by shrinking the space between your elbows and your body until both sides of the neck are cl...
 
 
 ### Common Mistakes
@@ -250,7 +250,7 @@ Strategically, this submission functions as a trap within the broader Twister sy
 
 - Posture aggressively by driving hips forward and extending the spine to create space, then pull your head free from the loosened grip
 
-- Spin through toward the choking arm side to pass the opponent's legs and relieve neck pressure while transitioning to top position
+- Before the choke is sealed, spin through toward the choking arm side to pass the opponent's legs and relieve neck pressure while transitioning to top position
 
 
 </section>

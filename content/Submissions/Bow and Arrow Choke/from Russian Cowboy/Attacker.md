@@ -45,13 +45,13 @@ description: "With one hook already in from Russian Cowboy, the Bow and Arrow Ch
     {
       "@type": "HowToStep",
       "name": "Begin the extension and angle change",
-      "text": "Start falling to your back while simultaneously extending your hooking leg and pulling the pant grip toward your hip. Your body should angle perpendicular to the opponent's spine, creating a cross-body stretch. The collar grip pulls their head and neck in one direction while the leg hook and pant grip pull their lower body in the opposite direction, compressing both carotid arteries.",
+      "text": "Lower yourself slowly to your back, without falling, while extending your hooking leg and pulling the pant grip toward your hip. Your body should angle perpendicular to the opponent's spine, creating a cross-body stretch. The collar grip pulls their head and neck in one direction while the leg hook and pant grip pull their lower body in the opposite direction, compressing both carotid arteries.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Complete the bow-and-arrow stretch",
-      "text": "Fully extend your hooking leg while arching your back slightly and pulling the collar grip toward your own hip. The opponent's body should form a bow shape with your grips as the string. Apply steady, progressive pressure rather than jerking. Squeeze your knees together to prevent the opponent from rotating out. Monitor for tap signals throughout the entire finishing sequence and release immediately upon any tap indication.",
+      "text": "Fully extend your hooking leg while arching your back slightly and pulling the collar grip toward your own hip. The opponent's body should form a bow shape with your grips as the string. Apply steady, progressive pressure rather than jerking. Squeeze your knees together to prevent the opponent from rotating out. Monitor for tap signals throughout the entire finishing sequence and release immediately upon any tap indication, or if they go limp. Once both sides of the neck are closed, hold and add nothing.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "With one hook already in from Russian Cowboy, the Bow and Arrow Ch
       "name": "From Russian Cowboy, what shows this is a blood choke, not a windpipe crush or jaw crank?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A properly set blood choke shows these indicators: the collar grip sits behind the neck at the seam rather than on the front lapel, the forearm crosses diagonally across both sides of the neck without pressing directly on the Adam's apple, and the opponent's face reddens noticeably within seconds. If the opponent is coughing or their jaw is being forced sideways, the grip is too shallow or misaligned. The stretch should feel smooth and progressive, with the opponent's resistance fading steadily rather than them fighting through pain."
+        "text": "A properly set blood choke shows these indicators: the collar grip sits behind the neck at the seam rather than on the front lapel, the forearm crosses diagonally across both sides of the neck without pressing directly on the Adam's apple, and the opponent's face reddens noticeably within seconds. If the opponent is coughing or their jaw is being forced sideways, the grip is too shallow or misaligned. The stretch should feel smooth and progressive, without pain in the jaw or throat. If the opponent's resistance fades, let go at once: they are passing out."
       }
     },
     {
@@ -270,8 +270,8 @@ Attacking with the Bow and Arrow Choke from Russian Cowboy leverages the pre-exi
 2. **Secure the cross-collar grip**: With your top arm (over the shoulder), reach across the opponent's neck and feed your hand four fingers deep into the far-side collar, palm facing up. The grip should sit behind the neck at the collar seam, not on the lapel near the chest. Pull the collar material tight to eliminate slack before proceeding to the next phase. (Timing: 3-5 seconds)
 3. **Transition choking elbow across the neck**: Draw your gripping elbow across the front of the opponent's throat, pulling the collar tight against both sides of their neck. Your forearm should create a diagonal line from the far collar to your own chest. Simultaneously tighten your seatbelt connection with the underhook arm to prevent the opponent from turning into you during the grip adjustment. (Timing: 1-2 seconds)
 4. **Secure pant or hip control**: Release your underhook and grip the opponent's far-side pant leg near the knee, or hook their hip with your free hand. This grip creates the second anchor point needed for the bow-and-arrow stretch. Without this control, the opponent can rotate their hips toward you and collapse the choking angle. Grip firmly at the knee crease for maximum leverage. (Timing: 1-2 seconds)
-5. **Begin the extension and angle change**: Start falling to your back while simultaneously extending your hooking leg and pulling the pant grip toward your hip. Your body should angle perpendicular to the opponent's spine, creating a cross-body stretch. The collar grip pulls their head and neck in one direction while the leg hook and pant grip pull their lower body in the opposite direction, compressing both carotid arteries. (Timing: 2-3 seconds)
-6. **Complete the bow-and-arrow stretch**: Fully extend your hooking leg while arching your back slightly and pulling the collar grip toward your own hip. The opponent's body should form a bow shape with your grips as the string. Apply steady, progressive pressure rather than jerking. Squeeze your knees together to prevent the opponent from rotating out. Monitor for tap signals throughout the entire finishing sequence and release immediately upon any tap indication. (Timing: 3-5 seconds to finish)
+5. **Begin the extension and angle change**: Lower yourself slowly to your back, without falling, while extending your hooking leg and pulling the pant grip toward your hip. Your body should angle perpendicular to the opponent's spine, creating a cross-body stretch. The collar grip pulls their head and neck in one direction while the leg hook and pant grip pull their lower body in the opposite direction, compressing both carotid arteries. (Timing: 2-3 seconds)
+6. **Complete the bow-and-arrow stretch**: Fully extend your hooking leg while arching your back slightly and pulling the collar grip toward your own hip. The opponent's body should form a bow shape with your grips as the string. Apply steady, progressive pressure rather than jerking. Squeeze your knees together to prevent the opponent from rotating out. Monitor for tap signals throughout the entire finishing sequence and release immediately upon any tap indication, or if they go limp. Once both sides of the neck are closed, hold and add nothing. (Timing: 3-5 seconds to finish)
 
 
 </section>

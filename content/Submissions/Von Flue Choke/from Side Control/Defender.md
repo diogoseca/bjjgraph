@@ -93,7 +93,7 @@ description: "Defending the Von Flue Choke from Side Control starts by letting g
       "name": "Guillotine, they pass: what do you feel that warns of a Von Flue?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You feel the passing opponent drive their shoulder and jaw into the side of your neck that your own arm does not cover, with rising pressure on that carotid and sudden light-headedness — a sign your guillotine has become the seal on your own choke."
+        "text": "You feel the passing opponent drive their shoulder and jaw into the side of your neck that your own arm does not cover, with rising pressure on that carotid — a sign your guillotine has become the seal on your own choke. Let go of the grip at once; do not wait to feel light-headed."
       }
     }
   ]

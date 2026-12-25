@@ -27,7 +27,7 @@ description: "Defend and escape the Neck Crank from Mounted Crucifix in BJJ. Rec
     {
       "@type": "HowToStep",
       "name": "Explosive bridge timed with attacker's grip transition to disrupt balance and loosen arm traps",
-      "text": "When attacker shifts weight forward to reach for your head, momentarily compromising their base If successful: Disrupts the grip attempt and may create enough space to begin arm extraction from loosened leg control",
+      "text": "When attacker shifts weight forward to reach for your head, momentarily compromising their base; once your head is held and pressed, do not bridge, tap If successful: Disrupts the grip attempt and may create enough space to begin arm extraction from loosened leg control",
       "position": 2
     },
     {
@@ -200,7 +200,7 @@ Defending the neck crank from mounted crucifix is among the most challenging def
 
 ### 2. Explosive bridge timed with attacker's grip transition to disrupt balance and loosen arm traps
 
-- **When to use**: When attacker shifts weight forward to reach for your head, momentarily compromising their base
+- **When to use**: When attacker shifts weight forward to reach for your head, momentarily compromising their base; once your head is held and pressed, do not bridge, tap
 - **Targets**: [[Positions/Mount/Mounted Crucifix]]
 - **If successful**: Disrupts the grip attempt and may create enough space to begin arm extraction from loosened leg control
 - **Risk**: Failed bridge expends significant energy and may result in deeper control if attacker rides the movement
@@ -223,7 +223,7 @@ Defending the neck crank from mounted crucifix is among the most challenging def
 <p class="section-subtitle">How do you escape Neck Crank from Mounted Crucifix?</p>
 
 - Extract one arm through hip movement, use it to frame against attacker's head grip, then shrimp to recover half guard or closed guard
-- Explosive bridge to create space, turn to turtle position with arms freed during the scramble, then rebuild guard from turtle
+- While no grip holds your head: explosive bridge to create space, turn to turtle position with arms freed during the scramble, then rebuild guard from turtle
 
 
 </section>

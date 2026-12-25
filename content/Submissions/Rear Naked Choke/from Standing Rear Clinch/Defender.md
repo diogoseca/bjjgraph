@@ -39,7 +39,7 @@ description: "Defending the Rear Naked Choke from Standing Rear Clinch means fig
     {
       "@type": "HowToStep",
       "name": "Controlled drop to turtle with chin protection",
-      "text": "When standing defense is failing and the choke is partially locked, changing the angle and accessing ground-based defensive tools with better leverage If successful: Changes the choke angle and body dynamics, often loosening the figure-four during the transition and providing mat-based leverage for grip fighting",
+      "text": "When standing defense is failing and the figure-four is not locked yet, changing the angle and accessing ground-based defensive tools with better leverage If successful: Changes the choke angle and body dynamics, often loosening the figure-four during the transition and providing mat-based leverage for grip fighting",
       "position": 4
     }
   ],
@@ -75,7 +75,7 @@ description: "Defending the Rear Naked Choke from Standing Rear Clinch means fig
       "name": "The figure-four is locked behind your head standing; what defensive options remain?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "With a locked figure-four, options narrow significantly but are not zero. Pull down on the choking arm wrist with two-on-one grip to create any space between the forearm and your carotid arteries, buying time. Simultaneously, tuck your chin as deep as possible into the crook of their elbow to place your chin bone against their forearm, creating a bony barrier. Execute a controlled drop to the ground to change the angle and potentially loosen the lock during the transition. On the ground, work to turn toward the choking arm side to reduce the compression angle. If none of these work and the choke is fully sunk, tap immediately—there is no shame in tapping to a fully locked standing RNC, and the risk of injury or unconsciousness from a standing position makes late taps extremely dangerous."
+        "text": "With a locked figure-four you have one try, before the squeeze comes. Pull down on the choking arm wrist with two-on-one grip to create any space between the forearm and your carotid arteries, buying time. Simultaneously, tuck your chin as deep as possible into the crook of their elbow to place your chin bone against their forearm, creating a bony barrier. Do not drop to the ground now: your own weight would hang in the choke. If this does not ease the pressure at once, tap immediately—there is no shame in tapping to a fully locked standing RNC, and the risk of injury or unconsciousness from a standing position makes late taps extremely dangerous."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defending the Rear Naked Choke from Standing Rear Clinch means fig
       "name": "They pull you backward while choking from standing; how do you use that momentum defensively?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rather than fighting against their backward pull, use the momentum to execute a controlled sit-through or roll. As they pull you backward, sit your hips down and to one side, transitioning to a seated or turtle position where you have better defensive leverage and the choke angle changes. Alternatively, drive backward explosively into them to disrupt their base and potentially cause them to stumble or release the choke to catch their balance. The backward pull actually creates an opportunity because the opponent is momentarily committed to one direction, making lateral movement or level changes more effective as counters."
+        "text": "Rather than fighting against their backward pull, use the momentum to execute a controlled sit-through or roll. As they pull you backward, sit your hips down and to one side, transitioning to a seated or turtle position where you have better defensive leverage and the choke angle changes. Alternatively, drive backward explosively into them to disrupt their base and potentially cause them to stumble or release the choke to catch their balance. The backward pull actually creates an opportunity because the opponent is momentarily committed to one direction, making lateral movement or level changes more effective as counters. All this belongs before the figure-four is locked. Once it is locked, do not drop or fall: your weight would hang in the choke. Tap."
       }
     },
     {
@@ -99,7 +99,7 @@ description: "Defending the Rear Naked Choke from Standing Rear Clinch means fig
       "name": "As defender, how do you tell carotid compression from a tracheal crush, and why does it matter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Carotid compression produces a feeling of pressure on the sides of the neck, progressive lightheadedness, narrowing of vision, and a sensation of the head filling with pressure—often with minimal pain initially. A tracheal crush produces sharp pain in the center of the throat, difficulty breathing, coughing, and gagging sensations. The distinction matters critically for defensive urgency: carotid compression can cause unconsciousness in 6-10 seconds with little warning, meaning you have a very narrow window to escape or tap. A tracheal choke is extremely uncomfortable but takes significantly longer to produce unconsciousness, giving you more time to work defensive escapes. If you feel the hallmarks of carotid compression—lightheadedness, vision changes, head pressure—your defensive timeline is measured in single-digit seconds."
+        "text": "Carotid compression produces a feeling of pressure on the sides of the neck, progressive lightheadedness, narrowing of vision, and a sensation of the head filling with pressure—often with minimal pain initially. A tracheal crush produces sharp pain in the center of the throat, difficulty breathing, coughing, and gagging sensations. Both need a tap, for different reasons. Carotid compression can put you out in 6-10 seconds with little warning, so tap at the pressure on both sides and do not wait to feel lightheaded. Pressure on the windpipe takes longer to put you out, but it can injure the throat before that, so do not use the time to hold out: if one try does not take it off, tap."
       }
     }
   ]
@@ -297,7 +297,7 @@ Defending the Standing RNC from Rear Clinch demands immediate recognition of the
 
 ### 4. Controlled drop to turtle with chin protection
 
-- **When to use**: When standing defense is failing and the choke is partially locked, changing the angle and accessing ground-based defensive tools with better leverage
+- **When to use**: When standing defense is failing and the figure-four is not locked yet, changing the angle and accessing ground-based defensive tools with better leverage
 - **Targets**: [[Positions/Standing Rear Clinch]]
 - **If successful**: Changes the choke angle and body dynamics, often loosening the figure-four during the transition and providing mat-based leverage for grip fighting
 - **Risk**: Opponent may follow to ground and consolidate grounded back control with hooks, trading the standing choke threat for a more stable controlling position

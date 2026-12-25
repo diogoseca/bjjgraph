@@ -248,7 +248,7 @@ This submission carries extreme injury risk due to the knee's limited rotational
 
 - Strip the heel grip during C-grip to figure-four transition window, then retract your leg by sitting up and pushing attacker's hips away with your free leg to recover to closed guard or standing
 
-- Turn your entire body toward the attacker to align your knee with the rotational force, then use the created angle to backstep your trapped leg free while posting on your opposite hand for base
+- Before the heel turns, turn your entire body toward the attacker to align your knee with the rotational force, then use the created angle to backstep your trapped leg free while posting on your opposite hand for base
 
 
 </section>
@@ -265,7 +265,7 @@ This submission carries extreme injury risk due to the knee's limited rotational
 **Chest-to-Chest Heel Hook**: Variation where the attacker brings their chest over the opponent's shin before applying the heel hook, adding weight-based control that prevents the defender from sitting up or rotating their body to relieve pressure. (When to use: When the opponent is actively trying to sit up and hand-fight to strip your heel grip)
 
 
-**Falling Heel Hook**: The attacker falls to their side away from the opponent while maintaining heel grip, using bodyweight and gravity to generate rotational torque rather than relying on arm and grip strength alone. Creates a powerful finishing angle. (When to use: When the opponent has strong posture and you need additional leverage to complete the submission)
+**Falling Heel Hook**: The attacker lowers to their side, away from the opponent, with the heel held still. Never fall with the heel in your grip: the whole weight goes into the knee before anybody can tap. Only when you lie still do you turn slowly with the body instead of the arms, and stop at the first resistance. (When to use: When the opponent has strong posture and you need additional leverage to complete the submission)
 
 
 
