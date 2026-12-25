@@ -29651,7 +29651,7 @@ Corrections to authored text, one commit per group. Every old text had to stand 
 
 **The empty form of a new move** gave its attacker and defender a finished sentence, "How to execute X in BJJ", so no check ever asked for a real one: that is where the formula came from. Both scripts that write such a form (`regenerate_content_json.py`, `explode_graph_connections.py`) now write a TODO there, as they do everywhere else in it.
 
-## v1.426.3 — A page's own description goes out as written (25 Dec 2026)
+## v1.427.3 — A page's own description goes out as written (25 Dec 2026)
 
 Quartz's Description plugin puts every description through the rule it needs for text taken from the body: " ..." after a first sentence of 150 characters or more, whether or not anything follows, no sentence after the one that crosses 150, a full stop at the end, no scheme on a link. The descriptions are 140 to 160 characters now, so a complete sentence often reaches 150: 470 of the 4,539 pages closed with "reviewing your rounds. ..." in the search snippet, the share card and the X card. None had lost a word. One more, the old tree page, had got a full stop nobody wrote.
 

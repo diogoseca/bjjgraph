@@ -18,7 +18,7 @@
 // arguments. Test 1 derives the expected word count FROM that number rather than hard-coding the
 // answer, so the rule is what is asserted.
 //
-// SINCE v1.426.3 THE RULE IS FOR BODY TEXT ONLY. `DescriptionAsWritten` puts a page's own
+// SINCE v1.427.3 THE RULE IS FOR BODY TEXT ONLY. `DescriptionAsWritten` puts a page's own
 // (frontmatter) description back after the plugin's step. Until then 470 of 4,539 pages closed a
 // complete description with " ...", and two cases here pinned that treatment of an authored text
 // (a full stop added, a link's scheme stripped). They say the opposite now.
@@ -35,18 +35,18 @@
 //
 // MUTANTS RUN, all killed, `description.ts` restored byte-identical after each and confirmed by
 // `npm run validate:frozen-surfaces`:
-//   (DS-A to DS-H: the plugin's own rule, numbered as the tests stood before v1.426.3)
+//   (DS-A to DS-H: the plugin's own rule, numbered as the tests stood before v1.427.3)
 //   DS-A  `descriptionLength` 150 -> 5                      -> RED (test 1)  <- the known survivor
 //   DS-B  `descriptionLength` 150 -> 500                    -> RED (test 1)
 //   DS-C  branch A's `finalDesc.push("...")` removed        -> RED (test 2)
 //   DS-D  branch B's `.` re-append removed                  -> RED (test 3)
 //   DS-E  `frontMatterDescription ?? text` -> `text`        -> RED (test 4)
-//         SURVIVES since v1.426.3: the page's own words come back whatever the plugin chose, so
+//         SURVIVES since v1.427.3: the page's own words come back whatever the plugin chose, so
 //         this mutant changes no output any more.
 //   DS-F  `escapeHTML(...)` dropped from `text`             -> RED (test 5)
 //   DS-G  `replaceExternalLinks` default true -> false      -> RED (test 6)
 //   DS-H  Description moved BEFORE SchemaExtractor in quartz.config.ts -> RED (test 7)
-// and of `DescriptionAsWritten` (v1.426.3), each RED on the cases named:
+// and of `DescriptionAsWritten` (v1.427.3), each RED on the cases named:
 //   its step removed, or run before the plugin's own  -> the four "EXACTLY AS WRITTEN" cases
 //   its step without `?? file.data.description`       -> tests 1 to 3 and "THE SAME TEXT AS A BODY"
 //   its text cut at 150 characters                    -> "one long sentence", "a sentence after ..."
