@@ -637,8 +637,8 @@ arrowheads. None on other lines or while a move travels.
 **What is lit (v1.427.1).** The moves a place's hand deals, by share against the likeliest;
 others listed stay faint. One filter, `_dealt`, for hand and map (`_plays`).
 
-**Out of sight** (`edge-line.src.js`), linked dots stand where lines leave the map; touching, a number
-(full: dealt).
+**Out of sight** (`edge-line.src.js`) linked dots stand where lines leave; touching ones, a number
+(filled: dealt).
 
 ---
 
@@ -662,7 +662,7 @@ frame; words: only reduced motion, high contrast.
 **The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one zoom, 2.4 s from the
 pick, landing at rest. **The first opening turns about its place** ("/" and a place's own page): the whole
 map glides once, unlit, till its place stands where it ends (0.9 s), then lights, named; only the
-distance changes. **Its board comes once**: hand, film and article together, placed
+distance changes. **Its board comes once**: hand, film, article together, placed
 by the reader; an article later than 0.8 s leaves its room empty; reduced motion: no flight.
 **A restart** breathes out while the old board fades, its article held; the named node holds until the reader section
 mounts, then rises into the band in 0.8 s; **the name is one text**
