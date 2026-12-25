@@ -124,7 +124,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Direct Rotation Belly Down",
-      "description": "From mounted crucifix with arm fully isolated, slide hips past the shoulder and rotate directly to prone position over the trapped arm. The legs maintain arm control throughout the rotation, and the finish occurs as soon as the chest faces the mat.",
+      "description": "From mounted crucifix with arm fully isolated, slide hips past the shoulder and rotate directly to prone position over the trapped arm. The legs maintain arm control throughout the rotation, and the finish begins only once you lie still with your chest to the mat, slowly.",
       "when_to_use": "When the isolated arm is fully extended and the opponent cannot retract it due to leg entanglement"
     },
     {
@@ -148,7 +148,7 @@
       "Pinch knees tightly around the upper arm to prevent the defender from bending the elbow during transition",
       "Keep the wrist secured at your chest with both hands as you rotate to prevent grip breaks",
       "Apply extension by pressing your hips down rather than pulling the arm—hip drive generates far more force with less effort",
-      "Control the opponent's shoulder rotation by pressing your belly weight onto the back of their trapped arm"
+      "Control the opponent's shoulder rotation with your knees closed around the upper arm, not with your weight on the arm"
     ],
     "setup_requirements": [
       "Established mounted crucifix with at least one arm fully isolated by your legs",
@@ -185,7 +185,7 @@
       {
         "step_number": 5,
         "action": "Secure the finishing grip",
-        "description": "With the arm trapped belly-down, adjust your grip so both hands control the wrist with their thumb pointing toward the ceiling. Pull the wrist tight against your lower chest or upper abdomen. Confirm the elbow joint is positioned against the sharp edge of your pelvic bone or lower abdomen—this is your fulcrum point for the break.",
+        "description": "With the arm trapped belly-down, adjust your grip so both hands control the wrist with their thumb pointing toward the ceiling. Pull the wrist tight against your lower chest or upper abdomen. Confirm the elbow joint is positioned against the sharp edge of your pelvic bone or lower abdomen—this is your fulcrum point for the finish.",
         "timing": "1-2 seconds"
       },
       {
@@ -289,7 +289,7 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the belly down armbar from mounted crucifix primarily attack?",
-        "answer": "The primary target is the elbow joint, specifically hyperextending it past its natural range of motion. The ulnar collateral ligament and the joint capsule bear the greatest stress. The belly down angle directs force through the posterior aspect of the elbow joint, with the attacker's pelvic bone serving as the fulcrum against the olecranon process. Secondary stress occurs on the biceps tendon as it resists the forced extension.",
+        "answer": "The primary target is the elbow joint, straightening it to the end of its range of motion. The ulnar collateral ligament and the joint capsule bear the greatest stress. The belly down angle directs force through the posterior aspect of the elbow joint, with the attacker's pelvic bone serving as the fulcrum against the olecranon process. Secondary stress occurs on the biceps tendon as it resists the forced extension.",
         "safety_critical": false,
         "answer_line": "Elbow joint hyperextension",
         "distractors": {
@@ -319,7 +319,7 @@
       },
       {
         "question": "What are the critical safety considerations when applying extension in the belly down position?",
-        "answer": "The belly down position generates force far exceeding what is needed to damage the elbow, so extension must be applied slowly and progressively using gradual hip pressure. Never jerk or spike the arm. The prone position muffles verbal taps, so be alert for foot taps on the mat and any unusual vocalization. Release immediately on any tap signal—even a suspected one—because re-establishing the position is easy but joint damage is irreversible. In training, apply at roughly 25% of the speed you could use.",
+        "answer": "The belly down position generates force far exceeding what is needed to damage the elbow, so extension must be applied slowly and progressively using gradual hip pressure. Never jerk or spike the arm. The prone position muffles verbal taps, so be alert for foot taps on the mat and any unusual vocalization. Release immediately on any tap signal—even a suspected one—because re-establishing the position is easy but joint damage is irreversible. Apply it at a quarter of the speed you could use, or slower.",
         "safety_critical": true,
         "answer_line": "Extend slowly, watch for any tap",
         "distractors": {
@@ -379,7 +379,7 @@
       },
       {
         "question": "Which signs show the armbar is at the breaking point so you should ease off in training?",
-        "answer": "Watch for the opponent's body stiffening as they resist the extension, increased breathing rate or holding breath, any involuntary flinch or jerk in their trapped arm, and their free hand reaching toward the trapped arm or tapping their own body. The elbow will reach full extension with visible straightening of the arm, and any pressure beyond this point risks ligament damage. In training, ease off at full extension and give adequate time for the tap—the submission is proven at full extension, not beyond it.",
+        "answer": "Watch for the opponent's body stiffening as they resist the extension, increased breathing rate or holding breath, any involuntary flinch or jerk in their trapped arm, and their free hand reaching toward the trapped arm or tapping their own body. The elbow will reach full extension with visible straightening of the arm, and any pressure beyond this point risks ligament damage. Stop at full extension and give adequate time for the tap—the submission is proven at full extension, not beyond it.",
         "safety_critical": true,
         "answer_line": "Arm straightens, body stiffens",
         "distractors": {
@@ -409,7 +409,7 @@
       },
       {
         "question": "What base adjustments stop them from rolling you once you are belly down?",
-        "answer": "Spread both legs wide to create a stable tripod base, driving your toes into the mat for anchor points. Your knees should be off the mat with weight distributed through your toes and your pelvis. If the opponent attempts to roll toward you, post your far leg out further to widen the base. If they roll away, follow with your hips and maintain the extension angle. The wider your base, the more force is required to displace you—narrow legs are the primary reason attackers get rolled from belly down.",
+        "answer": "Spread both legs wide to create a stable tripod base, driving your toes into the mat for anchor points. Your knees should be off the mat with weight distributed through your toes and your pelvis. If the opponent attempts to roll toward you, post your far leg out further to widen the base. If they roll away, follow with your hips and do not press on the elbow until you both lie still. The wider your base, the more force is required to displace you—narrow legs are the primary reason attackers get rolled from belly down.",
         "safety_critical": false,
         "answer_line": "Wide base, toes anchored down",
         "distractors": {
@@ -466,7 +466,7 @@
       "Recognize the attack during the transition phase—once belly down is established, escape probability drops dramatically",
       "Keep your elbow bent and tight to your body whenever you feel the attacker adjusting for arm isolation",
       "Turn toward the attacker during the rotation to prevent them from completing the prone position",
-      "If caught belly down, address the grip first—clasping hands or gripping your own gi buys time",
+      "If caught belly down with your elbow still bent, clasp your hands or grip your own gi at once; when the arm is straight, tap",
       "Never extend your arm to push away from mounted crucifix—extended arms are the primary target"
     ],
     "recognition_cues": [
@@ -624,7 +624,7 @@
       {
         "phase": "Phase 4: Full Resistance Survival",
         "focus": "Defending against committed attacks",
-        "description": "Full resistance positional sparring starting from mounted crucifix with the attacker pursuing the belly down armbar. Practice surviving the transition and escaping to any safer position. Goal is extending survival time and increasing escape rate against progressively skilled attackers."
+        "description": "Full resistance positional sparring starting from mounted crucifix with the attacker pursuing the belly down armbar. Practice escaping to any safer position before the arm is straight. When it is straight, tap at once; that is part of the drill."
       }
     ],
     "clips": [

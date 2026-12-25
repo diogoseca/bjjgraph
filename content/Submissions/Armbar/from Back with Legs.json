@@ -223,13 +223,13 @@
       {
         "counter": "Rolling forward over their trapped shoulder to relieve pressure",
         "effectiveness": "Medium",
-        "your_response": "Anticipate the roll by keeping your top leg heavy across their face and your bottom leg hooked under their far shoulder. If they commit to rolling, follow the roll while maintaining wrist control and re-establish the position on top. Some advanced practitioners will allow the roll and finish the armbar from the top position.",
+        "your_response": "Anticipate the roll by keeping your top leg heavy across their face and your bottom leg hooked under their far shoulder. If they commit to rolling, follow the roll with wrist control only and let the arm bend. Close it again slowly once you both lie still.",
         "targets_outcome": "Back Control/Top"
       },
       {
         "counter": "Grabbing their own gi lapel or belt to create a defensive grip",
         "effectiveness": "Low",
-        "your_response": "This grip only delays the inevitable if you have proper position. Continue to extend their arm and elevate your hips. The defensive grip will break under sufficient hip pressure, or you can attack the fingers to break the grip before applying full extension pressure.",
+        "your_response": "This grip only delays the inevitable if you have proper position. Peel the fingers first, with the hips still; if the grip opens under hip pressure, the arm shoots straight. Only then extend slowly.",
         "targets_outcome": "Back Control/Top"
       },
       {
@@ -583,7 +583,7 @@
     "escape_paths": [
       "Turn into attacker and stack their hips during the transition phase before leg configuration is complete, driving forward to compress their space and nullify the armbar angle",
       "Forward roll over the trapped shoulder while the arm is still bent, using momentum to disrupt the attacker's hip alignment and create scramble opportunities",
-      "Hitchhiker escape by rotating the thumb downward and turning belly-down, threading the elbow out between the attacker's legs while they lose the proper finishing angle",
+      "Hitchhiker escape, while the elbow is still bent, by rotating the thumb downward and turning belly-down, threading the elbow out between the attacker's legs while they lose the proper finishing angle",
       "Hand clasping defense combined with systematic grip breaking of the attacker's wrist control, followed by arm extraction once their grip weakens from sustained effort"
     ],
     "favorable_outcomes": [
@@ -686,7 +686,7 @@
       },
       {
         "question": "How does the forward roll escape work mechanically, and what is its primary risk?",
-        "answer": "The forward roll works by rotating your body over your trapped shoulder in the direction the arm is extended. This rotation disrupts the attacker's hip alignment because their hips were positioned perpendicular to your original body angle. As you roll, their legs lose the optimal squeezing angle and their hip extension becomes misaligned with your elbow. The primary risk is that a prepared attacker will maintain wrist control throughout the roll and simply finish the armbar from the new top position, potentially with even tighter control since gravity now assists their hip extension. This escape works best against opponents who do not anticipate it and release pressure during the roll.",
+        "answer": "The forward roll works by rotating your body over your trapped shoulder in the direction the arm is extended. This rotation disrupts the attacker's hip alignment because their hips were positioned perpendicular to your original body angle. As you roll, their legs lose the optimal squeezing angle and their hip extension becomes misaligned with your elbow. The primary risk is that a prepared attacker will maintain wrist control throughout the roll and simply finish the armbar from the new top position, potentially with even tighter control since gravity now assists their hip extension. This escape works best against opponents who do not anticipate it and release pressure during the roll. Roll only while your arm is still bent; once it is straight, tap.",
         "safety_critical": false,
         "answer_line": "Roll over shoulder; risk belly-down",
         "distractors": {
@@ -714,7 +714,7 @@
       {
         "phase": "Phase 3: Timed Defensive Windows",
         "focus": "Matching the correct defense to each phase of the submission",
-        "description": "Partner initiates the armbar at 50% speed and resistance. Practice selecting the appropriate defense based on how far the submission has progressed: early phase uses turning in, mid-phase uses grip defense and leg clearing, late phase uses forward roll or tap. Develops decision-making under increasing pressure and teaches when each defense is still viable versus when it is too late."
+        "description": "Partner initiates the armbar at 50% speed and resistance. Practice selecting the appropriate defense based on how far the submission has progressed: early phase uses turning in, mid-phase uses grip defense and leg clearing, late phase uses the forward roll only while the arm is still bent, and otherwise the tap. Develops decision-making under increasing pressure and teaches when each defense is still viable versus when it is too late."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",

@@ -191,7 +191,7 @@
         "step_number": 6,
         "action": "Apply controlled rotational pressure for the finish",
         "description": "Execute the paint-brush rotation by driving the opponent's wrist toward their back and spine while keeping their elbow pinned. Turn slowly and smoothly to the first firm resistance in the shoulder; stop there, hold and wait for the tap. The rotation loads the rotator cuff and shoulder capsule. Let go immediately upon feeling or hearing any tap signal.",
-        "timing": "3-5 seconds of controlled rotation in training"
+        "timing": "3-5 seconds of controlled rotation"
       }
     ],
     "common_counters": [
@@ -277,7 +277,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Gift Wrap primarily attack?",
-        "answer": "The Kimura primarily attacks the shoulder joint complex — the rotator cuff, shoulder capsule, and glenoid labrum — through forced internal rotation. The rotator cuff muscles under attack are the supraspinatus, infraspinatus, teres minor, and subscapularis. Forcing internal rotation under load stresses these structures beyond their normal range of motion, creating the submission pressure that forces the tap.",
+        "answer": "The Kimura primarily attacks the shoulder joint complex — the rotator cuff, shoulder capsule, and glenoid labrum — through forced internal rotation. The rotator cuff muscles under attack are the supraspinatus, infraspinatus, teres minor, and subscapularis. Forcing internal rotation under load takes these structures to the end of their range of motion, creating the submission pressure that forces the tap.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -367,7 +367,7 @@
       },
       {
         "question": "What is the correct application speed for the Kimura in training and why does it matter?",
-        "answer": "In training, the Kimura should be applied over 3-5 seconds of smooth progressive rotation. This slow application gives your partner adequate time to recognize the submission danger and tap before injury occurs. The shoulder joint can sustain permanent damage from sudden rotational force, including rotator cuff tears and labral damage that may require months of recovery and potential surgery.",
+        "answer": "Apply the Kimura over 3-5 seconds of smooth progressive rotation, in training and in competition. This slow application gives your partner adequate time to recognize the submission danger and tap before injury occurs. The shoulder joint can sustain permanent damage from sudden rotational force, including rotator cuff tears and labral damage that may require months of recovery and potential surgery.",
         "safety_critical": true,
         "answer_line": "Smooth rotation over 3-5 seconds",
         "distractors": {
@@ -614,7 +614,7 @@
       {
         "phase": "Phase 3: Late-Stage Defense",
         "focus": "Grip anchoring and escape from locked figure-four",
-        "description": "Start with figure-four already established. Practice grip anchoring, rolling defense, and bridging escapes under progressive resistance. Include tapping awareness drills where the partner applies rotation and defender practices recognizing the correct moment to tap."
+        "description": "Start with figure-four already established. Practice grip anchoring, rolling defense, and bridging escapes only while the arm is not turning. Include tapping awareness drills where the partner applies rotation and defender practices recognizing the correct moment to tap. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn."
       },
       {
         "phase": "Phase 4: Full Defensive Sparring",

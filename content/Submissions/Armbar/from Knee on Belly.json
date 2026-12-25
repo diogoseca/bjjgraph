@@ -188,7 +188,7 @@
       {
         "counter": "Opponent clasps hands together forming a defensive grip to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Attack the grip by prying with your near hand on their wrist while wedging your forearm under their clasped hands. Alternatively, switch to a belly-down armbar rotation by turning face-down, which opens clasped hands with your body weight. Stop the moment they come apart, then straighten the arm slowly.",
+        "your_response": "Attack the grip by prying with your near hand on their wrist while wedging your forearm under their clasped hands. If the grip holds, go back to knee on belly or side control: do not turn face-down onto clasped hands, because the arm shoots straight under your weight when they open.",
         "targets_outcome": "Knee on Belly/Top"
       },
       {
@@ -261,7 +261,7 @@
       {
         "phase": "Phase 3: Finishing Mechanics",
         "focus": "Hip elevation and controlled extension",
-        "description": "Focus specifically on the finishing phase: knee squeeze, arm positioning with thumb up, and progressive hip elevation. Partner provides moderate grip defense to develop breaking pressure. Emphasize controlled application speed."
+        "description": "Focus specifically on the finishing phase: knee squeeze, arm positioning with thumb up, and progressive hip elevation. Partner provides moderate grip defense and lets the grip open slowly, so that the arm never shoots straight. Emphasize controlled application speed."
       },
       {
         "phase": "Phase 4: Counter Integration",
@@ -307,9 +307,9 @@
       },
       {
         "question": "They clasp their hands against your knee-on-belly armbar — what are your two main responses?",
-        "answer": "The first response is a grip attack: wedge your forearm under their clasped hands while controlling the wrist, then pry the hands apart using your entire body rather than just finger strength. The second and often more effective response is transitioning to a belly-down armbar by rotating face-down while maintaining the arm. The belly-down position dramatically increases your breaking leverage against clasped hands because your entire body weight rotates into the grip break. The moment the hands come apart, stop: the arm must not shoot straight under your weight. Choose belly-down when the standard grip attack fails after two attempts.",
+        "answer": "The first response is a grip attack: wedge your forearm under their clasped hands while controlling the wrist, then pry the hands apart slowly, with your hips still. The second response, when the grip still holds after two attempts, is to let go of the armbar and settle back into knee on belly or side control. Do not turn belly-down onto clasped hands: when they open, the arm shoots straight under your whole weight.",
         "safety_critical": false,
-        "answer_line": "Pry the grip, or go belly-down",
+        "answer_line": "Pry slowly, or go back to the pin",
         "distractors": {
           "plausible": [
             "Pull the elbow to break grip",

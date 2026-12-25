@@ -24,7 +24,7 @@
     "nogi": 50
   },
   "summary": "The belly down armbar from Mission Control is a rubber guard arm-lock finish where the bottom player isolates the opponent's arm via high-guard shoulder control, then rotates belly-down to hyperextend the elbow against their hip line.",
-  "overview": "The belly down armbar finish from Mission Control exploits the rubber guard's inherent shoulder isolation to create one of the most mechanically powerful armbar finishes available from bottom position. Unlike standard closed guard armbars that rely on hip elevation and leg squeeze alone, the Mission Control entry provides pre-existing arm isolation through the high guard configuration. The attacker's inside leg is already threaded across the opponent's back, and the overhook control naturally guides the opponent's arm into the armbar position with minimal telegraphing.\n\nWhat distinguishes this variant is the transition from the high guard directly into a belly down finish rather than the conventional supine armbar. After isolating the arm using Mission Control's shoulder trap, the attacker pivots their hips and rotates prone while maintaining wrist control. The belly down orientation eliminates the hitchhiker escape because the opponent cannot rotate their body in the direction needed to relieve elbow pressure. The prone position also allows the attacker to use their entire bodyweight as downward force on the elbow joint, creating a finishing mechanic that is both higher percentage and faster than the traditional supine approach.\n\nFrom a strategic standpoint, this submission creates a powerful dilemma within the rubber guard system. When the opponent defends triangle and omoplata threats from Mission Control, they often expose the arm in ways that feed directly into the belly down armbar. The technique chains naturally with other Mission Control attacks, forcing the opponent to defend multiple threats simultaneously while the attacker maintains positional control throughout the transition.",
+  "overview": "The belly down armbar finish from Mission Control exploits the rubber guard's inherent shoulder isolation to create one of the most mechanically powerful armbar finishes available from bottom position. Unlike standard closed guard armbars that rely on hip elevation and leg squeeze alone, the Mission Control entry provides pre-existing arm isolation through the high guard configuration. The attacker's inside leg is already threaded across the opponent's back, and the overhook control naturally guides the opponent's arm into the armbar position with minimal telegraphing.\n\nWhat distinguishes this variant is the transition from the high guard directly into a belly down finish rather than the conventional supine armbar. After isolating the arm using Mission Control's shoulder trap, the attacker pivots their hips and rotates prone while maintaining wrist control. The belly down orientation eliminates the hitchhiker escape because the opponent cannot rotate their body in the direction needed to relieve elbow pressure. The prone position also puts the hips straight over the elbow. That makes the finish very strong, so it is closed slowly and never with the body weight.\n\nFrom a strategic standpoint, this submission creates a powerful dilemma within the rubber guard system. When the opponent defends triangle and omoplata threats from Mission Control, they often expose the arm in ways that feed directly into the belly down armbar. The technique chains naturally with other Mission Control attacks, forcing the opponent to defend multiple threats simultaneously while the attacker maintains positional control throughout the transition.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -136,7 +136,7 @@
       "Commit fully to the belly down rotation once initiated - half-rotations leave you in a worse position than where you started",
       "Hip positioning determines finishing power - your hip line must sit directly below the opponent's elbow joint before applying any extension",
       "Knee squeeze controls the upper arm and prevents extraction during the rotation phase where your legs are transitioning between positions",
-      "The belly down finish uses bodyweight and hip extension, not arm pulling - let gravity and structure do the work rather than muscular effort"
+      "The belly down finish uses a slow hip extension, not arm pulling - carry your weight on your knees and feet, never on the arm"
     ],
     "setup_requirements": [
       "Established Mission Control with shoulder fully isolated and opponent's posture completely broken down to the mat",
@@ -441,7 +441,7 @@
     "escape_paths": [
       "Grip fighting and posture recovery during the arm isolation phase to break free of Mission Control entirely",
       "Turning into the attacker and blocking the leg swing to prevent armbar establishment and force reset to Mission Control",
-      "Rolling through the armbar during the belly down rotation before it is fully consolidated to scramble to top position"
+      "While your elbow is still bent, rolling through the armbar during the belly down rotation to scramble to top position"
     ],
     "favorable_outcomes": [
       {
@@ -508,7 +508,7 @@
       },
       {
         "question": "What defensive options are available at each phase of the belly down armbar sequence?",
-        "answer": "During arm isolation phase: clasp hands together and fight grips, or drive posture to escape Mission Control entirely. During the leg swing phase: turn into the attacker and block the leg from clearing your head. During early belly down rotation: attempt to roll through before position is consolidated. Once fully belly down with wrist control: tap immediately. Each successive phase offers fewer and lower-percentage defensive options.",
+        "answer": "During arm isolation phase: clasp hands together and fight grips, or drive posture to escape Mission Control entirely. During the leg swing phase: turn into the attacker and block the leg from clearing your head. During early belly down rotation: roll through only while your elbow is still bent. Once fully belly down with wrist control: tap immediately. Each successive phase offers fewer and lower-percentage defensive options.",
         "safety_critical": false,
         "answer_line": "Grip fight early, tap once prone",
         "distractors": {

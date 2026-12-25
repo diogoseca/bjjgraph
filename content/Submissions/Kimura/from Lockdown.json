@@ -241,7 +241,7 @@
         "correction": "Keep the elbow pinched tight against your ribcage throughout the entire rotation by squeezing your elbows together and maintaining the figure-four grip close to your centerline"
       },
       {
-        "error": "Cranking the Kimura rotation too quickly or explosively in training",
+        "error": "Cranking the Kimura rotation too quickly or explosively",
         "consequence": "Risk of serious shoulder injury to training partner including rotator cuff tears, labral damage, or shoulder dislocation",
         "correction": "Apply rotation progressively over 3-5 seconds, giving partner clear time to recognize the danger and tap before the joint reaches its end range"
       },
@@ -296,7 +296,7 @@
       },
       {
         "question": "What physical indicators tell you the Kimura is reaching the breaking point?",
-        "answer": "The primary indicator is increasing resistance in the rotation as the shoulder approaches its end range of internal rotation. You will feel the arm stop moving smoothly and begin to resist progressively. The opponent's body will tense and they may begin to bridge or squirm. You may feel or hear small clicking sensations in the joint. In training, the moment you feel significant resistance increase, hold position and wait for the tap rather than forcing through.",
+        "answer": "The primary indicator is increasing resistance in the rotation as the shoulder approaches its end range of internal rotation. You will feel the arm stop moving smoothly and begin to resist progressively. The opponent's body will tense and they may begin to bridge or squirm. You may feel or hear small clicking sensations in the joint. The moment the resistance becomes firm, hold there and wait for the tap rather than forcing through.",
         "safety_critical": true,
         "answer_line": "Rotation resistance increases",
         "distractors": {
@@ -542,7 +542,7 @@
       },
       {
         "question": "What is the safest way to tap when caught in a Kimura from Lockdown?",
-        "answer": "Tap immediately and clearly when you feel the shoulder lock engage and your defensive grips are failing. Use your free hand to tap multiple times on the opponent's body, leg, or the mat. If your hands are trapped, tap with your feet multiple times or verbally say tap loudly and clearly. Do not wait until pain is severe - tap when you recognize you cannot escape the rotation. The lockdown prevents normal escape routes, so the window between being caught and potential injury is shorter than a standard Kimura.",
+        "answer": "Tap immediately and clearly when you feel the shoulder lock engage and your defensive grips are failing. Use your free hand to tap multiple times on the opponent's body, leg, or the mat. If your hands are trapped, tap with your feet multiple times or verbally say tap loudly and clearly. Do not wait for pain - tap when you recognize you cannot escape the rotation. The lockdown prevents normal escape routes, so the window between being caught and potential injury is shorter than a standard Kimura.",
         "safety_critical": true,
         "answer_line": "Tap early, hands or feet or voice",
         "distractors": {
@@ -600,7 +600,7 @@
       {
         "phase": "Phase 3: Escape Under Progressive Resistance",
         "focus": "Defending and escaping against increasing intensity",
-        "description": "Partner attacks the Kimura from lockdown with increasing speed and commitment. Practice the full defensive sequence: recognize, defend grip, recover posture, extract leg. Include rolling escapes and scramble recovery for situations where the Kimura is nearly locked. Build timing and composure under realistic pressure."
+        "description": "Partner attacks the Kimura from lockdown with increasing speed and commitment. Practice the full defensive sequence: recognize, defend grip, recover posture, extract leg. Include rolling escapes and scramble recovery for situations where the Kimura is nearly locked. Build timing and composure under realistic pressure. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn."
       },
       {
         "phase": "Phase 4: Live Positional Defense Sparring",

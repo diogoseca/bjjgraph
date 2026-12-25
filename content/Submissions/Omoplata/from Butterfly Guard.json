@@ -205,7 +205,7 @@
       {
         "counter": "Forward roll escape over the trapped shoulder to relieve rotational pressure",
         "effectiveness": "Medium",
-        "your_response": "Maintain tight hip control by gripping their far hip or belt; follow the roll by adjusting your angle and re-establishing the perpendicular finishing position",
+        "your_response": "Maintain tight hip control by gripping their far hip or belt; if they roll anyway, follow with your hips without leaning on the shoulder, and go on slowly only once they lie still",
         "targets_outcome": "Butterfly Guard/Bottom"
       },
       {
@@ -496,8 +496,8 @@
     ],
     "escape_paths": [
       "Early arm withdrawal by pulling the trapped arm free and posturing upward before the leg clears over the shoulder",
-      "Forward roll escape over the trapped shoulder to relieve rotational pressure before the attacker secures far hip control",
-      "Turn into the attacker by rotating your body toward the attacking leg to reduce the shoulder rotation angle and create space to extract your arm"
+      "Forward roll escape over the trapped shoulder before your shoulder is under pressure and before the attacker secures far hip control",
+      "Turn into the attacker by rotating your body toward the attacking leg to reduce the shoulder rotation angle and create space to extract your arm; once your shoulder is under pressure and it does not go at once, tap"
     ],
     "favorable_outcomes": [
       {
@@ -519,7 +519,7 @@
       {
         "error": "Attempting the forward roll escape after the attacker has already secured far hip control",
         "consequence": "The roll is blocked by the hip grip and the rolling attempt actually accelerates the shoulder rotation, dramatically increasing injury risk",
-        "correction": "Only attempt the forward roll when the attacker's hands are still transitioning from overhook to hip control; if hip control is established, focus on turning into the attacker instead"
+        "correction": "Only attempt the forward roll when the attacker's hands are still transitioning from overhook to hip control; if hip control is established, focus on turning into the attacker instead; if the pressure on your shoulder does not go at once, tap"
       },
       {
         "error": "Extending the trapped arm away from the body while trying to muscle out of the finish",
@@ -598,7 +598,7 @@
       {
         "phase": "Phase 2: Early Defense and Escape Mechanics",
         "focus": "Posture recovery, arm withdrawal, and forward roll techniques",
-        "description": "Practice maintaining posture and extracting the arm during early stages, then transition to forward roll and stack escapes from later stages. Partner applies progressive resistance while you develop the timing for when each defensive option is still viable."
+        "description": "Practice maintaining posture and extracting the arm during early stages, then transition to forward roll and stack escapes from later stages. Partner applies progressive resistance while you develop the timing for when each defensive option is still viable. Roll or stack only before your shoulder is under pressure; once it is, tap."
       },
       {
         "phase": "Phase 3: Positional Sparring Defense",

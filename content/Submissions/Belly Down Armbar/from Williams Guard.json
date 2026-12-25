@@ -442,7 +442,7 @@
       },
       {
         "action": "Roll through the belly down rotation to create a scramble and extract the arm during transition",
-        "when_to_use": "When the attacker commits to the belly down rotation and you recognize you cannot prevent it through posture or grip defense",
+        "when_to_use": "When the attacker commits to the belly down rotation and you recognize you cannot prevent it through posture or grip defense, while your elbow is still bent",
         "targets_outcome": "Side Control/Bottom",
         "if_successful": "The roll disrupts the attacker's position and creates a scramble where arm extraction becomes possible during the chaotic transition",
         "risk": "If the attacker maintains wrist control through the roll, you may end up in a worse position or a different armbar angle"
@@ -451,7 +451,7 @@
     "escape_paths": [
       "Posture up and stack forward to prevent the far leg from crossing your face, then extract your arm using circular motion toward your centerline while maintaining heavy pressure",
       "Clasp hands in prayer grip to prevent extension, then rotate your trapped arm in small circles toward your own hip to create extraction angle while walking your base backward",
-      "Roll through the belly down rotation in the same direction as the attacker to create a scramble, using the momentary chaos to pull your arm free and recover to combat base"
+      "While your elbow is still bent, roll through the belly down rotation in the same direction as the attacker to create a scramble, using the momentary chaos to pull your arm free and recover to combat base"
     ],
     "favorable_outcomes": [
       {
@@ -533,7 +533,7 @@
       },
       {
         "question": "What defensive options are available when the belly down rotation is already in progress?",
-        "answer": "When the rotation is in progress, your primary options are clasping your hands together in a prayer grip to prevent arm extension, and rolling through in the same direction as the attacker's rotation to create a scramble. The prayer grip buys time for arm extraction using circular movements toward your centerline. Rolling through disrupts the attacker's positioning during their most vulnerable moment—mid-rotation—and can create opportunities to free your arm during the resulting chaos.",
+        "answer": "When the rotation is in progress, your primary options are clasping your hands together in a prayer grip to prevent arm extension, and rolling through in the same direction as the attacker's rotation to create a scramble. The prayer grip buys time for arm extraction using circular movements toward your centerline. Rolling through disrupts the attacker's positioning during their most vulnerable moment—mid-rotation—and can create opportunities to free your arm during the resulting chaos. All of this holds only while your elbow is bent; once the arm is straight, tap.",
         "safety_critical": false,
         "answer_line": "Prayer grip or roll with them",
         "distractors": {
@@ -576,7 +576,7 @@
       {
         "phase": "Phase 3: Escape Under Pressure",
         "focus": "Defending and escaping when the rotation is in progress or complete",
-        "description": "Partner completes the belly down rotation at moderate intensity. Practice prayer grip defense, circular arm extraction, and roll-through escape from the compromised position. Build comfort defending from disadvantage and learn when to tap versus when escape is still viable. 3-minute rounds with graduated resistance from 50% to 80%."
+        "description": "Partner completes the belly down rotation at moderate intensity. Practice prayer grip defense, circular arm extraction, and roll-through escape from the compromised position. Work only while the elbow is bent. Partner stops the moment the arm is straight; then tap. 3-minute rounds."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",

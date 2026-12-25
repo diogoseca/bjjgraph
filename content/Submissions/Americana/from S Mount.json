@@ -183,7 +183,7 @@
         "step_number": 5,
         "action": "Drive hips forward to amplify shoulder pressure",
         "description": "As the wrist passes the midline of the opponent's body, increase your hip drive forward and down into their shoulder joint. The shoulder is now compressed and turned at the same time, so the force grows quickly: press only a little, without any jerk. If the shoulder already resists here, stop and hold instead of going on to the next step.",
-        "timing": "1-2 seconds of increasing hip pressure"
+        "timing": "3-5 seconds, slowly, stopping at the first firm resistance"
       },
       {
         "step_number": 6,
@@ -196,13 +196,13 @@
       {
         "counter": "Opponent grabs own collar or belt to prevent wrist rotation",
         "effectiveness": "High",
-        "your_response": "Maintain the figure-four grip and use pulsing hip drives to fatigue their defensive grip. Alternatively, peel fingers one at a time from their grip anchor. If the grip holds, transition to armbar by working to extend their elbow since the defensive grip often straightens the arm.",
+        "your_response": "Keep the figure-four grip still, without turning it, and peel fingers one at a time from their grip anchor. If the grip holds, transition to armbar by working to extend their elbow since the defensive grip often straightens the arm.",
         "targets_outcome": "S Mount/Top"
       },
       {
         "counter": "Opponent bridges explosively to disrupt hip-to-shoulder connection",
         "effectiveness": "Medium",
-        "your_response": "Drop your hips lower and widen your posted foot for base. Ride the bridge without releasing the keylock grip. As they land, immediately resume rotation while their energy is depleted from the failed bridge attempt.",
+        "your_response": "Drop your hips lower and widen your posted foot for base. Ride the bridge with the keylock grip closed but without turning it. Go on slowly only when you both lie still.",
         "targets_outcome": "S Mount/Top"
       },
       {
@@ -350,9 +350,9 @@
       },
       {
         "question": "They grab their own belt to defend your Americana from S Mount — how do you break it?",
-        "answer": "Maintain your figure-four grip and shift your hip pressure forward to increase the pin on their shoulder. Use small pulsing hip drives to fatigue their defensive grip while you work the wrist free. Alternatively, slide your wrist-controlling hand to their fingers and peel the grip one finger at a time starting with the pinky. If the belt grip holds, consider transitioning to the armbar by working to extend their arm, since the defensive grip often straightens the elbow into armbar position.",
+        "answer": "Keep your figure-four grip still, without turning it, so that nothing jumps when their hand comes off. Slide your wrist-controlling hand to their fingers and peel the grip one finger at a time starting with the pinky. If the belt grip holds, consider transitioning to the armbar by working to extend their arm, since the defensive grip often straightens the elbow into armbar position.",
         "safety_critical": false,
-        "answer_line": "Pulse hips, peel the grip free",
+        "answer_line": "Hold the lock still, peel fingers",
         "distractors": {
           "plausible": [
             "Yank the wrist straight back",
@@ -471,7 +471,7 @@
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Time a bridge toward the trapped arm side when the attacker commits their weight forward for the Americana finish. The perpendicular S Mount position has reduced lateral stability compared to standard mount, making the bridge more effective. As the attacker loses the perpendicular angle, recover guard by closing your legs around their waist."
+        "how": "Time a bridge toward the trapped arm side while the attacker is still closing the figure-four, before the arm turns. The perpendicular S Mount position has reduced lateral stability compared to standard mount, making the bridge more effective. As the attacker loses the perpendicular angle, recover guard by closing your legs around their waist."
       },
       {
         "outcome": "S Mount/Top",

@@ -276,7 +276,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Lasso Guard primarily attack?",
-        "answer": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule ligaments, and the glenoid labrum. The rotational force applied through the figure-four grip exceeds the shoulder's range of internal rotation, creating simultaneous pressure on all of these structures.",
+        "answer": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule ligaments, and the glenoid labrum. The rotational force applied through the figure-four grip takes the shoulder to the end of its internal rotation, creating simultaneous pressure on all of these structures.",
         "safety_critical": true,
         "answer_line": "Shoulder joint (rotator cuff)",
         "distractors": {
@@ -321,7 +321,7 @@
       },
       {
         "question": "What is the proper speed for applying rotational pressure during the Kimura finish?",
-        "answer": "The rotation must be slow and progressive, taking a minimum of three to five seconds in training. This controlled application gives the opponent adequate time to recognize the danger and deliver a clear tap signal. Jerking or spiking the rotation risks catastrophic shoulder injury including rotator cuff tears and labral damage that may require surgical repair and months of recovery.",
+        "answer": "The rotation must be slow and progressive, taking a minimum of three to five seconds. This controlled application gives the opponent adequate time to recognize the danger and deliver a clear tap signal. Jerking or spiking the rotation risks catastrophic shoulder injury including rotator cuff tears and labral damage that may require surgical repair and months of recovery.",
         "safety_critical": true,
         "answer_line": "Slow, 3-5 seconds minimum",
         "distractors": {
@@ -615,7 +615,7 @@
       {
         "phase": "Phase 3: Escape from Locked Position",
         "focus": "Bridge, hip escape, and grip fighting under pressure",
-        "description": "Start with partner's figure-four already locked at 50% tightness with no rotation. Practice bridging toward the Kimura side, hip escaping to create space, and fighting the grip to extract your arm. Develops the defensive muscle memory needed when early prevention fails."
+        "description": "Start with partner's figure-four already locked at 50% tightness with no rotation. Practice bridging toward the Kimura side, hip escaping to create space, and fighting the grip to extract your arm. Develops the defensive muscle memory needed when early prevention fails. Partner turns nothing; tap as soon as your shoulder begins to turn."
       },
       {
         "phase": "Phase 4: Live Defense Integration",

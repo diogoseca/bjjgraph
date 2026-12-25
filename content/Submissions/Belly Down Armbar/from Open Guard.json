@@ -179,7 +179,7 @@
       {
         "step_number": 6,
         "action": "Complete the prone position",
-        "description": "Finish the full belly-down rotation so your chest faces the mat. Pull the trapped wrist tight against your sternum with both hands. Let your hips settle heavily on the arm, keeping your toes planted and your core braced for the finishing pressure application.",
+        "description": "Finish the full belly-down rotation so your chest faces the mat. Pull the trapped wrist tight against your sternum with both hands. Let your hips touch the arm without pressing, your weight on your knees and feet, keeping your toes planted and your core braced for the finishing pressure application.",
         "timing": "1-2 seconds to settle into final position"
       },
       {
@@ -451,7 +451,7 @@
       },
       {
         "action": "Turn into the armbar rotation direction and come to your knees to relieve elbow pressure while working to pass",
-        "when_to_use": "During the belly-down rotation as the attacker turns — you must follow the same rotation direction they are turning",
+        "when_to_use": "During the belly-down rotation as the attacker turns, while your elbow is still bent — you must follow the same rotation direction they are turning",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Relieve the elbow extension pressure by following the rotation and work to extract the arm while advancing to a top position",
         "risk": "If the attacker clamps knees tighter and accelerates the turn, you may be unable to keep pace and get caught in a deeper prone finish"

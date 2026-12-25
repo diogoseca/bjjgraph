@@ -221,13 +221,13 @@
       {
         "step_number": 6,
         "action": "Secure the arm position",
-        "description": "Adjust your grip to control the wrist with both hands if possible, or maintain one hand on the wrist and use your chest/shoulder to pin their tricep. The opponent's thumb should point toward their feet, and their elbow should be facing upward (in the direction you'll apply breaking pressure).",
+        "description": "Adjust your grip to control the wrist with both hands if possible, or maintain one hand on the wrist and use your chest/shoulder to pin their tricep. The opponent's thumb should point toward their feet, and their elbow should be facing upward (in the direction you'll apply the finishing pressure).",
         "timing": "1 second"
       },
       {
         "step_number": 7,
         "action": "Apply finishing pressure",
-        "description": "Drive your hips forward and upward toward the ceiling while pulling the wrist toward your chest. The breaking pressure comes from hip extension, not arm strength. Your hips are the fulcrum, so a small lift is enough. Apply pressure slowly over 3-5 seconds; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap.",
+        "description": "Drive your hips forward and upward toward the ceiling while pulling the wrist toward your chest. The finishing pressure comes from hip extension, not arm strength. Your hips are the fulcrum, so a small lift is enough. Apply pressure slowly over 3-5 seconds; when the arm is straight (if it already is, do not lift at all) or gives no more before that, hold there and wait for the tap.",
         "timing": "3-5 seconds"
       }
     ],
@@ -357,7 +357,7 @@
       },
       {
         "question": "Far Side Armbar: what generates the breaking pressure?",
-        "answer": "The primary source of breaking pressure should be hip extension and upward drive, not pulling with the arms. This is biomechanically important because your hips and core generate much more force than your arms, creating a more effective submission. Additionally, hip-driven pressure is easier to control and apply progressively, making it safer for training while being more difficult for opponents to resist.",
+        "answer": "The primary source of the finishing pressure should be hip extension and upward drive, not pulling with the arms. This is biomechanically important because your hips and core generate much more force than your arms, creating a more effective submission. Additionally, hip-driven pressure is easier to control and apply progressively, making it safer for training while being more difficult for opponents to resist.",
         "safety_critical": false,
         "answer_line": "Extend hips and drive upward",
         "distractors": {
@@ -437,7 +437,7 @@
       },
       {
         "question": "Far Side Armbar: which joint breaks, and at what arm position?",
-        "answer": "The far side armbar attacks the elbow joint by hyperextending it beyond its natural range of motion. The elbow is a hinge joint designed to bend in one direction only, and maximum breaking pressure occurs when the arm is fully straightened with the elbow pit facing upward toward your hips. The fulcrum point is created by your hip bones pressing against the back of the opponent's elbow while you control the wrist and apply downward pressure, creating leverage that the joint cannot resist.",
+        "answer": "The far side armbar attacks the elbow joint by straightening it to its end. The elbow is a hinge joint designed to bend in one direction only, and it is at its end when the arm is fully straightened with the elbow pit facing upward toward your hips. The fulcrum point is created by your hip bones pressing against the back of the opponent's elbow while you control the wrist and apply downward pressure, creating leverage that the joint cannot resist, so stop when the arm is straight.",
         "safety_critical": false,
         "answer_line": "Elbow joint, arm straight, pit up",
         "distractors": {
@@ -531,7 +531,7 @@
   "defender": {
     "name": "from Side Control Defender",
     "description": "Against the Far Side Armbar from Side Control, keep your elbows to your torso. If they take your wrist, clasp your hands and turn toward them.",
-    "overview": "Defending the far side armbar requires early recognition and immediate action, because once the attacker has fully isolated your arm and established perpendicular hip alignment, escape becomes extremely difficult. The far side armbar is particularly dangerous because it targets the arm you instinctively use to frame and create distance from bottom side control, mount, or north-south. Your defensive frames become the very weapon used against you, which means understanding when a frame becomes a liability is the first layer of defense.\n\nThe defensive hierarchy against the far side armbar follows three stages: prevention, grip fighting, and positional escape. Prevention means recognizing the attacker's intent before they isolate your arm and adjusting your frames to deny wrist control. If they secure your wrist, grip fighting through hand clasping, bicep gripping, or grabbing your own clothing buys time and prevents full arm extension. If the attacker breaks your grip and begins hip rotation, your only remaining option is a positional escape through bridging, turning into the attacker, or rolling to create scramble opportunities. Each stage has a progressively lower success rate, making early recognition the single most important defensive skill.\n\nFrom a strategic perspective, the best defense against the far side armbar is never allowing your arm to be fully extended and isolated. Keep your elbows connected to your torso, avoid pushing with straight arms against a top player who is hunting arm attacks, and be prepared to sacrifice frames and accept tighter pressure rather than extending your arms into submission traps. When caught, stay calm, protect the arm by clasping hands immediately, and work systematic escapes rather than panicking with explosive movements that often accelerate the finish.",
+    "overview": "Defending the far side armbar requires early recognition and immediate action, because once the attacker has fully isolated your arm and established perpendicular hip alignment, escape becomes extremely difficult. The far side armbar is particularly dangerous because it targets the arm you instinctively use to frame and create distance from bottom side control, mount, or north-south. Your defensive frames become the very weapon used against you, which means understanding when a frame becomes a liability is the first layer of defense.\n\nThe defensive hierarchy against the far side armbar follows three stages: prevention, grip fighting, and positional escape. Prevention means recognizing the attacker's intent before they isolate your arm and adjusting your frames to deny wrist control. If they secure your wrist, grip fighting through hand clasping, bicep gripping, or grabbing your own clothing buys time and prevents full arm extension. If the attacker breaks your grip and begins hip rotation, your only remaining option is a positional escape through bridging, turning into the attacker, or rolling to create scramble opportunities. Each stage has a progressively lower success rate, making early recognition the single most important defensive skill.\n\nFrom a strategic perspective, the best defense against the far side armbar is never allowing your arm to be fully extended and isolated. Keep your elbows connected to your torso, avoid pushing with straight arms against a top player who is hunting arm attacks, and be prepared to sacrifice frames and accept tighter pressure rather than extending your arms into submission traps. When they take the wrist, stay calm, clasp your hands immediately and work systematic escapes; explosive movements often accelerate the finish. Once the arm is straight, tap.",
     "key_principles": [
       "Keep elbows connected to your torso and avoid extending the far arm into vulnerable framing positions",
       "Clasp hands immediately when you feel wrist control being established to buy time and prevent arm isolation",
@@ -608,7 +608,7 @@
       {
         "error": "Panicking and using explosive jerking movements to escape once the arm is isolated",
         "consequence": "Can cause self-inflicted elbow injury by pulling against the locked submission; explosive resistance against a properly set armbar increases hyperextension risk",
-        "correction": "Stay calm and work systematic escapes: clasp hands first, then combine grip fighting with positional movement rather than raw explosive pulling"
+        "correction": "Stay calm and work systematic escapes: clasp hands first, then combine grip fighting with positional movement rather than raw explosive pulling. If the arm is already straight, tap"
       },
       {
         "error": "Turning away from the attacker when they begin the armbar rotation",
@@ -656,7 +656,7 @@
       },
       {
         "question": "Far Side Armbar: when should you tap instead of defending?",
-        "answer": "You should tap immediately when your arm is pulled straight and you cannot bend it again at once; do not wait for pressure on your elbow. If your arm is fully extended, the attacker's hips are driving upward, and your grip fighting has failed, continuing to resist risks ligament tears or elbow dislocation. The elbow joint has very little tolerance for hyperextension beyond its natural range. In training, tap early and tap often; the cost of tapping is a reset, while the cost of a torn ligament is months of recovery. Never let ego override joint safety.",
+        "answer": "You should tap immediately when your arm is pulled straight and you cannot bend it again at once; do not wait for pressure on your elbow. If your arm is fully extended, the attacker's hips are driving upward, and your grip fighting has failed, continuing to resist risks ligament tears or elbow dislocation. The elbow joint has very little tolerance for hyperextension beyond its natural range. Tap early and tap often; the cost of tapping is a reset, while the cost of a torn ligament is months of recovery. Never let ego override joint safety.",
         "safety_critical": true,
         "answer_line": "Tap once you can't relieve it",
         "distractors": {
@@ -672,7 +672,7 @@
       },
       {
         "question": "Far Side Armbar, their leg swings over your head: your best move?",
-        "answer": "As the leg swings over, this is your last high-percentage escape window because the attacker's base is momentarily compromised during the transition. Immediately clasp your hands together if not already clasped, then explosively bridge toward the attacker and roll over the trapped arm side. Time the bridge to coincide with their weight shift during the leg swing. If the bridge fails, immediately begin the hitchhiker escape by rotating your thumb toward your head and spinning your body before they can settle their legs and begin hip extension. Speed and commitment are essential at this stage.",
+        "answer": "As the leg swings over, this is your last high-percentage escape window because the attacker's base is momentarily compromised during the transition. Immediately clasp your hands together if not already clasped, then explosively bridge toward the attacker and roll over the trapped arm side. Time the bridge to coincide with their weight shift during the leg swing. If the bridge fails, immediately begin the hitchhiker escape by rotating your thumb toward your head and spinning your body before they can settle their legs and begin hip extension. Do it only while your elbow is still bent; once the arm is straight, tap.",
         "safety_critical": false,
         "answer_line": "Bridge and roll immediately",
         "distractors": {
@@ -717,12 +717,12 @@
       {
         "phase": "Phase 3: Escape Mechanics Under Pressure",
         "focus": "Executing bridge, turn-in, and hitchhiker escapes against progressive resistance",
-        "description": "Partner establishes the far side armbar at varying stages of completion while you practice the full escape toolkit: bridging during the leg swing transition, turning into the attacker to collapse the angle, and hitchhiker escape as a last resort. Increase resistance from 50% to 80% over rounds. Focus on timing escapes with the attacker's transitional moments."
+        "description": "Partner establishes the far side armbar at varying stages of completion while you practice the full escape toolkit: bridging during the leg swing transition, turning into the attacker to collapse the angle, and hitchhiker escape as a last resort. Work only while the elbow is bent. Partner stops the moment the arm is straight; then tap. Focus on timing escapes with the attacker's transitional moments."
       },
       {
         "phase": "Phase 4: Live Situational Defense",
         "focus": "Defending far side armbar in live rolling from disadvantaged starting positions",
-        "description": "Start in side control bottom with partner actively hunting the far side armbar at full competition intensity. Practice the complete defensive chain from prevention through grip fighting through escape. Track success rates and identify which stage your defense most commonly fails at. Include rounds starting with the armbar already partially locked to build comfort in late-stage defense."
+        "description": "Start in side control bottom with partner actively hunting the far side armbar at full competition intensity. Practice the complete defensive chain from prevention through grip fighting through escape. Track success rates and identify which stage your defense most commonly fails at. Tap at once when the arm is straight, and begin the next round."
       }
     ],
     "clips": [
@@ -776,7 +776,7 @@
     },
     {
       "variation_name": "Belly-Down Far Side Armbar",
-      "description": "Instead of sitting back, rotate to your belly while maintaining arm control, using your body weight to apply downward pressure on the shoulder while extending the elbow.",
+      "description": "Instead of sitting back, rotate to your belly while maintaining arm control, with the arm bent during the turn. Extend the elbow slowly only once you both lie still.",
       "when_to_use": "When opponent is defending the traditional armbar finish or when in no-gi where sliding into position is difficult"
     }
   ]

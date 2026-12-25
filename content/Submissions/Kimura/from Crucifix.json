@@ -296,7 +296,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Crucifix primarily attack?",
-        "answer": "The Kimura from Crucifix attacks the shoulder joint complex including the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, the glenoid labrum, and the ligaments connecting the humerus to the scapula. The rotational force moves the humerus beyond its normal range of internal rotation, placing maximal stress on these structures. Secondary strain affects the bicep tendon and the acromioclavicular joint.",
+        "answer": "The Kimura from Crucifix attacks the shoulder joint complex including the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, the glenoid labrum, and the ligaments connecting the humerus to the scapula. The rotational force moves the humerus to the end of its internal rotation, placing stress on these structures. Secondary strain affects the bicep tendon and the acromioclavicular joint.",
         "safety_critical": false,
         "answer_line": "Shoulder joint & rotator cuff",
         "distractors": {
@@ -638,7 +638,7 @@
       {
         "phase": "Phase 4: Tap Recognition and Safety",
         "focus": "Safe training habits and injury prevention",
-        "description": "Partner applies controlled Kimura from crucifix at various depths. Practice recognizing the point of no return and tapping appropriately. Develop body awareness for when the shoulder reaches its rotational limit. Emphasize early tapping habits and clear verbal communication with training partners."
+        "description": "Partner applies controlled Kimura from crucifix at various depths. Practice recognizing the point of no return and tapping appropriately. Partner turns slowly and stops at the first firm resistance; tap before that, as soon as you cannot stop the turn. Emphasize early tapping habits and clear verbal communication with training partners."
       }
     ],
     "clips": [],

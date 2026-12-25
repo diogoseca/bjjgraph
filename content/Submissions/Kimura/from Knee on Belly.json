@@ -285,7 +285,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Knee on Belly primarily attack?",
-        "answer": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation past the anatomical barrier creates torsional stress on these structures. Secondary stress affects the labrum and bicep tendon. The mechanism of injury is forced internal rotation beyond the shoulder's normal range of motion.",
+        "answer": "The Kimura attacks the shoulder joint complex, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation loads these structures at the end of their range. Secondary stress affects the labrum and bicep tendon. The mechanism of injury is forced internal rotation beyond the shoulder's normal range of motion.",
         "safety_critical": true,
         "answer_line": "Shoulder capsule and rotator cuff",
         "distractors": {
@@ -622,7 +622,7 @@
       {
         "phase": "Phase 2: Grip Escape Mechanics",
         "focus": "Extracting arm from figure-four grip",
-        "description": "Partner secures the figure-four at 30% control. Practice bridging toward the attacker, creating slack, and extracting the arm. Increase resistance progressively. Focus on the counterintuitive direction of movement — toward the attacker, not away."
+        "description": "Partner secures the figure-four at 30% control. Practice bridging toward the attacker, creating slack, and extracting the arm. Increase resistance progressively. Focus on the counterintuitive direction of movement — toward the attacker, not away. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn."
       },
       {
         "phase": "Phase 3: Integrated Defense and Escape",
@@ -632,7 +632,7 @@
       {
         "phase": "Phase 4: Live Situational Sparring",
         "focus": "Full resistance defense from KOB bottom",
-        "description": "Start from KOB bottom with partner attacking kimura at full competition pace. Develop automatic defensive reactions and escape timing under pressure. Focus on survival composure and technical execution under respiratory distress."
+        "description": "Start from KOB bottom with partner attacking kimura at full competition pace. Develop automatic defensive reactions and escape timing under pressure. Focus on composure and clean technique. Tap as soon as you cannot stop the turn, or when you cannot breathe freely under the knee."
       }
     ],
     "clips": [

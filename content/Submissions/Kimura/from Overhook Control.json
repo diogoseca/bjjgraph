@@ -211,7 +211,7 @@
       {
         "step_number": 7,
         "action": "Complete the finish with progressive pressure",
-        "description": "As you feel resistance increase, slow down; never jerk or spike. If opponent attempts to roll, follow their rotation while maintaining the figure-four and hip angle. At firm resistance in the joint, hold there and wait for the tap or verbal submission. Apply pressure slowly enough that your partner has clear time to recognize danger and tap before any structural damage occurs.",
+        "description": "As you feel resistance increase, slow down; never jerk or spike. If opponent attempts to roll, follow their rotation with the figure-four closed but without turning the arm. At firm resistance in the joint, hold there and wait for the tap or verbal submission. Apply pressure slowly enough that your partner has clear time to recognize danger and tap before any structural damage occurs.",
         "timing": "2-5 seconds"
       }
     ],
@@ -237,7 +237,7 @@
       {
         "counter": "Opponent rotates their body toward you to reduce the rotational angle on their shoulder",
         "effectiveness": "Medium",
-        "your_response": "Follow their rotation by adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Step over their body if needed to re-establish the correct finishing angle. Their rotation creates opportunities to take the back if they over-commit to the turn.",
+        "your_response": "Follow their rotation without turning the arm, by adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Step over their body if needed to re-establish the correct finishing angle. Their rotation creates opportunities to take the back if they over-commit to the turn.",
         "targets_outcome": "Overhook Control/Top"
       }
     ],
@@ -303,7 +303,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Overhook Control primarily attack?",
-        "answer": "The Kimura primarily attacks the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) by forcing internal rotation beyond their functional range. Secondary structures at risk include the shoulder capsule, glenoid labrum, and bicep tendon. The figure-four grip creates a lever that generates rotational torque against these small stabilizer muscles, which cannot resist the mechanical advantage of your entire body driving the rotation.",
+        "answer": "The Kimura primarily attacks the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis) by internal rotation to the end of their range. Secondary structures at risk include the shoulder capsule, glenoid labrum, and bicep tendon. The figure-four grip creates a lever that generates rotational torque against these small stabilizer muscles, which cannot resist the mechanical advantage of your entire body driving the rotation.",
         "safety_critical": true,
         "answer_line": "Rotator cuff internal rotation",
         "distractors": {
@@ -378,7 +378,7 @@
       },
       {
         "question": "Overhook control Kimura: they rotate toward you mid-finish—how do you keep the submission?",
-        "answer": "Follow their rotation by stepping over their body or adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Their rotation toward you actually creates a back-take opportunity if they over-commit. If they rotate enough to face you, shift to a top-side Kimura finish by stepping your far leg over their head and sitting back. The key principle is maintaining the angle between your body and their shoulder regardless of how their torso moves.",
+        "answer": "Follow their rotation without turning the arm, by stepping over their body or adjusting your hip angle to maintain perpendicular positioning relative to their shoulder. Their rotation toward you actually creates a back-take opportunity if they over-commit. If they rotate enough to face you, shift to a top-side Kimura finish by stepping your far leg over their head and sitting back. The key principle is maintaining the angle between your body and their shoulder regardless of how their torso moves.",
         "safety_critical": false,
         "answer_line": "Follow rotation, keep angle",
         "distractors": {
@@ -634,8 +634,8 @@
       },
       {
         "phase": "Phase 3: Escape From Locked Position",
-        "focus": "Escaping or surviving when the figure-four is already established",
-        "description": "Partner starts with the figure-four locked. Practice body rotation, guard pulling, and wrist extraction techniques against progressive resistance. Include tap timing drills where you practice recognizing when escape is no longer possible and tapping before pressure becomes dangerous."
+        "focus": "Escaping when the figure-four is already established, and tapping in time",
+        "description": "Partner starts with the figure-four locked and turns nothing. Practice body rotation, guard pulling, and wrist extraction techniques against progressive resistance. Include tap timing drills where you practice recognizing when escape is no longer possible and tapping before pressure becomes dangerous."
       },
       {
         "phase": "Phase 4: Live Defense Integration",

@@ -304,7 +304,7 @@
       },
       {
         "question": "What are the primary anatomical structures affected by the banana split submission?",
-        "answer": "The banana split primarily targets the hip adductors, groin complex, and lower back through forced leg splitting and spinal extension. The groin complex includes the gracilis and the adductor longus, brevis, and magnus. It creates compression and overstretching of these muscle groups rather than attacking specific joints, working by exceeding the opponent's flexibility limits in hip abduction, which vary significantly between individuals.",
+        "answer": "The banana split primarily targets the hip adductors, groin complex, and lower back through forced leg splitting and spinal extension. The groin complex includes the gracilis and the adductor longus, brevis, and magnus. It creates compression and overstretching of these muscle groups rather than attacking specific joints, working up to the opponent's flexibility limit in hip abduction, which varies significantly between individuals.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -439,7 +439,7 @@
       },
       {
         "question": "How does the banana split's pressure mechanism differ from a joint lock like the armbar?",
-        "answer": "The banana split attacks muscular flexibility and compression rather than joint articulation. Traditional joint locks like the armbar hyperextend a joint past its natural range of motion, attacking ligaments and the joint capsule with a clear structural limit that both attacker and defender can feel approaching. The banana split overstretches muscle groups (adductors, groin, hip flexors) that have no clear structural limit - they simply tear when exceeded. This makes the banana split more dangerous because there is no obvious stopping point before injury occurs, requiring the attacker to rely on progressive application and partner communication.",
+        "answer": "The banana split attacks muscular flexibility and compression rather than joint articulation. Traditional joint locks like the armbar take a joint to the end of its range of motion, loading ligaments and the joint capsule with a clear structural limit that both attacker and defender can feel approaching. The banana split overstretches muscle groups (adductors, groin, hip flexors) that have no clear structural limit - they simply tear when exceeded. This makes the banana split more dangerous because there is no obvious stopping point before injury occurs, requiring the attacker to rely on progressive application and partner communication.",
         "safety_critical": true,
         "answer_line": "Muscle stretch, no clear limit",
         "distractors": {

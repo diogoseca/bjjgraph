@@ -246,7 +246,7 @@
       {
         "counter": "Straightening the arm completely to prevent the elbow bend",
         "effectiveness": "Medium",
-        "your_response": "Use your body weight to collapse their straight arm by driving your chest forward. Alternatively, switch to a straight armbar or transition to mount while they're extended and vulnerable.",
+        "your_response": "Never put your weight on the straight arm: that breaks the elbow. Let the figure-four go and switch to a straight armbar, closed slowly, or transition to mount while they're extended and vulnerable.",
         "targets_outcome": "Side Control/Top"
       },
       {
@@ -410,7 +410,7 @@
       },
       {
         "question": "Americana: how do you counter the three common defenses?",
-        "answer": "The three most common defenses are grabbing their own belt or gi, straightening the arm completely, and rolling toward you to relieve shoulder pressure. Against the belt or gi grip that prevents arm isolation, counter by increasing cross-face pressure to break the grip or threatening mount to force them to release. Against the fully straightened arm that prevents the elbow bend, counter by using your body weight to collapse the straight arm or switching to a straight armbar. Against the roll toward you, counter by following their roll to mount or back control while maintaining your Americana grip, then finishing from the new position. Each defense requires you to maintain control while adapting to their movement rather than abandoning the attack.",
+        "answer": "The three most common defenses are grabbing their own belt or gi, straightening the arm completely, and rolling toward you to relieve shoulder pressure. Against the belt or gi grip that prevents arm isolation, counter by increasing cross-face pressure to break the grip or threatening mount to force them to release. Against the fully straightened arm that prevents the elbow bend, never put your weight on it; switch to a straight armbar and close it slowly. Against the roll toward you, counter by following their roll to mount or back control with your Americana grip closed but not turning, then finishing slowly from the new position. Each defense requires you to maintain control while adapting to their movement rather than abandoning the attack.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -726,7 +726,7 @@
       {
         "phase": "Phase 3: Late-Stage Defense and Escape Integration",
         "focus": "Escaping partially locked submissions through body movement",
-        "description": "Partner establishes the figure-four grip but does not apply full rotation. Practice bridging toward the opponent, turning into them, and using hip escapes to recover guard while the grip is in place. Learn to combine submission defense with positional escape. Partner increases resistance to 70% progressively."
+        "description": "Partner establishes the figure-four grip, turns nothing, and lets go if your shoulder begins to turn. Practice bridging toward the opponent, turning into them, and using hip escapes to recover guard while the grip is in place. Learn to combine submission defense with positional escape. Partner increases resistance to 70% progressively."
       },
       {
         "phase": "Phase 4: Live Situational Defense",

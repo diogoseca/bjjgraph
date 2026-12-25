@@ -287,7 +287,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Knee Shield Half Guard primarily attack?",
-        "answer": "The Kimura attacks the shoulder joint through forced internal rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The figure-four grip creates a lever system that amplifies rotational force well beyond the shoulder's natural range of motion, making it capable of causing serious structural damage.",
+        "answer": "The Kimura attacks the shoulder joint through forced internal rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The figure-four grip creates a lever system that multiplies the turning force, so the shoulder reaches the end of its range quickly and is seriously damaged if the turn goes on.",
         "safety_critical": false,
         "answer_line": "Shoulder joint, forced rotation",
         "distractors": {
@@ -591,12 +591,12 @@
       {
         "phase": "Phase 2: Grip Defense",
         "focus": "Preventing and breaking the figure-four grip",
-        "description": "Partner establishes the figure-four grip with progressively increasing resistance. Defender practices arm retraction, gable grip defense, and forward driving pressure to collapse space. Focus on the correct timing window for each defensive option and developing the grip strength to maintain gable grip under rotational pressure."
+        "description": "Partner establishes the figure-four grip with progressively increasing resistance. Defender practices arm retraction, gable grip defense, and forward driving pressure to collapse space. Focus on the correct timing window for each defensive option and developing the grip strength to hold the gable grip. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn."
       },
       {
         "phase": "Phase 3: Live Defense",
         "focus": "Full resistance defensive integration",
-        "description": "Positional sparring from knee shield half guard where the partner actively hunts the kimura. Defender works on arm discipline prevention, early-stage defense when the wrist is grabbed, mid-stage gable grip defense, and late-stage rolling escapes. Track which defensive stage you reach most often to identify where your prevention is breaking down."
+        "description": "Positional sparring from knee shield half guard where the partner actively hunts the kimura. Defender works on arm discipline prevention, early-stage defense when the wrist is grabbed, mid-stage gable grip defense, and rolling escapes before the arm turns. Tap as soon as you cannot stop the turn. Track which defensive stage you reach most often to identify where your prevention is breaking down."
       }
     ],
     "clips": [

@@ -201,7 +201,7 @@
       {
         "step_number": 4,
         "action": "Swing your far leg over the defender's head",
-        "description": "Using your posted hand and planted foot as a stable base, swing your far leg over the defender's face and head in a controlled arc. The leg should clear the head completely and the calf should land across the defender's throat and upper chest area. Keep the swing tight to your body to avoid losing balance or creating space for the defender to sit up or turn away.",
+        "description": "Using your posted hand and planted foot as a stable base, swing your far leg over the defender's face and head in a controlled arc. The leg should clear the head completely and the calf should land across the defender's upper chest, not on the throat. Keep the swing tight to your body to avoid losing balance or creating space for the defender to sit up or turn away.",
         "timing": "1-2 seconds for leg swing"
       },
       {
@@ -227,7 +227,7 @@
       {
         "counter": "Defender clasps hands together to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Use the RNC-style grip break by pulling their wrist toward you while driving your hips into the grip connection. Alternatively, attack the americana on the bent arm or switch to a mounted triangle by threading your leg under the neck.",
+        "your_response": "Use the RNC-style grip break by pulling their wrist toward you while driving your hips into the grip connection. Alternatively, attack the americana on the bent arm or switch to a mounted triangle by threading your leg under the neck. The moment the grip opens, stop: the arm must not shoot straight.",
         "targets_outcome": "High Mount/Top"
       },
       {
@@ -269,7 +269,7 @@
       {
         "error": "Swinging the leg too wide over the defender's head",
         "consequence": "Creates space for the defender to sit up, turn into you, or escape underneath the elevated leg",
-        "correction": "Keep the leg swing tight and controlled, clearing the head by the minimum distance necessary, with the calf landing directly across the throat"
+        "correction": "Keep the leg swing tight and controlled, clearing the head by the minimum distance necessary, with the calf landing across the upper chest, never on the throat"
       },
       {
         "error": "Falling backward too fast during the sit-back phase",
@@ -366,8 +366,8 @@
       },
       {
         "question": "They posture and sit up during the high mount armbar finish — what adjustment stops it?",
-        "answer": "The leg crossing the defender's face and throat is your primary posture control tool. Drive the calf down across their neck and use your hamstring to pull their head back to the mat. Simultaneously, angle your body slightly away from them to increase the distance they need to cover to stack you. If they continue to posture successfully, triangle your legs over their head and under their arm to create an additional control layer. Never sacrifice the hip-to-elbow connection to fight the posture.",
-        "answer_line": "Leg over neck pins their head",
+        "answer": "The leg crossing the defender's head is your primary posture control tool. Lay it over the side of the head, never on the throat, and use your hamstring to bring their head back to the mat. Simultaneously, angle your body slightly away from them to increase the distance they need to cover to stack you. If they continue to posture successfully, triangle your legs over their head and under their arm to create an additional control layer. Never sacrifice the hip-to-elbow connection to fight the posture.",
+        "answer_line": "Leg over the head pins them",
         "distractors": {
           "plausible": [
             "Push down on their shoulders",
@@ -530,7 +530,7 @@
     "escape_paths": [
       "Bridge during leg swing to displace attacker and recover closed guard",
       "Hip escape during sit-back phase to insert knee and recover half guard",
-      "Stack the attacker by turning into them and driving forward when they attempt to finish",
+      "Stack the attacker by turning into them and driving forward before the arm is straight",
       "Extract the trapped arm during grip transition moments and immediately re-establish defensive posture"
     ],
     "favorable_outcomes": [
@@ -663,7 +663,7 @@
       {
         "phase": "Phase 3: Escape Timing",
         "focus": "Executing escapes during the correct timing windows",
-        "description": "Partner performs the full armbar sequence at controlled speed. Practice bridging during the leg swing, hip escaping during the sit-back, and turning in during the finish. Partner adjusts speed to match your defensive timing. Develop the ability to read the correct moment for each escape."
+        "description": "Partner performs the full armbar sequence at controlled speed. Practice bridging during the leg swing, hip escaping during the sit-back, and turning in during the finish. Partner adjusts speed to match your defensive timing. Develop the ability to read the correct moment for each escape. Partner stops the moment the arm is straight; then tap."
       },
       {
         "phase": "Phase 4: Live Defense",

@@ -301,7 +301,7 @@
     "flashcards": [
       {
         "question": "What is the primary anatomical structure attacked by the Kimura from Kimura Trap?",
-        "answer": "The primary target is the glenohumeral shoulder joint, attacked through forced internal rotation of the humerus, driving the bent forearm and wrist behind the opponent's back. The figure-four grip generates rotational torque that exceeds the shoulder's natural range of motion, threatening dislocation of the humeral head from the glenoid fossa. Secondary stress is applied to the elbow's medial collateral ligament when the arm is bent during rotation.",
+        "answer": "The primary target is the glenohumeral shoulder joint, attacked through forced internal rotation of the humerus, driving the bent forearm and wrist behind the opponent's back. The figure-four grip turns the shoulder to the end of its range of motion; past that point the humeral head can come out of its socket. Secondary stress is applied to the elbow's medial collateral ligament when the arm is bent during rotation.",
         "safety_critical": false,
         "answer_line": "Shoulder, forced internal rotation",
         "distractors": {
@@ -391,7 +391,7 @@
       },
       {
         "question": "Why must the Kimura finish be slow and progressive rather than explosive?",
-        "answer": "The shoulder joint is highly susceptible to catastrophic injury from sudden rotational force. Explosive application can cause full dislocation, labral tears, or rotator cuff ruptures before the opponent has time to recognize the danger and tap. Progressive pressure allows the defender to feel the submission developing and submit safely. In training, slow application develops superior technique while preventing injuries that can sideline training partners for many months.",
+        "answer": "The shoulder joint is highly susceptible to catastrophic injury from sudden rotational force. Explosive application can cause full dislocation, labral tears, or rotator cuff ruptures before the opponent has time to recognize the danger and tap. Progressive pressure allows the defender to feel the submission developing and submit safely. Slow application develops superior technique while preventing injuries that can sideline training partners for many months.",
         "safety_critical": true,
         "answer_line": "Prevents sudden catastrophic injury",
         "distractors": {
@@ -751,7 +751,7 @@
       },
       {
         "question": "At what point should you tap to a Kimura rather than continue defending?",
-        "answer": "Tap immediately when you cannot arrest the rotational force, at the latest when your hand is driven past your hip line, or when you have lost your defensive grip and the attacker has full rotational control of your arm. Do not wait for sharp pain. In training, tap early and tap often—shoulder injuries from Kimura submissions are among the most devastating in BJJ, potentially requiring surgical repair with recovery periods of six to twelve months. There is no tactical advantage worth risking a shoulder reconstruction.",
+        "answer": "Tap immediately when you cannot arrest the rotational force, at the latest when your hand is driven past your hip line, or when you have lost your defensive grip and the attacker has full rotational control of your arm. Do not wait for sharp pain. Tap early and tap often—shoulder injuries from Kimura submissions are among the most devastating in BJJ, potentially requiring surgical repair with recovery periods of six to twelve months. There is no tactical advantage worth risking a shoulder reconstruction.",
         "safety_critical": true,
         "answer_line": "Once you can't stop the rotation",
         "distractors": {
@@ -884,7 +884,7 @@
       {
         "phase": "Phase 3: Escape Mechanics",
         "focus": "Extracting arm and recovering position",
-        "description": "Partner applies Kimura from various stages of the finish. Defender practices bridging to disrupt angle, straightening arm to extract from figure-four, and recovering half guard through knee shield insertion. Emphasize smooth transitions between defensive layers as each is overcome."
+        "description": "Partner sets up the Kimura at various stages and turns nothing while you move. Defender practices bridging to disrupt angle, straightening arm to extract from figure-four, and recovering half guard through knee shield insertion. Emphasize smooth transitions between defensive layers as each is overcome. Then the partner turns slowly; tap as soon as you cannot stop the turn."
       },
       {
         "phase": "Phase 4: Live Defense",

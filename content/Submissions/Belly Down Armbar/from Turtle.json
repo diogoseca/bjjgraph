@@ -191,7 +191,7 @@
       {
         "step_number": 5,
         "action": "Settle into belly-down position",
-        "description": "As both legs clear the opponent's body, flatten your chest toward the mat and settle your entire body weight directly onto the trapped arm. Position your hips so the back of the opponent's elbow rests against your hip crease or lower abdomen. Pinch your knees together tightly around the arm, creating a vice that prevents extraction. Walk your toes inward toward your hips to stabilize your base.",
+        "description": "As both legs clear the opponent's body, flatten your chest toward the mat and carry your weight on your knees and toes, not on the trapped arm. Position your hips so the back of the opponent's elbow rests against your hip crease or lower abdomen. Pinch your knees together tightly around the arm, creating a vice that prevents extraction. Walk your toes inward toward your hips to stabilize your base.",
         "timing": "1-2 seconds"
       },
       {
@@ -229,7 +229,7 @@
       {
         "counter": "Turning toward the trapped arm and bridging into the attacker to disrupt prone base and recover guard",
         "effectiveness": "Medium",
-        "your_response": "The belly-down position makes bridging less effective because your body weight drives directly downward through the arm. Maintain heavy hips, squeeze knees tightly, and continue controlled extension. If they generate enough rotation to partially turn, adjust your hip position to maintain the elbow fulcrum against the new angle rather than fighting their rotation.",
+        "your_response": "Keep your knees closed and your base wide, and stop pressing while they turn or bridge: their own movement loads the elbow. Follow with your hips, and press again slowly only once you both lie still.",
         "targets_outcome": "Closed Guard/Bottom"
       }
     ],
@@ -340,7 +340,7 @@
       },
       {
         "question": "What tells you the belly-down position is properly set before you attempt the finish?",
-        "answer": "Your hip crease should be in direct contact with the back of the opponent's elbow or upper arm with zero gap — no daylight visible between your body and their arm. Your knees should be pinched tightly together around the trapped arm creating a secure vice. The opponent's wrist should be pulled tight to your chest centerline with their thumb oriented upward. Your chest should be flat toward the mat with body weight settled through the arm. If any of these elements are missing, adjust before committing to the extension.",
+        "answer": "Your hip crease should be in direct contact with the back of the opponent's elbow or upper arm with zero gap — no daylight visible between your body and their arm. Your knees should be pinched tightly together around the trapped arm creating a secure vice. The opponent's wrist should be pulled tight to your chest centerline with their thumb oriented upward. Your chest should be flat toward the mat with your weight on your knees and toes. If any of these elements are missing, adjust before committing to the extension.",
         "safety_critical": false,
         "answer_line": "Hip crease tight, no gap at elbow",
         "distractors": {
@@ -415,7 +415,7 @@
       },
       {
         "question": "They clasp their hands during your belly-down finish from turtle—how do you break the grip?",
-        "answer": "First, walk your hips closer to their elbow to shorten the lever arm, which dramatically increases breaking pressure on the clasped grip. Second, try inserting a foot between their arms to mechanically pry the grip apart using leg strength rather than arm strength. Third, rotate their wrist slightly to attack the grip at its weakest rotational angle. You can also threaten a wristlock on the free hand to force them to release voluntarily. Never attempt to simply overpower the grip by pulling harder with your arms — your legs and body positioning are far stronger grip-breaking tools.",
+        "answer": "First, walk your hips closer to their elbow to shorten the lever arm, which dramatically increases breaking pressure on the clasped grip. Second, try inserting a foot between their arms to mechanically pry the grip apart using leg strength rather than arm strength. Third, rotate their wrist slightly to attack the grip at its weakest rotational angle. You can also threaten a wristlock on the free hand to force them to release voluntarily. Never attempt to simply overpower the grip by pulling harder with your arms — your legs and body positioning are far stronger grip-breaking tools. The moment the grip opens, stop: the arm must not shoot straight.",
         "safety_critical": false,
         "answer_line": "Walk hips in, insert foot to pry",
         "distractors": {
@@ -625,7 +625,7 @@
       {
         "phase": "Phase 3: Established Position Escapes",
         "focus": "Escaping after belly-down position is already established",
-        "description": "Partner establishes belly-down position without finishing. Defender practices turning toward the trapped arm, bridging into the attacker, and scrambling to guard recovery. Partner applies progressive finishing pressure at 30-70% to create urgency. Perform 8 escape attempts per side with increasing resistance."
+        "description": "Partner establishes belly-down position without finishing. Defender practices turning toward the trapped arm, bridging into the attacker, and scrambling to guard recovery. Work only while the elbow is bent. Partner adds light pressure and stops the moment the arm is straight; then tap. Perform 8 escape attempts per side."
       },
       {
         "phase": "Phase 4: Live Positional Sparring",

@@ -199,8 +199,8 @@
       {
         "step_number": 6,
         "action": "Apply Controlled Internal Rotation",
-        "description": "Using your figure-four grip, rotate the opponent's forearm in a controlled arc toward their lower back and feet, driving their wrist behind their back. Drive the rotation through your core and hip pressure rather than arm strength alone. In training, apply pressure progressively over three to five seconds, giving your partner time to recognize the danger and tap safely.",
-        "timing": "3-5 seconds progressive application in training"
+        "description": "Using your figure-four grip, rotate the opponent's forearm in a controlled arc toward their lower back and feet, driving their wrist behind their back. Drive the rotation through your core and hip pressure rather than arm strength alone. Apply pressure progressively over three to five seconds or more, giving your partner time to recognize the danger and tap safely.",
+        "timing": "3-5 seconds, progressive"
       },
       {
         "step_number": 7,
@@ -231,7 +231,7 @@
       {
         "counter": "Sitting up explosively to stack and create posture",
         "effectiveness": "Low",
-        "your_response": "The leg across their face should prevent this. If they begin to sit up, drive your leg down across their neck and use the figure-four grip to pull their arm down simultaneously. Their posture attempt actually increases shoulder vulnerability.",
+        "your_response": "The leg across their face should prevent this. If they begin to sit up, press your leg against the side of their head, never on the throat, and hold the figure-four still. Their own movement loads the shoulder, so turn nothing until they lie flat again.",
         "targets_outcome": "Armbar Control/Top"
       }
     ],
@@ -307,7 +307,7 @@
       },
       {
         "question": "They clasp their hands to block the kimura rotation — what is your immediate adjustment?",
-        "answer": "Wedge your top hand between their clasped hands and lever them apart using a peeling motion. If the grip is too strong, maintain your figure-four and use your legs to apply sustained downward pressure on their head while keeping rotational tension on the shoulder. Their grip will fatigue before your positional control does. You can also switch back to armbar if they straighten their arm to re-clasp.",
+        "answer": "Wedge your top hand between their clasped hands and lever them apart using a peeling motion. If the grip is too strong, maintain your figure-four and use your legs to apply sustained downward pressure on their head while you hold the figure-four still, without turning it. Their grip will tire before your control does. You can also switch back to armbar if they straighten their arm to re-clasp.",
         "safety_critical": false,
         "answer_line": "Wedge hand, peel grip apart",
         "distractors": {
@@ -553,7 +553,7 @@
       },
       {
         "question": "Kimura from Armbar Control: when do you tap to protect your shoulder?",
-        "answer": "Tap as soon as you feel the internal rotation of your shoulder reaching the limit of your comfortable range of motion. Do not wait for pain, as shoulder damage often occurs before significant pain registers. If the figure-four is locked, the elbow is pinned, and the rotation has begun, the mechanical advantage is overwhelmingly in the attacker's favor. Tapping early in training preserves your shoulder health and allows you to train the next day.",
+        "answer": "Tap as soon as you feel the internal rotation of your shoulder reaching the limit of your comfortable range of motion. Do not wait for pain, as shoulder damage often occurs before significant pain registers. If the figure-four is locked, the elbow is pinned, and the rotation has begun, the mechanical advantage is overwhelmingly in the attacker's favor. Tapping early preserves your shoulder health and allows you to train the next day.",
         "safety_critical": true,
         "answer_line": "Tap at comfortable rotation limit",
         "distractors": {
@@ -625,7 +625,7 @@
       {
         "phase": "Phase 2: Escape Mechanics",
         "focus": "Bridge and roll technique with proper direction",
-        "description": "Partner secures the kimura grip at 50% pressure. Defender practices bridging toward the kimura side, pulling the elbow tight, and extracting the arm to recover guard. Focus on correct directional bridging and combining defensive elements. 3-minute rounds alternating roles."
+        "description": "Partner secures the kimura grip loosely, turns nothing, and lets go if your shoulder begins to turn. Defender practices bridging toward the kimura side, pulling the elbow tight, and extracting the arm to recover guard. Focus on correct directional bridging and combining defensive elements. 3-minute rounds alternating roles."
       },
       {
         "phase": "Phase 3: Dilemma Navigation",

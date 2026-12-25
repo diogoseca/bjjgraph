@@ -462,7 +462,7 @@
       },
       {
         "question": "Before you ever lift your hips, what two control points must be locked for the finish to work?",
-        "answer": "Before lifting your hips, lock thumb-up two-on-one control of the free-arm wrist and seat the opponent's elbow tight on your thigh or hip fulcrum. Without both control points, the lever feeds into empty space and the arm slips free instead of breaking.",
+        "answer": "Before lifting your hips, lock thumb-up two-on-one control of the free-arm wrist and seat the opponent's elbow tight on your thigh or hip fulcrum. Without both control points, the lever feeds into empty space and the arm slips free.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -839,7 +839,7 @@
       {
         "phase": "Phase 3: Escape Drilling",
         "focus": "Complete escape sequences under moderate pressure",
-        "description": "Partner establishes the armbar position at 50% resistance. Defender practices stacking, hitchhiker rotation, and hip escape sequences to recover guard. Partner allows escape completion with enough resistance to require proper technique."
+        "description": "Partner establishes the armbar position at 50% resistance. Defender practices stacking, hitchhiker rotation, and hip escape sequences to recover guard. Partner allows escape completion with enough resistance to require proper technique. Partner stops the moment the arm is straight; then tap."
       },
       {
         "phase": "Phase 4: Live Defense",

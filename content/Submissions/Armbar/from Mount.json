@@ -402,7 +402,7 @@
       },
       {
         "question": "Armbar: what does it attack, and how does it break it?",
-        "answer": "The armbar attacks the elbow joint by hyperextending it beyond its natural range of motion. The elbow is a hinge joint that normally bends from approximately 0 degrees (straight) to about 150 degrees of flexion. By positioning the elbow directly over your hips with the thumb pointing up and extending your hips while pulling the wrist toward your chest, you bring the joint to its end, at 0 degrees or a little before: stop there. Past it the elbow is hyperextended, which stretches and damages the ulnar collateral ligament (UCL), medial collateral ligament (MCL), and can ultimately dislocate the joint if pressure continues.",
+        "answer": "The armbar attacks the elbow joint by straightening it to the end of its range of motion. The elbow is a hinge joint that normally bends from approximately 0 degrees (straight) to about 150 degrees of flexion. By positioning the elbow directly over your hips with the thumb pointing up and extending your hips while pulling the wrist toward your chest, you bring the joint to its end, at 0 degrees or a little before: stop there. Past it the elbow is hyperextended, which stretches and damages the ulnar collateral ligament (UCL), medial collateral ligament (MCL), and can ultimately dislocate the joint if pressure continues.",
         "safety_critical": false,
         "answer_line": "Hyperextends elbow past straight",
         "distractors": {

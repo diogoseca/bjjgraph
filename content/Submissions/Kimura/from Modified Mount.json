@@ -218,7 +218,7 @@
       {
         "counter": "Opponent straightens the arm to prevent figure-four threading",
         "effectiveness": "Medium",
-        "your_response": "Immediately transition to the armbar. A straight arm is the prerequisite for an armbar, not a Kimura defense — swing your posted leg over their face and sit back for the armbar finish. This is the core chain that makes the Kimura from Modified Mount so dangerous.",
+        "your_response": "Immediately transition to the armbar. A straight arm is the prerequisite for an armbar, not a Kimura defense — swing your posted leg over their face and sit back slowly, without lifting your hips: the arm is straight already. This is the core chain that makes the Kimura from Modified Mount so dangerous.",
         "targets_outcome": "Modified Mount/Top"
       },
       {
@@ -386,7 +386,7 @@
       },
       {
         "question": "What is the maximum acceptable application speed for the Kimura in training, and why?",
-        "answer": "Application speed should be slow and progressive, taking a minimum of 3-5 seconds from initial rotation to full pressure. The shoulder joint can suffer damage before pain signals reach the brain and the partner can process the need to tap. Fast application — jerking or spiking the rotation — bypasses the tap window entirely and risks tearing the rotator cuff or dislocating the shoulder before the partner can respond. In training, the goal is to demonstrate control, not to catch your partner off guard.",
+        "answer": "Application speed should be slow and progressive, taking a minimum of 3-5 seconds from initial rotation to full pressure. The shoulder joint can suffer damage before pain signals reach the brain and the partner can process the need to tap. Fast application — jerking or spiking the rotation — bypasses the tap window entirely and risks tearing the rotator cuff or dislocating the shoulder before the partner can respond. The goal is to show control, not to catch your partner off guard.",
         "safety_critical": true,
         "answer_line": "Slow, 3-5 seconds minimum",
         "distractors": {
@@ -401,7 +401,7 @@
       },
       {
         "question": "They straighten the arm as you thread the figure-four in Modified Mount—what is the chain response?",
-        "answer": "A straightening arm is an invitation for the armbar, not a successful Kimura defense. Immediately abandon the figure-four threading and transition to the armbar by swinging your posted leg over the opponent's face, controlling the straightened arm at the wrist, and sitting back with hips elevated against the elbow. The transition should be seamless — the opponent's defensive reaction to one submission directly creates the entry for the next. This Kimura-to-armbar chain is the highest-percentage combination from Modified Mount.",
+        "answer": "A straightening arm is an invitation for the armbar, not a successful Kimura defense. Immediately abandon the figure-four threading and transition to the armbar by swinging your posted leg over the opponent's face, controlling the straightened arm at the wrist, and sitting back slowly without lifting your hips, because the arm is straight already. The transition comes by itself — the opponent's defensive reaction to one submission directly creates the entry for the next. This Kimura-to-armbar chain is the highest-percentage combination from Modified Mount.",
         "safety_critical": false,
         "answer_line": "Abandon Kimura, chain to armbar",
         "distractors": {
@@ -544,7 +544,7 @@
       {
         "error": "Waiting too long to tap once the wrist is pinned to the mat and rotation begins",
         "consequence": "The shoulder joint can suffer partial rotator cuff tears or labral damage in less than one second of aggressive rotation. Pain signals often arrive after the damage is already done.",
-        "correction": "Once the wrist is pinned and rotation pressure begins, tap immediately if you cannot turn into the attacker within the first second. Training longevity depends on recognizing this point of no return."
+        "correction": "Once the wrist is pinned and rotation pressure begins, tap immediately; the time to turn into the attacker is before that. Training longevity depends on recognizing this point of no return."
       }
     ],
     "flashcards": [

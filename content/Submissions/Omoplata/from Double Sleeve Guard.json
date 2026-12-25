@@ -219,13 +219,13 @@
       {
         "counter": "Forward roll escape before waist control is established",
         "effectiveness": "High",
-        "your_response": "Anticipate the roll by immediately gripping their belt or far hip the instant your leg clears the shoulder. If they begin rolling, follow the roll while maintaining leg clamp and re-establish the position on the other side. Alternatively, transition to a mounted triangle if you can swing your second leg over during the roll.",
+        "your_response": "Anticipate the roll by immediately gripping their belt or far hip the instant your leg clears the shoulder. If they begin rolling, follow the roll with the leg clamp closed but without leaning on the shoulder, and re-establish the position on the other side. Alternatively, transition to a mounted triangle if you can swing your second leg over during the roll.",
         "targets_outcome": "Double Sleeve Guard/Bottom"
       },
       {
         "counter": "Posturing up and stacking weight onto attacker",
         "effectiveness": "Medium",
-        "your_response": "Use the stacking momentum against them by transitioning to a triangle choke — their posture-up creates the space to bring your opposite leg across their neck. Alternatively, switch your hips to threaten an armbar on the same arm, using the stack to generate extension pressure.",
+        "your_response": "Use the stacking momentum against them by transitioning to a triangle choke — their posture-up creates the space to bring your opposite leg across their neck. Alternatively, switch your hips to an armbar on the same arm. Do not lift your hips into their weight: extend slowly, only once they have stopped driving.",
         "targets_outcome": "Double Sleeve Guard/Bottom"
       },
       {
@@ -303,7 +303,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the omoplata from double sleeve guard primarily attack?",
-        "answer": "The omoplata attacks the shoulder joint through internal rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the AC (acromioclavicular) joint. The rotational pressure forces the humerus into internal rotation beyond its normal range, creating pressure on the shoulder capsule and the rotator cuff tendons. Secondary stress affects the labrum and can aggravate existing labral tears.",
+        "answer": "The omoplata attacks the shoulder joint through internal rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the AC (acromioclavicular) joint. The rotational pressure forces the humerus into internal rotation to the end of its range, creating pressure on the shoulder capsule and the rotator cuff tendons. Secondary stress affects the labrum and can aggravate existing labral tears.",
         "safety_critical": true,
         "answer_line": "Shoulder joint internal rotation",
         "distractors": {
@@ -423,7 +423,7 @@
       },
       {
         "question": "Your opponent attempts to roll forward to escape the omoplata — how do you maintain the submission?",
-        "answer": "The forward roll escape must be addressed preemptively with the belt or far-hip grip. If they begin rolling despite your grip: follow the roll by somersaulting with them while maintaining your leg clamp and waist control. You will end up in the same omoplata position on the other side. Key details during the roll: keep your knees tight to prevent arm extraction during the tumble, maintain your belt grip throughout, and post your free hand to stabilize as you land. If you lose control during the roll, immediately transition to a back take or re-establish guard.",
+        "answer": "The forward roll escape must be addressed preemptively with the belt or far-hip grip. If they begin rolling despite your grip: follow the roll by somersaulting with them, leg clamp and waist control closed but without leaning on the shoulder. You will end up in the same omoplata position on the other side. Key details during the roll: keep your knees tight to prevent arm extraction during the tumble, maintain your belt grip throughout, and post your free hand to stabilize as you land. If you lose control during the roll, immediately transition to a back take or re-establish guard.",
         "safety_critical": false,
         "answer_line": "Follow roll, keep clamp+grip",
         "distractors": {
@@ -538,7 +538,7 @@
       {
         "error": "Attempting the forward roll after the attacker has already secured belt or waist control",
         "consequence": "The attacker follows the roll and re-establishes the identical omoplata on the other side, having wasted your energy and given them a more stable position",
-        "correction": "Evaluate whether waist control exists before committing to the roll. If the belt grip is secured, switch to the stack defense or step-over escape instead."
+        "correction": "Evaluate whether waist control exists before committing to the roll. If the belt grip is secured, switch to the stack defense or step-over escape instead. If the pressure on your shoulder does not go at once, tap."
       },
       {
         "error": "Keeping wide elbows and extended arms while in double sleeve guard",
@@ -614,7 +614,7 @@
       },
       {
         "question": "When is the optimal moment to attempt the forward roll escape from the omoplata?",
-        "answer": "The optimal moment is immediately after the attacker's leg clears your shoulder but before they sit up and establish waist control (belt or hip grip). This window typically lasts 1-2 seconds. Roll over your far shoulder (the shoulder away from the attacker) while tucking your chin. If you wait until the attacker has gripped your belt or far hip, the roll will be followed and you will end up in the same position. If the attacker is already upright with waist control, switch to the stack or step-over defense instead.",
+        "answer": "The optimal moment is immediately after the attacker's leg clears your shoulder but before they sit up and establish waist control (belt or hip grip). This window typically lasts 1-2 seconds. Roll over your far shoulder (the shoulder away from the attacker) while tucking your chin. If you wait until the attacker has gripped your belt or far hip, the roll will be followed and you will end up in the same position. If the attacker is already upright with waist control, switch to the stack or step-over defense instead. If the pressure on your shoulder does not go at once, tap.",
         "safety_critical": false,
         "answer_line": "Right after leg clears shoulder",
         "distractors": {
@@ -647,7 +647,7 @@
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Full defensive sequence against committed attacks",
-        "description": "Positional sparring starting from double sleeve guard with partner attacking omoplata at 70-80% intensity. Practice the full defensive chain: early prevention, mid-phase escapes, and late-phase survival. Score based on whether you escape without conceding the tap or sweep points."
+        "description": "Positional sparring starting from double sleeve guard with partner attacking omoplata at 70-80% intensity. Practice the full defensive chain: early prevention, mid-phase escapes, and the early tap once your shoulder is loaded. Score the escapes made before that point, and count an early tap as the right answer."
       }
     ],
     "clips": [

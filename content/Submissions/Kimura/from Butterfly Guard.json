@@ -1,6 +1,6 @@
 {
   "name": "Kimura from Butterfly Guard",
-  "summary": "The Kimura from Butterfly Guard is a bottom-position shoulder lock that uses butterfly hooks to off-balance the opponent while a figure-four grip rotates their trapped arm behind their back, forcing internal rotation past the shoulder's safe range.",
+  "summary": "The Kimura from Butterfly Guard is a bottom-position shoulder lock that uses butterfly hooks to off-balance the opponent while a figure-four grip rotates their trapped arm behind their back, turning it slowly to the end of the shoulder's range.",
   "family": "Kimura",
   "description": "The Kimura from Butterfly Guard uses your hooks to unbalance them while you sit up. Catch the exposed wrist, lock the figure four and turn it behind their back.",
   "tags": [
@@ -283,7 +283,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Butterfly Guard primarily attack?",
-        "answer": "The Kimura primarily attacks the shoulder joint by forcing internal rotation beyond its natural range. The specific structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule and its ligaments, and the glenoid labrum. Secondary stress is placed on the bicep tendon where it attaches at the shoulder.",
+        "answer": "The Kimura primarily attacks the shoulder joint by internal rotation to the end of its range. The specific structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule and its ligaments, and the glenoid labrum. Secondary stress is placed on the bicep tendon where it attaches at the shoulder.",
         "safety_critical": false,
         "answer_line": "Shoulder: rotator cuff & capsule",
         "distractors": {
@@ -615,7 +615,7 @@
       {
         "phase": "Phase 2: Grip Defense",
         "focus": "Stalling and breaking the figure-four grip",
-        "description": "Start with the attacker already holding the figure-four grip. Practice connecting your hands to block rotation, then systematically work grip breaks. Partner provides moderate resistance on the grip. Develop the habit of stopping rotation first, then working the escape."
+        "description": "Start with the attacker already holding the figure-four grip. Practice connecting your hands to block rotation, then systematically work grip breaks. Partner provides moderate resistance on the grip. Develop the habit of stopping rotation first, then working the escape. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn."
       },
       {
         "phase": "Phase 3: Escape Integration",

@@ -321,7 +321,7 @@
       },
       {
         "question": "What is the minimum time you should take to apply an armbar from back in training?",
-        "answer": "You should take a minimum of 3-5 seconds to apply the armbar progressively in training. This slow, controlled application allows your training partner sufficient time to recognize the submission, feel the pressure building, and tap safely before injury occurs. Explosive armbars dramatically increase injury risk: in competition you may extend sooner, but steadily and never with a jerk.",
+        "answer": "You should take a minimum of 3-5 seconds to apply the armbar progressively, in training and in competition. This slow, controlled application allows your training partner sufficient time to recognize the submission, feel the pressure building, and tap safely before injury occurs. Explosive armbars dramatically increase injury risk.",
         "safety_critical": true,
         "answer_line": "At least 3-5 seconds, gradual",
         "distractors": {
@@ -471,7 +471,7 @@
       },
       {
         "question": "Armbar from back in competition: how do you finish if your first attempt is defended?",
-        "answer": "Apply steady, incrementally increasing hip pressure rather than explosive bursts, which allows you to feel opponent's defensive reactions and adjust accordingly. If they bend the arm, maintain position and wait for fatigue to straighten it. If they attempt to roll, follow with your hips connected. Always maintain the option to transition to rear triangle if they successfully defend with bent arm, or return to back control with hooks if the armbar position becomes compromised. Never abandon control entirely - cycling between threats from the same position exhausts defenders faster than committing fully to escapes.",
+        "answer": "Raise your hips slowly rather than in explosive bursts, stop when the arm is straight or gives no more, and wait there for the tap. If they bend the arm, maintain position and wait for fatigue to straighten it. If they attempt to roll, follow with your hips connected. Always maintain the option to transition to rear triangle if they successfully defend with bent arm, or return to back control with hooks if the armbar position becomes compromised. Never abandon control entirely - cycling between threats from the same position exhausts defenders faster than committing fully to escapes.",
         "safety_critical": false,
         "answer_line": "Steady pressure, cycle threats",
         "distractors": {
@@ -702,7 +702,7 @@
       {
         "phase": "Phase 3: Bent Arm Defense and Extraction",
         "focus": "Maintaining bent arm defense when isolation occurs and working arm extraction",
-        "description": "Partner achieves full armbar position with leg over head. Defender practices maintaining maximum elbow bend, turning toward attacker, stacking hips, and extracting the arm. Partner applies progressive finishing pressure (30-60% intensity), allowing defender to work the escape under realistic but controlled conditions. Emphasize knowing when to tap versus when to continue fighting."
+        "description": "Partner achieves full armbar position with leg over head. Defender practices maintaining maximum elbow bend, turning toward attacker, stacking hips, and extracting the arm. Partner straightens the arm slowly and stops the moment it is straight. Tap as soon as you cannot bend it again; until then work the escape."
       },
       {
         "phase": "Phase 4: Live Positional Defense",

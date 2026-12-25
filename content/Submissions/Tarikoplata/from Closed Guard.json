@@ -400,7 +400,7 @@
       },
       {
         "question": "They posture up before you secure the wrist in the tarikoplata: what adjustment finishes it?",
-        "answer": "When the opponent postures before wrist control is established, immediately secure the wrist grip before they create too much distance. Use your same-side hand to grab their wrist and begin rotation while simultaneously driving your hips forward to re-break their posture. If they've created significant space, you have two options: transition to a standard omoplata sweep by using their upward momentum to roll them forward, or abandon the tarikoplata and transition to triangle by bringing your leg across their neck. Never chase a tarikoplata against an opponent with established posture as the wrist control alone is insufficient.",
+        "answer": "When the opponent postures before wrist control is established, immediately secure the wrist grip before they create too much distance. Use your same-side hand to grab their wrist and hold it without turning, and bring your hips forward to break their posture again. Turn the wrist only once they have stopped rising, because their own movement loads the shoulder. If they've created significant space, you have two options: transition to a standard omoplata sweep by using their upward momentum to roll them forward, or abandon the tarikoplata and transition to triangle by bringing your leg across their neck. Never chase a tarikoplata against an opponent with established posture as the wrist control alone is insufficient.",
         "safety_critical": false,
         "answer_line": "Secure wrist grip, drive hips in",
         "distractors": {
@@ -445,7 +445,7 @@
       },
       {
         "question": "What signs mean you release the tarikoplata immediately, even before your partner taps?",
-        "answer": "Release immediately if you observe: any popping, clicking, or cracking sounds from the shoulder or wrist joint; sudden muscle rigidity or spasm in the trapped arm; your partner going limp or becoming unresponsive; any verbal expression of distress such as gasping, grunting, or crying out; visible changes in your partner's complexion indicating distress; or any unusual sensation through your grips indicating structural failure. The tarikoplata can cause damage faster than the pain signal reaches the brain, so proactive release based on these warning signs is essential. In training, erring on the side of caution by releasing early is always preferable to causing injury.",
+        "answer": "Release immediately if you observe: any popping, clicking, or cracking sounds from the shoulder or wrist joint; sudden muscle rigidity or spasm in the trapped arm; your partner going limp or becoming unresponsive; any verbal expression of distress such as gasping, grunting, or crying out; visible changes in your partner's complexion indicating distress; or any unusual sensation through your grips indicating structural failure. The tarikoplata can cause damage faster than the pain signal reaches the brain, so proactive release based on these warning signs is essential. Erring on the side of caution by releasing early is always preferable to causing injury.",
         "safety_critical": true,
         "answer_line": "Popping sounds or sudden limpness",
         "distractors": {
@@ -676,12 +676,12 @@
       {
         "phase": "Phase 3: Late-Stage Defense and Safe Tapping",
         "focus": "Arm extraction mechanics and knowing when to tap",
-        "description": "Partner establishes full tarikoplata with wrist control at slow speed. Defender practices circling arm inward for extraction while maintaining base with free hand. Critically, practice recognizing the point of no return where both vectors are coordinated and drilling immediate tap response. Partner applies pressure very slowly to allow defender to feel the threshold between escapable and locked positions."
+        "description": "Partner establishes full tarikoplata with wrist control at slow speed. Partner turns nothing yet; defender practices circling arm inward for extraction while maintaining base with free hand. Critically, practice recognizing the point of no return where both vectors are coordinated and drilling immediate tap response. Then the partner turns the wrist very slowly and stops at the first firm resistance; tap as soon as hips and wrist press together."
       },
       {
         "phase": "Phase 4: Live Defense Integration",
         "focus": "Applying defensive protocols against live tarikoplata attempts",
-        "description": "Specific sparring rounds starting from closed guard or rubber guard where attacker pursues tarikoplata. Defender applies full defensive protocol: early recognition, wrist denial, posture recovery, and timely tapping when caught. Progressive resistance from 60% to full competition speed. Debrief after each round identifying which defensive window was available and whether the defender acted within it."
+        "description": "Specific sparring rounds starting from closed guard or rubber guard where attacker pursues tarikoplata. Defender applies full defensive protocol: early recognition, wrist denial, posture recovery, and timely tapping when caught. Progressive resistance from 60% to full competition speed. Debrief after each round identifying which defensive window was available and whether the defender acted within it. The attacker closes and turns slowly in every round, at any level of resistance."
       }
     ],
     "clips": [

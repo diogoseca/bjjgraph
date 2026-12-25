@@ -269,7 +269,7 @@
       {
         "phase": "Phase 2: Controlled Pressure",
         "focus": "Progressive pressure and tap recognition",
-        "description": "From the established grip position, practice applying crushing pressure at 30-50% intensity over 5-6 seconds. Partner taps at the first sensation of shoulder discomfort. Develop sensitivity to the breaking point by feeling how small changes in chest angle and hip position dramatically alter pressure. Practice reading tap signals including foot taps and verbal distress."
+        "description": "From the established grip position, practice applying crushing pressure at 30-50% intensity over 5-6 seconds. Partner taps at the first sensation of shoulder discomfort. Learn to feel the first firm resistance and stop there, and feel how small changes in chest angle and hip position dramatically alter pressure. Practice reading tap signals including foot taps and verbal distress."
       },
       {
         "phase": "Phase 3: Entry and Setup Integration",
@@ -279,7 +279,7 @@
       {
         "phase": "Phase 4: Live Positional Sparring",
         "focus": "Full resistance application and transition decisions",
-        "description": "Start from side control with partner using full defensive effort. Recognize when the Arm Crush is available versus when to pursue Americana, Kimura, or positional advancement instead. Practice abandoning the submission when the position deteriorates and transitioning to back take or north-south. Apply finishing pressure at competition-appropriate intensity while maintaining safety awareness."
+        "description": "Start from side control with partner using full defensive effort. Recognize when the Arm Crush is available versus when to pursue Americana, Kimura, or positional advancement instead. Practice abandoning the submission when the position deteriorates and transitioning to back take or north-south. Apply finishing pressure slowly every time, stop at the first firm resistance and wait for the tap."
       }
     ],
     "flashcards": [
@@ -486,7 +486,7 @@
   "defender": {
     "name": "Arm Crush Defender",
     "description": "Under an Arm Crush, the warning is an arm wedging beneath your elbow. Pull that elbow to your hip and shrimp, or turn into them, before the grip locks.",
-    "overview": "Defending the Arm Crush requires early recognition and immediate action because this submission develops overwhelming pressure once the figure-four grip is established and chest weight is committed. The defender is typically in side control bottom with their near arm trapped against their own ribcage - a position that initially feels like standard side control defense but becomes dangerous the moment the attacker wedges their arm underneath and begins locking the figure-four configuration. The key defensive principle is preventing the grip from being fully established rather than trying to escape after the crushing pressure is applied. Once the attacker's chest weight is driving into your shoulder with the grip locked, escape options narrow dramatically and the risk of injury increases with every second of resistance. Early-stage defense focuses on arm extraction and positional escape, while late-stage defense prioritizes protecting the shoulder joint through controlled movement toward the attacker to reduce rotational torque.",
+    "overview": "Defending the Arm Crush requires early recognition and immediate action because this submission develops overwhelming pressure once the figure-four grip is established and chest weight is committed. The defender is typically in side control bottom with their near arm trapped against their own ribcage - a position that initially feels like standard side control defense but becomes dangerous the moment the attacker wedges their arm underneath and begins locking the figure-four configuration. The key defensive principle is preventing the grip from being fully established rather than trying to escape after the crushing pressure is applied. Once the attacker's chest weight is driving into your shoulder with the grip locked, escape options narrow dramatically and the risk of injury increases with every second of resistance. Early-stage defense focuses on arm extraction and positional escape. While the grip is being closed, turn toward the attacker. Once it is closed and the pressure is on your shoulder, tap at once.",
     "key_principles": [
       "Recognize the setup early - the arm wedge underneath your elbow is the critical warning sign",
       "Extract your elbow before the figure-four grip locks, not after",
@@ -628,7 +628,7 @@
       },
       {
         "question": "Arm Crush, sharp shoulder pain in training: what should happen next?",
-        "answer": "Both partners should stop immediately. The injured person should remain still and avoid moving the shoulder through its range of motion until the initial pain subsides. Do not attempt to test the shoulder by rotating it forcefully. Apply ice if available. If pain persists, there is any clicking or grinding sensation, or range of motion is limited, seek medical evaluation before returning to training. The training partner should be reminded that the Arm Crush must always be applied with slow, progressive pressure in training regardless of circumstance. Report the incident to your instructor.",
+        "answer": "Both partners should stop immediately. The injured person should remain still and avoid moving the shoulder through its range of motion until the initial pain subsides. Do not attempt to test the shoulder by rotating it forcefully. Apply ice if available. If pain persists, there is any clicking or grinding sensation, or range of motion is limited, seek medical evaluation before returning to training. The training partner should be reminded that the Arm Crush must always be applied with slow, progressive pressure, regardless of circumstance. Report the incident to your instructor.",
         "safety_critical": true,
         "answer_line": "Stop, rest it, ice, get it checked",
         "distractors": {

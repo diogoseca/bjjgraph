@@ -210,7 +210,7 @@
       {
         "counter": "Opponent clasps hands together in Gable grip or S-grip to prevent arm isolation during transition",
         "effectiveness": "High",
-        "your_response": "Drive your hips into their clasped hands to create separation, or wedge your knee between their forearms to pry the grip apart. If the grip holds, switch to a kimura attack on the top arm or control the clasped unit for an americana variation.",
+        "your_response": "Before you turn, wedge your knee between their forearms and pry the grip apart slowly. The moment it opens, stop: the arm must not shoot straight. If the grip holds, switch to a kimura attack on the top arm or control the clasped unit for an americana variation.",
         "targets_outcome": "Kesa Gatame/Top"
       },
       {
@@ -324,9 +324,9 @@
       },
       {
         "question": "Your opponent clasps their hands together during the transition—what adjustment prevents escape?",
-        "answer": "Drive your hips forward into their clasped hands to create separation force on the grip. You can also wedge your knee between their forearms to pry the grip apart mechanically. If the grip remains locked, consider switching to a kimura attack on the top arm or controlling the clasped unit for an americana. Do not try to simply overpower a locked Gable grip with arm strength alone as this wastes energy.",
+        "answer": "Do not turn yet: wedge your knee between their forearms and pry the grip apart slowly. The moment it opens, stop: the arm must not shoot straight. If the grip remains locked, consider switching to a kimura attack on the top arm or controlling the clasped unit for an americana. Do not try to simply overpower a locked Gable grip with arm strength alone as this wastes energy.",
         "safety_critical": false,
-        "answer_line": "Hip drive plus knee wedge to pry",
+        "answer_line": "Knee wedge, pry slowly, then turn",
         "distractors": {
           "plausible": [
             "Yank both hands straight upward",

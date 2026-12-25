@@ -285,7 +285,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from Kuzure Kesa Gatame primarily attack?",
-        "answer": "The Kimura targets the shoulder joint's internal rotation limit, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, the glenoid labrum, and the shoulder capsule. Secondary stress occurs at the acromioclavicular joint when rotation is taken past the normal range of motion.",
+        "answer": "The Kimura targets the shoulder joint's internal rotation limit, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, the glenoid labrum, and the shoulder capsule. Secondary stress occurs at the acromioclavicular joint when the rotation comes to the end of the range of motion.",
         "safety_critical": true,
         "answer_line": "Rotator cuff and shoulder capsule",
         "distractors": {
@@ -330,7 +330,7 @@
       },
       {
         "question": "In the Kimura from Kuzure Kesa Gatame, at what point can your opponent no longer safely resist?",
-        "answer": "The critical danger point occurs when the opponent's wrist passes behind the plane of their back. Before this point, the shoulder has natural range-of-motion buffer and muscular defense. Once the wrist moves behind the back, internal rotation has exceeded the shoulder's safe structural limit and further pressure causes immediate ligament and tendon damage. Controlled application speed is essential to give the opponent time to tap before this point.",
+        "answer": "The critical danger point occurs when the opponent's wrist passes behind the plane of their back. Before this point, the shoulder has natural range-of-motion buffer and muscular defense. Once the wrist moves behind the back, internal rotation is at the end of the shoulder's range and further pressure causes immediate ligament and tendon damage. Controlled application speed is essential to give the opponent time to tap before this point.",
         "safety_critical": true,
         "answer_line": "Wrist passes behind their back",
         "distractors": {
@@ -420,7 +420,7 @@
       },
       {
         "question": "From Kuzure Kesa Gatame, how do you chain the Kimura to an armbar when they straighten the arm?",
-        "answer": "When the opponent extends their arm to prevent the figure-four grip from connecting, immediately control the straightened arm at the wrist with your near hand. Swing your far leg over their head while maintaining wrist control, then sit back into the armbar position. The key is recognizing the arm extension as an opportunity rather than a setback—their defensive reaction to the Kimura creates the mechanical setup the armbar requires.",
+        "answer": "When the opponent extends their arm to prevent the figure-four grip from connecting, immediately control the straightened arm at the wrist with your near hand. Swing your far leg over their head while maintaining wrist control, then sit back slowly into the armbar position without lifting your hips, because the arm is straight already. The key is recognizing the arm extension as an opportunity rather than a setback—their defensive reaction to the Kimura creates the mechanical setup the armbar requires.",
         "safety_critical": false,
         "answer_line": "Control wrist, swing leg over head",
         "distractors": {
@@ -546,7 +546,7 @@
       },
       {
         "question": "At what point should you tap to the Kimura from Kuzure Kesa Gatame to prevent injury?",
-        "answer": "Tap immediately when you cannot stop the rotation, at the latest when you feel your wrist being rotated behind the plane of your back. Once the shoulder's internal rotation limit has been exceeded, there is no muscular defense available and the joint structures begin to fail rapidly. In training, always err on the side of tapping early—the shoulder joint is slow to heal and injuries frequently become chronic. Use verbal tap, hand tap, or foot tap, whichever signal is available fastest.",
+        "answer": "Tap immediately when you cannot stop the rotation, at the latest when you feel your wrist being rotated behind the plane of your back. Once the shoulder's internal rotation limit has been exceeded, there is no muscular defense available and the joint structures begin to fail rapidly. Always err on the side of tapping early—the shoulder joint is slow to heal and injuries frequently become chronic. Use verbal tap, hand tap, or foot tap, whichever signal is available fastest.",
         "safety_critical": true,
         "answer_line": "Wrist rotates behind your back",
         "distractors": {
@@ -604,7 +604,7 @@
       {
         "phase": "Escape Integration",
         "focus": "Combining defense with escape sequences",
-        "description": "Partner attempts the full Kimura sequence from grip acquisition through finish. Practice transitioning from defensive grip to guard recovery by turning into the attacker. Progressively increase partner resistance from 50% to full competition intensity."
+        "description": "Partner attempts the full Kimura sequence from grip acquisition through finish. Practice transitioning from defensive grip to guard recovery by turning into the attacker. Progressively increase partner resistance from 50% to full competition intensity. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn."
       },
       {
         "phase": "Live Defensive Sparring",

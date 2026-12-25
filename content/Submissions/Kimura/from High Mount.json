@@ -200,7 +200,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure toward the mat",
-        "description": "Begin rotating the defender's wrist toward the mat behind their back using a smooth, progressive arc. The rotation should move their hand in a paintbrush motion toward their hip while their elbow remains pinned to the mat as the fulcrum. Increase pressure gradually in training, allowing your partner time to recognize the submission and tap before the shoulder joint reaches its structural limit.",
+        "description": "Begin rotating the defender's wrist toward the mat behind their back using a smooth, progressive arc. The rotation should move their hand in a paintbrush motion toward their hip while their elbow remains pinned to the mat as the fulcrum. Increase pressure gradually, allowing your partner time to recognize the submission and tap before the shoulder joint reaches its structural limit.",
         "timing": "2-4 seconds"
       },
       {
@@ -293,7 +293,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the Kimura from High Mount primarily attack?",
-        "answer": "The Kimura targets the shoulder joint through forced internal rotation, driving the bent forearm and wrist toward the lower back, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule ligaments, and the glenoid labrum. The figure-four grip creates a lever that rotates the humerus past its natural range of motion within the glenohumeral socket, with the elbow serving as the fulcrum point. Secondary stress occurs on the bicep tendon and the acromioclavicular joint.",
+        "answer": "The Kimura targets the shoulder joint through forced internal rotation, driving the bent forearm and wrist toward the lower back, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule ligaments, and the glenoid labrum. The figure-four grip creates a lever that rotates the humerus to the end of its range of motion within the glenohumeral socket, with the elbow serving as the fulcrum point. Secondary stress occurs on the bicep tendon and the acromioclavicular joint.",
         "safety_critical": false,
         "answer_line": "Shoulder via internal rotation",
         "distractors": {
@@ -383,7 +383,7 @@
       },
       {
         "question": "What is the proper application speed for the Kimura in training and why is this critical?",
-        "answer": "The Kimura must be applied slowly and progressively in training, taking a minimum of 3-5 seconds for the finishing rotation. This controlled pace is critical because the shoulder joint can suffer catastrophic damage (rotator cuff tears, capsule damage, labral tears) before the defender feels sufficient pain to tap. The shoulder's pain response lags behind structural damage, meaning a fast application can cause serious injury even when the defender intends to tap. Always give your partner time to recognize the danger, process the position, and signal their tap.",
+        "answer": "The Kimura must be applied slowly and progressively, taking a minimum of 3-5 seconds for the finishing rotation. This controlled pace is critical because the shoulder joint can suffer catastrophic damage (rotator cuff tears, capsule damage, labral tears) before the defender feels sufficient pain to tap. The shoulder's pain response lags behind structural damage, meaning a fast application can cause serious injury even when the defender intends to tap. Always give your partner time to recognize the danger, process the position, and signal their tap.",
         "safety_critical": true,
         "answer_line": "Slow, 3-5 second rotation",
         "distractors": {
@@ -413,7 +413,7 @@
       },
       {
         "question": "In competition they clasp their hands to defend the high mount Kimura: how do you break it?",
-        "answer": "Several grip-breaking strategies work in competition: peel their fingers one at a time using your free hand; drive their elbow toward the mat to create a lever that separates clasped hands through mechanical disadvantage; walk your knees higher to increase chest pressure, making it harder for them to maintain grip strength under compression; or abandon the Kimura momentarily to attack the other arm, forcing them to unclasp. The most reliable method combines elbow-to-mat pressure with sustained forward weight, as fatigue will eventually break their grip. Stop the moment the hands come apart, so that the arm does not turn under your weight.",
+        "answer": "Several grip-breaking strategies work in competition: peel their fingers one at a time using your free hand; drive their elbow toward the mat to create a lever that separates clasped hands through mechanical disadvantage; walk your knees higher to increase chest pressure, making it harder for them to maintain grip strength under compression; or abandon the Kimura momentarily to attack the other arm, forcing them to unclasp. The most reliable method is peeling the fingers while your weight stays on their chest and the figure-four does not turn. Stop the moment the hands come apart, so that the arm does not turn under your weight.",
         "safety_critical": false,
         "answer_line": "Peel fingers, elbow to mat",
         "distractors": {
@@ -635,7 +635,7 @@
       {
         "phase": "Phase 3: Escape Execution",
         "focus": "Bridge timing and hip escape execution",
-        "description": "Partner completes the Kimura setup and begins finishing at controlled speed. Practice timing your bridge to coincide with their lateral weight shift, and drill hip escapes when their knee lifts during the Kimura angle. Build to 75% resistance with focus on explosive timing rather than sustained effort."
+        "description": "Partner completes the Kimura setup and begins finishing at controlled speed. Practice timing your bridge to coincide with their lateral weight shift, before the arm turns, and drill hip escapes when their knee lifts during the Kimura angle. Focus on timing rather than sustained effort. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",
