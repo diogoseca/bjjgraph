@@ -139,7 +139,7 @@
     },
     {
       "variation_name": "Belly-Down Estima Lock",
-      "description": "After securing the standard Estima Lock grip, the attacker transitions to a belly-down position by turning their body prone while maintaining the figure-four configuration. This variation uses gravity and full body extension to amplify the dorsiflexion pressure on the ankle, creating a finishing mechanic similar to the belly-down armbar concept applied to the foot.",
+      "description": "After securing the standard Estima Lock grip, the attacker transitions to a belly-down position by turning their body prone while maintaining the figure-four configuration. Do not turn the foot while you roll over: your turning body already loads the ankle. Once you lie still, extend slowly to the first firm resistance, creating a finishing mechanic similar to the belly-down armbar concept applied to the foot.",
       "when_to_use": "When the opponent is defending effectively against the standard finish by counter-rotating or creating frames, and the attacker needs additional leverage to complete the submission."
     }
   ],
@@ -196,7 +196,7 @@
       {
         "step_number": 6,
         "action": "Coordinate final dorsiflexion",
-        "description": "At the resistance point, coordinate a final increase in both hip drive and grip tightening simultaneously. The combined upward forefoot drive and fulcrum pressure creates the distinctive Estima Lock dorsiflexion on the talocrural joint. Maintain this pressure steadily rather than pulsing—constant force is more effective and safer than repeated spikes of pressure.",
+        "description": "At the resistance point, stop both the hip drive and the grip, hold the foot there and wait for the tap. The upward forefoot drive and the fulcrum together create the distinctive Estima Lock dorsiflexion on the talocrural joint. Keep this pressure where it is rather than pulsing—holding still is more effective and safer than repeated spikes of pressure.",
         "timing": "2-3 seconds"
       },
       {
@@ -210,7 +210,7 @@
       {
         "counter": "Counter-rotating the ankle to neutralize the inverted lock angle",
         "effectiveness": "High",
-        "your_response": "Deepen your forearm fulcrum placement and increase hip pressure to prevent the counter-rotation from creating slack. If they successfully neutralize the angle, transition to a toe hold by adjusting your grip to attack the now-exposed toe line.",
+        "your_response": "Seat your forearm again and keep your hip close, without lifting the foot while they turn: their own turn already loads the ankle. If they successfully neutralize the angle, transition to a toe hold by adjusting your grip to attack the now-exposed toe line.",
         "targets_outcome": "Estima Lock Control/Top"
       },
       {
@@ -324,9 +324,9 @@
       },
       {
         "question": "They counter-rotate the ankle against your Estima Lock — what adjustment saves the angle?",
-        "answer": "Immediately deepen the forearm fulcrum by sliding it further toward the toes to increase your mechanical advantage against their counter-rotation. Simultaneously increase hip drive pressure into their calf to prevent their leg from creating the space needed for effective counter-rotation. If these adjustments fail and the angle is neutralized, transition to a toe hold by adjusting your grip to attack the now-exposed toe line rather than forcing a compromised Estima Lock angle.",
+        "answer": "Immediately deepen the forearm fulcrum by sliding it further toward the toes to increase your mechanical advantage against their counter-rotation. Keep your hip close to their calf, and lift nothing while they turn: their own turn already loads the ankle. When the foot is quiet, go on slowly to the first resistance. If these adjustments fail and the angle is neutralized, transition to a toe hold by adjusting your grip to attack the now-exposed toe line rather than forcing a compromised Estima Lock angle.",
         "safety_critical": false,
-        "answer_line": "Deepen fulcrum, drive hip harder",
+        "answer_line": "Deepen fulcrum, keep the hip close",
         "distractors": {
           "plausible": [
             "Pull the heel toward your chest",
@@ -339,7 +339,7 @@
       },
       {
         "question": "In the Estima Lock, what tells you the defender has passed the point of no escape?",
-        "answer": "The point of no escape is indicated by the forearm fulcrum being fully seated across the mid-foot with no slack in the figure-four grip, the opponent's heel locked immobile in the crook of your grip hand, hip pressure maintaining continuous contact with their calf eliminating retraction space, and the opponent's free leg either controlled or unable to create sufficient frame pressure to displace your hips. When all four of these conditions are simultaneously met and you feel resistance through the ankle ligaments during the dorsiflexion drive, the mechanical completion is imminent.",
+        "answer": "The point of no escape is indicated by the forearm fulcrum being fully seated across the mid-foot with no slack in the figure-four grip, the opponent's heel locked immobile in the crook of your grip hand, hip pressure maintaining continuous contact with their calf eliminating retraction space, and the opponent's free leg either controlled or unable to create sufficient frame pressure to displace your hips. When all four of these conditions are simultaneously met and you feel resistance through the ankle ligaments during the dorsiflexion drive, the lock is at its end: hold there and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Grip seated, hip pinned, no slack",
         "distractors": {
@@ -348,7 +348,7 @@
             "They quit reaching for your hands"
           ],
           "trap": [
-            "Ease pressure when they wince"
+            "Crank harder when they wince"
           ]
         }
       },
@@ -399,7 +399,7 @@
       },
       {
         "question": "In competition when time is running low, how should you adjust your Estima Lock finishing strategy?",
-        "answer": "Under time pressure, prioritize rapid consolidation of all four finishing prerequisites simultaneously rather than sequentially: seat the grip, drive the hip fulcrum, control the free leg, and initiate the dorsiflexion in one coordinated movement. Increase the rate of progressive pressure application while still avoiding dangerous jerking. If the primary Estima Lock angle is being defended, transition immediately to the highest-percentage alternative rather than spending time re-adjusting—a toe hold or belly-down variation often finishes faster than fighting through a well-established foot-flattening defense.",
+        "answer": "Under time pressure, prioritize rapid consolidation of all four finishing prerequisites simultaneously rather than sequentially: seat the grip, drive the hip fulcrum, control the free leg, in one coordinated movement. The pressure itself stays as slow as in training and stops at the first resistance. If the primary Estima Lock angle is being defended, transition immediately to the highest-percentage alternative rather than spending time re-adjusting—a toe hold or belly-down variation often finishes faster than fighting through a well-established foot-flattening defense.",
         "safety_critical": false,
         "answer_line": "Consolidate all steps at once",
         "distractors": {
@@ -430,9 +430,9 @@
   "defender": {
     "name": "from Estima Lock Defender",
     "description": "Caught in the Estima Lock from Estima Lock Control, turn your ankle against it early and use your free leg to push their hips away off your calf.",
-    "overview": "Defending the Estima Lock finish from an established control position is significantly more challenging than defending during transitional catches because the attacker has already consolidated their positional control. The inverted foot orientation, figure-four grip, and hip fulcrum are all in place, meaning the defender must work against a mechanically optimized attack. Successful defense requires immediate counter-rotation of the ankle to reduce joint strain and buy time, active deployment of the free leg to disrupt the attacker's base and fulcrum connection, and systematic frame creation on the attacker's hips to generate the space needed for leg extraction. Critically, defenders must recognize the point at which the lock has reached mechanical completion and tap immediately—preserving ankle health for continued training is always more important than escaping any single submission attempt.",
+    "overview": "Defending the Estima Lock finish from an established control position is significantly more challenging than defending during transitional catches because the attacker has already consolidated their positional control. The inverted foot orientation, figure-four grip, and hip fulcrum are all in place, meaning the defender must work against a mechanically optimized attack. Successful defense requires turning your knee and body with the hold before the foot is loaded, active deployment of the free leg to disrupt the attacker's base and fulcrum connection, and systematic frame creation on the attacker's hips to generate the space needed for leg extraction. Critically, defenders must recognize the point at which the lock has reached mechanical completion and tap immediately—preserving ankle health for continued training is always more important than escaping any single submission attempt.",
     "key_principles": [
-      "Counter-rotate the trapped ankle immediately upon recognizing the lock is being tightened to reduce strain on joint structures and buy escape time",
+      "Before the foot is loaded, turn your knee and your body with the hold, never the foot against it; once it is loaded, tap",
       "Keep the free leg constantly active as your primary defensive tool for pushing hips, hooking legs, and creating escape angles",
       "Create frames on the attacker's hips or torso before attempting grip breaks to address the positional advantage rather than just the grip",
       "Recognize the mechanical completion point where further defense risks injury and tap decisively to preserve long-term joint health",
@@ -447,8 +447,9 @@
     ],
     "defensive_options": [
       {
-        "action": "Counter-rotate ankle while establishing frames on attacker's hips to create extraction space",
-        "when_to_use": "Immediately when you feel the inverted grip consolidating and dorsiflexion pressure beginning—the earlier this defense begins the more effective it is",
+        "id": "cfdd45b6",
+        "action": "Establish frames on attacker's hips and turn your knee with the hold to create extraction space",
+        "when_to_use": "As the grip closes, before the foot is loaded: one try. Once it is loaded, tap at once",
         "targets_outcome": "Estima Lock Control/Top",
         "if_successful": "Returns to Estima Lock control position with submission threat neutralized, allowing you to work systematic escape from the entanglement",
         "risk": "If counter-rotation is too aggressive or explosive, you may create additional torque on your own ankle in an unexpected direction"
@@ -462,7 +463,7 @@
       },
       {
         "action": "Roll toward the trapped leg to relieve the dorsiflexion angle and recover guard position",
-        "when_to_use": "When counter-rotation and free leg push have both failed and the lock angle is deepening—this is a later-stage defense with more risk",
+        "when_to_use": "As soon as the lock closes, before the angle does: one try. Once the foot is loaded, tap at once",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Relieves the dorsiflexion pressure on the ankle and can create enough positional change to recover closed guard",
         "risk": "The rolling motion can increase torque on the ankle if the attacker follows the roll while maintaining their grip, potentially worsening the submission"
@@ -476,17 +477,17 @@
       }
     ],
     "escape_paths": [
-      "Counter-rotate ankle and extract leg through frame-assisted hip escape after breaking the fulcrum connection with free leg push",
-      "Roll toward trapped leg to relieve angle pressure and recover to closed guard position"
+      "Before the foot is loaded, extract the leg through a frame-assisted hip escape after breaking the fulcrum connection with free leg push",
+      "Before the foot is loaded, roll toward trapped leg to relieve angle pressure and recover to closed guard position"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Roll toward the trapped leg while simultaneously pushing the attacker's hips with your free leg to break the grip configuration and recover to closed guard where the leg entanglement is fully dissolved"
+        "how": "Before the foot is loaded, roll toward the trapped leg while simultaneously pushing the attacker's hips with your free leg to break the grip configuration and recover to closed guard where the leg entanglement is fully dissolved"
       },
       {
         "outcome": "Estima Lock Control/Top",
-        "how": "Neutralize the finishing mechanics through counter-rotation and free leg frames to return to the base control position where you can work a systematic escape without immediate submission threat"
+        "how": "Before the foot is loaded, neutralize the finishing mechanics with frames and your free leg to return to the base control position where you can work a systematic escape without immediate submission threat"
       }
     ],
     "common_errors": [
@@ -508,7 +509,7 @@
       {
         "error": "Waiting too long to tap when the lock reaches mechanical completion",
         "consequence": "Risk of serious ankle ligament tear, Achilles tendon damage, or foot ligament injury requiring weeks or months of recovery that removes you from training entirely",
-        "correction": "Recognize the closed lock by what you can no longer do, counter-rotate or find an escape angle, not by pain. Tap immediately and decisively. One tap from a training position preserves months of productive training."
+        "correction": "Recognize the closed lock by the grip and by the first load on the ankle, not by pain. Tap immediately and decisively. One tap from a training position preserves months of productive training."
       }
     ],
     "flashcards": [
@@ -530,9 +531,9 @@
       },
       {
         "question": "Estima Lock, defending: when do you tap instead of defending?",
-        "answer": "Tap immediately when you can no longer effectively counter-rotate against the lock angle, when your free leg has been controlled and you have no remaining escape tools, or when you feel the ankle being loaded toward the end of its range. Do not wait for sharp pain. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury.",
+        "answer": "Tap immediately when the grip is closed and you feel the ankle being loaded, also when your free leg could still push. Do not wait for sharp pain. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury.",
         "safety_critical": true,
-        "answer_line": "Lock closed, no counters left",
+        "answer_line": "Lock closed, ankle being loaded",
         "distractors": {
           "plausible": [
             "Once the ankle really hurts",
@@ -578,7 +579,7 @@
       },
       {
         "question": "Estima Lock, defending: in what order do you defend once caught?",
-        "answer": "The correct sequence is: first, counter-rotate the ankle to reduce immediate strain and buy time; second, activate the free leg to push the attacker's hips and break the fulcrum connection; third, establish frames on the attacker's torso to generate extraction space; fourth, systematically address the grip while maintaining frames; fifth, extract the trapped leg through the space created. Attempting later steps before earlier ones are addressed results in wasted energy and continued vulnerability to the finish.",
+        "answer": "All of this belongs before the foot is loaded; once it is loaded, tap. The correct sequence is: first, turn your knee and body with the hold, never the foot against it; second, activate the free leg to push the attacker's hips and break the fulcrum connection; third, establish frames on the attacker's torso to generate extraction space; fourth, systematically address the grip while maintaining frames; fifth, extract the trapped leg through the space created. Attempting later steps before earlier ones are addressed results in wasted energy and continued vulnerability to the finish.",
         "safety_critical": false,
         "answer_line": "Rotate, push, frame, grip, extract",
         "distractors": {

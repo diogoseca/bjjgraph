@@ -209,14 +209,14 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
-        "description": "Bridge your hips upward while simultaneously rotating the heel laterally using your entire body, not just your arms. The rotation should come from your hip bridge and torso twist working together as a unified system. Apply pressure progressively over several seconds, never jerking or snapping. Monitor your partner's reactions continuously throughout.",
+        "description": "Bridge your hips upward while simultaneously rotating the heel laterally using your entire body, not just your arms. The rotation should come from your hip bridge and torso twist working together as a unified system. Turn slowly over several seconds, never jerking or snapping, and only until the slack is gone: then hold there and wait for the tap. Monitor your partner's reactions continuously throughout.",
         "timing": "3-5 seconds progressive application"
       },
       {
         "step_number": 7,
         "action": "Complete the finish or transition",
         "description": "If the opponent does not tap, hold without adding rotation, and check that your knee pinch and heel grip still hold. If they begin escaping, be prepared to transition to alternative leg attacks such as a straight ankle lock or kneebar rather than forcing a deteriorating heel hook. Never increase application speed to compensate for positional deterioration. Stop immediately upon any tap signal.",
-        "timing": "Ongoing until tap or transition"
+        "timing": "Hold without adding rotation until the tap or a transition"
       }
     ],
     "common_counters": [
@@ -322,9 +322,9 @@
       },
       {
         "question": "What physical indicators signal that you have reached the breaking point and should expect a tap?",
-        "answer": "The primary indicator is feeling the opponent's foot begin to rotate freely without muscular resistance, meaning their defensive tension has been overcome. You may also feel a slight give in the knee joint alignment or hear vocalization. At this point, stop increasing pressure immediately and wait for the tap, as the joint is at its structural limit and further force causes irreversible damage.",
+        "answer": "The sign to act on is the first resistance once the slack is gone: stop there, hold and wait for the tap. If the foot suddenly turns freely, or you feel a slight give in the knee, the joint is past its limit already: let go at once, because further force causes irreversible damage. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
-        "answer_line": "Foot rotates freely, no resistance",
+        "answer_line": "Slack gone, the heel resists",
         "distractors": {
           "plausible": [
             "Their breathing speeds up",
@@ -484,7 +484,7 @@
       "Recognize the heel hook setup before the heel grip is established - prevention is far more effective than late escape",
       "Keep your lead leg straight and your base wide to prevent leg threading from the inverted position",
       "Never attempt explosive extraction once the attacker has secured heel grip and locked their leg triangle",
-      "Match the direction of rotation rather than fighting against it when caught in the finishing position",
+      "Turn with the rotation, not against it, before the grip is locked; once the heel turns, tap",
       "Tap early and decisively - knee ligament damage occurs before pain signals arrive and is often career-altering",
       "Maintain awareness of your knee alignment relative to the attacker's body to gauge escape viability"
     ],
@@ -505,7 +505,7 @@
       },
       {
         "action": "Rotation matching - turn your body in the same direction as the attacker's torque to neutralize rotational differential",
-        "when_to_use": "Mid to late stage when the attacker has grip but before full rotation is applied",
+        "when_to_use": "As soon as the grip closes, before the heel turns: one try. Once it turns, tap at once",
         "targets_outcome": "Inverted Guard/Bottom",
         "if_successful": "Nullifies the submission pressure and may create opening to extract the leg as the attacker readjusts",
         "risk": "Requires precise directional awareness and may lead to positional scramble"
@@ -520,7 +520,7 @@
     ],
     "escape_paths": [
       "Straighten the trapped leg and step backward to extract from the entanglement before heel grip is secured",
-      "Rotate your entire body in the direction of applied torque to neutralize the rotational differential on the knee",
+      "As soon as the grip closes and before the heel turns, rotate your entire body with the hold: one try. Once the heel turns, tap at once",
       "Drive forward to flatten the opponent's inversion and close guard around their torso to eliminate attack angles"
     ],
     "favorable_outcomes": [

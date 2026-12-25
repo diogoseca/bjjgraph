@@ -202,7 +202,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
-        "description": "Extend your hips slowly while maintaining the heel grip, rotating the heel toward the opponent's buttock line. The force comes from hip extension and back arching, not from twisting with the arms. Apply pressure gradually over 5-7 seconds in training, allowing the opponent time to recognize the danger and tap before ligament damage occurs.",
+        "description": "Extend your hips slowly while maintaining the heel grip, rotating the heel toward the opponent's buttock line. The force comes from hip extension and back arching, not from twisting with the arms. Apply pressure gradually over 5-7 seconds in training, and only until the slack is gone: then hold there and wait for the tap, because the knee gives hardly any warning.",
         "timing": "5-7 seconds in training—NEVER explosive application"
       },
       {
@@ -222,7 +222,7 @@
       {
         "counter": "Continued rotation toward turtle to complete escape",
         "effectiveness": "Medium",
-        "your_response": "Follow the rotation and transition to back control if their legs clear, or accelerate the heel hook attempt during the rotation when their defensive attention is split between escape and submission defense.",
+        "your_response": "Follow the rotation and transition to back control if their legs clear, or hold the heel without turning it until their rotation has come to rest, and finish slowly from there.",
         "targets_outcome": "Ushiro Ashi-Garami/Top"
       },
       {
@@ -325,7 +325,7 @@
       },
       {
         "question": "What are the breaking point indicators that signal the submission is about to succeed?",
-        "answer": "Key indicators include: the opponent's knee begins to rotate medially despite their resistance, their boot defense collapses and the heel becomes fully exposed, they stop attempting positional escape and focus entirely on grip defense (indicating they recognize the danger), and you feel the ligament tension increase through the heel grip as your hip extension creates progressively more rotational force. Any verbal distress or frantic tapping requires immediate release.",
+        "answer": "Key indicators include: the opponent's knee begins to rotate medially despite their resistance, their boot defense collapses and the heel becomes fully exposed, they stop attempting positional escape and focus entirely on grip defense (indicating they recognize the danger), and you feel the ligament tension increase through the heel grip. Do not go looking for these signs: stop when the slack is gone, hold and wait for the tap. Any verbal distress or frantic tapping requires immediate release.",
         "safety_critical": true,
         "answer_line": "Knee rotates, boot defense fails",
         "distractors": {
@@ -400,9 +400,9 @@
       },
       {
         "question": "How does finishing from Ushiro Ashi-Garami change your competition strategy?",
-        "answer": "In competition, the ushiro heel hook often catches opponents during their escape attempt when their defensive attention is split between completing the inversion and protecting the heel. The finishing window is shorter because the opponent is actively moving. Commit to the finish quickly once grip is established, or immediately transition to saddle for a more controlled finishing platform. Do not hold ushiro for extended periods in competition—either attack decisively or advance position.",
+        "answer": "In competition, the ushiro heel hook often catches opponents during their escape attempt when their defensive attention is split between completing the inversion and protecting the heel. The finishing window is shorter because the opponent is actively moving. Take the grip early and finish as slowly as anywhere else, or transition to saddle for a more controlled finishing platform. Do not hold ushiro for extended periods in competition—either attack decisively or advance position.",
         "safety_critical": false,
-        "answer_line": "Finish fast or advance to saddle",
+        "answer_line": "Grip early or advance to saddle",
         "distractors": {
           "plausible": [
             "Score first, attack later",
@@ -484,7 +484,7 @@
       },
       {
         "action": "Continue rotation to turtle while protecting heel throughout the turning movement",
-        "when_to_use": "When entanglement is not too deep and you can generate rotational momentum to complete the escape",
+        "when_to_use": "When entanglement is not too deep and your heel is still hidden; once the heel is held, do not roll on",
         "targets_outcome": "Ushiro Ashi-Garami/Top",
         "if_successful": "Clears the leg entanglement entirely and reaches turtle, a significantly safer defensive position",
         "risk": "Rotating while the heel is exposed can accelerate the submission if the attacker has partial grip"
@@ -609,7 +609,7 @@
       },
       {
         "question": "Why is stopping your inversion halfway more dangerous than committing to complete rotation?",
-        "answer": "Stopping halfway creates the worst defensive scenario: you are inverted (reducing your leverage and balance), fully entangled (the attacker's figure-four is intact), and stationary (giving the attacker time to establish optimal finishing grips). Completing the rotation to turtle either clears the entanglement or transitions to a position where the attacker must abandon the heel hook. The brief risk of heel exposure during continued rotation is far less than the sustained risk of remaining in deep ushiro bottom.",
+        "answer": "Stopping halfway creates the worst defensive scenario: you are inverted (reducing your leverage and balance), fully entangled (the attacker's figure-four is intact), and stationary (giving the attacker time to establish optimal finishing grips). Completing the rotation to turtle either clears the entanglement or transitions to a position where the attacker must abandon the heel hook. This holds only while your heel is hidden: once they hold the heel and it begins to turn, do not finish the rotation, tap.",
         "safety_critical": false,
         "answer_line": "Inverted, entangled, and still",
         "distractors": {

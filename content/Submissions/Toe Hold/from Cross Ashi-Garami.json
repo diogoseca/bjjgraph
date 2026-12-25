@@ -204,14 +204,14 @@
       {
         "step_number": 5,
         "action": "Begin controlled rotational pressure",
-        "description": "Initiate the finish by rotating your entire upper body away from the opponent while curling their toes toward their buttock. The rotation comes from your core and shoulders turning as a unit, not from wrist flexion or arm strength. Apply pressure extremely slowly in training, pausing frequently to allow the opponent time to tap. The ankle reaches its structural limit well before maximum pain is felt.",
+        "description": "Initiate the finish by rotating your entire upper body away from the opponent while curling their toes toward their buttock. The rotation comes from your core and shoulders turning as a unit, not from wrist flexion or arm strength. Apply pressure extremely slowly, and only until the slack is gone: then hold there and wait for the tap. The ankle reaches its structural limit well before maximum pain is felt.",
         "timing": "3-5 seconds minimum"
       },
       {
         "step_number": 6,
         "action": "Complete the finish with hip reinforcement",
-        "description": "As the opponent's ankle approaches its breaking threshold, reinforce the rotational pressure by extending your hips slightly forward while maintaining the torso rotation. This dual-vector force creates inescapable pressure on the ankle complex. Maintain your leg control throughout the finish to prevent last-second hip escape. Release immediately upon feeling or hearing the tap.",
-        "timing": "1-2 seconds"
+        "description": "Your hips are only for slack that is still left: extend them slightly forward while keeping the torso as it is. As soon as the ankle resists (if it already does, do not extend at all), add nothing, hold there and wait for the tap. Maintain your leg control throughout the finish to prevent last-second hip escape. Release immediately upon feeling or hearing the tap.",
+        "timing": "1-2 seconds, slowly, then hold"
       }
     ],
     "common_counters": [
@@ -513,7 +513,7 @@
     "escape_paths": [
       "Strip the figure-four grip at the wrist connection with both hands, then retract your foot and work a hip escape to recover closed guard or half guard",
       "Use the attacker's grip transition moment to extract your leg from the entanglement by hip escaping away and threading your foot free while their leg control is reduced",
-      "Roll with the direction of rotational pressure to relieve ankle stress while simultaneously working your foot free from the loosened grip"
+      "Before the foot turns, roll once with the direction of rotational pressure to relieve ankle stress while simultaneously working your foot free from the loosened grip"
     ],
     "favorable_outcomes": [
       {

@@ -215,14 +215,14 @@
       {
         "step_number": 7,
         "action": "Apply Progressive Breaking Pressure",
-        "description": "Extend your hips away from the opponent while keeping the ankle pinned tightly against your chest with the figure-four grip. The breaking force comes from hip extension, not arm strength. Apply pressure slowly and progressively, allowing your training partner adequate time to recognize the submission and tap. Maintain control of their hip with your legs throughout the entire finishing sequence.",
+        "description": "Extend your hips away from the opponent while keeping the ankle pinned tightly against your chest with the figure-four grip. The breaking force comes from hip extension, not arm strength. Apply pressure slowly and progressively, allowing your training partner adequate time to recognize the submission. When the foot gives no more, hold your hips there and wait for the tap. Maintain control of their hip with your legs throughout the entire finishing sequence.",
         "timing": "2-4 seconds — slow progressive extension"
       },
       {
         "step_number": 8,
         "action": "Adjust for Defense and Secure the Finish",
         "description": "If the opponent rotates their knee inward or pulls their toes up to relieve pressure, adjust by angling your body slightly to follow their knee line and sliding your wrist higher on the Achilles. If they begin extracting their foot, tighten your legs and follow their movement with your hips. Release immediately upon any tap signal, verify your partner's condition, and only continue if both parties are ready.",
-        "timing": "Continuous adjustment until tap or transition"
+        "timing": "Adjust only if the foot slips, otherwise hold"
       }
     ],
     "common_counters": [
@@ -235,7 +235,7 @@
       {
         "counter": "Opponent steps free leg over your body and begins passing while you hold the ankle in figure-four grip",
         "effectiveness": "Medium",
-        "your_response": "Use your inside leg to frame against their stepping hip to slow the pass, then decide whether to abandon the ankle lock and recover guard or accelerate the finishing pressure before they complete the pass",
+        "your_response": "Use your inside leg to frame against their stepping hip to slow the pass, and go on slowly if that holds them; if it does not, let the ankle lock go and recover guard",
         "targets_outcome": "Open Guard/Bottom"
       },
       {
@@ -308,7 +308,7 @@
     "flashcards": [
       {
         "question": "What anatomical structures does the ankle lock from X-Guard primarily attack?",
-        "answer": "The straight ankle lock primarily attacks the Achilles tendon and the ankle joint (talocrural joint). The blade of the forearm presses against the Achilles tendon while the figure-four grip creates a fulcrum behind the heel. Hip extension then hyperextends the ankle joint beyond its natural range, creating intense pressure on the tendon and the anterior ankle ligaments, particularly the anterior talofibular ligament. Secondary stress affects the midfoot joints if the grip drifts toward the foot.",
+        "answer": "The straight ankle lock primarily attacks the Achilles tendon and the ankle joint (talocrural joint). The blade of the forearm presses against the Achilles tendon while the figure-four grip creates a fulcrum behind the heel. Hip extension then stretches the ankle joint to the end of its range, creating intense pressure on the tendon and the anterior ankle ligaments, particularly the anterior talofibular ligament. Secondary stress affects the midfoot joints if the grip drifts toward the foot.",
         "safety_critical": false,
         "answer_line": "Achilles tendon and ankle joint",
         "distractors": {
@@ -323,7 +323,7 @@
       },
       {
         "question": "Their foot flexes involuntarily as you apply the ankle lock — what does that tell you?",
-        "answer": "Involuntary foot flexion indicates you are approaching the mechanical limit of the ankle joint. The opponent's body is reflexively attempting to relieve pressure on the Achilles tendon through dorsiflexion resistance. At this point, maintain steady pressure without increasing speed or force. Your grip alignment and hip extension are generating effective submission pressure. Continue progressive application and listen carefully for tap signals, as many practitioners tap verbally rather than physically when their foot is being controlled by a figure-four grip.",
+        "answer": "Involuntary foot flexion indicates you are approaching the mechanical limit of the ankle joint. The opponent's body is reflexively attempting to relieve pressure on the Achilles tendon through dorsiflexion resistance. At this point stop your hips, hold and wait for the tap. Listen carefully for tap signals, as many practitioners tap verbally rather than physically when their foot is being controlled by a figure-four grip.",
         "safety_critical": true,
         "answer_line": "Near ankle's mechanical limit",
         "distractors": {
@@ -353,7 +353,7 @@
       },
       {
         "question": "They stand up against your X-guard ankle lock — when is their escape no longer viable?",
-        "answer": "Their standing escape stops working once your figure-four grip is fully locked behind the Achilles and your body is perpendicular with elevated hips. From that point their standing works against them: their own body weight hangs from the trapped leg through your grip, adding downward force on the ankle. The point of no escape occurs when hip extension exceeds approximately forty-five degrees with the grip fully secured and your legs controlling the hip. However, if they stand before the grip is locked, they can often retract their foot during the transition window, so grip security is the critical threshold.",
+        "answer": "Their standing escape stops working once your figure-four grip is fully locked behind the Achilles and your body is perpendicular with elevated hips. From that point their standing works against them: their own body weight hangs from the trapped leg through your grip, adding downward force on the ankle. So add nothing while they stand: hold, and wait for the tap. The point of no escape occurs when hip extension exceeds approximately forty-five degrees with the grip fully secured and your legs controlling the hip. However, if they stand before the grip is locked, they can often retract their foot during the transition window, so grip security is the critical threshold.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -361,7 +361,7 @@
             "Once their heel clears the mat"
           ],
           "trap": [
-            "Release the lock when they rise"
+            "Fall back hard as they rise"
           ]
         },
         "answer_line": "Grip locked, hips extended high"
@@ -581,7 +581,7 @@
       },
       {
         "question": "They have a figure-four grip on your ankle — what is your defensive sequence?",
-        "answer": "Begin boot defense by flexing your foot and pulling your toes toward your shin to create space between the Achilles tendon and the attacker's wrist blade. Simultaneously rotate your knee inward toward the attacker to reduce ankle extension leverage. With your free leg, post on the attacker's hip or bicep to create a frame preventing them from achieving full hip extension. If these defenses stall the submission, work to strip the figure-four grip by inserting your free hand between their clasped hands and peeling the top hand away. Throughout this sequence remain ready to tap immediately if pressure becomes dangerous to your ankle or Achilles tendon.",
+        "answer": "Begin boot defense by flexing your foot and pulling your toes toward your shin to create space between the Achilles tendon and the attacker's wrist blade. Simultaneously rotate your knee inward toward the attacker to reduce ankle extension leverage. With your free leg, post on the attacker's hip or bicep to create a frame preventing them from achieving full hip extension. If these defenses stall the submission, work to strip the figure-four grip by inserting your free hand between their clasped hands and peeling the top hand away. Do all this before their hips extend. Once the foot gives no more, tap at once: the Achilles tendon gives very little warning, so do not wait for pain.",
         "safety_critical": true,
         "answer_line": "Toes up, frame hip, strip grip",
         "distractors": {

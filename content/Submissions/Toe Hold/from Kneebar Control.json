@@ -201,14 +201,14 @@
       {
         "step_number": 6,
         "action": "Apply rotational pressure",
-        "description": "Twist the foot inward toward the opponent's centerline while pulling the toes toward your chest. Use your entire torso rotation rather than arm strength alone. The rotation should be gradual and steady, giving the opponent clear time to recognize the submission and tap.",
+        "description": "Twist the foot inward toward the opponent's centerline while pulling the toes toward your chest. Use your entire torso rotation rather than arm strength alone. Turn gradually, and only until the slack is gone: then hold there and wait for the tap.",
         "timing": "3-5 seconds gradual application"
       },
       {
         "step_number": 7,
         "action": "Complete the finish or transition back",
-        "description": "Continue gradual rotational pressure while maintaining hip connection and leg entanglement. If the opponent straightens their leg to escape the toe hold, immediately release the foot grip and transition back to the kneebar attack, exploiting their now-extended knee. This chain creates the central dilemma.",
-        "timing": "2-4 seconds to completion or transition"
+        "description": "Hold the foot at that point, adding nothing, while maintaining hip connection and leg entanglement. If the opponent straightens their leg to escape the toe hold, immediately release the foot grip and transition back to the kneebar attack. The knee is already straight then: do not push, hold and wait for the tap. This chain creates the central dilemma.",
+        "timing": "Hold until the tap, or change over"
       }
     ],
     "common_counters": [
@@ -360,7 +360,7 @@
       },
       {
         "question": "They straighten the leg while your toe hold grip is only partial—what should you do?",
-        "answer": "Immediately release the toe hold grip and transition back to the kneebar attack. The leg extension that strips the toe hold simultaneously re-exposes the knee joint to hyperextension, which is the core mechanic of this chain attack. Fighting to maintain the toe hold against a straightening leg wastes the better submission opportunity and reduces your finishing percentage.",
+        "answer": "Immediately release the toe hold grip and transition back to the kneebar attack, without a push: the leg is already straight. The leg extension that strips the toe hold simultaneously re-exposes the knee joint to hyperextension, which is the core mechanic of this chain attack. Fighting to maintain the toe hold against a straightening leg wastes the better submission opportunity and reduces your finishing percentage.",
         "safety_critical": false,
         "answer_line": "Release toe hold, attack kneebar",
         "distractors": {
@@ -475,7 +475,7 @@
       },
       {
         "action": "Rotate hips toward the attacker and sit up to relieve ankle pressure while working to disentangle legs and recover guard",
-        "when_to_use": "When the figure-four grip is fully established and you cannot strip it - hip rotation reduces rotational stress on the ankle and creates escape angles",
+        "when_to_use": "When the figure-four grip is established but the foot does not turn yet - hip rotation creates escape angles; once it turns, tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You escape the leg entanglement entirely and recover to closed guard, neutralizing both the toe hold and kneebar threats",
         "risk": "Sitting up reduces your base and if the disentangle fails, you may be in a worse position with the toe hold still applied"

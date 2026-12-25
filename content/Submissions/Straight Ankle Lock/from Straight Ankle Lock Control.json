@@ -204,13 +204,13 @@
       {
         "step_number": 6,
         "action": "Arch and Complete the Finish",
-        "description": "Complete the submission by fully arching your back while maintaining the grip clamp on the foot. The combination of hip extension and back arch creates opposing forces that hyperextend the ankle joint and compress the Achilles tendon against your wrist bone. Apply pressure progressively and stop immediately upon receiving any tap signal from your training partner.",
-        "timing": "1-3 seconds progressive"
+        "description": "Complete the submission by slowly arching your back while maintaining the grip clamp on the foot. The combination of hip extension and back arch creates opposing forces that hyperextend the ankle joint and compress the Achilles tendon against your wrist bone. Apply pressure slowly; when the ankle gives firm resistance, stop arching, hold there and wait for the tap. Let go immediately at any tap signal from your training partner.",
+        "timing": "3-5 seconds, slowly, then hold"
       },
       {
         "step_number": 7,
         "action": "Adjust for Resistance or Transition",
-        "description": "If the initial pressure does not produce a tap and the defender begins turning their foot, re-seat your wrist deeper against the tendon and pull the heel tighter to your armpit before re-initiating the bridge. If the defender has substantially freed their ankle through boot defense, abandon the direct finish and transition to an alternative attack based on their specific defensive movement pattern.",
+        "description": "If the defender begins turning their foot before the ankle gives firm resistance, take the pressure off, re-seat your wrist deeper against the tendon and pull the heel tighter to your armpit before re-initiating the bridge. If the defender has substantially freed their ankle through boot defense, abandon the direct finish and transition to an alternative attack based on their specific defensive movement pattern.",
         "timing": "Ongoing assessment"
       }
     ],
@@ -418,7 +418,7 @@
       },
       {
         "question": "What is the minimum time to apply finishing pressure on an Achilles lock in training?",
-        "answer": "The absolute minimum is 3-5 seconds of progressive pressure from initial tension to full extension. This gives your training partner adequate time to recognize the submission and tap safely before any damage occurs to the Achilles tendon or ankle ligaments. In training, you should prioritize safety over speed and apply pressure even more slowly when working with newer partners.",
+        "answer": "The absolute minimum is 3-5 seconds of progressive pressure from initial tension to firm resistance, where you hold. This gives your training partner adequate time to recognize the submission and tap safely before any damage occurs to the Achilles tendon or ankle ligaments. In training, you should prioritize safety over speed and apply pressure even more slowly when working with newer partners.",
         "safety_critical": true,
         "answer_line": "3-5 seconds of progressive pressure",
         "distractors": {
@@ -553,7 +553,7 @@
       },
       {
         "question": "How do you adjust grip and hips when a flexible opponent absorbs standard Achilles lock pressure?",
-        "answer": "For flexible opponents, transition to the figure-four grip configuration which provides a sharper fulcrum point and greater mechanical advantage. Simultaneously, move your hips even closer to their hip to maximize the leverage angle. You may also need to extend your hips more aggressively while pulling the heel deeper into your armpit. If standard mechanics remain ineffective, consider transitioning to belly-down variation where your body weight provides additional compression, or chain to a toe hold which attacks different structures.",
+        "answer": "For flexible opponents, transition to the figure-four grip configuration which provides a sharper fulcrum point and greater mechanical advantage. Simultaneously, move your hips even closer to their hip to maximize the leverage angle. You may also need to extend your hips a little further, still slowly and only to firm resistance, while pulling the heel deeper into your armpit. If standard mechanics remain ineffective, consider transitioning to belly-down variation where your body weight provides additional compression, or chain to a toe hold which attacks different structures.",
         "safety_critical": false,
         "answer_line": "Switch to figure-four grip",
         "distractors": {
@@ -789,7 +789,7 @@
       },
       {
         "question": "They have deep heel control in a straight ankle lock and start leaning back—best immediate response?",
-        "answer": "Explosively sit up and drive your weight forward into the attacker to collapse their backward lean angle. Simultaneously rotate your knee inward to move the Achilles tendon away from the fulcrum. The forward drive directly opposes the two key finishing mechanics (backward lean and hip extension), buying time to address the heel grip. If you cannot complete the sit-up in time, grab your own foot as a temporary frame while continuing to work the knee rotation.",
+        "answer": "Explosively sit up and drive your weight forward into the attacker to collapse their backward lean angle. Simultaneously rotate your knee inward to move the Achilles tendon away from the fulcrum. The forward drive directly opposes the two key finishing mechanics (backward lean and hip extension), buying time to address the heel grip. If you cannot complete the sit-up in time, do not go on working: once the ankle is stretched, tap.",
         "safety_critical": false,
         "answer_line": "Sit up, drive forward, rotate knee",
         "distractors": {

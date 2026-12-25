@@ -202,14 +202,14 @@
       {
         "step_number": 6,
         "action": "Apply progressive rotational torque",
-        "description": "Slowly extend your hips forward while rotating the heel laterally using your figure-four grip. The torque should travel through the ankle into the knee joint, attacking the lateral ligament complex. Apply pressure over a minimum of five seconds in training, increasing gradually. Your legs maintain squeeze pressure throughout to prevent any escape during the finish.",
+        "description": "Slowly extend your hips forward while rotating the heel laterally using your figure-four grip. The torque should travel through the ankle into the knee joint, attacking the lateral ligament complex. Apply pressure over a minimum of five seconds in training, only until the slack is gone, then hold there and wait for the tap. Your legs maintain squeeze pressure throughout to prevent any escape during the finish.",
         "timing": "3-7 seconds (slow and controlled)"
       },
       {
         "step_number": 7,
         "action": "Complete the finish with hip bridge",
-        "description": "If the initial torque does not produce a tap, add a controlled hip bridge to increase extension force while maintaining rotational pressure on the heel. Bridge straight up rather than arching sideways to keep force aligned through the knee. Stop immediately at any tap signal and release in reverse order—rotation first, then extension, then grip.",
-        "timing": "1-3 seconds"
+        "description": "The bridge is only for slack that is still left: raise your hips slowly, straight up rather than arching sideways, and stop at the first resistance. If the heel already resists and no tap comes, do not bridge: hold, or let go. Stop immediately at any tap signal and release in reverse order—rotation first, then extension, then grip.",
+        "timing": "1-3 seconds, slowly, then hold"
       }
     ],
     "common_counters": [
@@ -355,7 +355,7 @@
       },
       {
         "question": "They counter-rotate during your finish in ushiro ashi; what adjustment stops the escape?",
-        "answer": "When the opponent counter-rotates, immediately tighten your figure-four leg squeeze to maintain entanglement integrity and follow their hip rotation with your outside leg. If they rotate toward you, increase knee squeeze pressure to prevent them from clearing. If they rotate away, evaluate whether to follow to back control or transition to saddle. Only continue the heel hook if your grip remains solid and the rotation is not degrading your finishing angle—otherwise the positional transition offers higher value than a deteriorating submission attempt.",
+        "answer": "When the opponent counter-rotates, immediately tighten your figure-four leg squeeze to maintain entanglement integrity and follow their hip rotation with your outside leg, without turning the heel any further: their own movement already twists the knee. If they rotate toward you, increase knee squeeze pressure to prevent them from clearing. If they rotate away, evaluate whether to follow to back control or transition to saddle. Only continue the heel hook if your grip remains solid and the rotation is not degrading your finishing angle—otherwise the positional transition offers higher value than a deteriorating submission attempt.",
         "safety_critical": false,
         "answer_line": "Tighten figure-four, follow hips",
         "distractors": {
@@ -370,7 +370,7 @@
       },
       {
         "question": "What are the breaking point indicators that tell you the submission is close to producing a tap?",
-        "answer": "Key indicators include the opponent's body tensing with a sudden increase in grip-fighting desperation, their free leg beginning to push frantically against your hip, verbal sounds of discomfort or sharp breathing, and a sensation of the heel rotating past its normal range of motion with decreasing resistance. When you feel the ligaments beginning to load under tension (a slight 'give' in the structure), you are at the point where injury becomes imminent. Stop before that point: when the slack is gone, hold and wait for the tap. If the knee gives, let go at once.",
+        "answer": "Key indicators include the opponent's body tensing with a sudden increase in grip-fighting desperation, their free leg beginning to push frantically against your hip, verbal sounds of discomfort or sharp breathing, and a sensation of the heel rotating past its normal range of motion with decreasing resistance. When you feel the ligaments beginning to load under tension (a slight 'give' in the structure), you are at the point where injury becomes imminent. Stop before that point: when the slack is gone, hold and wait for the tap. If the knee gives, or you hear any sound of distress, let go at once.",
         "safety_critical": true,
         "answer_line": "Body tenses, free leg pushes hard",
         "distractors": {
@@ -455,7 +455,7 @@
       "Fight grips early before the attacker consolidates the figure-four or heel cup configuration",
       "Use the free leg actively to push the attacker's hips away and create separation for leg extraction",
       "Recognize the point of no return and tap immediately when rotational pressure establishes on the knee",
-      "Prioritize completing escape rotation to turtle over fighting the grip from a static inverted position",
+      "While nobody holds your heel, prioritize completing escape rotation to turtle over fighting the grip from a static inverted position",
       "Control the attacker's inside wrist with both hands to prevent them from threading under the heel"
     ],
     "recognition_cues": [
@@ -475,7 +475,7 @@
       },
       {
         "action": "Complete inversion rotation to turtle while maintaining heel protection",
-        "when_to_use": "When the attacker's grip fighting is progressing toward heel access and static boot defense alone is insufficient",
+        "when_to_use": "When the attacker's grip fighting is progressing toward heel access and static boot defense alone is insufficient, but nobody holds your heel yet; once the heel is held, do not roll on",
         "targets_outcome": "Ushiro Ashi-Garami/Top",
         "if_successful": "Rotation clears the entangled leg and transitions to turtle where the heel hook threat is eliminated",
         "risk": "Rotation can momentarily expose the heel during the transition if dorsiflexion is not maintained through the entire movement"
@@ -496,7 +496,7 @@
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Successfully counter the heel hook attempt by clearing legs through counter-rotation and pulling the opponent into your closed guard, converting the leg lock exchange into a guard position"
+        "how": "Successfully counter the heel hook attempt by clearing your legs before the heel is held and pulling the opponent into your closed guard, converting the leg lock exchange into a guard position"
       },
       {
         "outcome": "Ushiro Ashi-Garami/Top",

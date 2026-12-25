@@ -227,7 +227,7 @@
       {
         "step_number": 7,
         "action": "Apply controlled rotational force",
-        "description": "Rotate your entire upper body as a single unit, turning your shoulders and hips together while maintaining the heel hook grip locked against your chest. Apply force progressively and slowly, pausing to allow the opponent time to tap. The rotation should come from your core and hip turn rather than arm twisting. Stop immediately upon any tap signal or sign of distress from the opponent.",
+        "description": "Rotate your entire upper body as a single unit, turning your shoulders and hips together while maintaining the heel hook grip locked against your chest. Turn slowly, and only until the slack is gone: then hold there and wait for the tap. The rotation should come from your core and hip turn rather than arm twisting. Stop immediately upon any tap signal or sign of distress from the opponent.",
         "timing": "2-4 seconds, extremely slow and progressive"
       }
     ],
@@ -253,7 +253,7 @@
       {
         "counter": "Opponent counter-entangles your free leg to establish 50-50 guard, creating bilateral threats",
         "effectiveness": "Medium",
-        "your_response": "Recognize the counter-entanglement early and either accelerate your finish before they establish control, or disengage your free leg and re-establish ushiro control before they complete the 50-50 entry.",
+        "your_response": "Recognize the counter-entanglement early: disengage your free leg and re-establish ushiro control before they complete the 50-50 entry. Never turn the heel faster to win the race.",
         "targets_outcome": "50-50 Guard/Bottom"
       }
     ],
@@ -516,7 +516,7 @@
       },
       {
         "action": "Complete inversion rotation to turtle position, clearing the leg entanglement entirely",
-        "when_to_use": "When attacker's leg control is shallow enough to clear through continued rotation, or when grip defense alone is insufficient to prevent the finish",
+        "when_to_use": "When attacker's leg control is shallow enough to clear through continued rotation and your heel is still hidden; once the heel is held, do not roll against it",
         "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Complete escape from ushiro ashi-garami, arriving in turtle where you can recover to guard or standing",
         "risk": "Medium-high risk as rotation can momentarily expose heel if not combined with dorsiflexion protection"
