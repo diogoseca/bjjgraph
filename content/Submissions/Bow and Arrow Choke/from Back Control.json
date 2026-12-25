@@ -425,9 +425,9 @@
       },
       {
         "question": "Bow and Arrow: what does your partner feel in a proper blood choke?",
-        "answer": "A correctly applied blood choke positions the collar across the sides of the neck compressing the carotid arteries, producing a sensation of dimming vision and lightheadedness without significant pain. A jaw crush positions the collar too high across the mandible, causing sharp pain without effective blood restriction. An airway choke places pressure on the trachea at the front of the throat, causing choking, coughing, and potential tracheal damage. The correction is ensuring the collar sits below the chin and across the lateral neck, with the pulling direction angled to compress the sides rather than crushing the front.",
+        "answer": "A correctly applied blood choke positions the collar across the sides of the neck compressing the carotid arteries, producing firm pressure on both sides of the neck, without sharp pain and without coughing. Do not wait for dizziness or dimming vision: they come just before your partner passes out. A jaw crush positions the collar too high across the mandible, causing sharp pain without effective blood restriction. An airway choke places pressure on the trachea at the front of the throat, causing choking, coughing, and potential tracheal damage. The correction is ensuring the collar sits below the chin and across the lateral neck, with the pulling direction angled to compress the sides rather than crushing the front.",
         "safety_critical": true,
-        "answer_line": "Dizzy, no pain = blood choke",
+        "answer_line": "Pressure at the sides, no sharp pain",
         "distractors": {
           "plausible": [
             "Sharp pain = correct choke",

@@ -257,7 +257,7 @@
       {
         "error": "Applying sudden, jerking pressure to force a quick tap",
         "consequence": "Risk of injuring training partner's neck or trachea, creating a dangerous training environment",
-        "correction": "Always apply choking pressure progressively over 3-5 seconds minimum in training. Competition speed is never appropriate for practice. Your training partner should have time to recognize the choke and tap safely."
+        "correction": "Always apply choking pressure progressively over 3-5 seconds minimum, in training and in competition. Your training partner should have time to recognize the choke and tap safely."
       },
       {
         "error": "Neglecting to control opponent's near arm, allowing them to defend the collar effectively",
@@ -300,7 +300,7 @@
     "flashcards": [
       {
         "question": "How long should you take to reach full pressure on the loop choke from mount in training?",
-        "answer": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. Competition-speed application is never appropriate in training and significantly increases injury risk. The choke should tighten gradually, allowing your partner to feel the progression and tap at any point.",
+        "answer": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. A faster squeeze is never appropriate, in training or in competition, and significantly increases injury risk. The choke should tighten gradually, allowing your partner to feel the progression and tap at any point.",
         "safety_critical": true,
         "answer_line": "3-5 seconds, build gradually",
         "distractors": {

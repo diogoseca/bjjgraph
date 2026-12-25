@@ -407,13 +407,13 @@
       },
       {
         "question": "What is the proper speed and progression for applying this choke in training versus competition?",
-        "answer": "In training, apply the choke slowly over 3-5 seconds minimum, allowing your partner to feel the pressure build and tap before any risk of unconsciousness. Never snap or jerk into the finish. In competition, the choke can be applied more quickly once the grip is locked, but the initial arm threading should still be controlled to ensure proper carotid placement. The rear triangle variant finishes faster than standard RNC due to compounding pressure, so extra caution in training is warranted because the margin between a secured choke and unconsciousness is shorter.",
+        "answer": "The same in both: apply the choke slowly over 3-5 seconds minimum, allowing your partner to feel the pressure build and tap before any risk of unconsciousness. Never snap or jerk into the finish. In competition only the way to the grip may be quicker, and even then the arm must land with its two halves on the sides of the neck. The rear triangle variant finishes faster than standard RNC due to compounding pressure, so extra caution is warranted because the margin between a secured choke and unconsciousness is shorter.",
         "safety_critical": true,
-        "answer_line": "Slow, controlled build in training",
+        "answer_line": "Slow squeeze in both, 3-5 seconds",
         "distractors": {
           "plausible": [
-            "Same speed in comp and drilling",
-            "Rush the grip in competition"
+            "Full squeeze from the first second",
+            "Slow at home, fast in competition"
           ],
           "trap": [
             "Snap into the finish"

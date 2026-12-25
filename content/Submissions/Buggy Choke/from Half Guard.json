@@ -597,7 +597,7 @@
       },
       {
         "question": "In competition, what finishing adjustments maximize the percentage of successful taps?",
-        "answer": "Competition finishing requires sealing the hand-to-shin loop quickly before the opponent extracts the trapped arm, then immediately drawing the knee to your head and bridging. Keep the trapped arm pinned throughout and use their forward pass as the compression engine. Avoid testing the loop with partial pressure, which alerts opponents and triggers an arm extraction before you are ready.",
+        "answer": "Competition finishing requires sealing the hand-to-shin loop quickly before the opponent extracts the trapped arm, then drawing the knee to your head and bridging slowly, until both sides of the neck are closed. Keep the trapped arm pinned throughout and let their forward pass bring the neck into the loop. Do not squeeze before the loop is sealed, which alerts opponents and triggers an arm extraction before you are ready.",
         "safety_critical": false,
         "answer_line": "Seal loop fast, knee then bridge",
         "distractors": {

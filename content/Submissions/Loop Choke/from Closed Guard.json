@@ -253,7 +253,7 @@
       {
         "error": "Applying sudden, explosive pressure to force a quick tap rather than progressive tightening",
         "consequence": "Risk of injuring training partner's neck or trachea through sudden torque, creating a dangerous training environment and potential for cervical injury",
-        "correction": "Always apply choking pressure progressively over 3-5 seconds minimum in training. Competition speed is never appropriate for practice. Your training partner should have time to recognize the choke and tap safely before full pressure is applied."
+        "correction": "Always apply choking pressure progressively over 3-5 seconds minimum, in training and in competition. Your training partner should have time to recognize the choke and tap safely before full pressure is applied."
       },
       {
         "error": "Continuing to apply choking pressure after partner taps or shows distress signals",
@@ -296,7 +296,7 @@
     "flashcards": [
       {
         "question": "Loop Choke in training: how long do you take to apply full pressure?",
-        "answer": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application gives your training partner adequate time to recognize the choke and tap safely. Competition-speed application is never appropriate in training. The choke should tighten gradually through progressive rotation and grip tightening, allowing your partner to feel the compression building and tap at any point before full pressure is reached.",
+        "answer": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application gives your training partner adequate time to recognize the choke and tap safely. In competition the loop closes no faster. The choke should tighten gradually through progressive rotation and grip tightening, allowing your partner to feel the compression building and tap at any point before full pressure is reached.",
         "safety_critical": true,
         "answer_line": "3-5 sec, build pressure slowly",
         "distractors": {

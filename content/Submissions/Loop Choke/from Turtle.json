@@ -269,9 +269,9 @@
         "correction": "Once you commit to the roll, drive through it completely. The rolling motion must be fully committed to generate the rotational collar tension that makes the choke work. A partial roll has neither choking power nor positional advantage."
       },
       {
-        "error": "Applying sudden, explosive rolling force at competition speed during training",
+        "error": "Applying sudden, explosive rolling force",
         "consequence": "Risk of neck injury to training partner from the combined collar tension and rotational force, particularly dangerous because the partner may not have time to tap during a fast roll",
-        "correction": "Always execute the rolling motion at controlled training speed, giving your partner time to recognize the choke and tap. The roll should be smooth and progressive, not a violent snap. Competition speed is never appropriate in practice."
+        "correction": "Always roll at controlled speed, in training and in competition, giving your partner time to recognize the choke and tap. The roll should be smooth and progressive, not a violent snap."
       },
       {
         "error": "Ignoring the opponent's base structure and attempting the loop choke when they have strong defensive posture with tight elbows",
@@ -404,7 +404,7 @@
       },
       {
         "question": "In training, how long must you take to apply the rolling loop choke from turtle, and why?",
-        "answer": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application is especially critical for rolling chokes because the rolling motion itself creates sudden collar tension that can rapidly compress the carotid arteries before the partner fully recognizes the choke is locked. Unlike static chokes where pressure builds gradually, the rolling finish can create near-complete compression at the moment the roll completes. In training, you should pause briefly after completing the roll to check for a tap before adding finishing pressure. Verbal taps must be listened for carefully since hand taps may be harder to feel during the rolling transition. Competition-speed rolling is never appropriate in training.",
+        "answer": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application is especially critical for rolling chokes because the rolling motion itself creates sudden collar tension that can rapidly compress the carotid arteries before the partner fully recognizes the choke is locked. Unlike static chokes where pressure builds gradually, the rolling finish can create near-complete compression at the moment the roll completes. For this reason keep the collar loose while you roll, and pause once you both lie still. Only then close the choke slowly. Verbal taps must be listened for carefully since hand taps may be harder to feel during the rolling transition. A fast roll is never appropriate, in training or in competition.",
         "safety_critical": true,
         "answer_line": "3-5 seconds, build pressure slowly",
         "distractors": {

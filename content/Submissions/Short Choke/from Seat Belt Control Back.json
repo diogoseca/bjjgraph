@@ -300,9 +300,9 @@
       },
       {
         "question": "How do you confirm the Short Choke is on the carotids and not crushing the windpipe?",
-        "answer": "A correctly positioned blood choke produces a distinct change in the opponent's complexion (reddening of the face) and causes them to feel lightheaded or experience tunnel vision without significant breathing difficulty. If the opponent is coughing, gagging, or making raspy breathing sounds, the pressure is on the trachea rather than the carotids. Adjust by pulling the lapel slightly lower and ensuring the forearm pressure is directed laterally against the sides of the neck, not centrally against the throat.",
+        "answer": "A correctly positioned blood choke produces a distinct change in the opponent's complexion (reddening of the face) and pressure on both sides of the neck, without coughing. Do not wait until they feel dizzy: that comes just before they pass out. If the opponent is coughing, gagging, or making raspy breathing sounds, the pressure is on the trachea rather than the carotids. Adjust by pulling the lapel slightly lower and ensuring the forearm pressure is directed laterally against the sides of the neck, not centrally against the throat.",
         "safety_critical": true,
-        "answer_line": "Reddening, lightheaded, no gagging",
+        "answer_line": "Pressure at both sides, no gagging",
         "distractors": {
           "plausible": [
             "Coughing means it's working",

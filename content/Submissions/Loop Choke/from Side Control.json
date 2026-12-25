@@ -261,7 +261,7 @@
       {
         "error": "Applying sudden jerking pressure to force a quick tap rather than progressive tightening",
         "consequence": "Risk of trachea injury or neck strain to training partner, creating unsafe training conditions",
-        "correction": "Always apply choking pressure progressively over 3-5 seconds minimum in training. The gradual increase gives your partner time to recognize the choke and tap safely. Competition speed is never appropriate for practice."
+        "correction": "Always apply choking pressure progressively over 3-5 seconds minimum, in training and in competition. The gradual increase gives your partner time to recognize the choke and tap safely."
       },
       {
         "error": "Maintaining the exact same body position throughout the entire sequence without adjusting angle",
@@ -315,7 +315,7 @@
       },
       {
         "question": "Loop choke in training: how many seconds to build to full pressure?",
-        "answer": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. Competition-speed application is never appropriate in training and significantly increases injury risk, particularly tracheal damage from sudden collar tightening. The choke should tighten gradually through controlled sprawl pressure, allowing your partner to feel the progression and tap at any point during the sequence.",
+        "answer": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. A faster squeeze is never appropriate, in training or in competition, and significantly increases injury risk, particularly tracheal damage from sudden collar tightening. The choke should tighten gradually through controlled sprawl pressure, allowing your partner to feel the progression and tap at any point during the sequence.",
         "safety_critical": true,
         "answer_line": "3-5 seconds, gradual buildup",
         "distractors": {

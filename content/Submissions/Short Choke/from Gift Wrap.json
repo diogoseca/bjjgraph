@@ -337,7 +337,7 @@
       },
       {
         "question": "Which signs show the Gift Wrap choke is on the carotids rather than the trachea?",
-        "answer": "When correctly positioned on the carotid arteries, the defender will feel pressure on the sides of the neck without significant breathing obstruction. The defender's face may flush or redden quickly, and they may feel lightheaded or experience visual changes. If the defender is coughing, gagging, or experiencing breathing difficulty, the forearm is likely across the trachea and should be adjusted laterally to target the carotid line instead.",
+        "answer": "When correctly positioned on the carotid arteries, the defender will feel pressure on the sides of the neck without significant breathing obstruction. The defender's face may flush or redden. Do not wait until they feel dizzy: that comes just before they pass out. If the defender is coughing, gagging, or experiencing breathing difficulty, the forearm is likely across the trachea and should be adjusted laterally to target the carotid line instead.",
         "safety_critical": true,
         "answer_line": "Flushed face, no gag reflex",
         "distractors": {

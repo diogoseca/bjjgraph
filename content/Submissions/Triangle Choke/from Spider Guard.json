@@ -272,9 +272,9 @@
         "correction": "Lock your figure-four tight with your ankle in the crook of your other knee, and bring your knees together slowly. The tighter the lock, the less space for escape."
       },
       {
-        "error": "Applying choke too quickly without proper position (competition speed in training)",
+        "error": "Applying choke too quickly without proper position",
         "consequence": "Risk of injuring training partner; creates unsafe training environment",
-        "correction": "Always apply progressive pressure over 3-5 seconds minimum in training. Get perfect position first, then slowly increase pressure. Your partner's safety is more important than getting the tap."
+        "correction": "Always apply progressive pressure over 3-5 seconds minimum, in training and in competition. Get perfect position first, then slowly increase pressure. Your partner's safety is more important than getting the tap."
       },
       {
         "error": "Holding choke after partner taps or goes unconscious",
@@ -312,7 +312,7 @@
     "flashcards": [
       {
         "question": "How long should you take applying triangle choke pressure in training, and why does it matter?",
-        "answer": "A minimum of 3-5 seconds of progressive pressure application is critical for safety. This allows your training partner time to recognize the submission, make a decision to tap or defend, and signal the tap before losing consciousness. Applying chokes too quickly in training can cause unconsciousness before the partner has time to tap, creating serious injury risk and an unsafe training environment. Competition speed is never appropriate in training for blood chokes.",
+        "answer": "A minimum of 3-5 seconds of progressive pressure application is critical for safety. This allows your training partner time to recognize the submission, make a decision to tap or defend, and signal the tap before losing consciousness. Applying chokes too quickly in training can cause unconsciousness before the partner has time to tap, creating serious injury risk and an unsafe training environment. In competition a blood choke closes no faster.",
         "safety_critical": true,
         "answer_line": "3-5 seconds, progressive pressure",
         "distractors": {

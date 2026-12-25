@@ -400,7 +400,7 @@
       },
       {
         "question": "What is the correct application speed for the Bow and Arrow Choke from Truck in training?",
-        "answer": "The choke must be applied slowly and progressively, taking a minimum of 3-5 seconds from initial pressure to full compression. This allows the training partner adequate time to recognize the choke is locked and deliver a tap signal before unconsciousness occurs. Never spike or jerk the choke in training. Competition-speed application is reserved for competition only. Smooth, progressive tightening protects your training partners.",
+        "answer": "The choke must be applied slowly and progressively, taking a minimum of 3-5 seconds from initial pressure to full compression. This allows the training partner adequate time to recognize the choke is locked and deliver a tap signal before unconsciousness occurs. Never spike or jerk the choke. In competition it closes no faster. Smooth, progressive tightening protects your training partners.",
         "safety_critical": true,
         "answer_line": "Slow, progressive over 3-5 sec",
         "distractors": {

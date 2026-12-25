@@ -223,7 +223,7 @@
       {
         "step_number": 6,
         "action": "Maintain position and complete submission",
-        "description": "Hold the compressed position while monitoring opponent for tap signals. Keep your hips low and chest heavy to prevent escape attempts. If opponent attempts to roll, follow their movement while maintaining the choke. Keep the grip until a clear tap signal, and let go at once if they stop resisting. Expect tap within 3-7 seconds of proper compression. In training, maintain slow, controlled pressure and release immediately upon tap. Watch for loss of resistance indicating unconsciousness and release immediately if detected.",
+        "description": "Hold the compressed position while monitoring opponent for tap signals. Keep your hips low and chest heavy to prevent escape attempts. If opponent attempts to roll, follow their movement while maintaining the choke. Keep the grip until a clear tap signal, and let go at once if they stop resisting. Once both sides of the neck are closed, add nothing. Release immediately upon tap. Watch for loss of resistance indicating unconsciousness and release immediately if detected.",
         "timing": "Typically 3-7 seconds from full compression to the tap; if limp, let go"
       }
     ],
@@ -249,7 +249,7 @@
       {
         "counter": "Driving forward and standing to break position",
         "effectiveness": "Low",
-        "your_response": "Keep hips low and sprawl your legs back to maintain chest pressure. If they stand, use your weight to drag them back down or transition to guillotine variation. Standing actually can help finish if you maintain proper angle.",
+        "your_response": "Keep hips low and sprawl your legs back to maintain chest pressure. If they stand, ease the squeeze and stand up with them, or change to a guillotine. Do not hang your weight on their neck.",
         "targets_outcome": "Front Headlock/Top"
       },
       {
@@ -411,7 +411,7 @@
       },
       {
         "question": "How fast should you apply the Brabo choke in training, and why?",
-        "answer": "In training, build pressure progressively over 3-5 seconds minimum. This slow application allows your partner time to recognize they're caught, assess their escape options, and tap before reaching a dangerous compression level. Blood chokes work very quickly once properly applied - full compression causes unconsciousness in 5-10 seconds - so building pressure slowly provides crucial safety buffer. Competition speed application has no place in training, as it prevents partner from safely tapping and significantly increases injury risk. The controlled application also allows you to refine technique rather than rely on explosive pressure.",
+        "answer": "Build pressure progressively over 3-5 seconds minimum. This slow application allows your partner time to recognize they're caught, assess their escape options, and tap before reaching a dangerous compression level. Blood chokes work very quickly once properly applied - full compression causes unconsciousness in 5-10 seconds - so building pressure slowly provides crucial safety buffer. In competition it closes no faster: a choke that snaps shut leaves no time to tap and significantly increases injury risk. The controlled application also allows you to refine technique rather than rely on explosive pressure.",
         "safety_critical": true,
         "answer_line": "Build pressure over 3-5 seconds",
         "distractors": {

@@ -200,7 +200,7 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure progressively",
-        "description": "Slowly squeeze your choking arm while simultaneously expanding your chest and pulling your opponent's head back slightly with your secondary hand. The squeeze should come from your entire body structure, not just your arm muscles. Drive your hips forward slightly to add leverage. The pressure increases gradually over 3-5 seconds in training (faster in competition). Your forearm blade compresses both carotid arteries, cutting blood flow to the brain. Once both sides are closed, hold that squeeze and add nothing. Your legs hold their arms, so watch their feet and listen for a word: release at once at any tap, and also if they go limp or quiet. Never jerk or spike the choke - smooth, progressive pressure is both more effective and infinitely safer.",
+        "description": "Slowly squeeze your choking arm while simultaneously expanding your chest and pulling your opponent's head back slightly with your secondary hand. The squeeze should come from your entire body structure, not just your arm muscles. Drive your hips forward slightly to add leverage. The pressure increases gradually over 3-5 seconds, in training and in competition. Your forearm blade compresses both carotid arteries, cutting blood flow to the brain. Once both sides are closed, hold that squeeze and add nothing. Your legs hold their arms, so watch their feet and listen for a word: release at once at any tap, and also if they go limp or quiet. Never jerk or spike the choke - smooth, progressive pressure is both more effective and infinitely safer.",
         "timing": "3-5 seconds progressive squeeze"
       }
     ],
@@ -259,7 +259,7 @@
       {
         "error": "Continuing to apply pressure after tap or unconsciousness",
         "consequence": "Severe injury to partner including brain damage or death",
-        "correction": "Release immediately upon any tap signal. Be hyperaware of your partner going limp or their resistance suddenly stopping. When in doubt, release and check. This is non-negotiable in training. Competition is different, but training partners must be protected absolutely."
+        "correction": "Release immediately upon any tap signal. Be hyperaware of your partner going limp or their resistance suddenly stopping. When in doubt, release and check. This is non-negotiable, in training and in competition."
       }
     ],
     "training_progressions": [
@@ -362,9 +362,9 @@
       },
       {
         "question": "What is the appropriate application speed for this choke in training versus competition?",
-        "answer": "In training, apply pressure slowly and progressively over 3-5 seconds minimum, giving your partner ample time to recognize the danger and tap. Never use explosive or sudden pressure in training. In competition, you can apply pressure more quickly while still using progressive mechanics, but you must still release immediately upon tap. The critical distinction is that training partners are there to help you improve and must be protected, while competition is a test of skill where both participants accept higher risk. However, even in competition, deliberate technique is more effective than explosive force.",
+        "answer": "The same in both: apply pressure slowly and progressively over 3-5 seconds minimum, which leaves ample time to recognize the danger and tap. Never use explosive or sudden pressure. In competition only the way to the grip may be quicker. Both their arms are trapped in the crucifix, so watch their feet and listen for a word: release immediately at any tap, or if they go limp or quiet. Deliberate technique is also more effective than explosive force.",
         "safety_critical": true,
-        "answer_line": "Slow build in training, 3-5s",
+        "answer_line": "The same in both: slow, 3-5 seconds",
         "distractors": {
           "plausible": [
             "Rely on them to tap in time",

@@ -259,9 +259,9 @@
         "correction": "Drive the squeeze by pulling your elbows together and expanding your chest. Think of squeezing shoulder blades together rather than curling your arm."
       },
       {
-        "error": "Rushing choke application in training without progressive pressure",
+        "error": "Rushing choke application without progressive pressure",
         "consequence": "Risk of injury through sudden blood flow interruption or tracheal damage from imprecise forearm placement under speed",
-        "correction": "Apply the choke slowly and progressively in training, giving your partner time to tap. Competition speed should never be used in drilling or positional sparring."
+        "correction": "Apply the choke slowly and progressively, in training and in competition, giving the other person time to tap."
       }
     ],
     "training_progressions": [
@@ -425,7 +425,7 @@
       },
       {
         "question": "What drilling speed should you use for the RNC from crucifix, and why does it matter there?",
-        "answer": "Always drill with slow, progressive application—3-5 seconds minimum to build pressure in training. The RNC from crucifix is particularly dangerous because the opponent has severely limited defensive capacity and the choke can lock fully before they have time to tap. Never use competition speed during drilling. The combination of positional dominance and rapid blood flow restriction means unconsciousness can occur within seconds of a properly locked choke, making controlled and progressive application absolutely essential for partner safety.",
+        "answer": "Always drill with slow, progressive application—3-5 seconds minimum to build pressure in training. The RNC from crucifix is particularly dangerous because the opponent has severely limited defensive capacity and the choke can lock fully before they have time to tap. In competition it closes no faster. The combination of positional dominance and rapid blood flow restriction means unconsciousness can occur within seconds of a properly locked choke, making controlled and progressive application absolutely essential for partner safety.",
         "safety_critical": true,
         "answer_line": "Slow build, 3-5 seconds minimum",
         "distractors": {

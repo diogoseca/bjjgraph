@@ -315,7 +315,7 @@
       {
         "phase": "Phase 4: Live Application and Competition Scenarios",
         "focus": "Full-speed execution with timing and pressure management",
-        "description": "Integrate Japanese Necktie into live rolling from all entry positions. Practice recognizing the ideal moment to attack during scrambles, turtle escapes, and failed takedowns. Develop the ability to execute at competition speed while maintaining safety awareness. Work on finishing against fully resisting opponents and troubleshooting grip failures under pressure. Include competition-specific drilling where you chain from takedown defense directly into Japanese Necktie setup."
+        "description": "Integrate Japanese Necktie into live rolling from all entry positions. Practice recognizing the ideal moment to attack during scrambles, turtle escapes, and failed takedowns. Take the position at full speed, but close the choke itself slowly every time. Work on finishing against fully resisting opponents and troubleshooting grip failures under pressure. Include competition-specific drilling where you chain from takedown defense directly into Japanese Necktie setup."
       }
     ],
     "flashcards": [
@@ -426,9 +426,9 @@
       },
       {
         "question": "What does the Japanese Necktie target, and what sensations show it's applied correctly?",
-        "answer": "The Japanese Necktie targets the carotid arteries on both sides of the neck, creating bilateral blood choke compression that restricts blood flow to the brain. When properly applied, the opponent will feel immediate pressure on both sides of their neck without significant windpipe compression. The sensation is of tightness around the neck with rapid lightheadedness and tunnel vision rather than choking or breathing difficulty. If the opponent reports pressure on the throat or difficulty breathing, the choke is misaligned and applying airway compression rather than blood choke - adjust your shoulder angle to compress the sides of the neck rather than the front. A properly applied Japanese Necktie should produce unconsciousness in 3-8 seconds.",
+        "answer": "The Japanese Necktie targets the carotid arteries on both sides of the neck, creating bilateral blood choke compression that restricts blood flow to the brain. When properly applied, the opponent will feel immediate pressure on both sides of their neck without significant windpipe compression. The sensation is of tightness at the sides of the neck rather than choking or breathing difficulty. Do not wait for dizziness or tunnel vision: they come just before somebody passes out. If the opponent reports pressure on the throat or difficulty breathing, the choke is misaligned and applying airway compression rather than blood choke - adjust your shoulder angle to compress the sides of the neck rather than the front. A closed Japanese Necktie can make somebody pass out in 3-8 seconds: hold, add nothing, and let go at the tap or when they go limp.",
         "safety_critical": true,
-        "answer_line": "Carotids: tightness, tunnel vision",
+        "answer_line": "Carotids: tight at the sides",
         "distractors": {
           "plausible": [
             "Sharp pain along the jawline",

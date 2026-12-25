@@ -324,9 +324,9 @@
       },
       {
         "question": "Cross Collar Choke: what shows it's on the arteries, not the windpipe?",
-        "answer": "A properly positioned blood choke produces a sensation of pressure on the sides of the neck without significant pain or choking on the windpipe. The recipient will feel lightheadedness and visual narrowing within 5-8 seconds rather than the gagging and coughing associated with tracheal pressure. For the attacker, the forearms should feel resistance against the muscular sides of the neck rather than compressing the softer front of the throat. If the opponent coughs or makes gagging sounds, reposition your grips more laterally to shift pressure from the trachea to the arteries.",
+        "answer": "A properly positioned blood choke produces a sensation of pressure on the sides of the neck without significant pain or choking on the windpipe. The recipient does not gag or cough, as they would with pressure on the windpipe. Do not wait until they feel dizzy: that comes just before they pass out. For the attacker, the forearms should feel resistance against the muscular sides of the neck rather than compressing the softer front of the throat. If the opponent coughs or makes gagging sounds, reposition your grips more laterally to shift pressure from the trachea to the arteries.",
         "safety_critical": true,
-        "answer_line": "Pressure, no pain, dizzy fast",
+        "answer_line": "Pressure at the sides, no coughing",
         "distractors": {
           "plausible": [
             "Sharp pain in front of throat",
