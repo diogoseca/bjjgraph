@@ -277,7 +277,7 @@
       {
         "error": "Rushing the finish with an explosive jerk rather than progressive pressure",
         "consequence": "Creates injury risk to the opponent's elbow, often triggers a panic defense that is harder to overcome than steady pressure, and may result in losing the grip entirely",
-        "correction": "Apply finishing pressure gradually over 2-3 seconds. Progressive loading fatigues the opponent's defensive grip and gives them time to tap safely while still being mechanically inescapable."
+        "correction": "Apply finishing pressure gradually over 2-3 seconds. That gives them time to tap safely while still being mechanically inescapable. If they still hold a grip, open it first."
       }
     ],
     "training_progressions": [
@@ -320,7 +320,7 @@
       },
       {
         "question": "Armbar Control, they S-grip: what do you use first to break it?",
-        "answer": "Attack the grip systematically: first, keep your hips still under the elbow and let their grip tire for 5-10 seconds. If that fails, use one hand to peel their top hand's fingers while the other hand maintains wrist control. You can also wedge your wrist into the crease of their elbow to create a bicep slicer threat that forces them to release. A fourth option is switching to figure-four grip control and using rotational torque rather than linear extension to break the clasp. The moment the grip opens, stop: the arm must not shoot straight.",
+        "answer": "Attack the grip systematically: first, keep your hips still under the elbow and let their grip tire for 5-10 seconds. If that fails, use one hand to peel their top hand's fingers while the other hand maintains wrist control. You can also wedge your wrist into the crease of their elbow to create a bicep slicer threat that forces them to release. A fourth option is a figure-four grip on their wrist: turn it slowly toward their thumb side to open the clasp. The moment the grip opens, stop: the arm must not shoot straight.",
         "answer_line": "Hips still, let their grip tire",
         "distractors": {
           "plausible": [
