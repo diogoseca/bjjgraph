@@ -58,7 +58,7 @@
         "recovery_time": "4-8 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure in training, NEVER sudden rotation",
+    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure, NEVER sudden rotation",
     "tap_signals": [
       "Verbal tap (primary)",
       "Physical hand tap on partner or mat",
@@ -197,7 +197,7 @@
       {
         "step_number": 5,
         "action": "Initiate controlled external rotation",
-        "description": "Begin the finish by rotating the heel away from the opponent's body (external rotation relative to their knee). Generate this rotation through your entire body—turn your shoulders, bridge your hips upward, and twist your torso rather than relying on arm strength alone. The rotation should be slow and progressive in training, increasing pressure gradually. Once the slack is gone the knee ligaments are loaded: do not turn any further.",
+        "description": "Begin the finish by rotating the heel away from the opponent's body (external rotation relative to their knee). Generate this rotation through your entire body—turn your shoulders, bridge your hips upward, and twist your torso rather than relying on arm strength alone. The rotation should be slow and progressive, increasing pressure gradually. Once the slack is gone the knee ligaments are loaded: do not turn any further.",
         "timing": "5-7 seconds"
       },
       {
@@ -262,7 +262,7 @@
       {
         "error": "Applying sudden explosive rotation in training",
         "consequence": "Causes serious knee ligament damage to your training partner—ACL and MCL tears can require surgery and 9-12 months recovery",
-        "correction": "Always apply rotation progressively over 5-7 seconds in training. In competition too, turn slowly until the slack is gone and hold there."
+        "correction": "Always apply rotation progressively over 5-7 seconds. In competition too, turn slowly until the slack is gone and hold there."
       }
     ],
     "training_progressions": [
@@ -514,7 +514,7 @@
       },
       {
         "question": "What is the safest way to tap to the outside heel hook from cross ashi-garami?",
-        "answer": "Tap verbally first by clearly saying 'tap' since your hands may be engaged in grip fighting. Simultaneously tap physically with your free hand on the attacker's body or the mat. If both hands are trapped, use your free foot to tap the mat or the attacker's body. The critical timing is to tap before or at the moment rotation begins with a locked grip—once the ligaments are loaded, any delay increases injury risk. Never try to tough out a locked heel hook in training. Tap early and reset.",
+        "answer": "Tap verbally first by clearly saying 'tap' since your hands may be engaged in grip fighting. Simultaneously tap physically with your free hand on the attacker's body or the mat. If both hands are trapped, use your free foot to tap the mat or the attacker's body. The critical timing is to tap before or at the moment rotation begins with a locked grip—once the ligaments are loaded, any delay increases injury risk. Never try to tough out a locked heel hook. Tap early and reset.",
         "safety_critical": true,
         "answer_line": "Say it aloud and slap the mat",
         "distractors": {

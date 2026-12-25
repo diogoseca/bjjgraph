@@ -63,7 +63,7 @@
         "recovery_time": "4-8 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure in training, NEVER sudden rotation",
+    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure, NEVER sudden rotation",
     "tap_signals": [
       "Verbal tap (primary)",
       "Physical hand tap on partner or mat",
@@ -183,7 +183,7 @@
       "Cup the heel with the blade of your wrist pressing across the Achilles tendon, fingers wrapping around the heel bone for maximum rotational leverage on the joint",
       "Generate finishing torque through hip extension and full-body rotation rather than arm strength alone - the power comes from your hips driving forward as your torso turns",
       "Maintain outside leg positioning by threading your far leg across the opponent's hip line to prevent them from turning into you and neutralizing the rotational angle",
-      "Apply rotational force progressively in a controlled arc over 5-7 seconds minimum in training - never jerk, snap, or suddenly accelerate the rotation on the heel",
+      "Apply rotational force progressively in a controlled arc over 5-7 seconds minimum - never jerk, snap, or suddenly accelerate the rotation on the heel",
       "Clamp your knees together around the trapped leg to isolate the knee joint and prevent the opponent from spinning or rotating their leg to relieve torsional pressure"
     ],
     "setup_requirements": [
@@ -420,7 +420,7 @@
       },
       {
         "question": "Why must heel hook rotation be applied over at least 5-7 seconds in training?",
-        "answer": "Rotational force must be applied progressively because knee ligaments provide minimal pain feedback before structural failure. A sudden rotational force can tear the LCL or ACL before the opponent has time to recognize the danger and tap. The 5-7 second minimum gives your training partner adequate time to feel the pressure building, assess whether they can defend, and tap before any structural damage occurs. Ligament tears from heel hooks often happen in fractions of a second once the failure threshold is reached, and there is no reliable warning sensation. Progressive application is the only responsible approach in training and must never be compromised regardless of competitive pressure or frustration.",
+        "answer": "Rotational force must be applied progressively because knee ligaments provide minimal pain feedback before structural failure. A sudden rotational force can tear the LCL or ACL before the opponent has time to recognize the danger and tap. The 5-7 second minimum gives your training partner adequate time to feel the pressure building, assess whether they can defend, and tap before any structural damage occurs. Ligament tears from heel hooks often happen in fractions of a second once the failure threshold is reached, and there is no reliable warning sensation. Progressive application is the only responsible approach and must never be compromised regardless of competitive pressure or frustration.",
         "safety_critical": true,
         "answer_line": "Knees give little pain warning",
         "distractors": {

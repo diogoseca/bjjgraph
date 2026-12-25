@@ -181,7 +181,7 @@
       "Two-stage grip establishment: Secure initial heel cup with near hand, then reinforce with figure-four or Gable grip before applying any rotation, as single-hand finishes have dramatically lower success rates",
       "Elbow positioning inside the thigh line: Drive your controlling elbow to the inside of opponent's thigh to create optimal torque angle, converting lateral rotation into direct pressure on knee ligaments",
       "Controlled rotation over explosive force: Apply steady, progressive lateral rotation rather than explosive jerking, which increases finish percentage and reduces injury risk to training partners",
-      "Hip extension as finishing amplifier: Combine heel rotation with posterior hip drive to amplify breaking pressure while maintaining control through the leg entanglement",
+      "Hip extension as finishing amplifier: Combine heel rotation with a slow posterior hip drive, only until the slack is gone, while maintaining control through the leg entanglement",
       "Read defensive reactions before committing: If opponent hides heel effectively, transition to alternative attacks rather than forcing a well-defended heel hook"
     ],
     "setup_requirements": [
@@ -285,7 +285,7 @@
       },
       {
         "error": "Positioning elbow outside the opponent's thigh rather than threading it inside",
-        "consequence": "Rotational force dissipates into space instead of loading onto the knee ligaments. The submission feels strong to you but generates minimal actual breaking pressure on the knee structures.",
+        "consequence": "Rotational force dissipates into space instead of loading onto the knee ligaments. The submission feels strong to you but takes up hardly any slack.",
         "correction": "Drive your controlling elbow to the inside of their thigh before applying any rotation. The elbow creates the fulcrum that converts your rotation into joint pressure. Without inside elbow positioning, the heel hook lacks a mechanical advantage."
       },
       {
@@ -389,7 +389,7 @@
       },
       {
         "question": "What is the most common finishing error that reduces the success rate of the Outside Heel Hook?",
-        "answer": "The most common finishing error is applying rotation with the elbow positioned outside the opponent's thigh rather than inside. This means the rotational force dissipates into open space instead of loading directly onto the knee ligaments through the fulcrum created by the inner-thigh elbow position. The attacker feels like they are working hard but generating minimal actual breaking pressure. Threading the elbow inside the thigh before rotating is the single most important mechanical detail for finishing effectiveness.",
+        "answer": "The most common finishing error is applying rotation with the elbow positioned outside the opponent's thigh rather than inside. This means the rotational force dissipates into open space instead of loading directly onto the knee ligaments through the fulcrum created by the inner-thigh elbow position. The attacker feels like they are working hard but takes up hardly any slack. Threading the elbow inside the thigh before rotating is the single most important mechanical detail for finishing effectiveness.",
         "safety_critical": false,
         "answer_line": "Elbow outside thigh, not inside",
         "distractors": {
@@ -472,7 +472,7 @@
   "defender": {
     "name": "from Backside 50-50 Defender",
     "description": "The Outside Heel Hook from Backside 50-50 finds you turned away from them. Turn the knee inward to hide the heel, keep your hips moving and face them.",
-    "overview": "Defending the Outside Heel Hook from Backside 50-50 is one of the most challenging defensive scenarios in modern leg lock grappling. The defender faces the dual threat of a high-percentage submission combined with significant positional disadvantage—they are turned away with their trapped knee line controlled with limited visual feedback on the attacker's grip progression. Survival depends on early recognition of the attack sequence, immediate heel protection through internal knee rotation, aggressive grip fighting to prevent the attacker from establishing the finishing configuration, and systematic work toward position improvement or leg extraction. The window for successful defense narrows rapidly once the attacker secures a clean two-handed heel grip, making preemptive defensive habits and early recognition essential. Defenders must accept that tapping early to heel hooks in training is not weakness but intelligent self-preservation, given the minimal pain warning these submissions provide before catastrophic knee injury.",
+    "overview": "Defending the Outside Heel Hook from Backside 50-50 is one of the most challenging defensive scenarios in modern leg lock grappling. The defender faces the dual threat of a high-percentage submission combined with significant positional disadvantage—they are turned away with their trapped knee line controlled with limited visual feedback on the attacker's grip progression. Survival depends on early recognition of the attack sequence, immediate heel protection through internal knee rotation, aggressive grip fighting to prevent the attacker from establishing the finishing configuration, and systematic work toward position improvement or leg extraction. The window for successful defense narrows rapidly once the attacker secures a clean two-handed heel grip, making preemptive defensive habits and early recognition essential. Defenders must accept that tapping early to heel hooks is not weakness but intelligent self-preservation, given the minimal pain warning these submissions provide before catastrophic knee injury.",
     "key_principles": [
       "Heel protection as absolute priority: Hide your heel immediately through internal knee rotation and toe retraction before addressing any other defensive concern, as heel exposure enables rapid submission finish",
       "Grip prevention over grip breaking: Invest energy in preventing the attacker from establishing the initial heel cup grip rather than trying to break an already-established reinforced grip configuration",

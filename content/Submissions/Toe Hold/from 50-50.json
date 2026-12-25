@@ -562,7 +562,7 @@
       },
       {
         "question": "What is the minimum time to reach full rotation when finishing a toe hold in training?",
-        "answer": "A minimum of 5-7 seconds from initial grip engagement to the first firm resistance, where you stop and hold. The toe hold attacks multiple small joints and ligaments simultaneously, and structural damage can occur before the defender feels adequate pain to recognize the danger. Gradual application over several seconds gives the opponent time to assess the threat and tap before injury occurs. In training, err on the side of even slower application.",
+        "answer": "A minimum of 5-7 seconds from initial grip engagement to the first firm resistance, where you stop and hold. The toe hold attacks multiple small joints and ligaments simultaneously, and structural damage can occur before the defender feels adequate pain to recognize the danger. Gradual application over several seconds gives the opponent time to assess the threat and tap before injury occurs. Err on the side of even slower application.",
         "safety_critical": true,
         "answer_line": "5-7 seconds minimum, go slower",
         "distractors": {
@@ -793,7 +793,7 @@
       },
       {
         "question": "When should you tap to a toe hold in training, and why does early tapping protect you?",
-        "answer": "You should tap at the first sensation of uncomfortable pressure on your ankle joint—well before you feel sharp pain or hear any popping sounds. In training, there is no benefit to enduring ankle pressure because ankle ligaments do not strengthen from being stretched near their failure point; they only accumulate micro-damage that weakens them over time. Unlike muscle soreness that builds strength, repeated ligament stress leads to chronic laxity, instability, and eventual catastrophic failure. Tapping early preserves your ankle health for decades of training. The correct training approach is to work on preventing the position and escaping early, then resetting—not toughening through the finish.",
+        "answer": "You should tap at the first sensation of uncomfortable pressure on your ankle joint—well before you feel sharp pain or hear any popping sounds. There is no benefit to enduring ankle pressure because ankle ligaments do not strengthen from being stretched near their failure point; they only accumulate micro-damage that weakens them over time. Unlike muscle soreness that builds strength, repeated ligament stress leads to chronic laxity, instability, and eventual catastrophic failure. Tapping early preserves your ankle health for decades of training. The correct training approach is to work on preventing the position and escaping early, then resetting—not toughening through the finish.",
         "safety_critical": true,
         "answer_line": "Tap at first ankle discomfort",
         "distractors": {

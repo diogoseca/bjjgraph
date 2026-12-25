@@ -53,7 +53,7 @@
         "recovery_time": "3-6 months, potential permanent mobility issues"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to maximum force in training. NEVER apply sudden rotational force.",
+    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to the point where the slack is gone. NEVER apply sudden rotational force.",
     "tap_signals": [
       "Verbal tap (primary signal)",
       "Physical hand tap on opponent or mat",
@@ -428,7 +428,7 @@
       },
       {
         "question": "What training restrictions apply to heel hook practice and what belt level considerations exist?",
-        "answer": "Heel hooks should only be trained with explicit partner agreement and under instructor supervision during initial learning phases. Most traditional academies restrict heel hooks to brown belt and above in gi training, though no-gi competition rulesets vary by organization. Never apply sudden or explosive rotational force in training. Always use progressive pressure with a minimum of five to seven seconds from initial contact to maximum force. Only train with partners experienced in heel hook defense who understand proper tap timing and positional danger recognition.",
+        "answer": "Heel hooks should only be trained with explicit partner agreement and under instructor supervision during initial learning phases. Most traditional academies restrict heel hooks to brown belt and above in gi training, though no-gi competition rulesets vary by organization. Never apply sudden or explosive rotational force. Always use progressive pressure with a minimum of five to seven seconds from initial contact to the point where the slack is gone. Only train with partners experienced in heel hook defense who understand proper tap timing and positional danger recognition.",
         "safety_critical": true,
         "answer_line": "Consent, supervision, slow pressure",
         "distractors": {

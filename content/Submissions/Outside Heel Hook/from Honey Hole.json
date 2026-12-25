@@ -58,7 +58,7 @@
         "recovery_time": "4-8 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure in training, NEVER sudden rotation",
+    "application_speed": "EXTREMELY SLOW - minimum 5-7 seconds progressive pressure, NEVER sudden rotation",
     "tap_signals": [
       "Verbal tap (primary)",
       "Physical hand tap on partner or mat",
@@ -176,7 +176,7 @@
       "Drive rotational force by turning your entire torso with elbows pinched to chest, not by pulling with arm strength alone",
       "Use the inside heel hook threat as the primary setup and switch to outside only when the opponent commits to inside defense",
       "Keep hips tight against the opponent's trapped leg throughout the transition to prevent any space creation",
-      "Apply progressive pressure over 5-7 seconds minimum in training, monitoring continuously for tap signals"
+      "Apply progressive pressure over 5-7 seconds minimum, monitoring continuously for tap signals"
     ],
     "setup_requirements": [
       "Established Honey Hole position with inside leg triangle secured around opponent's thigh and outside leg crossing their hip",
@@ -377,7 +377,7 @@
       },
       {
         "question": "What is the most common finishing error that allows opponents to escape the outside heel hook?",
-        "answer": "The most common finishing error is using only arm strength to apply rotation instead of engaging the entire torso. Arms alone cannot generate sufficient torque against a resisting opponent and fatigue rapidly. The correct technique uses core rotation with elbows pinched to the chest, letting the turning of the shoulders and trunk generate breaking force while the arms maintain the grip configuration and transfer that torque to the heel.",
+        "answer": "The most common finishing error is using only arm strength to apply rotation instead of engaging the entire torso. Arms alone cannot generate sufficient torque against a resisting opponent and fatigue rapidly. The correct technique uses core rotation with elbows pinched to the chest, letting the turning of the shoulders and trunk take up the slack slowly while the arms maintain the grip configuration and carry that turn to the heel.",
         "safety_critical": false,
         "answer_line": "Arms only, no torso rotation",
         "distractors": {

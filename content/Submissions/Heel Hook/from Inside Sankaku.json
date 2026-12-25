@@ -54,7 +54,7 @@
         "recovery_time": "3-6 months, potential permanent mobility issues"
       }
     ],
-    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to maximum force in training. NEVER apply sudden rotational force. The knee ligaments provide almost no proprioceptive warning before catastrophic failure.",
+    "application_speed": "EXTREMELY SLOW and progressive - minimum 5-7 seconds from initial pressure to the point where the slack is gone. NEVER apply sudden rotational force. The knee ligaments provide almost no proprioceptive warning before catastrophic failure.",
     "tap_signals": [
       "Verbal tap saying 'tap' clearly",
       "Physical hand tap on opponent or mat (repeated)",
@@ -230,7 +230,7 @@
       {
         "step_number": 8,
         "action": "Complete the finish with controlled pressure",
-        "description": "Turn your torso slowly until the slack is gone, then hold there and wait for the tap, with your legs locked as they are. The breaking mechanism attacks the ACL and collateral ligaments through rotation of the tibia relative to the femur. In training, apply pressure progressively and pause at each increment to allow your partner time to tap. Never accelerate through the finish.",
+        "description": "Turn your torso slowly until the slack is gone, then hold there and wait for the tap, with your legs locked as they are. The breaking mechanism attacks the ACL and collateral ligaments through rotation of the tibia relative to the femur. Apply pressure progressively and pause at each increment to allow your partner time to tap. Never accelerate through the finish.",
         "timing": "3-5 seconds until the slack is gone, then hold"
       }
     ],

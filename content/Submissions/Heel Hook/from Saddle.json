@@ -435,7 +435,7 @@
       },
       {
         "question": "Your partner hasn't tapped but the heel hook is at the joint's limit — what do you do?",
-        "answer": "Release the submission immediately. In training, the attacker bears responsibility for their partner's safety regardless of whether a tap signal is received. Some practitioners freeze or do not recognize the danger in time to tap—this does not give you permission to finish the submission. Release, check on your partner, and discuss what happened. If a pattern develops where a particular partner consistently fails to tap to heel hooks, address this directly or decline to practice heel hooks with that individual.",
+        "answer": "Release the submission immediately. The attacker bears responsibility for their partner's safety regardless of whether a tap signal is received. Some practitioners freeze or do not recognize the danger in time to tap—this does not give you permission to finish the submission. Release, check on your partner, and discuss what happened. If a pattern develops where a particular partner consistently fails to tap to heel hooks, address this directly or decline to practice heel hooks with that individual.",
         "safety_critical": true,
         "answer_line": "Release immediately, no tap needed",
         "distractors": {
@@ -571,7 +571,7 @@
       {
         "error": "Tapping too late after feeling rotational pressure on the knee",
         "consequence": "ACL tear, MCL tear, meniscus damage, or combined ligament injuries requiring surgical reconstruction and 6-12 months of rehabilitation",
-        "correction": "Tap immediately at the first sensation of rotational pressure reaching the knee—there is no safe delay window for heel hooks. In training, always err on the side of tapping early"
+        "correction": "Tap immediately at the first sensation of rotational pressure reaching the knee—there is no safe delay window for heel hooks. Always err on the side of tapping early"
       },
       {
         "error": "Attempting to turn into the attacker to escape the saddle",

@@ -47,7 +47,7 @@
         "recovery_time": "3-6 months, may require surgery"
       }
     ],
-    "application_speed": "SLOW and progressive - minimum 3-5 seconds from initial pressure to finish in training",
+    "application_speed": "SLOW and progressive - minimum 3-5 seconds from initial pressure until the leg is straight or gives no more",
     "tap_signals": [
       "Verbal tap or verbal signal",
       "Physical hand tap on opponent or mat",
@@ -187,7 +187,7 @@
       {
         "step_number": 7,
         "action": "Bridge progressively to finish",
-        "description": "Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds in training, and when the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap.",
+        "description": "Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds, and when the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap.",
         "timing": "Slowly until the leg is straight, then hold"
       }
     ],
@@ -354,7 +354,7 @@
       },
       {
         "question": "What is the most dangerous finishing error when applying the kneebar from toe hold control?",
-        "answer": "The most dangerous error is bridging explosively rather than applying progressive pressure. Knee ligaments can tear within fractions of a second once the breaking threshold is reached, and explosive application does not give the training partner time to process pain and tap. In training, hip extension must build over a minimum of 3-5 seconds with continuous monitoring of your partner's response. This single error accounts for the majority of serious knee injuries from kneebars.",
+        "answer": "The most dangerous error is bridging explosively rather than applying progressive pressure. Knee ligaments can tear within fractions of a second once the breaking threshold is reached, and explosive application does not give the training partner time to process pain and tap. Hip extension must build over a minimum of 3-5 seconds with continuous monitoring of your partner's response. This single error accounts for the majority of serious knee injuries from kneebars.",
         "safety_critical": true,
         "answer_line": "Explosive bridge, not gradual",
         "distractors": {

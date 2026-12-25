@@ -46,7 +46,7 @@
         "recovery_time": "6-12 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial pressure to maximum force. Allow partner multiple tap opportunities.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial pressure to the first firm resistance. Allow partner multiple tap opportunities.",
     "tap_signals": [
       "Verbal tap (shout 'TAP' or any verbal signal)",
       "Physical hand tap on partner's body or mat",
@@ -202,7 +202,7 @@
       {
         "step_number": 7,
         "action": "Monitor for tap and release",
-        "description": "Throughout steps 5 and 6, actively monitor for any tap signal including verbal, physical hand tap, foot tap, or distress sounds. The moment any tap signal is detected, immediately release the grip and allow the foot to return to neutral position. Never apply additional pressure after a tap under any circumstances. In training, err on the side of releasing early.",
+        "description": "Throughout steps 5 and 6, actively monitor for any tap signal including verbal, physical hand tap, foot tap, or distress sounds. The moment any tap signal is detected, immediately release the grip and allow the foot to return to neutral position. Never apply additional pressure after a tap under any circumstances. Err on the side of releasing early.",
         "timing": "Continuous throughout finish"
       }
     ],
@@ -531,7 +531,7 @@
       },
       {
         "question": "Estima Lock, defending: when do you tap instead of defending?",
-        "answer": "Tap immediately when the grip is closed and you feel the ankle being loaded, also when your free leg could still push. Do not wait for sharp pain. In training, tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no training submission is worth an ankle injury.",
+        "answer": "Tap immediately when the grip is closed and you feel the ankle being loaded, also when your free leg could still push. Do not wait for sharp pain. Tap early and tap often—the Estima Lock can transition from uncomfortable to damaging within 2-3 seconds, and no submission is worth an ankle injury.",
         "safety_critical": true,
         "answer_line": "Lock closed, ankle being loaded",
         "distractors": {

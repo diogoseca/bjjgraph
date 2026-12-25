@@ -46,7 +46,7 @@
         "recovery_time": "4-8 months depending on severity grade"
       }
     ],
-    "application_speed": "Extremely fast onset. Heel hooks can cause structural ligament damage within fractions of a second after the breaking mechanism engages, often before pain signals reach the brain. Always apply pressure progressively in training and pause when the mechanism locks to allow your partner time to tap.",
+    "application_speed": "Extremely fast onset. Heel hooks can cause structural ligament damage within fractions of a second after the breaking mechanism engages, often before pain signals reach the brain. Always apply pressure progressively and pause when the mechanism locks to allow your partner time to tap.",
     "tap_signals": [
       "Verbal tap - clearly say 'tap' or 'stop' loud enough for partner to hear",
       "Physical tap - tap partner's body, legs, or the mat at least twice with hand or foot",
@@ -630,7 +630,7 @@
       },
       {
         "question": "When is it appropriate to tap to a heel hook from Backside 50-50 rather than continue defending?",
-        "answer": "Tap immediately if you feel the rotational mechanism lock in with proper body angle and grip configuration. Heel hooks provide minimal warning pain before causing structural knee damage to the MCL, LCL, and meniscus. In training, tap when the grip is locked and body angle is configured for finishing even before full force is applied. In competition too: once the heel turns, tap at once. There is no benefit to defending a fully locked heel hook past the point where the mechanism has engaged. Protecting your knee for long-term training is more valuable than any single round or match outcome.",
+        "answer": "Tap immediately if you feel the rotational mechanism lock in with proper body angle and grip configuration. Heel hooks provide minimal warning pain before causing structural knee damage to the MCL, LCL, and meniscus. Tap when the grip is locked and body angle is configured for finishing even before full force is applied. In competition too: once the heel turns, tap at once. There is no benefit to defending a fully locked heel hook past the point where the mechanism has engaged. Protecting your knee for long-term training is more valuable than any single round or match outcome.",
         "safety_critical": true,
         "answer_line": "Tap the instant the hook locks in",
         "distractors": {

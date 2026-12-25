@@ -260,7 +260,7 @@
       {
         "error": "Generating finishing pressure with arm strength instead of hip extension",
         "consequence": "Rapid arm fatigue, inconsistent pressure that the defender can weather, and significantly reduced mechanical advantage compared to hip-driven finishing",
-        "correction": "Pin the ankle to your chest with the figure-four grip and generate all breaking force by extending your hips away from the opponent. Your arms hold position while your hips do the work."
+        "correction": "Pin the ankle to your chest with the figure-four grip and take up the slack by extending your hips slowly away from the opponent. Your arms hold position while your hips do the work."
       },
       {
         "error": "Failing to control the opponent's free leg, leaving it unaddressed throughout the submission attempt",
@@ -368,7 +368,7 @@
       },
       {
         "question": "What is the most common finishing error with the X-guard ankle lock, and why does it fail?",
-        "answer": "The most common error is relying on arm strength to crank the ankle rather than using hip extension for the breaking force. When practitioners squeeze exclusively with their arms, they fatigue rapidly, the pressure becomes inconsistent, and the mechanical advantage is reduced dramatically compared to proper hip extension. The correction is to pin the ankle against the chest with the figure-four grip locked and generate all breaking force by driving the hips away from the opponent. Arms maintain grip position while hip extension provides the force vector that finishes the submission.",
+        "answer": "The most common error is relying on arm strength to crank the ankle rather than using a slow hip extension. When practitioners squeeze exclusively with their arms, they fatigue rapidly, the pressure becomes inconsistent, and the mechanical advantage is reduced dramatically compared to proper hip extension. The correction is to pin the ankle against the chest with the figure-four grip locked and take up the slack by moving the hips slowly away from the opponent. Arms maintain grip position while hip extension provides the force vector that finishes the submission.",
         "safety_critical": false,
         "answer_line": "Cranking with arms not hips",
         "distractors": {

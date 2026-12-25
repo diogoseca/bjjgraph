@@ -52,7 +52,7 @@
         "recovery_time": "4-6 weeks"
       }
     ],
-    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. The toe hold generates structural damage before pain signals register, making controlled application essential in training.",
+    "application_speed": "EXTREMELY SLOW - 5-7 seconds minimum from initial grip to any pressure. The toe hold generates structural damage before pain signals register, making controlled application essential.",
     "tap_signals": [
       "Verbal tap (say 'tap' loudly)",
       "Physical hand tap on partner or mat (multiple taps)",
@@ -161,7 +161,7 @@
   "attacker": {
     "name": "from Cross Ashi-Garami Attacker",
     "description": "The Toe Hold from Cross Ashi-Garami has your top hand reach over the toes to your own wrist. Pull the foot snug to your body and rotate from the core.",
-    "overview": "Attacking with the toe hold from cross ashi-garami requires integrating your leg entanglement control with precise hand mechanics on the foot. The crossed-leg configuration pins the opponent's hip in place, allowing you to focus entirely on establishing and finishing the toe hold grip without worrying about positional escape. Your legs do the controlling while your hands do the finishing. The key distinction from toe holds in other positions is the level of hip immobilization that cross ashi provides, which means the rotational force transfers directly to the ankle rather than being absorbed by hip movement. This makes the cross ashi toe hold both more effective and more dangerous, demanding careful application speed in training.",
+    "overview": "Attacking with the toe hold from cross ashi-garami requires integrating your leg entanglement control with precise hand mechanics on the foot. The crossed-leg configuration pins the opponent's hip in place, allowing you to focus entirely on establishing and finishing the toe hold grip without worrying about positional escape. Your legs do the controlling while your hands do the finishing. The key distinction from toe holds in other positions is the level of hip immobilization that cross ashi provides, which means the rotational force transfers directly to the ankle rather than being absorbed by hip movement. This makes the cross ashi toe hold both more effective and more dangerous, demanding careful application speed.",
     "key_principles": [
       "Maintain crossed-leg control throughout the entire toe hold application to prevent hip escape and foot extraction by the defender",
       "Grip across the ball of the foot and toes with a figure-four configuration, never individual toes, to distribute force and maximize rotational leverage",
