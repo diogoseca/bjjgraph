@@ -239,7 +239,7 @@
       {
         "error": "Rushing the finish with jerky or explosive pressure instead of progressive application",
         "consequence": "Serious risk of catastrophic injury to training partner's shoulder from sudden rotational force, including potential rotator cuff tears or labrum damage",
-        "correction": "Apply finishing pressure slowly over 4-6 seconds with controlled forward lean; competitive speed should only ever be used in actual competition"
+        "correction": "Apply finishing pressure slowly over 4-6 seconds with controlled forward lean; in competition too the pressure builds this slowly"
       },
       {
         "error": "Neglecting to flatten opponent's upper body before applying finishing rotation",
@@ -352,7 +352,7 @@
       },
       {
         "question": "What is the proper speed for applying finishing pressure in training, and why is this critical?",
-        "answer": "Finishing pressure must be applied slowly and progressively over a minimum of 4-6 seconds, gradually increasing the forward lean and rotational torque. The shoulder joint is vulnerable to sudden catastrophic damage including rotator cuff tears and labrum injuries requiring surgical intervention. Competition-speed application must never be used in training.",
+        "answer": "Finishing pressure must be applied slowly and progressively over a minimum of 4-6 seconds, gradually increasing the forward lean and rotational torque. The shoulder joint is vulnerable to sudden catastrophic damage including rotator cuff tears and labrum injuries requiring surgical intervention. In competition too it builds this slowly.",
         "safety_critical": true,
         "answer_line": "Slow, gradual over 4-6 seconds",
         "distractors": {
@@ -488,7 +488,7 @@
       },
       {
         "action": "Forward roll over the trapped shoulder to relieve rotational pressure and scramble to neutral",
-        "when_to_use": "Late stage when the omoplata is partially locked but attacker has not yet secured your far hip with their grip",
+        "when_to_use": "Late stage when the omoplata is partially locked but attacker has not yet secured your far hip with their grip and your shoulder is not under pressure yet; once it is, do not roll: tap",
         "targets_outcome": "Butterfly Guard/Bottom",
         "if_successful": "Relieve all shoulder pressure and scramble back to neutral position in the opponent's guard",
         "risk": "Medium; if attacker follows the roll with maintained hip control, you may end up in a worse finishing position"

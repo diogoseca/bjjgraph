@@ -104,7 +104,7 @@
     },
     {
       "variation_name": "Belly-Down Kimura Finish",
-      "description": "Step the far leg over the opponent's head and drop to a belly-down position to generate significantly greater rotational leverage. The prone position uses hip extension and full body weight to break even the strongest clasped-hands defense.",
+      "description": "Step the far leg over the opponent's head and drop to a belly-down position to generate significantly greater rotational leverage. The prone position uses hip extension to open a clasped-hands defense. Go slowly, and stop the moment the hands come apart.",
       "when_to_use": "When the opponent clasps their hands together to defend and the traditional finish lacks sufficient leverage to break the grip"
     },
     {
@@ -210,13 +210,13 @@
       {
         "step_number": 6,
         "action": "Apply controlled finishing rotation",
-        "description": "Drive their hand in a slow, controlled arc toward their opposite hip. The rotation forces internal rotation of the glenohumeral joint beyond its natural anatomical limits, creating intense pressure on the shoulder capsule and rotator cuff. Apply pressure progressively and steadily—never jerk or spike the submission, as catastrophic shoulder injury can occur faster than the opponent can signal a tap.",
+        "description": "Drive their hand in a slow, controlled arc toward their opposite hip. The arc turns the shoulder inward and loads the shoulder capsule and rotator cuff. Turn slowly to the first firm resistance, stop there, hold and wait for the tap—never jerk or spike the submission, as catastrophic shoulder injury can occur faster than the opponent can signal a tap.",
         "timing": "2-4 seconds of progressive rotational pressure"
       },
       {
         "step_number": 7,
         "action": "Counter clasped-hands defense or secure the tap",
-        "description": "If the opponent clasps their hands together to resist the rotation, step your far leg over their head and transition to a belly-down finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater breaking leverage against their clasped grip. If no grip defense, maintain steady rotational pressure until you receive a clear tap signal and release immediately.",
+        "description": "If the opponent clasps their hands together to resist the rotation, step your far leg over their head and transition to a belly-down finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater leverage against their clasped grip, and stop the moment the hands come apart. If there is no grip defense, hold at that first firm resistance, add nothing, and let go immediately at the tap.",
         "timing": "2-3 seconds for belly-down transition if needed"
       }
     ],
@@ -224,13 +224,13 @@
       {
         "counter": "Opponent clasps hands together to prevent arm isolation and rotation",
         "effectiveness": "High",
-        "your_response": "Step far leg over their head and transition to belly-down kimura finish for dramatically increased leverage to break the grip. Alternatively, release one hand to peel their gripping fingers apart before re-securing the figure-four.",
+        "your_response": "Step far leg over their head and transition to belly-down kimura finish for more leverage against the grip, slowly, and stop the moment the hands come apart. Alternatively, release one hand to peel their gripping fingers apart before re-securing the figure-four.",
         "targets_outcome": "Shoulder of Justice/Top"
       },
       {
         "counter": "Opponent bridges and rolls toward you during the grip transition to disrupt your base",
         "effectiveness": "Medium",
-        "your_response": "Follow the roll while maintaining the figure-four grip and finish the kimura from the new top position after the roll completes. The grip remains effective regardless of which side you end up on.",
+        "your_response": "Follow the roll with the figure-four grip still, without turning the arm, and finish the kimura slowly from the new top position after the roll completes. The grip remains effective regardless of which side you end up on.",
         "targets_outcome": "Half Guard/Top"
       },
       {
@@ -328,7 +328,7 @@
       },
       {
         "question": "Your opponent clasps their hands together to defend the kimura grip—what is your primary response?",
-        "answer": "Step your far leg over their head and transition to a belly-down kimura finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater rotational leverage against their clasped grip. The belly-down position uses your hip extension and full body weight to break even the strongest defensive grip, whereas the side position relies primarily on upper body torque which is insufficient against a determined clasp.",
+        "answer": "Step your far leg over their head and transition to a belly-down kimura finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater rotational leverage against their clasped grip. The belly-down position uses your hip extension and full body weight to break even the strongest defensive grip, whereas the side position relies primarily on upper body torque which is insufficient against a determined clasp. Go slowly, and stop the moment the hands come apart: otherwise the arm shoots into the lock.",
         "safety_critical": false,
         "answer_line": "Step over, finish belly-down",
         "distractors": {
@@ -418,7 +418,7 @@
       },
       {
         "question": "Shoulder of Justice kimura: they bridge and roll toward you—how do you keep the submission?",
-        "answer": "Follow the roll while maintaining the figure-four grip throughout the rotation. The kimura grip remains mechanically effective regardless of which side you end up on after the roll. Do not resist the roll by bracing—this often results in losing the grip. Instead, roll with them, let the momentum complete, and finish the kimura from the new top position. If you end up in their guard after the roll, the kimura grip still provides a strong finishing and sweeping platform.",
+        "answer": "Follow the roll while maintaining the figure-four grip throughout the rotation. The kimura grip remains mechanically effective regardless of which side you end up on after the roll. Do not resist the roll by bracing—this often results in losing the grip. Instead, roll with them, without turning the arm, let the momentum complete, and finish the kimura slowly from the new top position. If you end up in their guard after the roll, the kimura grip still provides a strong finishing and sweeping platform.",
         "safety_critical": false,
         "answer_line": "Roll with them, keep the grip",
         "distractors": {
@@ -478,7 +478,7 @@
       },
       {
         "question": "How should you adjust your kimura finishing strategy in competition, where points matter?",
-        "answer": "In competition, the kimura grip itself is a powerful positional control tool beyond just the submission. If the opponent defends the finish effectively, use the grip to score advantages by threatening the rotation repeatedly, or transition the kimura grip into a back take by rolling them to their stomach, worth 4 points once both hooks are in. If the opponent is stalling against the submission, transition to belly-down to increase urgency and force a tap or a scramble that creates scoring opportunities. Never abandon a secured kimura grip in competition—it controls the opponent even when the finish is temporarily unavailable, and referees award advantages for sustained near-submission threats.",
+        "answer": "In competition, the kimura grip itself is a powerful positional control tool beyond just the submission. If the opponent defends the finish effectively, use the grip to score advantages by threatening the rotation, or transition the kimura grip into a back take by rolling them to their stomach, worth 4 points once both hooks are in. If the opponent is stalling against the submission, transition to belly-down for a new angle. The turn itself stays as slow as in training and stops at the first firm resistance. Never abandon a secured kimura grip in competition—it controls the opponent even when the finish is temporarily unavailable, and referees award advantages for sustained near-submission threats.",
         "safety_critical": false,
         "answer_line": "Grip controls even without tap",
         "distractors": {
@@ -556,7 +556,7 @@
       },
       {
         "action": "Shrimp hips away explosively to create distance and recover knee shield or half guard",
-        "when_to_use": "When the attacker sits back to create rotational clearance for the finish, momentarily disconnecting their hips from yours",
+        "when_to_use": "When the attacker sits back before the finish, momentarily disconnecting their hips from yours; once the arm turns and you cannot stop it, tap",
         "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates enough distance to insert knee and recover half guard, removing the submission threat entirely",
         "risk": "If attacker follows your hips and maintains grip, you may end up in a worse position with the kimura still locked"

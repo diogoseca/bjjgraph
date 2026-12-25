@@ -190,7 +190,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure for the finish",
-        "description": "Execute the paint-brush rotation by driving the opponent's wrist toward their back and spine while keeping their elbow pinned. Apply pressure progressively and smoothly, allowing time for your partner to recognize the danger and tap. The rotation loads the rotator cuff and shoulder capsule. Stop immediately upon feeling or hearing any tap signal.",
+        "description": "Execute the paint-brush rotation by driving the opponent's wrist toward their back and spine while keeping their elbow pinned. Turn slowly and smoothly to the first firm resistance in the shoulder; stop there, hold and wait for the tap. The rotation loads the rotator cuff and shoulder capsule. Let go immediately upon feeling or hearing any tap signal.",
         "timing": "3-5 seconds of controlled rotation in training"
       }
     ],
@@ -204,13 +204,13 @@
       {
         "counter": "Gripping own belt, shorts, or gi with trapped hand to anchor against rotation",
         "effectiveness": "Medium",
-        "your_response": "Use your legs and body weight to create hip pressure that breaks the grip anchor. Alternatively, peel their grip by driving their elbow upward first, then resuming rotation. In no-gi, sweat makes grip anchors less effective over time.",
+        "your_response": "Do not turn the arm against the grip. Peel it by driving their elbow upward first, and go on turning slowly only once the grip is open. In no-gi, sweat makes grip anchors less effective over time.",
         "targets_outcome": "Gift Wrap/Top"
       },
       {
         "counter": "Rolling toward the Kimura side to relieve rotational pressure",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll and transition to a mounted Kimura position. Their roll actually helps you achieve a stronger finishing angle with their belly down and you on top. Maintain the figure-four through the roll.",
+        "your_response": "Follow their roll and transition to a mounted Kimura position. Their roll actually helps you achieve a stronger finishing angle with their belly down and you on top. Maintain the figure-four through the roll without turning the arm.",
         "targets_outcome": "Gift Wrap/Top"
       },
       {
@@ -322,7 +322,7 @@
       },
       {
         "question": "They grab their own shorts to block the Kimura from gift wrap — how do you break it?",
-        "answer": "Drive their elbow upward first to change the angle and reduce their grip strength, then resume rotational pressure. You can also use your legs and body weight to create additional hip pressure that overwhelms the grip anchor. If the grip holds, transition to an alternative attack like the rear naked choke while their hand is occupied with anchoring rather than defending the neck.",
+        "answer": "Drive their elbow upward first to change the angle and reduce their grip strength, then go on turning slowly once the grip is open. Do not turn the arm against the grip: when it gives way, the arm shoots into the lock. If the grip holds, transition to an alternative attack like the rear naked choke while their hand is occupied with anchoring rather than defending the neck.",
         "safety_critical": false,
         "answer_line": "Drive elbow up, break the angle",
         "distractors": {
@@ -466,21 +466,21 @@
       },
       {
         "action": "Grip anchor defense by grabbing your own belt, shorts, or gi with trapped hand to resist rotation",
-        "when_to_use": "When the figure-four is already established and rotation has begun, as a stalling defense to buy time",
+        "when_to_use": "When the figure-four is established but the arm does not turn yet, as a stalling defense to buy time; once it turns and you cannot stop it, tap",
         "targets_outcome": "Gift Wrap/Top",
         "if_successful": "Stalls the Kimura rotation and creates time to work other escape mechanics like hip movement or bridging",
         "risk": "Attacker can break the grip by driving your elbow upward or adding body weight pressure, and your free arm is committed to anchoring"
       },
       {
         "action": "Explosive bridge and hip escape toward the Kimura side to recover guard position",
-        "when_to_use": "When the attacker commits weight to the Kimura and loosens back control to focus on the submission finish",
+        "when_to_use": "When the attacker commits weight to the Kimura and loosens back control, before the arm turns; once it turns, do not bridge: tap",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Escapes back control entirely and recovers to closed guard or half guard, eliminating both the Gift Wrap and Kimura threats",
         "risk": "If the bridge fails, it can accelerate the Kimura finish by creating additional space for the attacker to rotate"
       },
       {
         "action": "Roll toward the Kimura side to flatten body and reduce rotational angle available",
-        "when_to_use": "When rotation has begun but has not passed the point of no return on the shoulder",
+        "when_to_use": "At once when the rotation begins: one try, and if the pressure does not go, tap",
         "targets_outcome": "Gift Wrap/Top",
         "if_successful": "Reduces the attacker's leverage angle and may create enough positional disruption to stall the finish",
         "risk": "Experienced attackers follow the roll into a mounted Kimura position with even better finishing leverage"
@@ -488,13 +488,13 @@
     ],
     "escape_paths": [
       "Straighten trapped arm during grip transition to prevent figure-four lock, then work standard Gift Wrap arm recovery sequence",
-      "Bridge and hip escape toward Kimura side when attacker commits to the finish, creating space to recover closed guard",
+      "Bridge and hip escape toward Kimura side when attacker commits to the finish but before the arm turns, creating space to recover closed guard",
       "Grip anchor with trapped hand while using free arm and hip movement to address back control and remove hooks"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Bottom",
-        "how": "Time an explosive bridge and hip escape to coincide with the attacker's weight commitment to the Kimura finish, using the momentary loosening of back control to slide hips out and recover to closed guard"
+        "how": "As the attacker shifts their weight to set up the Kimura, and before your arm turns, bridge and hip escape once, using the momentary loosening of back control to slide hips out and recover to closed guard"
       },
       {
         "outcome": "Gift Wrap/Top",
@@ -520,7 +520,7 @@
       {
         "error": "Tapping too late after significant rotation has already stressed the shoulder joint",
         "consequence": "Shoulder joint damage including rotator cuff tears, labral tears, or dislocation requiring months of recovery and potential surgery",
-        "correction": "Tap early when you feel rotation passing your comfortable range and your defensive anchors are failing. The shoulder provides very little warning before catastrophic failure under rotational load."
+        "correction": "Tap early when you feel the arm turning and your grip cannot stop it at once. The shoulder provides very little warning before catastrophic failure under rotational load."
       }
     ],
     "flashcards": [
@@ -541,7 +541,7 @@
       },
       {
         "question": "When should you tap to the Kimura from Gift Wrap to prevent injury?",
-        "answer": "Tap as soon as you feel rotational pressure on your shoulder that you cannot stop. The shoulder joint transitions rapidly from discomfort to injury under Kimura rotation, with very little warning before damage occurs. Never wait to see if you can escape once significant rotation has begun. Use any available tap signal.",
+        "answer": "Tap as soon as you feel rotational pressure on your shoulder that you cannot stop. The shoulder joint transitions rapidly from discomfort to injury under Kimura rotation, with very little warning before damage occurs. Never wait to see if you can escape once the rotation has begun. Use any available tap signal.",
         "safety_critical": true,
         "answer_line": "Tap once you can't stop rotation",
         "distractors": {
@@ -571,7 +571,7 @@
       },
       {
         "question": "What defensive options remain after the figure-four is fully locked?",
-        "answer": "Once the figure-four is locked, primary options narrow to grip anchoring by grabbing your own belt or shorts to resist rotation, rolling toward the Kimura side to disrupt the finishing angle, and bridging explosively to escape back control entirely. Straightening the arm is no longer viable and makes the submission worse. If none of these defenses work, tap before the rotation reaches dangerous levels.",
+        "answer": "Once the figure-four is locked, primary options narrow to grip anchoring by grabbing your own belt or shorts to resist rotation, rolling toward the Kimura side to disrupt the finishing angle, and one bridge to escape back control entirely, all of them before the arm turns. Straightening the arm is no longer viable and makes the submission worse. Once it turns and you cannot stop it, tap.",
         "safety_critical": false,
         "answer_line": "Anchor grip, roll to Kimura side",
         "distractors": {

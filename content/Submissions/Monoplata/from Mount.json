@@ -239,7 +239,7 @@
       {
         "counter": "Rolling to their side toward the trapped arm",
         "effectiveness": "Low",
-        "your_response": "This actually helps complete the submission as it loads more pressure on their shoulder. Follow their roll and maintain the figure-four lock. Adjust your hip position to stay perpendicular to their body. The roll eliminates their bridge escape and typically forces the tap faster.",
+        "your_response": "Their roll loads the shoulder by itself, so add nothing while they turn. Follow their roll and maintain the figure-four lock. Adjust your hip position to stay perpendicular to their body, and go on slowly once they lie still.",
         "targets_outcome": "game-over"
       },
       {
@@ -278,7 +278,7 @@
       {
         "error": "Jerking or cranking the shoulder when partner doesn't tap immediately",
         "consequence": "Severe shoulder injuries including rotator cuff tears and dislocations",
-        "correction": "If partner doesn't tap after 5-7 seconds of gradual pressure, they may not understand the position. Stop, reset, and communicate. NEVER increase speed or force dramatically. In competition this may finish faster, but training requires patience."
+        "correction": "If partner doesn't tap after 5-7 seconds of gradual pressure, they may not understand the position. Stop, reset, and communicate. NEVER increase speed or force dramatically. In competition too, hold at the first firm resistance instead of adding more."
       },
       {
         "error": "Attempting monoplata when opponent's arm is not properly isolated",
@@ -461,9 +461,9 @@
       },
       {
         "question": "How does monoplata speed differ between competition and training, and why does that matter?",
-        "answer": "In competition, once control is established, pressure application can be faster (2-3 seconds) because the opponent is expected to tap immediately. In training, you must apply pressure over 5-7 seconds minimum regardless of your skill level. This distinction is critical because training injuries end careers while competition submissions win matches. Training partners trust you with their joints—violating that trust by applying competition speed in training risks permanent shoulder damage and destroys the training environment.",
+        "answer": "The setup may be faster in competition, the pressure is not: 5-7 seconds minimum in both, regardless of your skill level, then hold at the first firm resistance. This matters because the shoulder can be injured before pain gives a warning. Training partners trust you with their joints—violating that trust by speeding up risks permanent shoulder damage and destroys the training environment.",
         "safety_critical": true,
-        "answer_line": "Training needs 5-7 sec, always",
+        "answer_line": "5-7 sec in both, only setup faster",
         "distractors": {
           "plausible": [
             "Match your partner's skill level",
@@ -549,7 +549,7 @@
       },
       {
         "action": "Turn toward the trapped arm and clasp both hands together to prevent arm extension",
-        "when_to_use": "When the figure-four is partially or fully closed and you cannot prevent the lock from forming—this is your last-resort defense",
+        "when_to_use": "When the figure-four is closing and no pressure has begun—this is your last-resort defense; once their hips push, tap",
         "targets_outcome": "Mount/Top",
         "if_successful": "Prevents the attacker from extending your arm and applying full rotational pressure. Creates a stalemate where attacker must break your grip before finishing, buying time for further escape attempts",
         "risk": "The attacker can use hip pressure and leg squeeze to gradually break the grip. This defense only delays the submission rather than escaping it. You must transition to a positional escape while maintaining the grip"
@@ -558,7 +558,7 @@
     "escape_paths": [
       "Bridge and roll toward the trapped arm side when the attacker is mid-transition with their leg over your head, using their compromised base to reverse position and recover to closed guard",
       "Hip escape away from the trapped arm while maintaining grip defense, creating enough distance to extract your arm from the figure-four and recover to half guard or open guard",
-      "If the attacker commits fully to the monoplata and rolls to their side for finishing pressure, follow the roll and scramble to turtle position, then work to recover guard from turtle"
+      "If the attacker rolls to their side while the lock is still open, follow the roll and scramble to turtle position, then work to recover guard from turtle"
     ],
     "favorable_outcomes": [
       {
@@ -635,9 +635,9 @@
       },
       {
         "question": "How does early monoplata defense differ from late, and why does timing decide which you use?",
-        "answer": "Early-stage defense (before the figure-four closes) focuses on prevention: grabbing the threading leg, bridging to disrupt the transition, and keeping your arm from being isolated. These defenses have high success rates because they attack the technique before it reaches completion. Late-stage defense (figure-four locked) shifts to damage mitigation: clasping hands to prevent arm extension, turning toward the trapped arm to reduce leverage, and preparing to tap. Late-stage escapes are low-percentage because the mechanical advantage strongly favors the attacker once the lock is complete.",
+        "answer": "Early-stage defense (before the figure-four closes) focuses on prevention: grabbing the threading leg, bridging to disrupt the transition, and keeping your arm from being isolated. These defenses have high success rates because they attack the technique before it reaches completion. Late-stage defense (figure-four locked) leaves one thing while no pressure has begun: clasp your hands and turn toward the trapped arm. As soon as their hips push, tap. Late-stage escapes are low-percentage because the mechanical advantage strongly favors the attacker once the lock is complete.",
         "safety_critical": false,
-        "answer_line": "Early: prevent; late: mitigate",
+        "answer_line": "Early: prevent; late: tap",
         "distractors": {
           "plausible": [
             "Late-stage has the best odds",

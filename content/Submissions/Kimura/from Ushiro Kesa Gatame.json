@@ -1,7 +1,7 @@
 {
   "name": "Kimura from Ushiro Kesa Gatame",
   "description": "The Kimura from Ushiro Kesa Gatame has you facing their legs with the far arm in reach. Take the wrist, pin the elbow to your hip and turn the forearm down.",
-  "summary": "The Kimura from Ushiro Kesa Gatame is a shoulder lock that exploits the reverse scarf hold's built-in far-arm isolation, using a figure-four grip and hip-driven rotation to force the shoulder past its internal-rotation limit.",
+  "summary": "The Kimura from Ushiro Kesa Gatame is a shoulder lock that exploits the reverse scarf hold's built-in far-arm isolation, using a figure-four grip and hip-driven rotation to turn the shoulder to its internal-rotation limit.",
   "tags": [
     "bjj",
     "submission",
@@ -195,13 +195,13 @@
       {
         "step_number": 5,
         "action": "Apply progressive rotational pressure",
-        "description": "Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotation rather than arm strength alone. Drive through your hips and core to generate torque while maintaining the elbow-hip fulcrum. The shoulder joint approaches its anatomical limit of internal rotation gradually—maintain steady pressure and monitor for the tap signal.",
+        "description": "Begin rotating the opponent's forearm toward the mat behind their back using controlled body rotation rather than arm strength alone. Drive through your hips and core to generate torque while maintaining the elbow-hip fulcrum. The shoulder comes to its end gradually: at the first firm resistance stop turning, hold there and wait for the tap.",
         "timing": "3-5 seconds in training"
       },
       {
         "step_number": 6,
         "action": "Complete the finish and release on tap",
-        "description": "Drive the opponent's forearm past the plane of their back while maintaining the elbow pinned securely against your hip. The combined internal rotation and fixed elbow position creates the breaking mechanism against the rotator cuff complex. Hold steady finishing pressure until the tap is received, then immediately stop rotation and release the grip following proper release protocol.",
+        "description": "If the arm still turns freely, bring the opponent's forearm a little further behind their back, slowly, with the elbow pinned securely against your hip, and stop where the shoulder first resists firmly. The combined internal rotation and fixed elbow position loads the rotator cuff complex, so little force is needed. Hold there without adding to it until the tap is received, then immediately take the pressure off and release the grip following proper release protocol.",
         "timing": "Immediate release on tap"
       }
     ],
@@ -298,9 +298,9 @@
       },
       {
         "question": "Rotating the arm in this Kimura, what sensation signals the shoulder's limit, and what then?",
-        "answer": "As you rotate the forearm toward the mat you will feel the opponent's elbow and shoulder hit a hard stop where the joint stops yielding and the arm refuses to rotate any further—this is the anatomical limit of internal rotation, and tissue damage begins immediately past it. At that instant apply no additional force: hold steady pressure, watch and feel for the tap, and release the moment it comes. Crossing that limit explosively is what causes rotator cuff tears and dislocations.",
+        "answer": "As you rotate the forearm toward the mat you will feel the opponent's elbow and shoulder resist firmly, and soon after the arm refuses to rotate any further—that hard stop is the anatomical limit of internal rotation, and tissue damage begins immediately past it. At the first firm resistance apply no additional force: hold steady pressure, watch and feel for the tap, and release the moment it comes. Crossing that limit explosively is what causes rotator cuff tears and dislocations.",
         "safety_critical": true,
-        "answer_line": "Hard stop, hold and wait for tap",
+        "answer_line": "Firm resistance: hold, wait for tap",
         "distractors": {
           "plausible": [
             "Slight tension, back off early",
@@ -558,7 +558,7 @@
       },
       {
         "question": "What defensive options exist once the figure-four grip is fully locked?",
-        "answer": "Once the figure-four is locked, immediately grab your own thigh or shorts to anchor the arm and prevent rotation. Alternatively, before they begin to rotate, straighten your arm steadily to break the grip configuration. Your best option is an explosive bridge toward the Kimura side combined with a hip escape to disrupt the attacker's base. If rotation has already begun and you feel significant pressure on your shoulder, tap immediately rather than risking injury.",
+        "answer": "Once the figure-four is locked, immediately grab your own thigh or shorts to anchor the arm and prevent rotation. Alternatively, before they begin to rotate, straighten your arm steadily to break the grip configuration. Your best option is an explosive bridge toward the Kimura side combined with a hip escape to disrupt the attacker's base. Both only before they begin to rotate: once the arm turns, do not bridge, tap immediately.",
         "safety_critical": true,
         "answer_line": "Anchor thigh, bridge to escape",
         "distractors": {
@@ -597,7 +597,7 @@
             "Position holds, gets no worse"
           ],
           "trap": [
-            "Shoulder tears before you tap"
+            "None, you can always tap later"
           ]
         }
       }

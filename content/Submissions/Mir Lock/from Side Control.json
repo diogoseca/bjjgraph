@@ -215,8 +215,8 @@
       {
         "step_number": 6,
         "action": "Apply finishing pressure through body weight",
-        "description": "While maintaining the elbow elevation, drive your chest weight downward through the opponent's shoulder while simultaneously pulling their wrist toward their hip. The pressure creates external rotation combined with hyperextension at the glenohumeral joint. Apply this pressure SLOWLY over 5-7 seconds in training, monitoring for the tap continuously. In training, stop at the first sign of discomfort well before structural damage occurs.",
-        "timing": "5-7 seconds minimum progressive pressure"
+        "description": "While maintaining the elbow elevation, drive your chest weight downward through the opponent's shoulder while simultaneously pulling their wrist toward their hip. The pressure creates external rotation combined with hyperextension at the glenohumeral joint. Apply this pressure SLOWLY over 5-7 seconds in training, monitoring for the tap continuously. At the first firm resistance in the shoulder stop, hold there and wait for the tap: from there to damage is a very short way.",
+        "timing": "5-7 seconds minimum, slowly, then hold"
       },
       {
         "step_number": 7,
@@ -229,7 +229,7 @@
       {
         "counter": "Grabbing own gi or belt to create defensive frame",
         "effectiveness": "High",
-        "your_response": "Break the grip by driving your weight through the elbow while peeling the defensive grip open with your free hand, then immediately re-establish figure-four control before they can re-grip",
+        "your_response": "Keep the arm pinned with your weight and peel the defensive grip open with your free hand, without driving through the elbow, then immediately re-establish figure-four control before they can re-grip",
         "targets_outcome": "Side Control/Top"
       },
       {
@@ -241,13 +241,13 @@
       {
         "counter": "Bridging explosively to create space and escape angle",
         "effectiveness": "Medium",
-        "your_response": "Maintain chest pressure throughout the bridge by keeping your weight forward and hips low, ride the bridge motion while keeping the arm isolated, and reapply pressure as they settle back to the mat",
+        "your_response": "Maintain chest pressure throughout the bridge by keeping your weight forward and hips low, ride the bridge motion while keeping the arm isolated, and take up the pressure again slowly, once they lie still",
         "targets_outcome": "Side Control/Top"
       },
       {
         "counter": "Straightening the trapped arm to reduce leverage",
         "effectiveness": "Low",
-        "your_response": "This defense actually increases the danger of the submission - simply maintain your grip structure and continue applying rotational pressure as the straight arm provides even less joint protection",
+        "your_response": "A straight arm makes this lock much more dangerous: stop the pressure at once, keep your grip, and start again slowly from there, only to the first firm resistance.",
         "targets_outcome": "game-over"
       },
       {
@@ -319,12 +319,12 @@
     "flashcards": [
       {
         "question": "How slowly must the Mir Lock be applied in training, and with what pressure progression?",
-        "answer": "The Mir Lock must be applied over a minimum of 5-7 seconds with progressive pressure in training environments. The pressure should start light and gradually increase while constantly monitoring for tap signals. This slow application allows the training partner to recognize the submission and tap before any structural damage occurs to the shoulder joint. Competition application may be faster, but training must always prioritize safety over speed.",
+        "answer": "The Mir Lock must be applied over a minimum of 5-7 seconds with progressive pressure in training environments. The pressure should start light and gradually increase while constantly monitoring for tap signals, and stop at the first firm resistance. This slow application allows the training partner to recognize the submission and tap before any structural damage occurs to the shoulder joint. In competition the pace and the end are the same.",
         "safety_critical": true,
         "answer_line": "5-7 sec, progressive pressure",
         "distractors": {
           "plausible": [
-            "2-3 sec like competition",
+            "2-3 seconds once the arm is still",
             "Fast then ease off"
           ],
           "trap": [
@@ -364,9 +364,9 @@
       },
       {
         "question": "How do you respond when your opponent grabs their own gi or belt to defend the Mir Lock?",
-        "answer": "When the opponent grabs their own gi or belt to create a defensive frame, you should break the grip by driving your weight through their elbow while using your free hand to peel their defensive grip open. Once the grip is broken, immediately re-establish your figure-four control before they can re-grip. The key is to use your body weight and positioning to make maintaining their grip mechanically exhausting, rather than engaging in a pure strength battle. If the grip proves too strong, consider transitioning to alternative attacks from the same position.",
+        "answer": "When the opponent grabs their own gi or belt to create a defensive frame, you should keep the arm pinned with your weight and peel their defensive grip open with your free hand, without driving through the elbow: when the grip gives, all of that weight would land on the shoulder. Once the grip is broken, immediately re-establish your figure-four control before they can re-grip. The key is to use your body weight and positioning to make maintaining their grip mechanically exhausting, rather than engaging in a pure strength battle. If the grip proves too strong, consider transitioning to alternative attacks from the same position.",
         "safety_critical": false,
-        "answer_line": "Drive weight, peel the grip open",
+        "answer_line": "Pin the arm, peel the grip open",
         "distractors": {
           "plausible": [
             "Wait for their grip to fatigue",
@@ -439,7 +439,7 @@
       },
       {
         "question": "Which signs show the Mir Lock is nearing the breaking point and a tap is coming?",
-        "answer": "Key indicators include: the opponent's face showing visible strain or pain, their body tensing significantly, audible grunting or sharp breathing, cessation of defensive movement as they focus on the joint pressure, and subtle attempts to relieve pressure by turning the shoulder or adjusting their body. The arm may also begin to rotate more freely as the muscles fail to protect the joint. Crucially, in training you should never reach the actual breaking point - these early indicators should prompt you to slow your pressure application and give your partner time to recognize the submission and tap safely.",
+        "answer": "Key indicators include: the opponent's face showing visible strain or pain, their body tensing significantly, audible grunting or sharp breathing, cessation of defensive movement as they focus on the joint pressure, and subtle attempts to relieve pressure by turning the shoulder or adjusting their body. The arm may also begin to rotate more freely as the muscles fail to protect the joint. Crucially, in training you should never reach the actual breaking point - at these early indicators stop adding pressure, hold and wait for the tap. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Strain, tensing, grunt, stops moving",
         "distractors": {
@@ -469,12 +469,12 @@
       },
       {
         "question": "What distinguishes competition finishing strategies from training application of the Mir Lock?",
-        "answer": "In competition, the Mir Lock can be applied with faster pressure progression (still controlled, but 2-3 seconds rather than 5-7) because the opponent understands the risks and referees are present to stop the match. However, this faster application should NEVER be practiced in the training room where the goal is skill development and partner preservation. Competition finishing also involves more commitment to the position without concern for injuring a training partner. The fundamental technique remains identical, but training emphasizes controlled pressure that allows tapping, while competition emphasizes efficient finishing once control is established. A practitioner who cannot finish slowly in training lacks the control necessary for safe competition application.",
+        "answer": "Nothing in the finish: also in competition you build the pressure slowly, stop at the first firm resistance, hold there and wait for the tap. A referee cannot protect the shoulder, because from the first resistance to a torn shoulder is a very short way. What changes is everything before it: take the lock only from a settled position, keep the pin when they fight the grip, and switch when it stalls. A practitioner who cannot finish slowly in training lacks the control for competition.",
         "safety_critical": true,
-        "answer_line": "Comp 2-3s, training always 5-7s",
+        "answer_line": "Same slow finish, better position",
         "distractors": {
           "plausible": [
-            "Same pace in both settings",
+            "2-3 seconds, the referee watches",
             "Drilling needs no verbal check"
           ],
           "trap": [
@@ -550,7 +550,7 @@
       },
       {
         "action": "Explosive bridge toward the trapped arm while turning your body into the attacker to close the hyperextension angle",
-        "when_to_use": "When the attacker commits their weight forward to apply finishing pressure, creating a momentary balance vulnerability",
+        "when_to_use": "Before the elbow is lifted, when the attacker shifts their weight; once their weight is on the shoulder, do not bridge, tap",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "The bridge disrupts the attacker's base and the body turn reduces the shoulder angle, allowing you to extract your arm and recover half guard or close guard",
         "risk": "Medium risk - if mistimed, the bridge can actually accelerate the submission by driving your shoulder further into the lock"
@@ -564,7 +564,7 @@
       },
       {
         "action": "Roll toward the trapped arm to invert the shoulder angle and reduce hyperextension pressure",
-        "when_to_use": "When the lock is partially applied and you cannot break the grip - this is an emergency defense to buy time",
+        "when_to_use": "One try, at once, while your elbow is still down; if the pressure does not go, tap",
         "targets_outcome": "Side Control/Top",
         "if_successful": "Rolling inverts the mechanical angle and can cause the attacker to lose their figure-four grip, potentially allowing you to come to top position",
         "risk": "High risk - if the attacker follows the roll while maintaining grip, the submission can be finished from the new angle"
@@ -573,16 +573,16 @@
     "escape_paths": [
       "Bridge and turn into the attacker to close the shoulder angle, then fight the grip to free your arm and recover half guard with an immediate knee shield",
       "Grip your own clothing to anchor the arm, then use hip escape movement to create distance and extract the arm once the attacker adjusts their grip",
-      "Roll toward the trapped arm as an emergency escape, using the momentum to come to turtle or top position if the attacker releases the grip during the scramble"
+      "Before the elbow is lifted: roll toward the trapped arm to come to turtle or top position if the attacker releases the grip during the scramble"
     ],
     "favorable_outcomes": [
       {
         "outcome": "Half Guard/Bottom",
-        "how": "Time an explosive bridge during the attacker's weight commitment, turn into them to close the shoulder angle, extract the trapped arm, and immediately insert your knee to establish half guard with knee shield before they can re-isolate the arm"
+        "how": "Time an explosive bridge before the elbow is lifted, when the attacker shifts their weight, turn into them to close the shoulder angle, extract the trapped arm, and immediately insert your knee to establish half guard with knee shield before they can re-isolate the arm"
       },
       {
         "outcome": "Side Control/Top",
-        "how": "When the attacker overcommits their weight forward during the finishing sequence, use a perfectly timed bridge and roll toward the trapped arm to reverse position, coming to top as the attacker loses their grip during the scramble"
+        "how": "When the attacker overcommits their weight forward before the elbow is lifted, use a perfectly timed bridge and roll toward the trapped arm to reverse position, coming to top as the attacker loses their grip during the scramble"
       }
     ],
     "common_errors": [
@@ -736,7 +736,7 @@
     },
     {
       "variation_name": "Mir Lock from Modified Mount",
-      "description": "From modified mount position with one leg stepped over the opponent's body, isolate the trapped-side arm and apply the Mir Lock by dropping your weight to that side while maintaining mount control with your posted leg. This allows you to threaten both mount attacks and the shoulder lock simultaneously.",
+      "description": "From modified mount position with one leg stepped over the opponent's body, isolate the trapped-side arm and apply the Mir Lock by lowering your weight slowly to that side, up to the first firm resistance, while maintaining mount control with your posted leg. This allows you to threaten both mount attacks and the shoulder lock simultaneously.",
       "when_to_use": "When opponent defends mount by turning to their side and extends their bottom arm for framing or posting"
     },
     {

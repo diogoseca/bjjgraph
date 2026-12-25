@@ -166,7 +166,7 @@
   "variations_and_setups": [
     {
       "variation_name": "Gogoplata from High Mount",
-      "description": "When you have secured high mount position, opponent's defensive posture often creates an opening for the gogoplata. Thread your shin across their throat from the top position, using your body weight to drive the pressure down rather than pulling their head up. This variation requires even more flexibility but can be highly effective against defensive opponents who tuck their elbows in mount.",
+      "description": "When you have secured high mount position, opponent's defensive posture often creates an opening for the gogoplata. Thread your shin across their throat from the top position, letting it rest there without your body weight on it, and close it slowly by lifting their head toward the shin. This variation requires even more flexibility but can be highly effective against defensive opponents who tuck their elbows in mount.",
       "when_to_use": "When you have high mount and opponent is defending with elbows tight to their body, creating space near their neck. Particularly effective when opponent turns to their side attempting to escape mount."
     },
     {
@@ -248,7 +248,7 @@
       {
         "step_number": 7,
         "action": "Maintain position and adjust pressure",
-        "description": "As opponent feels the pressure, they will attempt to escape. Maintain your shin position, keep their posture broken, and adjust your pulling angle to maximize the choke. Your non-choking leg should hook over their back or shoulder to prevent them from posturing up. Hold steady pressure and wait for the tap; if they go limp, let go at once.",
+        "description": "As opponent feels the pressure, they will attempt to escape. Maintain your shin position, keep their posture broken, and keep your pulling angle as it is. Your non-choking leg should hook over their back or shoulder to prevent them from posturing up. Hold steady pressure and wait for the tap; if they go limp, let go at once.",
         "timing": "17-22 seconds to completion"
       }
     ],
@@ -256,7 +256,7 @@
       {
         "counter": "Posture up aggressively to create space and prevent shin placement",
         "effectiveness": "High",
-        "your_response": "Anticipate the posture attempt and use your rubber guard leg to pull their head back down immediately. Secure head control with both hands before they can create significant space. If they succeed in posturing, abandon the submission and transition to triangle or omoplata.",
+        "your_response": "Anticipate the posture attempt and use your rubber guard leg to bring their head back down, without a jerk. Secure head control with both hands before they can create significant space. If they succeed in posturing, abandon the submission and transition to triangle or omoplata.",
         "targets_outcome": "Gogoplata Control/Top"
       },
       {
@@ -274,7 +274,7 @@
       {
         "counter": "Grab the choking leg and attempt to push it away from throat",
         "effectiveness": "Low",
-        "your_response": "If they commit both hands to gripping your choking leg, their head becomes vulnerable. Increase head control and pulling pressure. The act of them reaching for your leg often drives their head deeper into the choke. Maintain shin pressure and continue the submission.",
+        "your_response": "If they commit both hands to gripping your choking leg, their head becomes vulnerable. Keep hold of the head, but do not pull harder: the act of them reaching for your leg already drives their throat onto the shin. Hold still and wait for the tap.",
         "targets_outcome": "game-over"
       }
     ],
@@ -302,7 +302,7 @@
       {
         "error": "Losing control of opponent's head during the submission",
         "consequence": "Opponent can posture up or turn their head to escape the choke. Without head control, the submission becomes ineffective",
-        "correction": "Maintain strong two-hand control on the back of opponent's head throughout the entire submission. Your hands should be pulling their head forward into your shin constantly. Never release head control until the tap occurs or you abandon the submission."
+        "correction": "Maintain strong two-hand control on the back of opponent's head throughout the entire submission. Your hands hold their head steadily against your shin; once it presses the throat, do not pull harder. Never release head control until the tap occurs or you abandon the submission."
       },
       {
         "error": "Neglecting to control opponent's body with the non-choking leg",
@@ -385,7 +385,7 @@
       },
       {
         "question": "In the gogoplata, what indicates the opponent has reached the point of no escape?",
-        "answer": "The point of no escape occurs when three conditions are simultaneously met: your shin is locked across the trachea with the blade of the bone creating pressure, your hands have secured deep control behind their head preventing any posture recovery, and your non-choking leg is hooked over their back eliminating their ability to create distance. At this point, you'll feel their defensive movements become weaker and less coordinated as the choke begins affecting them. They may begin tapping frantically, making distressed sounds, or their body may start going limp. Any of these signals means the finish is imminent and you should be prepared to release immediately upon the tap.",
+        "answer": "The point of no escape occurs when three conditions are simultaneously met: your shin is locked across the trachea with the blade of the bone creating pressure, your hands have secured deep control behind their head preventing any posture recovery, and your non-choking leg is hooked over their back eliminating their ability to create distance. At this point add nothing and wait for the tap; a distressed sound is a tap. If their movements become weak and uncoordinated or their body starts going limp, let go at once: they are passing out.",
         "safety_critical": true,
         "answer_line": "Shin locked, head trapped, hook set",
         "distractors": {
@@ -400,7 +400,7 @@
       },
       {
         "question": "They start to posture up during your gogoplata — what adjustment keeps the threat alive?",
-        "answer": "When opponent begins posturing, immediately pull harder with your hands on their head while simultaneously squeezing your knees together to trap their arms. Your non-choking leg should hook deeper over their back, pulling them forward. If they continue gaining posture despite these adjustments, you have two options: either abandon the gogoplata and transition to triangle choke using their upward momentum to swing your leg across, or switch to omoplata by following their arm with your hips. The key is recognizing early when posture recovery is happening and either countering it immediately or flowing to an alternative attack rather than stubbornly holding a compromised position.",
+        "answer": "When opponent begins posturing, bring their head back down with a steady pull, never a jerk, while simultaneously squeezing your knees together to trap their arms. Your non-choking leg should hook deeper over their back, pulling them forward. If they continue gaining posture despite these adjustments, you have two options: either abandon the gogoplata and transition to triangle choke using their upward momentum to swing your leg across, or switch to omoplata by following their arm with your hips. The key is recognizing early when posture recovery is happening and either countering it immediately or flowing to an alternative attack rather than stubbornly holding a compromised position.",
         "safety_critical": false,
         "answer_line": "Pull head, deepen leg hook",
         "distractors": {
@@ -445,9 +445,9 @@
       },
       {
         "question": "They turn their head aside to relieve the gogoplata — how do you adjust grip and pull angle?",
-        "answer": "When opponent turns their head sideways, follow the rotation with your shin angle rather than fighting to center their head. Use your hands to apply asymmetric pulling pressure - pull harder on the side they're turning toward to prevent further rotation and redirect their chin back toward center. If they persist in turning, you can actually use this against them by switching your shin angle to attack the exposed side of their neck where the carotid artery becomes more accessible. Alternatively, if they commit fully to the head turn, this often exposes their far shoulder for a transition to arm triangle or exposes their back for a transition to taking the back. The key is flowing with their defensive movement rather than fighting it directly.",
+        "answer": "When opponent turns their head sideways, follow the rotation with your shin angle rather than fighting to center their head. Never pull the head back against the turn: that twists the neck with your shin on the throat. If they persist in turning, you can actually use this against them by switching your shin angle to attack the exposed side of their neck where the carotid artery becomes more accessible. Alternatively, if they commit fully to the head turn, this often exposes their far shoulder for a transition to arm triangle or exposes their back for a transition to taking the back. The key is flowing with their defensive movement rather than fighting it directly.",
         "safety_critical": false,
-        "answer_line": "Follow angle, pull chin back",
+        "answer_line": "Follow the turn with your shin",
         "distractors": {
           "plausible": [
             "Square their head up by force",
@@ -569,7 +569,7 @@
       },
       {
         "action": "Turn head and chin toward attacker's knee to reduce tracheal pressure",
-        "when_to_use": "When the shin is already partially across your throat and full posture recovery is not immediately possible - this buys time for escape",
+        "when_to_use": "As the shin comes across, before it presses on your throat: one try. Once it presses, tap at once",
         "targets_outcome": "Gogoplata Control/Top",
         "if_successful": "Redirects the shin pressure from the vulnerable trachea to the more resilient side of the neck, preventing the air choke while you work to extract yourself from the position",
         "risk": "Head turning alone does not escape the position and the attacker may follow your chin rotation with grip adjustments. Must be combined with other defensive actions"
@@ -583,7 +583,7 @@
       },
       {
         "action": "Strip head control grips with both hands before addressing the shin",
-        "when_to_use": "When the attacker has established strong two-hand head control pulling your face into the shin - the grips must be broken before any other escape is viable",
+        "when_to_use": "When the attacker has established strong two-hand head control pulling your face into the shin - one try to break the grips, before any other escape; if that gives no space at once, tap",
         "targets_outcome": "Gogoplata Control/Top",
         "if_successful": "Removes the pulling force that drives your throat into the shin, immediately reducing choking pressure and creating the opportunity to posture up or turn your head",
         "risk": "Committing both hands to grip fighting temporarily removes your ability to post or create frames, making you vulnerable to sweeps if the attacker transitions"
@@ -623,7 +623,7 @@
       {
         "error": "Staying flat and passive, hoping the attacker cannot generate sufficient pressure to finish",
         "consequence": "The gogoplata generates increasing pressure over time as the attacker adjusts and pulls harder. Passive defense only delays the inevitable tap while allowing the attacker to optimize their position for maximum choking efficiency",
-        "correction": "Mount an immediate and active defense the moment you recognize the submission attempt. Every second of passivity allows the attacker to deepen control. Active resistance through posture recovery, grip fighting, and distance creation is the only viable defensive strategy"
+        "correction": "Mount an immediate and active defense the moment you recognize the submission attempt. Every second of passivity allows the attacker to deepen control. Active resistance through posture recovery, grip fighting, and distance creation is the only viable defense, until the shin is locked across your throat: then tap at once"
       },
       {
         "error": "Refusing to tap when the choke is fully locked and escape is not viable",
@@ -698,7 +698,7 @@
       },
       {
         "question": "Gogoplata defense: how does the stacking defense work?",
-        "answer": "The stacking defense involves driving your weight forward and upward into the attacker, collapsing their hip elevation and compressing their guard structure. This works because the gogoplata requires the attacker to maintain elevated hips and extended legs - if you can fold them onto their shoulders, the mechanical leverage for the choke disappears. To execute, keep your chin tucked tightly, drive off your toes, and walk your hips forward while maintaining shoulder pressure. The limitation is that stacking against a skilled rubber guard player can feed into omoplata entries if they redirect your forward momentum into a shoulder rotation. Also, if the shin is already deeply across your throat, stacking can temporarily increase tracheal pressure before the structure collapses.",
+        "answer": "The stacking defense involves driving your weight forward and upward into the attacker, collapsing their hip elevation and compressing their guard structure. This works because the gogoplata requires the attacker to maintain elevated hips and extended legs - if you can fold them onto their shoulders, the mechanical leverage for the choke disappears. To execute, keep your chin tucked tightly, drive off your toes, and walk your hips forward while maintaining shoulder pressure. The limitation is that stacking against a skilled rubber guard player can feed into omoplata entries if they redirect your forward momentum into a shoulder rotation. And never stack when the shin is already deep across your throat: it presses the windpipe harder. Then tap at once.",
         "safety_critical": false,
         "answer_line": "Drive forward, collapse hips",
         "distractors": {

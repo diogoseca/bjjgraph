@@ -1,6 +1,6 @@
 {
   "name": "Kimura from Modified Mount",
-  "summary": "The Kimura from Modified Mount is a figure-four shoulder lock applied from the asymmetric top-mount variation, using the posted leg's bridge-resistant base to isolate the near-side arm and force internal shoulder rotation until the opponent taps.",
+  "summary": "The Kimura from Modified Mount is a figure-four shoulder lock applied from the asymmetric top-mount variation, using the posted leg's bridge-resistant base to isolate the near-side arm and turn the shoulder inward to firm resistance, held there for the tap.",
   "description": "The Kimura from Modified Mount leaves your posted leg to hold balance while both hands work. Take the near wrist, lock a figure four and rotate the shoulder.",
   "tags": [
     "bjj",
@@ -204,8 +204,8 @@
       {
         "step_number": 7,
         "action": "Maintain control through the finish",
-        "description": "Throughout the finishing rotation, keep your posted leg planted firmly for base and your across-body knee pressing down to prevent any last-second bridging escape. If the opponent tries to roll toward you during the finish, follow the roll while maintaining the figure-four and finish from the resulting position. Never release pressure during the transition — continuous tension prevents escape windows.",
-        "timing": "Continuous through tap"
+        "description": "Throughout the finishing rotation, keep your posted leg planted firmly for base and your across-body knee pressing down to prevent any last-second bridging escape. If the opponent tries to roll toward you during the finish, follow the roll while maintaining the figure-four and finish from the resulting position. Keep the grip closed during the transition, but do not turn the shoulder any further while you are both moving.",
+        "timing": "Until the tap, without adding rotation"
       }
     ],
     "common_counters": [
@@ -296,7 +296,7 @@
     "flashcards": [
       {
         "question": "What does the Kimura from Modified Mount attack, and what force causes the tap?",
-        "answer": "The Kimura attacks the glenohumeral (shoulder) joint by forcing internal rotation beyond its natural range. The primary structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The tap is caused by progressive torque on the shoulder joint as the hand is rotated toward the opponent's lower back while the elbow is lifted, creating a lever that concentrates rotational stress on the shoulder capsule and rotator cuff tendons.",
+        "answer": "The Kimura attacks the glenohumeral (shoulder) joint by turning it inward to the end of its range. The primary structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The tap is caused by progressive torque on the shoulder joint as the hand is rotated toward the opponent's lower back while the elbow is lifted, creating a lever that concentrates rotational stress on the shoulder capsule and rotator cuff tendons.",
         "safety_critical": false,
         "answer_line": "Shoulder, internal rotation",
         "distractors": {
@@ -356,7 +356,7 @@
       },
       {
         "question": "In the Modified Mount Kimura, what tells you your rotational pressure is correct versus incorrect?",
-        "answer": "Correct application: you feel resistance building smoothly in the figure-four grip as the shoulder reaches its rotational limit, the opponent's body tenses progressively, and the force comes from your hip rotation rather than arm pulling. Incorrect application: you feel your arms fatiguing, the opponent is able to incrementally reduce the rotation by turning their body, or the wrist lifts off the mat during rotation. If the wrist lifts off the mat, you have lost the anchor point and need to re-pin before continuing.",
+        "answer": "Correct application: you feel resistance building smoothly in the figure-four grip and stop where it becomes firm, the opponent's body tenses progressively, and the force comes from your hip rotation rather than arm pulling. Incorrect application: you feel your arms fatiguing, the opponent is able to incrementally reduce the rotation by turning their body, or the wrist lifts off the mat during rotation. If the wrist lifts off the mat, you have lost the anchor point and need to re-pin before continuing.",
         "safety_critical": false,
         "answer_line": "Hip drives it, wrist stays pinned",
         "distractors": {
@@ -508,7 +508,7 @@
       },
       {
         "action": "Turn into the attacker to close the shoulder angle and reduce rotational pressure",
-        "when_to_use": "Late stage — if the figure-four is locked and the wrist is being driven toward the mat. Turn your body to face the attacker to reduce the effective rotation angle.",
+        "when_to_use": "Late stage — the figure-four is locked but the wrist is not yet pinned; once it is pinned and the turn begins, tap. Turn your body to face the attacker to reduce the effective rotation angle.",
         "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Relieves immediate shoulder pressure and may create enough space to extract the arm or transition to a scramble",
         "risk": "The across-body knee may prevent effective turning. If only partially successful, you may end up in a worse position with the Kimura still locked."

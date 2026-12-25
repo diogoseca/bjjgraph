@@ -239,7 +239,7 @@
       {
         "step_number": 6,
         "action": "Finish or Transition Based on Defense",
-        "description": "If opponent remains stationary and doesn't tap: stop at firm resistance (about 70-80% of the rotation), hold, and wait for the tap. If they turn into you to relieve pressure: release half guard, secure seat belt grip, and take the back. If they post their free hand to prevent rotation: use that posting as a pivot point to execute the Kimura sweep to top position. If they roll forward: follow them over, maintaining the Kimura grip and establishing top control or continuing submission in the scramble.",
+        "description": "If opponent remains stationary and doesn't tap: stop at firm resistance (about 70-80% of the rotation), hold, and wait for the tap. If they turn into you to relieve pressure: release half guard, secure seat belt grip, and take the back. If they post their free hand to prevent rotation: use that posting as a pivot point to execute the Kimura sweep to top position. If they roll forward: follow them over, maintaining the Kimura grip and establishing top control. Do not turn the arm while you both roll.",
         "timing": "Variable based on opponent response"
       }
     ],
@@ -279,7 +279,7 @@
       {
         "error": "Applying sudden or jerking rotation to the shoulder joint",
         "consequence": "High risk of causing rotator cuff tear, shoulder dislocation, or labral damage. This is the most dangerous error in Kimura execution",
-        "correction": "Always apply rotation progressively over 3-5 seconds minimum in training. Smoothly increase pressure and monitor partner's reactions. In competition, faster application is acceptable but never jerking motions"
+        "correction": "Always apply rotation progressively over 3-5 seconds minimum in training. Smoothly increase pressure and monitor partner's reactions. In competition too the turn stays slow and stops at the first firm resistance"
       },
       {
         "error": "Losing hip connection while attempting the submission",
@@ -332,13 +332,13 @@
     "flashcards": [
       {
         "question": "Kimura: how long should shoulder rotation take in training?",
-        "answer": "The minimum application time is 3-5 seconds of progressive, smooth rotation. This is critical because the shoulder joint is extremely vulnerable to sudden torque, and rapid application can cause rotator cuff tears, shoulder dislocation, or labral damage before the partner has time to recognize the danger and tap. Slow application in training protects your partner's long-term health while still teaching proper finishing mechanics. Competition speed is faster but should never involve jerking motions.",
+        "answer": "The minimum application time is 3-5 seconds of progressive, smooth rotation. This is critical because the shoulder joint is extremely vulnerable to sudden torque, and rapid application can cause rotator cuff tears, shoulder dislocation, or labral damage before the partner has time to recognize the danger and tap. Slow application in training protects your partner's long-term health while still teaching proper finishing mechanics. In competition too the turn stays this slow.",
         "safety_critical": true,
         "answer_line": "3-5 sec, slow and smooth",
         "distractors": {
           "plausible": [
             "1-2 sec, quick but controlled",
-            "Same speed as competition"
+            "No minimum with a good partner"
           ],
           "trap": [
             "Snap it fast to end quickly"
@@ -428,7 +428,7 @@
       },
       {
         "question": "Kimura, they rotate to ease shoulder pressure: what finishes it?",
-        "answer": "When the opponent rotates to relieve pressure, you must follow their rotation while maintaining the figure-four grip. Drive your chest forward into their back as they turn, keeping constant pressure on the shoulder joint throughout their movement. If they continue turning fully toward you, this becomes your back take opportunity - release half guard and establish hooks. The key is never allowing slack in the submission during their movement; your body follows theirs like a shadow.",
+        "answer": "When the opponent rotates to relieve pressure, you must follow their rotation while maintaining the figure-four grip. Drive your chest forward into their back as they turn, holding the grip still: do not turn the arm while they move, because their own turn already loads the shoulder. If they continue turning fully toward you, this becomes your back take opportunity - release half guard and establish hooks. The key is to stay close; your body follows theirs like a shadow.",
         "safety_critical": false,
         "answer_line": "Follow their turn, grip stays tight",
         "distractors": {
@@ -460,7 +460,7 @@
       },
       {
         "question": "Kimura from Half Guard, they straighten their arm: how do you adjust?",
-        "answer": "When the opponent straightens their arm, the Kimura grip becomes less effective because the bent elbow creates the fulcrum for rotation. Immediately transition to an armbar by maintaining your grip on their wrist, swinging your top leg over their face, and extending their arm against your hips. The straightened arm actually makes the armbar easier. Alternatively, you can re-bend their arm by pulling their wrist toward their shoulder while driving your hip into their elbow, forcing the 90-degree angle needed for the Kimura.",
+        "answer": "When the opponent straightens their arm, the Kimura grip becomes less effective because the bent elbow creates the fulcrum for rotation. Immediately transition to an armbar by maintaining your grip on their wrist, swinging your top leg over their face, and extending their arm against your hips. The straightened arm actually makes the armbar easier. Alternatively, you can re-bend their arm by pushing their wrist toward their shoulder until the elbow stands at the 90 degrees the Kimura needs. Never drive your hip into the elbow of a straight arm: that is an armlock already.",
         "safety_critical": false,
         "answer_line": "Switch to armbar off straight arm",
         "distractors": {
@@ -476,7 +476,7 @@
       },
       {
         "question": "Kimura: what signs show they are about to tap before they signal?",
-        "answer": "Key pre-tap indicators include: (1) sudden cessation of defensive movement or resistance, (2) audible exhale or grunt indicating distress, (3) their free hand moving toward your body to tap rather than continuing to defend, (4) facial grimacing or tension visible in jaw and neck, (5) shoulder elevation indicating they're trying to relieve pressure passively. Recognizing these signs allows you to ease pressure in training without requiring explicit tap, demonstrating control and protecting your partner.",
+        "answer": "Key pre-tap indicators include: (1) sudden cessation of defensive movement or resistance, (2) audible exhale or grunt indicating distress, (3) their free hand moving toward your body to tap rather than continuing to defend, (4) facial grimacing or tension visible in jaw and neck, (5) shoulder elevation indicating they're trying to relieve pressure passively. At the first of these signs stop turning and hold, in competition too. A sound of distress is a tap: let go at once.",
         "safety_critical": true,
         "answer_line": "Freezes, grunts, hand reaches up",
         "distractors": {
@@ -584,7 +584,7 @@
       },
       {
         "question": "Kimura grip locked, they pull their arm back: what do you do?",
-        "answer": "Maintain the grip firmly with elbows tight to your body and immediately increase rotational pressure on their shoulder to make extraction uncomfortable. Simultaneously use your hips to bridge into them, driving their trapped arm further across their centerline. Their arm retraction attempt can be converted into a sweep opportunity by using their pulling momentum against their own base. Never chase their arm by extending your own arms, as this compromises your grip structure.",
+        "answer": "Maintain the grip firmly with elbows tight to your body, and do not turn the arm while they pull. Simultaneously use your hips to bridge into them, driving their trapped arm further across their centerline. Their arm retraction attempt can be converted into a sweep opportunity by using their pulling momentum against their own base. Never chase their arm by extending your own arms, as this compromises your grip structure.",
         "answer_line": "Hold tight, bridge into sweep",
         "distractors": {
           "plausible": [

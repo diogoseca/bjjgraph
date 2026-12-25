@@ -18,7 +18,7 @@
     "gi": 52,
     "nogi": 52
   },
-  "summary": "The Arm Crush from Side Control is a shoulder-lock submission that pins the opponent's near arm against their own ribcage, then drives chest weight through a figure-four grip to compress and rotate the shoulder joint until they tap.",
+  "summary": "The Arm Crush from Side Control is a shoulder-lock submission that pins the opponent's near arm against their own ribcage, then drives chest weight through a figure-four grip to compress and rotate the shoulder joint to firm resistance, held there for the tap.",
   "overview": "The Arm Crush is a powerful shoulder lock submission that combines crushing pressure with rotational torque on the opponent's shoulder joint. Unlike traditional shoulder locks that isolate the joint through leverage alone, the Arm Crush uses body weight and positional pressure to compress the shoulder while simultaneously applying a twisting motion. This submission is most commonly executed from side control positions, particularly when the opponent's arm is trapped between their body and yours. The technique targets the rotator cuff muscles and shoulder capsule, creating intense pressure that forces a quick tap. The Arm Crush is especially effective against defensive opponents who keep their elbows tight to their body, as this defensive posture actually creates the necessary configuration for the submission. The finish combines elements of the Americana and Kimura while adding a unique crushing component that makes it extremely difficult to defend once properly applied.",
   "safety_considerations": {
     "injury_risks": [
@@ -198,7 +198,7 @@
       {
         "step_number": 6,
         "action": "Add rotational torque for the finish",
-        "description": "While maintaining the crushing pressure, slightly rotate your torso toward opponent's legs. This adds a twisting component to the shoulder lock, combining compression with rotation. The movement should be small and controlled - 2-3 inches of rotation maximum. This final adjustment typically forces an immediate tap as the shoulder joint is simultaneously compressed and twisted.",
+        "description": "While maintaining the crushing pressure, slightly rotate your torso toward opponent's legs. This adds a twisting component to the shoulder lock, combining compression with rotation. The movement should be small and controlled - 2-3 inches of rotation maximum. The shoulder joint is compressed and twisted at the same time, so stop at the first firm resistance, even short of those 2-3 inches, hold there and wait for the tap.",
         "timing": "1-2 seconds"
       }
     ],
@@ -212,7 +212,7 @@
       {
         "counter": "Bridging explosively to create space",
         "effectiveness": "Medium",
-        "your_response": "Anticipate the bridge by keeping your base wide and hips low. As they bridge, maintain your grip and ride the movement, then increase pressure as they return to the mat. The bridge often makes their arm more vulnerable by straightening it slightly.",
+        "your_response": "Anticipate the bridge by keeping your base wide and hips low. As they bridge, maintain your grip and ride the movement, then settle your weight again slowly once they are back on the mat; do not twist while they move.",
         "targets_outcome": "Side Control/Top"
       },
       {
@@ -360,7 +360,7 @@
       },
       {
         "question": "Which structures does the Arm Crush attack, and why is that combination so effective?",
-        "answer": "The Arm Crush primarily attacks the shoulder joint complex including the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral joint capsule, and the labrum. The effectiveness comes from attacking these structures through two vectors simultaneously - vertical compression crushing the joint surfaces together and rotational torque stressing the rotator cuff tendons. This multi-directional stress overwhelms the joint's structural integrity faster than single-vector attacks like a standard Americana.",
+        "answer": "The Arm Crush primarily attacks the shoulder joint complex including the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral joint capsule, and the labrum. The effectiveness comes from attacking these structures through two vectors simultaneously - vertical compression crushing the joint surfaces together and rotational torque stressing the rotator cuff tendons. This combination injures the joint sooner than single-vector attacks like a standard Americana.",
         "safety_critical": false,
         "answer_line": "Rotator cuff + labrum, dual vector",
         "distractors": {
@@ -390,7 +390,7 @@
       },
       {
         "question": "Your opponent begins to bridge during the Arm Crush - what adjustment prevents escape?",
-        "answer": "Anticipate the bridge by widening your base and keeping your hips low. As they bridge, maintain your figure-four grip and ride the movement rather than fighting it - let their bridge carry you slightly. As they return to the mat, immediately increase pressure. The bridge actually often improves your position because it slightly straightens their arm and creates more space for your wedge. Never release your grip or lift your chest during their bridge attempt.",
+        "answer": "Anticipate the bridge by widening your base and keeping your hips low. As they bridge, maintain your figure-four grip and ride the movement rather than fighting it - let their bridge carry you slightly. Once they are back on the mat, settle your weight again slowly, without a twist. The bridge actually often improves your position because it slightly straightens their arm and creates more space for your wedge. Never release your grip or lift your chest during their bridge attempt.",
         "safety_critical": false,
         "answer_line": "Widen base, ride the bridge",
         "distractors": {
@@ -450,7 +450,7 @@
       },
       {
         "question": "What breaking point indicators tell you the Arm Crush is about to produce a tap?",
-        "answer": "Several indicators signal imminent submission: the opponent's trapped arm goes completely rigid as they involuntarily brace against the pressure, their breathing becomes audible and strained due to chest compression, their free hand begins frantically searching for your grip or their own arm rather than attempting positional escapes, and their body stiffens into a defensive arch. You will also feel the shoulder joint reaching its structural limit through your grip - a subtle grinding sensation transmitted through the figure-four as the rotator cuff tendons approach their maximum tolerance.",
+        "answer": "Several indicators signal imminent submission: the opponent's trapped arm goes completely rigid as they involuntarily brace against the pressure, their breathing becomes audible and strained due to chest compression, their free hand begins frantically searching for your grip or their own arm rather than attempting positional escapes, and their body stiffens into a defensive arch. Do not wait for these signs: stop at the first firm resistance, hold and wait for the tap. Grinding or popping in the shoulder means it is being injured: let go at once.",
         "safety_critical": false,
         "answer_line": "Arm rigid, breathing strained",
         "distractors": {
@@ -519,7 +519,7 @@
       },
       {
         "action": "Explosive bridge and roll toward the trapped arm side while gripping attacker's far elbow",
-        "when_to_use": "Late stage emergency - when grip is locked and pressure is building but not yet at maximum",
+        "when_to_use": "As the grip closes, before the chest weight and the twist come on; once they do, do not bridge: tap",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "Disrupts attacker's base and may create enough space to extract the arm or recover guard",
         "risk": "High - if the bridge fails, you return to the mat with the attacker's grip still locked and they can immediately reapply maximum pressure"

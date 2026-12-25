@@ -99,7 +99,7 @@
     },
     {
       "variation_name": "Rolling Kimura from Bottom",
-      "description": "From Kimura Trap Bottom, using hip elevation and the opponent's forward pressure to roll them over while maintaining the figure-four grip. The rolling momentum generates rotational force on the shoulder as you arrive in top position with the finish already loaded.",
+      "description": "From Kimura Trap Bottom, using hip elevation and the opponent's forward pressure to roll them over while maintaining the figure-four grip. Hold the grip still while you roll, because the roll itself loads the shoulder. Go on slowly once you have arrived in top position.",
       "when_to_use": "When the opponent drives forward aggressively, providing momentum that can be redirected into the roll."
     },
     {
@@ -212,7 +212,7 @@
       {
         "counter": "Opponent clasps hands together using gable grip or S-grip to prevent arm rotation",
         "effectiveness": "High",
-        "your_response": "Use systematic grip breaks: insert knee between their hands, peel top hand with your free hand, or apply stepover pressure. If grip persists, walk angle further toward their head to increase baseline shoulder pressure even without rotation.",
+        "your_response": "Use systematic grip breaks: insert knee between their hands, peel top hand with your free hand, or apply stepover pressure. If grip persists, walk angle further toward their head to make the clasp harder to hold. Stop the moment the hands come apart.",
         "targets_outcome": "Kimura Trap/Bottom"
       },
       {
@@ -224,7 +224,7 @@
       {
         "counter": "Opponent bridges and rolls toward the Kimura side to relieve shoulder pressure and create scramble",
         "effectiveness": "Medium",
-        "your_response": "Follow their roll by maintaining the Kimura grip and transitioning to back control as they expose their back. Use their rolling momentum to swing your top leg over and establish hooks. The grip ensures offensive threat throughout the transition.",
+        "your_response": "Follow their roll by maintaining the Kimura grip, without turning the arm, and transitioning to back control as they expose their back. Use their rolling momentum to swing your top leg over and establish hooks. The grip ensures offensive threat throughout the transition.",
         "targets_outcome": "Kimura Trap/Bottom"
       },
       {
@@ -316,7 +316,7 @@
       },
       {
         "question": "What signs show their shoulder is nearing its limit during the Kimura finish?",
-        "answer": "Primary indicators include involuntary facial grimacing, verbal distress signals, the opponent's body beginning to rotate involuntarily toward the direction of pressure, and visible strain in the shoulder musculature. The trapped arm begins to move more freely as soft tissue resistance decreases near the structural limit. You must release before reaching actual failure—the tap should come well before the breaking point, and you must apply pressure slowly enough to allow it.",
+        "answer": "Primary indicators include involuntary facial grimacing, verbal distress signals, the opponent's body beginning to rotate involuntarily toward the direction of pressure, and visible strain in the shoulder musculature. Do not wait for these signs: turn slowly, stop at the first firm resistance, hold and wait for the tap. A sound of distress is a tap, and an arm that suddenly moves more freely is close to tearing: at either, let go at once.",
         "safety_critical": true,
         "answer_line": "Grimace, distress, involuntary roll",
         "distractors": {
@@ -421,7 +421,7 @@
       },
       {
         "question": "They roll toward the Kimura side during your finish from bottom: how do you capitalize?",
-        "answer": "Follow their roll by maintaining the Kimura grip absolutely and using their rotational momentum to transition to back control. As they roll, swing your top leg over to establish hooks while keeping the figure-four intact throughout the transition. From the new back control position, you have a choice: finish the Kimura from behind, or release one hand to secure a seatbelt grip for traditional back attacks like the rear naked choke.",
+        "answer": "Follow their roll by maintaining the Kimura grip, without turning the arm while they roll, and using their rotational momentum to transition to back control. As they roll, swing your top leg over to establish hooks while keeping the figure-four intact throughout the transition. From the new back control position, you have a choice: finish the Kimura from behind, or release one hand to secure a seatbelt grip for traditional back attacks like the rear naked choke.",
         "safety_critical": false,
         "answer_line": "Follow roll, take the back",
         "distractors": {
@@ -496,7 +496,7 @@
       },
       {
         "question": "What does the north-south Kimura attack, and what are the breaking point indicators?",
-        "answer": "The Kimura primarily attacks the glenohumeral (shoulder) joint, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, subscapularis, teres minor), the anterior shoulder capsule, and the labrum. Breaking point indicators include: opponent's arm begins to visibly rotate beyond natural range of motion, partner's facial expression shows sudden distress or pain, audible popping or grinding sounds from the joint, visible muscle trembling in the shoulder complex, and partner suddenly going limp or stopping all resistance. You should never approach these indicators in training—always stop well before any breaking point.",
+        "answer": "The Kimura primarily attacks the glenohumeral (shoulder) joint, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, subscapularis, teres minor), the anterior shoulder capsule, and the labrum. Breaking point indicators include: opponent's arm begins to visibly rotate beyond natural range of motion, partner's facial expression shows sudden distress or pain, audible popping or grinding sounds from the joint, visible muscle trembling in the shoulder complex, and partner suddenly going limp or stopping all resistance. Stop well before any of these, at the first firm resistance, in competition too: hold there and wait for the tap.",
         "safety_critical": true,
         "answer_line": "Rotator cuff, capsule, labrum",
         "distractors": {
@@ -542,7 +542,7 @@
       },
       {
         "question": "They roll toward your north-south Kimura: how do you adjust, and what better position can you take?",
-        "answer": "When opponent rolls toward the Kimura to relieve shoulder pressure, you must follow their rotation while maintaining the figure-four grip initially. As they turn into you, their back becomes exposed. At this point, you have a choice: either maintain the Kimura grip and continue applying pressure from the new angle, or release the wrist control and transition to back control by establishing the seat belt grip (one arm over their shoulder, one under their armpit). The back control transition is often higher-value because back control offers multiple submission opportunities and awards maximum points in competition. The key is recognizing that their rolling defense, while effective against the Kimura, creates a different vulnerability you can exploit.",
+        "answer": "When opponent rolls toward the Kimura to relieve shoulder pressure, you must follow their rotation while maintaining the figure-four grip initially, without turning the arm. As they turn into you, their back becomes exposed. At this point, you have a choice: either maintain the Kimura grip and go on slowly from the new angle once you both lie still, or release the wrist control and transition to back control by establishing the seat belt grip (one arm over their shoulder, one under their armpit). The back control transition is often higher-value because back control offers multiple submission opportunities and awards maximum points in competition. The key is recognizing that their rolling defense, while effective against the Kimura, creates a different vulnerability you can exploit.",
         "safety_critical": false,
         "answer_line": "Follow roll, transition to back",
         "distractors": {
@@ -679,7 +679,7 @@
       },
       {
         "action": "Bridge explosively toward the Kimura side to disrupt the attacker's angle and create positional scramble",
-        "when_to_use": "When the attacker commits weight forward to create finishing pressure, narrowing their base and becoming vulnerable to being rolled",
+        "when_to_use": "When the attacker commits weight forward before the arm turns, narrowing their base and becoming vulnerable to being rolled; once it turns, do not bridge: tap",
         "targets_outcome": "Kimura Trap/Bottom",
         "if_successful": "Relieves immediate shoulder pressure, disrupts the finishing angle, and may create opportunity to recover position or reverse",
         "risk": "Attacker may follow the roll and transition to back control while maintaining the Kimura grip"
@@ -687,7 +687,7 @@
     ],
     "escape_paths": [
       "Straighten the trapped arm to break the figure-four grip configuration, then immediately pull the arm to your chest and recover half guard by inserting a knee shield between your body and the attacker",
-      "Bridge and roll toward the Kimura side while the attacker is focused on the finishing angle, using the momentum to create a scramble and recover to a neutral or guard position",
+      "Before the arm turns, bridge and roll toward the Kimura side while the attacker is focused on the finishing angle, using the momentum to create a scramble and recover to a neutral or guard position",
       "Use your free arm to push the attacker's hip away while shrimping in the opposite direction, creating enough space to extract your trapped arm or insert your legs for guard recovery"
     ],
     "favorable_outcomes": [
@@ -766,7 +766,7 @@
       },
       {
         "question": "Your clasped grip is being peeled apart: what is your next defensive option?",
-        "answer": "Before your grip is fully broken, transition to your next defensive layer. Bridge explosively toward the Kimura side to disrupt the attacker's angle while simultaneously attempting to straighten your trapped arm to slip through the figure-four. If the arm straightens, immediately pull it to your chest and begin guard recovery through knee shield insertion. If the bridge fails to create separation, tuck the elbow tight to your ribs and use body rotation to face the attacker.",
+        "answer": "Before your grip is fully broken, transition to your next defensive layer. Bridge explosively toward the Kimura side to disrupt the attacker's angle while simultaneously attempting to straighten your trapped arm to slip through the figure-four. If the arm straightens, immediately pull it to your chest and begin guard recovery through knee shield insertion. If the bridge fails to create separation, tuck the elbow tight to your ribs and use body rotation to face the attacker. Once the arm turns, stop all this and tap.",
         "safety_critical": false,
         "answer_line": "Bridge hard, straighten trapped arm",
         "distractors": {
@@ -796,7 +796,7 @@
       },
       {
         "question": "Why roll toward the attacker rather than away when their north-south figure-four is locked?",
-        "answer": "Rolling toward the attacker (into the Kimura) follows the direction of rotational force, which reduces the angle of stress on your shoulder joint. Rolling away from the attacker moves your body in the same direction they are applying rotational pressure, which compounds the torque and accelerates the submission. By rolling into them, you effectively take away their leverage angle and may force them to release the grip to maintain position. Additionally, rolling toward the attacker can expose their back, creating a reversal opportunity. This is counterintuitive for many practitioners who instinctively try to move away from danger, but the biomechanics of the Kimura make rolling toward the attacker the safer and more effective defensive option.",
+        "answer": "Rolling toward the attacker (into the Kimura) follows the direction of rotational force, which reduces the angle of stress on your shoulder joint. Rolling away from the attacker moves your body in the same direction they are applying rotational pressure, which compounds the torque and accelerates the submission. By rolling into them, you effectively take away their leverage angle and may force them to release the grip to maintain position. Additionally, rolling toward the attacker can expose their back, creating a reversal opportunity. This is counterintuitive for many practitioners who instinctively try to move away from danger, but the biomechanics of the Kimura make rolling toward the attacker the safer and more effective defensive option. Do it before the arm turns; if the pressure on your shoulder stays, tap.",
         "safety_critical": true,
         "answer_line": "Follows the rotation, less torque",
         "distractors": {
@@ -811,7 +811,7 @@
       },
       {
         "question": "When should you tap to the north-south Kimura, and why is early tapping vital there?",
-        "answer": "You should tap as soon as you feel meaningful rotational pressure on your shoulder that you cannot stop with your remaining defensive options. From north-south, early tapping is especially critical because the leverage from past your head creates deceptive force—the attacker can generate extreme torque with relatively small movements, meaning the gap between 'uncomfortable pressure' and 'structural damage' is much shorter than with Kimuras from other positions. The north-south position also restricts your ability to monitor your own shoulder position visually, making it harder to gauge how close you are to injury. When in doubt, tap immediately. A shoulder injury from a Kimura can require months of recovery and potentially surgery, making ego-driven late tapping extremely dangerous.",
+        "answer": "You should tap as soon as you feel rotational pressure on your shoulder that you cannot stop at once. From north-south, early tapping is especially critical because the leverage from past your head creates deceptive force—the attacker can generate extreme torque with relatively small movements, meaning the gap between 'uncomfortable pressure' and 'structural damage' is much shorter than with Kimuras from other positions. The north-south position also restricts your ability to monitor your own shoulder position visually, making it harder to gauge how close you are to injury. When in doubt, tap immediately. A shoulder injury from a Kimura can require months of recovery and potentially surgery, making ego-driven late tapping extremely dangerous.",
         "safety_critical": true,
         "answer_line": "Tap fast, leverage is deceptive",
         "distractors": {

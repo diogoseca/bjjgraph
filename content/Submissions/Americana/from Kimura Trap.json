@@ -221,7 +221,7 @@
       },
       {
         "step_number": 7,
-        "action": "Increase pressure to completion",
+        "action": "Turn to firm resistance, then hold",
         "description": "Progressively increase the arc of the wrist movement while maintaining the elbow pin. At firm resistance in the shoulder, hold there and wait for the tap. If the arm still turns freely, move your chest a little closer to their head and turn slowly again. Never jerk or spike the pressure.",
         "timing": "1-3 seconds, then hold; let go at once at the tap"
       }
@@ -309,7 +309,7 @@
     "flashcards": [
       {
         "question": "What anatomical structure does the Americana from Kimura Trap primarily attack?",
-        "answer": "The Americana attacks the glenohumeral (shoulder) joint through external rotation, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, and subscapularis), the shoulder capsule, and the labrum. The lever created by pinning the elbow and driving the wrist forces the humeral head into an extreme externally rotated position that exceeds the joint's natural range of motion.",
+        "answer": "The Americana attacks the glenohumeral (shoulder) joint through external rotation, specifically stressing the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, and subscapularis), the shoulder capsule, and the labrum. The lever created by pinning the elbow and driving the wrist turns the humeral head outward to the end of the joint's range, where you stop and hold.",
         "safety_critical": false,
         "answer_line": "Shoulder via external rotation",
         "distractors": {

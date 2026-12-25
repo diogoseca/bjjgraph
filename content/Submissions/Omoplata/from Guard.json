@@ -20,7 +20,7 @@
     "gi": 60,
     "nogi": 60
   },
-  "overview": "Although it lives in the submission category, the Omoplata from Guard earns its place in a serious guard game as a positional hub rather than a pure finishing hold. By threading a leg over the opponent's shoulder and trapping the arm against your hip, you force a dilemma: defend the shoulder lock and concede a sweep, or roll and surrender the back. The finish itself comes from rotating the shoulder past its range through forward hip extension while the leg triangle and hip-to-back connection deny every escape lane.\n\nWhat makes the Omoplata so valuable for the developing player is its connectivity. A well-defended Triangle flows into it, a posture-up defense opens the armbar, a forward roll becomes a sweep to mount, and a turn-away becomes a back take. This web of follow-ups means the position keeps paying dividends even when the tap never comes, which is why it remains a staple from blue belt through the black-belt competition scene. Mastery rewards hip mobility, precise angle creation, and the discipline to maintain offensive pressure from underneath rather than chasing a single outcome.",
+  "overview": "Although it lives in the submission category, the Omoplata from Guard earns its place in a serious guard game as a positional hub rather than a pure finishing hold. By threading a leg over the opponent's shoulder and trapping the arm against your hip, you force a dilemma: defend the shoulder lock and concede a sweep, or roll and surrender the back. The finish itself comes from turning the shoulder to the end of its range through slow forward hip extension while the leg triangle and hip-to-back connection deny every escape lane.\n\nWhat makes the Omoplata so valuable for the developing player is its connectivity. A well-defended Triangle flows into it, a posture-up defense opens the armbar, a forward roll becomes a sweep to mount, and a turn-away becomes a back take. This web of follow-ups means the position keeps paying dividends even when the tap never comes, which is why it remains a staple from blue belt through the black-belt competition scene. Mastery rewards hip mobility, precise angle creation, and the discipline to maintain offensive pressure from underneath rather than chasing a single outcome.",
   "safety_considerations": {
     "injury_risks": [
       {
@@ -287,7 +287,7 @@
       {
         "error": "Applying explosive or jerking motion during the finish in training",
         "consequence": "SEVERE RISK: Immediate rotator cuff tear, shoulder dislocation, or labrum damage without warning",
-        "correction": "CRITICAL SAFETY: Apply pressure slowly over 3-5 seconds minimum. Extend hips in smooth, controlled motion and stop immediately at first resistance. In training, apply only enough pressure for partner to recognize the position - never finish fully. Competition finishing speed is never appropriate for training."
+        "correction": "CRITICAL SAFETY: Apply pressure slowly over 3-5 seconds minimum. Extend hips in smooth, controlled motion and stop immediately at first resistance. In training, apply only enough pressure for partner to recognize the position - never finish fully. In competition too, build it slowly and hold at the first resistance."
       },
       {
         "error": "Not recognizing opponent's defensive roll and attempting to force finish",
@@ -430,12 +430,12 @@
       },
       {
         "question": "What application speed and pressure are appropriate for the omoplata in training versus competition?",
-        "answer": "In training, the Omoplata finish must be applied slowly over a minimum of 3-5 seconds with progressive, gradual pressure. You should stop at light to moderate pressure as soon as you feel resistance - never finish fully in training. The goal is to allow your partner to recognize the position and tap early. In competition, faster application is acceptable but still must be controlled and progressive, not explosive or jerking. However, competition finishing speed and pressure are never appropriate for training, as they create severe injury risk (rotator cuff tear, dislocation) without adequate warning for the partner to tap.",
+        "answer": "In training, the Omoplata finish must be applied slowly over a minimum of 3-5 seconds with progressive, gradual pressure. You should stop at light to moderate pressure as soon as you feel resistance - never finish fully in training. The goal is to allow your partner to recognize the position and tap early. In competition the setup may be faster, but the pressure still builds slowly and you hold at the first firm resistance until the tap. A fast finish creates severe injury risk (rotator cuff tear, dislocation) without adequate warning to tap.",
         "safety_critical": true,
         "answer_line": "Apply slow, stop at resistance",
         "distractors": {
           "plausible": [
-            "Match competition speed always",
+            "Faster once the grip is tight",
             "Fast in training, slow in comp"
           ],
           "trap": [
@@ -490,7 +490,7 @@
       },
       {
         "question": "Your opponent stays flat defending the omoplata — what adjustments maximize pressure with control?",
-        "answer": "Against a flat, defensive opponent: First, ensure your leg over their shoulder is hooked deeply with your heel pulling toward their far armpit. Second, use your free hand to grab their far hip or belt and pull them toward you, preventing them from staying flat. Third, walk your hips even closer to eliminate any remaining space. Fourth, lean your torso forward over their back to add body weight to the rotation. Fifth, extend hips forward while simultaneously pulling their far hip, creating a twisting motion that amplifies shoulder rotation. The combination of hip extension, body weight, and the pulling action on their far side creates finishing pressure even against stubborn defenders.",
+        "answer": "Against a flat, defensive opponent: First, ensure your leg over their shoulder is hooked deeply with your heel pulling toward their far armpit. Second, use your free hand to grab their far hip or belt and pull them toward you, preventing them from staying flat. Third, walk your hips even closer to eliminate any remaining space. Fourth, lean your torso forward over their back to add body weight to the rotation. Fifth, extend hips forward while simultaneously pulling their far hip, creating a twisting motion that amplifies shoulder rotation. The combination of hip extension, body weight, and the pulling action on their far side creates finishing pressure even against stubborn defenders. Build it slowly, stop at the first firm resistance, hold there and wait for the tap.",
         "safety_critical": false,
         "answer_line": "Deepen hook, pull far hip in",
         "distractors": {
@@ -567,7 +567,7 @@
       },
       {
         "action": "Turn palm up and hitchhiker escape to reduce shoulder rotation",
-        "when_to_use": "When Omoplata is nearly locked and other escapes have failed - this is a last-resort technique that reduces immediate injury risk while you work to create an escape angle",
+        "when_to_use": "When the omoplata is nearly locked - one last try to create an escape angle; if the pressure stays, tap",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Reduce shoulder pressure enough to create time for forward roll or arm extraction",
         "risk": "Does not escape the position on its own - only buys time. If opponent recognizes and adjusts grip, they can re-establish full pressure. Must be combined with another escape."
@@ -649,7 +649,7 @@
       },
       {
         "question": "How does turning your palm up ease omoplata pressure, and why is it not an escape by itself?",
-        "answer": "Turning the palm up (supination) externally rotates the forearm and partially counteracts the internal rotation being forced on the shoulder by the Omoplata pressure. This changes the angle of force on the rotator cuff and glenohumeral joint, reducing the acute rotational stress and buying additional time before the tap threshold. However, it is insufficient as a standalone escape because it does not address the leg triangle trapping the arm or the hip connection driving the pressure. The attacker can adjust by tightening their leg squeeze and walking their hips closer, eventually overcoming the supination defense. It must be combined with a forward roll, stack, or arm extraction to actually escape.",
+        "answer": "Turning the palm up (supination) externally rotates the forearm and partially counteracts the internal rotation being forced on the shoulder by the Omoplata pressure. This changes the angle of force on the rotator cuff and glenohumeral joint, reducing the acute rotational stress and buying a moment, no more: if the pressure stays, tap. However, it is insufficient as a standalone escape because it does not address the leg triangle trapping the arm or the hip connection driving the pressure. The attacker can adjust by tightening their leg squeeze and walking their hips closer, eventually overcoming the supination defense. It must be combined with a forward roll, stack, or arm extraction to actually escape.",
         "safety_critical": true,
         "answer_line": "Palm up eases the pressure",
         "distractors": {
@@ -694,7 +694,7 @@
       },
       {
         "question": "Which signals mean you should tap to a locked omoplata instead of continuing to escape?",
-        "answer": "Tap immediately when: you feel pressure on the shoulder joint that you cannot relieve through any movement; your trapped arm has been fully rotated with elbow past your hip line and you cannot create any movement; the attacker has full hip connection with their weight driving forward and your far arm is controlled preventing any escape; you have already failed an escape attempt and are now flattened with pressure increasing. Additionally, if you feel any popping, clicking, or sudden change in shoulder joint tension, tap instantly as these indicate structural failure beginning. Do not wait for sharp pain - shoulder injuries in the Omoplata position escalate rapidly once tissue limits are reached.",
+        "answer": "Tap immediately when: you feel pressure on the shoulder joint that you cannot relieve at once; your trapped arm has been fully rotated with elbow past your hip line and you cannot create any movement; the attacker has full hip connection with their weight driving forward and your far arm is controlled preventing any escape; you have already failed an escape attempt and are now flattened with pressure increasing. Additionally, if you feel any popping, clicking, or sudden change in shoulder joint tension, tap instantly as these indicate structural failure beginning. Do not wait for sharp pain - shoulder injuries in the Omoplata position escalate rapidly once tissue limits are reached.",
         "safety_critical": true,
         "answer_line": "Shoulder pressure you can't relieve",
         "distractors": {

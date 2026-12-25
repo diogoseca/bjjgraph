@@ -393,7 +393,7 @@
       },
       {
         "question": "What is the proper speed of application and release protocol for the omoplata?",
-        "answer": "Application must be slow and progressive, taking a minimum of 4-6 seconds of gradual pressure increase. Never jerk or spike the shoulder rotation. Advance your hips in small increments and pause to feel for the tap. Upon receiving any tap signal — verbal, hand tap, foot tap, or distress sound — immediately stop all forward pressure, release the leg pinch on the shoulder, unwind your hip position to neutral, and allow your partner to slowly extract their arm. Check for injury before resuming training. In competition, release immediately upon referee stoppage.",
+        "answer": "Application must be slow and progressive, taking a minimum of 4-6 seconds of gradual pressure increase. Never jerk or spike the shoulder rotation. Advance your hips in small increments and pause to feel for the tap. Upon receiving any tap signal — verbal, hand tap, foot tap, or distress sound — immediately stop all forward pressure, release the leg pinch on the shoulder, unwind your hip position to neutral, and allow your partner to slowly extract their arm. Check for injury before resuming training. In competition too, release at the tap, and at once when the referee stops the match.",
         "safety_critical": true,
         "answer_line": "Slow, gradual, release on tap",
         "distractors": {
@@ -508,7 +508,7 @@
       },
       {
         "action": "Step over the attacker's head to relieve shoulder rotation",
-        "when_to_use": "Late phase — when you are caught in the omoplata but the attacker's finishing pressure is not yet maximal and you have space to step",
+        "when_to_use": "Late phase — when you are caught in the omoplata but no finishing pressure has begun and you have space to step; once your shoulder is loaded, tap",
         "targets_outcome": "Closed Guard/Top",
         "if_successful": "Relieves shoulder pressure and creates a scramble where you can disengage or establish a passing position",
         "risk": "Requires significant flexibility and timing; if the attacker blocks the step with their free hand, it can worsen your position"
@@ -584,7 +584,7 @@
       },
       {
         "question": "What defensive options are available when caught in the omoplata from double sleeve guard?",
-        "answer": "The primary options in order of priority are: forward roll escape (most effective but only before waist control is established), arm extraction through elbow rotation toward the attacker's hip (works during the clamping phase), stacking the attacker flat by driving weight forward (effective when attacker stays flat), and stepping over the attacker's head to relieve shoulder rotation (last resort requiring flexibility). The correct choice depends on which phase of the omoplata the attacker has reached.",
+        "answer": "The primary options in order of priority are: forward roll escape (most effective but only before waist control is established), arm extraction through elbow rotation toward the attacker's hip (works during the clamping phase), stacking the attacker flat by driving weight forward (effective when attacker stays flat), and stepping over the attacker's head to relieve shoulder rotation (last resort requiring flexibility). All of them belong before your shoulder is loaded; then tap. The correct choice depends on which phase of the omoplata the attacker has reached.",
         "safety_critical": false,
         "answer_line": "Roll early, before waist control",
         "distractors": {

@@ -216,8 +216,8 @@
       {
         "step_number": 6,
         "action": "Add hip pressure for finish",
-        "description": "Once the compression is established, use your hips to drive additional pressure into the submission. Lean your bodyweight into the position, increasing the crushing force on the bicep while maintaining the hyperextension on the elbow. Monitor your training partner closely for the tap, which should come quickly once proper pressure is applied. In training, apply this final pressure extremely slowly and carefully.",
-        "timing": "2-4 seconds until tap"
+        "description": "Once the compression is established, use your hips to drive additional pressure into the submission. Lean your bodyweight into the position, increasing the crushing force on the bicep while maintaining the hyperextension on the elbow. Monitor your training partner closely for the tap, which should come quickly once proper pressure is applied. Apply this final pressure extremely slowly and carefully. At the first firm resistance stop leaning and hold.",
+        "timing": "5-7 seconds to firm resistance, then hold"
       },
       {
         "step_number": 7,
@@ -230,7 +230,7 @@
       {
         "counter": "Straightening the trapped arm forcefully",
         "effectiveness": "High",
-        "your_response": "Anticipate this defense by securing wrist control early and pulling the wrist toward your chest continuously. If they begin to straighten, immediately transition to an armbar or kimura position using their momentum against them.",
+        "your_response": "Anticipate this defense by securing wrist control early and pulling the wrist toward your chest continuously. If they begin to straighten, change to an armbar or kimura position; the arm is nearly straight by then, so lift only slowly, or not at all.",
         "targets_outcome": "Half Guard/Top"
       },
       {
@@ -410,7 +410,7 @@
       },
       {
         "question": "What should you do if your opponent begins to straighten their arm to escape the bicep slicer?",
-        "answer": "If the opponent successfully begins to straighten their arm despite your wrist control, you should immediately transition to an alternative submission rather than forcing the bicep slicer. The straightening motion opens opportunities for armbars, kimuras, or other attacks. Use their momentum and the fact that their arm is now extended against them. Attempting to force a bicep slicer against a straightening arm is both ineffective and potentially dangerous, as it may cause you to apply excessive force trying to bend an arm that is actively resisting.",
+        "answer": "If the opponent successfully begins to straighten their arm despite your wrist control, you should immediately transition to an alternative submission rather than forcing the bicep slicer. The straightening motion opens opportunities for armbars, kimuras, or other attacks. Their arm is straight or nearly so by then: take the position first and never lift in time with their push. Attempting to force a bicep slicer against a straightening arm is both ineffective and potentially dangerous, as it may cause you to apply excessive force trying to bend an arm that is actively resisting.",
         "safety_critical": true,
         "answer_line": "Abandon it, hit armbar or kimura",
         "distractors": {
@@ -485,7 +485,7 @@
       },
       {
         "question": "In competition, how do you speed up the bicep slicer finish while keeping your opponent safe?",
-        "answer": "In competition, you can apply the bicep slicer faster than in training, but you should still avoid explosive jerking motions that bypass the opponent's ability to tap. Apply steady, progressive pressure and give the opponent a reasonable opportunity to tap before reaching maximum compression. Even in competition, maintain awareness—if your opponent goes limp or shows signs of losing consciousness (which can happen with intense pain), release and alert the referee. A victory obtained by permanently injuring an opponent is not worth the cost to the sport and your training community.",
+        "answer": "You gain time in the setup, not in the squeeze: take the wrist and place the shin quickly, then press as slowly as in training. Stop at the first firm resistance, hold and wait for the tap or the referee. Even in competition, maintain awareness—if your opponent goes limp or shows signs of losing consciousness (which can happen with intense pain), release and alert the referee. A victory obtained by permanently injuring an opponent is not worth the cost to the sport and your training community.",
         "safety_critical": true,
         "answer_line": "Steady pressure, give tap chance",
         "distractors": {
