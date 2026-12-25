@@ -2,10 +2,11 @@ import { expect, test, type Page } from "@playwright/test"
 import { handTakes } from "../dsl"
 
 /**
- * A MAP THAT IS COVERED IS NOT DRAWN. Two things cover it: a box over the whole page (its ground dims the map: the menu's boxes, a legal
- * page's, the sheet that asks before a place is played), and a phone's open panel (88 % of the width). The picture that was there stays,
- * and everything else of a frame goes on: the camera, the roll and its clock. Drawn under such a box, a map seen from far out cost the
- * browser seconds a picture on a machine without a graphics card, and the box itself came seconds late.
+ * A MAP THAT IS COVERED IS NOT DRAWN. What covers it is a box over the whole page, whose ground dims the map: the menu's boxes, a legal
+ * page's, the sheet that asks before a place is played. The picture that was there stays, and everything else of a frame goes on: the
+ * camera, the roll and its clock. Drawn under such a box, a map seen from far out cost the browser seconds a picture on a machine without
+ * a graphics card, and the box itself came seconds late. An open panel covers nothing, a phone's neither (what a drawn frame does there
+ * besides its picture: practice-rings.spec.ts, practice-page.spec.ts and map-cloze-look.spec.ts).
  * PRODUCTION MODE, like map-sleeps.spec.ts and for its reason: in test mode no loop runs.
  *
  *   STILL    frames run under the cover, the camera moves, and not one picture is drawn
@@ -13,12 +14,9 @@ import { handTakes } from "../dsl"
  *   PAINTED  a canvas made blank under the cover (a new size, a context that came back) gets its picture, and one only
  *   ALL THE SAME  a move played, the opening's flight and a page that opens with its box: each ends where it would have
  *   BESIDE   a computer's open panel is no cover
- *   OUT      a light on a place goes out in one picture as a phone's panel opens, also where the map was drawn a moment before (a test-mode
- *            spec cannot see this: its one picture comes when the light has long faded, and a sleeping map's light is out at its next picture)
- *   LIT      the hand dealt anew under the cover (the ruleset switched, a move landed): the cover gone, the lines lit and the lights out are
- *            its cards, where the picture under the cover still showed the hand before (what is lit: lit-moves.spec.ts)
- * The lights on the ways have a loop of their own: STILL asks for them too. What a drawn frame does besides its picture (a phone's way back
- * from a look at a cloze's place) is map-cloze-look.spec.ts's. Mutants: the rows `covered-*` of tests/artifacts/neural_app_mutants.mjs.
+ *   LIT      the hand dealt anew under the cover (a move landed): the cover gone, the lines lit and the lights out are its cards, where the
+ *            picture under the cover still showed the hand before (what is lit: lit-moves.spec.ts)
+ * The lights on the ways have a loop of their own: STILL asks for them too. Mutants: the rows `covered-*` of tests/artifacts/neural_app_mutants.mjs.
  */
 const RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5], resolve: [0], outcome: [0] }   // (the first move played lands: one that misses can leave the roll where it was)
 type W = Window & { __neural: any; __n: number; [k: string]: any }
@@ -71,10 +69,9 @@ const settled = (page: Page) => page.waitForTimeout(400)   // (the cover's own f
 const COVERS = [
   { name: "a box over the whole page", size: { width: 1280, height: 800 }, open: 'a.openLegal("contact")', close: "a.closeModal()" },
   { name: "the sheet before a place is played", size: { width: 1280, height: 800 }, open: "a.confirmPlayFrom(a.nodes[a.focusIdx], {})", close: "a.closePlayConfirm()" },
-  { name: "a phone's open panel", size: { width: 390, height: 691 }, open: "a.setDeckOpen(true)", close: "a.setDeckOpen(false)" },
 ]
 for (const c of COVERS) test.describe(`the map under ${c.name}`, () => {
-  test.use({ viewport: c.size, hasTouch: c.size.width < 500, isMobile: c.size.width < 500 })
+  test.use({ viewport: c.size })
   test("is not drawn, and is again at once", async ({ page }) => {
     await boot(page)
     const free = await moveUnder(page, 10); expect(free.drew, "premise: uncovered, every frame draws").toBeGreaterThanOrEqual(9)
@@ -103,22 +100,6 @@ for (const c of COVERS) test.describe(`the map under ${c.name}`, () => {
   })
 })
 
-test.describe("a place lit on a phone's map", () => {
-  test.use({ viewport: { width: 390, height: 691 }, hasTouch: true, isMobile: true })
-  test("its light goes out in one picture as the panel opens", async ({ page }) => {
-    await boot(page); await page.evaluate(() => (window as unknown as W).__neural.setDeckOpen(true))
-    await page.waitForFunction(() => !!(window as unknown as W).__neural._gameplanRuntime?.ngLightDraw, null, { timeout: 30_000 }); await settled(page)
-    await page.evaluate(() => { const a = (window as unknown as W).__neural; a._showPlace(a.focusIdx) })   // ("Show on the map": the panel shuts, the place is lit)
-    await page.waitForFunction(() => (window as unknown as W).__neural._lastLight?.k === 1, null, { timeout: 15_000 })
-    const m = await page.evaluate(() => new Promise<{ before: number; drew: number; after: number | null }>((done) => {
-      const w = window as unknown as W, a = w.__neural, run = (n: number, then: () => void) => { const f0 = a._fr.drawn, look = () => { if (a._fr.drawn - f0 < n) { a.requestFrame("probe"); return requestAnimationFrame(look) } then() }; look() }
-      run(10, () => { const before = a._lastLight?.k ?? 0, n0 = w.__n; a.setDeckOpen(true); run(10, () => done({ before, drew: w.__n - n0, after: a._lastLight ? a._lastLight.k : null })) })
-    }))
-    expect(m.before, "premise: the place is lit, and the map drawn, as the panel opens").toBe(1)
-    expect(m.after, "OUT: no light is left on the map beside the open panel").toBeNull(); expect(m.drew, "OUT: in one picture").toBe(1)
-  })
-})
-
 /** what the app's own last picture lit, kept as it is drawn (asking for one here would hide a map that was not drawn again): the place, the lines
  *  above the faintest, the ways its lights run out on; and the cards on the page now */
 const watchLines = (page: Page) => page.evaluate(() => {
@@ -134,22 +115,6 @@ const lines = (page: Page): Promise<{ at: number; here: number; lit: string[]; o
   return { ...w.__lit, here: w.__neural.currentPos, cards: [...document.querySelectorAll('[data-choice-group="you"] [data-tech]')].map((e) => e.getAttribute("data-tech")).sort() } })
 
 test.describe("a hand dealt anew under the cover", () => {
-  test.describe("on a phone", () => {
-    test.use({ viewport: { width: 390, height: 691 }, hasTouch: true, isMobile: true })
-    test("the ruleset switched behind the open panel: the panel gone, its cards are what is lit", async ({ page }) => {
-      // (from no-gi to gi, which gives this hand a card more: a move that goes loses its line with its orb, whatever the map takes for lit)
-      await page.addInitScript(() => localStorage.setItem("bjj_gi_mode", "nogi"))
-      await boot(page, "/Positions/Half-Guard/Top"); await watchLines(page); await asleep(page); const before = await lines(page)
-      expect(before.lit.length, "premise: a full hand, and it is what is lit").toBeGreaterThan(5); expect(before.lit).toEqual(before.cards)
-      await page.locator(".ng-logo").first().tap(); await page.locator(".ng-you-cog").tap(); await page.locator('[data-settings-tab="app"]').tap()
-      const other = page.locator("[data-settings-gi] button").filter({ hasText: /^Gi$/ }); await other.scrollIntoViewIfNeeded(); await other.tap()
-      await page.keyboard.press("Escape"); await expect(page.locator("[data-settings-gi]"), "Settings is closed").toBeHidden(); await settled(page)
-      const under = await lines(page); expect(under.cards.filter((c) => !before.cards.includes(c)).length, "premise: a hand with a new card is dealt, the panel still open").toBeGreaterThan(0); expect(under.lit, "premise: the picture under it is of the hand before").toEqual(before.lit)
-      expect(await uncover(page, "a.setDeckOpen(false)"), "AT ONCE").toBeGreaterThan(0); const now = await lines(page)
-      expect(now.lit, "LIT: the lines lit are the cards of the new hand").toEqual(now.cards); expect(now.out, "LIT: ...and so are the ways its lights run out on").toEqual(now.cards)
-      expect(now.cards, "...the hand that was dealt under the panel").toEqual(under.cards)
-    })
-  })
   test.describe("on a computer", () => {
     test.use({ viewport: { width: 1280, height: 800 } })
     test("a move landed under a box: the box gone, the cards of its place are what is lit", async ({ page }) => {

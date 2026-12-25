@@ -29685,13 +29685,12 @@ Now the lines lit are the cards in the hand, on every half and in both rulesets,
 
 **Why it was slow.** The box lies on a ground that dims and blurs what is under it. Opening the panel during the first flight stops the camera in the start view, the whole map in sight, and there one picture under that ground took the browser 0.85 s, its own work and no script's. The map drew picture after picture behind the box, and the box waited in the same line.
 
-**How.** One place asks whether the map is covered (`_mapCovered`): a box over the whole page, the sheet of `confirmPlayFrom`, a phone's open panel (88 % of the width). Then a frame does all it does but draw: the camera, the roll and its clock go on, so the first frame after the cover shows the map as it stands. A computer's open panel stands beside the map and covers nothing.
+**How.** One place asks whether the map is covered (`_mapCovered`): a box over the whole page, or the sheet of `confirmPlayFrom`. Then a frame does all it does but draw: the camera, the roll and its clock go on, so the first frame after the cover shows the map as it stands. An open panel covers nothing, on a computer or a phone.
 
 **One picture is owed (`_bare`)** where the canvas holds none that is whole: a new size, a context that came back, a map still coming up. It then comes up whole in that one picture. Behind a legal page's own box the camera used to go in from 2.3 map widths to 1.0 while no one saw it. It now waits in the start view, where the page's outline of the map stands, and flies in once the box is gone, as on the front page.
 
 **What a drawn frame did besides its picture** had to go on without one:
 - the lift of a pair at the camera's zoom, which the camera, the reader and a press ask (`_liftNow`): a flight that ended under a box left them the lift of the start view, 8.5 in place of 5.1;
-- the light on a place, and the button that leads back from a look at one: none stands under a phone's open panel, or on top of it, so both go in one picture as the panel opens;
 - the lights on the ways have a loop of their own, and ran on at 12 to 30 pictures a second over a map that stood still.
 
 **Measured**, one build with the change put back and in, in turn, three rounds, a new browser each time, 4 cores and no graphics card; middle values:
@@ -29700,13 +29699,14 @@ Now the lines lit are the cards in the hand, on every half and in both rulesets,
 |---|---|---|---|
 | computer, panel opened in the first flight | 3,173 → 13 ms | 4,183 → 0 ms | 6 → 0 |
 | computer, no panel | 126 → 29 ms | 627 → 0 ms | 69 → 0 |
-| phone, panel open | 39 → 17 ms | 0 → 0 ms | 99 → 0 |
 | /privacy opened by its address, 8 s | 376 → 343 ms | 0 → 0 ms | 72 → 1 |
 
-**Tests.** `e2e/journeys/map-covered.spec.ts`, in production mode, for all three covers: 40 frames run, the camera goes, no picture of the map and none of its lights; the next frame after the cover draws; a new size and a returned context get one picture each. A move played and the opening's flight under a box end where they would have. `/privacy` gets one picture, where the outline stood, then flies in. A place lit on a phone goes dark in one picture as the panel opens. 14 broken versions, the rows `covered-*` of `neural_app_mutants.mjs`.
+**Tests.** `e2e/journeys/map-covered.spec.ts`, in production mode, for both covers: 40 frames run, the camera goes, no picture of the map and none of its lights; the next frame after the cover draws; a new size and a returned context get one picture each. A move played and the opening's flight under a box end where they would have. `/privacy` gets one picture, where the outline stood, then flies in. 11 broken versions, the rows `covered-*` of `neural_app_mutants.mjs`.
 
-**A hand dealt anew while the map is covered.** What is lit (v1.427.1) is read as a picture is drawn, so the picture under a cover may show the hand before. Two tests of the same file ask what stands there once the cover is gone, on the pictures the app draws by itself: the ruleset switched in Settings behind a phone's open panel, and a move that lands under a box. In the first two frames after the panel, and in the first picture of the new place after the box, the lines lit and the ways the lights run out on are the cards on the page. Two broken versions: the lit moves kept over the switch (the one card that gi adds at Half Guard stays dark), and the whole list lit again (eight lines too many at Quarter Guard).
+**A hand dealt anew while the map is covered.** What is lit (v1.427.1) is read as a picture is drawn, so the picture under a cover may show the hand before. One test of the same file asks what stands there once the cover is gone, on the pictures the app draws by itself, after a move that lands under a box: in the first picture of the new place the lines lit and the ways the lights run out on are the cards on the page. Its broken version lights the whole list again (eight lines too many at Quarter Guard). The lit moves kept over a change of the ruleset: `tests/lit_moves.test.mjs`.
 
-**What is lost, on purpose.** The strip of map beside a phone's open panel stands still, and so does the map one could guess at behind a box.
+**A phone's open panel was a cover too, and is none.** It leaves the map 12 % of the width, but a drawn frame does more there than its picture: it hides the button that leads back from a look at a place, which stands over the panel, and it rings the open card's place. The whole browser suite had three reds on the rings (`practice-rings.spec.ts` twice, `practice-page.spec.ts`), and those tests stand as they were. For a later change of its own, which has to answer the button, the rings and the strip: a box opened over a phone's open panel came after 17 ms in place of 39, with no picture of the map in 4 s in place of 99, and the page stood still in neither. The panel alone was not measured.
 
-**Price.** 99 B gzip on the first download.
+**What is lost, on purpose.** The map one could guess at behind a box stands still.
+
+**Price.** About 60 B gzip on the first download.

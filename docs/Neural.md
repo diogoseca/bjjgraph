@@ -655,7 +655,7 @@ on the drawn silhouette.
 
 **Until the app draws, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots where its first frame
 draws them; words: only reduced motion, high contrast.
-**A covered map is not drawn** (`_mapCovered`: a box over the page, a phone's panel); all else runs.
+**A covered map is not drawn** (`_mapCovered`: a box over the page; no open panel); all else runs.
 **The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one zoom, 2.4 s from the
 pick, landing at rest. **The first opening turns about its place** ("/" and a place's own page): the whole
 map glides once, unlit, till the place stands where it ends (0.9 s); then it lights, named; only the

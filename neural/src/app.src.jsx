@@ -4307,7 +4307,6 @@ class Component extends DCLogic {
     // before (`_pickHeld`). list-door.spec.ts 11 and 13.
     if (this._pickEl && !(refresh && !open === !wasShown && this._pickHeld())) this.closeListPicker();
     this.deckShown = open;
-    if (open && this._lastLight && this.isMobile()) { this._lightK = 0; this._bare = true; }   // no light stands under a phone's open drawer: one picture without it, and in it a look's way back goes too (`_drawLight`), which stands over the drawer
     if (open !== wasShown) this._seatReplayBar();   // a film's bar stands in the drawer where it cannot stand whole beside it, on the map otherwise (FOLLOW1; FOLLOW2-R1)
     if (!open) this._searchAsked = false;   // the search row's "asked for" ends with the panel (`_syncExploreTools`)
     // The pane owns landing shortcuts until it closes; exposed pointer controls remain live.
@@ -26050,18 +26049,20 @@ class Component extends DCLogic {
 
   /**
    * IS THE MAP COVERED? Then a frame does all it does but draw (`_tick`), and the picture that was there stays. A box over the whole page
-   * (`openModal`, a legal page's too, and the sheet of `confirmPlayFrom`) lies on a ground that dims the map; a phone's open panel leaves 12 %
-   * of the width. WHY: seen from far out (a panel opened during the first flight stops it there) a picture under such a box took the browser 0.7
-   * to 1.8 s on a machine without a graphics card, its own work and not a script's: the page stood still for 6.5 s and the box came after 4.9 s.
+   * (`openModal`, a legal page's too, and the sheet of `confirmPlayFrom`) lies on a ground that dims the map. WHY: seen from far out (a panel
+   * opened during the first flight stops it there) a picture under such a box took the browser 0.7 to 1.8 s on a machine without a graphics
+   * card, its own work and not a script's: the page stood still for 6.5 s and the box came after 4.9 s.
+   * NOT A PHONE'S OPEN PANEL, though it leaves the map 12 % of the width: a drawn frame does more there than its picture. It hides a look's way
+   * back (`_drawLight`), which stands over the panel, and rings the open card's place (`_lastSessionRings`); undrawn, both were left behind.
    * The camera, the roll and its clock go on, so the first frame after the cover draws the map as it stands; whatever takes the cover away
    * changes the page, which wakes a sleeping map ("dom").
    * `_bare`: the canvas holds no whole picture (a new size, a context that came back, the map still coming up), so one is owed, covered or not,
-   * and one only: the map comes up whole in it (`_mapComesUp`), a light goes out in it as a phone's drawer opens (`applyDeckVisibility`). Behind a legal page's box the camera waits in the start view (`_legalHold`, in
+   * and one only: the map comes up whole in it (`_mapComesUp`). Behind a legal page's box the camera waits in the start view (`_legalHold`, in
    * `updateCamera`): the picture stands where the page's outline of the map stood, and the box gone the way in is flown as on the front page.
    * What a drawn frame says besides its picture is said by a covered one too (`_liftNow`); the lights on the ways stand (`_wayRaf`).
    * Pinned by e2e/journeys/map-covered.spec.ts.
    */
-  _mapCovered() { return this.modalRef?.current?.style.display === "flex" || !!this._playConfirmClose || !!this.deckShown && this.isMobile(); }
+  _mapCovered() { return this.modalRef?.current?.style.display === "flex" || !!this._playConfirmClose; }
 
   resize() {
     this._bare = true; this.requestFrame("resize");   // (SLEEP1) a canvas given a new size is blank until a frame draws it
