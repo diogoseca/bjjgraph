@@ -232,7 +232,7 @@
       {
         "counter": "Opponent grabs their own belt or gi pants to prevent arm isolation",
         "effectiveness": "High",
-        "your_response": "Use your head and shoulder to drive their elbow away from their body while using your near hand to pry their grip open. Alternatively, transition to Americana or maintain control and wait for grip fatigue.",
+        "your_response": "Use your head and shoulder to drive their elbow away from their body while using your near hand to pry their grip open. Stop the moment it opens. Alternatively, transition to Americana or maintain control and wait for grip fatigue.",
         "targets_outcome": "Side Control/Top"
       },
       {
@@ -386,7 +386,7 @@
       },
       {
         "question": "Side Control Kimura, they grip their belt or pants: what do you do?",
-        "answer": "Use head and shoulder pressure to drive their elbow away from their body while using your near hand to pry or break their defensive grip. If the grip is very strong, maintain control and wait for grip fatigue while applying chest pressure to prevent hip escape. Alternatively, you can transition to alternative submissions like the Americana which works well when they're holding their own gi, or use the control time to advance position. Never force the grip break explosively as this can injure fingers or wrists.",
+        "answer": "Use head and shoulder pressure to drive their elbow away from their body while using your near hand to pry or break their defensive grip. Stop the moment the grip opens, so that the arm does not shoot into the lock. If the grip is very strong, maintain control and wait for grip fatigue while applying chest pressure to prevent hip escape. Alternatively, you can transition to alternative submissions like the Americana which works well when they're holding their own gi, or use the control time to advance position. Never force the grip break explosively as this can injure fingers or wrists.",
         "safety_critical": false,
         "answer_line": "Pry grip, or switch Americana",
         "distractors": {

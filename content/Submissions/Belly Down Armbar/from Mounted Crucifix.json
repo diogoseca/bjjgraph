@@ -364,9 +364,9 @@
       },
       {
         "question": "What grip break beats clasped hands in the belly down armbar from mounted crucifix?",
-        "answer": "From belly down, grip break by peeling toward the pinky-finger side of their clasped hands while simultaneously driving your hips down. The hip extension force applied through your pelvic fulcrum far exceeds their grip strength, especially when directed against the weakest axis of their clasp. Alternatively, maintain position and apply slow, progressive pressure—their grip will fatigue before your hip drive does. Avoid jerking or explosive breaks, which risk sudden uncontrolled hyperextension once the grip fails: the moment the hands come apart, stop pressing.",
+        "answer": "From belly down, open the grip by peeling toward the pinky-finger side of their clasped hands, the weakest axis of their clasp, with your hips still. Alternatively, hold the position without pressing and wait—their grip will tire before you do. Avoid jerking or explosive breaks, which risk sudden uncontrolled hyperextension once the grip fails: the moment the hands come apart, stop pressing.",
         "safety_critical": false,
-        "answer_line": "Peel pinky-side, drive hips down",
+        "answer_line": "Peel pinky-side, hips stay still",
         "distractors": {
           "plausible": [
             "Pry from the thumb-side grip",

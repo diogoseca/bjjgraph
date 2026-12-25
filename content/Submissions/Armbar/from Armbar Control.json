@@ -232,7 +232,7 @@
       {
         "counter": "Grip fighting: opponent clasps hands together (palm-to-palm or S-grip) to prevent arm extension",
         "effectiveness": "Medium",
-        "your_response": "Attack the grip with figure-four wrist control, peel fingers with one hand while maintaining hip pressure, or apply slow hip pressure to tire their grip, and stop the moment it opens. Alternatively, switch to a bicep slicer by driving your wrist into their forearm crease.",
+        "your_response": "Attack the grip with figure-four wrist control, peel fingers with one hand, or wait with your hips still until their grip tires, and stop the moment it opens. Alternatively, switch to a bicep slicer by driving your wrist into their forearm crease.",
         "targets_outcome": "Armbar Control/Top"
       },
       {
@@ -320,8 +320,8 @@
       },
       {
         "question": "Armbar Control, they S-grip: what do you use first to break it?",
-        "answer": "Attack the grip systematically: first, maintain hip bridge pressure to fatigue their grip over 5-10 seconds. If that fails, use one hand to peel their top hand's fingers while the other hand maintains wrist control. You can also wedge your wrist into the crease of their elbow to create a bicep slicer threat that forces them to release. A fourth option is switching to figure-four grip control and using rotational torque rather than linear extension to break the clasp. The moment the grip opens, stop: the arm must not shoot straight.",
-        "answer_line": "Bridge pressure to fatigue grip",
+        "answer": "Attack the grip systematically: first, keep your hips still under the elbow and let their grip tire for 5-10 seconds. If that fails, use one hand to peel their top hand's fingers while the other hand maintains wrist control. You can also wedge your wrist into the crease of their elbow to create a bicep slicer threat that forces them to release. A fourth option is switching to figure-four grip control and using rotational torque rather than linear extension to break the clasp. The moment the grip opens, stop: the arm must not shoot straight.",
+        "answer_line": "Hips still, let their grip tire",
         "distractors": {
           "plausible": [
             "Sit up and punch the grip apart",

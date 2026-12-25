@@ -219,7 +219,7 @@
       {
         "counter": "Clasp hands together to prevent shoulder rotation during finish",
         "effectiveness": "Low",
-        "your_response": "Walk hips toward their head to increase the angle, making the clasped hands position unsustainable. Use your near hand to attack the grip by prying fingers or wrist-controlling to break the clasp. Apply steady incremental pressure rather than trying to force through the defense.",
+        "your_response": "Walk your hips slowly toward their head to a better angle and hold there. Use your near hand to open the clasp by prying the fingers or controlling the wrist. Never force it with the lock: stop the moment it opens, and go on slowly after that.",
         "targets_outcome": "Russian Leg Lasso/Bottom"
       }
     ],
@@ -405,7 +405,7 @@
       },
       {
         "question": "They clasp their hands to block the omoplata rotation — what adjustment secures the finish?",
-        "answer": "Walk your hips incrementally toward the opponent's head to increase the rotation angle, which makes the clasped hands position progressively harder to maintain as the leverage increases. Simultaneously use your near hand to attack the grip by prying at their wrist or fingers to break the clasp. You can also use a wrist-control technique by gripping their clasping hand and pulling it away while the lock stays still. Never force it with the lock: the moment the clasp opens, stop, and lean forward slowly only after that.",
+        "answer": "Walk your hips slowly toward the opponent's head to a better angle and hold there. Then use your near hand to attack the grip by prying at their wrist or fingers to break the clasp. You can also use a wrist-control technique by gripping their clasping hand and pulling it away while the lock stays still. Never force it with the lock: the moment the clasp opens, stop, and lean forward slowly only after that.",
         "safety_critical": false,
         "answer_line": "Walk hips up, break the clasp",
         "distractors": {

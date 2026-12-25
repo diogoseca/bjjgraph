@@ -225,7 +225,7 @@
       {
         "counter": "Gripping own belt, shorts, or opposite wrist to resist the paint",
         "effectiveness": "Medium",
-        "your_response": "Walk their elbow further from their body using hip pressure and your figure-four leverage to overextend the grip chain. Alternatively, release and attack the kimura by switching your grip direction, which exploits their fixed grip commitment.",
+        "your_response": "Walk their elbow slowly away from their body with your hips, without turning the arm, and stop the moment the grip opens. Alternatively, release and attack the kimura by switching your grip direction, which exploits their fixed grip commitment.",
         "targets_outcome": "Kuzure Kesa Gatame/Top"
       },
       {
@@ -378,12 +378,12 @@
       },
       {
         "question": "They grab their belt to stop your Kuzure Kesa Gatame Americana — how do you break the grip?",
-        "answer": "Rather than fighting the grip directly with arm strength, use your hip pressure and figure-four leverage to walk their elbow progressively away from their body. As the distance between their hand and belt increases, the grip becomes mechanically unsustainable and breaks under positional pressure. Alternatively, switch your attack angle to the kimura by reversing your grip direction, which exploits their fixed grip commitment by attacking the shoulder from the opposite rotation.",
+        "answer": "Rather than fighting the grip directly with arm strength, use your hips to walk their elbow slowly away from their body, without turning the arm. As the distance between their hand and belt increases, the grip opens. Stop at that moment, so that the arm does not shoot into the lock. Alternatively, switch your attack angle to the kimura by reversing your grip direction, which exploits their fixed grip commitment by attacking the shoulder from the opposite rotation.",
         "safety_critical": false,
         "answer_line": "Walk elbow away from body",
         "distractors": {
           "plausible": [
-            "Strip the belt grip with fingers",
+            "Jerk the wrist off the belt",
             "Wait for their grip to tire"
           ],
           "trap": [

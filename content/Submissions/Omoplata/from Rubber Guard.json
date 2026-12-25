@@ -239,7 +239,7 @@
       {
         "counter": "Grab own belt or pants to prevent arm extension and block the shoulder rotation",
         "effectiveness": "Medium",
-        "your_response": "Use both hands to pry the defensive grip open by attacking the fingers or wrist. Alternatively, apply a wrist lock threat on the gripping hand to force the release, then immediately re-establish finishing pressure.",
+        "your_response": "Use both hands to pry the defensive grip open by attacking the fingers or wrist. Alternatively, apply a wrist lock threat on the gripping hand to force the release. Stop when the grip opens, then go on slowly.",
         "targets_outcome": "Rubber Guard/Bottom"
       }
     ],

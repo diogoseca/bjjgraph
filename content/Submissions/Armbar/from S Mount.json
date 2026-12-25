@@ -107,7 +107,7 @@
     },
     {
       "variation_name": "Spinning Armbar from S Mount",
-      "description": "When opponent partially defends the standard finish by turning toward you, rotate your body 180 degrees to attack the arm from the opposite angle. This variation uses momentum and angle change to overcome grip defense.",
+      "description": "When opponent partially defends the standard finish by turning toward you, rotate your body 180 degrees to attack the arm from the opposite angle. This variation uses the change of angle, not momentum. If they hold a grip, open it before you turn: if it breaks during the turn, the arm shoots straight.",
       "when_to_use": "When opponent turns into you and begins to stack, making the standard lean-back finish difficult"
     },
     {
@@ -204,7 +204,7 @@
       {
         "step_number": 5,
         "action": "Break defensive grips",
-        "description": "If the opponent has clasped their hands together or gripped their own collar, break the grip before attempting extension. Use a figure-four grip on their wrist and peel their hands apart by rotating toward their thumb side. Alternatively, stack their hands toward their face while driving your hips forward to create the angle that makes grip maintenance impossible.",
+        "description": "If the opponent has clasped their hands together or gripped their own collar, break the grip before attempting extension. Use a figure-four grip on their wrist and peel their hands apart by rotating toward their thumb side. Alternatively, stack their hands toward their face while driving your hips forward to create the angle that makes grip maintenance impossible. The moment the grip opens, stop: the arm must not shoot straight.",
         "timing": "3-5 seconds if grip breaking is needed"
       },
       {
@@ -224,7 +224,7 @@
       {
         "counter": "Opponent clasps hands together or grips own collar to prevent arm extension",
         "effectiveness": "High",
-        "your_response": "Use figure-four grip break by rotating wrist toward their thumb. Alternatively, drive hips forward while stacking their gripped hands toward their face to create separation angle. If grip is very strong, switch to mounted triangle by threading your leg under their neck.",
+        "your_response": "Use figure-four grip break by rotating wrist toward their thumb. Alternatively, drive hips forward while stacking their gripped hands toward their face to create separation angle. The moment the grip opens, stop: the arm must not shoot straight. If grip is very strong, switch to mounted triangle by threading your leg under their neck.",
         "targets_outcome": "S Mount/Top"
       },
       {

@@ -250,7 +250,7 @@
       {
         "counter": "Opponent grabs own belt, lapel, or shorts to anchor against rotational pressure",
         "effectiveness": "High",
-        "your_response": "Strip the grip by driving their elbow higher toward their head first, then peel their fingers using your threading hand while maintaining wrist control. Alternatively, switch to the high-elbow variation to bypass the anchor point.",
+        "your_response": "Strip the grip by driving their elbow higher toward their head first, then peel their fingers using your threading hand while maintaining wrist control. Stop the moment the grip opens. Alternatively, switch to the high-elbow variation to bypass the anchor point.",
         "targets_outcome": "3-4 Mount/Top"
       },
       {
@@ -427,7 +427,7 @@
       },
       {
         "question": "They grab their own belt to block your Americana rotation—how do you strip it and finish?",
-        "answer": "First, drive their elbow higher toward their head rather than continuing to paint toward the hip—this changes the angle and may break the grip by exceeding their reach to the belt. If that fails, use your threading hand to peel their fingers off the belt one at a time while maintaining your wrist control grip. You can also switch to the high-elbow Americana variation, positioning the elbow above their head rather than painting toward the hip, which attacks the shoulder from a different angle that the belt grip cannot protect. If the grip remains unbreakable, abandon the Americana and transition to an armbar or Kimura, using the arm extension created by their reaching as the entry point.",
+        "answer": "First, drive their elbow higher toward their head rather than continuing to paint toward the hip—this changes the angle and may open the grip by exceeding their reach to the belt. Go slowly and stop the moment it opens. If that fails, use your threading hand to peel their fingers off the belt one at a time while maintaining your wrist control grip. You can also switch to the high-elbow Americana variation, positioning the elbow above their head rather than painting toward the hip, which attacks the shoulder from a different angle that the belt grip cannot protect. If the grip remains unbreakable, abandon the Americana and transition to an armbar or Kimura, using the arm extension created by their reaching as the entry point.",
         "safety_critical": false,
         "answer_line": "Peel fingers or raise the elbow",
         "distractors": {

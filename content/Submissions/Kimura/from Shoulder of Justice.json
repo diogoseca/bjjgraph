@@ -328,12 +328,12 @@
       },
       {
         "question": "Your opponent clasps their hands together to defend the kimura grip—what is your primary response?",
-        "answer": "Step your far leg over their head and transition to a belly-down kimura finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater rotational leverage against their clasped grip. The belly-down position uses your hip extension and full body weight to break even the strongest defensive grip, whereas the side position relies primarily on upper body torque which is insufficient against a determined clasp. Go slowly, and stop the moment the hands come apart: otherwise the arm shoots into the lock.",
+        "answer": "Step your far leg over their head and transition to a belly-down kimura finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater rotational leverage against their clasped grip. The belly-down position opens even a strong grip with a slow hip extension, whereas the side position relies primarily on the strength of your arms. Go slowly, and stop the moment the hands come apart: otherwise the arm shoots into the lock.",
         "safety_critical": false,
         "answer_line": "Step over, finish belly-down",
         "distractors": {
           "plausible": [
-            "Pry their clasped hands apart",
+            "Rip their clasped hands apart",
             "Crank harder from the side"
           ],
           "trap": [

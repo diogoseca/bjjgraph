@@ -154,7 +154,7 @@
       "Step over decisively and settle weight immediately — hesitation during the transition creates escape windows for granby rolls and sit-throughs",
       "Maintain hip-to-elbow connection in the prone position to create the fulcrum needed for effective hyperextension pressure",
       "Pinch knees together in belly-down position to create a vice that prevents arm extraction even against strong retraction attempts",
-      "Finish with controlled back arching and wrist pull rather than explosive jerking — body weight provides the primary force vector"
+      "Finish with controlled back arching and wrist pull rather than explosive jerking — the arch gives all the force you need, not your weight on the arm"
     ],
     "setup_requirements": [
       "Established turtle top control with chest pressure on opponent's upper back limiting their mobility",
@@ -223,7 +223,7 @@
       {
         "counter": "Clasping hands together in gable grip or S-grip to prevent arm extension once belly-down is established",
         "effectiveness": "Medium",
-        "your_response": "Walk your hips closer to their elbow to shorten the lever arm and increase breaking pressure on the grip. Use your legs to pry at their clasped hands by inserting a foot between their arms. Alternatively, rotate their wrist to attack the grip at its weakest angle, or threaten a wristlock on the gripping hand to force release. The moment the grip opens, stop: the arm must not shoot straight.",
+        "your_response": "Walk your hips closer to their elbow and keep them still there. Use your legs to pry at their clasped hands by inserting a foot between their arms. Alternatively, rotate their wrist to attack the grip at its weakest angle, or threaten a wristlock on the gripping hand to force release. The moment the grip opens, stop: the arm must not shoot straight.",
         "targets_outcome": "Turtle/Top"
       },
       {
@@ -415,7 +415,7 @@
       },
       {
         "question": "They clasp their hands during your belly-down finish from turtle—how do you break the grip?",
-        "answer": "First, walk your hips closer to their elbow to shorten the lever arm, which dramatically increases breaking pressure on the clasped grip. Second, try inserting a foot between their arms to mechanically pry the grip apart using leg strength rather than arm strength. Third, rotate their wrist slightly to attack the grip at its weakest rotational angle. You can also threaten a wristlock on the free hand to force them to release voluntarily. Never attempt to simply overpower the grip by pulling harder with your arms — your legs and body positioning are far stronger grip-breaking tools. The moment the grip opens, stop: the arm must not shoot straight.",
+        "answer": "First, walk your hips closer to their elbow and keep them still there, so that the arm has little room to move. Second, try inserting a foot between their arms to mechanically pry the grip apart using leg strength rather than arm strength. Third, rotate their wrist slightly to attack the grip at its weakest rotational angle. You can also threaten a wristlock on the free hand to force them to release voluntarily. Never attempt to simply overpower the grip by pulling harder with your arms — your legs and body positioning are far stronger grip-breaking tools. The moment the grip opens, stop: the arm must not shoot straight.",
         "safety_critical": false,
         "answer_line": "Walk hips in, insert foot to pry",
         "distractors": {

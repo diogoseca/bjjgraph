@@ -218,7 +218,7 @@
       {
         "counter": "Grab own shorts or belt with trapped hand to anchor wrist against rotation",
         "effectiveness": "Medium",
-        "your_response": "Increase chest pressure to limit anchoring capability, then use circular figure-four motion at changing angles the grip cannot sustain, or bump their gripping hand free with your knee",
+        "your_response": "Increase chest pressure to limit anchoring capability, then hold the figure-four still and peel the grip, or bump their gripping hand free with your knee; stop the moment it opens",
         "targets_outcome": "Quarter Guard/Top"
       },
       {
@@ -416,9 +416,9 @@
       },
       {
         "question": "Your opponent grabs their own shorts to anchor against the rotation—how do you break this defense?",
-        "answer": "Address the shorts grip by first increasing your chest pressure to limit their ability to maintain the anchor. Then use a circular motion with the figure-four, arcing the wrist in a wider circle that creates changing angles the static shorts grip cannot sustain. You can also bump their gripping hand free with your knee or hip. If the grip persists, consider transitioning to an americana by switching the rotational direction.",
+        "answer": "Address the shorts grip by first increasing your chest pressure to limit their ability to maintain the anchor. Then hold the figure-four still and peel the fingers off the shorts. You can also bump their gripping hand free with your knee or hip. Stop the moment the grip opens, so that the arm does not shoot into the lock. If the grip persists, consider transitioning to an americana by switching the rotational direction.",
         "safety_critical": false,
-        "answer_line": "More chest pressure, circle grip",
+        "answer_line": "Chest pressure, then peel the grip",
         "distractors": {
           "plausible": [
             "Pull straight through harder",

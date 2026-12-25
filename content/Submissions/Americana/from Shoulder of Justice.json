@@ -213,7 +213,7 @@
       {
         "step_number": 6,
         "action": "Adjust hip angle to maximize rotational force",
-        "description": "As you paint the hand toward the mat, shift your hips slightly toward the opponent's legs to increase the rotational vector on their shoulder. This subtle hip adjustment adds significant force to the paint motion without requiring additional arm strength. Your body weight should now be driving through both the shoulder pressure point at the jaw and the rotational force through the figure-four grip simultaneously.",
+        "description": "As you paint the hand toward the mat, shift your hips slightly toward the opponent's legs to increase the rotational vector on their shoulder. This subtle hip adjustment adds significant force to the paint motion without requiring additional arm strength. Your weight stays on their upper body and not on the lock, while your hips turn the figure-four slowly.",
         "timing": "Continuous during paint motion"
       },
       {
@@ -382,7 +382,7 @@
       },
       {
         "question": "In Shoulder of Justice they bridge and roll during the paint — what prevents the escape?",
-        "answer": "Post your far knee wider to stabilize your base against the bridge force and drop your hips heavier onto their near hip line. Do not fight the bridge directly — ride it while maintaining your figure-four grip and elbow pin. As the opponent returns to the mat after the bridge exhausts, resume the paint motion as slowly as before. If they continue rolling, follow to north-south while keeping the figure-four locked, as the grip translates well to the north-south angle.",
+        "answer": "Post your far knee wider to stabilize your base against the bridge force and drop your hips heavier onto their near hip line. Do not fight the bridge directly — ride it while maintaining your figure-four grip and elbow pin. As the opponent returns to the mat after the bridge exhausts, resume the paint motion as slowly as before. If they continue rolling, follow to north-south with the figure-four closed but without turning the arm, as the grip translates well to the north-south angle.",
         "safety_critical": false,
         "answer_line": "Post wide, ride the bridge",
         "distractors": {

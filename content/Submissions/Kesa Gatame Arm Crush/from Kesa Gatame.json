@@ -142,7 +142,7 @@
     "key_principles": [
       "Maintain heavy kesa gatame pressure throughout the entire submission sequence—never sacrifice positional control for the finish",
       "Eliminate all slack from the trapped arm before applying hip pressure to the elbow, ensuring maximum force transfer through the fulcrum",
-      "Use skeletal alignment and body weight rather than muscular effort to generate crushing pressure, allowing sustained application without fatigue",
+      "Use skeletal alignment rather than muscular effort to build the pressure slowly, which lets you hold it without fatigue",
       "Control the wrist with both hands when possible to prevent the opponent from rotating their forearm and relieving elbow pressure",
       "Drive the hips forward into the elbow rather than pulling the arm backward, maintaining base and preventing sweeps during the finish",
       "Apply pressure gradually and progressively, building the crush over several seconds rather than jerking or spiking for safety and control"
@@ -194,7 +194,7 @@
       {
         "step_number": 7,
         "action": "Complete the Finish",
-        "description": "Keep your hips where they are and wait for the tap. If they resist, keep the hip fulcrum and add no force or torque. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while the arm crush stays on.",
+        "description": "Keep your hips where they are and wait for the tap. If they resist, keep the hip fulcrum and add no force or torque. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while you hold the arm without any pressure on the elbow.",
         "timing": "Hold; let go at once at the tap"
       }
     ],
@@ -386,7 +386,7 @@
       },
       {
         "question": "How do you set up the arm crush when they defend the americana from kesa gatame?",
-        "answer": "When the opponent defends the americana by straightening their arm and keeping it rigid to prevent the figure-four, this defensive response directly enables the arm crush. Their straight arm is exactly what you need—immediately transition from the americana grip to two-on-one wrist control, walk their now-extended elbow to your hip fulcrum, and apply the crush. The submission chain creates a dilemma: bending the arm to defend the crush exposes the americana, while straightening to defend the americana exposes the crush. Alternate between both threats to overwhelm their defensive decision-making.",
+        "answer": "When the opponent defends the americana by straightening their arm and keeping it rigid to prevent the figure-four, this defensive response directly enables the arm crush. Their straight arm is exactly what you need—immediately transition from the americana grip to two-on-one wrist control, walk their now-extended elbow to your hip fulcrum, and press very slowly: a straight arm has hardly any way left. The submission chain creates a dilemma: bending the arm to defend the crush exposes the americana, while straightening to defend the americana exposes the crush. Alternate between both threats to overwhelm their defensive decision-making.",
         "safety_critical": false,
         "answer_line": "Straight-arm defense feeds the crush",
         "distractors": {

@@ -141,7 +141,7 @@
     },
     {
       "variation_name": "Grip-Peel to Finish",
-      "description": "When the opponent grabs their own belt, pants, or opposite wrist to block the Kimura rotation, use your posting hand to attack the weakest link in their defensive chain—typically the fingers of the gripping hand. Peel one finger at a time while maintaining rotational tension with the figure-four, then complete the finish once the grip breaks.",
+      "description": "When the opponent grabs their own belt, pants, or opposite wrist to block the Kimura rotation, use your posting hand to attack the weakest link in their defensive chain—typically the fingers of the gripping hand. Peel one finger at a time while the figure-four stays still, stop the moment the grip opens, and finish slowly after that.",
       "when_to_use": "When opponent establishes a connected defensive grip that blocks the rotational finish"
     }
   ],
@@ -315,7 +315,7 @@
       },
       {
         "question": "Your opponent grabs their own belt to block the Kimura rotation—what are your two best responses?",
-        "answer": "First, use your posting hand to peel their defensive grip one finger at a time while maintaining rotational tension through the figure-four. Second, abandon the Kimura rotation and step over their head to transition to an armbar, using their connected grip defense as the setup for the arm extension. Recognizing that their grip defense opens other submission pathways is more effective than trying to power through the block.",
+        "answer": "First, use your posting hand to peel their defensive grip one finger at a time while the figure-four stays still, so that the shoulder does not jump when the grip opens. Second, abandon the Kimura rotation and step over their head to transition to an armbar, using their connected grip defense as the setup for the arm extension. Recognizing that their grip defense opens other submission pathways is more effective than trying to power through the block.",
         "safety_critical": false,
         "answer_line": "Peel fingers or switch to armbar",
         "distractors": {

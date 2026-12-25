@@ -214,7 +214,7 @@
       {
         "counter": "Clasping hands together in gable grip defense after figure-four is established",
         "effectiveness": "Medium",
-        "your_response": "Drive the captured elbow toward the mat to stretch the gable grip while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is weakest. If the grip holds, transition to a sweep using the kimura control as an off-balancing handle.",
+        "your_response": "Drive the captured elbow toward the mat to stretch the gable grip while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is weakest. Stop the moment the grip opens, so that the arm does not shoot into the lock. If the grip holds, transition to a sweep using the kimura control as an off-balancing handle.",
         "targets_outcome": "Knee Shield Half Guard/Bottom"
       },
       {
@@ -332,7 +332,7 @@
       },
       {
         "question": "They clasp a gable grip to defend your knee shield Kimura: how do you break through?",
-        "answer": "Drive the captured elbow toward the mat to stretch the gable grip at its weakest point while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is lowest. You can also use your knee shield to push and off-balance them, disrupting their grip connection. If the grip will not break, transition to using the kimura control as a sweep handle rather than forcing the finish.",
+        "answer": "Drive the captured elbow toward the mat to stretch the gable grip at its weakest point while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is lowest. You can also use your knee shield to push and off-balance them, disrupting their grip connection. Stop the moment the grip opens, so that the arm does not shoot into the lock. If the grip will not break, transition to using the kimura control as a sweep handle rather than forcing the finish.",
         "safety_critical": false,
         "answer_line": "Drive elbow down, walk to fingers",
         "distractors": {

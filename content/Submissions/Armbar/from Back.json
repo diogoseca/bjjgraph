@@ -240,7 +240,7 @@
       {
         "counter": "Opponent grabs their own collar or gi to create a frame",
         "effectiveness": "Low",
-        "your_response": "This defense actually helps you by keeping their arm extended. Simply control the wrist and proceed with the armbar. Their grip on the collar won't prevent the elbow from hyperextending once you establish proper position.",
+        "your_response": "This defense often keeps their arm half extended for you. Control the wrist, keep your hips still and peel the grip first: if it breaks under your hips, the arm shoots straight. Then extend slowly, until the arm is straight or gives no more.",
         "targets_outcome": "game-over"
       }
     ],
