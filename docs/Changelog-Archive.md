@@ -29723,7 +29723,7 @@ Quartz's Description plugin puts every description through the rule it needs for
 
 ## v1.427.3 — Every joint lock says where the pressure ends (page texts, 25 Dec 2026)
 
-Corrected texts on 220 submission pages. No name of a page, address, edge, probability or outcome changes, no question changes, and every card keeps its key, so a player's record stays with it.
+Corrected texts on 223 submission pages. No name of a page, address, edge, probability or outcome changes, no question changes, and every card keeps its key, so a player's record stays with it.
 
 **The attacker: joints, legs and the spine.** Every one of these pages now has a step that says where the movement ends, in the words of that lock. An arm or a knee: when it is straight, or when it gives no more before that, whichever comes first; if it is straight already, no push at all. A shoulder, a wrist, the groin, the back: at the first firm resistance. A heel hook or a toe hold: when the slack is gone, because a twisted leg gives hardly any warning. From there: hold, add nothing, wait for the tap, let go at once. Cards, timings and summaries that said otherwise ("until they tap", "past its natural range", "1-3 seconds to finish") say the same now.
 
@@ -29741,6 +29741,6 @@ Corrected texts on 220 submission pages. No name of a page, address, edge, proba
 
 **A sound of distress is a tap.** Cards that listed a cry among the signs that a lock is close, and then held on, now let go.
 
-**Wrong choices.** 36 of them were the right thing to do, or became it with these texts ("Same pace as in training", "Release grip and reset position"), and were exchanged. On 99 cards the right short answer itself is another one than before, wholly or in half.
+**Wrong choices.** 36 of them were the right thing to do, or became it with these texts ("Same pace as in training", "Release grip and reset position"), and were exchanged. On 101 cards the right short answer itself is another one than before, wholly or in half.
 
 Two escape cards have a new name, because the old one was the turn against the twist (Outside Heel Hook from Saddle, Estima Lock from Estima Lock Control). Both keep their old key.
