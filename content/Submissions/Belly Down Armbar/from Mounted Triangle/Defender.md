@@ -69,7 +69,7 @@ description: "A grip on your wrist warns of the Belly Down Armbar from Mounted T
       "name": "What defenses remain during the rotation, before the attacker reaches belly down?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three primary options exist during rotation: first, aggressively retract the elbow by bending the arm and pulling it tight to the ribcage; second, bridge explosively into the direction of the rotation to disrupt the attacker's base and prevent completion; third, turn your body into the attacker and follow their rotational momentum to prevent them from reaching prone position and scramble to recover guard. All three become ineffective once belly-down is established."
+        "text": "Three primary options exist during rotation: first, aggressively retract the elbow by bending the arm and pulling it tight to the ribcage; second, bridge explosively into the direction of the rotation to disrupt the attacker's base and prevent completion; third, turn your body into the attacker and follow their rotational momentum to prevent them from reaching prone position and scramble to recover guard. All three come too late once belly-down is established: then tap."
       }
     },
     {
@@ -223,7 +223,7 @@ Defending the belly down armbar from mounted triangle requires recognizing the t
 <p class="section-subtitle">What are the key principles for defending Belly Down Armbar from Mounted Triangle?</p>
 
 - Recognize wrist control as the primary indicator that the belly down transition is imminent
-- Defend before the rotation completes - once belly down, escape probability drops dramatically
+- Defend before the rotation completes - once they are belly down with their hips on your elbow, tap
 - Keep the trapped elbow bent and tight to your body to prevent the arm from straightening during rotation
 - Use explosive bridging during the rotation phase when the attacker's base is most compromised
 - Grip your own wrist or lapel with the trapped hand to create secondary defense against arm extension
@@ -339,7 +339,7 @@ Partner establishes mounted triangle and alternates between triangle choke attem
 Partner initiates belly down rotation at 50% speed. Defender practices retracting the elbow, gripping own wrist for reinforcement, and maintaining the bent arm position throughout the rotation attempt. Focus on keeping the arm bent against progressive resistance.
 
 **Phase 3: Escape Timing** - Explosive defensive responses during the rotation phase
-Partner attempts full-speed rotation while defender practices bridging into the rotation and turning into the attacker. Develop timing for when bridges are most effective during the transition. Practice both successful prevention and graceful tap recognition when prevention fails.
+Partner rotates at a controlled speed and stops before the arm is straight, while the defender practices bridging into the rotation and turning into the attacker. Develop timing for when bridges are most effective during the transition. Practice both successful prevention and graceful tap recognition when prevention fails.
 
 **Phase 4: Live Situational Defense** - Full resistance defense from mounted triangle
 Start in mounted triangle bottom against a partner who may attempt triangle choke, standard armbar, or belly down armbar. Defender must read the attack, select appropriate defense, and either escape or tap safely. Progressive resistance up to full competition intensity.

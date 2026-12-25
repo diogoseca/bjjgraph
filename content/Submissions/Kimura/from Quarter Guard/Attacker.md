@@ -77,7 +77,7 @@ description: "On top of Quarter Guard, your Kimura waits for their underhook or 
       "name": "What anatomical structure does the Kimura from Quarter Guard primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura primarily attacks the shoulder joint, specifically targeting the rotator cuff complex including the supraspinatus, infraspinatus, teres minor, and subscapularis muscles, the glenoid labrum, and the shoulder capsule through forced internal rotation that exceeds the joint's natural range of motion."
+        "text": "The Kimura primarily attacks the shoulder joint, specifically targeting the rotator cuff complex including the supraspinatus, infraspinatus, teres minor, and subscapularis muscles, the glenoid labrum, and the shoulder capsule through internal rotation to the end of the joint's range of motion."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "On top of Quarter Guard, your Kimura waits for their underhook or 
       "name": "Quarter guard Kimura: they bridge toward the trapped arm mid-finish—how do you keep control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Widen your base by stepping your far leg out while keeping your near knee tight to their hip. Drop your weight heavily through your chest onto their upper body to flatten them back down. If the bridge continues despite weight adjustment, follow the roll direction and maintain the grip—you can finish the kimura from the resulting position or transition to side control with the grip intact."
+        "text": "Widen your base by stepping your far leg out while keeping your near knee tight to their hip. Drop your weight heavily through your chest onto their upper body to flatten them back down. If the bridge continues despite weight adjustment, follow the roll with the grip closed but without turning the arm—you can finish the kimura slowly from the resulting position or transition to side control with the grip intact."
       }
     },
     {
@@ -296,7 +296,7 @@ Attacking the Kimura from Quarter Guard requires integrating submission mechanic
 3. **Thread arm for figure-four grip**: Slide your crossface-side arm underneath the bottom player's trapped forearm from the outside, threading between their arm and their torso. Connect your threading hand to your own wrist that holds their wrist, establishing the complete figure-four configuration with your forearm pressing against the back of theirs. (Timing: 1-2 seconds for clean threading without rushing)
 4. **Pin the elbow to your hip**: Drive the bottom player's captured elbow tight against your hip bone using the figure-four grip, creating a fixed fulcrum point. This pinning action prevents them from straightening the arm and establishes the mechanical advantage needed for rotational finishing pressure. (Timing: Immediate after figure-four locks)
 5. **Establish finishing angle**: Shift your body weight slightly toward the bottom player's head while keeping your chest heavy on their upper body. This angle adjustment opens the rotational path needed to drive their wrist toward the mat while maintaining control over their torso and preventing escape. (Timing: 1-2 seconds for weight redistribution)
-6. **Apply controlled rotational pressure**: Using hip rotation and body weight rather than arm strength alone, drive the bottom player's wrist in a paintbrush arc toward the mat down by their hip and lower back, behind their body. Maintain the elbow pin throughout the rotation as the shoulder enters progressively deeper internal rotation toward the submission finish. (Timing: 3-5 seconds of slow progressive rotation in training)
+6. **Apply controlled rotational pressure**: Using hip rotation and body weight rather than arm strength alone, drive the bottom player's wrist in a paintbrush arc toward the mat down by their hip and lower back, behind their body. Maintain the elbow pin throughout the rotation as the shoulder enters progressively deeper internal rotation toward the submission finish. (Timing: 3-5 seconds of slow progressive rotation)
 7. **Complete the finish and release on tap**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. Keep your base wide and weight heavy through the final phase to resist any last-attempt bridge escapes. Release immediately upon feeling or hearing the tap signal and return the arm gently to neutral position. (Timing: Immediate release upon tap signal)
 
 
@@ -322,9 +322,9 @@ Attacking the Kimura from Quarter Guard requires integrating submission mechanic
 <p class="section-subtitle">How might your opponent defend against Kimura from Quarter Guard?</p>
 
 - **Straighten the arm to prevent figure-four lock from closing** (Effectiveness: High) - Your Response: Maintain wrist grip and use chest pressure to drive the arm back into bent position, or transition to straight armbar since their extended arm is now vulnerable to hyperextension → Leads to [[Positions/Quarter Guard]]
-- **Grab own shorts or belt with trapped hand to anchor wrist against rotation** (Effectiveness: Medium) - Your Response: Increase chest pressure to limit anchoring capability, then use circular figure-four motion at changing angles the grip cannot sustain, or bump their gripping hand free with your knee → Leads to [[Positions/Quarter Guard]]
-- **Bridge and roll toward the trapped arm to disrupt base and break grip** (Effectiveness: Medium) - Your Response: Widen base by stepping far leg out and dropping weight through chest onto upper body to flatten opponent back down, or follow the roll direction maintaining grip to finish from new angle → Leads to [[Positions/Half Guard]]
-- **Turn aggressively into attacker to reduce available rotational angle** (Effectiveness: Low) - Your Response: Increase crossface pressure to flatten them back or follow their rotation to maintain the finishing angle, adjusting your hip position to preserve the rotational path as they turn → Leads to [[Positions/Half Guard]]
+- **Grab own shorts or belt with trapped hand to anchor wrist against rotation** (Effectiveness: Medium) - Your Response: Increase chest pressure to limit anchoring capability, then hold the figure-four still and peel the grip, or bump their gripping hand free with your knee; stop the moment it opens → Leads to [[Positions/Quarter Guard]]
+- **Bridge and roll toward the trapped arm to disrupt base and break grip** (Effectiveness: Medium) - Your Response: Widen base by stepping far leg out and dropping weight through chest onto upper body to flatten opponent back down, or follow the roll with the grip closed but without turning the arm, and finish slowly from the new angle once you both lie still → Leads to [[Positions/Half Guard]]
+- **Turn aggressively into attacker to reduce available rotational angle** (Effectiveness: Low) - Your Response: Increase crossface pressure to flatten them back or follow their turn with the grip closed but without turning the arm, and go on slowly once they stop → Leads to [[Positions/Half Guard]]
 
 
 </section>
@@ -360,10 +360,10 @@ Attacking the Kimura from Quarter Guard requires integrating submission mechanic
 - **Consequence**: Opponent bridges and rolls successfully, reversing position and escaping from what should be a secured submission
 - **Correction**: Maintain wide base with far leg posted and hips low throughout the finish, distributing weight across the opponent's upper body while applying rotation
 
-### 6. Rushing the rotation at competition speed during training
+### 6. Rushing the rotation
 
 - **Consequence**: Risks serious shoulder injury to training partner including rotator cuff tears and labral damage requiring months of recovery
-- **Correction**: Apply rotation over three to five seconds minimum in training, giving partner clear time to recognize the danger and tap before the shoulder reaches its limit
+- **Correction**: Apply rotation over three to five seconds minimum, giving partner clear time to recognize the danger and tap before the shoulder reaches its limit
 
 
 
@@ -382,7 +382,7 @@ Practice transitioning from crossface position to figure-four grip on a complian
 Flow from quarter guard passing pressure into kimura setup with a cooperative partner, practicing recognition of arm exposure windows during underhook attempts and framing sequences
 
 **Resistance Drilling** - Finishing against progressive defense
-Partner applies increasing resistance including straightening the arm, grabbing shorts, bridging toward trapped arm, and turning in while you maintain grip control and complete the rotation
+Partner applies increasing resistance including straightening the arm, grabbing shorts, bridging toward trapped arm, and turning in while you keep the grip closed; complete the rotation only when the partner lies still, slowly, and stop at the first firm resistance
 
 **Chain Attacks** - Kimura as part of submission sequences
 Practice transitioning between kimura, americana, and armbar when opponents defend each submission, developing the ability to flow between attacks based on defensive reactions

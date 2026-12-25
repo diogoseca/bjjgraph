@@ -356,7 +356,7 @@ Bridge explosively toward the posted leg when both of the attacker's hands are c
 ### 4. Waiting too long to tap once the wrist is pinned to the mat and rotation begins
 
 - **Consequence**: The shoulder joint can suffer partial rotator cuff tears or labral damage in less than one second of aggressive rotation. Pain signals often arrive after the damage is already done.
-- **Correction**: Once the wrist is pinned and rotation pressure begins, tap immediately if you cannot turn into the attacker within the first second. Training longevity depends on recognizing this point of no return.
+- **Correction**: Once the wrist is pinned and rotation pressure begins, tap immediately; the time to turn into the attacker is before that. Training longevity depends on recognizing this point of no return.
 
 
 

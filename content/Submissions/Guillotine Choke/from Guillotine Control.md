@@ -184,7 +184,7 @@ Strategically, the guillotine finish from control forces a binary defensive dile
 
 - **Break remaining posture and control direction**: Pull the opponent's head down toward your hip pocket on the choking side while using your shoulder a...
 
-- **Apply finishing torque**: Curl your choking wrist upward into the throat while simultaneously pulling your elbow back toward y...
+- **Apply finishing torque**: Curl your choking wrist upward into the side of the neck while simultaneously pulling your elbow bac...
 
 - **Angle adjustment for maximum compression**: Rotate your body slightly toward the choking side to optimize the angle of forearm pressure against ...
 
@@ -196,15 +196,15 @@ Strategically, the guillotine finish from control forces a binary defensive dile
 
 - **Squeezing with maximum grip strength immediately rather than applying progressive pressure**
   - Consequence: Rapid forearm fatigue within 15-20 seconds, grip failure, and loss of finishing ability for the remainder of the exchange
-  - Correction: Apply pressure gradually using body positioning and angle adjustments rather than raw grip strength. Let skeletal alignment and body weight do the compression work while the grip simply maintains position.
+  - Correction: Apply pressure gradually using body positioning and angle adjustments rather than raw grip strength. Let skeletal alignment do the compression work while the grip simply maintains position.
 
 - **Allowing space between the choking arm and your torso during the finish**
   - Consequence: Choking pressure dissipates entirely because the opponent can breathe through the gap, and hand fighting defense becomes much more effective
   - Correction: Pin elbows to ribs using lat engagement and keep the forearm pulled tight against your sternum. The connection between arm and body is what creates the compression chamber.
 
-- **Gripping too shallow with forearm across the chin or jaw rather than the throat**
+- **Gripping too shallow with forearm across the chin or jaw rather than under the chin**
   - Consequence: No blood flow restriction occurs, opponent experiences discomfort but not submission threat, and stalling results in wasted energy
-  - Correction: Verify forearm blade placement crosses the front of the throat before committing to the finish. If shallow, use a quick circular re-entry to walk the arm deeper around the neck.
+  - Correction: Check that the forearm is under the chin and the wrist bone past the windpipe at the side of the neck before committing to the finish. If shallow, use a quick circular re-entry to walk the arm deeper around the neck.
 
 
 </section>
@@ -278,7 +278,7 @@ Strategically, the guillotine finish from control forces a binary defensive dile
 **Standing Guillotine Finish**: From standing guillotine control, bring your hips forward and close the choke slowly with your arms. Use a sprawl base to prevent takedown defense, and keep the opponent's feet or knees on the mat: their weight must never hang from the neck. If they sink, go down with them. (When to use: When you catch the guillotine during a takedown sprawl and the opponent remains standing or on their knees)
 
 
-**Power Guillotine from Closed Guard**: From bottom closed guard, lock a high closed guard with legs positioned above the opponent's hips, then angle your body toward the choking side while curling the wrist upward into the throat. The guard compression prevents posturing while your hip angle creates the finishing torque. (When to use: When you have established guillotine control from bottom position with closed guard secured around the opponent)
+**Power Guillotine from Closed Guard**: From bottom closed guard, lock a high closed guard with legs positioned above the opponent's hips, then angle your body toward the choking side while curling the wrist upward into the side of the neck. The guard compression prevents posturing while your hip angle creates the finishing torque. (When to use: When you have established guillotine control from bottom position with closed guard secured around the opponent)
 
 
 

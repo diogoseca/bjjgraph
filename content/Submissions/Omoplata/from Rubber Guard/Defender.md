@@ -39,7 +39,7 @@ description: "Against the Omoplata from Rubber Guard, act before their leg clear
     {
       "@type": "HowToStep",
       "name": "Limp arm defense to reduce rotation angle",
-      "text": "Last resort when omoplata is nearly locked—relax the trapped shoulder completely and circle your body toward the opponent If successful: Reduce the shoulder rotation angle enough to create space for arm extraction or guard recovery",
+      "text": "Last resort when omoplata is nearly locked—one try: relax the trapped shoulder and circle your body toward the opponent; once your shoulder is turned, tap If successful: Reduce the shoulder rotation angle enough to create space for arm extraction or guard recovery",
       "position": 4
     }
   ],
@@ -260,7 +260,7 @@ Defending the omoplata from Rubber Guard requires early recognition and interven
 
 ### 4. Limp arm defense to reduce rotation angle
 
-- **When to use**: Last resort when omoplata is nearly locked—relax the trapped shoulder completely and circle your body toward the opponent
+- **When to use**: Last resort when omoplata is nearly locked—one try: relax the trapped shoulder and circle your body toward the opponent; once your shoulder is turned, tap
 - **Targets**: [[Positions/Rubber Guard]]
 - **If successful**: Reduce the shoulder rotation angle enough to create space for arm extraction or guard recovery
 - **Risk**: Low success rate against experienced attackers who maintain tight perpendicular alignment and waist control
@@ -315,7 +315,7 @@ Stack the opponent during their early hip rotation, drive forward to flatten the
 ### 3. Rolling forward without first breaking the opponent's waist grip
 
 - **Consequence**: Opponent follows the roll maintaining wrist control and transitions to mount while keeping the shoulder lock threat active
-- **Correction**: Address the waist grip before rolling by posting with your free hand and hip switching to create separation, then execute the forward roll with your arm protected
+- **Correction**: Address the waist grip before rolling by posting with your free hand and hip switching to create separation, then execute the forward roll with your arm protected; only before your shoulder is loaded, after that tap
 
 ### 4. Panicking and jerking the trapped arm forcefully to escape
 
@@ -339,7 +339,7 @@ Partner works through Mission Control to New York to omoplata sequence at varyin
 Partner attempts omoplata from Rubber Guard at 50% speed and resistance. Defender practices the coordinated posture-up and arm extraction during the optimal defensive window between New York and full omoplata establishment. Perform 15-20 repetitions per side.
 
 **Escape Mechanics** - Forward roll timing, limp arm defense, and grip breaking
-Start in established omoplata position with varying levels of waist control. Defender works on grip breaking sequences, forward roll timing and direction, and limp arm body rotation technique against progressively increasing resistance.
+Start in established omoplata position with varying levels of waist control; the partner holds it still and does not lean forward. Defender works on grip breaking sequences, forward roll timing and direction, and limp arm body rotation technique against progressively increasing resistance. Tap as soon as your shoulder is loaded.
 
 **Full Defensive Sparring** - Complete defensive protocol under live conditions
 Start in opponent's established Rubber Guard. Defender applies the complete defensive protocol from early recognition through escape execution against full resistance. Rotate partners to experience different body types and finishing styles.

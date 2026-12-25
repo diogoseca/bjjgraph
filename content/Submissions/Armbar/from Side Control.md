@@ -226,7 +226,7 @@ The submission can be entered from various side control variations including sta
 
 - Control the attacker's leg crossing your face—if you can prevent the leg from settling, the armbar cannot be finished
 
-- Stack the attacker by driving your weight forward if caught in the finished position, closing the angle needed for hip extension
+- Stack the attacker by driving your weight forward if caught in the finished position with your elbow still bent, closing the angle needed for hip extension
 
 - Never allow both your arm to be isolated and your head to be controlled simultaneously—defend one to prevent the other
 
@@ -252,7 +252,7 @@ The submission can be entered from various side control variations including sta
 
 - Turn into the attacker during the step-over transition to prevent perpendicular positioning and recover to side control bottom or half guard
 
-- Stack forward and drive weight over the attacker to close the extension angle, then extract the arm and recover top position
+- While your elbow is still bent, stack forward and drive weight over the attacker to close the extension angle, then extract the arm and recover top position
 
 - Bridge explosively as the attacker commits to the step-over, using their transitional instability to create a scramble
 

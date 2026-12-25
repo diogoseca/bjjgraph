@@ -331,7 +331,7 @@ Strip the figure-four grip early in the sequence before rotation begins. Break t
 
 ### → [[Positions/Closed Guard]]
 
-When the Kimura is deeply established and you cannot strip the grip, create distance by hip escaping backward while fighting the grip. The bottom player may release half guard control during the scramble, allowing you to extract your leg. You end up in their closed guard, losing your passing position but safely out of the submission threat. Reset and work to pass from closed guard.
+When you cannot strip the grip and the arm is not turning yet, create distance by hip escaping backward while fighting the grip. Once the arm turns and you cannot stop it, tap. The bottom player may release half guard control during the scramble, allowing you to extract your leg. You end up in their closed guard, losing your passing position but safely out of the submission threat. Reset and work to pass from closed guard.
 
 
 
@@ -377,10 +377,10 @@ When the Kimura is deeply established and you cannot strip the grip, create dist
 Partner initiates Kimura setup from bottom half guard at slow speed. Practice recognizing the 2-on-1 wrist control transition and immediately stripping grips before figure-four is established. Perform 20 repetitions per side focusing on reaction speed and proper arm retraction mechanics. No resistance on grip breaks initially.
 
 **Phase 2: Positional Defense Against Locked Figure-Four** - Defending once the figure-four is fully established with progressive resistance
-Start with the attacker's figure-four already locked in half guard. Practice the defensive sequence: grab your own thigh to stall, work grip breaks with free hand, drive crossface pressure forward, and extract arm. Partner provides 40-60% resistance. Drill each defensive option separately before combining them into a flowing response.
+Start with the attacker's figure-four already locked in half guard. Practice the defensive sequence: grab your own thigh to stall, work grip breaks with free hand, drive crossface pressure forward, and extract arm. Partner provides 40-60% resistance. Drill each defensive option separately before combining them into a flowing response. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 3: Defending the Trilemma** - Recognizing and responding to submission, sweep, and back take branches
-Attacker has Kimura locked and actively pursues all three branches based on your defense. Practice defending each branch without exposing the others: defend submission without posting (prevents sweep), maintain base without rolling forward (prevents back take). Partner provides 70% resistance. Score points for clean escapes back to half guard top.
+Attacker has Kimura locked and actively pursues all three branches based on your defense. Practice defending each branch without exposing the others: defend submission without posting (prevents sweep), maintain base without rolling forward (prevents back take). Partner provides 70% resistance. Score points for clean escapes back to half guard top. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Phase 4: Live Integration and Prevention Focus** - Preventing Kimura entries during live half guard passing
 Full positional sparring from half guard top with emphasis on preventing Kimura entries through proactive arm discipline and crossface maintenance. Track how often you get caught in the Kimura sequence versus successfully preventing entry. Goal is reducing successful Kimura entries to below 20% while maintaining aggressive passing. Rounds of 3 minutes with resets.

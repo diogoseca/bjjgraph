@@ -91,7 +91,7 @@ description: "Defending the Armbar from Back with Legs, read the warnings: a hoo
       "name": "How does the forward roll escape work mechanically, and what is its primary risk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The forward roll works by rotating your body over your trapped shoulder in the direction the arm is extended. This rotation disrupts the attacker's hip alignment because their hips were positioned perpendicular to your original body angle. As you roll, their legs lose the optimal squeezing angle and their hip extension becomes misaligned with your elbow. The primary risk is that a prepared attacker will maintain wrist control throughout the roll and simply finish the armbar from the new top position, potentially with even tighter control since gravity now assists their hip extension. This escape works best against opponents who do not anticipate it and release pressure during the roll."
+        "text": "The forward roll works by rotating your body over your trapped shoulder in the direction the arm is extended. This rotation disrupts the attacker's hip alignment because their hips were positioned perpendicular to your original body angle. As you roll, their legs lose the optimal squeezing angle and their hip extension becomes misaligned with your elbow. The primary risk is that a prepared attacker will maintain wrist control throughout the roll and simply finish the armbar from the new top position, potentially with even tighter control since gravity now assists their hip extension. This escape works best against opponents who do not anticipate it and release pressure during the roll. Roll only while your arm is still bent; once it is straight, tap."
       }
     }
   ]
@@ -310,7 +310,7 @@ The most critical defensive principle is urgency during the transition combined 
 
 - Turn into attacker and stack their hips during the transition phase before leg configuration is complete, driving forward to compress their space and nullify the armbar angle
 - Forward roll over the trapped shoulder while the arm is still bent, using momentum to disrupt the attacker's hip alignment and create scramble opportunities
-- Hitchhiker escape by rotating the thumb downward and turning belly-down, threading the elbow out between the attacker's legs while they lose the proper finishing angle
+- Hitchhiker escape, while the elbow is still bent, by rotating the thumb downward and turning belly-down, threading the elbow out between the attacker's legs while they lose the proper finishing angle
 - Hand clasping defense combined with systematic grip breaking of the attacker's wrist control, followed by arm extraction once their grip weakens from sustained effort
 
 
@@ -382,7 +382,7 @@ Partner slowly initiates the armbar from back with legs at 10% speed. Focus excl
 Practice each defensive option separately against a cooperative partner: turning in to stack, clasping hands to resist extension, rolling forward, and clearing the top leg. Partner provides 30% resistance and resets after each defensive attempt. Build muscle memory for each specific response before combining them into a complete defensive sequence.
 
 **Phase 3: Timed Defensive Windows** - Matching the correct defense to each phase of the submission
-Partner initiates the armbar at 50% speed and resistance. Practice selecting the appropriate defense based on how far the submission has progressed: early phase uses turning in, mid-phase uses grip defense and leg clearing, late phase uses forward roll or tap. Develops decision-making under increasing pressure and teaches when each defense is still viable versus when it is too late.
+Partner initiates the armbar at 50% speed and resistance. Practice selecting the appropriate defense based on how far the submission has progressed: early phase uses turning in, mid-phase uses grip defense and leg clearing, late phase uses the forward roll only while the arm is still bent, and otherwise the tap. Develops decision-making under increasing pressure and teaches when each defense is still viable versus when it is too late.
 
 **Phase 4: Live Positional Sparring** - Full resistance defense from back control
 Start each round in back control with the attacker having seatbelt. Attacker uses full technique at increasing intensity to hunt the armbar with legs. Defender works complete defensive sequences from recognition through escape. Track success rates and identify which defensive layer fails most frequently for targeted improvement. Alternate roles each round.

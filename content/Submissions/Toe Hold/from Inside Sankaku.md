@@ -239,13 +239,13 @@ Strategically, the toe hold from Inside Sankaku functions as part of a dilemma s
 
 - Address the grip early - stripping hands during initial contact is far easier than breaking a locked figure-four
 
-- Rotate your body in the direction of the toe hold pressure to neutralize rotational force on the ankle
+- Rotate your body in the direction of the toe hold as the grip closes: one try, before the foot turns. Once it turns, tap at once
 
 - Maintain awareness of both heel hook and toe hold threats simultaneously to avoid defending one and exposing the other
 
-- Prioritize grip fighting over positional escape when the toe hold is being applied to prevent ankle damage
+- Prioritize grip fighting over positional escape as soon as a hand takes your foot, and tap once the foot turns
 
-- Tap early when rotational pressure reaches your ankle in training - toe holds cause rapid multi-joint damage with minimal warning
+- Tap early when rotational pressure reaches your ankle - toe holds cause rapid multi-joint damage with minimal warning
 
 
 ### Recognition Cues

@@ -332,7 +332,7 @@ Deny the heel hook finish through boot defense and grip fighting, forcing the at
 ### 2. Explosively yanking the trapped leg free while rotational pressure is being applied to the knee
 
 - **Consequence**: The sudden extraction under rotational torque can tear the same ligaments the heel hook targets, essentially submitting yourself through your own escape attempt
-- **Correction**: First neutralize the rotational pressure by turning your knee toward the attacker, then methodically work to strip the grip and extract the leg with controlled movement. Never force extraction against active rotational torque.
+- **Correction**: Once there is rotational pressure on the knee, tap: no way out is safe any more. The escape belongs before that: as they take the heel, turn your knee toward the attacker, then strip the grip and draw the leg out with controlled movement.
 
 ### 3. Reaching down with both hands to fight the heel grip while leaving your upper body unsupported and flat on your back
 

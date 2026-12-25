@@ -32,8 +32,8 @@ description: "On top in Backside 50-50, you stop the Heel Hook by hiding your he
     },
     {
       "@type": "HowToStep",
-      "name": "Abandon leg entanglement and advance to back control while opponent has both hands committed to heel grip instead of framing",
-      "text": "When opponent has committed both hands to the heel hook leaving no defensive frames available against back control advancement If successful: You escape the leg entanglement entirely and secure back control with seat belt grip, gaining four points and dominant submission position",
+      "name": "Abandon leg entanglement and advance to back control as opponent's hands leave your hips to reach for the heel",
+      "text": "When opponent's hands leave your hips to reach for the heel, before they hold it. Once the heel is held, free it first; once it turns, tap at once If successful: You escape the leg entanglement entirely and secure back control with seat belt grip, gaining four points and dominant submission position",
       "position": 3
     },
     {
@@ -83,7 +83,7 @@ description: "On top in Backside 50-50, you stop the Heel Hook by hiding your he
       "name": "When is it appropriate to tap to a heel hook from Backside 50-50 rather than continue defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately if you feel the rotational mechanism lock in with proper body angle and grip configuration. Heel hooks provide minimal warning pain before causing structural knee damage to the MCL, LCL, and meniscus. In training, tap when the grip is locked and body angle is configured for finishing even before full force is applied. In competition too: once the heel turns, tap at once. There is no benefit to defending a fully locked heel hook past the point where the mechanism has engaged. Protecting your knee for long-term training is more valuable than any single round or match outcome."
+        "text": "Tap immediately if you feel the rotational mechanism lock in with proper body angle and grip configuration. Heel hooks provide minimal warning pain before causing structural knee damage to the MCL, LCL, and meniscus. Tap when the grip is locked and body angle is configured for finishing even before full force is applied. In competition too: once the heel turns, tap at once. There is no benefit to defending a fully locked heel hook past the point where the mechanism has engaged. Protecting your knee for long-term training is more valuable than any single round or match outcome."
       }
     },
     {
@@ -191,8 +191,8 @@ Defending the heel hook from Backside 50-50 top requires recognizing the attack 
 - Heel awareness maintenance - always know where your heel is relative to opponent's hands even while executing your own offensive actions
 - Proactive heel hiding - keep ankle dorsiflexed and toes pointed toward shin as default positioning to deny easy grip access
 - Grip fighting priority - break their initial heel contact before they establish the figure-four because the window for effective grip stripping closes rapidly
-- Capitalize on commitment - when opponent commits both hands to heel hook their frames disappear creating ideal conditions to advance to back control
-- Rotational defense - if caught in finishing position rotate in the direction of the heel hook to relieve pressure on knee ligaments while working to free the heel
+- Use the moment of the grip change - when their hands leave your hips to reach for the heel, their frames disappear and you can advance to back control; once a hand holds your heel, free it first
+- Rotational defense - as the grip closes, before the heel turns, rotate in the direction of the heel hook while working to free the heel; once the heel turns, tap
 - Frame disruption - prevent opponent from establishing the perpendicular body angle needed for effective finishing mechanics by driving pressure and collapsing their structure
 
 
@@ -220,9 +220,9 @@ Defending the heel hook from Backside 50-50 top requires recognizing the attack 
 - **If successful**: Heel hook attempt is neutralized at the grip stage and you maintain top position with opponent forced to return to defensive frames
 - **Risk**: Committing both hands to grip stripping temporarily reduces your own offensive pressure and may open alternative attacks if opponent adjusts
 
-### 3. Abandon leg entanglement and advance to back control while opponent has both hands committed to heel grip instead of framing
+### 3. Abandon leg entanglement and advance to back control as opponent's hands leave your hips to reach for the heel
 
-- **When to use**: When opponent has committed both hands to the heel hook leaving no defensive frames available against back control advancement
+- **When to use**: When opponent's hands leave your hips to reach for the heel, before they hold it. Once the heel is held, free it first; once it turns, tap at once
 - **Targets**: [[Positions/Back Control]]
 - **If successful**: You escape the leg entanglement entirely and secure back control with seat belt grip, gaining four points and dominant submission position
 - **Risk**: If you fail to fully clear the leg entanglement during the transition, opponent may retain the heel grip while you are in a compromised transitional position

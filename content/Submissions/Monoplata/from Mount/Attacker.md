@@ -71,7 +71,7 @@ description: "The Monoplata from Mount climbs high toward their head. Hold one a
       "name": "How slowly must you apply monoplata pressure from mount in training, and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You must apply pressure over a minimum of 5-7 seconds during training because the shoulder joint is highly susceptible to rotator cuff tears and dislocations. Slow application gives your training partner adequate time to recognize the submission and tap safely before injury occurs. The shoulder complex involves multiple tendons and ligaments that can tear catastrophically with fast application."
+        "text": "You must apply pressure over a minimum of 5-7 seconds because the shoulder joint is highly susceptible to rotator cuff tears and dislocations. Slow application gives your training partner adequate time to recognize the submission and tap safely before injury occurs. The shoulder complex involves multiple tendons and ligaments that can tear catastrophically with fast application."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "The Monoplata from Mount climbs high toward their head. Hold one a
       "name": "What do you do if your partner doesn't tap after several seconds of monoplata pressure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If your partner doesn't tap after 5-7 seconds of gradual pressure, immediately stop and release the submission. Your partner may not understand the position or may be unfamiliar with the shoulder lock mechanics. Communicate verbally, explain what you were attempting, and ask if they felt pressure. NEVER increase the speed or intensity hoping to force a tap. In training, education and safety always take priority over finishing the submission."
+        "text": "If your partner doesn't tap after 5-7 seconds of gradual pressure, immediately stop and release the submission. Your partner may not understand the position or may be unfamiliar with the shoulder lock mechanics. Communicate verbally, explain what you were attempting, and ask if they felt pressure. NEVER increase the speed or intensity hoping to force a tap. Education and safety always take priority over finishing the submission."
       }
     },
     {
@@ -354,7 +354,7 @@ The Monoplata from Mount is an advanced shoulder lock submission that combines e
 ### 1. Applying pressure too quickly or explosively on the shoulder
 
 - **Consequence**: Causes rotator cuff tears or shoulder dislocation before opponent can tap safely
-- **Correction**: Always apply pressure gradually over minimum 5-7 seconds in training. Think of slowly tightening a vice, not yanking a lever. Watch your partner's face and hand for tap signals constantly.
+- **Correction**: Always apply pressure gradually over minimum 5-7 seconds. Think of slowly tightening a vice, not yanking a lever. Watch your partner's face and hand for tap signals constantly.
 
 ### 2. Losing mount control while transitioning to the leg thread
 

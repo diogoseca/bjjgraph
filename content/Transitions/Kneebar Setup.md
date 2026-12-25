@@ -114,7 +114,7 @@ This transition is particularly effective because it punishes one of the most co
 
 - Control both hip and ankle simultaneously to prevent rotation and escape before applying any extension
 
-- Hip elevation creates the hyperextension force—squeeze legs and drive hips forward into the knee joint
+- Your hips straighten the leg, not your arms: squeeze legs and bring hips forward slowly just above the kneecap, until the leg is straight or gives no more
 
 - Perpendicular body angle maximizes leverage by placing your centerline across their leg
 
@@ -138,7 +138,7 @@ This transition is particularly effective because it punishes one of the most co
 
 - **Control ankle alignment**: Pull their foot tight against your chest with both hands controlling the ankle area, ensuring their ...
 
-- **Apply hip pressure**: Drive your hips forward and upward into the front of their leg, just above the kneecap, while pullin...
+- **Apply hip pressure**: Bring your hips forward and upward slowly into the front of their leg, just above the kneecap, while...
 
 - **Adjust and finish**: If opponent resists, micro-adjust hip position to find the optimal angle where knee cannot rotate, l...
 
@@ -218,7 +218,7 @@ This transition is particularly effective because it punishes one of the most co
 **Spinning Kneebar Entry**: Rather than rotating from outside ashi, spin your body 180 degrees while maintaining leg control to arrive at kneebar position from the opposite angle. Useful when opponent's hip is blocked on one side. (When to use: When standard rotation path is blocked or opponent expects the conventional entry)
 
 
-**Belly-Down Kneebar Finish**: After securing kneebar control, roll to your stomach while maintaining ankle control, finishing the kneebar from a prone position with increased hip pressure and control. (When to use: When opponent is rolling or resisting supine kneebar, or to prevent their rolling escape)
+**Belly-Down Kneebar Finish**: After securing kneebar control, turn to your stomach while maintaining ankle control and without pressure on the knee. Finish the kneebar slowly from a prone position once both of you are still, until the leg is straight or gives no more. (When to use: When opponent is rolling or resisting supine kneebar, or to prevent their rolling escape)
 
 
 **Calf Slicer Combination**: If opponent bends knee to defend kneebar, immediately bring your outside leg over their calf and triangle your legs for a calf slicer submission that punishes the bent knee defense. (When to use: When opponent successfully bends knee to prevent hyperextension)

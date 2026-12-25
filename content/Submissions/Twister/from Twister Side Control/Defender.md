@@ -69,7 +69,7 @@ description: "Defend the Twister spinal lock from Twister Side Control with reco
       "name": "Why is the arm thread the critical defensive window and what happens if you fail to block it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The arm thread is the critical window because once the attacker's arm passes under your head and connects to your far wrist in a clasping grip, you lose the ability to block the spinal rotation. Your defensive arm is now trapped within the grip mechanism itself, your shoulder is already pinned, and the only remaining action is the rotational force application. Before the grip connects, you can use both hands to block the arm, tuck your chin, and frame against the forearm. After the grip connects, defensive options shrink to bridging and hoping the attacker's base fails."
+        "text": "The arm thread is the critical window because once the attacker's arm passes under your head and connects to your far wrist in a clasping grip, you lose the ability to block the spinal rotation. Your defensive arm is now trapped within the grip mechanism itself, your shoulder is already pinned, and the only remaining action is the rotational force application. Before the grip connects, you can use both hands to block the arm, tuck your chin, and frame against the forearm. After the grip connects, one try is left, a bridge before they begin to turn. Once the turn begins, do not bridge: tap."
       }
     },
     {
@@ -208,7 +208,7 @@ Defending the Twister from Twister Side Control demands immediate attention to s
 <p class="section-subtitle">How do you know when someone is attempting Twister from Twister Side Control?</p>
 
 - Opponent's arm begins reaching under your head from the far side while maintaining lateral pressure on your shoulder
-- Increasing rotational torque felt in the thoracic and cervical spine as the opponent drives your shoulder flat while your hips remain fixed
+- Increasing rotational torque felt in the thoracic and cervical spine as the opponent drives your shoulder flat while your hips remain fixed: this is a late sign, and with your head held it means tap
 - Opponent controlling or hunting for your far wrist while their legs maintain active entanglement on your near leg
 - Feeling of your shoulder being pinned to the mat with perpendicular pressure while your hips are elevated by the leg hook
 
@@ -221,7 +221,7 @@ Defending the Twister from Twister Side Control demands immediate attention to s
 
 <p class="section-subtitle">What are the key principles for defending Twister from Twister Side Control?</p>
 
-- Protect spinal alignment as the highest and most urgent priority the moment you feel rotational torque beginning
+- Protect spinal alignment as the highest and most urgent priority before any turn begins; once you feel it begin, tap
 - Block the arm thread under the head by tucking the chin and framing with both hands against the threading forearm
 - Never turn away from the attacker—turning away deepens spinal rotation and accelerates the twister mechanics
 - Create structural frames with bent elbows connected to the hip rather than extended pushing frames that expose the arms
@@ -327,7 +327,7 @@ Successfully block the arm thread, establish frames against the shoulder pressur
 <p class="section-subtitle">How do you train defense against Twister from Twister Side Control?</p>
 
 **Phase 1: Recognition and Tap Training** - Identifying the twister setup and practicing appropriate tap timing
-Partner slowly establishes twister side control and moves through the finishing sequence at 20% speed. Defender practices identifying each stage of the setup and tapping at appropriate moments. Build familiarity with the position's feel and the sensation of spinal torque. Establish the habit of early tapping before introducing any defensive technique.
+Partner slowly establishes twister side control and moves through the finishing sequence at 20% speed. Defender practices identifying each stage of the setup and tapping as soon as the grip closes behind the head. Partner stops there and does not turn you. Establish the habit of early tapping before introducing any defensive technique.
 
 **Phase 2: Arm Thread Defense** - Blocking the critical arm thread with chin tuck and hand frames
 Partner repeatedly attempts the arm thread from established twister side control at 50% speed. Defender focuses exclusively on chin tuck and hand frame defensive mechanics. Track success rate of blocking the thread over multiple repetitions. No escape attempts—purely defensive blocking practice.
@@ -336,7 +336,7 @@ Partner repeatedly attempts the arm thread from established twister side control
 After successfully blocking the arm thread, practice the full escape sequence: establish frames, extract legs, turn toward opponent, recover guard. Partner provides 50-70% resistance. Focus on correct sequencing and energy-efficient movement patterns rather than speed.
 
 **Phase 4: Live Positional Defense** - Defending all submission threats from twister side control bottom under realistic pressure
-Full positional sparring starting from twister side control bottom. Partner uses full resistance and pursues any available submission. Defender must manage multiple threats while working systematic escape. Track escape rate, tap frequency, and time spent in the position across training sessions.
+Full positional sparring starting from twister side control bottom. Partner uses full resistance and pursues any available submission. Defender must manage multiple threats while working systematic escape, and taps as soon as the grip has closed behind the head and the turn begins. Track escape rate, tap frequency, and time spent in the position across training sessions.
 
 
 

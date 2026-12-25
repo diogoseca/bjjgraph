@@ -317,9 +317,9 @@ The Kimura from Mount represents one of the highest-percentage shoulder lock att
 
 <p class="section-subtitle">How might your opponent defend against Kimura from Mount?</p>
 
-- **Grabbing their own gi pants or belt (defensive grip)** (Effectiveness: Medium) - Your Response: Keep the figure-four closed and open their grip first; do not break it by turning the shoulder harder, because the arm flies through when the grip opens. Alternatively, post your hand on their head and use leverage to force their hand away from their body, then complete the arc down toward their hip and lower back. → Leads to [[Positions/Mount]]
+- **Grabbing their own gi pants or belt (defensive grip)** (Effectiveness: Medium) - Your Response: Keep the figure-four closed and open their grip first; do not break it by turning the shoulder harder, because the arm flies through when the grip opens. Alternatively, post your hand on their head and take their hand away from their body; stop when the grip opens, then complete the arc slowly down toward their hip and lower back. → Leads to [[Positions/Mount]]
 - **Rolling toward the trapped arm to relieve pressure** (Effectiveness: Low) - Your Response: Follow the roll while maintaining figure-four grip. As they roll, transition your legs to take the back with seat belt control, or use the momentum to transition to a crucifix position. Keep the Kimura grip without turning the shoulder while you both move. → Leads to [[Positions/Closed Guard]]
-- **Bridging explosively to disrupt base and mount control** (Effectiveness: Medium) - Your Response: Lower your hips and widen your base immediately when you feel the bridge. Post your head on the mat on the trapped arm side to prevent being swept. Keep the figure-four grip locked and maintain elbow height - even if mount is threatened, the submission pressure continues. → Leads to [[Positions/Closed Guard]]
+- **Bridging explosively to disrupt base and mount control** (Effectiveness: Medium) - Your Response: Lower your hips and widen your base immediately when you feel the bridge. Post your head on the mat on the trapped arm side to prevent being swept. Keep the figure-four grip locked, but do not turn it while they bridge: the bridge itself loads the shoulder. Go on slowly once they lie flat again. → Leads to [[Positions/Closed Guard]]
 - **Straightening the trapped arm to prevent rotation** (Effectiveness: Low) - Your Response: If they straighten the arm, you gain access to a straight armbar. Simply adjust your angle, bring your leg over their face, and sit back slowly for the armbar, without lifting: the arm is straight already. The Kimura grip naturally transitions to armbar control when they extend. → Leads to [[Positions/Mount]]
 - **Using free hand to push your face or create distance** (Effectiveness: Low) - Your Response: Pin their pushing hand with your head pressure or trap it with your free knee. Alternatively, threaten to transition your attack to their free arm, forcing them to retract the defensive hand. Your mount control and figure-four grip remain primary throughout. → Leads to [[Positions/Mount]]
 
@@ -360,7 +360,7 @@ The Kimura from Mount represents one of the highest-percentage shoulder lock att
 ### 6. Applying explosive or jerking rotational pressure
 
 - **Consequence**: CRITICAL SAFETY VIOLATION: Can cause immediate rotator cuff tear, shoulder dislocation, or labrum damage without giving opponent time to tap safely
-- **Correction**: ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum in training. The submission should build gradually, allowing clear opportunity to tap. Stop at the first firm resistance and hold, in competition too.
+- **Correction**: ALWAYS apply progressive, smooth pressure over 3-5 seconds minimum. The submission should build gradually, allowing clear opportunity to tap. Stop at the first firm resistance and hold, in competition too.
 
 ### 7. Continuing pressure after hearing popping or clicking sounds from shoulder
 

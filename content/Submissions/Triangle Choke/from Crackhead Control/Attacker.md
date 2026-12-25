@@ -45,7 +45,7 @@ description: "For the Triangle Choke from Crackhead Control, leave only their he
     {
       "@type": "HowToStep",
       "name": "Apply controlled pressure",
-      "text": "Apply pressure gradually with close attention to the partner's signal; never wait for visible distress or fading resistance. When your legs have closed both sides of the neck, keep them as they are and wait for the tap.",
+      "text": "Apply pressure gradually with close attention to the partner's signal; never wait for visible distress or fading resistance. When your legs have closed both sides of the neck, keep them as they are and wait for the tap. Open them at once at the tap, or if they go limp or quiet.",
       "position": 5
     },
     {
@@ -275,7 +275,7 @@ Practice cooperatively with controlled movement. Stop at any tap, verbal signal,
 2. **Create the one-arm-out shape**: Separate the arm configuration so the head and only one arm remain in the intended triangle enclosure.
 3. **Place the choking leg**: Bring the leg across the shoulder line while preserving a comfortable hip and knee angle.
 4. **Close and align the triangle**: Set the figure-four and body angle around the head and one arm before adding any closing pressure.
-5. **Apply controlled pressure**: Apply pressure gradually with close attention to the partner's signal; never wait for visible distress or fading resistance. When your legs have closed both sides of the neck, keep them as they are and wait for the tap.
+5. **Apply controlled pressure**: Apply pressure gradually with close attention to the partner's signal; never wait for visible distress or fading resistance. When your legs have closed both sides of the neck, keep them as they are and wait for the tap. Open them at once at the tap, or if they go limp or quiet.
 6. **Release immediately**: Release fully on any tap or verbal signal. Any loss of responsiveness ends the drill immediately.
 
 

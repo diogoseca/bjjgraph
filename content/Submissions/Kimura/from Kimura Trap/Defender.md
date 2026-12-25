@@ -69,7 +69,7 @@ description: "Against a Kimura from Kimura Trap, keep your elbow on your ribs an
       "name": "At what point should you tap to a Kimura rather than continue defending?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you cannot arrest the rotational force, at the latest when your hand is driven past your hip line, or when you have lost your defensive grip and the attacker has full rotational control of your arm. Do not wait for sharp pain. In training, tap early and tap often—shoulder injuries from Kimura submissions are among the most devastating in BJJ, potentially requiring surgical repair with recovery periods of six to twelve months. There is no tactical advantage worth risking a shoulder reconstruction."
+        "text": "Tap immediately when you cannot arrest the rotational force, at the latest when your hand is driven past your hip line, or when you have lost your defensive grip and the attacker has full rotational control of your arm. Do not wait for sharp pain. Tap early and tap often—shoulder injuries from Kimura submissions are among the most devastating in BJJ, potentially requiring surgical repair with recovery periods of six to twelve months. There is no tactical advantage worth risking a shoulder reconstruction."
       }
     },
     {
@@ -342,7 +342,7 @@ Partner establishes Kimura Trap and slowly begins the finishing sequence. Defend
 Partner works the Kimura finish at moderate speed. Defender practices establishing clasping grips, pinning elbow to ribs, and maintaining structural connection between arm and body. Focus on timing the defensive grip establishment with the attacker's finishing attempt. Reset when grip is broken.
 
 **Phase 3: Escape Mechanics** - Extracting arm and recovering position
-Partner applies Kimura from various stages of the finish. Defender practices bridging to disrupt angle, straightening arm to extract from figure-four, and recovering half guard through knee shield insertion. Emphasize smooth transitions between defensive layers as each is overcome.
+Partner sets up the Kimura at various stages and turns nothing while you move. Defender practices bridging to disrupt angle, straightening arm to extract from figure-four, and recovering half guard through knee shield insertion. Emphasize smooth transitions between defensive layers as each is overcome. Then the partner turns slowly; tap as soon as you cannot stop the turn.
 
 **Phase 4: Live Defense** - Defending under progressive resistance
 Full positional sparring starting from Kimura Trap with attacker working genuine finish attempts. Defender applies all defensive layers in sequence: recognition, grip defense, escape mechanics, and appropriate tapping when defense fails. Develop realistic timing and defensive decision-making under pressure.

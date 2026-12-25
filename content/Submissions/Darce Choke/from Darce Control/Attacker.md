@@ -303,7 +303,7 @@ Attacking with the Darce Choke from Darce Control means you have already won the
 <p class="section-subtitle">How might your opponent defend against Darce Choke from Darce Control?</p>
 
 - **Arm extraction—opponent uses free hand to pull trapped arm out of the choke structure** (Effectiveness: High) - Your Response: Pinch elbows tighter and drive shoulder pressure deeper the moment you feel the trapped arm moving. If extraction begins, immediately increase chest-to-back connection and consider transitioning to anaconda grip or standard arm triangle before the arm fully clears. → Leads to [[Positions/Darce Control]]
-- **Rolling through—opponent barrel rolls toward the choking arm side to relieve pressure and scramble** (Effectiveness: Medium) - Your Response: Follow the roll and maintain the grip. A roll toward the choking side often tightens the choke if you stay connected. If they complete the roll to guard, be prepared to finish from inside their guard or transition to mount by posting and stepping over. → Leads to [[Positions/Closed Guard]]
+- **Rolling through—opponent barrel rolls toward the choking arm side to relieve pressure and scramble** (Effectiveness: Medium) - Your Response: Follow the roll and keep the grip without squeezing: a roll toward the choking side tightens the choke by itself. Go on slowly only when both of you are still. If they complete the roll to guard, be prepared to finish from inside their guard or transition to mount by posting and stepping over. → Leads to [[Positions/Closed Guard]]
 - **Turning into the choke—opponent rotates to face you, attempting to square up and establish inside position** (Effectiveness: Medium) - Your Response: Sprawl your hips back and drive shoulder pressure down to prevent the turn from completing. If they get partially turned, transition to mount or back control rather than fighting to maintain the darce angle. The turn itself often exposes the back. → Leads to [[Positions/Darce Control]]
 - **Posturing up—opponent drives upward to create space and reduce compression** (Effectiveness: Low) - Your Response: Use their upward movement to deepen your grip by pulling your choking arm further through. Their posture attempt opens space for your arm to travel deeper. As they rise, snap them back down with the grip and immediately commit to the hip drop finish while they are momentarily off-balance. → Leads to [[Positions/Darce Control]]
 
@@ -363,10 +363,10 @@ Partner holds turtle or side position with no resistance. Practice threading the
 From locked Darce Control, practice the complete finishing sequence at 30% pressure. Focus on the hip walk angle, the timing of the hip drop, and extending the body to close the choke. Partner taps early to reinforce correct mechanics without risk.
 
 **Phase 3: Defensive Reactions** - Maintaining the finish against progressive resistance and common escapes
-Partner offers 50-75% resistance using the primary counters: arm extraction, rolling through, and turning in. Attacker adjusts in real time—deepening grip, following rolls, or transitioning to alternatives. 3-minute rounds, reset after each finish or escape.
+Partner offers 50-75% resistance using the primary counters: arm extraction, rolling through, and turning in. Attacker adjusts in real time—deepening grip, following rolls without squeezing, or transitioning to alternatives. 3-minute rounds, reset after each finish or escape.
 
 **Phase 4: Live Application** - Finishing under competition conditions from various entry points
-Positional sparring starting from front headlock or turtle. Attacker must establish Darce Control and finish within 60 seconds against full resistance. Track completion rate and identify which defensive reactions cause the most difficulty. Increase to open rolling once completion rate exceeds 40%.
+Positional sparring starting from front headlock or turtle. Attacker has 60 seconds to establish Darce Control against full resistance, and then closes the choke slowly. Track completion rate and identify which defensive reactions cause the most difficulty. Increase to open rolling once completion rate exceeds 40%.
 
 
 

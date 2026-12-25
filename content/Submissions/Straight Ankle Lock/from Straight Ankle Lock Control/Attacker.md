@@ -204,7 +204,7 @@ description: "The Straight Ankle Lock from Straight Ankle Lock Control wraps the
 
 <section id="overview" class="content-section">
 
-Finishing the straight ankle lock from established control requires mastering the coordination between grip placement, hip extension, and back arch that generates breaking pressure on the Achilles tendon and ankle joint. From ankle lock control, the attacker must balance immediate finishing pressure with awareness of the defender's escape attempts, using the submission threat to maintain offensive initiative while remaining ready to transition when the finish is unavailable. The key distinction between novice ankle lock attempts and expert-level finishing is the integration of leg control throughout the entire sequence—your legs actively prevent the hip rotation that would relieve pressure rather than passively holding position. Every element of the finish works as an interconnected system where grip security, leg wrapping, hip alignment, and breaking mechanics must function together to produce the tap.
+Finishing the straight ankle lock from established control requires mastering the coordination between grip placement, hip extension, and back arch that generates pressure on the Achilles tendon and ankle joint. From ankle lock control, the attacker must balance immediate finishing pressure with awareness of the defender's escape attempts, using the submission threat to maintain offensive initiative while remaining ready to transition when the finish is unavailable. The key distinction between novice ankle lock attempts and expert-level finishing is the integration of leg control throughout the entire sequence—your legs actively prevent the hip rotation that would relieve pressure rather than passively holding position. Every element of the finish works as an interconnected system where grip security, leg wrapping, hip alignment, and breaking mechanics must function together to produce the tap.
 
 **From Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
@@ -240,7 +240,7 @@ Finishing the straight ankle lock from established control requires mastering th
 <p class="section-subtitle">What are the key principles for executing Straight Ankle Lock from Straight Ankle Lock Control?</p>
 
 - Secure perpendicular hip alignment before initiating any finishing pressure to maximize mechanical advantage against the ankle joint
-- Generate breaking force through posterior chain activation—hip extension and back arch working together—rather than arm strength alone
+- Generate the pressure through posterior chain activation—hip extension and back arch working together—rather than arm strength alone
 - Seat the blade of your wrist bone directly against the Achilles tendon to create the sharpest and most effective fulcrum point
 - Maintain active leg control throughout the finish to prevent the hip rotation that relieves submission pressure on the ankle
 - Trap the opponent's foot deep in the armpit pocket before bridging to eliminate the space needed for boot defense
@@ -333,7 +333,7 @@ Finishing the straight ankle lock from established control requires mastering th
 
 ### 4. Positioning the grip too high on the shin or calf instead of directly against the Achilles tendon
 
-- **Consequence**: Breaking pressure distributes across the larger calf muscle rather than concentrating on the vulnerable Achilles tendon, making the submission feel like uncomfortable pressure rather than a mechanical break
+- **Consequence**: The pressure spreads across the larger calf muscle rather than concentrating on the vulnerable Achilles tendon, making the submission feel like uncomfortable pressure rather than a lock
 - **Correction**: Slide the forearm down until the wrist bone contacts the narrow gap between the calf muscle belly and the heel bone. This is the anatomically correct position where minimal force produces maximum submission pressure.
 
 ### 5. Rushing to finish immediately upon grabbing the ankle without establishing proper control position first
@@ -366,7 +366,7 @@ From established control, practice the coordinated bridge—hip extension plus b
 Partner executes specific defenses on rotation: boot defense, grip fighting, hip rotation away, hip rotation toward, standing escape. Practice identifying each defense and executing the appropriate counter-transition. Build the if-then decision tree through repetition.
 
 **Live Application Phase** - Finishing under realistic resistance with time pressure awareness
-Positional sparring starting from straight ankle lock control with full resistance. Practice committing to the finish when available and transitioning when the window closes. Track finishing percentage and average time to finish or transition to develop internal clock awareness.
+Positional sparring starting from straight ankle lock control with full resistance. Practice committing to the finish when available and transitioning when the window closes. Track finishing percentage and average time to finish or transition to develop internal clock awareness. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

@@ -45,13 +45,13 @@ description: "For a Guillotine Choke from Hindulotine you must grip again. Hold 
     {
       "@type": "HowToStep",
       "name": "Close space gradually",
-      "text": "Use the torso and elbows to remove slack; reset if the pressure becomes a neck crank.",
+      "text": "Use the torso and elbows to remove slack; reset if the pressure becomes a neck crank. When the space is gone on both sides of the neck, hold still and wait for the tap.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Release the neck",
-      "text": "Open both hands and remove body pressure immediately on a tap.",
+      "text": "Open both hands and remove body pressure immediately at a tap, or if they go limp or quiet.",
       "position": 6
     }
   ],
@@ -315,8 +315,8 @@ If the opponent clears your legs to the weak side, stop trying to finish the gui
 2. **Place the choking forearm**: Bring the forearm into the neck space while keeping the head aligned.
 3. **Connect the support hand**: Secure the selected grip without pulling the head backward.
 4. **Control the body relationship**: Use a stable base or guard connection so the opponent cannot freely circle around the choke.
-5. **Close space gradually**: Use the torso and elbows to remove slack; reset if the pressure becomes a neck crank.
-6. **Release the neck**: Open both hands and remove body pressure immediately on a tap.
+5. **Close space gradually**: Use the torso and elbows to remove slack; reset if the pressure becomes a neck crank. When the space is gone on both sides of the neck, hold still and wait for the tap.
+6. **Release the neck**: Open both hands and remove body pressure immediately at a tap, or if they go limp or quiet.
 
 
 </section>

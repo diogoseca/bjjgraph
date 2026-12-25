@@ -92,7 +92,7 @@ description: "The Kneebar from Inside Ashi-Garami comes when they straighten the
 
 <section id="overview" class="content-section">
 
-Inside ashi-garami offers one of the most reliable pathways to the kneebar because the opponent's own escape attempts hand you the finish: when they extend their trapped leg to create distance or scramble to stand, they straighten the knee and expose the joint to a hyperextension attack. The existing control over their lower leg, with the inside leg across the near hip and the outside leg hooking behind the knee, gives you the structural foundation to transition into the kneebar without ever releasing the entanglement. Because the breaking force comes from driving extension against the knee's natural bending direction rather than from grip strength, the finish is both powerful and energy-efficient once your hips are seated over the knee line.
+Inside ashi-garami offers one of the most reliable pathways to the kneebar because the opponent's own escape attempts hand you the finish: when they extend their trapped leg to create distance or scramble to stand, they straighten the knee and expose the joint to a hyperextension attack. The existing control over their lower leg, with the inside leg across the near hip and the outside leg hooking behind the knee, gives you the structural foundation to transition into the kneebar without ever releasing the entanglement. Because the force comes from driving extension against the knee's natural bending direction rather than from grip strength, the finish is both powerful and energy-efficient once your hips are seated over the knee line.
 
 Unlike kneebars attempted from other entanglements, the inside ashi-garami entry allows the attacker to maintain continuous leg control throughout the entire transition. The attacker pivots their hips over the opponent's knee while keeping the foot trapped against their torso, creating a fulcrum point at the knee joint. This configuration generates tremendous hyperextension pressure through hip extension rather than arm strength, making the finish both powerful and energy-efficient. The inside leg position across the opponent's hip serves double duty: controlling distance during the ashi position and then becoming the primary wedge that prevents the opponent from retracting their knee during kneebar application.
 
@@ -182,7 +182,7 @@ The primary defensive response is foot extraction before full hip engagement. Tr
 
 - **Clamp legs around thigh**: Squeeze both legs tightly around the opponent's thigh just above the knee. Your legs act as a vise p...
 
-- **Align foot for maximum pressure**: Ensure the opponent's toes point toward the ceiling with the sole of their foot pressed flat against...
+- **Align the foot**: Ensure the opponent's toes point toward the ceiling with the sole of their foot pressed flat against...
 
 - **Drive progressive hip extension**: Slowly extend your hips forward and upward, pushing your pelvis into the front of their knee while t...
 
@@ -222,7 +222,7 @@ The primary defensive response is foot extraction before full hip engagement. Tr
 
 - Bend your knee actively to deny the attacker the extended leg position they need for the hyperextension fulcrum
 
-- Rotate your knee inward toward the attacker to misalign the hyperextension angle and reduce pressure on ligaments
+- While it is still bent, rotate your knee inward toward the attacker to misalign the hyperextension angle and reduce pressure on ligaments
 
 - Recognize the point of no return and tap rather than fighting a fully locked kneebar to avoid catastrophic knee injury
 

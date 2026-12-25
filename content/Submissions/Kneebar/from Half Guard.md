@@ -260,7 +260,7 @@ The Kneebar from Half Guard represents a powerful offensive submission option th
 
 - Keep your base wide and weight distributed forward to prevent being off-balanced during the transition phase
 
-- If caught in late-stage kneebar, address the most dangerous element first: bend your knee and rotate it inward before fighting grips
+- If caught in late-stage kneebar, make one try to bend your knee, at once; if it bends, rotate it inward and fight the grips; if it does not, tap
 
 - When extracting your leg, drive your hips toward the attacker rather than pulling away, which actually strengthens their control
 
@@ -282,7 +282,7 @@ The Kneebar from Half Guard represents a powerful offensive submission option th
 
 - Rotate your knee inward while bending the trapped leg, then drive your hips forward toward the attacker to collapse the fulcrum point and extract your leg back to top half guard
 
-- Step your free leg over the attacker's body toward their far hip, using the step-over to create rotation that breaks their figure-four leg configuration and allows you to advance to side control
+- Before the figure-four is locked, step your free leg over the attacker's body toward their far hip, using the step-over to create rotation that breaks their figure-four leg configuration and allows you to advance to side control
 
 
 </section>
@@ -296,10 +296,10 @@ The Kneebar from Half Guard represents a powerful offensive submission option th
 **Kneebar from Lockdown Half Guard**: From lockdown position (bottom foot hooked over opponent's ankle), the leg entanglement provides even stronger control during the transition. Use the lockdown to stretch their leg and prevent them from sitting back as you rotate into the kneebar position. The lockdown can be maintained through the initial rotation, then opened to complete the submission. (When to use: When opponent is driving hard into your half guard and you have deep lockdown control established)
 
 
-**Kneebar off Failed Old School Sweep**: When attempting the old school sweep from half guard, if the opponent bases hard with their free leg and blocks the sweep, transition directly to the kneebar. You're already in the perpendicular position with your leg over their back—simply adjust to capture their trapped leg and finish the kneebar instead of completing the sweep. (When to use: When opponent defends old school sweep by posting their far leg and creating strong base)
+**Kneebar off Failed Old School Sweep**: When attempting the old school sweep from half guard, if the opponent bases hard with their free leg and blocks the sweep, transition directly to the kneebar. You're already in the perpendicular position with your leg over their back—adjust to capture their trapped leg, set your hips, and only then stretch it slowly instead of completing the sweep. (When to use: When opponent defends old school sweep by posting their far leg and creating strong base)
 
 
-**Rolling Kneebar Entry from Deep Half**: From deep half guard position, when opponent attempts to limp leg escape or pull their leg free, use the momentum of their leg extraction to roll into the kneebar. As they pull back, maintain your grip on their leg and roll with them into the perpendicular kneebar position. This variation uses their defensive energy against them. (When to use: When in deep half guard and opponent is actively trying to remove their leg from your control)
+**Rolling Kneebar Entry from Deep Half**: From deep half guard position, when opponent attempts to limp leg escape or pull their leg free, use the momentum of their leg extraction to roll into the kneebar. As they pull back, maintain your grip on their leg and roll with them into the perpendicular kneebar position. Press only when you both lie still: a leg that pulls straight during the roll loads its own knee. (When to use: When in deep half guard and opponent is actively trying to remove their leg from your control)
 
 
 

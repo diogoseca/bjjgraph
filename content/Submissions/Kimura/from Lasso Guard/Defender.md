@@ -351,7 +351,7 @@ Partner plays Lasso Guard top and intermittently initiates Kimura attacks at slo
 Partner initiates Kimura at 40% speed. Practice the full early defense sequence: recognize wrist control, retract elbow to hip, establish anchor grip on belt or lapel. Partner gradually increases speed as your recognition and defensive reactions improve.
 
 **Phase 3: Escape from Locked Position** - Bridge, hip escape, and grip fighting under pressure
-Start with partner's figure-four already locked at 50% tightness with no rotation. Practice bridging toward the Kimura side, hip escaping to create space, and fighting the grip to extract your arm. Develops the defensive muscle memory needed when early prevention fails.
+Start with partner's figure-four already locked at 50% tightness with no rotation. Practice bridging toward the Kimura side, hip escaping to create space, and fighting the grip to extract your arm. Develops the defensive muscle memory needed when early prevention fails. Partner turns nothing; tap as soon as your shoulder begins to turn.
 
 **Phase 4: Live Defense Integration** - Full resistance defensive sparring
 Situational sparring from Lasso Guard where partner actively seeks Kimura opportunities at full intensity. Practice maintaining guard effectiveness while managing arm exposure. Develop the balance between offensive lasso guard play and defensive awareness of Kimura vulnerability.

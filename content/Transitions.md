@@ -9143,7 +9143,7 @@ The Russian Tie to Back Take controls one of their arms with both hands and fore
 
 ### [[Transitions/S Mount Armbar Setup|S Mount Armbar Setup]]
 
-The S Mount Armbar Setup gives up S Mount to fall back with their arm. You keep the wrist, pinch your knees and bring your leg across their face.
+The S Mount Armbar Setup gives up S Mount to lean back with their bent arm. You keep the wrist, pinch your knees and bring your leg across their face.
 
 ### [[Transitions/S Mount to Mounted Triangle|S Mount to Mounted Triangle]]
 
@@ -9899,7 +9899,7 @@ Triangle from Spider Guard pushes one arm away with your foot while a sleeve gri
 
 ### [[Transitions/Triangle to Armbar|Triangle to Armbar]]
 
-Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and fall back.
+Triangle to Armbar is for when their arm posts to defend the choke. Overhook it, turn your hips across their body, lay a leg over the face and lean back.
 
 ### [[Transitions/Triangle to Back|Triangle to Back]]
 

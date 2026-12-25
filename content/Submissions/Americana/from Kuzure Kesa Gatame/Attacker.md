@@ -117,7 +117,7 @@ description: "Your Kuzure Kesa Gatame has isolated the arm, so the Americana nee
       "name": "They grab their belt to stop your Kuzure Kesa Gatame Americana — how do you break the grip?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rather than fighting the grip directly with arm strength, use your hip pressure and figure-four leverage to walk their elbow progressively away from their body. As the distance between their hand and belt increases, the grip becomes mechanically unsustainable and breaks under positional pressure. Alternatively, switch your attack angle to the kimura by reversing your grip direction, which exploits their fixed grip commitment by attacking the shoulder from the opposite rotation."
+        "text": "Rather than fighting the grip directly with arm strength, use your hips to walk their elbow slowly away from their body, without turning the arm. As the distance between their hand and belt increases, the grip opens. Stop at that moment, so that the arm does not shoot into the lock. Alternatively, switch your attack angle to the kimura by reversing your grip direction, which exploits their fixed grip commitment by attacking the shoulder from the opposite rotation."
       }
     }
   ]
@@ -340,7 +340,7 @@ Attacking with the Americana from Kuzure Kesa Gatame leverages the position's in
 <p class="section-subtitle">How might your opponent defend against Americana from Kuzure Kesa Gatame?</p>
 
 - **Straightening the trapped arm to prevent figure-four threading** (Effectiveness: High) - Your Response: Immediately transition to armbar attack - the extended arm creates a direct armbar entry. Maintain wrist control as you pivot your hips over their arm. The arm extension that defeats the americana is the exact setup for the armbar. → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
-- **Gripping own belt, shorts, or opposite wrist to resist the paint** (Effectiveness: Medium) - Your Response: Walk their elbow further from their body using hip pressure and your figure-four leverage to overextend the grip chain. Alternatively, release and attack the kimura by switching your grip direction, which exploits their fixed grip commitment. → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
+- **Gripping own belt, shorts, or opposite wrist to resist the paint** (Effectiveness: Medium) - Your Response: Walk their elbow slowly away from their body with your hips, without turning the arm, and stop the moment the grip opens. Alternatively, release and attack the kimura by switching your grip direction, which exploits their fixed grip commitment. → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **Explosive bridge toward your posting leg to create reversal** (Effectiveness: Medium) - Your Response: Widen your base leg further from their body and drop your head past their far shoulder to redirect bridge force. Maintain hip pressure and let their bridge exhaust their energy while you stay structurally sound. Resume the americana once the bridge subsides. → Leads to [[Positions/Closed Guard]]
 - **Turning into attacker to relieve rotational shoulder pressure** (Effectiveness: Low) - Your Response: Accept their turn as an opportunity - their rotation opens the mount transition. Slide your near knee across their belly while keeping arm control. If they stop turning to prevent mount, resume the americana on the now-repositioned arm. → Leads to [[Positions/Side Control/Kuzure Kesa Gatame]]
 

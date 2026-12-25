@@ -208,7 +208,7 @@ The mechanical advantage stems from controlling the opponent's hip rotation with
 
 - **Achieve Perpendicular Alignment**: Rotate your body to achieve approximately ninety degrees relative to the opponent's trapped leg. Thi...
 
-- **Apply Progressive Breaking Pressure**: Extend your hips away from the opponent while keeping the ankle pinned tightly against your chest wi...
+- **Apply Slow Finishing Pressure**: Extend your hips away from the opponent while keeping the ankle pinned tightly against your chest wi...
 
 - **Adjust for Defense and Secure the Finish**: If the opponent rotates their knee inward or pulls their toes up to relieve pressure, adjust by angl...
 
@@ -222,7 +222,7 @@ The mechanical advantage stems from controlling the opponent's hip rotation with
 
 - **Generating finishing pressure with arm strength instead of hip extension**
   - Consequence: Rapid arm fatigue, inconsistent pressure that the defender can weather, and significantly reduced mechanical advantage compared to hip-driven finishing
-  - Correction: Pin the ankle to your chest with the figure-four grip and generate all breaking force by extending your hips away from the opponent. Your arms hold position while your hips do the work.
+  - Correction: Pin the ankle to your chest with the figure-four grip and take up the slack by extending your hips slowly away from the opponent. Your arms hold position while your hips do the work.
 
 - **Failing to control the opponent's free leg, leaving it unaddressed throughout the submission attempt**
   - Consequence: Opponent uses the free leg to step over your body, frame against your hip, or establish a base that facilitates escape and guard passing

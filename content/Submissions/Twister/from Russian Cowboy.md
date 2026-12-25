@@ -129,7 +129,7 @@ Within the 10th Planet no-gi system, the Russian Cowboy ride is one of the most 
 
 Strategically, the Twister Finish from Russian Cowboy represents a high-commitment attack that sacrifices positional stability for submission opportunity. The transition requires threading the free leg across the opponent's body to complete the figure-four while maintaining chest-to-back contact and upper body control. This creates a narrow execution window where the opponent can defend by preventing the second leg from crossing or by aligning their spine before the rotation locks in. Successful execution depends on reading the opponent's defensive reactions and committing to the finish only when the control sequence is complete.
 
-The submission's danger profile demands extreme caution in training. The spinal compression created by opposing the locked hips against the rotating shoulders can cause serious cervical and thoracic injury if applied too quickly. Progressive pressure over a minimum of five to seven seconds is mandatory, and both training partners must have established clear communication protocols before attempting this technique. The Twister Finish is most effective when the opponent has already exhausted their primary escape options from Russian Cowboy and is committed to a defensive posture that exposes their spine to rotational attack.
+The submission's danger profile demands extreme caution. The spinal compression created by opposing the locked hips against the rotating shoulders can cause serious cervical and thoracic injury if applied too quickly. Progressive pressure over a minimum of five to seven seconds is mandatory, and both training partners must have established clear communication protocols before attempting this technique. The Twister Finish is most effective when the opponent has already exhausted their primary escape options from Russian Cowboy and is committed to a defensive posture that exposes their spine to rotational attack.
 
 **Starting Position**: [[Positions/Russian Cowboy]] · **From**: [[Positions/Russian Cowboy]] (Top)
 
@@ -257,11 +257,11 @@ The submission's danger profile demands extreme caution in training. The spinal 
 
 - **Applying the twist too quickly or jerking the head and shoulder rather than using progressive pressure**
   - Consequence: Severe risk of cervical or thoracic spine injury to training partner including herniated discs, vertebral damage, or permanent neurological injury
-  - Correction: Always apply pressure progressively over a minimum of five to seven seconds. Smooth, continuous rotation allows the partner to tap safely before the danger threshold. Never spike or jerk this submission.
+  - Correction: Always apply pressure progressively over a minimum of five to seven seconds. Turn smoothly, stop where the trunk first resists, hold there and wait for the tap. Never spike or jerk this submission.
 
 - **Focusing rotational pressure on the neck instead of distributing it through the shoulder girdle and thoracic spine**
   - Consequence: Creates an illegal neck crank rather than a proper Twister. Increased injury risk to the cervical spine and reduced mechanical effectiveness of the submission
-  - Correction: Pull the far shoulder dramatically across the opponent's body rather than cranking their head. The head control arm steers the rotation while the shoulder arm creates the primary force vector. Partner should feel pressure in their ribs and thoracic spine, not isolated in their neck.
+  - Correction: Bring the far shoulder slowly across the opponent's body rather than cranking their head. The head control arm steers the rotation while the shoulder arm creates the primary force vector. Partner should feel pressure in their ribs and thoracic spine, not isolated in their neck.
 
 
 </section>
@@ -320,7 +320,7 @@ The submission's danger profile demands extreme caution in training. The spinal 
 ## Variations
 
 
-**Quick figure-four conversion to Twister**: When the opponent attempts to roll away from the Russian Cowboy hook, their rolling momentum can be redirected to thread your free leg across their body and complete the figure-four in one motion. The roll provides the space needed for leg insertion that would otherwise require fighting for position. This variant converts a defensive escape attempt into a submission entry. (When to use: When the opponent initiates a forward roll or granby escape from Russian Cowboy, using their movement against them to establish the leg entanglement and immediately threaten the Twister.)
+**Quick figure-four conversion to Twister**: When the opponent attempts to roll away from the Russian Cowboy hook, their rolling momentum can be redirected to thread your free leg across their body and complete the figure-four in one motion. The roll provides the space needed for leg insertion that would otherwise require fighting for position. Take only the legs during the roll and pull nothing on the upper body: with the hips held, their own roll twists the spine. Go on slowly once they lie still. (When to use: When the opponent initiates a forward roll or granby escape from Russian Cowboy, using their movement against them to establish the leg entanglement and immediately threaten the Twister.)
 
 
 **Arm-in Twister from Russian Cowboy**: Instead of controlling the far arm across the body, this variation traps the opponent's near arm inside the Twister control. The trapped arm creates an additional rotational lever and prevents the opponent from posting or framing during the finish. The arm-in configuration is accessible when the opponent's near arm is exposed from defending the back control rather than their far arm. (When to use: When the opponent's near arm is accessible but their far arm is strongly defended or tucked. Common when the opponent is using their far arm to grip their own leg to prevent the figure-four.)

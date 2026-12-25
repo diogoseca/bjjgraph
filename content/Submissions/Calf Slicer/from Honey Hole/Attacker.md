@@ -308,8 +308,8 @@ Attacking with the calf slicer from Honey Hole requires recognizing when heel ho
 2. **Release heel hook grip and transition to foot control**: Let go of the heel hook grip and immediately shift both hands to control the top of the opponent's foot and ankle. Thread your near-side arm under their ankle from the outside, cupping the ball of the foot with your palm. Your far hand controls their shin or ankle for stability. (Timing: 1-2 seconds, must be smooth to avoid telegraphing)
 3. **Secure the foot fold position**: Pull the opponent's foot toward their buttock, bending their knee against your shin fulcrum. Lock the foot tight against your chest or shoulder, ensuring you have full control of the ankle joint. The foot should be trapped between your arms and torso with no space for extraction. (Timing: 2-3 seconds, controlled pull)
 4. **Tighten the inside leg triangle**: Squeeze your inside leg triangle to increase the fulcrum pressure behind their knee. This combined with the foot fold creates dual compression points on the calf muscle from both sides. The tighter your triangle, the more effective the fulcrum becomes at concentrating pressure on the gastrocnemius. (Timing: Simultaneous with step 3)
-5. **Drive hips forward for compression**: Extend your hips forward and slightly upward, driving your shin deeper across the back of their knee while maintaining the foot fold. This hip extension is the primary force generator for the finish, creating a lever that multiplies the compression force across the calf. Your body weight transfers through your hips into the fulcrum point. (Timing: 3-5 seconds of progressive pressure in training)
-6. **Apply progressive finishing pressure**: Go on folding the foot slowly while driving your hips forward; at firm resistance add nothing, hold there and wait for the tap. The finish comes from the combined pressure of the shin fulcrum compressing the calf muscle while the bent knee stretches the gastrocnemius and loads the Achilles tendon. Let go immediately at the tap, as tissue damage onset is sudden. (Timing: 5-7 seconds minimum in training, never rush)
+5. **Drive hips forward for compression**: Extend your hips forward and slightly upward, driving your shin deeper across the back of their knee while maintaining the foot fold. This hip extension is the primary force generator for the finish, creating a lever that multiplies the compression force across the calf. Your body weight transfers through your hips into the fulcrum point. (Timing: 3-5 seconds of progressive pressure, in competition too)
+6. **Apply progressive finishing pressure**: Go on folding the foot slowly while driving your hips forward; at firm resistance add nothing, hold there and wait for the tap. The finish comes from the combined pressure of the shin fulcrum compressing the calf muscle while the bent knee stretches the gastrocnemius and loads the Achilles tendon. Let go immediately at the tap, as tissue damage onset is sudden. (Timing: 5-7 seconds minimum, in competition too, never rush)
 
 
 </section>
@@ -334,7 +334,7 @@ Attacking with the calf slicer from Honey Hole requires recognizing when heel ho
 <p class="section-subtitle">How might your opponent defend against Calf Slicer from Honey Hole?</p>
 
 - **Explosive leg straightening before fold is complete** (Effectiveness: High) - Your Response: Anticipate the straightening by securing the foot fold early and tight against your torso before driving hips. If they begin straightening, hold the foot where it is, without folding it further, while you tighten the triangle to maintain the bent-knee position. → Leads to [[Positions/Ashi Garami/Honey Hole]]
-- **Hip rotation toward attacker to reduce compression angle** (Effectiveness: Medium) - Your Response: Follow their rotation with your hips, maintaining perpendicular alignment. If they rotate significantly, consider transitioning back to heel hook since rotation may expose the heel. Use your outside leg across their hip to resist rotation. → Leads to [[Positions/Ashi Garami/Honey Hole]]
+- **Hip rotation toward attacker to reduce compression angle** (Effectiveness: Medium) - Your Response: Follow their rotation with your hips, and press nothing while they turn: a turn on the folded knee loads it by itself. If they rotate significantly, consider transitioning back to heel hook since rotation may expose the heel. Use your outside leg across their hip to resist rotation. → Leads to [[Positions/Ashi Garami/Honey Hole]]
 - **Full guard pull by extracting trapped leg during grip transition** (Effectiveness: High) - Your Response: Minimize the grip transition window by releasing heel hook and securing foot control in one fluid motion. If they begin extracting, immediately re-clamp your triangle and return to heel hook hunting rather than forcing the calf slicer on a partially freed leg. → Leads to [[Positions/Closed Guard]]
 - **Grip fighting to strip foot control before fold completes** (Effectiveness: Medium) - Your Response: Bury the foot deep against your chest or armpit where their hands cannot reach. Use your far hand to control their wrist while your near arm maintains the foot fold. Two-on-one grip fighting is difficult for them when their leg is trapped. → Leads to [[Positions/Ashi Garami/Honey Hole]]
 
@@ -365,7 +365,7 @@ Attacking with the calf slicer from Honey Hole requires recognizing when heel ho
 ### 4. Applying compression too quickly or explosively in training
 
 - **Consequence**: Calf muscle tears and Achilles tendon damage occur before the opponent can tap, causing serious injury requiring weeks or months of recovery
-- **Correction**: Apply compression over 5-7 seconds minimum in training. The calf slicer causes tissue damage very quickly once the compression reaches threshold, and your partner needs time to recognize the pain and tap before injury occurs.
+- **Correction**: Apply compression over 5-7 seconds minimum, in competition too, and stop at the first firm resistance: hold there and wait for the tap. The calf can tear before it hurts, so do not count on pain to warn your partner.
 
 ### 5. Losing perpendicular body alignment during the finishing sequence
 
@@ -391,7 +391,7 @@ Attacking with the calf slicer from Honey Hole requires recognizing when heel ho
 Practice the shin fulcrum positioning and foot fold on a non-resisting partner. Focus on finding the exact placement where your shin crosses the back of their knee for maximum compression. Drill the grip transition from heel hook to foot control 20-30 times per session until smooth.
 
 **Phase 2: Controlled Finishing** - Hip drive and progressive compression
-With a cooperative partner, practice the complete finishing sequence from established Honey Hole. Focus on using hip extension as the primary force generator. Partner provides verbal feedback on pressure location and intensity. Never finish past the point of mild discomfort in this phase.
+With a cooperative partner, practice the complete finishing sequence from established Honey Hole. Focus on using hip extension as the primary force generator. Partner provides verbal feedback on pressure location and intensity. Stop at the first firm resistance, before anything hurts.
 
 **Phase 3: Transition Chaining** - Heel hook to calf slicer flow
 Practice flowing between heel hook attacks and calf slicer when partner defends the heel. Start with 30% resistance and increase to 60%. Focus on recognizing the moment heel defense creates the calf slicer opening and executing the transition without hesitation.

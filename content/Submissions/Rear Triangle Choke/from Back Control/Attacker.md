@@ -79,7 +79,7 @@ description: "The Rear Triangle Choke from Back Control punishes both hands defe
       "name": "Finishing the rear triangle in training, what is the minimum time to apply full pressure, and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You must take a minimum of 4-6 seconds to apply full pressure when finishing the triangle choke from back control in training. This extended time window is critical because blood chokes can cause unconsciousness very quickly once properly applied, and your training partner needs adequate time to recognize the danger, decide to tap, and execute the tap signal. Rapid application of pressure as used in competition does not allow this safety window. The slow, progressive application also allows you to feel the technique's mechanics properly and gives your partner the opportunity to work defensive techniques safely."
+        "text": "You must take a minimum of 4-6 seconds to apply full pressure when finishing the triangle choke from back control. This extended time window is critical because blood chokes can cause unconsciousness very quickly once properly applied, and your training partner needs adequate time to recognize the danger, decide to tap, and execute the tap signal. A fast squeeze does not leave this time, in competition either. The slow, progressive application also allows you to feel the technique's mechanics properly and gives your partner the opportunity to work defensive techniques safely."
       }
     },
     {
@@ -103,7 +103,7 @@ description: "The Rear Triangle Choke from Back Control punishes both hands defe
       "name": "How do you create the choking pressure to finish the rear triangle from back control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The choking pressure comes from a combination of actions: (1) squeezing your knees together to compress the triangle around the opponent's neck and trapped arm, (2) cutting the angle by rotating your hips further perpendicular to their spine (approaching 90 degrees), which tightens the triangle geometry, (3) pulling down on the opponent's head and/or trapped arm to prevent them from posturing and to bring their neck deeper into the choke, and (4) potentially pushing their head away with your free hand while pulling with your legs. The key is not just leg squeeze but the angle creation - many failed triangles from back come from squeezing without cutting the proper angle. The trapped arm also helps by taking up space in the triangle, making the choke tighter on the neck."
+        "text": "The choking pressure comes from a combination of actions: (1) squeezing your knees together to compress the triangle around the opponent's neck and trapped arm, (2) cutting the angle by rotating your hips further perpendicular to their spine (approaching 90 degrees), which tightens the triangle geometry, and (3) holding the opponent's head and trapped arm down so that they cannot posture. Do not push the head away against your legs: that bends the neck. The key is not just leg squeeze but the angle creation - many failed triangles from back come from squeezing without cutting the proper angle. The trapped arm also helps by taking up space in the triangle, making the choke tighter on the neck."
       }
     },
     {
@@ -341,9 +341,9 @@ The Triangle Choke from Back Control requires precise leg positioning, hip mobil
 <p class="section-subtitle">How might your opponent defend against Rear Triangle Choke from Back Control?</p>
 
 - **Opponent postures up and extends their neck to prevent triangle lock completion** (Effectiveness: Medium) - Your Response: Maintain control of the trapped arm and use it to pull opponent's head down. Hook your free leg under their far hip or around their waist to prevent posture. If they successfully posture, transition to armbar on trapped arm or return to back control. → Leads to [[Positions/Back Control]]
-- **Opponent turns toward you to escape the triangle angle** (Effectiveness: High) - Your Response: Follow their turn by rotating with them, maintaining the triangle lock. Use your free hand to control their far hip or shoulder to prevent full rotation. As they turn, the triangle may tighten naturally. Be prepared to transition to front triangle position if they fully turn. → Leads to [[Positions/Closed Guard]]
+- **Opponent turns toward you to escape the triangle angle** (Effectiveness: High) - Your Response: Follow their turn by rotating with them, with the triangle closed but not squeezed: their head is between your legs. Use your free hand to control their far hip or shoulder to prevent full rotation. As they turn, the triangle may tighten naturally. Be prepared to transition to front triangle position if they fully turn. → Leads to [[Positions/Closed Guard]]
 - **Opponent pulls their trapped arm free from the triangle** (Effectiveness: High) - Your Response: If arm escapes, immediately transition to standard rear naked choke or switch to attacking the other arm. Or open the triangle and take the back fully again. Do not go on squeezing the head alone: without the arm inside, that is a neck crank. Never force a lost position - flow to the next attack. → Leads to [[Positions/Back Control]]
-- **Opponent grabs their own hands together (prayer defense) to prevent arm isolation** (Effectiveness: Medium) - Your Response: Attack the rear naked choke more aggressively to force them to release the grip. Alternatively, work to peel one hand away using your choking arm. You can also transition to the triangle on just the head if you can create enough angle, though this is less effective. → Leads to [[Positions/Back Control]]
+- **Opponent grabs their own hands together (prayer defense) to prevent arm isolation** (Effectiveness: Medium) - Your Response: Attack the rear naked choke more aggressively to force them to release the grip. Alternatively, work to peel one hand away using your choking arm. Do not lock the legs around the head alone: without the arm inside, that is a neck crank. → Leads to [[Positions/Back Control]]
 
 
 </section>
@@ -357,7 +357,7 @@ The Triangle Choke from Back Control requires precise leg positioning, hip mobil
 ### 1. Applying full pressure immediately without giving partner time to tap
 
 - **Consequence**: Risk of causing unconsciousness or serious injury before partner can signal tap
-- **Correction**: Always apply pressure slowly and progressively over minimum 4-6 seconds in training. Watch for tap signals continuously and release immediately upon any signal.
+- **Correction**: Always apply pressure slowly and progressively over minimum 4-6 seconds. Watch for tap signals continuously and release immediately upon any signal.
 
 ### 2. Attempting triangle without first establishing strong back control
 
@@ -406,7 +406,7 @@ Begin with compliant partner in back control. Practice the hip shift, leg-over-s
 Partner provides light hand-fighting resistance defending the RNC but does not resist the triangle entry. Practice the full chain: RNC attack, force defensive reaction, isolate arm, shift hips, thread leg, lock triangle. Focus on maintaining trapped arm control throughout the entire sequence. Partner gives feedback on whether their arm felt controlled or had escape windows.
 
 **Phase 3: Progressive Resistance Finishing** - Finishing mechanics against increasing defensive resistance
-Partner allows the triangle to be locked but then defends the finish at 50-75% resistance - posturing, turning, fighting the trapped arm. Practice cutting the angle, squeezing knees, pulling the head down, and transitioning to armbar when triangle finish is denied. Develop the sensitivity to feel when the choke is biting versus when adjustment is needed. Begin chaining to alternative attacks when triangle is defended.
+Partner allows the triangle to be locked but then defends at 50-75% resistance - posturing, turning, fighting the trapped arm. Keep the legs closed without squeezing while they move; practice cutting the angle, closing the knees slowly once they are still, and transitioning to armbar when triangle finish is denied. Develop the sensitivity to feel when the choke is biting versus when adjustment is needed. Begin chaining to alternative attacks when triangle is defended.
 
 **Phase 4: Live Back Attack Flow** - Full speed submission chain integration from back control
 Positional sparring starting from back control. Partner defends all attacks at full intensity. Work the entire back attack system: RNC, triangle, armbar, bow and arrow. Develop timing for when the triangle opportunity presents itself organically during the exchange. Measure success by submission rate from back control across all finishing options, not just triangle completion rate. Train recognition of when to attempt versus when to maintain position.

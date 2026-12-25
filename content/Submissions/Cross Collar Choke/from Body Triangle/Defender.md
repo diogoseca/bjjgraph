@@ -363,7 +363,7 @@ Partner applies body triangle with moderate squeeze and works collar grips at 50
 Partner attacks at 70% intensity. Practice defending collar grips while simultaneously working to clear body triangle or turn into attacker. Develop the ability to address both the submission threat and positional escape concurrently.
 
 **Phase 4: Live Defense Rounds** - Full resistance defensive rounds from body triangle
-Partner attacks freely with cross collar choke, RNC, and other submissions from body triangle at full intensity. Practice surviving the attack chain, making intelligent defensive choices, and finding escape opportunities under realistic conditions.
+Partner attacks freely with cross collar choke, RNC, and other submissions from body triangle at full speed up to the grip, closing every choke slowly. Practice defending the attack chain, tapping as soon as both sides of your neck are pressed, making intelligent defensive choices, and finding escape opportunities under realistic conditions.
 
 
 

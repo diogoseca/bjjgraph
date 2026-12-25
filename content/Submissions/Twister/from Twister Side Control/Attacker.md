@@ -243,7 +243,7 @@ Attacking with the Twister from Twister Side Control requires methodical control
 - Achieve full shoulder-to-mat contact on the near side before attempting to thread the arm under the head
 - Apply progressive rotational pressure through structural positioning rather than explosive muscular force
 - Control the far arm to prevent the opponent from framing against the head rotation or blocking the grip connection
-- Use hip positioning to amplify torque on the thoracic spine by creating maximum distance between anchored hips and rotated shoulders
+- Use hip positioning so that the turn reaches the thoracic spine and not the neck, by creating distance between anchored hips and rotated shoulders
 - Maintain base with the outside leg posted wide to prevent bridge-and-roll reversals during the finishing sequence
 
 
@@ -324,7 +324,7 @@ Attacking with the Twister from Twister Side Control requires methodical control
 ### 2. Applying explosive or jerking force to the spinal rotation instead of progressive pressure
 
 - **Consequence**: Extreme risk of permanent cervical spine injury to training partner, and in competition may result in disqualification for dangerous technique application
-- **Correction**: Always apply rotation over 5-7 seconds minimum. The structural mechanics provide sufficient force—explosive application adds injury risk without improving effectiveness.
+- **Correction**: Always apply rotation over 5-7 seconds minimum, and stop where the trunk first resists. The structural mechanics provide sufficient force—explosive application adds injury risk without improving effectiveness.
 
 ### 3. Neglecting the leg entanglement while focused on upper body grip work
 
@@ -360,13 +360,13 @@ Attacking with the Twister from Twister Side Control requires methodical control
 Partner allows full positioning with zero resistance. Practice establishing twister side control, driving the shoulder flat, and threading the arm under the head repeatedly. Focus on smooth mechanics and correct grip placement behind the crown. No finishing pressure applied—drill the entry and grip connection only.
 
 **Phase 2: Controlled Finishing** - Progressive pressure application with cooperative partner
-Partner remains still while you practice the complete finishing sequence at 30% speed. Emphasis on gradual spinal rotation, maintaining leg entanglement throughout, and monitoring for tap signals. Partner provides verbal feedback on pressure levels. Build sensitivity to the submission's effect before adding any resistance.
+Partner remains still while you practice the complete finishing sequence at 30% speed. Emphasis on gradual spinal rotation, maintaining leg entanglement throughout, and monitoring for tap signals. Stop where the trunk first resists, hold there, and let go at the tap. Do this cleanly before adding any resistance.
 
 **Phase 3: Defensive Response Integration** - Maintaining control against common defensive reactions
 Partner applies specific defenses on command: chin tuck, arm thread block, bridge, turn-in. Practice recognizing each defense and applying the correct response. Alternate between re-securing the twister and transitioning to alternative submissions when the twister is effectively defended.
 
 **Phase 4: Live Positional Sparring** - Full sequence from entry to finish against progressive resistance
-Start from truck or twister side control with partner at 50-70% resistance. Practice the full chain: establish position, attempt twister, handle defenses, finish or transition. Track success rate and identify which defensive responses give you the most trouble. Never exceed 50% finishing speed even under full positional resistance.
+Start from truck or twister side control with partner at 50-70% resistance. Practice the full chain: establish position, attempt twister, handle defenses, finish or transition. Track success rate and identify which defensive responses give you the most trouble. Turn slowly every time, stop where the trunk first resists, and let go at once when they bridge or scramble.
 
 
 

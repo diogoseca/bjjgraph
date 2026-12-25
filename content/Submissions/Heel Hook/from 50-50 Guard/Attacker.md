@@ -93,7 +93,7 @@ description: "For the Heel Hook from 50-50 Guard, you first win inside position 
       "name": "What are the indicators that the heel hook is approaching the breaking point?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The breaking point approaches when the opponent's foot begins externally rotating relative to their knee with the rotational force building progressively. Visual indicators include the toes pointing outward beyond their natural range while the knee remains relatively fixed. Tactile indicators include feeling the ankle joint reaching maximum rotation and the ligament tension transmitting through your grip. In training, you must stop well before this point since knee ligament damage occurs without warning pain signals."
+        "text": "The breaking point approaches when the opponent's foot begins externally rotating relative to their knee with the rotational force building progressively. Visual indicators include the toes pointing outward while the knee remains relatively fixed. Tactile indicators include feeling the ligament tension through your grip. Stop well before this point, in competition too: when the slack is gone, hold and wait for the tap, because knee ligaments are hurt without warning pain."
       }
     },
     {

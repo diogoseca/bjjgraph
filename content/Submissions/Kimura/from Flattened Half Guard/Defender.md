@@ -385,10 +385,10 @@ Partner establishes flattened half guard top and cycles through different grip c
 Partner attempts the Kimura at 50% speed while you focus on keeping elbows tight and retracting your arm before the wrist is captured. Practice the timing window between arm exposure and grip capture. Gradually increase partner's speed and intensity across sessions.
 
 **Phase 3: Escape Sequences** - Surviving the locked figure-four and recovering position
-Partner establishes the full Kimura grip at moderate resistance. Practice the complete defensive sequence — clasp hands, bridge toward the attack, hip escape, recover frames. Focus on converting grip defense time into positional improvement rather than static stalling. Include tap timing awareness throughout.
+Partner establishes the full Kimura grip at moderate resistance. Practice the complete defensive sequence — clasp hands, bridge toward the attack, hip escape, recover frames. Focus on converting grip defense time into positional improvement rather than static stalling. Include tap timing awareness throughout. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 4: Live Defensive Rounds** - Full-speed Kimura defense from flattened half guard
-Three-minute rounds starting from flattened half guard with partner actively attacking the Kimura. Full resistance both directions. Track survival rate, escape rate, and time spent in danger. Develop the instinctive responses needed when the attack comes at full speed under real pressure.
+Three-minute rounds starting from flattened half guard with partner actively attacking the Kimura. Full resistance both directions. The attacker turns slowly in every round. Track your escapes, and count an early tap as the right answer. Develop the instinctive responses needed when the attack comes at full speed under real pressure.
 
 
 

@@ -45,13 +45,13 @@ description: "The Loop Choke from Mount sets one hand deep in the collar and the
     {
       "@type": "HowToStep",
       "name": "Create diagonal pulling vectors",
-      "text": "The finish involves pulling your deep collar grip toward your same-side hip while simultaneously pulling the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop around their neck. Think of it as making an 'X' with your forearms across their throat, with the collar acting as the strangling mechanism.",
+      "text": "The finish involves pulling your deep collar grip toward your same-side hip while simultaneously pulling the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop around their neck. Think of your forearms as an 'X' in front of their throat, without weight on it: the collar at the sides does the work.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Apply controlled finishing pressure",
-      "text": "Gradually increase pressure by pulling your grips in opposite diagonal directions while lowering your chest weight onto their upper body. The choke should tighten progressively over 3-5 seconds. Monitor your partner closely for tap signals. The proper choke attacks the carotid arteries bilaterally and should create an immediate tapping response when applied correctly. If the choke doesn't work within 5-6 seconds, the setup is likely incorrect and you should reset rather than forcing it.",
+      "text": "Gradually increase pressure by pulling your grips in opposite diagonal directions while lowering your chest weight onto their upper body. The choke should tighten progressively over 3-5 seconds. When the collar has closed both sides of the neck, hold your hands where they are and wait for the tap. Open them at once when it comes, or if they go limp or quiet. If they still fight after 5-6 seconds, the setup is wrong: reset rather than forcing it.",
       "position": 6
     }
   ],
@@ -71,7 +71,7 @@ description: "The Loop Choke from Mount sets one hand deep in the collar and the
       "name": "How long should you take to reach full pressure on the loop choke from mount in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. Competition-speed application is never appropriate in training and significantly increases injury risk. The choke should tighten gradually, allowing your partner to feel the progression and tap at any point."
+        "text": "The minimum application time is 3-5 seconds from initial tightness to full pressure. This progressive application is a critical safety requirement that gives your training partner adequate time to recognize the choke and tap safely. A faster squeeze is never appropriate, in training or in competition, and significantly increases injury risk. The choke should tighten gradually, allowing your partner to feel the progression and tap at any point."
       }
     },
     {
@@ -291,8 +291,8 @@ The Loop Choke from Mount is a devastating gi-based blood choke that leverages t
 2. **Feed deep collar grip on far side**: Reach across with one hand (right hand to opponent's right collar) and feed your hand deep into their far collar, getting at least four fingers inside with your thumb against their neck. The deeper the grip, the more effective the choke. Use your opposite hand to pull their collar away from their neck to create space for insertion. Your elbow should be high and your grip should reach past their trachea toward the back of their neck. (Timing: 3-4 seconds)
 3. **Secure opposite side lapel grip**: While maintaining the deep collar grip, use your free hand to grab the opponent's near-side lapel or collar, creating the loop configuration. This grip should be positioned near their shoulder or upper chest area. The two grips now form opposing vectors - one deep in the collar, one controlling the near lapel. (Timing: 2-3 seconds)
 4. **Adjust base and posture for finishing mechanics**: Shift your weight slightly toward the side of your deep collar grip while maintaining mount control. Your knee on the deep-grip side should post out for base, while your opposite knee stays tight to their body. Lower your chest toward their head while keeping your elbows tight and grips secure. This positioning creates the proper angle for the choking mechanism. (Timing: 1-2 seconds)
-5. **Create diagonal pulling vectors**: The finish involves pulling your deep collar grip toward your same-side hip while simultaneously pulling the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop around their neck. Think of it as making an 'X' with your forearms across their throat, with the collar acting as the strangling mechanism. (Timing: 2-3 seconds)
-6. **Apply controlled finishing pressure**: Gradually increase pressure by pulling your grips in opposite diagonal directions while lowering your chest weight onto their upper body. The choke should tighten progressively over 3-5 seconds. Monitor your partner closely for tap signals. The proper choke attacks the carotid arteries bilaterally and should create an immediate tapping response when applied correctly. If the choke doesn't work within 5-6 seconds, the setup is likely incorrect and you should reset rather than forcing it. (Timing: 3-5 seconds)
+5. **Create diagonal pulling vectors**: The finish involves pulling your deep collar grip toward your same-side hip while simultaneously pulling the near lapel grip across their neck toward your opposite shoulder. This creates crossing diagonal forces that tighten the collar loop around their neck. Think of your forearms as an 'X' in front of their throat, without weight on it: the collar at the sides does the work. (Timing: 2-3 seconds)
+6. **Apply controlled finishing pressure**: Gradually increase pressure by pulling your grips in opposite diagonal directions while lowering your chest weight onto their upper body. The choke should tighten progressively over 3-5 seconds. When the collar has closed both sides of the neck, hold your hands where they are and wait for the tap. Open them at once when it comes, or if they go limp or quiet. If they still fight after 5-6 seconds, the setup is wrong: reset rather than forcing it. (Timing: 3-5 seconds)
 
 
 </section>
@@ -349,7 +349,7 @@ The Loop Choke from Mount is a devastating gi-based blood choke that leverages t
 ### 4. Applying sudden, jerking pressure to force a quick tap
 
 - **Consequence**: Risk of injuring training partner's neck or trachea, creating a dangerous training environment
-- **Correction**: Always apply choking pressure progressively over 3-5 seconds minimum in training. Competition speed is never appropriate for practice. Your training partner should have time to recognize the choke and tap safely.
+- **Correction**: Always apply choking pressure progressively over 3-5 seconds minimum, in training and in competition. Your training partner should have time to recognize the choke and tap safely.
 
 ### 5. Neglecting to control opponent's near arm, allowing them to defend the collar effectively
 

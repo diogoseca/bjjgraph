@@ -222,7 +222,7 @@ The Flying Kneebar combines athleticism, timing, and technical precision to catc
 
 - Establish defensive grips immediately - clasp hands around your own knee or grab behind your trapped leg's hamstring to create a structural barrier against extension
 
-- Prioritize tapping early over heroic escape attempts - the flying entry's momentum can produce sudden pressure spikes that damage ligaments before you feel significant pain
+- Prioritize tapping early over heroic escape attempts - the flying entry's momentum can produce sudden pressure spikes that damage ligaments before you feel any pain
 
 - Control the attacker's outside leg (the one over your torso) by pushing it toward your feet, which disrupts their finishing angle and creates space to extract your trapped leg
 
@@ -265,7 +265,7 @@ The Flying Kneebar combines athleticism, timing, and technical precision to catc
 **Rolling Kneebar (Ground-Based Entry)**: From opponent's standing position while you're on ground (turtle, seated guard, etc.), grab their ankle with both hands and perform forward roll over your shoulder while maintaining ankle grip. As you roll, your legs configure around their leg identically to flying kneebar. This variation sacrifices surprise but increases control and reduces fall risk. (When to use: When you're already in bottom position and opponent stands to pass, or when opponent is too defensive for aerial entry but creates opening with standing posture.)
 
 
-**Flying Kneebar to Heel Hook Transition**: Execute standard flying kneebar entry, but if opponent immediately turns knee inward (common defense), allow their rotation and smoothly transition to inside heel hook position. Your leg configuration remains identical, but you shift grip from ankle to heel and adjust your angle to attack the exposed heel. (When to use: When opponent's defensive pattern involves turning into the kneebar, or in rulesets where heel hooks are allowed (this creates submission dilemma).)
+**Flying Kneebar to Heel Hook Transition**: Execute standard flying kneebar entry, but if opponent immediately turns knee inward (common defense), allow their rotation and smoothly transition to inside heel hook position. Your leg configuration remains identical, but you shift grip from ankle to heel and adjust your angle to attack the exposed heel. Turn it slowly, over at least 5-7 seconds, and stop at the first resistance. (When to use: When opponent's defensive pattern involves turning into the kneebar, or in rulesets where heel hooks are allowed (this creates submission dilemma).)
 
 
 **Gi Variation with Pant Grips**: In gi competition, establish cross-sleeve and same-side pant grip before jumping. The pant grip at ankle provides more secure control during flight, while sleeve grip helps control opponent's upper body to prevent counter-grabs. Jump and rotate as in no-gi version, but rely on pant grip security rather than skin contact. (When to use: Gi competitions where grips provide more security than no-gi ankle grabs, especially effective when opponent is moving forward aggressively.)

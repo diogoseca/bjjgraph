@@ -77,7 +77,7 @@ description: "The Kimura from Front Headlock takes the near arm when they defend
       "name": "What anatomical structures does the Kimura from front headlock primarily target?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura targets the shoulder joint complex, specifically the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation behind the back stresses these structures beyond their normal range of motion. The labrum is also at risk, particularly when rotation is combined with abduction. The submission works by exceeding the shoulder's rotational capacity while the opponent's bent-forward posture limits their available range of motion."
+        "text": "The Kimura targets the shoulder joint complex, specifically the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the glenohumeral ligaments, and the shoulder capsule. The forced internal rotation behind the back takes these structures to the end of their range of motion. The labrum is also at risk, particularly when rotation is combined with abduction. The submission works because the shoulder soon reaches the end of its turn while the opponent's bent-forward posture limits their available range of motion."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "The Kimura from Front Headlock takes the near arm when they defend
       "name": "What indicators show the shoulder is nearing its rotational limit during the Kimura?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Watch for increasing mechanical resistance in the rotation as the joint approaches end range, the opponent's entire body beginning to twist and contort to create slack, audible distress sounds or sharp breathing changes, visible tension in the shoulder and upper arm muscles, and the opponent's free hand reaching desperately toward the trapped arm. In training, stop at the first firm resistance, before the shoulder reaches its anatomical limit. Hold there and wait for the tap. A sound of distress is a tap: let go at once."
+        "text": "Watch for increasing mechanical resistance in the rotation as the joint approaches end range, the opponent's entire body beginning to twist and contort to create slack, audible distress sounds or sharp breathing changes, visible tension in the shoulder and upper arm muscles, and the opponent's free hand reaching desperately toward the trapped arm. Stop at the first firm resistance, before the shoulder reaches its anatomical limit. Hold there and wait for the tap. A sound of distress is a tap: let go at once."
       }
     },
     {
@@ -295,7 +295,7 @@ The Kimura from front headlock attacks the near arm when the opponent successful
 3. **Secure the wrist with paint brush grip**: Release your far-side hand from the opponent's shoulder and reach across to grip their near wrist with a palm-down paint brush grip. Maintain head control and chest pressure through your body weight alone during this transition to prevent escape. (Timing: Grip change should be swift and decisive, under 1 second)
 4. **Thread the figure-four lock**: Slide your head-control arm under the opponent's near arm from the outside, threading your hand between their arm and body. Connect your hands in a figure-four grip by clasping the wrist of your threading hand with the hand already gripping their wrist. (Timing: 1-2 seconds to thread and lock the grip securely)
 5. **Eliminate slack and pin the elbow**: Squeeze your elbows together to remove all slack from the figure-four grip. Pin their elbow tight against their ribs using your forearm as a wedge. Your chest remains heavy on their upper back throughout the locking sequence to maintain positional control. (Timing: Tighten grip over 1-2 seconds before initiating rotation)
-6. **Initiate controlled shoulder rotation**: Begin rotating the opponent's shoulder by driving their wrist toward their far hip while keeping their elbow pinned against their body. Use your body weight and hip drive rather than arm strength alone to generate smooth torque through the shoulder joint. (Timing: Slow and progressive, minimum 3-5 seconds in training)
+6. **Initiate controlled shoulder rotation**: Begin rotating the opponent's shoulder by driving their wrist toward their far hip while keeping their elbow pinned against their body. Use your body weight and hip drive rather than arm strength alone to generate smooth torque through the shoulder joint. (Timing: Slow and progressive, minimum 3-5 seconds)
 7. **Complete the finish and release on tap**: Rotate slowly until you feel firm resistance in the joint, then hold there and wait for the tap. Their hand travels in an arc behind their back as the shoulder reaches its rotational limit. Maintain chest pressure to prevent them from rolling to relieve pressure. Release immediately upon feeling or hearing any tap signal. (Timing: Release within 1 second of tap signal)
 
 
@@ -354,7 +354,7 @@ The Kimura from front headlock attacks the near arm when the opponent successful
 - **Consequence**: Opponent stands up or shoots away during the transition window, escaping both the submission attempt and the front headlock position entirely
 - **Correction**: Keep your chest glued to their upper back throughout the entire sequence; the grip change happens beneath your maintained body pressure without lifting
 
-### 5. Rotating the shoulder too quickly in training
+### 5. Rotating the shoulder too quickly
 
 - **Consequence**: Risk of serious shoulder injury to training partner including rotator cuff tears and labral damage before they can recognize danger and tap
 - **Correction**: Apply rotation gradually over a minimum of 3-5 seconds, monitoring partner's reactions and maintaining sensitivity to any tap signals throughout the finish

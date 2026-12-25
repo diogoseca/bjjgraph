@@ -75,7 +75,7 @@ description: "On top in Half Guard, leaning forward opens you to the Buggy Choke
       "name": "What should you do if you feel the Buggy Choke tightening and you cannot extract your arm?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If arm extraction fails and the choke is tightening, you must tap immediately rather than waiting to lose consciousness. Blood chokes can cause unconsciousness within seconds once fully locked. Only while the choke is still open, change your posture or finish the pass; once it closes on both sides of your neck, tap. In training, there is no benefit to enduring a fully locked blood choke."
+        "text": "If arm extraction fails and the choke is tightening, you must tap immediately rather than waiting to lose consciousness. Blood chokes can cause unconsciousness within seconds once fully locked. Only while the choke is still open, change your posture or finish the pass; once it closes on both sides of your neck, tap. There is no benefit to enduring a fully locked blood choke."
       }
     },
     {

@@ -116,7 +116,7 @@ description: "The Cross Collar Choke from Knee on Belly takes one collar grip, t
 
 The cross collar choke from knee on belly exploits the unique pressure dynamics of this dominant position to create collar grip opportunities unavailable from other starting points. The diaphragm compression from the knee forces the bottom player into immediate defensive reactions—pushing the knee, turning away, or reaching for frames—each of which opens the collar for grip insertion. This creates a feedback loop where the more the bottom player fights the positional pressure, the more vulnerable their neck becomes to the choke.
 
-Unlike the cross collar choke from mount or closed guard, the knee on belly variant benefits from a distinct gravitational advantage during the finish. As both collar grips are secured and the choking pressure begins, dropping weight from knee on belly into a low side control position dramatically increases the strangling force while simultaneously removing the opponent's primary escape route. The transition from high positional pressure to a low finishing position is what makes this variant particularly effective at intermediate and advanced levels.
+Unlike the cross collar choke from mount or closed guard, the knee on belly variant benefits from a distinct gravitational advantage during the finish. As both collar grips are secured and the choking pressure begins, settling slowly from knee on belly into a low side control position takes out the last slack while simultaneously removing the opponent's primary escape route. The transition from high positional pressure to a low finishing position is what makes this variant particularly effective at intermediate and advanced levels.
 
 The key strategic consideration is grip sequencing. The first grip must be deep and established during a moment of distraction—typically when the opponent reacts to the initial knee pressure. The second grip must be inserted rapidly before the opponent recognizes the threat. Training this submission develops sensitivity to defensive reactions under pressure and the ability to chain positional control into submission finishes.
 
@@ -220,7 +220,7 @@ The key strategic consideration is grip sequencing. The first grip must be deep 
 
 - **Insert Second Collar Grip**: As the opponent's hands commit to fighting the knee, immediately release your posting collar grip an...
 
-- **Drop Weight to Low Finishing Position**: With both grips secured, take your knee off the opponent's belly and slide it to the mat beside thei...
+- **Lower Yourself to Low Finishing Position**: With both grips secured, take your knee off the opponent's belly and slide it to the mat beside thei...
 
 - **Apply Progressive Choking Pressure**: Pull both elbows toward your own hips while expanding your chest outward. Your forearms should creat...
 

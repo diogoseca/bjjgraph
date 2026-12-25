@@ -358,7 +358,7 @@ Attacking with the toe hold from kneebar control exploits a fundamental defensiv
 ### 5. Jerking or snapping the toe hold application instead of applying gradual rotational pressure
 
 - **Consequence**: Severe ankle injury risk - the opponent may suffer ligament tears or fractures before they have time to recognize and signal a tap
-- **Correction**: Apply all rotational pressure gradually over 5-7 seconds minimum. In training, treat every toe hold application as if your partner's ankle depends on your control.
+- **Correction**: Apply all rotational pressure gradually over 5-7 seconds minimum. Treat every toe hold application as if your partner's ankle depends on your control.
 
 ### 6. Continuing to attack the toe hold when the opponent straightens their leg rather than transitioning back to the kneebar
 
@@ -388,7 +388,7 @@ With the toe hold grip fully established, practice applying rotational pressure 
 Drill the full chain with progressive resistance. Partner alternates between straightening their leg (triggering kneebar return) and bending their knee (triggering toe hold). Develop automatic recognition of defensive posture changes and seamless switching between the two attacks.
 
 **Live Positional Sparring** - Full resistance application from kneebar control
-Start from established kneebar control with full resistance. Attacker works the kneebar-toe hold chain while defender uses all available escapes and counters. Track submissions achieved, escapes conceded, and chain fluency under competition-speed conditions.
+Start from established kneebar control with full resistance. Attacker works the kneebar-toe hold chain while defender uses all available escapes and counters. Track submissions achieved, escapes conceded, and chain fluency under competition-speed conditions. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

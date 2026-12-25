@@ -117,7 +117,7 @@ description: "The Calf Slicer from Twister Side Control needs no big move, as th
       "name": "They roll toward you during the calf slicer compression—how do you keep the submission?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Post your outside hand and widen your base to absorb the rolling force without losing position. Their rolling motion toward you often actually deepens the leg entanglement and can improve your compression angle rather than disrupting it. Follow their movement by adjusting your hip position to maintain the shin-behind-knee fulcrum. If they roll far enough, you may end up in an even more dominant finishing position with gravity assisting the compression."
+        "text": "Post your outside hand and widen your base to absorb the rolling force without losing position. Their rolling motion toward you often actually deepens the leg entanglement and can improve your compression angle rather than disrupting it. Follow their movement by adjusting your hip position to maintain the shin-behind-knee fulcrum, but do not fold the leg any further while they roll. If they roll far enough, you may end up in an even more dominant finishing position with gravity assisting the compression: wait until you both lie still, then go on even more slowly."
       }
     }
   ]

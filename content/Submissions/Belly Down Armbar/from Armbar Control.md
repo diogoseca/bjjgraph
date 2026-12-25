@@ -76,7 +76,7 @@ description: "From Armbar Control, the Belly Down Armbar turns you face down whe
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Belly Down Armbar from Armbar Control",
-  "description": "The belly down armbar from armbar control is a prone armbar finish where the attacker rotates face-down over the isolated arm, driving bodyweight and gravity through the elbow to defeat the clasped-hand and stacking defenses that stop the standard supine finish.",
+  "description": "The belly down armbar from armbar control is a prone armbar finish where the attacker rotates face-down over the isolated arm, for when clasped hands or stacking stop the standard supine finish.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "From Armbar Control, the Belly Down Armbar turns you face down whe
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The belly down armbar from armbar control is a prone armbar finish where the attacker rotates face-down over the isolated arm, driving bodyweight and gravity through the elbow to defeat the clasped-hand and stacking defenses that stop the standard supine finish.**
+**The belly down armbar from armbar control is a prone armbar finish where the attacker rotates face-down over the isolated arm, for when clasped hands or stacking stop the standard supine finish.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Arm Lock</span>
@@ -103,9 +103,9 @@ description: "From Armbar Control, the Belly Down Armbar turns you face down whe
 
 <section id="overview" class="content-section">
 
-The belly down armbar finish from armbar control is a high-percentage submission completion technique where the attacker transitions from the standard supine armbar position to a prone finishing position. This rotation fundamentally changes the finishing mechanics by channeling the attacker's entire body weight downward through the controlled arm while gravity assists the extension, creating substantially more pressure than the standard hip-bridge finish.
+The belly down armbar finish from armbar control is a high-percentage submission completion technique where the attacker transitions from the standard supine armbar position to a prone finishing position. This rotation fundamentally changes the finishing mechanics because the hips now press on the elbow from above. That gives much more pressure than the standard hip-bridge finish, so it has to go even more slowly.
 
-When the defender successfully resists the conventional armbar through clasped hands, stacking, or the hitchhiker escape, the belly-down transition exploits a critical defensive gap. Most armbar defenses are designed for the supine position and become ineffective once the attacker achieves prone orientation. The defender's clasped hands, which provide substantial resistance against upward hip extension, offer minimal protection against the downward crushing pressure of the belly-down position.
+When the defender successfully resists the conventional armbar through clasped hands, stacking, or the hitchhiker escape, the belly-down transition exploits a critical defensive gap. Most armbar defenses are designed for the supine position and become ineffective once the attacker achieves prone orientation. The defender's clasped hands, which hold well against upward hip extension, hold less well in the belly-down position. Open them slowly, and stop the moment they come apart.
 
 From armbar control specifically, this finish is particularly accessible because the attacker already has established grip control, hip proximity, and leg positioning. The transition requires only rotational movement rather than a complete positional change. Competition grapplers frequently chain the standard armbar attempt with the belly-down transition, creating a two-phase attack that forces the defender to address fundamentally different finishing vectors in rapid succession.
 
@@ -181,7 +181,7 @@ From armbar control specifically, this finish is particularly accessible because
 
 - Position the elbow joint directly against your hip crease in the prone position to create the optimal fulcrum for extension pressure
 
-- Use gravity and body weight as the primary finishing force rather than arm strength - the prone position makes this natural
+- Finish with the slow arch of your back, not with arm strength and not with your weight on the elbow
 
 - Keep knees pinched tightly together around the controlled arm to eliminate lateral escape angles and maintain arm isolation
 
@@ -201,7 +201,7 @@ From armbar control specifically, this finish is particularly accessible because
 
 - **Complete the prone rotation over the arm**: Continue rotating your entire body over the controlled arm until you are face-down on the mat. Your ...
 
-- **Establish belly-down control points**: Once prone, immediately pinch your knees together around the opponent's upper arm, press your hips h...
+- **Establish belly-down control points**: Once prone, immediately pinch your knees together around the opponent's upper arm, lower your hips t...
 
 - **Apply gradual extension for the finish**: Arch your lower back gently while curling their wrist toward your chest, creating a slow lever actio...
 
@@ -283,7 +283,7 @@ From armbar control specifically, this finish is particularly accessible because
 **Standard hip rotation belly-down**: From supine armbar control, post your far foot on the mat and swing your near leg over the opponent's face while rotating your entire body prone over the controlled arm. This is the highest-percentage entry when the opponent is clasping hands or attempting to stack. (When to use: When the opponent clasps hands together or stacks forward to defend the standard supine armbar finish)
 
 
-**Follow-the-roll belly-down**: When the opponent attempts to escape by rolling toward the trapped arm side, follow their momentum and continue the rotation until you achieve the belly-down position on the opposite side. The opponent's own escape attempt provides the rotational energy for the transition. (When to use: When the opponent initiates a roll or bridge toward the controlled arm to escape the standard armbar)
+**Follow-the-roll belly-down**: When the opponent attempts to escape by rolling toward the trapped arm side, follow their momentum, holding the arm without pulling it straight, and continue the rotation until you achieve the belly-down position on the opposite side. The opponent's own escape attempt provides the rotational energy for the transition. (When to use: When the opponent initiates a roll or bridge toward the controlled arm to escape the standard armbar)
 
 
 

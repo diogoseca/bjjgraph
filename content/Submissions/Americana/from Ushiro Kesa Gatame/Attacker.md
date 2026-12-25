@@ -77,7 +77,7 @@ description: "Step-by-step guide to finishing the Americana shoulder lock from U
       "name": "What anatomical structure does the Americana from Ushiro Kesa Gatame primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Americana primarily attacks the glenohumeral joint of the shoulder, specifically targeting the rotator cuff complex including the supraspinatus, infraspinatus, subscapularis, and teres minor muscles. The figure-four grip creates external rotation and abduction of the humerus beyond its natural range of motion, placing extreme stress on the shoulder capsule and surrounding ligaments. Secondary stress affects the AC joint."
+        "text": "The Americana primarily attacks the glenohumeral joint of the shoulder, specifically targeting the rotator cuff complex including the supraspinatus, infraspinatus, subscapularis, and teres minor muscles. The figure-four grip creates external rotation and abduction of the humerus to the end of its range of motion, placing extreme stress on the shoulder capsule and surrounding ligaments. Secondary stress affects the AC joint."
       }
     },
     {
@@ -303,9 +303,9 @@ Attacking with the Americana from Ushiro Kesa Gatame leverages the natural arm i
 <p class="section-subtitle">How might your opponent defend against Americana from Ushiro Kesa Gatame?</p>
 
 - **Straightening the arm to prevent figure-four establishment** (Effectiveness: High) - Your Response: Transition immediately to a kimura attack by maintaining wrist control and switching to a kimura grip on the straightened arm. The arm extension actually improves your kimura angle from this position. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
-- **Gripping own belt, lapel, or far hip to anchor the arm against isolation** (Effectiveness: Medium) - Your Response: Increase chest pressure to create discomfort and use your body weight to gradually peel their defensive grip. Alternatively, switch to an arm triangle attack if they commit both hands to anchoring their far arm. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
+- **Gripping own belt, lapel, or far hip to anchor the arm against isolation** (Effectiveness: Medium) - Your Response: Keep your chest weight on them, hold the lock still and peel their defensive grip finger by finger; stop the moment it opens. Alternatively, switch to an arm triangle attack if they commit both hands to anchoring their far arm. → Leads to [[Positions/Side Control/Ushiro Kesa Gatame]]
 - **Explosive bridge and hip escape to disrupt base and create space** (Effectiveness: Medium) - Your Response: Widen your base immediately and ride the bridge by staying connected rather than tensing against it. If they create significant space, transition to mount or knee-on-belly rather than losing position chasing the submission. → Leads to [[Positions/Closed Guard]]
-- **Turning into the attacker to close distance and prevent rotational leverage** (Effectiveness: Low) - Your Response: Maintain arm control and follow their rotation. If they turn in, their back becomes exposed for a back take, or switch to an arm triangle as their arm naturally crosses their own neck during the turn. → Leads to [[Positions/Closed Guard]]
+- **Turning into the attacker to close distance and prevent rotational leverage** (Effectiveness: Low) - Your Response: Maintain arm control without turning the arm, and follow their rotation. If they turn in, their back becomes exposed for a back take, or switch to an arm triangle as their arm naturally crosses their own neck during the turn. → Leads to [[Positions/Closed Guard]]
 
 
 </section>

@@ -39,7 +39,7 @@ description: "Defending the Gift Wrap Armbar means keeping your free arm tight, 
     {
       "@type": "HowToStep",
       "name": "Stack forward by driving weight onto the attacker once the leg is over your head",
-      "text": "After the attacker has swung the leg over but before they have elevated hips for the finish If successful: Compresses the attacker's hips and prevents the bridge needed for the finishing extension, potentially allowing you to work free",
+      "text": "After the attacker has swung the leg over but before they have elevated hips for the finish, and while your arm is still bent If successful: Compresses the attacker's hips and prevents the bridge needed for the finishing extension, potentially allowing you to work free",
       "position": 4
     }
   ],
@@ -237,7 +237,7 @@ Defending the Gift Wrap Armbar requires recognizing the attack early and address
 
 ### 4. Stack forward by driving weight onto the attacker once the leg is over your head
 
-- **When to use**: After the attacker has swung the leg over but before they have elevated hips for the finish
+- **When to use**: After the attacker has swung the leg over but before they have elevated hips for the finish, and while your arm is still bent
 - **Targets**: [[Positions/Gift Wrap]]
 - **If successful**: Compresses the attacker's hips and prevents the bridge needed for the finishing extension, potentially allowing you to work free
 - **Risk**: If the attacker angles away from the stack, your forward weight commitment can actually extend your arm further
@@ -254,7 +254,7 @@ Defending the Gift Wrap Armbar requires recognizing the attack early and address
 
 - Turn toward the attacker before the leg crosses your face, collapsing the armbar angle and recovering to a scramble or guard position
 - Stack forward and drive your weight onto the attacker to prevent hip elevation, then work to extract the arm while maintaining forward pressure
-- Hitchhiker escape by rotating toward the trapped arm and spinning your elbow out of the hyperextension plane, though this is harder with the gift wrap limiting support from the trapped arm
+- While your arm is still bent: hitchhiker escape by rotating toward the trapped arm and spinning your elbow out of the hyperextension plane, though this is harder with the gift wrap limiting support from the trapped arm
 
 
 </section>
@@ -320,10 +320,10 @@ Partner alternates between threatening chokes and initiating the armbar setup fr
 Partner initiates the armbar sequence at 30% speed. Defender practices clasping hands, retracting the free arm, and turning hips toward the attacker during the setup window. Focus on the mechanics of each defensive response without live pressure.
 
 **Phase 3: Escape Drilling** - Complete escape sequences under moderate pressure
-Partner establishes the armbar position at 50% resistance. Defender practices stacking, hitchhiker rotation, and hip escape sequences to recover guard. Partner allows escape completion with enough resistance to require proper technique.
+Partner establishes the armbar position at 50% resistance. Defender practices stacking, hitchhiker rotation, and hip escape sequences to recover guard. Partner allows escape completion with enough resistance to require proper technique. Partner stops the moment the arm is straight; then tap.
 
 **Phase 4: Live Defense** - Survival and escape under full resistance
-Start from established gift wrap with partner attacking at full intensity. Defender's goal is to prevent submission and recover guard or better position within 60 seconds. Develops composure, timing, and defensive decision-making under realistic pressure.
+Start from established gift wrap with partner attacking at full intensity. Defender's goal is to prevent submission and recover guard or better position within 60 seconds. Tap as soon as the arm is straight. Develops composure, timing, and defensive decision-making under realistic pressure.
 
 
 

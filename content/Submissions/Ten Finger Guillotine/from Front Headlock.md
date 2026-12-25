@@ -156,7 +156,7 @@ Strategically, this submission sits at the intersection of front headlock contro
 ### Key Principles
 
 
-- Establish maximum choking arm depth before transitioning to ten finger grip—the forearm blade must cross the centerline of the throat
+- Establish maximum choking arm depth before transitioning to ten finger grip—the wrist must come past the windpipe to the far side of the neck
 
 - Keep elbows pinned to your ribcage throughout the finish to eliminate any gap between your arm and the opponent's neck
 
@@ -194,7 +194,7 @@ Strategically, this submission sits at the intersection of front headlock contro
 
 - **Transitioning to ten finger grip before establishing sufficient choking arm depth**
   - Consequence: The interlocked fingers lock in a shallow position across the chin or face rather than the throat, producing discomfort but no actual choke, and the rigid grip makes readjustment difficult
-  - Correction: Always verify forearm blade position across the centerline of the throat before interlacing fingers. Use hip movement and shoulder pressure to walk the arm deeper first. Once fingers are locked, depth cannot be easily adjusted.
+  - Correction: Always check that the wrist is past the windpipe before interlacing fingers. Use hip movement and shoulder pressure to walk the arm deeper first. Once fingers are locked, depth cannot be easily adjusted.
 
 - **Releasing hip pressure or guard control during the grip transition phase**
   - Consequence: Opponent uses the momentary lapse to posture up, extract their head, or advance position to side control while the attacker is focused on hand configuration

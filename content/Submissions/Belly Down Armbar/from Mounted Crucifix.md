@@ -185,7 +185,7 @@ Strategically, this submission chains naturally with other mounted crucifix atta
 
 - Apply extension by pressing your hips down rather than pulling the arm—hip drive generates far more force with less effort
 
-- Control the opponent's shoulder rotation by pressing your belly weight onto the back of their trapped arm
+- Control the opponent's shoulder rotation with your knees closed around the upper arm, not with your weight on the arm
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -241,7 +241,7 @@ Strategically, this submission chains naturally with other mounted crucifix atta
 
 - Turn toward the attacker during the rotation to prevent them from completing the prone position
 
-- If caught belly down, address the grip first—clasping hands or gripping your own gi buys time
+- If caught belly down with your elbow still bent, clasp your hands or grip your own gi at once; when the arm is straight, tap
 
 - Never extend your arm to push away from mounted crucifix—extended arms are the primary target
 
@@ -280,7 +280,7 @@ Strategically, this submission chains naturally with other mounted crucifix atta
 ## Variations
 
 
-**Direct Rotation Belly Down**: From mounted crucifix with arm fully isolated, slide hips past the shoulder and rotate directly to prone position over the trapped arm. The legs maintain arm control throughout the rotation, and the finish occurs as soon as the chest faces the mat. (When to use: When the isolated arm is fully extended and the opponent cannot retract it due to leg entanglement)
+**Direct Rotation Belly Down**: From mounted crucifix with arm fully isolated, slide hips past the shoulder and rotate directly to prone position over the trapped arm. The legs maintain arm control throughout the rotation, and the finish begins only once you lie still with your chest to the mat, slowly. (When to use: When the isolated arm is fully extended and the opponent cannot retract it due to leg entanglement)
 
 
 **Step-Over Belly Down Transition**: Rather than a single rotation, step one leg over the opponent's head first to establish the perpendicular angle, then complete the prone rotation. This two-step approach provides more control during the transition and allows grip adjustment mid-rotation. (When to use: When the opponent is actively resisting and you need tighter control during the transition to prevent arm extraction)

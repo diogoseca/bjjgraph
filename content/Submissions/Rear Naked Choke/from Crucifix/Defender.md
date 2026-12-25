@@ -75,7 +75,7 @@ description: "The Rear Naked Choke from Crucifix has to let go of your far arm f
       "name": "Their forearm is under your chin from crucifix but unlocked — what defenses do you have?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "If the forearm is under the chin but the figure-four is not locked, use your freed hand for two-on-one defense—grip the choking wrist and pull it away from your neck while turning your chin toward the crook of the elbow to reduce compression. Simultaneously work to extract the trapped arm from the leg triangle through hip movement. If you can strip the choking grip, immediately address the crucifix position before the attacker reattempts. Time is critical because once the figure-four locks, effective defense becomes nearly impossible."
+        "text": "If the forearm is under the chin but the figure-four is not locked, use your freed hand for two-on-one defense—grip the choking wrist and pull it away from your neck while turning your chin toward the crook of the elbow to reduce compression. Simultaneously work to extract the trapped arm from the leg triangle through hip movement. If you can strip the choking grip, immediately address the crucifix position before the attacker reattempts. Time is critical because once the figure-four locks, effective defense becomes nearly impossible: then tap."
       }
     },
     {
@@ -209,21 +209,21 @@ Defending the Rear Naked Choke from Crucifix demands immediate action within an 
 - **When to use**: When the attacker releases your far arm and commits to threading the choke—they have voluntarily reduced positional control for the attack
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Disrupts the crucifix position entirely, may allow you to turn to guard, recover half guard, or reach a scramble position
-- **Risk**: If the bridge fails, you may have wasted critical energy and the attacker will tighten control before you can reset defensively
+- **Risk**: If the bridge fails, you may have wasted critical energy and the attacker will tighten control before you can reset defensively; if the lock closes, tap with your voice or a foot
 
 ### 3. Extract trapped arm from leg triangle while attacker's attention is split between leg control and choke application
 
 - **When to use**: When the attacker commits to the choking grip and their focus shifts from maintaining the leg triangle to finishing the neck attack
 - **Targets**: [[Positions/Crucifix]]
 - **If successful**: Frees both arms for defense, converting the position to standard back control which has significantly more established escape options
-- **Risk**: Focusing on arm extraction while ignoring an actively tightening choke can result in being submitted before the arm clears the triangle
+- **Risk**: Focusing on arm extraction while ignoring an actively tightening choke can result in being submitted before the arm clears the triangle; if the lock closes, tap with your voice or a foot
 
 ### 4. Chin tuck with shoulder raise to physically block the forearm from sliding under the jaw
 
 - **When to use**: As you feel the forearm approaching your neck—this is a stalling defense to buy time for other escape actions
 - **Targets**: [[Positions/Crucifix]]
 - **If successful**: Prevents the choking arm from threading cleanly under the chin, forcing the attacker to use a hand to pry the chin or reposition
-- **Risk**: Chin tuck alone does not escape the position and the attacker can apply the choke over the chin for a jaw crush that forces the chin up
+- **Risk**: Chin tuck alone does not escape the position and the attacker can press over the chin until it comes up; if your jaw hurts, tap with your voice or a foot
 
 
 
@@ -296,13 +296,13 @@ Exploit the transition window when attacker releases far arm to bridge explosive
 Partner establishes crucifix and slowly initiates the RNC transition at 25% speed. Defender practices recognizing the release of the far arm and immediately bringing the freed hand to neck defense. No resistance from attacker—focus purely on building the automatic recognition-to-defense reaction until there is zero hesitation between feeling the arm released and protecting the neck.
 
 **Phase 2: Defensive Mechanics** - Hand fighting, chin defense, and grip stripping technique
-From pre-set crucifix with partner applying the choke at 50% speed, practice the full defensive sequence: freed hand to neck, chin tuck, grip stripping from the pinky side, and simultaneous arm extraction attempts. Partner provides verbal feedback on timing and defensive hand positioning. Build proficiency with each individual defensive tool before combining them.
+From pre-set crucifix, with partner threading the choking arm at half speed and not squeezing, practice the full defensive sequence: freed hand to neck, chin tuck, grip stripping from the pinky side, and simultaneous arm extraction attempts. Partner provides verbal feedback on timing and defensive hand positioning. Build proficiency with each individual defensive tool before combining them.
 
 **Phase 3: Escape Integration** - Combining neck defense with positional escape under pressure
-Partner applies the RNC from crucifix at 75% intensity with increasing speed. Defender combines neck defense with full escape attempts: bridging during transition, arm extraction through hip movement, and guard recovery. Practice transitioning from defense to escape rather than treating them as separate phases. Track which escape paths are most successful against different attacker responses.
+Partner goes for the RNC from crucifix with increasing speed up to the grip, and closes it slowly. Defender combines neck defense with full escape attempts: bridging during transition, arm extraction through hip movement, and guard recovery. Practice transitioning from defense to escape rather than treating them as separate phases. Track which escape paths are most successful against different attacker responses.
 
 **Phase 4: Live Positional Defense** - Full resistance survival and escape under competition conditions
-Three-minute rounds from crucifix bottom with partner actively attacking the RNC at full intensity. Full resistance from both players. Track survival time and escape rate across sessions. Debrief after each round to identify specific defensive gaps, timing errors, and which recognition cues were missed or acted on too slowly.
+Three-minute rounds from crucifix bottom with partner actively attacking the RNC at full speed up to the grip and closing it slowly. Full resistance from both players up to there. Tap with your voice or a foot when it locks. Track your escape rate across sessions. Debrief after each round to identify specific defensive gaps, timing errors, and which recognition cues were missed or acted on too slowly.
 
 
 

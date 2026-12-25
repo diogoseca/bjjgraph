@@ -186,7 +186,7 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 
 - Use frames against the attacker's hips to prevent them from settling weight onto the lower back
 
-- Maintain breathing control despite the discomfort to prevent panic-driven movements that worsen positioning
+- Keep breathing calmly to prevent panic-driven movements, but do not sit out discomfort in the back: tap
 
 
 ### Recognition Cues
@@ -198,7 +198,7 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 
 - Attacker's posture becomes upright with chest elevated rather than lying flat against your back, indicating they are loading weight through their hips for compression
 
-- Sensation of your spine being forced into hyperextension or increased curvature in the lower back region, accompanied by restricted ability to breathe deeply
+- Sensation of your spine being forced into hyperextension or increased curvature in the lower back region, accompanied by restricted ability to breathe deeply: this is no longer a cue to escape, tap
 
 
 > Tap early and often. [Injury risks ↓](#safety-considerations)
@@ -221,7 +221,7 @@ The effectiveness of the Spine Lock comes from the combination of hip pressure d
 ## Variations
 
 
-**Twister to Spine Lock transition**: From Twister control position, if opponent defends the neck or you cannot secure the face crank, transition pressure to pure spinal compression by maintaining leg control and adjusting hip position to drive into lower back. (When to use: When opponent successfully defends Twister grip on upper body but remains trapped in leg control)
+**Twister to Spine Lock transition**: From Twister control position, if opponent defends the neck or you cannot secure the face crank, change slowly to pure spinal compression by maintaining leg control and adjusting hip position to drive into lower back. (When to use: When opponent successfully defends Twister grip on upper body but remains trapped in leg control)
 
 
 **Calf Slicer to Spine Lock combination**: Begin with calf slicer pressure on trapped leg from Truck. If the leg compression brings no tap, add nothing to it: take the pressure off the calf, keep the leg secured, and move your hip pressure slowly to their lower back for the spine lock. (When to use: Against flexible opponents who can tolerate calf compression but are vulnerable to spinal pressure)

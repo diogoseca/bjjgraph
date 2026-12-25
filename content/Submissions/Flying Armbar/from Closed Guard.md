@@ -87,7 +87,7 @@ description: "The Flying Armbar from Closed Guard attacks a standing opponent. C
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Flying Armbar from Closed Guard",
-  "description": "Flying Armbar from Closed Guard is a high-risk aerial submission where you trap the standing opponent's arm, swing your hips upward, and rotate into an armbar mid-flight to hyperextend their elbow as you land.",
+  "description": "Flying Armbar from Closed Guard is a high-risk aerial submission where you trap the standing opponent's arm, swing your hips upward, rotate into the armbar position mid-flight, land softly, and only then straighten their elbow slowly.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -97,7 +97,7 @@ description: "The Flying Armbar from Closed Guard attacks a standing opponent. C
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**Flying Armbar from Closed Guard is a high-risk aerial submission where you trap the standing opponent's arm, swing your hips upward, and rotate into an armbar mid-flight to hyperextend their elbow as you land.**
+**Flying Armbar from Closed Guard is a high-risk aerial submission where you trap the standing opponent's arm, swing your hips upward, rotate into the armbar position mid-flight, land softly, and only then straighten their elbow slowly.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Arm Lock</span>
@@ -198,7 +198,7 @@ While spectacular when successful, the Flying Armbar carries significant risks i
 
 - Arm isolation before flight: Secure sleeve and wrist control before initiating the jumping motion to ensure proper arm capture
 
-- Hip placement is critical: Your hips must land across opponent's chest/shoulder line to create proper breaking angle
+- Hip placement is critical: Your hips must land across opponent's chest/shoulder line to create the right angle for the finish
 
 - Leg configuration controls posture: Top leg over face, bottom leg under armpit creates the frame that prevents opponent escape
 
@@ -206,7 +206,7 @@ While spectacular when successful, the Flying Armbar carries significant risks i
 
 - Falling mechanics protect both practitioners: Proper breakfall technique prevents injury to yourself and allows controlled descent
 
-- Immediate arm extension: Once airborne, pull the arm across your centerline and extend hips to create finishing pressure
+- Arm held, not extended: Once airborne, hold the arm across your centerline with the elbow bent; raise your hips slowly only after you have both landed
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -226,7 +226,7 @@ While spectacular when successful, the Flying Armbar carries significant risks i
 
 - **Establish armbar control position**: Once on the ground, adjust your hips perpendicular to opponent's body. Ensure their thumb is pointin...
 
-- **Apply finishing pressure (SLOWLY in training)**: With position secured, lift your hips while pulling opponent's wrist down toward your chest. Your hi...
+- **Apply finishing pressure slowly**: With position secured, lift your hips while pulling opponent's wrist down toward your chest. Your hi...
 
 
 ### Common Mistakes
@@ -238,7 +238,7 @@ While spectacular when successful, the Flying Armbar carries significant risks i
 
 - **Landing with excessive force or spiking onto opponent's arm**
   - Consequence: Immediate elbow injury to training partner, catastrophic joint damage possible
-  - Correction: In training, control your descent and allow partner to base with free hand. Think 'land gently' not 'slam down'. This is absolute priority over securing the submission.
+  - Correction: Control your descent and allow partner to base with free hand. Think 'land gently' not 'slam down'. This is absolute priority over securing the submission.
 
 - **Poor breakfall technique resulting in neck/spine compression**
   - Consequence: Serious injury to yourself including neck strain, spine compression, or head impact

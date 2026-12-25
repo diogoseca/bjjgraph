@@ -27,13 +27,13 @@ description: "Defend against the kneebar from Honey Hole in BJJ. Recognition cue
     {
       "@type": "HowToStep",
       "name": "Explosive hip rotation toward the attacker to break extension alignment",
-      "text": "When you feel the attacker beginning to position hips for extension but before full pressure is applied If successful: Disrupts the attacker's hip alignment and may create scramble opportunity to escape the entanglement entirely",
+      "text": "While your knee is still bent, as the attacker begins to position the hips and before they press; once the leg is straight, do not turn: tap If successful: Disrupts the attacker's hip alignment and may create scramble opportunity to escape the entanglement entirely",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Push attacker's hips away with free leg while bridging to create space",
-      "text": "When you still have free leg mobility and the attacker has not controlled both legs If successful: Creates enough space to extract the trapped leg from the entanglement and transition to guard or standing",
+      "text": "While the knee is still bent, when you still have free leg mobility and the attacker has not controlled both legs If successful: Creates enough space to extract the trapped leg from the entanglement and transition to guard or standing",
       "position": 3
     },
     {
@@ -274,14 +274,14 @@ Defending the kneebar from Honey Hole requires recognizing the transition from h
 
 ### 2. Explosive hip rotation toward the attacker to break extension alignment
 
-- **When to use**: When you feel the attacker beginning to position hips for extension but before full pressure is applied
+- **When to use**: While your knee is still bent, as the attacker begins to position the hips and before they press; once the leg is straight, do not turn: tap
 - **Targets**: [[Positions/Ashi Garami/Honey Hole]]
 - **If successful**: Disrupts the attacker's hip alignment and may create scramble opportunity to escape the entanglement entirely
 - **Risk**: If the inside leg triangle is tight, rotation may be limited and you expend energy without escaping
 
 ### 3. Push attacker's hips away with free leg while bridging to create space
 
-- **When to use**: When you still have free leg mobility and the attacker has not controlled both legs
+- **When to use**: While the knee is still bent, when you still have free leg mobility and the attacker has not controlled both legs
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Creates enough space to extract the trapped leg from the entanglement and transition to guard or standing
 - **Risk**: If the attacker hooks your free leg, you lose your last defensive tool and the kneebar becomes very difficult to escape
@@ -303,7 +303,7 @@ Defending the kneebar from Honey Hole requires recognizing the transition from h
 
 <p class="section-subtitle">How do you escape Kneebar from Honey Hole?</p>
 
-- Bend knee forcefully and rotate toward attacker to break extension alignment, then use free leg to push their hips away and extract trapped leg
+- Before their hips press, bend knee forcefully and rotate toward attacker to break extension alignment, then use free leg to push their hips away and extract trapped leg
 - While the knee is still bent, an explosive hip escape combined with pushing attacker's hips with free leg to create space for leg extraction and transition to guard
 - Counter-entangle into 50-50 guard by rotating hips and threading your free leg around attacker's leg to neutralize positional advantage
 
@@ -347,7 +347,7 @@ Defend the kneebar through knee bend and grip fighting without the attacker comp
 ### 3. Hesitating to tap when hip extension pressure begins
 
 - **Consequence**: Knee hyperextension damages the PCL and joint capsule faster than pain signals register, and waiting even 1-2 seconds after pressure starts risks ligament tears requiring surgical repair and 6-12 months recovery
-- **Correction**: Tap immediately at the first sign of extension pressure that you cannot resist. If your knee bend defense is failing and you feel the leg straightening against your will, tap before full extension. Training longevity outweighs any single roll.
+- **Correction**: Tap immediately at the first sign of extension pressure that you cannot resist. If you cannot bend the knee again at once, tap before full extension. Training longevity outweighs any single roll.
 
 ### 4. Allowing the free leg to be controlled by the attacker
 
@@ -371,10 +371,10 @@ Partner establishes Honey Hole and alternates between heel hook attempt and knee
 Partner transitions to kneebar from Honey Hole at moderate speed. Practice immediate knee bend and hamstring curl the instant you feel the grip shift. Drill 20-30 repetitions per round until the knee bend becomes an automatic reflex response to the transition cue.
 
 **Phase 3: Escape Integration** - Combining defense with escape
-Partner applies kneebar at 50-70% resistance. Practice combining knee bend with free leg push and rotational escape. Focus on creating enough disruption to extract the trapped leg and transition to guard. Track escape success rate and adjust technique based on failures.
+Partner sets the kneebar and holds it with the knee still bent. Practice combining knee bend with free leg push and rotational escape from there. When the partner begins to straighten the leg, slowly, tap as soon as you cannot bend it again at once. Focus on creating enough disruption to extract the trapped leg and transition to guard. Track escape success rate and adjust technique based on failures.
 
 **Phase 4: Full Positional Sparring** - Live defense under pressure
-Start in Honey Hole bottom with partner at full resistance. Defend both heel hook and kneebar threats while actively pursuing escape. Practice tap timing when escape fails and tap early then analyze what went wrong. Goal is building realistic defensive instincts and safe tap habits.
+Start in Honey Hole bottom with partner at full resistance. Defend both heel hook and kneebar threats while actively pursuing escape. Tap as soon as the heel turns or the knee cannot bend again, then analyze what went wrong. Goal is building realistic defensive instincts and safe tap habits.
 
 
 

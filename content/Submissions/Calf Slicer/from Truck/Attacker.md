@@ -309,7 +309,7 @@ The Calf Slicer from Truck is a high-level compression submission that targets t
 - **Rolling toward you to relieve hip twist** (Effectiveness: Medium) - Your Response: Use their roll momentum to transition to back control. As they turn toward you, establish your hooks and seat belt grip, abandoning the calf slicer for the higher-percentage back position. Alternatively, if they roll aggressively, you can switch to an inverted triangle or omoplata. → Leads to [[Positions/Half Guard]]
 - **Tucking their heel tight to their hamstring defensively** (Effectiveness: Low) - Your Response: This actually helps your submission. If they tuck their own heel, they're doing part of your work. Keep your shin wedge and add nothing while they tuck - their own fold already increases the compression. → Leads to [[game-over]]
 - **Posting hand and creating space under hips** (Effectiveness: Medium) - Your Response: Increase your upper body weight distribution immediately. Drop your chest lower on their back, or transition your upper body control to a crossface or harness grip. Remove their ability to create space by flattening them completely before continuing the submission attempt. → Leads to [[Positions/Twister Control/Truck]]
-- **Flexing calf muscle and resisting compression** (Effectiveness: Low) - Your Response: Maintain steady pressure without increasing intensity. Flexing the calf muscle actually increases fatigue and makes the muscle more susceptible to compression. Wait 3-5 seconds for muscle fatigue, then progressively increase pressure. Do not spike the submission in response to muscular resistance. → Leads to [[game-over]]
+- **Flexing calf muscle and resisting compression** (Effectiveness: Low) - Your Response: Hold where you are and add nothing: the flexed calf is the first firm resistance. When the muscle tires it gives all at once, and more pressure would land on the calf and the knee. If no tap comes, change to another attack. → Leads to [[game-over]]
 
 
 </section>
@@ -328,7 +328,7 @@ The Calf Slicer from Truck is a high-level compression submission that targets t
 ### 2. Jerking or spiking the heel pull instead of progressive application
 
 - **Consequence**: Can cause immediate muscle rupture before opponent can tap; creates training injuries and breaks trust with partners
-- **Correction**: Apply pressure gradually over minimum 5-7 seconds. Think 'pressure cooker' not 'explosion' - slow, steady increase in compression. Monitor your training partner's face and breathing for distress signals.
+- **Correction**: Apply pressure gradually over minimum 5-7 seconds. Think 'pressure cooker' not 'explosion' - slow, steady increase in compression until the first firm resistance. Hold there and wait for the tap; a sound of distress is a tap.
 
 ### 3. Losing upper body control while focusing on the leg attack
 
@@ -378,7 +378,7 @@ Partner defends the calf slicer using specific counters: leg straightening, roll
 Positional sparring starting from established truck. Top player hunts calf slicer and all associated chains (Twister, Banana Split, back control). Bottom player works full escape sequences. Reset on submission or escape. Develop timing, pressure sensitivity, and the ability to read defensive reactions in real time. Maintain training-speed application even under competitive intensity.
 
 **Phase 5: Competition Simulation** - Entry-to-finish sequences under full resistance
-Begin from neutral positions (standing, open guard, turtle). Work the complete chain: establish truck position from various entries, identify calf slicer opportunity, execute with full chain awareness. Partner provides competition-level resistance. Develop the ability to recognize when truck position presents itself organically during rolling and capitalize with the calf slicer or its transitions. Track finish rates and identify which defensive reactions you struggle to counter.
+Begin from neutral positions (standing, open guard, turtle). Work the complete chain: establish truck position from various entries, identify calf slicer opportunity, execute with full chain awareness. Partner provides competition-level resistance. Develop the ability to recognize when truck position presents itself organically during rolling and capitalize with the calf slicer or its transitions. Track finish rates and identify which defensive reactions you struggle to counter. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap.
 
 
 

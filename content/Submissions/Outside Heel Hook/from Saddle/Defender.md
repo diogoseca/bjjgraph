@@ -83,7 +83,7 @@ description: "Defend against the outside heel hook from saddle with recognition 
       "name": "Why is explosively yanking your leg out dangerous once they have heel control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Explosive leg retraction creates kinetic energy that adds to the rotational force already being applied to your knee by the attacker's grip. Instead of helping you escape, the pulling motion accelerates the very mechanics that cause ligament damage. The correct response is to move your body toward the attacker to reduce extension and rotational stress, then systematically address their grips before attempting any leg movement."
+        "text": "Explosive leg retraction creates kinetic energy that adds to the rotational force already being applied to your knee by the attacker's grip. Instead of helping you escape, the pulling motion accelerates the very mechanics that cause ligament damage. Before the heel turns, move your body toward the attacker and address their grips before attempting any leg movement. Once it turns, do not move: tap at once."
       }
     },
     {

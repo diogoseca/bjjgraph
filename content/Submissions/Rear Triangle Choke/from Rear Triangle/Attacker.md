@@ -45,7 +45,7 @@ description: "The Rear Triangle Choke from Rear Triangle starts by checking the 
     {
       "@type": "HowToStep",
       "name": "Break posture forward",
-      "text": "Use your leg pressure to curl the opponent's head forward toward their own chest. Pull with your hamstrings to drive their chin down, which straightens the neck and exposes the carotid arteries to maximum compression. This posture break also removes their ability to create defensive space by extending.",
+      "text": "Use your leg pressure to curl the opponent's head forward toward their own chest. Pull slowly with your hamstrings to bring their chin down, and stop where the neck resists: this is a posture break, not a bend of the neck. This posture break also removes their ability to create defensive space by extending.",
       "position": 5
     },
     {
@@ -101,7 +101,7 @@ description: "The Rear Triangle Choke from Rear Triangle starts by checking the 
       "name": "Your opponent starts pulling the trapped arm free from your rear triangle: what is your adjustment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately squeeze your knees together more tightly to collapse the space around the arm. Use your free hand to control their wrist and push the arm back into the triangle. Simultaneously angle your hips more aggressively toward the trapped arm side, which pins the arm between your inner thigh and their neck. If they continue the extraction attempt, consider switching to an armbar on the now-extended arm—their extraction effort actually sets up the armbar transition."
+        "text": "Close your knees around the arm at once, without a hard squeeze on the neck. Use your free hand to control their wrist and push the arm back into the triangle. Simultaneously angle your hips more aggressively toward the trapped arm side, which pins the arm between your inner thigh and their neck. If they continue the extraction attempt, consider switching to an armbar on the now-extended arm—their extraction effort actually sets up the armbar transition."
       }
     },
     {
@@ -314,7 +314,7 @@ Attacking with the rear triangle choke from the rear triangle position centers o
 2. **Control the free arm**: Use both hands to establish control over the opponent's free arm by gripping the wrist, establishing an overhook, or pinning it to their body. This prevents them from establishing defensive grips on your legs or creating frames that could relieve choking pressure. (Timing: 2-3 seconds)
 3. **Angle hips toward trapped arm**: Rotate your hips and torso so they face the trapped arm side at approximately 45 degrees. This hip angle creates the cutting line that drives your shin blade directly across the carotid artery on one side while the opponent's own trapped shoulder compresses the artery on the other side. (Timing: 1-2 seconds)
 4. **Squeeze knees together**: Before extending your hips, actively squeeze your knees together to eliminate all remaining space within the triangle structure. This compression traps the opponent's neck and shoulder tightly between your legs, ensuring there is no gap for them to relieve pressure or extract the trapped arm. (Timing: 1-2 seconds)
-5. **Break posture forward**: Use your leg pressure to curl the opponent's head forward toward their own chest. Pull with your hamstrings to drive their chin down, which straightens the neck and exposes the carotid arteries to maximum compression. This posture break also removes their ability to create defensive space by extending. (Timing: 2-3 seconds)
+5. **Break posture forward**: Use your leg pressure to curl the opponent's head forward toward their own chest. Pull slowly with your hamstrings to bring their chin down, and stop where the neck resists: this is a posture break, not a bend of the neck. This posture break also removes their ability to create defensive space by extending. (Timing: 2-3 seconds)
 6. **Extend hips to finish**: With knees compressed and posture broken, extend your hips away from the opponent in a controlled, progressive manner. This hip extension drives the shin blade deeper into the neck while the knee compression maintains the seal. Apply pressure gradually and monitor the opponent for tap signals continuously throughout. Once the neck is sealed between your shin and their own shoulder, stop extending and hold. (Timing: 3-5 seconds)
 7. **Monitor and micro-adjust**: If they are still fighting and space has opened, make micro-adjustments: walk your hips slightly to optimize the shin angle, bring your knees together again, and ensure the opponent's posture remains broken. If there is no space and still no tap, do not tighten further: open the triangle and check that they respond. At the tap, or if they go limp or quiet, open it at once. (Timing: Ongoing until tap or transition)
 
@@ -340,10 +340,10 @@ Attacking with the rear triangle choke from the rear triangle position centers o
 
 <p class="section-subtitle">How might your opponent defend against Rear Triangle Choke from Rear Triangle?</p>
 
-- **Opponent grips the choking leg ankle and attempts to peel it away from the neck to break the figure-four** (Effectiveness: High) - Your Response: Immediately squeeze knees tighter and extend hips to increase pressure before they create separation. Use your free hand to strip their grip from the ankle. If they commit both hands to the leg, transition to armbar on the now-undefended free arm. → Leads to [[Positions/Triangle Control/Rear Triangle]]
-- **Opponent turns their body toward the choking leg side to relieve carotid pressure and change the angle** (Effectiveness: Medium) - Your Response: Follow their rotation with your hips, maintaining the same relative angle. Use chest pressure to resist the turn. If they turn significantly, capitalize by switching to rear naked choke grip or transitioning to crucifix control on the exposed arms. → Leads to [[Positions/Triangle Control/Rear Triangle]]
-- **Opponent pulls the elbow tight to ribs and attempts to thread the trapped arm out of the triangle structure** (Effectiveness: Medium) - Your Response: Squeeze knees together immediately to collapse space around the arm. Use your free hand to control their wrist and push the arm back in. Angle hips more aggressively toward the trapped arm to pin it between your thigh and their neck. → Leads to [[Positions/Triangle Control/Rear Triangle]]
-- **Opponent bridges explosively and rolls toward the non-choking leg side to escape the back position entirely** (Effectiveness: Low) - Your Response: Maintain the triangle lock and ride the bridge by keeping hips heavy and following their movement. The figure-four structure survives positional changes. Re-establish chest contact after the movement settles and resume the finishing sequence. → Leads to [[Positions/Closed Guard]]
+- **Opponent grips the choking leg ankle and attempts to peel it away from the neck to break the figure-four** (Effectiveness: High) - Your Response: Close your knees at once so that they create no separation, without a hard squeeze on the neck. Use your free hand to strip their grip from the ankle. If they commit both hands to the leg, transition to armbar on the now-undefended free arm. → Leads to [[Positions/Triangle Control/Rear Triangle]]
+- **Opponent turns their body toward the choking leg side to relieve carotid pressure and change the angle** (Effectiveness: Medium) - Your Response: Follow their rotation with your hips, keeping the same relative angle, and do not squeeze while they turn: their head is between your legs. Use chest pressure to resist the turn. If they turn significantly, capitalize by switching to rear naked choke grip or transitioning to crucifix control on the exposed arms. → Leads to [[Positions/Triangle Control/Rear Triangle]]
+- **Opponent pulls the elbow tight to ribs and attempts to thread the trapped arm out of the triangle structure** (Effectiveness: Medium) - Your Response: Close your knees around the arm at once, without squeezing the neck. Use your free hand to control their wrist and push the arm back in. Angle hips more aggressively toward the trapped arm to pin it between your thigh and their neck. → Leads to [[Positions/Triangle Control/Rear Triangle]]
+- **Opponent bridges explosively and rolls toward the non-choking leg side to escape the back position entirely** (Effectiveness: Low) - Your Response: Keep the triangle closed without squeezing and ride the bridge by following their movement: their head is between your legs. The figure-four structure survives positional changes. Re-establish chest contact after the movement settles and resume the finishing sequence. → Leads to [[Positions/Closed Guard]]
 
 
 </section>
@@ -398,7 +398,7 @@ Attacking with the rear triangle choke from the rear triangle position centers o
 Drill the triangle lock entry from established rear triangle position with a compliant partner. Focus on threading the leg to the correct depth, locking the ankle into the knee crook, and identifying proper shin placement behind the neck. 50 repetitions per side over multiple sessions.
 
 **Phase 2: Squeeze Mechanics** - Knee compression and hip extension sequence
-With the lock established, practice the two-phase finishing sequence: knees together first, then hips extend. Partner provides feedback on pressure location and intensity. Drill transitioning smoothly between compression and extension phases.
+With the lock established, practice the two-phase finishing sequence: knees together first, then hips extend. Partner provides feedback on pressure location and intensity. Drill transitioning smoothly between compression and extension phases; partner taps as soon as both sides of the neck are pressed.
 
 **Phase 3: Counter Integration** - Finishing against active defense
 Partner actively defends using grip fighting, rotation attempts, and arm extraction. Practice adjusting the finish in real time—re-squeezing when gaps open, following rotation, and stripping defensive grips. Build the ability to finish despite resistance.
@@ -407,7 +407,7 @@ Partner actively defends using grip fighting, rotation attempts, and arm extract
 Flow between the rear triangle choke finish, armbar on the trapped arm, and rear naked choke based on partner's defensive reactions. Develop the ability to read which submission is available and transition without losing the rear triangle base.
 
 **Phase 5: Competition Simulation** - Full resistance finishing under fatigue
-Positional sparring rounds starting from rear triangle. Attacker must finish within 60 seconds against full resistance. Builds finishing composure, timing, and the ability to execute precise mechanics under competitive pressure and fatigue.
+Positional sparring rounds starting from rear triangle. 60-second rounds against full resistance; the attacker works up to the lock and closes the choke slowly, however little time is left. Builds finishing composure, timing, and the ability to execute precise mechanics under competitive pressure and fatigue.
 
 
 

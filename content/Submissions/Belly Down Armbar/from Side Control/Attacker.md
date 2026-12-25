@@ -51,7 +51,7 @@ description: "Your crossface and underhook set up the Belly Down Armbar from Sid
     {
       "@type": "HowToStep",
       "name": "Secure the prone control",
-      "text": "Settle your weight onto the trapped arm with your hips heavy and your chest flat toward the mat. The opponent's thumb should point toward the ceiling with the elbow crease facing your hips. Adjust your knee squeeze and hip position until the arm is completely immobilized with no slack in any direction.",
+      "text": "Settle with your hips against the trapped arm, your weight on your knees and feet, and your chest low toward the mat. The opponent's thumb should point toward the ceiling with the elbow crease facing your hips. Adjust your knee squeeze and hip position until the arm is completely immobilized with no slack in any direction.",
       "position": 6
     },
     {
@@ -282,7 +282,7 @@ Attacking the belly down armbar from side control requires methodical arm isolat
 - Step over the head with purpose and weight, pinning the opponent's face to the mat to prevent them from following your rotation
 - Squeeze knees together tightly around the upper arm once belly down, creating a vice that prevents the opponent from extracting the elbow
 - Apply extension by arching your hips into the mat and pulling the wrist toward your chest simultaneously, using your entire body as a unified lever
-- Keep hips heavy on the opponent's arm throughout the finish, never allowing space between your pelvis and their triceps
+- Keep hips in contact with the opponent's arm throughout the finish, without dropping your weight on it, never allowing space between your pelvis and their triceps
 
 
 </section>
@@ -315,7 +315,7 @@ Attacking the belly down armbar from side control requires methodical arm isolat
 3. **Establish two-on-one wrist control**: Transition both hands to the isolated wrist using a palm-to-palm grip or monkey grip with both thumbs on the same side. Pull the wrist tight against your chest. This grip must be unbreakable because it is your only connection to the arm during the rotation phase that follows. (Timing: 2-3 seconds)
 4. **Step over the head**: With the wrist secured tightly against your chest, post your far foot over the opponent's face and head, placing it on the far side of their head. Drive your shin and foot into the mat, using the weight of your leg across their face to prevent them from sitting up or following your movement. Keep your grip tight throughout this transition. (Timing: 1-2 seconds)
 5. **Rotate to belly down position**: Pivot on your knees to face the mat, rotating your body so that your chest faces downward with the opponent's arm trapped between your thighs. The elbow joint must be positioned directly against your hip line. Squeeze your knees together firmly around the opponent's upper arm to create a vice grip that prevents extraction. (Timing: 1-2 seconds)
-6. **Secure the prone control**: Settle your weight onto the trapped arm with your hips heavy and your chest flat toward the mat. The opponent's thumb should point toward the ceiling with the elbow crease facing your hips. Adjust your knee squeeze and hip position until the arm is completely immobilized with no slack in any direction. (Timing: 1-2 seconds)
+6. **Secure the prone control**: Settle with your hips against the trapped arm, your weight on your knees and feet, and your chest low toward the mat. The opponent's thumb should point toward the ceiling with the elbow crease facing your hips. Adjust your knee squeeze and hip position until the arm is completely immobilized with no slack in any direction. (Timing: 1-2 seconds)
 7. **Apply controlled extension for the finish**: Pull the wrist slowly toward your chest while simultaneously arching your hips downward into the mat. The hyperextension force comes from the combination of hip pressure on the triceps and wrist traction toward your body. Apply pressure slowly, and when the arm is straight or gives no more before that, hold there and wait for the tap. Never jerk or spike the extension. (Timing: 2-5 seconds, slow and controlled)
 
 
@@ -382,7 +382,7 @@ Attacking the belly down armbar from side control requires methodical arm isolat
 ### 6. Lifting hips off the trapped arm during the finish to generate more force
 
 - **Consequence**: Creates space for the opponent to extract the elbow or rotate the arm, losing the submission and potentially the position entirely
-- **Correction**: Keep hips heavy and in constant contact with the trapped arm throughout the finish. The force comes from pulling the wrist while pressing hips down, not from lifting and dropping.
+- **Correction**: Keep hips in constant contact with the trapped arm throughout the finish. The force comes from pulling the wrist while pressing hips down, not from lifting and dropping.
 
 
 

@@ -302,7 +302,7 @@ Defending the Kimura from Knee Shield Half Guard requires early recognition and 
 
 - Straighten the captured arm forcefully and retract elbow tight to the body before the figure-four grip is fully established
 - Clasp hands in gable grip and drive forward with heavy pressure while walking toward the opponent's head to relieve rotation angle
-- Roll toward the kimura direction to relieve rotational shoulder pressure while working to separate the attacker's figure-four connection
+- Before the arm is being turned, roll toward the kimura direction while working to separate the attacker's figure-four connection; once it turns, tap
 
 
 </section>
@@ -361,10 +361,10 @@ Stack the opponent by driving forward with heavy pressure, collapsing the knee s
 Partner demonstrates Kimura entries from knee shield at slow speed while the defender identifies visual and tactile recognition cues. Practice reacting to wrist grabs and arm threading attempts with immediate arm retraction. Build the pattern recognition needed to detect the attack before the grip is locked.
 
 **Phase 2: Grip Defense** - Preventing and breaking the figure-four grip
-Partner establishes the figure-four grip with progressively increasing resistance. Defender practices arm retraction, gable grip defense, and forward driving pressure to collapse space. Focus on the correct timing window for each defensive option and developing the grip strength to maintain gable grip under rotational pressure.
+Partner establishes the figure-four grip with progressively increasing resistance. Defender practices arm retraction, gable grip defense, and forward driving pressure to collapse space. Focus on the correct timing window for each defensive option and developing the grip strength to hold the gable grip. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 3: Live Defense** - Full resistance defensive integration
-Positional sparring from knee shield half guard where the partner actively hunts the kimura. Defender works on arm discipline prevention, early-stage defense when the wrist is grabbed, mid-stage gable grip defense, and late-stage rolling escapes. Track which defensive stage you reach most often to identify where your prevention is breaking down.
+Positional sparring from knee shield half guard where the partner actively hunts the kimura. Defender works on arm discipline prevention, early-stage defense when the wrist is grabbed, mid-stage gable grip defense, and rolling escapes before the arm turns. Tap as soon as you cannot stop the turn. Track which defensive stage you reach most often to identify where your prevention is breaking down.
 
 
 

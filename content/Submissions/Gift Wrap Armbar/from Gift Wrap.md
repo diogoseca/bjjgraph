@@ -271,7 +271,7 @@ Strategically, the Gift Wrap Armbar functions as part of a broader submission ch
 
 - Stack forward and drive your weight onto the attacker to prevent hip elevation, then work to extract the arm while maintaining forward pressure
 
-- Hitchhiker escape by rotating toward the trapped arm and spinning your elbow out of the hyperextension plane, though this is harder with the gift wrap limiting support from the trapped arm
+- While your arm is still bent: hitchhiker escape by rotating toward the trapped arm and spinning your elbow out of the hyperextension plane, though this is harder with the gift wrap limiting support from the trapped arm
 
 
 </section>

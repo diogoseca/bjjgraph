@@ -61,7 +61,7 @@ description: "Against the Americana from Modified Mount, work on the grip and yo
       "name": "When should you tap to the Americana from Modified Mount, and what tap signals should you use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap as soon as you feel genuine rotational pressure on your shoulder that you cannot reverse or escape. Do not wait for pain to become severe - shoulder damage from the Americana can occur rapidly once the rotational angle exceeds your joint's tolerance. Use clear tap signals: tap the opponent or mat at least twice with your free hand, verbally say 'tap' loudly, or tap with your foot on the mat. If your free hand is trapped, use verbal or foot signals immediately. In training, there is zero benefit to enduring shoulder pressure beyond your comfortable range of motion."
+        "text": "Tap as soon as you feel genuine rotational pressure on your shoulder that you cannot reverse or escape. Do not wait for pain - shoulder damage from the Americana can occur rapidly once the rotational angle exceeds your joint's tolerance. Use clear tap signals: tap the opponent or mat at least twice with your free hand, verbally say 'tap' loudly, or tap with your foot on the mat. If your free hand is trapped, use verbal or foot signals immediately. There is zero benefit to enduring shoulder pressure."
       }
     },
     {

@@ -57,7 +57,7 @@ description: "The Kneebar from Toe Hold Control opens when they straighten or tu
     {
       "@type": "HowToStep",
       "name": "Bridge progressively to finish",
-      "text": "Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds in training, and when the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap.",
+      "text": "Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds, and when the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap.",
       "position": 7
     }
   ],
@@ -109,7 +109,7 @@ description: "The Kneebar from Toe Hold Control opens when they straighten or tu
       "name": "Your opponent begins curling their knee to prevent hyperextension — how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Maintain constant hip pressure just above the kneecap and wait for their leg to fatigue from the isometric hold. If the curl persists and you cannot overcome it, transition back to the toe hold by re-establishing your figure-four on their now-accessible foot. This recreates the original dilemma and forces them to choose which submission to defend. The ability to cycle between both attacks is what makes this chain so effective."
+        "text": "Keep your hips in contact just above the kneecap and wait for their leg to tire. When the curl opens, do not drop into it: follow slowly, or the leg shoots straight. If the curl persists and you cannot overcome it, transition back to the toe hold by re-establishing your figure-four on their now-accessible foot. This recreates the original dilemma and forces them to choose which submission to defend. The ability to cycle between both attacks is what makes this chain so effective."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "The Kneebar from Toe Hold Control opens when they straighten or tu
       "name": "What is the most dangerous finishing error when applying the kneebar from toe hold control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The most dangerous error is bridging explosively rather than applying progressive pressure. Knee ligaments can tear within fractions of a second once the breaking threshold is reached, and explosive application does not give the training partner time to process pain and tap. In training, hip extension must build over a minimum of 3-5 seconds with continuous monitoring of your partner's response. This single error accounts for the majority of serious knee injuries from kneebars."
+        "text": "The most dangerous error is bridging explosively rather than applying progressive pressure. Knee ligaments can tear within fractions of a second once the breaking threshold is reached, and explosive application does not give the training partner time to process pain and tap. Hip extension must build over a minimum of 3-5 seconds with continuous monitoring of your partner's response. This single error accounts for the majority of serious knee injuries from kneebars."
       }
     }
   ]
@@ -296,7 +296,7 @@ Executing the kneebar from toe hold control requires reading your opponent's def
 4. **Drive hips in just above the kneecap**: Thrust your hips forward until your hip bones press firmly just above the opponent's kneecap with zero gap. The closer your hips sit to the joint line, the greater your mechanical advantage for hyperextension. Angle your body so the pressure drives straight through the knee's axis of resistance rather than sliding off laterally. (Timing: Immediate after grip redirect, 1 second)
 5. **Secure finishing grip on the lower leg**: Clasp both hands over the opponent's shin with a gable grip or figure-four configuration, pulling their foot and lower leg tight against your chest. Alternatively, hook their foot deep into your armpit. The grip must create a closed system where the shin acts as the long lever arm against the fixed fulcrum of your hips on the knee. (Timing: 1-2 seconds to establish secure grip)
 6. **Consolidate control before finishing**: Verify all control points are locked: knees pinching the thigh, hips flush just above the kneecap, hands secured on the shin, and opponent's free leg neutralized. Tighten any gaps by pulling your elbows in and squeezing your knees together. This consolidation phase ensures the finish is inescapable before applying pressure. (Timing: 1-2 seconds for final adjustments)
-7. **Bridge progressively to finish**: Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds in training, and when the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap. (Timing: 3-5 seconds progressive pressure in training)
+7. **Bridge progressively to finish**: Extend your hips forward in a controlled bridge motion while simultaneously pulling the shin toward your chest. The hyperextension pressure builds through the combination of hip drive and upper body pull, attacking the posterior cruciate ligament and joint capsule. Apply pressure slowly over 3-5 seconds, and when the leg is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap. (Timing: Slowly until the leg is straight, then hold)
 
 
 </section>
@@ -321,7 +321,7 @@ Executing the kneebar from toe hold control requires reading your opponent's def
 <p class="section-subtitle">How might your opponent defend against Kneebar from Toe Hold Control?</p>
 
 - **Knee curl defense — opponent bends knee deeply to prevent hyperextension by pulling heel toward buttock** (Effectiveness: High) - Your Response: Maintain hip pressure just above the kneecap and wait for leg fatigue. Alternatively, if the curl is deep enough, transition back to the toe hold by re-establishing your figure-four on the now-accessible foot, recreating the original dilemma → Leads to [[Positions/Toe Hold Control]]
-- **Rolling escape — opponent rolls toward the trapped leg to relieve hyperextension angle and create scramble** (Effectiveness: Medium) - Your Response: Follow the roll by maintaining hip contact against the knee throughout the rotation. Keep your knees pinching the thigh and ride the roll, re-establishing your finishing angle on the other side. The roll often exposes the leg to deeper control if you stay connected → Leads to [[Positions/Toe Hold Control]]
+- **Rolling escape — opponent rolls toward the trapped leg to relieve hyperextension angle and create scramble** (Effectiveness: Medium) - Your Response: Follow the roll with your knees pinching the thigh and your hips off the knee: the roll loads it by itself. Take your angle again on the other side and press slowly only once they lie still. The roll often exposes the leg to deeper control if you stay connected → Leads to [[Positions/Toe Hold Control]]
 - **Sit-up and leg extraction — opponent sits up explosively, fights grips on the shin, and pulls their leg free during the transition** (Effectiveness: Medium) - Your Response: Increase forward chest pressure before the sit-up develops fully. If they achieve the sit-up, transition to outside ashi-garami or re-engage the toe hold rather than fighting a weakened kneebar position → Leads to [[Positions/Closed Guard]]
 - **Push-kick frame — opponent uses free leg to push against your hips, creating distance that separates your hips from the knee** (Effectiveness: Low) - Your Response: Trap the pushing foot against your body with your elbow or hook it with your arm. The push-kick often leaves the free leg exposed to secondary entanglement, and the pushing force alone rarely generates enough distance to escape the kneebar if your knees maintain thigh control → Leads to [[Positions/Toe Hold Control]]
 
@@ -352,7 +352,7 @@ Executing the kneebar from toe hold control requires reading your opponent's def
 ### 4. Bridging explosively rather than applying progressive pressure
 
 - **Consequence**: Severe knee injury to training partner because ligaments fail before the brain can process pain and signal a tap. This can end careers
-- **Correction**: Build hip extension pressure over 3-5 seconds minimum in training. The bridge should be a slow controlled push, not a violent thrust. Monitor your partner's response continuously
+- **Correction**: Build hip extension pressure over 3-5 seconds minimum, in competition too, and stop when the leg is straight or gives no more. The bridge should be a slow controlled push, not a violent thrust. Monitor your partner's response continuously
 
 ### 5. Attempting the kneebar transition when the opponent has not committed to a toe hold defense
 

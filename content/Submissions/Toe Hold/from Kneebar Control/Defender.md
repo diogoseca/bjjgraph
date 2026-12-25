@@ -69,7 +69,7 @@ description: "The Toe Hold from Kneebar Control leaves a gap while their hands c
       "name": "What defensive options are available at each stage of the toe hold from kneebar control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During the grip transition (highest percentage window): dorsiflexion and foot retraction to prevent grip establishment. During partial grip (medium window): a short leg extension to strip the incomplete figure-four, with the knee bent again at once against the kneebar. During full figure-four lock (lowest percentage window): hip rotation toward the attacker to relieve ankle torque while working to disentangle legs and recover guard. At each stage, earlier intervention provides better escape probability."
+        "text": "During the grip transition (highest percentage window): dorsiflexion and foot retraction to prevent grip establishment. During partial grip (medium window): a short leg extension to strip the incomplete figure-four, with the knee bent again at once against the kneebar. During full figure-four lock (lowest percentage window): one try, before the foot turns: hip rotation toward the attacker while working to disentangle legs and recover guard. Once the foot turns: tap. At each stage, earlier intervention provides better escape probability."
       }
     },
     {
@@ -172,7 +172,7 @@ description: "The Toe Hold from Kneebar Control leaves a gap while their hands c
 
 <section id="overview" class="content-section">
 
-Defending the toe hold from kneebar control demands early recognition of the grip transition and immediate action during the brief window when the attacker switches configurations. The defender's primary advantage is that the grip change creates a moment of reduced control where the attacker's hands are between positions. Effective defense begins with preventing the toe hold grip from being established by managing foot position, dorsiflexing the ankle, and hiding the toes. If the grip is secured, the defender must address the rotational pressure through hip rotation toward the attacker while working to disentangle their leg. Understanding when to tap is critical, as toe holds can cause sudden, catastrophic ankle damage with less warning than many other submissions.
+Defending the toe hold from kneebar control demands early recognition of the grip transition and immediate action during the brief window when the attacker switches configurations. The defender's primary advantage is that the grip change creates a moment of reduced control where the attacker's hands are between positions. Effective defense begins with preventing the toe hold grip from being established by managing foot position, dorsiflexing the ankle, and hiding the toes. If the grip closes, the defender has one try before the foot turns: rotate the hips toward the attacker and work the leg free. Once the foot turns, the only answer is the tap. Understanding when to tap is critical, as toe holds can cause sudden, catastrophic ankle damage with less warning than many other submissions.
 
 **Opponent's Starting Position**: [[Positions/Kneebar Control]] (Top)
 
@@ -225,7 +225,7 @@ Defending the toe hold from kneebar control demands early recognition of the gri
 - Foot position management prevents grip establishment - dorsiflexing the ankle and curling the toes denies the primary cupping grip over the forefoot
 - Never allow the figure-four to close fully - once the figure-four locks around the ankle, the toe hold becomes exponentially harder to defend
 - Straightening the leg strips the toe hold but re-exposes the kneebar - this trade must be deliberate, not reflexive
-- Hip rotation toward the attacker relieves rotational pressure on the ankle and creates space to begin leg extraction
+- Hip rotation toward the attacker creates space to begin leg extraction, as long as the foot does not turn yet; once it turns, tap
 - Tap early when caught - toe holds cause sudden ligament failure with minimal warning
 
 
@@ -285,7 +285,7 @@ Defending the toe hold from kneebar control demands early recognition of the gri
 
 ### → [[Positions/Closed Guard]]
 
-Rotate hips toward the attacker while they are committed to the toe hold grip. Use the rotation to reduce ankle pressure and create space to free your leg from their entanglement hooks. Once the leg is free, immediately close your guard to establish a controlled position.
+Rotate hips toward the attacker while they are still changing to the toe hold grip, before your foot turns. Use the rotation to create space to free your leg from their entanglement hooks. Once the leg is free, immediately close your guard to establish a controlled position.
 
 
 
@@ -305,17 +305,17 @@ Rotate hips toward the attacker while they are committed to the toe hold grip. U
 ### 2. Pulling the foot directly away from the attacker rather than rotating the ankle or changing its angle
 
 - **Consequence**: Pulling straight away can actually increase rotational stress on the ankle by loading the ligaments under tension, and it rarely generates enough force to strip a committed grip
-- **Correction**: Rotate your hip and ankle together rather than pulling. Dorsiflexion combined with hip rotation toward the attacker relieves the rotational vector rather than fighting against it.
+- **Correction**: Rotate your hip and ankle together rather than pulling. Dorsiflexion combined with hip rotation toward the attacker takes the angle away before the foot turns. Once it turns, tap.
 
 ### 3. Reflexively straightening the leg without preparing to immediately defend the kneebar that the extension re-exposes
 
 - **Consequence**: You escape the toe hold but give the attacker a free kneebar attempt on your now-extended leg, often resulting in a tap to the kneebar instead
-- **Correction**: If you straighten the leg to strip the toe hold, immediately re-bend the knee and re-establish your kneebar defensive posture. The extension should be a brief burst, not a sustained position.
+- **Correction**: If you straighten the leg to strip the toe hold, immediately re-bend the knee and re-establish your kneebar defensive posture. The extension should be brief, not a sustained position, and only before the figure-four locks.
 
 ### 4. Ignoring tap timing and trying to tough through increasing rotational pressure on the ankle
 
 - **Consequence**: Toe holds cause sudden ligament failure - the ankle can go from uncomfortable to torn ligaments in less than a second under committed rotational force
-- **Correction**: Tap early when the figure-four is locked and rotational pressure is being applied. If your escape attempts have failed and you feel increasing torque on the ankle, tap immediately rather than risking injury.
+- **Correction**: Tap early when the figure-four is locked and rotational pressure is being applied. As soon as the foot turns, tap immediately, whether or not you have tried an escape.
 
 
 
@@ -334,7 +334,7 @@ From kneebar control bottom, partner performs slow-motion grip transitions towar
 Partner actively attempts to establish the toe hold grip while defender practices dorsiflexion, foot retraction, and toe concealment. Progressive resistance. Defender wins by preventing grip establishment for 15 seconds. Develops the reflexive foot defense needed to deny the initial grip.
 
 **Escape Drilling Under Pressure** - Hip rotation escapes from established toe hold grips
-Partner establishes full toe hold grip with light rotational pressure. Defender practices hip rotation toward the attacker, leg disentanglement, and guard recovery. Emphasis on recognizing when to tap versus when escape is still viable. Full resistance with controlled finishing speed.
+Partner establishes the full toe hold grip without turning the foot. Defender practices hip rotation toward the attacker, leg disentanglement, and guard recovery. Then partner turns the foot very slowly, and defender taps at once: that is the line between an escape and a tap.
 
 **Live Positional Defense** - Full resistance defense from kneebar control against the complete chain
 Start in kneebar control with attacker working the kneebar-toe hold chain at competition pace. Defender uses all available tools - grip prevention, leg straightening, hip rotation, guard recovery. Track escape rate and tap timing to measure defensive development.

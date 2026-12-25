@@ -83,7 +83,7 @@ description: "Defend the Arm Triangle from Side Control. Recognize crossface set
       "name": "Arm Triangle locked, before they walk to the angle: how do you escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This is your last high-percentage escape window before the choke is sealed. Frame your free arm against the attacker's near hip and turn aggressively into them toward your trapped-arm side, fighting to get your knees under your body. If you can face into the attacker and prevent them from achieving the perpendicular angle, they cannot generate the chest compression needed to finish. Alternatively, bridge powerfully toward the trapped-arm side and shrimp your hips to pull them into closed guard, which disrupts the finishing angle entirely."
+        "text": "This is your last high-percentage escape window before the choke is sealed. Frame your free arm against the attacker's near hip and turn aggressively into them toward your trapped-arm side, fighting to get your knees under your body. If you can face into the attacker and prevent them from achieving the perpendicular angle, they cannot generate the chest compression needed to finish. Alternatively, bridge powerfully toward the trapped-arm side and shrimp your hips to pull them into closed guard, which disrupts the finishing angle entirely. If both sides of your neck are already pressed, tap instead."
       }
     },
     {
@@ -409,7 +409,7 @@ Partner establishes side control with moderate crossface pressure. Practice defe
 Partner attempts the crossface-to-arm-triangle grip switch at 50% speed. Practice recognizing the moment the crossface releases and immediately retracting your near arm. Alternate between successful retractions and intentional failures where the partner locks the arm triangle to build recognition of both outcomes. 3-minute rounds with reset after each attempt.
 
 **Phase 3: Angle defense and guard recovery from locked position** - Turning into the attacker, hip framing, and recovering guard when caught
-Start with the arm triangle grip already locked but the attacker not yet at the finishing angle. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips to prevent the walk-around, and bridging to recover guard. Build timing for when to bridge versus when to turn in versus when to tap. 3-minute rounds with full reset on escape or submission.
+Start with the arm triangle grip already closed but not squeezed, and the attacker not yet at the finishing angle. Partner walks to the angle at 50-70% resistance. Practice turning into the attacker, framing against their hips to prevent the walk-around, and bridging to recover guard. Build timing for when to bridge versus when to turn in versus when to tap. 3-minute rounds with full reset on escape or submission.
 
 **Phase 4: Live defensive sparring from side control** - Full-speed defense integrating arm triangle awareness into overall side control escape game
 Partner starts in side control top with full offensive options including arm triangle, americana, kimura, and mount transitions. Defend all attacks with primary focus on near-arm positioning to prevent the arm triangle while still executing effective side control escapes. 5-minute rounds with reset on escape or submission. Track how often your near arm crosses your neck during the round.

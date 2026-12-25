@@ -45,7 +45,7 @@ description: "The Outside Heel Hook from Cross Ashi-Garami limits their hip esca
     {
       "@type": "HowToStep",
       "name": "Initiate controlled external rotation",
-      "text": "Begin the finish by rotating the heel away from the opponent's body (external rotation relative to their knee). Generate this rotation through your entire body—turn your shoulders, bridge your hips upward, and twist your torso rather than relying on arm strength alone. The rotation should be slow and progressive in training, increasing pressure gradually. Once the slack is gone the knee ligaments are loaded: do not turn any further.",
+      "text": "Begin the finish by rotating the heel away from the opponent's body (external rotation relative to their knee). Generate this rotation through your entire body—turn your shoulders, bridge your hips upward, and twist your torso rather than relying on arm strength alone. The rotation should be slow and progressive, increasing pressure gradually. Once the slack is gone the knee ligaments are loaded: do not turn any further.",
       "position": 5
     },
     {
@@ -270,7 +270,7 @@ Attacking the outside heel hook from cross ashi-garami requires precise coordina
 2. **Expose the heel**: Use your bottom hand (closest to the mat) to cup underneath the opponent's heel, fingers wrapping toward the toes and palm across the Achilles tendon. If the heel is hidden because the opponent is pointing their toes inward, use your outside leg cross to apply outward pressure on their shin, rotating the foot to expose the heel. Do not force exposure—adjust leg pressure until the heel becomes accessible. (Timing: 2-4 seconds)
 3. **Establish the heel cup grip**: Layer your top hand over the bottom hand to create a deep two-handed heel cup. Your wrists should stack with the heel seated firmly in your palms. Draw your elbows tight to your ribcage—this connects your grip to your core and prevents the opponent from stripping your hands apart. The grip should feel locked before you proceed to rotation. (Timing: 1-2 seconds)
 4. **Clamp and control the knee line**: Squeeze your knees together firmly around the opponent's lower leg just above the ankle. This clamp prevents them from pulling the leg free or straightening it to relieve pressure. Simultaneously, extend your hips slightly forward to take slack out of the leg, creating tension through the entire chain from your grip to their knee joint. The leg should feel taut, not loose. (Timing: 1-2 seconds)
-5. **Initiate controlled external rotation**: Begin the finish by rotating the heel away from the opponent's body (external rotation relative to their knee). Generate this rotation through your entire body—turn your shoulders, bridge your hips upward, and twist your torso rather than relying on arm strength alone. The rotation should be slow and progressive in training, increasing pressure gradually. Once the slack is gone the knee ligaments are loaded: do not turn any further. (Timing: 5-7 seconds)
+5. **Initiate controlled external rotation**: Begin the finish by rotating the heel away from the opponent's body (external rotation relative to their knee). Generate this rotation through your entire body—turn your shoulders, bridge your hips upward, and twist your torso rather than relying on arm strength alone. The rotation should be slow and progressive, increasing pressure gradually. Once the slack is gone the knee ligaments are loaded: do not turn any further. (Timing: 5-7 seconds)
 6. **Complete the finish with hip extension**: If there is still slack, take it up by bridging your hips upward slowly while keeping the rotation where it is. When it is gone, hold there and wait for the tap. Rotation and extension together load the knee much faster than either alone: never add one when the other is already at its end. Keep your elbows glued to your ribs throughout. The moment you feel the tap or hear a verbal signal, immediately release all rotational pressure and allow the leg to return to a neutral position. Never continue applying force after the tap. (Timing: Slowly until the slack is gone, then hold)
 
 
@@ -337,7 +337,7 @@ Attacking the outside heel hook from cross ashi-garami requires precise coordina
 ### 6. Applying sudden explosive rotation in training
 
 - **Consequence**: Causes serious knee ligament damage to your training partner—ACL and MCL tears can require surgery and 9-12 months recovery
-- **Correction**: Always apply rotation progressively over 5-7 seconds in training. In competition too, turn slowly until the slack is gone and hold there.
+- **Correction**: Always apply rotation progressively over 5-7 seconds. In competition too, turn slowly until the slack is gone and hold there.
 
 
 
@@ -359,7 +359,7 @@ From established grip, practice the finishing rotation at extremely slow speed. 
 Partner applies progressive defensive responses—boot defense, grip fighting, turning in—while you maintain control and adjust. Practice transitioning between heel hook, toe hold, and kneebar based on which defense the partner uses. 5-minute rounds at 50% resistance.
 
 **Phase 4: Positional Sparring** - Full sequence from entry to finish with live resistance
-Start from cross ashi-garami with partner defending at increasing intensity (60-80%). Complete the full sequence from grip establishment through finish or transition. Focus on recognizing when to commit to the heel hook versus transition to another submission or position. 3-minute rounds.
+Start from cross ashi-garami with partner defending at increasing intensity (60-80%). Complete the full sequence from grip establishment through finish or transition. Focus on recognizing when to commit to the heel hook versus transition to another submission or position. 3-minute rounds. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

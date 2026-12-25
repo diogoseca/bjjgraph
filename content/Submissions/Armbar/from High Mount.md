@@ -241,7 +241,7 @@ Strategically, the Armbar from High Mount functions as the centerpiece of mount 
 
 - **Swinging the leg too wide over the defender's head**
   - Consequence: Creates space for the defender to sit up, turn into you, or escape underneath the elevated leg
-  - Correction: Keep the leg swing tight and controlled, clearing the head by the minimum distance necessary, with the calf landing directly across the throat
+  - Correction: Keep the leg swing tight and controlled, clearing the head by the minimum distance necessary, with the calf landing across the upper chest, never on the throat
 
 
 </section>
@@ -291,7 +291,7 @@ Strategically, the Armbar from High Mount functions as the centerpiece of mount 
 
 - Hip escape during sit-back phase to insert knee and recover half guard
 
-- Stack the attacker by turning into them and driving forward when they attempt to finish
+- Stack the attacker by turning into them and driving forward before the arm is straight
 
 - Extract the trapped arm during grip transition moments and immediately re-establish defensive posture
 

@@ -45,7 +45,7 @@ description: "The Triangle Choke from Triangle Control is finished from the bott
     {
       "@type": "HowToStep",
       "name": "Elevate hips for downward pressure",
-      "text": "Bridge your hips upward off the mat, using your upper back and shoulders as a base point. This hip elevation creates a powerful downward pressure vector through the triangle, driving your thigh and calf into both sides of the neck simultaneously. Keep your core engaged to maintain the elevated position.",
+      "text": "Lift your hips slowly off the mat, using your upper back and shoulders as a base point. This hip elevation creates a powerful downward pressure vector through the triangle, driving your thigh and calf into both sides of the neck simultaneously. Keep your core engaged to maintain the elevated position.",
       "position": 5
     },
     {
@@ -57,7 +57,7 @@ description: "The Triangle Choke from Triangle Control is finished from the bott
     {
       "@type": "HowToStep",
       "name": "Monitor and adjust",
-      "text": "Read the opponent's defensive reactions throughout the finish. If they begin posturing, increase head pull-down force and consider transitioning to armbar. If they stack forward, be prepared to pivot to omoplata. If they tap, go limp or go quiet, release immediately following the safety release protocol.",
+      "text": "Read the opponent's defensive reactions throughout the finish. If they begin posturing, hold the head where it is and consider transitioning to armbar. If they stack forward, be prepared to pivot to omoplata. If they tap, go limp or go quiet, release immediately following the safety release protocol.",
       "position": 7
     }
   ],
@@ -93,7 +93,7 @@ description: "The Triangle Choke from Triangle Control is finished from the bott
       "name": "Locked Triangle, they posture up: how do you stop the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately increase downward pulling force on the back of their head with both hands while simultaneously elevating your hips to maintain the compression angle. If they achieve partial posture despite this, transition to the armbar by controlling their isolated arm and swinging your leg over their face. The posture recovery actually exposes the arm for the armbar, turning their defense into your next attack opportunity."
+        "text": "Immediately hold the back of their head down with both hands, without jerking, while elevating your hips to maintain the compression angle. If they achieve partial posture despite this, transition to the armbar by controlling their isolated arm and swinging your leg over their face. The posture recovery actually exposes the arm for the armbar, turning their defense into your next attack opportunity."
       }
     },
     {
@@ -276,9 +276,9 @@ Finishing the triangle choke from triangle control requires mastering three simu
 2. **Cut the angle**: Walk on your shoulder blades to pivot your body 30-45 degrees off the opponent's centerline. Your choking leg's knee should point directly toward the trapped shoulder. This angular adjustment is the single most important finishing detail—without it, the choke compresses the trachea rather than the carotid arteries. (Timing: 2-3 seconds)
 3. **Pull the trapped arm across**: Grip the opponent's trapped wrist or sleeve and pull their arm diagonally across their own neck toward your opposite hip. Their forearm now acts as a wedge that amplifies carotid compression from the inside. If they resist, use a two-on-one grip to overpower their wrist control. (Timing: 1-2 seconds)
 4. **Secure head control**: Place both hands behind the opponent's head, cupping the crown or gripping the back of the neck. Pull their head down and forward into your chest. This eliminates the space they need to posture and forces their neck deeper into the compression zone between your thigh and shin. (Timing: 1-2 seconds)
-5. **Elevate hips for downward pressure**: Bridge your hips upward off the mat, using your upper back and shoulders as a base point. This hip elevation creates a powerful downward pressure vector through the triangle, driving your thigh and calf into both sides of the neck simultaneously. Keep your core engaged to maintain the elevated position. (Timing: 1-2 seconds)
-6. **Squeeze and sustain compression**: With angle, arm position, head control, and hip elevation all established, squeeze your knees together with sustained progressive pressure. Pull down on the head while driving hips up to create opposing forces across the neck. Once both sides of the neck are closed, maintain this compression steadily without squeezing harder—the tap typically comes within 3-6 seconds of full arterial occlusion. (Timing: 3-6 seconds for finish)
-7. **Monitor and adjust**: Read the opponent's defensive reactions throughout the finish. If they begin posturing, increase head pull-down force and consider transitioning to armbar. If they stack forward, be prepared to pivot to omoplata. If they tap, go limp or go quiet, release immediately following the safety release protocol. (Timing: Continuous throughout)
+5. **Elevate hips for downward pressure**: Lift your hips slowly off the mat, using your upper back and shoulders as a base point. This hip elevation creates a powerful downward pressure vector through the triangle, driving your thigh and calf into both sides of the neck simultaneously. Keep your core engaged to maintain the elevated position. (Timing: 1-2 seconds)
+6. **Squeeze and sustain compression**: With angle, arm position, head control, and hip elevation all established, squeeze your knees together with sustained progressive pressure. Pull down on the head while driving hips up to create opposing forces across the neck. Once both sides of the neck are closed, maintain this compression steadily without squeezing harder—the tap typically comes within 3-6 seconds of full arterial occlusion. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
+7. **Monitor and adjust**: Read the opponent's defensive reactions throughout the finish. If they begin posturing, hold the head where it is and consider transitioning to armbar. If they stack forward, be prepared to pivot to omoplata. If they tap, go limp or go quiet, release immediately following the safety release protocol. (Timing: Continuous throughout)
 
 
 </section>
@@ -302,7 +302,7 @@ Finishing the triangle choke from triangle control requires mastering three simu
 
 <p class="section-subtitle">How might your opponent defend against Triangle Choke from Triangle Control?</p>
 
-- **Posture recovery—opponent drives upward to create vertical space and relieve neck pressure** (Effectiveness: High) - Your Response: Immediately increase head pull-down force with both hands on the back of the head. If they achieve partial posture, transition to armbar by swinging the leg over their face while controlling the isolated arm. → Leads to [[Positions/Triangle Control]]
+- **Posture recovery—opponent drives upward to create vertical space and relieve neck pressure** (Effectiveness: High) - Your Response: Immediately hold the head down with both hands on the back of the head, without jerking. If they achieve partial posture, transition to armbar by swinging the leg over their face while controlling the isolated arm. → Leads to [[Positions/Triangle Control]]
 - **Stack defense—opponent drives forward and lifts your hips off the mat to compress your body and reduce choking angle** (Effectiveness: Medium) - Your Response: Underhook their far leg to prevent full stacking, maintain the angle by scooting hips away, or transition to omoplata by releasing the triangle and swinging your hips through. → Leads to [[Positions/Closed Guard]]
 - **Trapped arm extraction—opponent fights to pull their arm free from the triangle configuration** (Effectiveness: Medium) - Your Response: Grip their wrist with both hands to prevent extraction. If they begin freeing the arm, immediately transition to back take by using the opening to hip escape and climb onto their back. → Leads to [[Positions/Triangle Control]]
 - **Shoulder turn—opponent rotates their trapped shoulder inward to reduce choking pressure on the far-side carotid** (Effectiveness: Low) - Your Response: Increase the angle by pivoting further off centerline and pull their head tighter to compensate. The shoulder turn actually exposes the arm for a tighter armbar transition if the choke angle becomes suboptimal. → Leads to [[Positions/Triangle Control]]
@@ -334,7 +334,7 @@ Finishing the triangle choke from triangle control requires mastering three simu
 ### 4. Keeping hips flat on the mat without elevating to create a downward pressure vector
 
 - **Consequence**: Reduces choking effectiveness by approximately 40% because the compression comes only from horizontal squeeze rather than the more powerful combination of squeeze plus downward hip-driven force
-- **Correction**: Bridge hips upward off the mat using upper back as a base, creating opposing forces—hips pushing up while hands pull head down—to maximize compression on the carotid arteries
+- **Correction**: Bridge hips upward off the mat using upper back as a base, creating opposing forces—hips pushing up while hands pull head down, slowly, until both sides of the neck are pressed
 
 ### 5. Neglecting to pull the trapped arm across the opponent's own neck
 
@@ -360,16 +360,16 @@ Finishing the triangle choke from triangle control requires mastering three simu
 Partner holds still in triangle control while you practice cutting the angle, positioning the choking leg's knee toward the trapped shoulder, and applying controlled squeeze. Focus on finding the optimal 30-45 degree position through repetition. 20 reps each side with cooperative partner.
 
 **Phase 2: Finishing Sequence Integration** - Combining all finishing elements
-Drill the complete seven-step finishing sequence from locked triangle through sustained squeeze. Partner provides no resistance. Focus on smooth transitions between angle cut, arm pull, head control, hip elevation, and squeeze without releasing any control point. 10 complete reps each side.
+Drill the complete seven-step finishing sequence from locked triangle through sustained squeeze. Partner provides no resistance. Focus on smooth transitions between angle cut, arm pull, head control, hip elevation, and squeeze without releasing any control point. Close the squeeze slowly; partner taps as soon as both sides of the neck are pressed. 10 complete reps each side.
 
 **Phase 3: Progressive Resistance** - Finishing against defense
-Partner applies progressive resistance at 50%, then 75%, then 100% while you work the finishing sequence. Partner uses specific defenses—posture recovery, stacking, arm extraction—in isolation first, then combined. Learn to read defensive reactions and adjust finishing mechanics accordingly.
+Partner applies progressive resistance at 50%, then 75%, then 100% while you work the finishing sequence. Keep the legs closed but not squeezed while they move, and close slowly once they are still. Partner uses specific defenses—posture recovery, stacking, arm extraction—in isolation first, then combined. Learn to read defensive reactions and adjust finishing mechanics accordingly.
 
 **Phase 4: Submission Chain Flow** - Transitions from failed finish attempts
 Start from triangle control and attempt the finish. When partner successfully defends, transition to the appropriate follow-up: armbar against posture, omoplata against stack, back take against arm extraction. Develop the ability to flow between submissions without releasing the triangle until committing to the transition.
 
 **Phase 5: Live Positional Sparring** - Competition-realistic finishing
-Begin rounds from locked triangle control. Bottom player works to finish or transition; top player works to escape. Three-minute rounds with full resistance. Track finishing percentage and identify which defensive reactions are causing the most difficulty to develop targeted responses.
+Begin rounds from locked triangle control. Bottom player works to finish or transition; top player works to escape. Three-minute rounds with full resistance; the legs always close slowly, and a tap ends the round at once. Track finishing percentage and identify which defensive reactions are causing the most difficulty to develop targeted responses.
 
 
 

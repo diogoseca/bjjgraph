@@ -33,7 +33,7 @@ description: "Defend against the calf slicer from 50-50 Guard with recognition c
     {
       "@type": "HowToStep",
       "name": "Extract legs from the entanglement entirely by pushing off the attacker's hips and pulling your leg free",
-      "text": "When the calf slicer setup is too advanced for in-position defense and you need to disengage completely from the leg entanglement If successful: Full escape from the leg entanglement, allowing you to re-establish a guard position from a safer configuration",
+      "text": "Before the figure-four is closed, when straightening the leg alone does not work. Once it is closed and your foot is held, tap If successful: Full escape from the leg entanglement, allowing you to re-establish a guard position from a safer configuration",
       "position": 3
     }
   ],
@@ -61,7 +61,7 @@ description: "Defend against the calf slicer from 50-50 Guard with recognition c
       "name": "What is the safest way to tap to the calf slicer from 50-50 Guard?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Verbal tap is the safest and most reliable signal because the leg entanglement often restricts hand access to the opponent's body or the mat. Clearly say tap or verbalize distress loudly enough for your partner to hear. If you can reach with a hand, tap rapidly and repeatedly on your partner or the mat. Tap early when you feel increasing compression and your escape attempts are not creating progress, because calf and Achilles injuries have rapid onset once the lock is fully engaged."
+        "text": "Verbal tap is the safest and most reliable signal because the leg entanglement often restricts hand access to the opponent's body or the mat. Clearly say tap or verbalize distress loudly enough for your partner to hear. If you can reach with a hand, tap rapidly and repeatedly on your partner or the mat. Tap as soon as the lock is closed and you cannot loosen it at once, because calf and Achilles injuries have rapid onset once the lock is fully engaged."
       }
     },
     {
@@ -244,7 +244,7 @@ Defending the calf slicer from 50-50 Guard requires recognizing the transition f
 - Straighten the trapped leg immediately to remove the bent-knee angle required for effective compression
 - Fight the figure-four lock before it consolidates, as escaping after the lock is set requires far more energy and carries higher injury risk
 - Maintain grip fighting on your own foot to prevent the attacker from securing the ankle control needed to finish
-- Tap early when the compression is locked in and escape attempts have failed, as calf and Achilles injuries have rapid onset and long recovery times
+- Tap as soon as the lock is closed and you cannot loosen it at once, as calf and Achilles injuries have rapid onset and long recovery times
 
 
 </section>
@@ -273,7 +273,7 @@ Defending the calf slicer from 50-50 Guard requires recognizing the transition f
 
 ### 3. Extract legs from the entanglement entirely by pushing off the attacker's hips and pulling your leg free
 
-- **When to use**: When the calf slicer setup is too advanced for in-position defense and you need to disengage completely from the leg entanglement
+- **When to use**: Before the figure-four is closed, when straightening the leg alone does not work. Once it is closed and your foot is held, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Full escape from the leg entanglement, allowing you to re-establish a guard position from a safer configuration
 - **Risk**: Extraction requires significant energy and may fail if the figure-four is already consolidated, wasting effort and delaying the tap
@@ -327,12 +327,12 @@ Use the attacker's commitment to the calf slicer setup as an opportunity to full
 ### 2. Attempting to escape by pulling the leg straight back without addressing the figure-four lock first
 
 - **Consequence**: Pulling against a consolidated figure-four lock is ineffective and wastes critical energy that could be used for viable escape techniques
-- **Correction**: If the figure-four is already set, attack the lock itself by pushing the attacker's hooking foot off their own knee to disassemble the structure before attempting leg extraction
+- **Correction**: If the figure-four is already set, attack the lock itself by pushing the attacker's hooking foot off their own knee to open the lock before attempting leg extraction. Try it once, at once; if the lock stays closed, tap
 
 ### 3. Waiting too long to tap when the compression is fully locked and escape attempts have failed
 
 - **Consequence**: Calf muscle tears and Achilles tendon damage can occur rapidly once full compression is applied, potentially requiring months of recovery or surgery
-- **Correction**: If the figure-four is consolidated, hip extension is generating increasing pressure, and your escape attempts are not creating progress, tap immediately. The risk-reward calculation overwhelmingly favors early tapping in training
+- **Correction**: If the figure-four is closed and you cannot loosen it at once, tap immediately, before the pressure builds, in competition too
 
 ### 4. Ignoring the calf slicer threat while exclusively defending the heel hook
 
@@ -353,10 +353,10 @@ Use the attacker's commitment to the calf slicer setup as an opportunity to full
 Partner alternates between heel hook and calf slicer setups from 50-50 top at slow speed. You practice calling out which attack is being initiated based on tactile and visual cues. No live escaping, recognition drills only. Build pattern recognition over 15-20 repetitions per side.
 
 **Phase 2: Escape Mechanics** - Leg straightening, grip fighting, and leg extraction techniques
-Partner holds static calf slicer positions at progressive stages of completion. Practice straightening the leg against the early setup, stripping grips during mid-stage consolidation, and rolling escapes against the late-stage lock. Partner provides 30-50% resistance to allow technique development.
+Partner holds static calf slicer positions at progressive stages of completion. Practice straightening the leg against the early setup, stripping grips during mid-stage consolidation, and tapping at once against the late-stage lock: do not roll out of it. Partner holds each stage without pressing.
 
 **Phase 3: Live Defensive Sparring** - Full resistance defense against calf slicer and heel hook chains
-Start in 50-50 bottom with partner attacking freely using heel hook to calf slicer chains. Defend with all available techniques under full resistance. Emphasize tapping early when escapes fail rather than absorbing damage. Reset after tap, successful escape, or 60-second time limit.
+Start in 50-50 bottom with partner attacking freely using heel hook to calf slicer chains. Defend with all available techniques under full resistance. Tap as soon as the lock is closed and you cannot loosen it at once. Reset after tap, successful escape, or 60-second time limit.
 
 
 

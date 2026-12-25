@@ -67,7 +67,7 @@ description: "Defend against the Twister from Cross Body Ride with recognition c
       "name": "What is the safest response when the Twister is fully locked and escape is no longer possible?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately through verbal tap, hand tap, or foot tap - whichever is most accessible given your limited mobility. The Twister attacks the cervical and thoracic spine directly, and the window between fully locked position and structural damage is extremely narrow. There is no submission in training worth risking permanent spinal injury. Tap early and clearly, and never let ego override spinal safety in this specific submission."
+        "text": "Tap immediately through verbal tap, hand tap, or foot tap - whichever is most accessible given your limited mobility. The Twister attacks the cervical and thoracic spine directly, and the window between fully locked position and structural damage is extremely narrow. No round and no match is worth a permanent spinal injury. Tap early and clearly, and never let ego override spinal safety in this specific submission."
       }
     },
     {
@@ -232,7 +232,7 @@ Defending against the Twister from Cross Body Ride demands early recognition and
 - Address leg entanglement early before rotation deepens, as each second makes escape exponentially more difficult
 - Use frames against the opponent's shoulder and hip to prevent them from closing distance and deepening controls
 - Stay calm, and do not sit out discomfort in the spine: tap. Panicked explosive movements increase spinal torque and accelerate submission
-- Recognize when escape is no longer possible and tap early to protect cervical spine from permanent damage
+- Tap as soon as the chin strap is tight and your trunk no longer turns freely, before anything hurts
 - Work to reduce spinal rotation through systematic hip and shoulder alignment before attempting full escapes
 - Keep the free leg active and away from the opponent to prevent banana split or deeper entanglement options
 
@@ -352,16 +352,16 @@ Defend the chin strap grip effectively through hand fighting and chin tucking, p
 <p class="section-subtitle">How do you train defense against Twister from Cross Body Ride?</p>
 
 **Phase 1: Position Recognition and Safety** - Learning to recognize the Cross Body Ride to Twister setup and proper tap timing
-Practice being placed in progressively deeper positions as the opponent transitions from Cross Body Ride into Twister control with a controlled partner. Focus on identifying each stage of the setup sequence, understanding your defensive windows, and developing the awareness to tap appropriately before injury risk becomes acute. Build comfort with the unfamiliar position before attempting any escapes.
+Practice being placed in progressively deeper positions as the opponent transitions from Cross Body Ride into Twister control with a controlled partner. Focus on identifying each stage of the setup sequence, understanding your defensive windows, and tapping as soon as the chin strap is tight. Partner stops there and does not turn you. Build comfort with the unfamiliar position before attempting any escapes.
 
 **Phase 2: Defensive Fundamentals** - Chin protection, hand fighting, and basic leg extraction technique
 Drill the core defensive mechanics: chin tucking, creating the hand barrier against the chin strap, wrist defense against isolation, and basic leg extraction movements. Partner provides moderate attack pressure but does not apply finishing force. Develop muscle memory for defensive reactions to specific attack cues.
 
 **Phase 3: Escape Sequences** - Combining defensive elements into complete escape pathways
-Practice complete escape sequences from various depths of the Twister setup from Cross Body Ride. Combine chin defense with simultaneous leg extraction, practice turning into the opponent when other defenses fail, and work on transitioning from escape to guard recovery. Partner increases resistance progressively across training sessions.
+Practice complete escape sequences from various depths of the Twister setup from Cross Body Ride. Combine chin defense with simultaneous leg extraction, practice turning into the opponent only while the chin strap is still loose, and work on transitioning from escape to guard recovery. Partner increases resistance progressively across training sessions.
 
 **Phase 4: Live Defensive Sparring** - Applying defensive skills under realistic conditions with progressive resistance
-Positional sparring starting from Cross Body Ride with partner transitioning into Twister attacks at realistic offensive pressure. Focus on reading the opponent's attack sequence and choosing the correct defensive response in real-time. Emphasis on surviving to create escape opportunities while maintaining proper tap awareness throughout.
+Positional sparring starting from Cross Body Ride with partner transitioning into Twister attacks at realistic offensive pressure. Focus on reading the opponent's attack sequence and choosing the correct defensive response in real-time. Escape early, and tap as soon as the chin strap is tight: this is no position to survive in.
 
 
 

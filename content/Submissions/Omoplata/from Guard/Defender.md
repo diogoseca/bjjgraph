@@ -59,7 +59,7 @@ description: "Defending the Omoplata from Guard depends on how far it has gone. 
       "name": "What are the three defensive windows against the omoplata, and which offers the best escape odds?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The three windows are: (1) Before the leg swings over the shoulder - highest percentage, where posture maintenance and arm extraction prevent the position entirely; (2) During the transition before the attacker sits up - moderate difficulty, where forward roll and stack defenses are available; (3) Once the attacker establishes full finishing position with hip connection - lowest percentage, where options narrow to emergency roll or tap. Window one is exponentially easier because you are preventing the position rather than escaping it. Each subsequent window requires more effort, carries more injury risk, and has lower success probability."
+        "text": "The three windows are: (1) Before the leg swings over the shoulder - highest percentage, where posture maintenance and arm extraction prevent the position entirely; (2) During the transition before the attacker sits up - moderate difficulty, where forward roll and stack defenses are available; (3) Once the attacker establishes full finishing position with hip connection - lowest percentage, where only the tap is left. Window one is exponentially easier because you are preventing the position rather than escaping it. Each subsequent window requires more effort, carries more injury risk, and has lower success probability."
       }
     },
     {
@@ -224,7 +224,7 @@ Defending the Omoplata from Guard requires early recognition, immediate posture 
 - Opponent breaks your posture and begins shifting their hips to an angle while controlling your sleeve or wrist with an overhook - this is the initial setup phase indicating Omoplata entry
 - You feel opponent's leg swinging upward and over your shoulder while their opposite leg hooks under your torso - this is the leg insertion phase and your last high-percentage escape window
 - Opponent begins sitting up perpendicular to you while their legs squeeze your trapped arm against their hip - this signals they are establishing the finishing position and escape difficulty increases dramatically
-- Your shoulder begins experiencing rotational pressure as opponent extends their hips forward - you are now in the submission and must tap or execute emergency escape immediately
+- Your shoulder begins experiencing rotational pressure as opponent extends their hips forward - you are now in the submission and must tap immediately
 - Opponent releases their closed guard and creates a significant hip angle while maintaining overhook control on one of your arms - pre-entry warning sign
 
 
@@ -328,7 +328,7 @@ Stack opponent flat by driving weight forward to prevent the sit-up, then system
 ### 1. Attempting to pull the arm out after the leg triangle is fully secured
 
 - **Consequence**: The leg triangle creates a mechanical lock that makes arm extraction nearly impossible. Pulling aggressively against this lock can self-inflict shoulder strain and wastes energy while opponent establishes finishing position.
-- **Correction**: If the leg triangle is locked, stop attempting arm extraction and immediately commit to a forward roll escape or stack defense. The arm extraction window closes once legs are triangled - recognize this and switch to appropriate escape.
+- **Correction**: If the leg triangle is locked, stop attempting arm extraction and immediately commit to a forward roll escape or stack defense, while your shoulder is not under pressure yet; once it is, tap. The arm extraction window closes once legs are triangled - recognize this and switch to appropriate escape.
 
 ### 2. Rolling forward without commitment or proper timing
 

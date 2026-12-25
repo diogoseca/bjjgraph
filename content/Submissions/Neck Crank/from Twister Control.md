@@ -264,7 +264,7 @@ From a strategic perspective, the neck crank serves as a high-percentage finishi
 
 - Tap early and without hesitation as soon as the grip is locked; do not wait for the pressure—the cervical spine fails without adequate warning
 
-- Stay composed despite the extreme discomfort of the twisted position; panic breathing accelerates fatigue and worsens your situation
+- Stay composed and keep breathing, but do not sit out discomfort in the spine: tap. Panic breathing only tires you
 
 
 ### Recognition Cues

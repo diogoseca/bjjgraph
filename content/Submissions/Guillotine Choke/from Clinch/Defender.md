@@ -67,7 +67,7 @@ description: "Caught standing in the Guillotine Choke from Clinch, tuck your chi
       "name": "Why is driving forward better than pulling straight back to escape a standing guillotine?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pulling backward moves your neck directly across the choking forearm, actually increasing pressure on the carotids and tightening the choke. It also shifts your weight behind your center of gravity, compromising your base. Driving forward collapses the attacker's structure, eliminates the hip fulcrum they need for finishing pressure, and moves you toward side control where the guillotine becomes nearly impossible to maintain. The forward drive changes the angle of force from perpendicular to the neck (choking) to parallel with the body (passing), fundamentally altering the submission mechanics in the defender's favor."
+        "text": "Pulling backward moves your neck directly across the choking forearm, actually increasing pressure on the carotids and tightening the choke. It also shifts your weight behind your center of gravity, compromising your base. Driving forward collapses the attacker's structure, eliminates the hip fulcrum they need for finishing pressure, and moves you toward side control where the guillotine becomes nearly impossible to maintain. The forward drive changes the angle of force from perpendicular to the neck (choking) to parallel with the body (passing), fundamentally altering the submission mechanics in the defender's favor. One drive: if the choke does not ease, tap."
       }
     },
     {
@@ -349,7 +349,7 @@ Strip the choking grip early using posture recovery and two-on-one hand fighting
 ### 3. Attempting a half-committed forward drive that stalls before passing to side control
 
 - **Consequence**: A stalled forward drive puts your body weight directly into the choke without achieving the positional change needed to neutralize it. You end up in the worst possible position—compressed into the choke with no escape angle.
-- **Correction**: If you commit to the forward drive, commit fully. Drop your level, drive your shoulder into their hip, and step completely past to side control in one continuous motion. A half-hearted drive is worse than no drive at all.
+- **Correction**: If you commit to the forward drive, commit fully. Drop your level, drive your shoulder into their hip, and step completely past to side control in one continuous motion. A half-hearted drive is worse than no drive at all. If it stalls or the choke does not ease, tap.
 
 ### 4. Ignoring the choking arm and only pushing on the attacker's body with both hands
 
@@ -370,13 +370,13 @@ Strip the choking grip early using posture recovery and two-on-one hand fighting
 Partner establishes various clinch grips and intermittently attempts the guillotine entry. Defender practices recognizing the arm wrap and immediately tucking chin before the grip locks. No escape attempts—focus purely on recognition speed and protective reflex development. Drill until the chin tuck becomes automatic upon feeling the arm contact the neck.
 
 **Phase 2: Grips Defense** - Wrist control and grip stripping mechanics
-Partner establishes the guillotine grip at moderate pressure. Defender practices near-side wrist control, two-on-one grip stripping, and creating space between the forearm and neck. Partner holds grip at consistent pressure while defender works the strip techniques. Progress from slow deliberate stripping to faster execution under increasing pressure.
+Partner establishes the guillotine grip without squeezing. Defender practices near-side wrist control, two-on-one grip stripping, and creating space between the forearm and neck. Partner keeps the grip closed but does not choke while defender works the strip techniques. Progress from slow deliberate stripping to faster execution against a firmer grip.
 
 **Phase 3: Forward Drive to Side Control** - Committing to the forward drive escape under pressure
-Partner locks a standing guillotine at realistic pressure. Defender practices the full forward drive—level drop, shoulder drive into hip, stepping past to side control. Partner provides progressive resistance. Emphasize completing the drive in one continuous motion without stalling. Include Von Flue choke positioning after passing to reinforce the counter-attack.
+Partner closes a standing guillotine without squeezing: the drive itself tightens it. Defender practices the full forward drive—level drop, shoulder drive into hip, stepping past to side control. Partner provides progressive resistance. Emphasize completing the drive in one continuous motion without stalling. Include Von Flue choke positioning after passing to reinforce the counter-attack.
 
 **Phase 4: Live Defense Sparring** - Full-speed defense against committed guillotine attacks
-Positional sparring starting from clinch. Attacker attempts standing guillotine at full speed and resistance. Defender uses all defensive tools—chin tuck, grip fighting, posture recovery, forward drive—in combination based on the attacker's execution. Reset after each escape or submission. Track success rate to measure improvement.
+Positional sparring starting from clinch. Attacker attempts standing guillotine at full speed and resistance, closing the choke slowly. Defender uses all defensive tools—chin tuck, grip fighting, posture recovery, forward drive—in combination based on the attacker's execution. Reset after each escape or submission. Track success rate to measure improvement.
 
 
 

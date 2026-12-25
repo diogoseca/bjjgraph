@@ -334,7 +334,7 @@ Attacking the Omoplata from Butterfly Guard requires mastery of the transition f
 <p class="section-subtitle">How might your opponent defend against Omoplata from Butterfly Guard?</p>
 
 - **Stack and posture up before leg clears shoulder** (Effectiveness: High) - Your Response: Time the leg swing with maximum hook elevation to create clearance; if stacked early, redirect to butterfly sweep in the opposite direction using the existing overhook control → Leads to [[Positions/Side Control]]
-- **Forward roll escape over the trapped shoulder to relieve rotational pressure** (Effectiveness: Medium) - Your Response: Maintain tight hip control by gripping their far hip or belt; follow the roll by adjusting your angle and re-establishing the perpendicular finishing position → Leads to [[Positions/Butterfly Guard]]
+- **Forward roll escape over the trapped shoulder to relieve rotational pressure** (Effectiveness: Medium) - Your Response: Maintain tight hip control by gripping their far hip or belt; if they roll anyway, follow with your hips without leaning on the shoulder, and go on slowly only once they lie still → Leads to [[Positions/Butterfly Guard]]
 - **Arm withdrawal by pulling trapped elbow tight and posturing before the overhook sets** (Effectiveness: Low) - Your Response: Maintain deep overhook clamp throughout the transition; if the arm starts to slip, tighten armpit pressure and accelerate the hip rotation to lock the position before they can extract → Leads to [[Positions/Butterfly Guard]]
 
 

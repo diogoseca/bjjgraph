@@ -51,7 +51,7 @@ description: "For the Kneebar Setup, wait for them to stack you from above. Turn
     {
       "@type": "HowToStep",
       "name": "Apply hip pressure",
-      "text": "Drive your hips forward and upward into the front of their leg, just above the kneecap, while pulling down on the ankle, creating hyperextension pressure on the knee joint through opposing forces",
+      "text": "Bring your hips forward and upward slowly into the front of their leg, just above the kneecap, while holding the ankle to your chest, until the leg is straight or gives no more. Hold there, wait for the tap and let go at once",
       "position": 6
     },
     {
@@ -109,7 +109,7 @@ description: "For the Kneebar Setup, wait for them to stack you from above. Turn
       "name": "How does hip elevation generate finishing force rather than arm strength?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Your hips drive forward and upward into the front of the opponent's leg, just above the kneecap, creating the hyperextension force through your body's largest muscle groups. Arms only maintain ankle position—they don't pull to create pressure. This is mechanically superior because hip drive is sustainable and powerful, while arm strength fatigues quickly."
+        "text": "Your hips move forward and upward slowly, until the leg is straight or gives no more, into the front of the opponent's leg, just above the kneecap, creating the hyperextension force through your body's largest muscle groups. Arms only maintain ankle position—they don't pull to create pressure. This is mechanically superior because hip drive is sustainable and powerful, while arm strength fatigues quickly."
       }
     },
     {
@@ -204,7 +204,7 @@ This transition is particularly effective because it punishes one of the most co
 
 - Use opponent's forward pressure as the entry trigger rather than fighting against their stack
 - Control both hip and ankle simultaneously to prevent rotation and escape before applying any extension
-- Hip elevation creates the hyperextension force—squeeze legs and drive hips forward into the knee joint
+- Your hips straighten the leg, not your arms: squeeze legs and bring hips forward slowly just above the kneecap, until the leg is straight or gives no more
 - Perpendicular body angle maximizes leverage by placing your centerline across their leg
 - Maintain figure-4 leg configuration around their leg throughout the transition to prevent extraction
 - Opponent's leg straightening (defending heel hook) creates the optimal kneebar opportunity
@@ -240,7 +240,7 @@ This transition is particularly effective because it punishes one of the most co
 3. **Rotate body perpendicular**: Rotate your body to position yourself perpendicular to their trapped leg, bringing your hips just above their kneecap while maintaining the figure-4 leg lock around their thigh
 4. **Secure leg position**: Triangle your legs tightly around their upper leg above the knee, squeezing your knees together to prevent any rotation or extraction of their leg from the submission position
 5. **Control ankle alignment**: Pull their foot tight against your chest with both hands controlling the ankle area, ensuring their toes point toward the ceiling to align the knee joint for proper hyperextension
-6. **Apply hip pressure**: Drive your hips forward and upward into the front of their leg, just above the kneecap, while pulling down on the ankle, creating hyperextension pressure on the knee joint through opposing forces
+6. **Apply hip pressure**: Bring your hips forward and upward slowly into the front of their leg, just above the kneecap, while holding the ankle to your chest, until the leg is straight or gives no more. Hold there, wait for the tap and let go at once
 7. **Adjust and finish**: If opponent resists, micro-adjust hip position to find the optimal angle where knee cannot rotate, lift the hips slowly until the leg is straight and hold there for the tap, or transition to alternative attack
 
 
@@ -266,9 +266,9 @@ This transition is particularly effective because it punishes one of the most co
 <p class="section-subtitle">How might your opponent counter Kneebar Setup?</p>
 
 - **Opponent bends knee deeply to prevent hyperextension and begins rotating to face you** (Effectiveness: High) - Your Response: If knee bends before you secure position, immediately transition back to heel hook or flow to calf slicer by bringing your leg over their calf → Leads to [[Positions/Ashi Garami/Outside Ashi-Garami]]
-- **Opponent grabs their own leg and pulls knee toward chest to relieve pressure** (Effectiveness: Medium) - Your Response: Increase hip elevation and pull ankle harder, or if grip is strong, switch to inside heel hook by rotating and attacking the now-exposed heel → Leads to [[Positions/Ashi Garami/Outside Ashi-Garami]]
-- **Opponent rolls through the kneebar attempting to relieve pressure and escape** (Effectiveness: Medium) - Your Response: Follow the roll maintaining leg control, often ending in a mounted or top position kneebar with improved leverage → Leads to [[Positions/Kneebar Control]]
-- **Opponent posts with free leg and creates distance by pushing away, then extracts trapped leg** (Effectiveness: Low) - Your Response: Maintain ankle control and follow their retreat, using their pushing momentum to increase extension pressure on the knee → Leads to [[Positions/Half Guard]]
+- **Opponent grabs their own leg and pulls knee toward chest to relieve pressure** (Effectiveness: Medium) - Your Response: Hold the leg and straighten it slowly with your hips, or if grip is strong, switch to inside heel hook by rotating and attacking the now-exposed heel → Leads to [[Positions/Ashi Garami/Outside Ashi-Garami]]
+- **Opponent rolls through the kneebar attempting to relieve pressure and escape** (Effectiveness: Medium) - Your Response: Follow the roll maintaining leg control and without pressure on the knee, often ending in a mounted or top position kneebar with improved leverage → Leads to [[Positions/Kneebar Control]]
+- **Opponent posts with free leg and creates distance by pushing away, then extracts trapped leg** (Effectiveness: Low) - Your Response: Maintain ankle control and follow their retreat with your hips; do not let their push straighten the knee against you, and go on slowly once both of you are still → Leads to [[Positions/Half Guard]]
 
 
 </section>
@@ -343,7 +343,7 @@ Positional sparring starting from outside ashi. Partner works legitimate escapes
 
 <p class="section-subtitle">What are the safety concerns for Kneebar Setup?</p>
 
-The kneebar attacks the knee joint through hyperextension, which can cause severe ligament damage (ACL, PCL, MCL) if applied too quickly or without proper control. In training, apply pressure gradually and progressively—never explosively. Partners should tap early when they feel the extension begin, not wait for pain. The knee joint gives no reliable warning before injury occurs. Avoid this technique if your partner has pre-existing knee injuries. Never attempt to straighten a bent knee by force. When drilling, establish clear communication about pressure levels. In competition, be prepared for opponents who do not tap—release rather than cause permanent injury. This technique should only be trained in environments where leg locks are permitted and partners understand the risks involved.
+The kneebar attacks the knee joint through hyperextension, which can cause severe ligament damage (ACL, PCL, MCL) if applied too quickly or without proper control. Apply pressure gradually and progressively—never explosively. Partners should tap early when they feel the extension begin, not wait for pain. The knee joint gives no reliable warning before injury occurs. Avoid this technique if your partner has pre-existing knee injuries. Never attempt to straighten a bent knee by force. When drilling, establish clear communication about pressure levels. In competition, be prepared for opponents who do not tap—release rather than cause permanent injury. This technique should only be trained in environments where leg locks are permitted and partners understand the risks involved.
 
 </section>
 

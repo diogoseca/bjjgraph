@@ -27,7 +27,7 @@ description: "The Japanese Necktie Setup is your choke on a turtled opponent. Ke
     {
       "@type": "HowToStep",
       "name": "Thread choking arm deep",
-      "text": "Release your headlock grip and immediately thread your right arm deep under opponent's neck from their left side. Your palm should face up with elbow pointing down toward the mat. Drive the arm as deep as possible—your bicep should be against the side of their neck and your forearm across their throat. This depth is critical for choking leverage.",
+      "text": "Release your headlock grip and immediately thread your right arm deep under opponent's neck from their left side. Your palm should face up with elbow pointing down toward the mat. Drive the arm as deep as possible—your bicep should be against the side of their neck and your forearm past the windpipe on the other side. This depth is critical for choking leverage.",
       "position": 2
     },
     {
@@ -45,13 +45,13 @@ description: "The Japanese Necktie Setup is your choke on a turtled opponent. Ke
     {
       "@type": "HowToStep",
       "name": "Initiate controlled roll to side",
-      "text": "Step your left leg (far leg) over opponent's back and begin rolling to your right side, pulling opponent with you. Use your body weight rather than arm strength to force the roll. Keep your grips extremely tight and maintain head pressure on their back throughout. Roll through your shoulder, not flat onto your back, to maintain control and leverage.",
+      "text": "Step your left leg (far leg) over opponent's back and begin rolling to your right side, pulling opponent with you. Use your body weight rather than arm strength to start the roll. Keep your grip closed without squeezing the neck, and maintain head pressure on their back throughout. Roll through your shoulder, not flat onto your back, to maintain control and leverage.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Establish finishing position",
-      "text": "Complete the roll so you land on your right side with opponent on their back above you. Your right arm should still be threaded deep under their neck, your hands locked at your chest level, and your head driving their shoulder downward. Extend your hips forward and arch slightly to increase choking pressure. Your top leg (left) can hook over opponent's body for additional control. From here, squeeze your elbows together and drive with your head to finish the choke.",
+      "text": "Complete the roll so you land on your right side with opponent on their back above you. Your right arm should still be threaded deep under their neck, your hands locked at your chest level, and your head driving their shoulder downward. Bring your hips forward slowly. Your top leg (left) can hook over opponent's body for additional control. From here, bring your elbows together slowly to finish the choke. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "The Japanese Necktie Setup is your choke on a turtled opponent. Ke
       "name": "How deep should the choking arm be threaded, and what anatomical landmark indicates proper depth?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The choking arm must be threaded extremely deep so your bicep contacts the side of opponent's neck and your forearm crosses their throat. Your elbow should point straight down toward the mat. This depth ensures the choking surface (forearm and bicep) properly compresses the carotid arteries. Shallow threading results in a neck crank rather than blood choke and is easily defended."
+        "text": "The choking arm must be threaded extremely deep so your bicep contacts the side of opponent's neck and your forearm passes the windpipe to the other side. Your elbow should point straight down toward the mat. This depth ensures the choking surface (forearm and bicep) properly compresses the carotid arteries. Shallow threading results in a neck crank rather than blood choke and is easily defended."
       }
     },
     {
@@ -238,7 +238,7 @@ The Japanese Necktie Setup is a sophisticated transition from Front Headlock con
 - Position head on opponent's back to drive weight through shoulder
 - Lock hands in specific configuration (gable or palm-to-palm) before rolling
 - Maintain tight connection throughout roll to prevent escape windows
-- Use hip pressure and body weight rather than pure arm strength to finish
+- Close the choke slowly with hips and chest rather than pure arm strength, and hold it once it is closed
 
 
 </section>
@@ -267,11 +267,11 @@ The Japanese Necktie Setup is a sophisticated transition from Front Headlock con
 <p class="section-subtitle">How do you execute Japanese Necktie Setup step by step?</p>
 
 1. **Establish front headlock control**: From turtle or scramble position, secure a tight front headlock with your right arm wrapped around opponent's neck. Your chest should be heavy on their upper back, and your left hand should control their far arm or shoulder to prevent defensive movements. Ensure your head is positioned on their back, not beside their head.
-2. **Thread choking arm deep**: Release your headlock grip and immediately thread your right arm deep under opponent's neck from their left side. Your palm should face up with elbow pointing down toward the mat. Drive the arm as deep as possible—your bicep should be against the side of their neck and your forearm across their throat. This depth is critical for choking leverage.
+2. **Thread choking arm deep**: Release your headlock grip and immediately thread your right arm deep under opponent's neck from their left side. Your palm should face up with elbow pointing down toward the mat. Drive the arm as deep as possible—your bicep should be against the side of their neck and your forearm past the windpipe on the other side. This depth is critical for choking leverage.
 3. **Capture opponent's far arm**: With your left hand, reach across and grab opponent's right wrist or forearm, pulling it tight against their body. This prevents them from creating defensive frames or hand fighting to clear your choking arm. Keep this grip tight throughout the entire transition—if they free this arm, the submission becomes significantly harder to finish.
 4. **Lock hands and adjust head position**: Bring your left hand to meet your right hand near your own chest. Lock them together using either a gable grip (palm to palm, fingers interlaced) or S-grip depending on your preference. Simultaneously, position your head firmly on opponent's upper back between their shoulder blades, creating downward pressure. Your chin should be tucked to protect your own neck during the roll.
-5. **Initiate controlled roll to side**: Step your left leg (far leg) over opponent's back and begin rolling to your right side, pulling opponent with you. Use your body weight rather than arm strength to force the roll. Keep your grips extremely tight and maintain head pressure on their back throughout. Roll through your shoulder, not flat onto your back, to maintain control and leverage.
-6. **Establish finishing position**: Complete the roll so you land on your right side with opponent on their back above you. Your right arm should still be threaded deep under their neck, your hands locked at your chest level, and your head driving their shoulder downward. Extend your hips forward and arch slightly to increase choking pressure. Your top leg (left) can hook over opponent's body for additional control. From here, squeeze your elbows together and drive with your head to finish the choke.
+5. **Initiate controlled roll to side**: Step your left leg (far leg) over opponent's back and begin rolling to your right side, pulling opponent with you. Use your body weight rather than arm strength to start the roll. Keep your grip closed without squeezing the neck, and maintain head pressure on their back throughout. Roll through your shoulder, not flat onto your back, to maintain control and leverage.
+6. **Establish finishing position**: Complete the roll so you land on your right side with opponent on their back above you. Your right arm should still be threaded deep under their neck, your hands locked at your chest level, and your head driving their shoulder downward. Bring your hips forward slowly. Your top leg (left) can hook over opponent's body for additional control. From here, bring your elbows together slowly to finish the choke. Once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.
 
 
 </section>
@@ -298,7 +298,7 @@ The Japanese Necktie Setup is a sophisticated transition from Front Headlock con
 - **Opponent posts hand on mat to block roll** (Effectiveness: High) - Your Response: Switch to alternative attack like Darce or Anaconda, or use their posted arm as leverage to force the roll by lifting it off the mat as you initiate movement → Leads to [[Positions/Front Headlock]]
 - **Opponent turns into you during arm thread** (Effectiveness: Medium) - Your Response: Abandon Japanese Necktie and transition to standard guillotine or arm-in guillotine as they turn, capitalizing on their head and neck remaining exposed → Leads to [[Positions/Front Headlock]]
 - **Opponent grabs your choking arm with free hand** (Effectiveness: High) - Your Response: Immediately switch to two-on-one control of their defending arm, strip their grip, then re-establish arm thread, or transition to Darce position by adjusting arm placement → Leads to [[Positions/Front Headlock]]
-- **Opponent sprawls backward to create distance** (Effectiveness: Medium) - Your Response: Follow their movement by maintaining tight connection, use their backward energy to accelerate your roll, or switch to anaconda choke if arm positioning allows → Leads to [[Positions/Turtle]]
+- **Opponent sprawls backward to create distance** (Effectiveness: Medium) - Your Response: Follow their movement without pulling on the neck, start the roll only if your arm is still deep, or switch to anaconda choke if arm positioning allows → Leads to [[Positions/Turtle]]
 - **Opponent tucks chin and defends neck** (Effectiveness: Low) - Your Response: Use chin as fulcrum point for leverage, continue with technique focusing on shoulder pressure and body positioning rather than forcing through chin defense to finish the strangle → Leads to [[Submissions/Japanese Necktie/from Front Headlock]]
 
 
@@ -351,7 +351,7 @@ The Japanese Necktie Setup is a sophisticated transition from Front Headlock con
 <p class="section-subtitle">How do you train Japanese Necktie Setup (Attacker)?</p>
 
 **Phase 1: Static Positioning (Week 1-2)** - Master proper arm threading depth and hand locks
-Partner starts in turtle. Practice threading arm under neck and locking hands correctly without rolling. Focus on getting bicep against neck and forearm across throat. Drill hand lock variations (gable, S-grip) to find preference. Partner remains stationary.
+Partner starts in turtle. Practice threading arm under neck and locking hands correctly without rolling. Focus on getting bicep against neck and forearm past the windpipe. Drill hand lock variations (gable, S-grip) to find preference. Partner remains stationary.
 
 **Phase 2: Controlled Roll (Week 2-3)** - Rolling mechanics and maintaining connection
 From proper setup position, practice the roll to side with compliant partner. Focus on staying on shoulder (not flat back), maintaining head pressure on back, and keeping grips locked throughout. Complete 10-15 repetitions each side per session focusing on smooth technique over speed.

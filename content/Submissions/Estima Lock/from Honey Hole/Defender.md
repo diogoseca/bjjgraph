@@ -282,7 +282,7 @@ Exploit the grip transition window to execute explosive hip rotation and extract
 ### 2. Attempting to pull foot straight back against the inside leg triangle after the lock is secured
 
 - **Consequence**: Linear pulling against the triangle is mechanically impossible and wastes critical energy while the attacker settles the lock deeper and begins applying pressure
-- **Correction**: Use rotational movement rather than linear extraction. Rotate your hips to change the angle of your trapped leg relative to the triangle, creating slack for extraction
+- **Correction**: Once the lock is secured, do not pull and do not turn: tap. Before that, use rotational movement rather than linear extraction: rotate your hips to change the angle of your trapped leg relative to the triangle, creating slack for extraction
 
 ### 3. Delaying the tap when dorsiflexion pressure is applied hoping to escape
 
@@ -314,7 +314,7 @@ Partner attempts slow Estima Lock grip transitions while defender practices imme
 Partner randomly attacks heel hook or Estima Lock from Honey Hole at 50-60% resistance. Defender must recognize the attack, choose the appropriate defense, and execute within the transition window. 3-minute rounds with reset on successful defense or tap. Build decision-making speed under realistic conditions.
 
 **Phase 4: Live Defense Sparring** - Full resistance positional sparring from Honey Hole bottom
-Start in Honey Hole bottom with partner at 80% resistance using full submission chain including heel hooks, kneebars, and Estima Lock. Defender must survive 30 seconds or escape. Focus on maintaining defensive awareness across multiple threats simultaneously and tapping appropriately when caught. 5-minute rounds.
+Start in Honey Hole bottom with partner at 80% resistance using full submission chain including heel hooks, kneebars, and Estima Lock. The attacker turns no heel and presses no lock further than the first resistance. Defender works to escape and taps as soon as a lock is closed: a tap in time counts as a good round, not as a loss. 5-minute rounds.
 
 
 

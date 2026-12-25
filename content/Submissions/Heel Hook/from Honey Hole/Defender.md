@@ -75,7 +75,7 @@ description: "Defend against the heel hook from Honey Hole with early recognitio
       "name": "What is the highest-percentage defense when you first feel the Honey Hole triangle forming?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Explosive hip rotation toward the opponent's legs to enter 50-50 guard is the highest-percentage escape. This must be executed within 1-2 seconds of feeling the triangle form, before the opponent secures your heel. The rotation neutralizes their inside position advantage by creating symmetrical entanglement. Commit fully with maximum force — partial rotation fails and worsens your position. This escape becomes dramatically less effective once the opponent has upper body control or heel access."
+        "text": "Explosive hip rotation toward the opponent's legs to enter 50-50 guard is the highest-percentage escape. This must be executed within 1-2 seconds of feeling the triangle form, before the opponent secures your heel. The rotation neutralizes their inside position advantage by creating symmetrical entanglement. Commit to the turn with your whole body — a partial rotation fails and worsens your position. Once a hand holds your heel, do not try it any more."
       }
     },
     {
@@ -351,7 +351,7 @@ Execute explosive hip rotation into 50-50 guard before the opponent secures the 
 Partner establishes Honey Hole slowly from various entries (X-guard, single leg X, ashi garami) while you practice identifying each stage: triangle forming, control established, heel targeted. Call out each stage verbally. No escape attempts — focus purely on recognition speed and accuracy. 15-20 reps from each entry angle.
 
 **Escape Mechanics — Building the Response** - Drilling the explosive hip rotation escape and grip-fighting protocols
-From partially established Honey Hole (partner at 30% resistance), practice the explosive hip rotation into 50-50 guard. Focus on committing fully with maximum force in the first 1-2 seconds. Also drill two-on-one grip fighting to prevent heel cup grip. 10 reps per escape technique, gradually increasing partner resistance to 70% over 2 weeks.
+From partially established Honey Hole (partner at 30% resistance), practice the explosive hip rotation into 50-50 guard. Focus on turning with your whole body in the first 1-2 seconds, before partner takes the heel; once a hand holds it, stop and start again. Also drill two-on-one grip fighting to prevent heel cup grip. 10 reps per escape technique, gradually increasing partner resistance to 70% over 2 weeks.
 
 **Decision Making — When to Escape vs When to Tap** - Calibrating the escape-or-tap threshold under realistic pressure
 Positional sparring where partner establishes Honey Hole and progresses toward the heel hook at controlled speed. Your goal is to escape when possible and tap appropriately when the finish is locked. After each rep, discuss with partner whether your tap timing was appropriate. This builds the judgment that prevents injury in live training.

@@ -217,7 +217,7 @@ Technically, the saddle amplifies the toe hold's effectiveness compared to other
 
 - **Applying rotational pressure explosively rather than gradually**
   - Consequence: Can cause serious ankle ligament damage before the opponent has time to recognize danger and tap, creating a dangerous training environment
-  - Correction: Build pressure over 5-7 seconds minimum from initial grip to any meaningful force, allowing your training partner to assess the threat and signal if needed
+  - Correction: Build pressure over 5-7 seconds minimum, stop at the first resistance and wait there for the tap
 
 - **Releasing hip pressure on the trapped leg to focus on establishing the foot grip**
   - Consequence: Opponent straightens their leg or begins extracting from the saddle entanglement, nullifying the toe hold entirely and losing the dominant position

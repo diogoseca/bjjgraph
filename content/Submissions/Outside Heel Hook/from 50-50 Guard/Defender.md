@@ -352,7 +352,7 @@ Partner slowly demonstrates the heel hook attack sequence while you practice rec
 Partner attempts to establish the figure-four grip from 50-50 at thirty to fifty percent intensity while you practice breaking grips with two-on-one fighting, re-establishing defensive grips, and maintaining heel protection simultaneously. Increase partner resistance gradually over multiple sessions.
 
 **Phase 3: Escape Sequence Integration** - Complete defensive sequences from recognition through escape or reversal
-Combine recognition, grip defense, and escape or reversal into fluid sequences against full resistance. Practice all three escape paths: boot defense to neutral, spinning escape from partial lock, and leg extraction to standing. Five-minute positional sparring rounds with partner starting the heel hook attack at varying stages of completion.
+Combine recognition, grip defense, and escape or reversal into fluid sequences against full resistance. Practice all three escape paths: boot defense to neutral, spinning escape from partial lock, and leg extraction to standing. Five-minute positional sparring rounds with partner starting the heel hook attack at varying stages of completion. In live rounds too the attacker stops at the first resistance, and you tap as soon as the heel turns.
 
 **Phase 4: Live Defense with Tap Discipline** - Full-speed defense with emphasis on knowing when to tap
 Positional sparring from 50-50 bottom against partners with legitimate heel hook ability. Primary goal is recognizing the critical moment when defense has failed and tapping before damage occurs. Track the percentage of rounds where you successfully defend versus where you tap, aiming to improve defense rate while maintaining zero injuries through disciplined tap timing.

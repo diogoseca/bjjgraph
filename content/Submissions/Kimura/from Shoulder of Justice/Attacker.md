@@ -77,7 +77,7 @@ description: "Your jaw pressure opens the Kimura from Shoulder of Justice. Take 
       "name": "What anatomical structure does the Kimura from Shoulder of Justice primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The kimura primarily attacks the glenohumeral (shoulder) joint through forced internal rotation. The figure-four grip creates a lever that rotates the humerus beyond the shoulder capsule's natural range of motion, placing extreme stress on the rotator cuff muscles, the labrum, and the joint capsule itself. Secondary stress occurs at the elbow joint when the arm is trapped at certain angles during the rotation."
+        "text": "The kimura primarily attacks the glenohumeral (shoulder) joint through forced internal rotation. The figure-four grip creates a lever that rotates the humerus to the end of the shoulder capsule's range of motion, placing extreme stress on the rotator cuff muscles, the labrum, and the joint capsule itself. Secondary stress occurs at the elbow joint when the arm is trapped at certain angles during the rotation."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Your jaw pressure opens the Kimura from Shoulder of Justice. Take 
       "name": "Your opponent clasps their hands together to defend the kimura grip—what is your primary response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Step your far leg over their head and transition to a belly-down kimura finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater rotational leverage against their clasped grip. The belly-down position uses your hip extension and full body weight to break even the strongest defensive grip, whereas the side position relies primarily on upper body torque which is insufficient against a determined clasp. Go slowly, and stop the moment the hands come apart: otherwise the arm shoots into the lock."
+        "text": "Step your far leg over their head and transition to a belly-down kimura finishing position. Drop your hips flat to the mat and extend your body to generate significantly greater rotational leverage against their clasped grip. The belly-down position opens even a strong grip with a slow hip extension, whereas the side position relies primarily on the strength of your arms. Go slowly, and stop the moment the hands come apart: otherwise the arm shoots into the lock."
       }
     },
     {
@@ -406,7 +406,7 @@ Drill the figure-four grip sequence in isolation: wrist capture, arm pinning, th
 Start in established Shoulder of Justice and practice the full sequence from pressure maintenance through wrist capture to figure-four completion. Partner provides light resistance. The critical skill is maintaining jaw pressure while transitioning the crossface hand to wrist control—this overlap is the most technically demanding moment.
 
 **Phase 3: Finishing Mechanics and Variations** - Traditional and belly-down finishing pathways with controlled rotational pressure
-Practice both finishing positions with progressive resistance. Drill the transition from traditional to belly-down when partner clasps hands. Develop sensitivity to the shoulder's rotational limit and practice stopping at the tap. Include catch-and-release rounds where you secure the position but do not apply full finishing pressure.
+Practice both finishing positions with progressive resistance. Drill the transition from traditional to belly-down when partner clasps hands. Learn to feel the first firm resistance in the shoulder; stop there, hold, and wait for the tap. Include catch-and-release rounds where you secure the position but do not apply full finishing pressure.
 
 **Phase 4: Counter Recognition and Chain Attacks** - Reading defensive reactions and transitioning between attacks
 Partner uses specific defenses: clasped hands, straight arm, bridge and roll, hip escape. Practice the appropriate counter for each defense. Build automatic responses: clasped hands triggers belly-down, straight arm triggers armbar transition, roll triggers grip maintenance. Develop the full decision tree through repetition.

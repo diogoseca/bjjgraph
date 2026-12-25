@@ -85,7 +85,7 @@ description: "For the Kimura from Lockdown, extend your legs to pull their postu
       "name": "What physical indicators tell you the Kimura is reaching the breaking point?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary indicator is increasing resistance in the rotation as the shoulder approaches its end range of internal rotation. You will feel the arm stop moving smoothly and begin to resist progressively. The opponent's body will tense and they may begin to bridge or squirm. You may feel or hear small clicking sensations in the joint. In training, the moment you feel significant resistance increase, hold position and wait for the tap rather than forcing through."
+        "text": "The primary indicator is increasing resistance in the rotation as the shoulder approaches its end range of internal rotation. You will feel the arm stop moving smoothly and begin to resist progressively. The opponent's body will tense and they may begin to bridge or squirm. You may feel or hear small clicking sensations in the joint. The moment the resistance becomes firm, hold there and wait for the tap rather than forcing through."
       }
     },
     {
@@ -303,9 +303,9 @@ Attacking the Kimura from Lockdown requires coordinating lower body lockdown con
 <p class="section-subtitle">How might your opponent defend against Kimura from Lockdown?</p>
 
 - **Opponent straightens arm and grabs own shorts or belt to create a frame preventing rotation** (Effectiveness: High) - Your Response: Keep elbow pinched to your body and wear the grip down with slow, even pressure; stop the moment it opens, before you turn on. Alternatively, switch to straight armbar by throwing your leg over their head while maintaining the grip on their straightened arm. → Leads to [[Positions/Half Guard/Lockdown]]
-- **Opponent rolls toward the Kimura side to relieve rotational pressure on the shoulder** (Effectiveness: Medium) - Your Response: Follow the roll by maintaining the Kimura grip and adjusting your hip angle. The roll often exposes their back, allowing you to transition to back control while maintaining the Kimura grip for a mounted or back Kimura finish. → Leads to [[Positions/Half Guard/Lockdown]]
+- **Opponent rolls toward the Kimura side to relieve rotational pressure on the shoulder** (Effectiveness: Medium) - Your Response: Follow the roll with the Kimura grip, without turning the arm any further, and adjust your hip angle. The roll often exposes their back, allowing you to transition to back control while maintaining the Kimura grip for a mounted or back Kimura finish. → Leads to [[Positions/Half Guard/Lockdown]]
 - **Opponent drives forward aggressively with shoulder pressure to flatten you and strip the grip** (Effectiveness: Medium) - Your Response: Use their forward pressure for the whip-up sweep by extending the lockdown and coming up to your elbow. Their forward commitment makes the sweep higher percentage, and you can keep the Kimura grip through the sweep, without turning the arm, to finish slowly from top. → Leads to [[Positions/Half Guard/Lockdown]]
-- **Opponent extracts trapped leg from lockdown to create space and posture up against Kimura** (Effectiveness: High) - Your Response: If lockdown is lost, immediately close your guard around their waist to maintain proximity and retain the Kimura grip. Transition to a standard closed guard Kimura or use the grip to sweep to mount with the Kimura still locked. → Leads to [[Positions/Half Guard]]
+- **Opponent extracts trapped leg from lockdown to create space and posture up against Kimura** (Effectiveness: High) - Your Response: If lockdown is lost, immediately close your guard around their waist to maintain proximity and retain the Kimura grip. Transition to a standard closed guard Kimura or use the grip to sweep to mount, without turning the arm on the way. → Leads to [[Positions/Half Guard]]
 
 
 </section>
@@ -336,7 +336,7 @@ Attacking the Kimura from Lockdown requires coordinating lower body lockdown con
 - **Consequence**: Opponent creates space to straighten their arm and escape the figure-four grip, or rotates their body to relieve pressure
 - **Correction**: Keep the elbow pinched tight against your ribcage throughout the entire rotation by squeezing your elbows together and maintaining the figure-four grip close to your centerline
 
-### 5. Cranking the Kimura rotation too quickly or explosively in training
+### 5. Cranking the Kimura rotation too quickly or explosively
 
 - **Consequence**: Risk of serious shoulder injury to training partner including rotator cuff tears, labral damage, or shoulder dislocation
 - **Correction**: Apply rotation progressively over 3-5 seconds, giving partner clear time to recognize the danger and tap before the joint reaches its end range

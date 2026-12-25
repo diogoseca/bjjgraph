@@ -77,7 +77,7 @@ description: "With the Kimura Trap grip underneath, your legs anchor the Kimura.
       "name": "What is the primary anatomical structure attacked by the Kimura from Kimura Trap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary target is the glenohumeral shoulder joint, attacked through forced internal rotation of the humerus, driving the bent forearm and wrist behind the opponent's back. The figure-four grip generates rotational torque that exceeds the shoulder's natural range of motion, threatening dislocation of the humeral head from the glenoid fossa. Secondary stress is applied to the elbow's medial collateral ligament when the arm is bent during rotation."
+        "text": "The primary target is the glenohumeral shoulder joint, attacked through forced internal rotation of the humerus, driving the bent forearm and wrist behind the opponent's back. The figure-four grip turns the shoulder to the end of its range of motion; past that point the humeral head can come out of its socket. Secondary stress is applied to the elbow's medial collateral ligament when the arm is bent during rotation."
       }
     },
     {

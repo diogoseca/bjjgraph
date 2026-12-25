@@ -63,7 +63,7 @@ description: "The Inside Sankaku Heel Hook is built in layers: lock the legs, cl
     {
       "@type": "HowToStep",
       "name": "Complete the finish with controlled pressure",
-      "text": "Turn your torso slowly until the slack is gone, then hold there and wait for the tap, with your legs locked as they are. The breaking mechanism attacks the ACL and collateral ligaments through rotation of the tibia relative to the femur. In training, apply pressure progressively and pause at each increment to allow your partner time to tap. Never accelerate through the finish.",
+      "text": "Turn your torso slowly until the slack is gone, then hold there and wait for the tap, with your legs locked as they are. The breaking mechanism attacks the ACL and collateral ligaments through rotation of the tibia relative to the femur. Apply pressure progressively and pause at each increment to allow your partner time to tap. Never accelerate through the finish.",
       "position": 8
     }
   ],
@@ -83,7 +83,7 @@ description: "The Inside Sankaku Heel Hook is built in layers: lock the legs, cl
       "name": "What anatomical structures does the heel hook from Inside Sankaku primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The heel hook primarily attacks the knee's ligamentous structure through rotational force on the tibia relative to the femur. The ACL (anterior cruciate ligament) is the most vulnerable structure, followed by the MCL (medial collateral ligament) and LCL (lateral collateral ligament). Secondary damage can occur to the meniscus cartilage and the ankle ligaments. The mechanism is tibial rotation that exceeds the knee's natural rotational range, stressing these structures simultaneously."
+        "text": "The heel hook primarily attacks the knee's ligamentous structure through rotational force on the tibia relative to the femur. The ACL (anterior cruciate ligament) is the most vulnerable structure, followed by the MCL (medial collateral ligament) and LCL (lateral collateral ligament). Secondary damage can occur to the meniscus cartilage and the ankle ligaments. The mechanism is a turn of the shin against the thigh. A knee allows very little of it, and past that little these structures tear together."
       }
     },
     {
@@ -107,7 +107,7 @@ description: "The Inside Sankaku Heel Hook is built in layers: lock the legs, cl
       "name": "What shows escape is no longer possible when finishing the heel hook from Inside Sankaku?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No escape remains when the blade grip is locked on the Achilles, the foot is clamped in your armpit, and torso rotation has begun. All three conditions must be met simultaneously: the blade grip has two-on-one reinforcement, the elbows are tight to your body with the foot clamped in the armpit, and your torso has started its rotational arc. At this point the defender cannot strip the grip, cannot rotate their leg to relieve pressure, and the mechanical advantage is entirely with the attacker. This is exactly when controlled pressure must be applied most carefully in training."
+        "text": "No escape remains when the blade grip is locked on the Achilles, the foot is clamped in your armpit, and torso rotation has begun. All three conditions must be met simultaneously: the blade grip has two-on-one reinforcement, the elbows are tight to your body with the foot clamped in the armpit, and your torso has started its rotational arc. At this point the defender cannot strip the grip, cannot rotate their leg to relieve pressure, and the mechanical advantage is entirely with the attacker. This is exactly when you turn most slowly, and stop as soon as the slack is gone."
       }
     },
     {
@@ -229,7 +229,7 @@ description: "The Inside Sankaku Heel Hook is built in layers: lock the legs, cl
 </aside>
 <section id="overview" class="content-section">
 
-Attacking the heel hook from Inside Sankaku demands systematic positional development before committing to the finish. The attacker must establish the figure-four leg entanglement, secure hip-to-hip connection, dominate the knee line to prevent defensive rotation, and isolate heel exposure before applying the finishing grip. This layered approach creates a near-inescapable submission when properly executed because each control layer removes one of the defender's escape options. The mechanical advantage of the Inside Sankaku configuration means that patient positional establishment followed by decisive finishing produces the highest percentage outcomes, while premature attacks before all layers are secured create windows for skilled opponents to escape or initiate counter leg attacks that neutralize the position.
+Attacking the heel hook from Inside Sankaku demands systematic positional development before committing to the finish. The attacker must establish the figure-four leg entanglement, secure hip-to-hip connection, dominate the knee line to prevent defensive rotation, and isolate heel exposure before applying the finishing grip. This layered approach creates a near-inescapable submission when properly executed because each control layer removes one of the defender's escape options. The mechanical advantage of the Inside Sankaku configuration means that patient positional establishment followed by a slow finish produces the highest percentage outcomes, while premature attacks before all layers are secured create windows for skilled opponents to escape or initiate counter leg attacks that neutralize the position.
 
 **From Position**: [[Positions/Inside Sankaku]] (Top)
 
@@ -312,7 +312,7 @@ Attacking the heel hook from Inside Sankaku demands systematic positional develo
 5. **Establish blade grip**: Once the heel is exposed, wrap your primary hand around the ankle with the blade of your wrist (the bony ulnar edge) positioned directly against the Achilles tendon where it meets the heel bone. Your fingers cup around the heel itself. This blade position is critical because it concentrates rotational force on the smallest surface area for maximum mechanical effect. (Timing: 1-2 seconds for precise grip placement)
 6. **Reinforce with two-on-one grip**: Bring your secondary hand to grab your own wrist or forearm, creating a reinforced two-on-one grip structure. Your secondary hand locks onto your primary wrist from underneath, preventing the opponent from stripping the grip through explosive movements. Keep both elbows pulled tight against your ribcage throughout. (Timing: 1 second to lock secondary grip)
 7. **Clamp foot in armpit and begin rotation**: Tuck the opponent's foot deep into your armpit on the side of your blade hand, clamping it firmly between your upper arm and torso. This creates a fixed pivot point around which the rotational force acts on the knee. Begin applying slow rotational pressure by turning your entire torso away from the opponent, not by cranking with your arms alone. (Timing: Begin rotation slowly over 2-3 seconds)
-8. **Complete the finish with controlled pressure**: Turn your torso slowly until the slack is gone, then hold there and wait for the tap, with your legs locked as they are. The breaking mechanism attacks the ACL and collateral ligaments through rotation of the tibia relative to the femur. In training, apply pressure progressively and pause at each increment to allow your partner time to tap. Never accelerate through the finish. (Timing: 3-5 seconds until the slack is gone, then hold)
+8. **Complete the finish with controlled pressure**: Turn your torso slowly until the slack is gone, then hold there and wait for the tap, with your legs locked as they are. The breaking mechanism attacks the ACL and collateral ligaments through rotation of the tibia relative to the femur. Apply pressure progressively and pause at each increment to allow your partner time to tap. Never accelerate through the finish. (Timing: 3-5 seconds until the slack is gone, then hold)
 
 
 </section>

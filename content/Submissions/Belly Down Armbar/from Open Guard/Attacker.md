@@ -51,7 +51,7 @@ description: "Belly Down Armbar from Open Guard: put two hands on the reaching a
     {
       "@type": "HowToStep",
       "name": "Complete the prone position",
-      "text": "Finish the full belly-down rotation so your chest faces the mat. Pull the trapped wrist tight against your sternum with both hands. Let your hips settle heavily on the arm, keeping your toes planted and your core braced for the finishing pressure application.",
+      "text": "Finish the full belly-down rotation so your chest faces the mat. Pull the trapped wrist tight against your sternum with both hands. Let your hips touch the arm without pressing, your weight on your knees and feet, keeping your toes planted and your core braced for the finishing pressure application.",
       "position": 6
     },
     {
@@ -296,7 +296,7 @@ Executing the belly down armbar finish from open guard requires reading your opp
 3. **Swing the leg over the head**: Swing your far-side leg over the opponent's head and face, hooking behind their neck or across their shoulder line. Keep your near-side leg tight against their body with your knee clamped against their ribcage to prevent them from posturing up or pulling their arm free. (Timing: 1-2 seconds, smooth and controlled arc)
 4. **Secure the armbar position**: Pinch both knees tightly together around the opponent's upper arm, trapping the bicep between your thighs. Pull the wrist firmly to your chest with both hands, ensuring the thumb side of their hand faces upward toward the ceiling and the elbow joint is aligned against your hip line for extension. (Timing: 1-2 seconds for full position consolidation)
 5. **Initiate the belly-down rotation**: Begin rotating toward the thumb side of the trapped arm by turning your shoulders and hips in a unified motion. Maintain the knee squeeze and wrist control throughout the rotation, using the momentum of the turn to prevent the opponent from following your movement and creating escape angles. (Timing: 1-3 seconds, committed and continuous rotation)
-6. **Complete the prone position**: Finish the full belly-down rotation so your chest faces the mat. Pull the trapped wrist tight against your sternum with both hands. Let your hips settle heavily on the arm, keeping your toes planted and your core braced for the finishing pressure application. (Timing: 1-2 seconds to settle into final position)
+6. **Complete the prone position**: Finish the full belly-down rotation so your chest faces the mat. Pull the trapped wrist tight against your sternum with both hands. Let your hips touch the arm without pressing, your weight on your knees and feet, keeping your toes planted and your core braced for the finishing pressure application. (Timing: 1-2 seconds to settle into final position)
 7. **Apply finishing pressure progressively**: With your body prone, press your hips down gradually into the back of the opponent's elbow while maintaining chest-to-wrist contact. Press in small increments, and when the arm is straight or gives no more before that, hold there and wait for the tap. Monitor for the tap signal constantly — the mechanical advantage is extreme and minimal movement creates significant extension pressure on the elbow joint. (Timing: 2-5 seconds, slow and progressive only)
 
 

@@ -201,7 +201,7 @@ Strategically, this submission punishes opponents who remain passive under the U
   - Correction: Walk to a perpendicular angle and use your dropping hip and expanding chest to generate pressure. Your arms lock the configuration in place while your body weight and ribcage expansion create the compressive force on the carotid arteries.
 
 - **Leaving space between your chest and the opponent's trapped shoulder during the finish**
-  - Consequence: The opponent can breathe through the choke and create incremental space to extract their arm or insert defensive frames between your bodies
+  - Consequence: The choke does not close: the opponent can create incremental space to extract their arm or insert defensive frames between your bodies
   - Correction: Drop your weight directly onto the opponent's face and trapped shoulder. Your chest must be flush against their body with zero gap. Think about melting your weight through them rather than hovering above the finishing position.
 
 
@@ -269,7 +269,7 @@ Strategically, this submission punishes opponents who remain passive under the U
 **Walk-around finish to side control**: After establishing the head-and-arm lock from Ushiro Kesa Gatame, the attacker completely disengages from the reverse scarf hold hip position and walks around to a perpendicular side control angle before applying the final squeeze. This provides maximum chest compression and eliminates all space by allowing full body weight to drive through the opponent's face and trapped shoulder complex. (When to use: Against larger or more flexible opponents who can create space when you attempt to finish from the initial Ushiro Kesa Gatame angle)
 
 
-**Mounted arm triangle finish**: Instead of walking to the side control angle, the attacker transitions to mount while maintaining the arm triangle grip throughout the positional change. From mount, the attacker's body weight drops directly onto the opponent's chest, and the squeeze is applied by expanding the ribcage and pulling the elbows together. This variation eliminates the opponent's ability to use hip movement to create space for escape. (When to use: When the opponent successfully prevents the walk-around by using frames or hip movement to block your path to the side control angle)
+**Mounted arm triangle finish**: Instead of walking to the side control angle, the attacker transitions to mount while maintaining the arm triangle grip throughout the positional change. From mount, the attacker's body weight settles onto the opponent's chest, and the choke is closed slowly by expanding the ribcage and pulling the elbows together. This variation eliminates the opponent's ability to use hip movement to create space for escape. (When to use: When the opponent successfully prevents the walk-around by using frames or hip movement to block your path to the side control angle)
 
 
 

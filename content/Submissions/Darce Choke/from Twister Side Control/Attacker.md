@@ -296,9 +296,9 @@ Attacking the Darce Choke from Twister Side Control leverages existing positiona
 <p class="section-subtitle">How might your opponent defend against Darce Choke from Twister Side Control?</p>
 
 - **Chin tuck and hand fighting to block arm threading** (Effectiveness: High) - Your Response: Use your free hand to control the wrist of the blocking hand and peel it away from the neck, or switch to shoulder pressure to force the chin up before re-attempting the thread → Leads to [[Positions/Twister Control/Twister Side Control]]
-- **Turning away to expose back and relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Abandon the Darce and immediately pursue back control or re-engage the Twister submission, as the turn-away deepens the spinal rotation needed for the twister finish → Leads to [[Positions/Twister Control/Twister Side Control]]
+- **Turning away to expose back and relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Abandon the Darce and go to back control or back to Twister Side Control. The turn-away twists their spine by itself: add nothing to it → Leads to [[Positions/Twister Control/Twister Side Control]]
 - **Hip escape and leg extraction during grip connection** (Effectiveness: Medium) - Your Response: Tighten the leg hook immediately and increase hip pressure before continuing the Darce setup, or transition to sprawl pressure if legs are partially free while maintaining the arm position → Leads to [[Positions/Half Guard]]
-- **Posting the far arm and bridging to create space inside the choke** (Effectiveness: Low) - Your Response: Drive your weight into the bridge to flatten them back down, using the bridging motion to actually tighten the grip by following their shoulder as it rises and falls → Leads to [[Positions/Twister Control/Twister Side Control]]
+- **Posting the far arm and bridging to create space inside the choke** (Effectiveness: Low) - Your Response: Ride the bridge with your weight until they settle back down, with the grip closed but not squeezed. Go on slowly once they lie still → Leads to [[Positions/Twister Control/Twister Side Control]]
 
 
 </section>

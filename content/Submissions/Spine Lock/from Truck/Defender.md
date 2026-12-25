@@ -4,7 +4,7 @@
 
 ---
 title: "Spine Lock from Truck Defender | BJJ Defense Guide | BJJ Graph"
-description: "Defending the Spine Lock from Truck starts with the leg hold that anchors it. Shift your hips off line, free the leg or roll through, and never bridge hard."
+description: "Defending the Spine Lock from Truck starts with the leg hold that anchors it. Shift off line and free the leg before the weight presses; once it does, tap."
 ---
 
 
@@ -21,7 +21,7 @@ description: "Defending the Spine Lock from Truck starts with the leg hold that 
     {
       "@type": "HowToStep",
       "name": "Hip frame and lateral shift to displace attacker's compression alignment",
-      "text": "Immediately upon recognizing hip pressure shifting to lumbar spine, before full compression is established If successful: Attacker's hips slide off the compression line, reducing pressure to manageable level and returning to standard Truck defensive situation",
+      "text": "Immediately upon recognizing hip pressure shifting to lumbar spine, before full compression is established If successful: Attacker's hips slide off the compression line, taking the weight off your back and returning to standard Truck defensive situation",
       "position": 1
     },
     {
@@ -32,13 +32,13 @@ description: "Defending the Spine Lock from Truck starts with the leg hold that 
     },
     {
       "@type": "HowToStep",
-      "name": "Forward roll through the compression to invert and escape the Truck entirely",
+      "name": "Early forward roll before the weight presses, to invert and leave the Truck entirely",
       "text": "Before the pressure is on your back, when the attacker's weight is committed forward; once you feel the pressure, do not roll: if you cannot shift them at once, tap If successful: Rolling through breaks the compression angle entirely and can leave you in turtle or half guard with the attacker displaced behind you",
       "position": 3
     },
     {
       "@type": "HowToStep",
-      "name": "Tap immediately when compression is locked and escape is no longer viable",
+      "name": "Tap as soon as their legs hold you and their hips sit over your lower back",
       "text": "As soon as their legs hold you, their hips are over your lower back and you cannot shift them at once. Do not wait for the pressure If successful: Prevents spinal injury and allows you to reset and address the positional problem that led to the Truck in the first place",
       "position": 4
     }
@@ -75,7 +75,7 @@ description: "Defending the Spine Lock from Truck starts with the leg hold that 
       "name": "They drive hips into your lower back from Truck: what is your three-step defensive response?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "First, frame both hands against the attacker's hip bones to prevent them from fully settling their weight onto your lumbar spine. Second, execute a lateral hip shift to move your lower back off their compression centerline, forcing them to readjust. Third, immediately begin working leg extraction from the Truck hooks while their focus is split between maintaining compression alignment and leg control. This three-step sequence must happen within 2-3 seconds before compression is fully established."
+        "text": "First, frame both hands against the attacker's hip bones to prevent them from fully settling their weight onto your lumbar spine. Second, execute a lateral hip shift to move your lower back off their compression centerline, forcing them to readjust. Third, immediately begin working leg extraction from the Truck hooks while their focus is split between maintaining compression alignment and leg control. All three belong before the weight presses. If the shift does not take their hips off your back at once, do not pull at the leg any more: tap."
       }
     },
     {
@@ -91,7 +91,7 @@ description: "Defending the Spine Lock from Truck starts with the leg hold that 
       "name": "How does the forward roll escape work mechanically, and when is it contraindicated?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The forward roll uses the attacker's forward weight commitment against them by rolling through the compression angle, inverting the relationship and potentially freeing your trapped leg as the Truck structure collapses during the rotation. It works when the attacker is heavy on their hips and leaning forward. It is contraindicated when the attacker has strong lateral control preventing your rotation, when compression is already at high levels where rolling would spike force through your spine, or when your trapped leg is deeply locked making the roll mechanically impossible without first addressing the leg entanglement."
+        "text": "The forward roll uses the attacker's forward weight commitment against them by rolling through the compression angle, inverting the relationship and potentially freeing your trapped leg as the Truck structure collapses during the rotation. It works only before the weight presses, when the attacker leans forward. It is contraindicated when the attacker has strong lateral control preventing your rotation, as soon as there is any pressure on your back, because rolling would then send the force through your spine, or when your trapped leg is deeply locked making the roll mechanically impossible without first addressing the leg entanglement."
       }
     }
   ]
@@ -104,7 +104,7 @@ description: "Defending the Spine Lock from Truck starts with the leg hold that 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Spine Lock from Truck Defender",
-  "description": "Defending the Spine Lock from Truck starts with the leg hold that anchors it. Shift your hips off line, free the leg or roll through, and never bridge hard.",
+  "description": "Defending the Spine Lock from Truck starts with the leg hold that anchors it. Shift off line and free the leg before the weight presses; once it does, tap.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -178,7 +178,7 @@ The defensive framework centers on three sequential priorities: first, prevent f
 - Attacker adjusts hip position upward toward your lower back while maintaining Truck leg control, shifting from standard Truck control to compression alignment
 - Increasing downward pressure through attacker's hips concentrated on your lumbar spine area, distinct from the lateral torque of standard Truck attacks
 - Attacker's posture becomes upright with chest elevated rather than lying flat against your back, indicating they are loading weight through their hips for compression
-- Sensation of your spine being forced into hyperextension or increased curvature in the lower back region, accompanied by restricted ability to breathe deeply
+- Sensation of your spine being forced into hyperextension or increased curvature in the lower back region, accompanied by restricted ability to breathe deeply: this is no longer a cue to escape, tap
 
 
 </section>
@@ -195,7 +195,7 @@ The defensive framework centers on three sequential priorities: first, prevent f
 - Create lateral movement to shift attacker's hip alignment off the lumbar spine centerline
 - Tap before the pressure comes, as soon as you cannot shift them at once - spinal injuries do not provide adequate warning before permanent damage
 - Use frames against the attacker's hips to prevent them from settling weight onto the lower back
-- Maintain breathing control despite the discomfort to prevent panic-driven movements that worsen positioning
+- Keep breathing calmly to prevent panic-driven movements, but do not sit out discomfort in the back: tap
 
 
 </section>
@@ -212,7 +212,7 @@ The defensive framework centers on three sequential priorities: first, prevent f
 
 - **When to use**: Immediately upon recognizing hip pressure shifting to lumbar spine, before full compression is established
 - **Targets**: [[Positions/Twister Control/Truck]]
-- **If successful**: Attacker's hips slide off the compression line, reducing pressure to manageable level and returning to standard Truck defensive situation
+- **If successful**: Attacker's hips slide off the compression line, taking the weight off your back and returning to standard Truck defensive situation
 - **Risk**: If attacker follows your lateral shift and re-centers, you may have burned energy without escaping and given them a more settled position
 
 ### 2. Aggressive leg extraction by circling trapped leg and attacking Truck hooks
@@ -222,14 +222,14 @@ The defensive framework centers on three sequential priorities: first, prevent f
 - **If successful**: Freeing the trapped leg collapses the entire Truck structure, removing the anchor for both rotational control and spinal compression
 - **Risk**: Explosive leg movement during active compression can increase spinal loading momentarily before the leg comes free
 
-### 3. Forward roll through the compression to invert and escape the Truck entirely
+### 3. Early forward roll before the weight presses, to invert and leave the Truck entirely
 
 - **When to use**: Before the pressure is on your back, when the attacker's weight is committed forward; once you feel the pressure, do not roll: if you cannot shift them at once, tap
 - **Targets**: [[Positions/Turtle]]
 - **If successful**: Rolling through breaks the compression angle entirely and can leave you in turtle or half guard with the attacker displaced behind you
 - **Risk**: Failed roll with active compression can result in worse spinal loading if attacker follows and re-establishes on the other side
 
-### 4. Tap immediately when compression is locked and escape is no longer viable
+### 4. Tap as soon as their legs hold you and their hips sit over your lower back
 
 - **When to use**: As soon as their legs hold you, their hips are over your lower back and you cannot shift them at once. Do not wait for the pressure
 - **Targets**: [[game-over]]
@@ -265,7 +265,7 @@ Displace attacker's hip alignment through lateral shifting and framing, reducing
 
 ### → [[Positions/Turtle]]
 
-Extract trapped leg from Truck hooks during the compression attempt when attacker's focus shifts from leg retention to hip pressure application, then immediately recover to turtle and work standard escape sequences
+Extract trapped leg from Truck hooks before the weight comes onto your lower back, when attacker's focus shifts from the hooks to the hips, then immediately recover to turtle and work standard escape sequences
 
 
 
@@ -290,7 +290,7 @@ Extract trapped leg from Truck hooks during the compression attempt when attacke
 ### 3. Delaying the tap when compression is fully locked
 
 - **Consequence**: Spinal injuries give little warning before permanent damage occurs. Intervertebral disc injuries and nerve impingement can result from seconds of additional resistance
-- **Correction**: Develop the judgment to recognize when escape is no longer viable. If the attacker has secure leg control and proper hip positioning and you cannot shift them at once, tapping is the correct technical response.
+- **Correction**: Do not weigh it up under pressure. If the attacker has secure leg control and proper hip positioning and you cannot shift them at once, tapping is the correct technical response.
 
 ### 4. Panicking and making explosive uncontrolled movements
 
@@ -311,10 +311,10 @@ Extract trapped leg from Truck hooks during the compression attempt when attacke
 Partner establishes Truck position and slowly transitions between standard control and spine lock positioning at 0% pressure. Defender practices recognizing the hip shift, posture change, and pressure redistribution that signal compression intent. Develop tactile sensitivity to distinguish between lateral Truck torque and vertical spinal compression. No escape attempts in this phase - purely recognition development.
 
 **Phase 2: Frame and Redirect Mechanics** - Hip framing and lateral displacement techniques
-Partner applies light compression (10-15% pressure) while defender practices framing against the hips and executing lateral shifts. Focus on the precise hand placement on attacker's hip bones that creates maximum displacement with minimum energy. Develop timing for when to frame versus when to tap. Partner provides verbal feedback on effectiveness of defensive frames.
+Partner sets the hips over the lower back without pressing, while defender practices framing against the hips and executing lateral shifts. Focus on the precise hand placement on attacker's hip bones that creates maximum displacement with minimum energy. One frame and shift, at once; if the hips stay, tap. Partner provides verbal feedback on effectiveness of defensive frames.
 
 **Phase 3: Integrated Escape Sequences** - Combining spine lock defense with Truck escape chains
-Practice full defensive sequences: recognize compression, frame and displace, then chain into standard Truck escapes (leg extraction, granby roll, hip escape). Partner provides 20-30% resistance and varies between spine lock attempts and standard Truck attacks. Develop the decision tree for which escape path to pursue based on attacker's response to initial defensive frame.
+Practice full defensive sequences: recognize the hip shift, frame and displace, and only with the weight off your back chain into standard Truck escapes (leg extraction, granby roll, hip escape). Partner varies between spine lock setups and standard Truck attacks, and never presses while you move. Develop the decision tree for which escape path to pursue based on attacker's response to initial defensive frame.
 
 
 

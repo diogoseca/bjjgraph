@@ -166,7 +166,7 @@ description: "In Russian Cowboy, the Bow and Arrow Choke turns dangerous once th
 
 Defending the Bow and Arrow Choke from Russian Cowboy requires understanding that the danger begins long before the choke is locked—the moment the attacker secures a deep cross-collar grip from Russian Cowboy, finishing probability increases dramatically. The defender's primary strategic goal is preventing that collar grip from reaching full depth behind the neck. Once established, the choke becomes progressively harder to escape with each step of the bow-and-arrow sequence. The asymmetric nature of Russian Cowboy makes this defense uniquely challenging because the pre-existing leg hook limits the hip mobility needed for traditional back escape methods, and the attacker has one fewer step to reach the finishing position compared to standard Bow and Arrow entries.
 
-Effective defense operates on a timeline: early-phase defense focuses on grip prevention and collar protection, mid-phase defense targets grip breaking and position recovery, and late-phase defense prioritizes immediate survival through rotation and guard recovery. Understanding where you are on this timeline determines which defensive tools are appropriate.
+Effective defense operates on a timeline: early-phase defense focuses on grip prevention and collar protection, mid-phase defense targets grip breaking and position recovery, and late-phase defense is one try before the stretch begins, and then the tap. Understanding where you are on this timeline determines which defensive tools are appropriate.
 
 **Opponent's Starting Position**: [[Positions/Russian Cowboy]] (Top)
 
@@ -333,10 +333,10 @@ Partner establishes Russian Cowboy and repeatedly attempts to feed the cross-col
 Partner establishes Russian Cowboy with the collar grip already secured. Practice the explosive turn-in to collapse the choking angle and recover guard. Partner provides moderate resistance but allows the rotation when technique is correct. Focus on committing to the turn rather than half-measures.
 
 **Phase 3: Late-Phase Survival** - Defending the fully committed Bow and Arrow extension
-Partner has both collar and pant grips and begins the extension. Practice stripping the pant grip, closing hip distance, and finding survival positions. This is the most dangerous training phase—partner must apply slowly and progressively. Focus on recognizing when to tap versus when escape is still viable.
+Partner has both collar and pant grips but does not stretch yet. Practice stripping the pant grip and closing hip distance. This is the most dangerous training phase: once the partner begins the stretch, slowly, you tap. Focus on recognizing when to tap versus when escape is still viable.
 
 **Phase 4: Live Defense** - Full-speed defensive application
-Positional sparring from Russian Cowboy bottom against full-speed Bow and Arrow attempts. Integrate all three defensive phases. Track which phase your defense succeeds in and work to push your defensive engagement earlier in the timeline with each round.
+Positional sparring from Russian Cowboy bottom against Bow and Arrow attempts: the grips at full speed, the stretch always slow. Integrate all three defensive phases. Track which phase your defense succeeds in and work to push your defensive engagement earlier in the timeline with each round.
 
 
 

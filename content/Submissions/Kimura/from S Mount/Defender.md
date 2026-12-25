@@ -244,7 +244,7 @@ Defending against the Kimura from S Mount is one of the most challenging defensi
 <p class="section-subtitle">How do you escape Kimura from S Mount?</p>
 
 - Hip escape toward opponent's legs during grip transition to recover closed guard position
-- Bridge and turn to disrupt S Mount angle, then extract trapped arm and recover to half guard or mount bottom
+- Before the rotation begins, bridge and turn to disrupt the S Mount angle, then extract trapped arm and recover to half guard or mount bottom
 - Pull trapped arm back aggressively during opponent's grip change and immediately frame to create distance
 
 

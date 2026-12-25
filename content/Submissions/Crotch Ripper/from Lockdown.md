@@ -219,7 +219,7 @@ The Crotch Ripper represents the offensive potential of the lockdown system, tra
 
 - **Placing knee on opponent's thigh or hip bone instead of groin muscle**
   - Consequence: No pain compliance achieved, wasted energy, opponent is not threatened by submission
-  - Correction: Position knee specifically on the soft tissue of groin where inner thigh meets hip. You should feel muscular tissue, not bone. Adjust position based on opponent's reaction - sensitive area will cause immediate discomfort.
+  - Correction: Position knee specifically on the soft tissue of groin where inner thigh meets hip. You should feel muscular tissue, not bone. Adjust the position before you press, not by how much it hurts them.
 
 
 </section>
@@ -265,7 +265,7 @@ The Crotch Ripper represents the offensive potential of the lockdown system, tra
 
 - Push attacking knee away while simultaneously sprawling hips back to create distance from the compression point, then transition to lockdown top defense and methodical leg extraction
 
-- If attacker commits deeply to the side angle, use their commitment against them by stepping over with your free leg to begin a backstep pass, though this requires releasing lockdown pressure simultaneously
+- Before the knee presses, if attacker commits deeply to the side angle, use their commitment against them by stepping over with your free leg to begin a backstep pass, though this requires releasing lockdown pressure simultaneously
 
 
 </section>

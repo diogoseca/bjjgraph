@@ -351,7 +351,7 @@ Partner slowly performs the Kimura setup sequence from Gift Wrap while defender 
 Partner performs the Gift Wrap to Kimura transition at moderate speed. Defender practices straightening the arm during the transition window and working arm recovery. Start cooperative and progressively add resistance as timing improves.
 
 **Phase 3: Late-Stage Defense** - Grip anchoring and escape from locked figure-four
-Start with figure-four already established. Practice grip anchoring, rolling defense, and bridging escapes under progressive resistance. Include tapping awareness drills where the partner applies rotation and defender practices recognizing the correct moment to tap.
+Start with figure-four already established. Practice grip anchoring, rolling defense, and bridging escapes only while the arm is not turning. Include tapping awareness drills where the partner applies rotation and defender practices recognizing the correct moment to tap. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Phase 4: Full Defensive Sparring** - Complete defense under live conditions
 Positional sparring starting from Gift Wrap. Attacker pursues Kimura and chains to alternative submissions. Defender works complete defensive hierarchy from recognition through escape. Develops decision-making under realistic pressure and threat management.

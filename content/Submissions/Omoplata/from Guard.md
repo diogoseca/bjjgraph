@@ -259,7 +259,7 @@ What makes the Omoplata so valuable for the developing player is its connectivit
 
 - Opponent begins sitting up perpendicular to you while their legs squeeze your trapped arm against their hip - this signals they are establishing the finishing position and escape difficulty increases dramatically
 
-- Your shoulder begins experiencing rotational pressure as opponent extends their hips forward - you are now in the submission and must tap or execute emergency escape immediately
+- Your shoulder begins experiencing rotational pressure as opponent extends their hips forward - you are now in the submission and must tap immediately
 
 - Opponent releases their closed guard and creates a significant hip angle while maintaining overhook control on one of your arms - pre-entry warning sign
 
@@ -298,7 +298,7 @@ What makes the Omoplata so valuable for the developing player is its connectivit
 **Omoplata to Back Transition**: When opponent defends the finish by turning toward their trapped arm, release your leg triangle and immediately climb onto their back. Establish seat belt control and hooks as they give you their back trying to escape the shoulder pressure. (When to use: Use whenever opponent turns away from the Omoplata pressure. This is actually one of the primary goals of the Omoplata - forcing opponent to give their back. Often more effective than forcing the submission finish.)
 
 
-**Omoplata Sweep to Mount**: When opponent begins to roll forward to escape the shoulder pressure, maintain your leg triangle and ride their roll. As they complete the forward roll, you end up in mount position with excellent control. (When to use: Deploy when opponent attempts the forward roll defense, which is their most common escape. Instead of preventing the roll, encourage it and follow through to secure mount. This sweep is often higher percentage than the submission finish.)
+**Omoplata Sweep to Mount**: When opponent begins to roll forward to escape the shoulder pressure, keep your leg triangle closed, stop pushing your hips and ride their roll. As they complete the forward roll, you end up in mount position with excellent control. (When to use: Deploy when opponent attempts the forward roll defense, which is their most common escape. Instead of preventing the roll, encourage it and follow through to secure mount. This sweep is often higher percentage than the submission finish.)
 
 
 

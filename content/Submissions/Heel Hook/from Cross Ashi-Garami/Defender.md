@@ -67,7 +67,7 @@ description: "Defend the heel hook from Cross Ashi-Garami with recognition cues,
       "name": "When should you tap to a heel hook from Cross Ashi-Garami to prevent injury?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when the attacker has locked their figure-four grip on your heel and begins any rotational pressure. Do not wait for pain because heel hooks damage knee ligaments (ACL, MCL, LCL) before significant pain is felt. If you feel your heel rotating beyond its natural range, any unusual pressure in your knee, or if you cannot break the grip and rotation has started, tap immediately using verbal and physical signals. Tapping early prevents career-ending injuries."
+        "text": "Tap immediately when the attacker has locked their figure-four grip on your heel and begins any rotational pressure. Do not wait for pain because heel hooks damage knee ligaments (ACL, MCL, LCL) before significant pain is felt. If you feel your heel begin to turn, any unusual pressure in your knee, or if you cannot break the grip and rotation has started, tap immediately using verbal and physical signals. Tapping early prevents career-ending injuries."
       }
     },
     {
@@ -75,7 +75,7 @@ description: "Defend the heel hook from Cross Ashi-Garami with recognition cues,
       "name": "What defensive options are available against the heel hook from Cross Ashi-Garami?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Primary defenses include boot defense (flexing the knee to hide the heel), aggressive hand fighting to prevent grip consolidation, counter-entanglement entries when the attacker's inside leg is exposed, and spinning escapes when the cross configuration loosens. The most effective overall strategy combines boot defense with hand fighting to prevent the grip, while watching for escape windows during the attacker's positional adjustments."
+        "text": "Primary defenses include boot defense (flexing the knee to hide the heel), aggressive hand fighting to prevent grip consolidation, counter-entanglement entries when the attacker's inside leg is exposed, and spinning escapes when the cross configuration loosens. All of them belong before the heel turns: once it turns, tap. The most effective overall strategy combines boot defense with hand fighting to prevent the grip, while watching for escape windows during the attacker's positional adjustments."
       }
     },
     {

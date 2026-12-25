@@ -103,7 +103,7 @@ description: "The Triangle Choke from De La Riva starts with a collar grip pulli
       "name": "Why must pressure be applied progressively over 3-5 seconds rather than explosively?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Progressive pressure application ensures training partner safety by giving them time to recognize the submission and tap before injury occurs. Explosive application risks neck injury from sudden compression, makes it difficult for partner to tap in time, and creates dangerous training culture. In training, partner safety always supersedes submission completion."
+        "text": "Progressive pressure application ensures training partner safety by giving them time to recognize the submission and tap before injury occurs. Explosive application risks neck injury from sudden compression, makes it difficult for partner to tap in time, and creates dangerous training culture. The safety of your partner always comes before the finish."
       }
     },
     {

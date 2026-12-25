@@ -71,7 +71,7 @@ description: "Your Kimura from Knee Shield Half Guard starts with their posting 
       "name": "What anatomical structures does the Kimura from Knee Shield Half Guard primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura attacks the shoulder joint through forced internal rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The figure-four grip creates a lever system that amplifies rotational force well beyond the shoulder's natural range of motion, making it capable of causing serious structural damage."
+        "text": "The Kimura attacks the shoulder joint through forced internal rotation, specifically targeting the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule, and the glenoid labrum. The figure-four grip creates a lever system that multiplies the turning force, so the shoulder reaches the end of its range quickly and is seriously damaged if the turn goes on."
       }
     },
     {
@@ -95,7 +95,7 @@ description: "Your Kimura from Knee Shield Half Guard starts with their posting 
       "name": "They clasp a gable grip to defend your knee shield Kimura: how do you break through?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Drive the captured elbow toward the mat to stretch the gable grip at its weakest point while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is lowest. You can also use your knee shield to push and off-balance them, disrupting their grip connection. If the grip will not break, transition to using the kimura control as a sweep handle rather than forcing the finish."
+        "text": "Drive the captured elbow toward the mat to stretch the gable grip at its weakest point while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is lowest. You can also use your knee shield to push and off-balance them, disrupting their grip connection. Stop the moment the grip opens, so that the arm does not shoot into the lock. If the grip will not break, transition to using the kimura control as a sweep handle rather than forcing the finish."
       }
     },
     {
@@ -353,9 +353,9 @@ Attacking the Kimura from Knee Shield Half Guard requires patience in grip estab
 <p class="section-subtitle">How might your opponent defend against Kimura from Knee Shield Half Guard?</p>
 
 - **Straightening the captured arm to prevent figure-four lock** (Effectiveness: High) - Your Response: If the arm straightens before the figure-four is locked, release the attempt and re-establish knee shield position. Wait for the next posting opportunity rather than fighting a straight arm, which wastes energy and exposes your guard. → Leads to [[Positions/Half Guard/Knee Shield Half Guard]]
-- **Clasping hands together in gable grip defense after figure-four is established** (Effectiveness: Medium) - Your Response: Drive the captured elbow toward the mat to stretch the gable grip while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is weakest. If the grip holds, transition to a sweep using the kimura control as an off-balancing handle. → Leads to [[Positions/Half Guard/Knee Shield Half Guard]]
+- **Clasping hands together in gable grip defense after figure-four is established** (Effectiveness: Medium) - Your Response: Drive the captured elbow toward the mat to stretch the gable grip while maintaining your perpendicular angle. Walk your figure-four grip toward the opponent's fingers where grip strength is weakest. Stop the moment the grip opens, so that the arm does not shoot into the lock. If the grip holds, transition to a sweep using the kimura control as an off-balancing handle. → Leads to [[Positions/Half Guard/Knee Shield Half Guard]]
 - **Driving forward and stacking to collapse the knee shield and relieve rotational pressure** (Effectiveness: Medium) - Your Response: Use the knee shield actively to block the stack by pushing outward with your shin. Hip escape further away to maintain the finishing angle. If stacking succeeds in collapsing the shield, transition the kimura grip to the Kimura Trap position rather than abandoning the grip entirely. → Leads to [[Positions/Half Guard]]
-- **Rolling toward the kimura direction to relieve shoulder pressure** (Effectiveness: Low) - Your Response: Follow their roll by adjusting your hips and maintaining tight elbow-to-ribcage control. The forward roll frequently exposes the back—be ready to release the rotational finish and transition to back control while maintaining the kimura grip as a control handle. → Leads to [[Positions/Half Guard/Knee Shield Half Guard]]
+- **Rolling toward the kimura direction to relieve shoulder pressure** (Effectiveness: Low) - Your Response: Follow their roll without turning the arm, by adjusting your hips and maintaining tight elbow-to-ribcage control. The forward roll frequently exposes the back—be ready to release the rotational finish and transition to back control while maintaining the kimura grip as a control handle. → Leads to [[Positions/Half Guard/Knee Shield Half Guard]]
 
 
 </section>

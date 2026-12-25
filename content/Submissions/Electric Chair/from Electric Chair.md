@@ -225,7 +225,7 @@ Strategically, the Electric Chair creates a powerful dilemma within the lockdown
 
 - **Applying explosive splitting force instead of progressive pressure**
   - Consequence: Risk of serious groin or hip injury to training partner, and opponent may absorb the initial burst and scramble free during recovery
-  - Correction: Apply pressure gradually over 3-5 seconds, increasing incrementally to allow safe defense while maintaining control
+  - Correction: Apply pressure gradually over 5-7 seconds, in competition too, stop at the first firm resistance, and hold there for the tap
 
 
 </section>
@@ -251,7 +251,7 @@ Strategically, the Electric Chair creates a powerful dilemma within the lockdown
 
 - Maintain upper body control through crossface or shoulder pressure to limit attacker's ability to adjust angle
 
-- Time escape attempts for when the attacker adjusts grips rather than when they are applying maximum splitting pressure
+- Escape while the attacker still adjusts grips; once the split stretches you, make one try, and tap if it does not stop
 
 
 ### Recognition Cues
@@ -275,7 +275,7 @@ Strategically, the Electric Chair creates a powerful dilemma within the lockdown
 
 - Break lockdown figure-four by separating attacker's ankles, then extract trapped leg through circular knee movement to recover half guard top
 
-- Bridge and roll toward attacker to collapse the splitting angle, using momentum to scramble back to neutral half guard position
+- Before the split stretches you, bridge and roll toward attacker to collapse the splitting angle, using momentum to scramble back to neutral half guard position
 
 - Drive weight forward aggressively to flatten attacker against the mat, then systematically work to extract trapped leg through hip pressure and circular motion
 

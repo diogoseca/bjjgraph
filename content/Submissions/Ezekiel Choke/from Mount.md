@@ -4,7 +4,7 @@
 
 ---
 title: "Ezekiel Choke from Mount | BJJ Submission | BJJ Graph"
-description: "The Ezekiel Choke from Mount threads a grip into your own sleeve, then drives the free forearm across their throat. Drop your head and body weight down."
+description: "The Ezekiel Choke from Mount threads a grip into your own sleeve, then slides the free forearm under their chin. Let your weight settle slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Ezekiel Choke from Mount threads a grip into your own sleeve, 
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Ezekiel Choke from Mount",
-  "description": "The Ezekiel Choke from Mount threads a grip into your own sleeve, then drives the free forearm across their throat. Drop your head and body weight down.",
+  "description": "The Ezekiel Choke from Mount threads a grip into your own sleeve, then slides the free forearm under their chin. Let your weight settle slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -76,7 +76,7 @@ description: "The Ezekiel Choke from Mount threads a grip into your own sleeve, 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Ezekiel Choke from Mount",
-  "description": "The Ezekiel Choke from Mount is a gi blood choke where the top player threads a sleeve grip and drives the blade of the free forearm across the opponent's throat, using mount's gravity to compress both carotid arteries.",
+  "description": "The Ezekiel Choke from Mount is a gi blood choke where the top player threads a sleeve grip and slides the blade of the free forearm under the opponent's chin, letting the weight settle slowly to compress both carotid arteries.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -86,7 +86,7 @@ description: "The Ezekiel Choke from Mount threads a grip into your own sleeve, 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Ezekiel Choke from Mount is a gi blood choke where the top player threads a sleeve grip and drives the blade of the free forearm across the opponent's throat, using mount's gravity to compress both carotid arteries.**
+**The Ezekiel Choke from Mount is a gi blood choke where the top player threads a sleeve grip and slides the blade of the free forearm under the opponent's chin, letting the weight settle slowly to compress both carotid arteries.**
 <div class="principle-meta">
 <span class="meta-chip">Choke</span>
 <span class="meta-chip">Blood Choke</span>
@@ -105,7 +105,7 @@ description: "The Ezekiel Choke from Mount threads a grip into your own sleeve, 
 
 The Ezekiel Choke from Mount is one of the highest-percentage gi submissions available from the dominant mount position. Named after Brazilian judoka Ezequiel Paraguassu, this technique uses the attacker's own gi sleeve as a fulcrum to create a devastating blood choke while maintaining full positional control. The mount provides ideal conditions for the Ezekiel: gravity assists the choking pressure, the attacker's weight pins the defender's hips, and the dominant position means that even a failed attempt typically results in maintaining mount rather than losing position entirely.
 
-The technique works by threading four fingers into the opposite sleeve cuff to create an anchor point, then driving the blade of the free forearm across the opponent's throat. The sleeve grip and blade forearm form a scissors-like structure that compresses both carotid arteries simultaneously. Unlike many mount submissions that require postural changes or arm isolation, the Ezekiel can be initiated from a low, heavy mount position with minimal setup telegraphing, making it an excellent surprise attack that catches experienced defenders off-guard.
+The technique works by threading four fingers into the opposite sleeve cuff to create an anchor point, then sliding the blade of the free forearm under the opponent's chin. The sleeve grip and blade forearm form a scissors-like structure that compresses both carotid arteries simultaneously. Unlike many mount submissions that require postural changes or arm isolation, the Ezekiel can be initiated from a low, heavy mount position with minimal setup telegraphing, making it an excellent surprise attack that catches experienced defenders off-guard.
 
 From a strategic perspective, the Ezekiel Choke from Mount fills a critical role in the mount attack system. When opponents defend the cross collar choke by keeping elbows tight and chin tucked, the Ezekiel bypasses these defenses because it attacks through the sleeve rather than requiring collar access. This creates an additional layer in the mount submission dilemma, forcing defenders to address yet another threat vector while already managing armbar, americana, and collar choke attacks.
 
@@ -179,11 +179,11 @@ From a strategic perspective, the Ezekiel Choke from Mount fills a critical role
 
 - Maintain heavy hip pressure throughout the entire attack sequence to prevent upa bridges and hip escape attempts
 
-- Use body weight driven through the choking structure rather than arm strength alone for sustainable finishing pressure
+- Let your weight settle slowly through the choking structure rather than using arm strength alone, and hold once the choke is closed
 
 - Keep a wide knee base to defend against bridge sweeps triggered by your arm commitment to the choke
 
-- Commit fully once the blade forearm crosses the throat because hesitation allows recognition and defense
+- Commit fully once the blade forearm is under the chin because hesitation allows recognition and defense
 
 - Time the attack when the defender's hands are occupied with frames or other defensive priorities rather than monitoring your grips
 
@@ -197,15 +197,15 @@ From a strategic perspective, the Ezekiel Choke from Mount fills a critical role
 
 - **Widen base and settle weight forward**: Spread your knees slightly wider than shoulder width to create a stable base that absorbs bridge att...
 
-- **Position the blade forearm across the throat**: Slide the knife edge of your free forearm across the defender's throat, threading it underneath thei...
+- **Slide the blade forearm under the chin**: Slide the knife edge of your free forearm underneath the defender's chin from the side of the neck, ...
 
 - **Close the choking loop**: Drive the blade hand through while pulling with the sleeve grip to create a closed circuit around th...
 
-- **Drop head and commit full body weight**: Drop your head beside the defender's head on the choking side, using your skull as a wedge to preven...
+- **Lower your head and let your weight settle**: Lower your head beside the defender's head on the choking side, using your skull as a wedge to preve...
 
 - **Finish with progressive weight-driven squeeze**: Apply steady, progressive pressure by squeezing both forearms together in a scissoring motion while ...
 
-- **Monitor response and release safely**: Throughout the finishing sequence, maintain constant awareness of all tap signals. Upon any indicati...
+- **Monitor response and release safely**: Throughout the finishing sequence, maintain constant awareness of all tap signals. At any sign of su...
 
 
 ### Common Mistakes
@@ -217,7 +217,7 @@ From a strategic perspective, the Ezekiel Choke from Mount fills a critical role
 
 - **Sitting upright while attempting to finish the choke using only arm strength without committing weight**
   - Consequence: An upright posture generates insufficient choking pressure because the arms alone cannot compress both carotids against a determined defense. The elevated position also creates optimal conditions for the defender's upa bridge by raising your center of gravity
-  - Correction: Drop your chest onto the defender and drive your head beside their head on the choking side. The choke finishes through body weight driven downward through the forearm structure, not through an arm squeeze. Think of your arms as the choking frame and your body mass as the force that closes it.
+  - Correction: Lower your chest onto the defender and your head beside their head on the choking side. The choke finishes through body weight settling slowly through the forearm structure, not through an arm squeeze. Think of your arms as the choking frame and your body mass as the force that closes it.
 
 - **Maintaining a narrow knee base while committing both arms to the choking structure**
   - Consequence: Both arms committed to the choke removes your ability to post for balance. A narrow base makes you extremely vulnerable to upa bridges that the defender will attempt the moment they feel both your arms leave the mat. Getting swept from mount is the worst possible outcome of a failed Ezekiel.
@@ -280,13 +280,13 @@ From a strategic perspective, the Ezekiel Choke from Mount fills a critical role
 ## Variations
 
 
-**Standard Sleeve Grip Entry from Low Mount**: From a settled low mount with heavy hips, thread four fingers of the dominant hand into the opposite sleeve cuff while maintaining chest pressure on the defender. The blade hand crosses the throat from the open side. This is the fundamental entry that all other variations build upon, relying on the mount's inherent control to mask the sleeve grip establishment. (When to use: Default setup when the defender is focused on framing, bridging, or defending other mount attacks and is not monitoring your hand position)
+**Standard Sleeve Grip Entry from Low Mount**: From a settled low mount with heavy hips, thread four fingers of the dominant hand into the opposite sleeve cuff while maintaining chest pressure on the defender. The blade hand goes under the chin from the open side. This is the fundamental entry that all other variations build upon, relying on the mount's inherent control to mask the sleeve grip establishment. (When to use: Default setup when the defender is focused on framing, bridging, or defending other mount attacks and is not monitoring your hand position)
 
 
-**Cross Collar Feint to Ezekiel**: Establish a deep cross collar grip as if setting up a cross collar choke from mount. When the defender addresses the collar threat by bringing both hands to their neck to strip your grip, switch to the Ezekiel by threading the same-side hand into the sleeve and deploying the blade hand to the now-undefended throat. The collar threat forces a defensive commitment that creates the opening. (When to use: When the defender has strong collar grip defense and you need misdirection to establish the sleeve grip undetected)
+**Cross Collar Feint to Ezekiel**: Establish a deep cross collar grip as if setting up a cross collar choke from mount. When the defender addresses the collar threat by bringing both hands to their neck to strip your grip, switch to the Ezekiel by threading the same-side hand into the sleeve and deploying the blade hand to the now-undefended side of the neck. The collar threat forces a defensive commitment that creates the opening. (When to use: When the defender has strong collar grip defense and you need misdirection to establish the sleeve grip undetected)
 
 
-**No-Gi Fist Variation from Mount**: Without a gi sleeve available, form a fist with the support hand and grip it with the choking hand, using the fist as a fulcrum against the side of the neck. From mount, the gravity advantage partially compensates for the less secure grip compared to the sleeve version. Position is identical to the gi version but the finishing mechanics rely more heavily on driving body weight through the structure. (When to use: No-gi competition or training when gi sleeve is unavailable, leveraging mount's weight advantage to compensate for reduced grip security)
+**No-Gi Fist Variation from Mount**: Without a gi sleeve available, form a fist with the support hand and grip it with the choking hand, using the fist as a fulcrum against the side of the neck. From mount, the gravity advantage partially compensates for the less secure grip compared to the sleeve version. Position is identical to the gi version but the finishing mechanics rely more on letting your weight settle slowly through the structure. (When to use: No-gi competition or training when gi sleeve is unavailable, leveraging mount's weight advantage to compensate for reduced grip security)
 
 
 

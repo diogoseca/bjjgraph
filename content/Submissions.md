@@ -2511,7 +2511,7 @@ From Kuzure Kesa Gatame, the Breadcutter Choke benefits from their trapped arm. 
 
 ### [[Submissions/Breadcutter Choke/from Side Control|Breadcutter Choke from Side Control]]
 
-The Breadcutter Choke from Side Control uses the gi collar. One grip goes deep behind the neck, the other forearm crosses the throat as the hips sprawl.
+The Breadcutter Choke from Side Control uses the gi collar. One grip goes deep behind the neck, the other forearm goes under the chin as the hips sprawl.
 
 ### [[Submissions/Buggy Choke|Buggy Choke]]
 
@@ -2583,7 +2583,7 @@ The Carni Shoulder Lock uses the legs from the bottom. A leg clamp holds the upp
 
 ### [[Submissions/Chin Strap Guillotine/from Front Headlock|Chin Strap Guillotine from Front Headlock]]
 
-The Chin Strap Guillotine from Front Headlock slips a forearm under their chin to your other biceps. Pull the chin in and drive your shoulder forward.
+The Chin Strap Guillotine from Front Headlock slips a forearm under their chin to your other biceps. Hold the chin in and close slowly with your shoulder.
 
 ### [[Submissions/Choke from Crucifix|Choke from Crucifix]]
 
@@ -2699,15 +2699,15 @@ The Ezekiel Choke uses your own gi sleeve as a fulcrum to squeeze the neck. It w
 
 ### [[Submissions/Ezekiel Choke/from Closed Guard|Ezekiel Choke from Closed Guard]]
 
-From Closed Guard top, the Ezekiel Choke attacks from inside their legs. Thread one hand into the other sleeve and slide your free forearm on the throat.
+From Closed Guard top, the Ezekiel Choke attacks from inside their legs. Thread one hand into the other sleeve and slide your free forearm under the chin.
 
 ### [[Submissions/Ezekiel Choke/from Mount|Ezekiel Choke from Mount]]
 
-The Ezekiel Choke from Mount threads a grip into your own sleeve, then drives the free forearm across their throat. Drop your head and body weight down.
+The Ezekiel Choke from Mount threads a grip into your own sleeve, then slides the free forearm under their chin. Let your weight settle slowly.
 
 ### [[Submissions/Ezekiel Choke/from Side Control|Ezekiel Choke from Side Control]]
 
-From Side Control, the Ezekiel Choke hides its sleeve grip inside your crossface. Keep your hips heavy, lay the free forearm on the throat and squeeze.
+From Side Control, the Ezekiel Choke hides its sleeve grip inside your crossface. Keep your hips heavy, slide the free forearm under the chin and squeeze.
 
 ### [[Submissions/Far Side Armbar|Far Side Armbar]]
 
@@ -2747,7 +2747,7 @@ The Guillotine Choke wraps your forearm under their chin to press on the neck an
 
 ### [[Submissions/Guillotine Choke/from Butterfly Guard|Guillotine Choke from Butterfly Guard]]
 
-From Butterfly Guard, the Guillotine Choke snaps their head down while you sit. Lock the grip, fall back and lift with your hooks to stretch their body.
+From Butterfly Guard, the Guillotine Choke snaps their head down while you sit. Lock the grip, sit back and carry their weight on your hooks.
 
 ### [[Submissions/Guillotine Choke/from Clinch|Guillotine Choke from Clinch]]
 
@@ -3035,7 +3035,7 @@ The Kneebar from Inside Sankaku is there when they hide their heel. Grip the ank
 
 ### [[Submissions/Kneebar/from Kneebar Control|Kneebar from Kneebar Control]]
 
-The Kneebar from Kneebar Control tightens the grip on their lower leg and closes your hips to the knee. Pull through the bent-knee defense, then arch back.
+The Kneebar from Kneebar Control tightens the grip on their lower leg and closes your hips to the knee. Open the bent leg first, then stretch it slowly.
 
 ### [[Submissions/Kneebar/from Leg Entanglement|Kneebar from Leg Entanglement]]
 
@@ -3059,7 +3059,7 @@ The Kneebar from Toe Hold Control follows their defense of the toe hold. Clamp t
 
 ### [[Submissions/Kneebar/from Top|Kneebar from Top]]
 
-The Kneebar from Top starts in Side Control, Mount or a similar pin. Hug one leg, step over their body, drop to the mat and pry open the bent knee.
+The Kneebar from Top starts in Side Control, Mount or a similar pin. Hug one leg, step over their body, drop to the mat and open the bent knee slowly.
 
 ### [[Submissions/Loop Choke|Loop Choke]]
 
@@ -3239,7 +3239,7 @@ The Paper Cutter Choke is a gi choke from Side Control and other top pins. You t
 
 ### [[Submissions/Paper Cutter Choke/from Kuzure Kesa Gatame|Paper Cutter Choke from Kuzure Kesa Gatame]]
 
-The Paper Cutter Choke from Kuzure Kesa Gatame passes the far lapel behind the neck into your near hand, then the bony forearm cuts down across the throat.
+The Paper Cutter Choke from Kuzure Kesa Gatame passes the far lapel behind the neck into your near hand, then your forearm closes the near side of it.
 
 ### [[Submissions/Peruvian Necktie|Peruvian Necktie]]
 
@@ -3247,7 +3247,7 @@ The Peruvian Necktie is a choke from Front Headlock, often on someone in Turtle.
 
 ### [[Submissions/Peruvian Necktie/from Front Headlock|Peruvian Necktie from Front Headlock]]
 
-The Peruvian Necktie from Front Headlock needs your forearm deep across the throat first. Pin the far arm, step a leg over their neck and sit to the side.
+The Peruvian Necktie from Front Headlock needs your forearm deep under the chin first. Pin the far arm, step a leg over their neck and sit to the side.
 
 ### [[Submissions/Rear Naked Choke|Rear Naked Choke]]
 
@@ -3347,7 +3347,7 @@ With the Short Choke from Body Triangle, your legs hold their torso while you fe
 
 ### [[Submissions/Short Choke/from Cross Body|Short Choke from Cross Body]]
 
-The Short Choke from Cross Body slides your far forearm under a turtled opponent's chin. Control their head first, lock your hands and drive your weight down.
+The Short Choke from Cross Body slides your far forearm under a turtled opponent's chin. Control their head first, lock your hands and let your weight settle.
 
 ### [[Submissions/Short Choke/from Gift Wrap|Short Choke from Gift Wrap]]
 
@@ -3531,7 +3531,7 @@ The Twister from Twister Side Control flattens the near shoulder while your leg 
 
 ### [[Submissions/Von Flue Choke/from Side Control|Von Flue Choke from Side Control]]
 
-The Von Flue Choke from Side Control answers a guillotine that is held too long. Drive your shoulder into the neck and walk your hips to the head.
+The Von Flue Choke from Side Control answers a guillotine that is held too long. Lay your shoulder on the side of the neck and walk your hips to the head.
 
 ### [[Submissions/Williams Shoulder Lock|Williams Shoulder Lock]]
 

@@ -45,7 +45,7 @@ description: "Step-by-step guide to attacking the outside heel hook from saddle,
     {
       "@type": "HowToStep",
       "name": "Apply Hip Extension",
-      "text": "Drive your hips forward into the opponent's trapped leg while simultaneously pulling the heel toward your chest. This extension loads the knee joint by straightening the leg against your hip fulcrum, eliminating slack in the rotational chain and preventing the defender from bending their knee to relieve pressure. The hip drive creates the structural tension necessary for the rotation to generate joint stress.",
+      "text": "Slowly drive your hips forward into the opponent's trapped leg while simultaneously pulling the heel toward your chest. This extension loads the knee joint by straightening the leg against your hip fulcrum, eliminating slack in the rotational chain and preventing the defender from bending their knee to relieve pressure. The hip drive creates the structural tension necessary for the rotation to generate joint stress.",
       "position": 5
     },
     {
@@ -244,7 +244,7 @@ Attacking with the outside heel hook from the Saddle requires mastering the grip
 - Generate lateral rotation through coordinated hip extension and forearm torque rather than isolated wrist twisting
 - Control the opponent's free leg with your top leg to prevent them from creating counter-rotation during the finish
 - Establish the heel cup grip before connecting the figure-four to avoid telegraphing your rotational direction
-- Apply rotational force progressively and slowly in training, allowing your partner time to tap before ligament damage occurs
+- Apply rotational force progressively and slowly, allowing your partner time to tap before ligament damage occurs
 
 
 </section>
@@ -276,8 +276,8 @@ Attacking with the outside heel hook from the Saddle requires mastering the grip
 2. **Read Defensive Posture**: Assess the opponent's heel protection by observing their knee rotation and foot positioning. If their knee is rotated inward with the heel hidden toward their centerline, the inside heel hook path is blocked but the lateral heel is exposed. This read determines your grip direction and must happen before committing to the outside attack. (Timing: 1-2 seconds assessment)
 3. **Transition to Outside Heel Cup**: Shift your bottom hand from its positional control grip to cup the opponent's heel from the lateral side. Position your wrist bone against the posterior aspect of the heel with your fingers wrapping toward the outside of their foot. Maintain hip pressure throughout this grip change to prevent any escape attempt during the transition window. (Timing: 1-2 seconds grip transition)
 4. **Establish Figure-Four Lock**: Thread your top arm under the opponent's Achilles tendon and connect to your own wrist or bicep in a figure-four configuration. The figure-four angle must be set so that rotational torque drives the heel laterally rather than medially. Ensure the lock is tight with no slack before proceeding to the finish, as any gap allows the defender to extract or rotate their foot free. (Timing: 1-2 seconds connection)
-5. **Apply Hip Extension**: Drive your hips forward into the opponent's trapped leg while simultaneously pulling the heel toward your chest. This extension loads the knee joint by straightening the leg against your hip fulcrum, eliminating slack in the rotational chain and preventing the defender from bending their knee to relieve pressure. The hip drive creates the structural tension necessary for the rotation to generate joint stress. (Timing: 2-3 seconds progressive extension)
-6. **Execute Lateral Heel Rotation**: With the figure-four locked and extension established, rotate the heel outward using a slow, controlled twisting motion that targets the lateral collateral ligament and lateral knee structures. The rotation comes from your entire upper body turning rather than isolated wrist movement. Turn slowly over several seconds, and only until the slack is gone, giving your training partner adequate time to recognize the submission and tap. (Timing: 3-5 seconds slow progressive rotation)
+5. **Apply Hip Extension**: Slowly drive your hips forward into the opponent's trapped leg while simultaneously pulling the heel toward your chest. This extension loads the knee joint by straightening the leg against your hip fulcrum, eliminating slack in the rotational chain and preventing the defender from bending their knee to relieve pressure. The hip drive creates the structural tension necessary for the rotation to generate joint stress. (Timing: 2-3 seconds progressive extension)
+6. **Execute Lateral Heel Rotation**: With the figure-four locked and extension established, rotate the heel outward using a slow, controlled twisting motion that targets the lateral collateral ligament and lateral knee structures. The rotation comes from your entire upper body turning rather than isolated wrist movement. Turn slowly over several seconds, and only until the slack is gone, giving your training partner adequate time to recognize the submission and tap. (Timing: 5-7 seconds, slowly, until the slack is gone)
 7. **Complete Finish or Release**: Hold the hip pressure and the rotation where they are, without adding to them, until the opponent taps verbally, physically, or shows any sign of distress. Upon receiving any tap signal, immediately cease all rotational force, release the figure-four grip, remove hip extension, and allow the opponent to straighten their leg naturally. Never maintain rotation while releasing other controls, as this can cause injury during the release sequence. (Timing: Immediate release upon tap)
 
 
@@ -339,7 +339,7 @@ Attacking with the outside heel hook from the Saddle requires mastering the grip
 ### 5. Applying rotational force too quickly during training without giving partner time to tap
 
 - **Consequence**: Severe knee ligament injury that can require surgical reconstruction and months of rehabilitation, potentially ending a training partner's ability to train permanently
-- **Correction**: Apply all rotational force over a minimum of 5-7 seconds in training. Pause at each increment of pressure to verify your partner's response. Treat every training rep as if your partner's knee health depends on your control, because it does.
+- **Correction**: Apply all rotational force over a minimum of 5-7 seconds, in competition too. Pause at each increment of pressure to verify your partner's response, and stop when the slack is gone. Treat every training rep as if your partner's knee health depends on your control, because it does.
 
 
 

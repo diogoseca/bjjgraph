@@ -77,7 +77,7 @@ description: "Your stepped leg pins the shoulder line for the Americana from Tec
       "name": "What does the Americana from technical mount attack, and what force produces the tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Americana primarily attacks the glenohumeral (shoulder) joint by forcing external rotation and abduction beyond the joint's natural range of motion. The figure-four grip creates a lever system that torques the rotator cuff complex—specifically the supraspinatus, infraspinatus, and teres minor—while the pinned elbow serves as the fixed fulcrum. Secondary stress affects the shoulder capsule and AC joint. The tap results from progressive rotational pressure on these structures, not compression or choking force."
+        "text": "The Americana primarily attacks the glenohumeral (shoulder) joint by external rotation and abduction to the end of the joint's range of motion. The figure-four grip creates a lever system that torques the rotator cuff complex—specifically the supraspinatus, infraspinatus, and teres minor—while the pinned elbow serves as the fixed fulcrum. Secondary stress affects the shoulder capsule and AC joint. The tap results from progressive rotational pressure on these structures, not compression or choking force."
       }
     },
     {

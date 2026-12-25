@@ -71,7 +71,7 @@ description: "The Monoplata from Guard traps one arm between your legs. Swing yo
       "name": "What is the minimum time to apply finishing pressure on the monoplata in training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should take a minimum of 5-7 seconds to apply finishing pressure in training. This extremely slow application allows your partner ample time to recognize the danger and tap, preventing serious shoulder injuries. Competition pace should never be used in training for shoulder locks due to the high injury risk."
+        "text": "You should take a minimum of 5-7 seconds to apply finishing pressure. This extremely slow application allows your partner ample time to recognize the danger and tap, preventing serious shoulder injuries. A fast finish should never be used for shoulder locks, in competition either, due to the high injury risk."
       }
     },
     {
@@ -103,7 +103,7 @@ description: "The Monoplata from Guard traps one arm between your legs. Swing yo
       "name": "What should you do if your opponent begins to roll forward to escape the monoplata?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should use your free leg to block their far hip and prevent the roll. If they have already committed fully to rolling forward, you can choose to follow them over while maintaining your figure-four lock, or release the submission and transition to a more advantageous position. Never try to hold them in place purely through the shoulder lock as this can cause injury. The key is using your free leg as a blocking tool before they build momentum for the roll."
+        "text": "You should use your free leg to block their far hip and prevent the roll. If they have already committed fully to rolling forward, you can choose to follow them over with your figure-four closed but without pushing your hips, or release the submission and transition to a more advantageous position. Never try to hold them in place purely through the shoulder lock as this can cause injury. The key is using your free leg as a blocking tool before they build momentum for the roll."
       }
     },
     {
@@ -337,7 +337,7 @@ The Monoplata from Guard is an advanced shoulder lock that combines elements of 
 <p class="section-subtitle">How might your opponent defend against Monoplata from Guard?</p>
 
 - **Pulling the arm back aggressively before figure-four is locked** (Effectiveness: High) - Your Response: Maintain constant grip on their wrist and use your legs to prevent their posture recovery. If they pull hard, transition to triangle or omoplata instead of forcing the monoplata. → Leads to [[Positions/Closed Guard]]
-- **Rolling forward to relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Use your free leg to block their far hip and prevent the roll. If they commit fully to the roll, follow them over and maintain the lock, or transition to a mounted position with arm control. → Leads to [[Positions/Closed Guard]]
+- **Rolling forward to relieve shoulder pressure** (Effectiveness: Medium) - Your Response: Use your free leg to block their far hip and prevent the roll. If they commit fully to the roll, follow them over with the lock closed but without pushing your hips, or transition to a mounted position with arm control. → Leads to [[Positions/Closed Guard]]
 - **Stacking your hips by driving forward** (Effectiveness: Medium) - Your Response: Use both hands to push their hips away and create space. If stacked, transition back to closed guard or sweep using the trapped arm as a lever rather than forcing the submission. → Leads to [[Positions/Closed Guard]]
 - **Hand fighting to grab their own gi or your gi to create defensive grip** (Effectiveness: High) - Your Response: Break any grips immediately using your hands. Consider switching to a different submission if they successfully establish a strong defensive grip. Preventative control of the wrist from step 1 is crucial to avoid this defense. → Leads to [[Positions/Closed Guard]]
 - **Explosive posture recovery to standing with arm extraction** (Effectiveness: Low) - Your Response: Tighten your figure-four and use your body angle to maintain the bent arm position. If they begin standing, their weight shift actually loads your sweep mechanics - use the trapped arm as a lever to off-balance them into a guard recovery or back take. → Leads to [[Positions/Side Control]]
@@ -406,7 +406,7 @@ Walk through the complete six-step sequence with a training partner offering zer
 Partner provides 30-50% resistance, specifically defending the arm isolation and figure-four setup. Practice the common entries: from failed omoplata, from triangle defense, and from spider guard. When the monoplata is defended, chain to omoplata, triangle, or back take. Begin applying very light finishing pressure (20% maximum) with constant verbal communication. Drill 15-20 repetitions per entry variation.
 
 **Phase 4: Specific Training and Live Application** - Live application from guard with full resistance
-Begin from closed guard or open guard with full resistance. Integrate the monoplata into your regular guard attack chains alongside triangles, armbars, and omoplatas. Apply finishing pressure progressively (never exceeding 70% in training) with emphasis on recognizing when all control points are established before committing to the finish. Track success rate and identify which entries work best against different body types and defensive styles.
+Begin from closed guard or open guard with full resistance. Integrate the monoplata into your regular guard attack chains alongside triangles, armbars, and omoplatas. Apply finishing pressure progressively, never further than the first firm resistance, with emphasis on recognizing when all control points are established before committing to the finish. Track success rate and identify which entries work best against different body types and defensive styles.
 
 
 

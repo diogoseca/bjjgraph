@@ -267,7 +267,7 @@ From a strategic standpoint, the Darce finish from established control carries a
 **Walk-Around Finish**: Maintain the Darce grip while walking your hips around toward opponent's head in a quarter-circle arc. Each step tightens the choke incrementally by changing the compression angle. Finish by sprawling once hips reach the optimal perpendicular angle. (When to use: When opponent is in turtle and you cannot immediately drop your hip due to their base preventing you from getting to the correct side)
 
 
-**Gable Grip Variation**: Instead of the traditional figure-four (RNC-style) grip, lock a palm-to-palm gable grip behind opponent's far shoulder. Provides stronger initial squeezing power and is faster to secure, though it offers less of a ratcheting effect than the figure-four. (When to use: When opponent is actively defending the figure-four lock or when your arms are fatigued and you need maximum grip strength for a quick finish)
+**Gable Grip Variation**: Instead of the traditional figure-four (RNC-style) grip, lock a palm-to-palm gable grip behind opponent's far shoulder. It is faster to secure, though it offers less of a ratcheting effect than the figure-four. (When to use: When opponent is actively defending the figure-four lock or when your arms are fatigued and you need a grip that is quicker to close; the squeeze stays slow)
 
 
 

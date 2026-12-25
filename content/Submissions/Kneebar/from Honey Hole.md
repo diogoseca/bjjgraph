@@ -185,7 +185,7 @@ In competition, this attack chain is a hallmark of systematic leg lock play. Eli
 
 - Control the ankle and foot to prevent the opponent from rotating their knee out of alignment
 
-- Apply pressure gradually in training - the knee joint can be damaged before pain signals register
+- Apply pressure gradually, in competition too, and hold when the leg is straight - the knee joint can be damaged before pain signals register
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -205,7 +205,7 @@ In competition, this attack chain is a hallmark of systematic leg lock play. Eli
 
 - **Initiate progressive hip extension**: Drive your hips forward slowly and progressively, with the fulcrum of your hip pressing just above t...
 
-- **Complete the finish with controlled full extension**: Continue hip extension while maintaining the tight arm clamp and ankle control. When the leg is stra...
+- **Finish slowly and stop when the leg is straight**: Continue hip extension while maintaining the tight arm clamp and ankle control. When the leg is stra...
 
 
 ### Common Mistakes
@@ -267,7 +267,7 @@ In competition, this attack chain is a hallmark of systematic leg lock play. Eli
 ### Escape Paths
 
 
-- Bend knee forcefully and rotate toward attacker to break extension alignment, then use free leg to push their hips away and extract trapped leg
+- Before their hips press, bend knee forcefully and rotate toward attacker to break extension alignment, then use free leg to push their hips away and extract trapped leg
 
 - While the knee is still bent, an explosive hip escape combined with pushing attacker's hips with free leg to create space for leg extraction and transition to guard
 
@@ -288,7 +288,7 @@ In competition, this attack chain is a hallmark of systematic leg lock play. Eli
 **Quick Switch Kneebar**: Rapid transition directly from a failed heel hook grip attempt where you immediately redirect to the kneebar without resetting position. Requires releasing the heel grip and immediately clasping your hands around the thigh above the knee. (When to use: When opponent strips your heel hook grip and you have a brief window before they initiate escape)
 
 
-**Rolling Kneebar from Honey Hole**: Used when the opponent begins rotating away from you to escape. You follow their rotation by rolling over their trapped leg, ending belly-down with superior kneebar control and finishing leverage. (When to use: When opponent commits to rotation escape and you cannot maintain standard Honey Hole alignment)
+**Rolling Kneebar from Honey Hole**: Used when the opponent begins rotating away from you to escape. You follow their rotation by rolling over their trapped leg, ending belly-down with superior kneebar control. Keep your hips off the knee during the roll, and press slowly only once they lie still. (When to use: When opponent commits to rotation escape and you cannot maintain standard Honey Hole alignment)
 
 
 

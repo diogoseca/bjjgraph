@@ -4,7 +4,7 @@
 
 ---
 title: "Guillotine from Turtle Attacker | BJJ Technique Guide | BJJ Graph"
-description: "Guillotine from Turtle drives your chest into their upper back, threads the arm under their neck and breaks their base before you stand or jump guard."
+description: "Guillotine from Turtle drives your chest into their upper back, threads the arm under their neck and breaks their base before you stand or pull guard."
 ---
 
 
@@ -27,7 +27,7 @@ description: "Guillotine from Turtle drives your chest into their upper back, th
     {
       "@type": "HowToStep",
       "name": "Secure guillotine grip",
-      "text": "Thread your choking arm deeper until your wrist reaches the opposite side of their neck. With your free hand, grab your choking wrist using either a palm-to-palm grip (high elbow style) or a gable grip (arm-in variation). Your shoulder should be pressing down on the back of their neck, creating immediate discomfort.",
+      "text": "Thread your choking arm deeper until your wrist reaches the opposite side of their neck. With your free hand, grab your choking wrist using either a palm-to-palm grip (high elbow style) or a gable grip (arm-in variation). Your shoulder should be pressing down on the back of their neck, so that they cannot lift the head.",
       "position": 2
     },
     {
@@ -39,19 +39,19 @@ description: "Guillotine from Turtle drives your chest into their upper back, th
     {
       "@type": "HowToStep",
       "name": "Make finishing position decision",
-      "text": "Assess opponent's reaction: if they remain flattened and stationary, consider standing finish with hip thrust. If they attempt to roll or stand, prepare to pull guard. If they turn into you, be ready to transition to high elbow guillotine from closed guard. Your decision point is when you feel their weight shift.",
+      "text": "Assess opponent's reaction: if they remain flattened and stationary, consider the standing finish with your hips in. If they attempt to roll or stand, prepare to pull guard. If they turn into you, be ready to transition to high elbow guillotine from closed guard. Your decision point is when you feel their weight shift.",
       "position": 4
     },
     {
       "@type": "HowToStep",
       "name": "Execute standing finish (Option A)",
-      "text": "If opponent remains stationary, stand up while maintaining grip and shoulder pressure. Lift opponent's head and shoulders off the mat by extending your legs and driving your hips forward. Your choking arm pulls up while your shoulder drives down, creating scissoring pressure on the neck. Finish by arching back and squeezing your elbows together.",
+      "text": "If opponent remains stationary, stand up while maintaining grip and shoulder pressure. Extend your legs and bring your hips forward under their chest, so that they come up with you and do not hang by the neck. Your choking arm and your shoulder close the two sides of the neck. Finish by standing tall and closing your elbows slowly; once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Pull guard finish (Option B)",
-      "text": "If opponent attempts to roll or stand, jump your legs around their waist or pull to closed guard. As you fall to your back, maintain grip tension and use your guard to prevent them from posturing. Angle your body 45 degrees away from your choking arm side, crunch your abs, and finish with hip lift and arm squeeze. Your legs should be active, pulling opponent's hips close to eliminate space.",
+      "text": "If opponent attempts to roll or stand, sit down and pull to closed guard. Go to your back slowly, with the choke still open, and use your guard to prevent them from posturing. Angle your body 45 degrees away from your choking arm side, crunch your abs, and close the choke slowly with your hips and your arms; once it is closed, hold it and do not add to it. Let go at once at the tap or if they go limp. Your legs should be active, pulling opponent's hips close to eliminate space.",
       "position": 6
     }
   ],
@@ -87,7 +87,7 @@ description: "Guillotine from Turtle drives your chest into their upper back, th
       "name": "What are the two main finishing options for guillotine from turtle and when should you choose each?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Standing finish should be used when opponent remains stationary and flat in turtle, allowing you to stand and finish with hip thrust and arching pressure. Guard pull finish should be used when opponent attempts to roll, stand, or create movement that threatens your standing base. The decision is made based on opponent's reaction within 2-3 seconds of securing the grip."
+        "text": "Standing finish should be used when opponent remains stationary and flat in turtle, allowing you to stand and finish slowly, with your hips in and your back tall. Guard pull finish should be used when opponent attempts to roll, stand, or create movement that threatens your standing base. The decision is made based on opponent's reaction within 2-3 seconds of securing the grip."
       }
     },
     {
@@ -124,7 +124,7 @@ description: "Guillotine from Turtle drives your chest into their upper back, th
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Guillotine from Turtle Attacker",
-  "description": "Guillotine from Turtle drives your chest into their upper back, threads the arm under their neck and breaks their base before you stand or jump guard.",
+  "description": "Guillotine from Turtle drives your chest into their upper back, threads the arm under their neck and breaks their base before you stand or pull guard.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "BJJ Graph",
@@ -285,11 +285,11 @@ The Guillotine from Turtle is a high-percentage submission setup that capitalize
 <p class="section-subtitle">How do you execute Guillotine from Turtle step by step?</p>
 
 1. **Establish front headlock position**: From turtle top, drive your chest into opponent's upper back while wrapping your arm around their neck. Your armpit should be tight to the side of their head, with your forearm crossing under their chin. Simultaneously control their far shoulder with your free hand to prevent rotation escape.
-2. **Secure guillotine grip**: Thread your choking arm deeper until your wrist reaches the opposite side of their neck. With your free hand, grab your choking wrist using either a palm-to-palm grip (high elbow style) or a gable grip (arm-in variation). Your shoulder should be pressing down on the back of their neck, creating immediate discomfort.
+2. **Secure guillotine grip**: Thread your choking arm deeper until your wrist reaches the opposite side of their neck. With your free hand, grab your choking wrist using either a palm-to-palm grip (high elbow style) or a gable grip (arm-in variation). Your shoulder should be pressing down on the back of their neck, so that they cannot lift the head.
 3. **Break opponent's base**: Drive your chest forward and down into opponent's upper back while pulling up slightly with your grip. This forward pressure breaks their posted hands and forces their weight onto their forehead. Your hips should move forward, making it impossible for them to maintain stable base or stand to their feet.
-4. **Make finishing position decision**: Assess opponent's reaction: if they remain flattened and stationary, consider standing finish with hip thrust. If they attempt to roll or stand, prepare to pull guard. If they turn into you, be ready to transition to high elbow guillotine from closed guard. Your decision point is when you feel their weight shift.
-5. **Execute standing finish (Option A)**: If opponent remains stationary, stand up while maintaining grip and shoulder pressure. Lift opponent's head and shoulders off the mat by extending your legs and driving your hips forward. Your choking arm pulls up while your shoulder drives down, creating scissoring pressure on the neck. Finish by arching back and squeezing your elbows together.
-6. **Pull guard finish (Option B)**: If opponent attempts to roll or stand, jump your legs around their waist or pull to closed guard. As you fall to your back, maintain grip tension and use your guard to prevent them from posturing. Angle your body 45 degrees away from your choking arm side, crunch your abs, and finish with hip lift and arm squeeze. Your legs should be active, pulling opponent's hips close to eliminate space.
+4. **Make finishing position decision**: Assess opponent's reaction: if they remain flattened and stationary, consider the standing finish with your hips in. If they attempt to roll or stand, prepare to pull guard. If they turn into you, be ready to transition to high elbow guillotine from closed guard. Your decision point is when you feel their weight shift.
+5. **Execute standing finish (Option A)**: If opponent remains stationary, stand up while maintaining grip and shoulder pressure. Extend your legs and bring your hips forward under their chest, so that they come up with you and do not hang by the neck. Your choking arm and your shoulder close the two sides of the neck. Finish by standing tall and closing your elbows slowly; once the choke is closed, hold it and do not add to it. Let go at once at the tap or if they go limp.
+6. **Pull guard finish (Option B)**: If opponent attempts to roll or stand, sit down and pull to closed guard. Go to your back slowly, with the choke still open, and use your guard to prevent them from posturing. Angle your body 45 degrees away from your choking arm side, crunch your abs, and close the choke slowly with your hips and your arms; once it is closed, hold it and do not add to it. Let go at once at the tap or if they go limp. Your legs should be active, pulling opponent's hips close to eliminate space.
 
 
 </section>
@@ -315,8 +315,8 @@ The Guillotine from Turtle is a high-percentage submission setup that capitalize
 
 - **Opponent tucks chin and turns into you** (Effectiveness: Medium) - Your Response: Switch to high elbow guillotine variation, using opponent's turn to deepen your grip. Alternatively transition to anaconda or darce choke as they expose their shoulder. → Leads to [[Positions/Turtle]]
 - **Opponent posts hand on your hip and extends to create space** (Effectiveness: High) - Your Response: Use your free hand to control their posting arm, stripping it away while driving your chest pressure forward. Alternatively, transition to arm-in guillotine if their arm becomes trapped. → Leads to [[Positions/Turtle]]
-- **Opponent rolls forward (granby roll escape)** (Effectiveness: Medium) - Your Response: Follow their roll while maintaining grip, ending in top position with guillotine locked. Use their momentum to improve your finishing angle. Don't resist the roll, flow with it. → Leads to [[Positions/Turtle]]
-- **Opponent stands to their feet explosively** (Effectiveness: Low) - Your Response: Jump to closed guard or maintain standing guillotine position. Their standing actually improves your finishing mechanics if you react quickly and maintain tight connection. → Leads to [[Positions/Turtle]]
+- **Opponent rolls forward (granby roll escape)** (Effectiveness: Medium) - Your Response: Follow their roll with your whole body and keep the grip so loose that the neck turns freely; close the choke only when you have arrived on top. If you fall behind, open the grip: the roll would pull on the neck. → Leads to [[Positions/Turtle]]
+- **Opponent stands to their feet explosively** (Effectiveness: Low) - Your Response: Stand up with them and stay in the standing guillotine, or sit to closed guard. Do not hang on the neck while they rise; keep your hips close and close the choke slowly once both of you are stable. → Leads to [[Positions/Turtle]]
 - **Opponent hand-fights and strips your grip** (Effectiveness: High) - Your Response: Abandon guillotine if grip is broken and immediately transition to back take, crucifix, or anaconda control. Never force a lost position, flow to next available attack. → Leads to [[Positions/Turtle]]
 
 
@@ -361,7 +361,7 @@ The Guillotine from Turtle is a high-percentage submission setup that capitalize
 ### 7. Applying too much arm strength without using full body mechanics
 
 - **Consequence**: Choke is weak and opponent survives through toughness, your arms fatigue quickly
-- **Correction**: Use hip thrust, shoulder pressure, and core contraction in addition to arm squeeze. Guillotine is a full-body submission, not just an arm choke.
+- **Correction**: Use your hips, shoulder pressure, and core contraction in addition to arm squeeze. Guillotine is a full-body submission, not just an arm choke.
 
 
 

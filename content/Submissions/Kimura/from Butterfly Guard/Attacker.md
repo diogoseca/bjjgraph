@@ -71,7 +71,7 @@ description: "Execute the Kimura from Butterfly Guard with precise grip mechanic
       "name": "What anatomical structures does the Kimura from Butterfly Guard primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The Kimura primarily attacks the shoulder joint by forcing internal rotation beyond its natural range. The specific structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule and its ligaments, and the glenoid labrum. Secondary stress is placed on the bicep tendon where it attaches at the shoulder."
+        "text": "The Kimura primarily attacks the shoulder joint by internal rotation to the end of its range. The specific structures at risk are the rotator cuff muscles (supraspinatus, infraspinatus, teres minor, subscapularis), the shoulder capsule and its ligaments, and the glenoid labrum. Secondary stress is placed on the bicep tendon where it attaches at the shoulder."
       }
     },
     {
@@ -344,7 +344,7 @@ Attacking the Kimura from Butterfly Guard requires coordinating upper body grip 
 - **Opponent straightens arm to prevent figure-four grip establishment** (Effectiveness: High) - Your Response: Transition to a straight armbar or switch to wrist control and pull the arm across your body to bend the elbow before re-establishing the figure-four → Leads to [[Positions/Butterfly Guard]]
 - **Opponent grabs own shorts or belt to block rotation** (Effectiveness: Medium) - Your Response: Use hook elevation to bump their hips and break the grip connection, or peel the defensive hand by wedging your fingers under their grip while keeping the figure-four still; stop the moment the hand comes off → Leads to [[Positions/Butterfly Guard]]
 - **Opponent drives forward aggressively to stack and smash through the guard** (Effectiveness: Medium) - Your Response: Use the forward momentum to roll to the Kimura Trap position, holding the grip still while you roll, because the roll itself loads the shoulder; go on slowly once you are on top → Leads to [[Positions/Butterfly Guard]]
-- **Opponent circles toward the Kimura side to relieve rotational pressure** (Effectiveness: Low) - Your Response: Follow their rotation by scooting your hips and adjusting your angle to maintain perpendicular alignment to the trapped shoulder, or use the movement to transition to a sweep → Leads to [[Positions/Closed Guard]]
+- **Opponent circles toward the Kimura side to relieve rotational pressure** (Effectiveness: Low) - Your Response: Follow their rotation without turning the arm, by scooting your hips and adjusting your angle to maintain perpendicular alignment to the trapped shoulder, or use the movement to transition to a sweep → Leads to [[Positions/Closed Guard]]
 
 
 </section>

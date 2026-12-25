@@ -77,7 +77,7 @@ description: "Defending the first lock can open you to the Toe Hold from Estima 
       "name": "Why is pulling straight back against the toe hold a dangerous defensive error?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pulling straight back creates a linear force that aligns directly with the rotational axis of the toe hold, which paradoxically increases the mechanical advantage of the submission rather than reducing it. The straight pull also tenses the ankle ligaments in the worst possible orientation for resisting rotational force. Instead, circular hip movement perpendicular to the submission direction reduces pressure while creating escape angles that the attacker's grip cannot easily follow."
+        "text": "Pulling straight back creates a linear force that aligns directly with the rotational axis of the toe hold, which paradoxically increases the mechanical advantage of the submission rather than reducing it. The straight pull also tenses the ankle ligaments in the worst possible orientation for resisting rotational force. Instead, before the foot turns, a circular hip movement across the direction of the lock creates escape angles that the attacker's grip cannot easily follow. Once the foot turns, do not move it: tap."
       }
     },
     {
@@ -340,8 +340,8 @@ Partner alternates between maintaining Estima Lock and transitioning to toe hold
 **Phase 2: Escape Mechanics** - Executing defensive techniques during the grip transition window
 Partner performs the Estima Lock to toe hold transition at 30% speed while you practice the foot retraction, counter-rotation, and framing sequence. Focus on timing your escape to the grip transition moment. Progress to free leg activation drills where you practice pushing the attacker's hips while simultaneously counter-rotating your trapped foot.
 
-**Phase 3: Pressure Tolerance and Tap Awareness** - Understanding tap thresholds and safe defense under controlled pressure
-Partner applies the completed toe hold at gradually increasing pressure levels while you practice both escape attempts and tap recognition. Learn your personal tap threshold—the point where escape is no longer viable and tapping preserves joint health. This phase builds the judgment needed to make fast decisions under submission pressure in live training.
+**Phase 3: Early Tap Awareness** - Tapping before anything hurts
+Partner closes the complete toe hold and then turns the foot very slowly. Escape attempts belong before the foot turns: the moment it turns, you tap and partner lets go. Repeat until the tap comes before any discomfort. Never use this drill to find out how much pressure you can take.
 
 **Phase 4: Live Positional Defense** - Defending the complete Estima Lock to toe hold chain in sparring
 Full resistance positional sparring starting from Estima Lock bottom. Defend against the complete two-attack chain, recognizing which submission the attacker is pursuing and selecting the appropriate defensive response. Practice transitioning between Estima Lock defense and toe hold defense as the attacker flows between attacks.

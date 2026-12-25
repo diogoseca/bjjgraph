@@ -109,7 +109,7 @@ description: "In 50-50 Guard, a Calf Slicer waits when they bend the knee agains
       "name": "What is the minimum application speed for the hip extension finish in training, and why?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hip extension must be applied over a minimum of five to seven seconds in training and should never be jerked or spiked. This slow application is critical because the calf slicer can cause muscle tears and Achilles tendon ruptures faster than the opponent can process the pain signal and execute a tap. The gradual pressure buildup gives the defender adequate time to recognize the danger and tap before structural damage occurs. In competition too the squeeze stays this slow."
+        "text": "Hip extension must be applied over a minimum of five to seven seconds and should never be jerked or spiked. This slow application is critical because the calf slicer can cause muscle tears and Achilles tendon ruptures faster than the opponent can process the pain signal and execute a tap. The gradual pressure buildup gives the defender adequate time to recognize the danger and tap before structural damage occurs. In competition too the squeeze stays this slow."
       }
     },
     {
@@ -323,7 +323,7 @@ Attacking the calf slicer from 50-50 Guard requires converting the existing leg 
 - **Straightening the trapped leg to remove the bent-knee angle required for compression** (Effectiveness: High) - Your Response: Immediately transition back to heel hook attack, as straightening the leg exposes the heel that was previously hidden. The opponent cannot defend both simultaneously. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
 - **Grip stripping on the controlled foot followed by rapid leg extraction from the entanglement** (Effectiveness: Medium) - Your Response: Tighten the figure-four lock before the opponent can strip both grips. If one grip breaks, immediately re-grip while using hip pressure to prevent full extraction. If extraction succeeds, pursue the leg to re-establish entanglement. → Leads to [[Positions/Closed Guard]]
 - **Rolling through the compression by turning toward the attacking leg to relieve pressure** (Effectiveness: Medium) - Your Response: Follow the roll and keep your figure-four lock, but do not extend your hips while they turn: a turn on the folded knee loads it by itself. Go on slowly once you both lie still; the lock works in any orientation as long as your shin stays behind their knee. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
-- **Counter-attacking your exposed legs with a toe hold or ankle lock during your setup** (Effectiveness: Low) - Your Response: Maintain inside position control throughout the calf slicer setup. If the opponent reaches for your foot, accelerate your figure-four consolidation since their grip change means they are no longer defending the compression. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
+- **Counter-attacking your exposed legs with a toe hold or ankle lock during your setup** (Effectiveness: Low) - Your Response: Maintain inside position control throughout the calf slicer setup. If the opponent reaches for your foot, free the foot first, and go on with the figure-four only when nobody holds it. → Leads to [[Positions/Ashi Garami/50-50 Guard]]
 
 
 </section>
@@ -352,7 +352,7 @@ Attacking the calf slicer from 50-50 Guard requires converting the existing leg 
 ### 4. Jerking or spiking the hip extension to force a quick finish
 
 - **Consequence**: Rapid application can cause catastrophic calf tears or Achilles ruptures before the opponent can tap, resulting in serious injury to your training partner
-- **Correction**: Apply hip extension over a minimum of five to seven seconds in training. Build pressure steadily and give your partner clear opportunity to tap before maximum force is reached
+- **Correction**: Apply hip extension over a minimum of five to seven seconds, in competition too. Build pressure steadily, stop when the calf is fully compressed, hold there and wait for the tap
 
 ### 5. Failing to secure the figure-four or triangle lock before applying hip extension
 

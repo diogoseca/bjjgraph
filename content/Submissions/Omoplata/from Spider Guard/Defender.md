@@ -33,7 +33,7 @@ description: "Defending the Omoplata from Spider Guard starts when one arm is pu
     {
       "@type": "HowToStep",
       "name": "Stack and drive weight forward to compress the attacker and create space for arm extraction",
-      "text": "Mid to late stage - when the omoplata is partially established but the attacker has not yet flattened your torso completely If successful: Extract your arm from the omoplata and recover to guard top position",
+      "text": "Mid to late stage - when the omoplata is partially established but the attacker has not yet flattened your torso completely; once your shoulder is loaded, tap If successful: Extract your arm from the omoplata and recover to guard top position",
       "position": 3
     },
     {
@@ -254,7 +254,7 @@ Defending the Omoplata from Spider Guard requires understanding both early preve
 
 ### 3. Stack and drive weight forward to compress the attacker and create space for arm extraction
 
-- **When to use**: Mid to late stage - when the omoplata is partially established but the attacker has not yet flattened your torso completely
+- **When to use**: Mid to late stage - when the omoplata is partially established but the attacker has not yet flattened your torso completely; once your shoulder is loaded, tap
 - **Targets**: [[Positions/Spider Guard]]
 - **If successful**: Extract your arm from the omoplata and recover to guard top position
 - **Risk**: Medium-high - if you cannot extract the arm, the stacking motion can actually accelerate the shoulder lock
@@ -278,7 +278,7 @@ Defending the Omoplata from Spider Guard requires understanding both early preve
 
 - Forward roll escape: Tuck chin, base with free hand, and roll forward over the trapped shoulder before the attacker establishes full hip control and flattening pressure
 - Posture and arm extraction: Drive hips forward, straighten your spine, and work the trapped arm back through the opponent's legs by circling your elbow toward their hip
-- Back step and spin: Step your far leg behind you and spin your body in the direction that unwinds the shoulder lock, creating space to extract the arm
+- Back step and spin: Step your far leg behind you and spin your body in the direction that unwinds the shoulder lock, creating space to extract the arm; only before the shoulder is loaded, after that tap
 - Clasped hands to sweep defense: Clasp hands together to prevent arm extension, then use your base to drive into the opponent and create a scramble
 
 
@@ -347,8 +347,8 @@ Partner attempts the omoplata setup at moderate speed. Practice disrupting the e
 **Phase 3: Forward Roll Escape** - Executing the primary escape under controlled conditions
 Partner completes the leg swing over the shoulder but does not yet secure hip control. Practice the forward roll escape with proper chin tuck, arm positioning, and base. Partner provides light resistance. Focus on speed of initiation and clean rolling mechanics.
 
-**Phase 4: Late-Stage Survival and Safety Judgment** - Surviving established omoplata and knowing when to tap
-Partner establishes full omoplata control with hip grip. Practice clasped hand defense, posture driving, and back step escape under increasing resistance. Develop sensitivity for when to tap versus when escape is still viable. This phase emphasizes survival awareness and safety judgment.
+**Phase 4: Late-Stage Defense and Safety Judgment** - Defending the established omoplata and knowing when to tap
+Partner establishes full omoplata control with hip grip, holds it still and does not lean forward. Practice clasped hand defense, posture driving, and back step escape under increasing resistance. Then the partner leans forward slowly: tap as soon as your shoulder is loaded. This phase trains the early tap, not holding out.
 
 
 

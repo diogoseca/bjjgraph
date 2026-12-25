@@ -21,7 +21,7 @@ description: "Go from Mounted Crucifix to S Mount by turning your hips and movin
     {
       "@type": "HowToStep",
       "name": "Consolidate control",
-      "text": "Ensure your mounted crucifix is secure with maximum pressure on the trapped arm. Shift your weight slightly toward the arm you will maintain control over, preparing your opposite leg for extraction.",
+      "text": "Ensure your mounted crucifix is secure and the trapped arm is held firmly, without pressing on the elbow. Shift your weight slightly toward the arm you will maintain control over, preparing your opposite leg for extraction.",
       "position": 1
     },
     {
@@ -227,7 +227,7 @@ Strategically, this transition excels when opponents defend mounted crucifix cho
 
 <p class="section-subtitle">How do you execute Mounted Crucifix to S Mount step by step?</p>
 
-1. **Consolidate control**: Ensure your mounted crucifix is secure with maximum pressure on the trapped arm. Shift your weight slightly toward the arm you will maintain control over, preparing your opposite leg for extraction.
+1. **Consolidate control**: Ensure your mounted crucifix is secure and the trapped arm is held firmly, without pressing on the elbow. Shift your weight slightly toward the arm you will maintain control over, preparing your opposite leg for extraction.
 2. **Hip rotation initiation**: Begin rotating your hips toward the side of the arm you're keeping trapped. This rotation naturally starts lifting your extracting leg while maintaining pressure through your controlling leg and upper body weight.
 3. **Leg extraction**: As your hips rotate, extract your leg from the crucifix position by bringing your knee toward your chest. Keep your shin tight against opponent's body throughout - do not create space that allows arm escape.
 4. **Leg threading**: Immediately thread your extracted leg across opponent's neck and upper chest, placing your foot on the far side of their head. Your hamstring should contact their face/neck area while your calf extends past their ear.
@@ -288,7 +288,7 @@ Strategically, this transition excels when opponents defend mounted crucifix cho
 ### 4. Rushing the transition without consolidating crucifix control first
 
 - **Consequence**: Starting from unstable crucifix means transition fails and opponent escapes to guard or achieves reversal
-- **Correction**: Always verify crucifix is secure with trapped arm under maximum pressure before initiating any transition
+- **Correction**: Always verify crucifix is secure with trapped arm held firmly before initiating any transition
 
 ### 5. Attempting transition when opponent has active hip movement
 

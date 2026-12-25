@@ -75,7 +75,7 @@ description: "Defending the Kneebar from Toe Hold Control starts as they release
       "name": "What are your best defenses once you recognise the kneebar transition from toe hold control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Four primary defenses exist: immediate knee curl to deny hyperextension, grip fighting on the attacker's hands during the transition window before they establish a closed hold, hip escape combined with free leg framing to extract the trapped leg, and rolling toward the trapped leg to disrupt hip placement. The most effective approach combines knee curl with grip fighting during the transition, as this addresses both the immediate threat and the attacker's ability to establish control."
+        "text": "Four primary defenses exist: immediate knee curl to deny hyperextension, grip fighting on the attacker's hands during the transition window before they establish a closed hold, hip escape combined with free leg framing to extract the trapped leg, and rolling toward the trapped leg to disrupt hip placement. The most effective approach combines knee curl with grip fighting during the transition. All four work only while the knee is still bent; once the leg straightens, tap."
       }
     },
     {
@@ -337,7 +337,7 @@ Execute a strong hip escape combined with free leg framing after disrupting the 
 ### 2. Pulling the leg straight backward in a tug-of-war rather than using angular movement to escape
 
 - **Consequence**: Straight pulling plays directly into the attacker's leverage system and often results in the leg straightening under load, making the kneebar easier to finish
-- **Correction**: Use angular hip escapes and rotational leg extraction rather than linear pulling. Circle your knee toward your chest while internally rotating to extract at an angle the kneebar mechanics cannot follow
+- **Correction**: Use angular hip escapes and rotational leg extraction rather than linear pulling. While the knee is still bent, circle it toward your chest while internally rotating to extract at an angle the kneebar mechanics cannot follow. Once the leg is straight, do not twist: tap
 
 ### 3. Waiting too long to tap when hyperextension pressure builds progressively
 

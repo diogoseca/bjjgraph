@@ -87,7 +87,7 @@ description: "The Kimura from Butterfly Guard uses your hooks to unbalance them 
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": "Kimura from Butterfly Guard",
-  "description": "The Kimura from Butterfly Guard is a bottom-position shoulder lock that uses butterfly hooks to off-balance the opponent while a figure-four grip rotates their trapped arm behind their back, forcing internal rotation past the shoulder's safe range.",
+  "description": "The Kimura from Butterfly Guard is a bottom-position shoulder lock that uses butterfly hooks to off-balance the opponent while a figure-four grip rotates their trapped arm behind their back, turning it slowly to the end of the shoulder's range.",
   "inDefinedTermSet": "https://bjjgraph.org/Submissions"
 }
 </script>
@@ -97,7 +97,7 @@ description: "The Kimura from Butterfly Guard uses your hooks to unbalance them 
 <main class="content-wrapper" style="display: flex; flex-direction: column;">
 
 
-**The Kimura from Butterfly Guard is a bottom-position shoulder lock that uses butterfly hooks to off-balance the opponent while a figure-four grip rotates their trapped arm behind their back, forcing internal rotation past the shoulder's safe range.**
+**The Kimura from Butterfly Guard is a bottom-position shoulder lock that uses butterfly hooks to off-balance the opponent while a figure-four grip rotates their trapped arm behind their back, turning it slowly to the end of the shoulder's range.**
 <div class="principle-meta">
 <span class="meta-chip">Joint Lock</span>
 <span class="meta-chip">Shoulder Lock</span>

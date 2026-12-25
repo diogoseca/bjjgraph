@@ -213,7 +213,7 @@ This technique serves as an important but underutilized exit strategy within mod
 ## Variations
 
 
-**Standing Ankle Lock Transition**: Stand up while maintaining C-grip heel control throughout the entire transition, converting directly into a standing straight ankle lock with gravity-assisted downward leverage. Requires strong single-hand posting ability and precise grip retention during the base change. (When to use: When the opponent's heel is exposed and their ankle lock defense is weakening but you cannot finish from the ground due to insufficient hip extension angle)
+**Standing Ankle Lock Transition**: Stand up while maintaining C-grip heel control throughout the entire transition, converting directly into a standing straight ankle lock. Do not let your weight fall on the foot: extend your hips slowly to the first firm resistance, hold there, wait for the tap and let go at once. Requires strong single-hand posting ability and precise grip retention during the base change. (When to use: When the opponent's heel is exposed and their ankle lock defense is weakening but you cannot finish from the ground due to insufficient hip extension angle)
 
 
 **Full Disengage Reset**: Release all leg entanglement controls entirely before initiating the standup, prioritizing speed and balance over maintaining attacking position. Both hands are free for posting, making the standup significantly faster and more stable at the cost of abandoning the leg attack entirely. (When to use: When the opponent's ashi defense is impenetrable, the position has stalled, or you need to reset to standing to avoid stalling penalties in competition)

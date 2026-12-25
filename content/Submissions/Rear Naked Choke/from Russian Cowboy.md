@@ -92,7 +92,7 @@ description: "The Rear Naked Choke from Russian Cowboy uses a single leg hook to
 
 <section id="overview" class="content-section">
 
-The Rear Naked Choke from Russian Cowboy exploits the asymmetric single-hook back control to establish a blood choke while the opponent manages competing threats from the leg entanglement. Unlike the standard RNC from full back control with both hooks, this variant uses the Russian Cowboy's diagonal body mechanics to create rotational exposure of the neck. The single leg hook pulls the opponent's hips in one direction while the choking arm drives across from the opposite side, generating a stretching force that opens the neck and prevents the defensive curl.
+The Rear Naked Choke from Russian Cowboy exploits the asymmetric single-hook back control to establish a blood choke while the opponent manages competing threats from the leg entanglement. Unlike the standard RNC from full back control with both hooks, this variant uses the Russian Cowboy's diagonal body mechanics to create rotational exposure of the neck. The single leg hook pulls the opponent's hips in one direction while the choking arm drives across from the opposite side, which keeps the body long, opens the neck and prevents the defensive curl.
 
 The setup sequence requires careful grip transition from the riding seatbelt to choking configuration without sacrificing chest-to-back contact. The Russian Cowboy rider must clear the chin line using the free hand while maintaining hook depth with the leg—a coordination challenge that distinguishes this variant from standard back mount applications. The position's inherent instability compared to full back control means the window for choke insertion is narrower, demanding precise timing during the opponent's defensive transitions.
 
@@ -182,7 +182,7 @@ Strategically, the RNC threat serves as the primary fork in the Russian Cowboy a
 
 - **Lock the figure-four**: Bring your choking hand to grip your opposite bicep and place your free hand flat behind the opponen...
 
-- **Engage the diagonal stretch**: Increase pressure through your leg hook by pulling the opponent's hips toward you while simultaneous...
+- **Engage the diagonal stretch**: Keep the leg hook where it is, so that the opponent's hips stay close to you, with your chest on the...
 
 - **Apply progressive squeeze**: Expand your chest against their back while squeezing your elbows together and driving the back of th...
 

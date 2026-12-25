@@ -377,7 +377,7 @@ Partner slowly establishes the Americana setup sequence while you practice recog
 Partner attempts the Americana at 50% speed and resistance. Practice preventing the wrist capture by maintaining defensive grips, and practice breaking the grip during the figure-four transition phase. Focus on the timing window between wrist capture and completed figure-four. Drill escaping before the lock is fully established.
 
 **Phase 3: Late-Stage Defense and Escape Integration** - Escaping partially locked submissions through body movement
-Partner establishes the figure-four grip but does not apply full rotation. Practice bridging toward the opponent, turning into them, and using hip escapes to recover guard while the grip is in place. Learn to combine submission defense with positional escape. Partner increases resistance to 70% progressively.
+Partner establishes the figure-four grip, turns nothing, and lets go if your shoulder begins to turn. Practice bridging toward the opponent, turning into them, and using hip escapes to recover guard while the grip is in place. Learn to combine submission defense with positional escape. Partner increases resistance to 70% progressively.
 
 **Phase 4: Live Situational Defense** - Full resistance defense with tap discipline
 Start under side control with partner attempting Americana at full resistance. Practice the complete defensive sequence: prevention, early escape, late escape, and tapping when caught. Emphasize recognizing the tap point and tapping early rather than risking injury. Track your defensive success rate and identify which phase your defenses fail most often.

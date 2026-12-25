@@ -83,7 +83,7 @@ description: "Caught in Technical Mount, stop the Americana at the wrist grip. P
       "name": "What is the optimal timing to attempt a bridge escape during the Americana from Technical Mount?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The optimal timing is during the attacker's grip transitions—specifically when they thread the underhook for the figure-four or when they adjust their hip position to begin the finishing rotation. These moments require the attacker to shift weight and attention to their hands, creating brief windows where their base is compromised. Bridge explosively toward the posted leg side during these transitions. Avoid bridging when the attacker is settled and static with full hip pressure, as this wastes energy against their strongest base configuration."
+        "text": "The optimal timing is during the attacker's grip transition—when they thread the underhook for the figure-four, before the lock is closed. Once it is closed and the arm turns, do not bridge: tap. While they thread the underhook, the attacker shifts weight and attention to their hands, and their base is weak for a short time. Bridge explosively toward the posted leg side then. Avoid bridging when the attacker is settled and static with full hip pressure, as this wastes energy against their strongest base configuration."
       }
     },
     {
@@ -291,7 +291,7 @@ Defending the Americana from Technical Mount requires immediate recognition of t
 - **When to use**: When the attacker lifts their hips slightly before the arm turns, creating a momentary gap between their weight and your body; once it turns and you cannot stop it, tap
 - **Targets**: [[Positions/Half Guard]]
 - **If successful**: Complete escape with guard recovery, removing the immediate submission threat entirely
-- **Risk**: Requires precise timing and the attacker may follow the hip escape to maintain position
+- **Risk**: Requires precise timing and the attacker may follow the hip escape to maintain position; if the arm is already turning and you cannot stop it at once, tap
 
 
 
@@ -371,7 +371,7 @@ Partner establishes technical mount and slowly works through the Americana setup
 Partner attempts the wrist pin at 50% speed while you practice the immediate defensive responses: elbow retraction, wrist rotation, and bridging toward the posted leg. Focus on timing—begin the defense at the moment of wrist contact, not after the grip is set. Drill 15-20 repetitions per side.
 
 **Phase 3: Late-Stage Escape** - Escaping when the figure-four is partially or fully established
-Partner establishes a light figure-four grip and you practice grip fighting, bridging, and hip escaping from the locked position. Work at progressive resistance from 25% to 75%. Identify which escapes work best for your body type and flexibility. Include tapping practice when escape is not possible.
+Partner establishes a light figure-four grip, turns nothing, and you practice grip fighting, bridging, and hip escaping from the locked position. Work at progressive resistance from 25% to 75%. Identify which escapes work best for your body type and flexibility. Include tapping practice when escape is not possible.
 
 **Phase 4: Live Defense Integration** - Defending the full Americana chain in live rolling conditions
 Positional sparring starting from technical mount bottom. Partner works the Americana-armbar chain at full resistance while you defend freely. Track success rates and identify recurring failure points. Build the defensive instincts needed to survive the binary submission threat under realistic pressure.

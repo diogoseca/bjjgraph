@@ -45,7 +45,7 @@ description: "Your Cross Collar Choke from Invisible Collar starts by letting go
     {
       "@type": "HowToStep",
       "name": "Remove collar slack",
-      "text": "Bring the elbows and torso into a connected position with gradual tension.",
+      "text": "Bring the elbows and torso into a connected position with gradual tension. Once the collar is closed on both sides of the neck, keep that tension and add none.",
       "position": 5
     },
     {
@@ -313,7 +313,7 @@ The collar must be used as a controlled choking surface, never to grind the face
 2. **Establish the first grip**: Take a secure collar grip beside the neck rather than a shallow handful of cloth.
 3. **Add the crossing grip**: Bring the second hand to the opposite collar using the grip orientation taught for the chosen variation.
 4. **Align the forearms**: Place the forearms beside the neck without dragging across the jaw or bending the wrists painfully.
-5. **Remove collar slack**: Bring the elbows and torso into a connected position with gradual tension.
+5. **Remove collar slack**: Bring the elbows and torso into a connected position with gradual tension. Once the collar is closed on both sides of the neck, keep that tension and add none.
 6. **Release both grips**: Open the hands at the first tap or change in normal responsiveness.
 
 

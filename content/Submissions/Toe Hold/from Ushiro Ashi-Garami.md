@@ -243,7 +243,7 @@ Strategically, the toe hold from ushiro serves as a critical secondary attack wh
 
 - Monitor the attacker's elbow position as the primary indicator of how close they are to finishing the submission
 
-- Create counter-entanglement threats on the attacker's free leg to force them to choose between offense and defense
+- Create counter-entanglement threats on the attacker's free leg while their hands are still changing grips; once the figure-four is closed, do not race them
 
 - Tap early and clearly when the rotation engages your ankle ligaments, as the ushiro angle makes this submission escalate rapidly
 

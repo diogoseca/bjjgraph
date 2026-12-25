@@ -156,7 +156,7 @@ This transition has become a staple in modern no-gi grappling and MMA, where the
 
 - Secure figure-four grip before initiating roll, with palm-to-palm or Gable grip configuration
 
-- Roll toward your choking arm side, using hip explosion to generate momentum and tighten choke
+- Roll toward your choking arm side, turning smoothly from the hips, with the loop closed but not squeezed until the roll is over
 
 - Maintain shoulder pressure throughout transition to prevent opponent from creating defensive space
 
@@ -180,7 +180,7 @@ This transition has become a staple in modern no-gi grappling and MMA, where the
 
 - **Establish bottom position and adjust pressure**: Complete the roll so you are on your back with opponent on top, their trapped arm and neck still enc...
 
-- **Finish the choke**: Apply the finish by simultaneously squeezing your elbows together, driving your choking-side shoulde...
+- **Finish the choke**: Apply the finish slowly by bringing your elbows together, your choking-side shoulder forward and dow...
 
 
 ### Common Mistakes

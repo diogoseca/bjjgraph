@@ -273,7 +273,7 @@ Successful defense requires understanding that the monoplata becomes exponential
 <p class="section-subtitle">How do you escape Monoplata from Mount?</p>
 
 - Bridge and roll toward the trapped arm side when the attacker is mid-transition with their leg over your head, using their compromised base to reverse position and recover to closed guard
-- Hip escape away from the trapped arm while maintaining grip defense, creating enough distance to extract your arm from the figure-four and recover to half guard or open guard
+- Hip escape away from the trapped arm while maintaining grip defense, creating enough distance to extract your arm from the figure-four and recover to half guard or open guard; once their hips push, tap
 - If the attacker rolls to their side while the lock is still open, follow the roll and scramble to turtle position, then work to recover guard from turtle
 
 
@@ -335,7 +335,7 @@ Partner walks through the monoplata setup at slow speed from mount while you pra
 Partner performs the monoplata setup at moderate speed while you practice specific defensive responses: grabbing the threading leg before the figure-four closes, timing bridges during the leg swing transition, and recovering your isolated arm before the thread begins. Partner provides 30-50% resistance and resets after each defensive attempt. Build automatic responses to each stage of the setup.
 
 **Phase 3: Late-Stage Survival and Tap Recognition** - Defending when the figure-four is partially or fully closed
-Start with the figure-four partially established and practice late-stage defenses: hand clasping to prevent extension, turning toward the trapped arm, and hip escaping to create space. Partner applies gradual pressure so you learn to recognize when defense is still viable versus when tapping is the correct decision. Develop the judgment to distinguish between defensible and indefensible positions. Emphasize that tapping to a locked monoplata is always the correct choice.
+Start with the figure-four partially established and practice late-stage defenses: hand clasping to prevent extension, turning toward the trapped arm, and hip escaping to create space. Then the partner closes the lock and pushes slowly with the hips; tap as soon as you feel the push. Emphasize that tapping to a locked monoplata is always the correct choice.
 
 
 

@@ -343,7 +343,7 @@ Executing the Inside Heel Hook from Honey Hole requires systematic establishment
 ### 2. Jerking or spiking the rotational pressure instead of gradual controlled application
 
 - **Consequence**: Catastrophic knee injury to training partner including ACL, MCL, and meniscus tears requiring surgery. Explosive application bypasses the defender's ability to tap before damage occurs.
-- **Correction**: Apply rotation slowly over 2-3 seconds minimum, driving elbows toward your chest in a smooth arc. In training, always give your partner time to perceive the pressure and tap safely.
+- **Correction**: Apply rotation slowly over at least 5-7 seconds, driving elbows toward your chest in a smooth arc. Stop when the slack is gone, hold there and wait for the tap, in training and in competition.
 
 ### 3. Losing hip pressure while reaching forward for the heel grip
 

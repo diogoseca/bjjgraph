@@ -33,7 +33,7 @@ description: "The Short Choke from Harness works around a tucked chin. Slide you
     {
       "@type": "HowToStep",
       "name": "Thread the choking arm across the neck",
-      "text": "With the defensive hand controlled, slide your forearm blade across the opponent's throat, positioning the radius bone directly against the near-side carotid artery. Keep your elbow tight to your body and do not flare it outward, as this creates space for the opponent to insert their chin or hand to block the advance.",
+      "text": "With the defensive hand controlled, slide your forearm under the opponent's chin and past the windpipe, until the bone lies against the side of the neck. Keep your elbow tight to your body and do not flare it outward, as this creates space for the opponent to insert their chin or hand to block the advance.",
       "position": 3
     },
     {
@@ -45,7 +45,7 @@ description: "The Short Choke from Harness works around a tucked chin. Slide you
     {
       "@type": "HowToStep",
       "name": "Secure the connection and close gaps",
-      "text": "Pull your sleeve-gripping hand slightly back while driving the choking forearm forward into the neck. Your under-arm should come up to support the back of the opponent's head or grip your own bicep to create additional structural reinforcement. Squeeze your elbows together to tighten the loop around the neck and eliminate any remaining gaps.",
+      "text": "Pull your sleeve-gripping hand slightly back while bringing the choking forearm slowly against the side of the neck. Your under-arm should come up to support the back of the opponent's head or grip your own bicep to create additional structural reinforcement. Squeeze your elbows together to tighten the loop around the neck and eliminate any remaining gaps.",
       "position": 5
     },
     {
@@ -306,10 +306,10 @@ Attacking with the Short Choke from Harness requires precise grip threading and 
 
 1. **Establish choking arm position**: From the seatbelt grip, adjust your over-arm so the forearm is positioned high across the opponent's chest near the collarbone. Your hand should be on the choking side, ready to thread across the neck. Maintain strong chest pressure to keep the opponent flat and limit their defensive hand fighting ability. (Timing: 2-3 seconds)
 2. **Control opponent's defensive hand**: Use your under-arm to momentarily trap or redirect the opponent's primary defensive hand. Pull their defending wrist toward their hip with your under-arm, or use your chest pressure to pin their arm against their body. This creates the brief window needed to advance the choking arm without resistance. (Timing: 1-2 seconds)
-3. **Thread the choking arm across the neck**: With the defensive hand controlled, slide your forearm blade across the opponent's throat, positioning the radius bone directly against the near-side carotid artery. Keep your elbow tight to your body and do not flare it outward, as this creates space for the opponent to insert their chin or hand to block the advance. (Timing: 1-2 seconds)
+3. **Thread the choking arm across the neck**: With the defensive hand controlled, slide your forearm under the opponent's chin and past the windpipe, until the bone lies against the side of the neck. Keep your elbow tight to your body and do not flare it outward, as this creates space for the opponent to insert their chin or hand to block the advance. (Timing: 1-2 seconds)
 4. **Feed hand into opposite sleeve**: Once the forearm is across the neck, insert your choking hand into the opening of your opposite gi sleeve near the wrist or mid-forearm area. Grip the inside of the sleeve fabric firmly with your fingers. This creates the short anchor that prevents the opponent from stripping the choking arm and locks the forearm in position across the neck. (Timing: 1-2 seconds)
-5. **Secure the connection and close gaps**: Pull your sleeve-gripping hand slightly back while driving the choking forearm forward into the neck. Your under-arm should come up to support the back of the opponent's head or grip your own bicep to create additional structural reinforcement. Squeeze your elbows together to tighten the loop around the neck and eliminate any remaining gaps. (Timing: 1-2 seconds)
-6. **Finish with body mechanics**: Complete the choke by expanding your chest against their back while simultaneously squeezing your arms together. Arch slightly backward to increase the pressure on both carotid arteries. The finish should feel like you are trying to touch your own elbows together behind their neck. Maintain hook control throughout to prevent any last-moment escape attempts. When the forearm and the sleeve have closed both sides of the neck, stay at that pressure, however much closer your elbows could still come. Let go of the sleeve at once at the tap, or if they go limp or quiet. (Timing: 3-5 seconds (slow and controlled in training))
+5. **Secure the connection and close gaps**: Pull your sleeve-gripping hand slightly back while bringing the choking forearm slowly against the side of the neck. Your under-arm should come up to support the back of the opponent's head or grip your own bicep to create additional structural reinforcement. Squeeze your elbows together to tighten the loop around the neck and eliminate any remaining gaps. (Timing: 1-2 seconds)
+6. **Finish with body mechanics**: Complete the choke by expanding your chest against their back while simultaneously squeezing your arms together. Arch slightly backward to increase the pressure on both carotid arteries. The finish should feel like you are trying to touch your own elbows together behind their neck. Maintain hook control throughout to prevent any last-moment escape attempts. When the forearm and the sleeve have closed both sides of the neck, stay at that pressure, however much closer your elbows could still come. Let go of the sleeve at once at the tap, or if they go limp or quiet. (Timing: 3-5 seconds (slow and controlled))
 
 
 </section>

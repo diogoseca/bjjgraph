@@ -51,7 +51,7 @@ description: "The Short Choke from Back Control sets two cross collar grips clos
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "With both collar grips set, expand your chest forward into the opponent's back while simultaneously retracting both elbows toward your ribcage. This creates bilateral compression on both carotid arteries through the collar fabric. Maintain hook pressure and chest connection throughout the squeeze. Apply pressure progressively in training, never with sudden jerking motion.",
+      "text": "With both collar grips set, expand your chest forward into the opponent's back while simultaneously retracting both elbows toward your ribcage. This creates bilateral compression on both carotid arteries through the collar fabric. Maintain hook pressure and chest connection throughout the squeeze. Apply pressure progressively, never with sudden jerking motion.",
       "position": 6
     },
     {
@@ -315,7 +315,7 @@ Attacking with the Short Choke from Back Control requires methodical grip establ
 3. **Insert first collar grip**: Redirect your over-the-shoulder hand from the RNC threat to the far-side gi collar. Feed four fingers deep inside the collar with your palm facing the neck, driving knuckles past the centerline of the throat. Use a finger-walking motion to incrementally deepen the grip against resistance. (Timing: 3-5 seconds for grip insertion)
 4. **Consolidate first grip depth**: Before moving your second hand, test grip depth by applying slight inward pressure with the collar hand. The collar fabric should be taut across the opponent's neck with your knuckles past center. If the grip is shallow, walk fingers deeper before proceeding. A premature second hand transition with a shallow first grip produces a loose, ineffective choke. (Timing: 2-3 seconds to confirm depth)
 5. **Transition second hand to collar**: Release the underhook hand from the seatbelt and immediately grip the near-side collar close to your first hand. The distance between your two grips should be minimal, with the collar fabric forming a tight band across both sides of the neck. Keep your elbows close to your body during this transition. (Timing: 1-2 seconds - quick transition to minimize control gap)
-6. **Apply finishing pressure**: With both collar grips set, expand your chest forward into the opponent's back while simultaneously retracting both elbows toward your ribcage. This creates bilateral compression on both carotid arteries through the collar fabric. Maintain hook pressure and chest connection throughout the squeeze. Apply pressure progressively in training, never with sudden jerking motion. (Timing: 3-5 seconds progressive application in training)
+6. **Apply finishing pressure**: With both collar grips set, expand your chest forward into the opponent's back while simultaneously retracting both elbows toward your ribcage. This creates bilateral compression on both carotid arteries through the collar fabric. Maintain hook pressure and chest connection throughout the squeeze. Apply pressure progressively, never with sudden jerking motion. (Timing: 3-5 seconds progressive application)
 7. **Monitor and adjust**: If they are still fighting and the choke is not closed, micro-adjust by walking your dominant grip slightly deeper or shifting your chest angle to change the pressure vector. Avoid releasing grips to re-set unless the position has degraded significantly. Once it is closed, hold it and add nothing. Listen and feel for tap signals throughout the application, and let go at once if they go limp or quiet. (Timing: Ongoing until tap or position change)
 
 
@@ -342,8 +342,8 @@ Attacking with the Short Choke from Back Control requires methodical grip establ
 
 - **Two-on-one grip strip on the entering collar hand before grip is established** (Effectiveness: High) - Your Response: Use RNC threat feints to force both defending hands below the chin before redirecting to collar. If stripped, immediately re-threaten RNC to reset the dilemma cycle rather than fighting for the same grip repeatedly. → Leads to [[Positions/Back Control]]
 - **Chin tuck and shoulder shrug to block collar from sliding past centerline of neck** (Effectiveness: Medium) - Your Response: Walk fingers incrementally deeper using small rotational wrist movements. Alternatively, pull loose lapel fabric from the belt line to create slack that bypasses the chin block. Patience outlasts chin defense as the position fatigues the defender. → Leads to [[Positions/Back Control]]
-- **Turning toward choking side and hip escaping to disrupt back control angle** (Effectiveness: Medium) - Your Response: Drive your bottom hook deeper and use your chest pressure to follow the rotation. If the turn progresses far enough, transition to mount or side control while maintaining collar grip to finish from the new position. → Leads to [[Positions/Half Guard]]
-- **Stripping hooks and sliding hips to mat to flatten and begin escape sequence** (Effectiveness: Low) - Your Response: Lock body triangle before opponent can clear both hooks. If one hook is stripped, immediately re-insert or transition to body triangle. Maintain collar grip throughout hook defense since the choke can finish even during positional transitions. → Leads to [[Positions/Half Guard]]
+- **Turning toward choking side and hip escaping to disrupt back control angle** (Effectiveness: Medium) - Your Response: Drive your bottom hook deeper and use your chest pressure to follow the rotation. If the turn progresses far enough, transition to mount or side control while keeping the collar grip, without pulling on it while they turn, and finish from the new position. → Leads to [[Positions/Half Guard]]
+- **Stripping hooks and sliding hips to mat to flatten and begin escape sequence** (Effectiveness: Low) - Your Response: Lock body triangle before opponent can clear both hooks. If one hook is stripped, immediately re-insert or transition to body triangle. Keep the collar grip throughout hook defense, but do not pull on it while they move: the collar tightens by itself. → Leads to [[Positions/Half Guard]]
 
 
 </section>
@@ -403,7 +403,7 @@ Execute full Short Choke sequence from seatbelt to finish with partner providing
 **Phase 3: Defensive Integration** - Finishing against progressive resistance
 Partner provides 50-75% resistance with realistic hand fighting, chin tucks, and escape attempts. Practice maintaining position while systematically working through defensive responses. Incorporate RNC feints to create collar access openings. 3-minute positional rounds.
 
-**Phase 4: Live Application** - Competition-speed execution from back control
+**Phase 4: Live Application** - Execution from back control against full resistance, with a slow squeeze
 Full resistance positional sparring starting from back control. Integrate Short Choke with RNC and Bow and Arrow as part of complete back attack system. Focus on recognizing which choke opportunity presents based on defender's hand positioning. Track finish rate across rounds.
 
 

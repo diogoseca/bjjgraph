@@ -83,7 +83,7 @@ description: "Defend against the inside heel hook from ushiro ashi-garami. Recog
       "name": "What defensive options are available against the inside heel hook from ushiro?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Primary options include: (1) boot defense with dorsiflexion to deny heel access while working escape, (2) continued rotation to turtle to complete the escape while protecting the heel throughout, (3) grip stripping and leg extraction by controlling attacker's wrists and pulling the trapped leg free, and (4) counter-entanglement by entering your own ashi-garami on the attacker's exposed legs during their grip adjustment phase. Select based on entanglement depth and attacker's control level."
+        "text": "Primary options include: (1) boot defense with dorsiflexion to deny heel access while working escape, (2) continued rotation to turtle to complete the escape while protecting the heel throughout, (3) grip stripping and leg extraction by controlling attacker's wrists and pulling the trapped leg free, and (4) counter-entanglement by entering your own ashi-garami on the attacker's exposed legs during their grip adjustment phase. Select based on entanglement depth and attacker's control level. All of them belong before the heel turns; once it turns, tap."
       }
     },
     {
@@ -322,7 +322,7 @@ Maintain boot defense long enough to frustrate the attacker's finishing attempt,
 ### 2. Stopping the inversion halfway instead of committing to completing the rotation
 
 - **Consequence**: Creates the worst-case scenario of being inverted while fully entangled, maximizing the attacker's leverage and minimizing your defensive options
-- **Correction**: Once inversion begins, commit to completing the rotation to turtle. Stopping in ushiro ashi-garami bottom is far more dangerous than any risk of continued rotation
+- **Correction**: Once inversion begins, commit to completing the rotation to turtle, as long as nobody holds your heel. Once a closed grip turns the heel, stop and tap: turning on injures the knee
 
 ### 3. Attempting to stand immediately without first clearing the leg entanglement
 

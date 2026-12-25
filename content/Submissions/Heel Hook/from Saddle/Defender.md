@@ -39,7 +39,7 @@ description: "Facing the Heel Hook from Saddle, press your heel to your own hip 
     {
       "@type": "HowToStep",
       "name": "Tap immediately to prevent knee injury",
-      "text": "When attacker has established full finishing grip with figure-four locked and you feel any rotational pressure on the knee If successful: Prevents potentially career-ending knee ligament damage",
+      "text": "As soon as the figure-four is locked on your heel, or at the first rotational pressure, whichever comes first If successful: Prevents potentially career-ending knee ligament damage",
       "position": 4
     }
   ],
@@ -233,7 +233,7 @@ Defending the heel hook from saddle is among the most urgent and dangerous defen
 - Tap immediately when you feel rotational pressure reaching the knee—there is no safe margin for delayed tapping on heel hooks
 - Fight grips before fighting position—stripping the attacker's heel control is prerequisite to any successful escape
 - Use the free leg to frame on the attacker's hip, preventing them from tightening control during your defensive sequence
-- Move your body toward the attacker rather than pulling your leg away to reduce torsional stress on the knee
+- Before the heel turns, move your body toward the attacker rather than pulling your leg away; once it turns, do not move, tap
 - Recognize the difference between a defensible position and a locked submission—the distinction determines whether you escape or tap
 
 
@@ -270,10 +270,10 @@ Defending the heel hook from saddle is among the most urgent and dangerous defen
 
 ### 4. Tap immediately to prevent knee injury
 
-- **When to use**: When attacker has established full finishing grip with figure-four locked and you feel any rotational pressure on the knee
+- **When to use**: As soon as the figure-four is locked on your heel, or at the first rotational pressure, whichever comes first
 - **Targets**: [[game-over]]
 - **If successful**: Prevents potentially career-ending knee ligament damage
-- **Risk**: None—tapping to a locked heel hook is always the correct decision in training
+- **Risk**: None—tapping to a locked heel hook is always the correct decision, in competition too
 
 
 
@@ -286,7 +286,7 @@ Defending the heel hook from saddle is among the most urgent and dangerous defen
 <p class="section-subtitle">How do you escape Heel Hook from Saddle?</p>
 
 - Only once their hands are off your heel: counter-entangle to 50-50 guard by hooking the attacker's far leg with your free leg and explosively rotating your hips to create symmetrical entanglement
-- Systematic grip strip followed by hip escape: break the heel grip with two-on-one control, frame on attacker's hip with free leg, move body toward attacker to reduce tension, extract leg through the space created
+- Systematic grip strip followed by hip escape, only before the heel turns: break the heel grip with two-on-one control, frame on attacker's hip with free leg, move body toward attacker to reduce tension, extract leg through the space created
 
 
 </section>
@@ -314,12 +314,12 @@ Counter-entangle during the attacker's grip transition by hooking their far leg 
 ### 1. Pulling the trapped leg away explosively when the heel hook is being applied
 
 - **Consequence**: Creates rotational kinetic energy that magnifies torsional stress on the knee ligaments, dramatically increasing the speed and severity of potential ACL and MCL damage
-- **Correction**: Move your body toward the attacker rather than pulling the leg away, reducing the distance and torsional force on the knee while creating angles for escape
+- **Correction**: Once the heel turns, tap. Before that, move your body toward the attacker rather than pulling the leg away: that takes the pull off the knee and opens angles for escape
 
 ### 2. Tapping too late after feeling rotational pressure on the knee
 
 - **Consequence**: ACL tear, MCL tear, meniscus damage, or combined ligament injuries requiring surgical reconstruction and 6-12 months of rehabilitation
-- **Correction**: Tap immediately at the first sensation of rotational pressure reaching the knee—there is no safe delay window for heel hooks. In training, always err on the side of tapping early
+- **Correction**: Tap immediately at the first sensation of rotational pressure reaching the knee—there is no safe delay window for heel hooks. Always err on the side of tapping early
 
 ### 3. Attempting to turn into the attacker to escape the saddle
 

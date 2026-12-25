@@ -45,7 +45,7 @@ description: "From Mounted Crucifix there is no grip fight for the Belly Down Ar
     {
       "@type": "HowToStep",
       "name": "Secure the finishing grip",
-      "text": "With the arm trapped belly-down, adjust your grip so both hands control the wrist with their thumb pointing toward the ceiling. Pull the wrist tight against your lower chest or upper abdomen. Confirm the elbow joint is positioned against the sharp edge of your pelvic bone or lower abdomen—this is your fulcrum point for the break.",
+      "text": "With the arm trapped belly-down, adjust your grip so both hands control the wrist with their thumb pointing toward the ceiling. Pull the wrist tight against your lower chest or upper abdomen. Confirm the elbow joint is positioned against the sharp edge of your pelvic bone or lower abdomen—this is your fulcrum point for the finish.",
       "position": 5
     },
     {
@@ -57,7 +57,7 @@ description: "From Mounted Crucifix there is no grip fight for the Belly Down Ar
     {
       "@type": "HowToStep",
       "name": "Finish or transition",
-      "text": "If the opponent taps, release immediately by lowering the wrist and taking your hips off the arm. If they begin to escape by rolling toward you, follow their rotation and transition to a standard supine armbar or re-establish mount. Never chase the belly down finish if control is compromised—return to the dominant position and re-attack.",
+      "text": "If the opponent taps, release immediately by lowering the wrist and taking your hips off the arm. If they begin to escape by rolling toward you, take the pressure off, follow their rotation and transition to a standard supine armbar or re-establish mount. Never chase the belly down finish if control is compromised—return to the dominant position and re-attack.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "From Mounted Crucifix there is no grip fight for the Belly Down Ar
       "name": "What anatomical structure does the belly down armbar from mounted crucifix primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary target is the elbow joint, specifically hyperextending it past its natural range of motion. The ulnar collateral ligament and the joint capsule bear the greatest stress. The belly down angle directs force through the posterior aspect of the elbow joint, with the attacker's pelvic bone serving as the fulcrum against the olecranon process. Secondary stress occurs on the biceps tendon as it resists the forced extension."
+        "text": "The primary target is the elbow joint, straightening it to the end of its range of motion. The ulnar collateral ligament and the joint capsule bear the greatest stress. The belly down angle directs force through the posterior aspect of the elbow joint, with the attacker's pelvic bone serving as the fulcrum against the olecranon process. Secondary stress occurs on the biceps tendon as it resists the forced extension."
       }
     },
     {
@@ -93,7 +93,7 @@ description: "From Mounted Crucifix there is no grip fight for the Belly Down Ar
       "name": "What are the critical safety considerations when applying extension in the belly down position?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The belly down position generates force far exceeding what is needed to damage the elbow, so extension must be applied slowly and progressively using gradual hip pressure. Never jerk or spike the arm. The prone position muffles verbal taps, so be alert for foot taps on the mat and any unusual vocalization. Release immediately on any tap signal—even a suspected one—because re-establishing the position is easy but joint damage is irreversible. In training, apply at roughly 25% of the speed you could use."
+        "text": "The belly down position generates force far exceeding what is needed to damage the elbow, so extension must be applied slowly and progressively using gradual hip pressure. Never jerk or spike the arm. The prone position muffles verbal taps, so be alert for foot taps on the mat and any unusual vocalization. Release immediately on any tap signal—even a suspected one—because re-establishing the position is easy but joint damage is irreversible. Apply it at a quarter of the speed you could use, or slower."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "From Mounted Crucifix there is no grip fight for the Belly Down Ar
       "name": "What grip break beats clasped hands in the belly down armbar from mounted crucifix?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "From belly down, grip break by peeling toward the pinky-finger side of their clasped hands while simultaneously driving your hips down. The hip extension force applied through your pelvic fulcrum far exceeds their grip strength, especially when directed against the weakest axis of their clasp. Alternatively, maintain position and apply slow, progressive pressure—their grip will fatigue before your hip drive does. Avoid jerking or explosive breaks, which risk sudden uncontrolled hyperextension once the grip fails: the moment the hands come apart, stop pressing."
+        "text": "From belly down, open the grip by peeling toward the pinky-finger side of their clasped hands, the weakest axis of their clasp, with your hips still. Alternatively, hold the position without pressing and wait—their grip will tire before you do. Avoid jerking or explosive breaks, which risk sudden uncontrolled hyperextension once the grip fails: the moment the hands come apart, stop pressing."
       }
     }
   ]
@@ -263,7 +263,7 @@ Attacking with the belly down armbar from mounted crucifix combines the already 
 - Pinch knees tightly around the upper arm to prevent the defender from bending the elbow during transition
 - Keep the wrist secured at your chest with both hands as you rotate to prevent grip breaks
 - Apply extension by pressing your hips down rather than pulling the arm—hip drive generates far more force with less effort
-- Control the opponent's shoulder rotation by pressing your belly weight onto the back of their trapped arm
+- Control the opponent's shoulder rotation with your knees closed around the upper arm, not with your weight on the arm
 
 
 </section>
@@ -295,9 +295,9 @@ Attacking with the belly down armbar from mounted crucifix combines the already 
 2. **Slide hips past the shoulder**: Shift your hips laterally toward the opponent's head on the side of the target arm. Your pelvis should clear their shoulder line so the crook of their elbow sits directly against your hip bone. Maintain tight knee squeeze around their upper arm throughout this slide to prevent elbow retraction. (Timing: 1-2 seconds)
 3. **Initiate the prone rotation**: Begin rotating your torso toward the mat on the far side of the trapped arm. Lead with your chest turning face-down while keeping the opponent's wrist locked to your sternum. Your legs unwind from the crucifix position as you rotate, but your knees maintain continuous squeeze on the upper arm throughout the turn. (Timing: 1-2 seconds)
 4. **Establish belly down position**: Complete the rotation so your chest faces the mat with the opponent's arm trapped between your thighs, their palm facing upward. Your hips should be directly over or slightly past their elbow joint. Spread your legs wide for base, driving your toes into the mat to anchor your position and prevent being rolled. (Timing: 1 second)
-5. **Secure the finishing grip**: With the arm trapped belly-down, adjust your grip so both hands control the wrist with their thumb pointing toward the ceiling. Pull the wrist tight against your lower chest or upper abdomen. Confirm the elbow joint is positioned against the sharp edge of your pelvic bone or lower abdomen—this is your fulcrum point for the break. (Timing: 1-2 seconds)
+5. **Secure the finishing grip**: With the arm trapped belly-down, adjust your grip so both hands control the wrist with their thumb pointing toward the ceiling. Pull the wrist tight against your lower chest or upper abdomen. Confirm the elbow joint is positioned against the sharp edge of your pelvic bone or lower abdomen—this is your fulcrum point for the finish. (Timing: 1-2 seconds)
 6. **Apply progressive extension**: Press your hips slowly down into the back of the elbow while keeping the wrist pinned to your body. This hip pressure straightens the elbow over your pelvic fulcrum. Apply pressure gradually—the mechanical advantage is enormous in this position. When the arm is straight (if it already is, do not press at all) or gives no more before that, hold there, and listen and feel for the tap. (Timing: 2-4 seconds, slow and controlled)
-7. **Finish or transition**: If the opponent taps, release immediately by lowering the wrist and taking your hips off the arm. If they begin to escape by rolling toward you, follow their rotation and transition to a standard supine armbar or re-establish mount. Never chase the belly down finish if control is compromised—return to the dominant position and re-attack. (Timing: Immediate on tap)
+7. **Finish or transition**: If the opponent taps, release immediately by lowering the wrist and taking your hips off the arm. If they begin to escape by rolling toward you, take the pressure off, follow their rotation and transition to a standard supine armbar or re-establish mount. Never chase the belly down finish if control is compromised—return to the dominant position and re-attack. (Timing: Immediate on tap)
 
 
 </section>

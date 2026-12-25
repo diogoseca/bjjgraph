@@ -38,8 +38,8 @@ description: "Against the Inversion Escape from Leg Entanglement, pinch your kne
     },
     {
       "@type": "HowToStep",
-      "name": "Attack the heel during the moment of inversion when the rotational motion temporarily exposes the joint",
-      "text": "When the opponent initiates the inversion and their heel becomes momentarily accessible during the transition - this is an advanced timing-dependent option If successful: You secure the heel grip during the opponent's escape attempt and transition directly to a finishing position with deep control",
+      "name": "Take the heel once the inversion has stopped and leaves it open",
+      "text": "When the inversion stalls and the heel stays open - never while the body is still turning, because a held heel then turns the knee If successful: You secure the heel grip after the opponent's escape attempt and keep the entanglement with deep control",
       "position": 4
     }
   ],
@@ -91,7 +91,7 @@ description: "Against the Inversion Escape from Leg Entanglement, pinch your kne
       "name": "What's the risk of hunting the heel during their inversion, and when is it worth it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Attacking the heel during an active inversion carries the risk of losing all positional control if the grip is missed, as you release structural retention to reach for a dynamic target. It is worth attempting only when you have strong positional control with your legs, the heel is clearly exposed during the rotation, and you can secure the grip without compromising your leg configuration. Against opponents with powerful granby rolls, heel hunting during the inversion is usually lower percentage than following the roll and attacking after re-establishing control. It is highest percentage when the opponent's inversion is slow or hesitant, giving you time to secure the grip before they generate full rotational momentum."
+        "text": "Attacking the heel during an active inversion carries the risk of losing all positional control if the grip is missed, as you release structural retention to reach for a dynamic target. It also carries a danger for them: a heel that is held while the body turns can injure the knee before anybody taps. It is worth it only when the roll has stopped, you have strong positional control with your legs, and the heel is clearly open. Against opponents with powerful granby rolls, heel hunting during the inversion is usually lower percentage than following the roll and attacking after re-establishing control. It works best when the opponent's inversion stalls; if they start to turn again, open the grip."
       }
     }
   ]
@@ -224,12 +224,12 @@ As the person maintaining the leg entanglement, your objective is to prevent the
 - **If successful**: You advance from a general leg entanglement to the dominant saddle position, dramatically improving your submission options and control
 - **Risk**: If the backstep is too slow or mistimed, the opponent completes the escape and you lose the entanglement entirely
 
-### 4. Attack the heel during the moment of inversion when the rotational motion temporarily exposes the joint
+### 4. Take the heel once the inversion has stopped and leaves it open
 
-- **When to use**: When the opponent initiates the inversion and their heel becomes momentarily accessible during the transition - this is an advanced timing-dependent option
+- **When to use**: When the inversion stalls and the heel stays open - never while the body is still turning, because a held heel then turns the knee
 - **Targets**: [[Positions/Ashi Garami/Saddle]]
-- **If successful**: You secure the heel grip during the opponent's escape attempt and transition directly to a finishing position with deep control
-- **Risk**: Attacking during dynamic movement requires precise timing - if mistimed, you lose positional control with no grip established
+- **If successful**: You secure the heel grip after the opponent's escape attempt and keep the entanglement with deep control
+- **Risk**: If they start to turn again, open the grip at once, even if you lose positional control
 
 
 
@@ -299,7 +299,7 @@ Partner executes full-speed inversions while you practice following the roll and
 Partner attempts inversions with increasing commitment levels. Practice the backstep to saddle when inversions create leg exposure. Work on timing the transition between releasing the original entanglement and securing saddle before the opponent recovers. This phase develops offensive opportunism from defensive situations.
 
 **Phase 4: Live Positional Sparring with Inversion Focus** - Full resistance application of all defensive concepts
-Start in established leg entanglement with the bottom player specifically working inversion escapes. Maintain position using the full toolkit: blocking setups, following committed rolls, backstopping to saddle, and attacking during exposure. Three-minute rounds with live resistance. Track which responses work against which inversion variants.
+Start in established leg entanglement with the bottom player specifically working inversion escapes. Maintain position using the full toolkit: blocking setups, following committed rolls, backstopping to saddle, and attacking once the roll has stopped. Three-minute rounds with live resistance. Track which responses work against which inversion variants.
 
 
 

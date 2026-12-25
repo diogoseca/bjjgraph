@@ -51,13 +51,13 @@ description: "With one leg posted in 3-4 Mount, you can give both hands to the C
     {
       "@type": "HowToStep",
       "name": "Apply finishing pressure",
-      "text": "Drop your elbows toward the mat while expanding your chest outward and driving your weight forward over their face. The cross-grip configuration creates a scissoring action across both carotid arteries. Maintain steady increasing pressure without jerking or sudden force application.",
+      "text": "Drop your elbows toward the mat while expanding your chest outward and bringing your weight slowly forward, not onto their face. The cross-grip configuration creates a scissoring action across both carotid arteries. Maintain steady increasing pressure without jerking or sudden force application.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Maintain pressure through completion",
-      "text": "Keep your hips heavy and your head low as the choke sets in. If the opponent bridges, ride with the movement while keeping collar tension constant. The posted leg drives into the mat to resist any late escape attempts. Hold steady pressure until the tap or verbal signal; if they go limp, let go at once.",
+      "text": "Keep your hips heavy and your head low as the choke sets in. If the opponent bridges, ride with the movement without pulling on the collar, and close it slowly again when they lie flat. The posted leg drives into the mat to resist any late escape attempts. Hold steady pressure until the tap or verbal signal; if they go limp, let go at once.",
       "position": 7
     }
   ],
@@ -296,8 +296,8 @@ Attacking with the cross collar choke from 3-4 mount requires systematic grip in
 3. **Consolidate first grip and control**: Once the first grip is set deep, pull the collar tight across their throat to remove all slack from the material. Use your gripping arm's elbow to pin their bicep or shoulder, reducing their ability to frame. Adjust weight slightly forward to compensate for the hand position shift. (Timing: 3-5 seconds to remove slack and settle)
 4. **Create opening for second grip**: Drive your forehead or temple into the side of their jaw to rotate their chin away, exposing the near-side collar. Strip their defensive grips by peeling their wrists toward their hips or swimming your arm underneath their frames to access the collar material. (Timing: 3-6 seconds depending on resistance)
 5. **Insert second collar grip**: Slide your free hand inside the near-side collar with thumb in, matching depth with the first grip. The second hand feeds under the first arm in a cross pattern. Drive fingers deep toward the back of the neck, ensuring both grips have four fingers inside the collar past the first knuckle. (Timing: 1-3 seconds - must be quick once opening is created)
-6. **Apply finishing pressure**: Drop your elbows toward the mat while expanding your chest outward and driving your weight forward over their face. The cross-grip configuration creates a scissoring action across both carotid arteries. Maintain steady increasing pressure without jerking or sudden force application. (Timing: 3-5 seconds of progressive squeeze)
-7. **Maintain pressure through completion**: Keep your hips heavy and your head low as the choke sets in. If the opponent bridges, ride with the movement while keeping collar tension constant. The posted leg drives into the mat to resist any late escape attempts. Hold steady pressure until the tap or verbal signal; if they go limp, let go at once. (Timing: 2-5 seconds until tap)
+6. **Apply finishing pressure**: Drop your elbows toward the mat while expanding your chest outward and bringing your weight slowly forward, not onto their face. The cross-grip configuration creates a scissoring action across both carotid arteries. Maintain steady increasing pressure without jerking or sudden force application. (Timing: 3-5 seconds of progressive squeeze)
+7. **Maintain pressure through completion**: Keep your hips heavy and your head low as the choke sets in. If the opponent bridges, ride with the movement without pulling on the collar, and close it slowly again when they lie flat. The posted leg drives into the mat to resist any late escape attempts. Hold steady pressure until the tap or verbal signal; if they go limp, let go at once. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>
@@ -322,7 +322,7 @@ Attacking with the cross collar choke from 3-4 mount requires systematic grip in
 <p class="section-subtitle">How might your opponent defend against Cross Collar Choke from 3-4 Mount?</p>
 
 - **Two-on-one grip fighting to strip the first collar grip before it consolidates** (Effectiveness: High) - Your Response: Immediately control their far-side wrist with your free hand and threaten to step over for an armbar on the grip-fighting arm, creating a dilemma between defending the choke and protecting the arm → Leads to [[Positions/Mount/3-4 Mount]]
-- **Bridge toward posted leg during second grip insertion when both attacker hands are committed** (Effectiveness: Medium) - Your Response: Post your free hand momentarily and ride the bridge while maintaining first collar grip tension; use the post-bridge settling moment to immediately reinsert the second grip as they return flat → Leads to [[Positions/Mount/3-4 Mount]]
+- **Bridge toward posted leg during second grip insertion when both attacker hands are committed** (Effectiveness: Medium) - Your Response: Post your free hand momentarily and ride the bridge with the first collar grip closed and no pull on it; use the post-bridge settling moment to immediately reinsert the second grip as they return flat → Leads to [[Positions/Mount/3-4 Mount]]
 - **Frame on biceps with extended arms to create distance and prevent closing the choke** (Effectiveness: Medium) - Your Response: Walk your hips higher toward their head, compressing their frames under your weight; switch to armbar or mounted triangle attack if their arms remain extended and isolated → Leads to [[Positions/Mount/3-4 Mount]]
 - **Turn away and give up the back to escape the choke pressure entirely** (Effectiveness: Low) - Your Response: Transition immediately to seat belt control or technical mount; maintain collar grips through the turn for a potential bow and arrow choke from back control → Leads to [[Positions/Closed Guard]]
 

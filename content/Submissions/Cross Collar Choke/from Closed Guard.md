@@ -232,7 +232,7 @@ Strategically, the cross collar choke threat from closed guard functions as an o
 
 - **Inserting first grip too shallow, with hand only reaching the near side of the collar rather than crossing past the midline**
   - Consequence: Shallow first grip cannot generate sufficient lateral pressure on the carotid artery, resulting in an uncomfortable neck crank rather than a blood choke. Opponent can defend easily by simply pulling their chin down.
-  - Correction: Feed the first hand deep across the collar until your knuckles contact the far side of the opponent's neck. The web between your thumb and index finger should rest against their trachea with the knuckle line running along the carotid.
+  - Correction: Feed the first hand deep across the collar until your knuckles contact the far side of the opponent's neck. The knuckle line should run along the carotid at the side of the neck, and the hand should stay off the windpipe.
 
 - **Attempting the second grip before fully breaking the opponent's posture**
   - Consequence: Opponent uses their upright posture and arm reach advantage to strip the first grip or posture away entirely, wasting the initial collar entry and resetting the position to neutral guard.
@@ -288,7 +288,7 @@ Strategically, the cross collar choke threat from closed guard functions as an o
 
 - Stand up in base while controlling the opponent's hips to break guard and disengage from collar choke range entirely
 
-- Drive one arm across the opponent's throat or jaw line to create a frame that prevents them from pulling your head down, then use the frame to posture up and initiate guard passing
+- Drive one arm across the opponent's collarbones to create a frame that prevents them from pulling your head down, then use the frame to posture up and initiate guard passing
 
 
 </section>

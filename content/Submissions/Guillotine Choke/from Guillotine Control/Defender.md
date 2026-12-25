@@ -27,7 +27,7 @@ description: "Stuck in the Guillotine Choke from Guillotine Control, tuck your c
     {
       "@type": "HowToStep",
       "name": "Hand fight the grip by peeling the clasped hands apart at the weakest point of connection",
-      "text": "When posture recovery alone is insufficient and you need to directly attack the grip to create escape opportunity If successful: Breaking the grip eliminates the submission threat and allows immediate posture recovery and position advancement",
+      "text": "When posture recovery alone is insufficient and you need to directly attack the grip: one try, then tap If successful: Breaking the grip eliminates the submission threat and allows immediate posture recovery and position advancement",
       "position": 2
     },
     {
@@ -67,7 +67,7 @@ description: "Stuck in the Guillotine Choke from Guillotine Control, tuck your c
       "name": "When should you tap to a guillotine choke rather than continuing to fight the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately once the choke is locked and you cannot loosen it at once. Do not wait for lightheadedness or vision changes (tunneling or darkening): these mean you are already late. In training, always err on the side of tapping early—there is no training scenario that justifies risking unconsciousness or injury. The 'tough it out' mentality with chokes leads to preventable injuries."
+        "text": "Tap immediately once the choke is locked and you cannot loosen it at once. Do not wait for lightheadedness or vision changes (tunneling or darkening): these mean you are already late. Always err on the side of tapping early—nothing justifies risking unconsciousness or injury. The 'tough it out' mentality with chokes leads to preventable injuries."
       }
     },
     {
@@ -191,7 +191,7 @@ description: "Stuck in the Guillotine Choke from Guillotine Control, tuck your c
 
 Defending the guillotine choke from established guillotine control requires immediate threat recognition and systematic escape mechanics before the choking structure tightens beyond the point of no return. The defender faces a compressing time window—once the attacker's grip is fully sealed and posture is broken, escape becomes exponentially more difficult with each second. Effective defense prioritizes early recognition of the choking threat, posture recovery to create space for head extraction, and targeted hand fighting to disrupt the grip structure. The defender must also remain aware of positional consequences, as escaping the choke by conceding dominant position may create worse problems.
 
-The most critical defensive principle is that prevention is vastly easier than escape. Recognizing the entry phase—when the opponent threads their arm around your neck—and addressing it before hands are clasped and posture is broken gives the defender a significant advantage. Once control is fully established, defense shifts to survival mode: protecting the airway through chin tuck, fighting the grip with both hands, and working systematic posture recovery to create the space needed to extract the head from the choking loop.
+The most critical defensive principle is that prevention is vastly easier than escape. Recognizing the entry phase—when the opponent threads their arm around your neck—and addressing it before hands are clasped and posture is broken gives the defender a significant advantage. Once control is fully established, there is one escape to try: chin tucked, both hands on the grip, posture up to pull the head out of the loop. If both sides of your neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Guillotine Control]] (Top)
 
@@ -277,7 +277,7 @@ The most critical defensive principle is that prevention is vastly easier than e
 
 ### 2. Hand fight the grip by peeling the clasped hands apart at the weakest point of connection
 
-- **When to use**: When posture recovery alone is insufficient and you need to directly attack the grip to create escape opportunity
+- **When to use**: When posture recovery alone is insufficient and you need to directly attack the grip: one try, then tap
 - **Targets**: [[Positions/Guillotine Control]]
 - **If successful**: Breaking the grip eliminates the submission threat and allows immediate posture recovery and position advancement
 - **Risk**: Committing both hands to grip fighting leaves you vulnerable to sweeps from bottom or positional transitions
@@ -287,7 +287,7 @@ The most critical defensive principle is that prevention is vastly easier than e
 - **When to use**: When you are in the top position and can use forward pressure to pass while the opponent holds the guillotine from bottom
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Passing to side control while the opponent maintains the guillotine sets up Von Flue choke counter or forces grip release
-- **Risk**: If the opponent adjusts to arm-in guillotine during the pass, you may be caught in a tighter choke
+- **Risk**: If the opponent adjusts to arm-in guillotine during the pass, you may be caught in a tighter choke; if both sides of your neck are pressed, tap
 
 ### 4. Swim underhook on choking side and circle to same-side hip
 
@@ -374,16 +374,16 @@ Pass the guard while the opponent maintains the guillotine from bottom, forcing 
 <p class="section-subtitle">How do you train defense against Guillotine Choke from Guillotine Control?</p>
 
 **Phase 1: Recognition and Chin Tuck Drill** - Developing automatic threat recognition and immediate protective response
-Partner establishes guillotine grip at varying speeds and intensities. Defender practices immediate chin tuck and posture recovery initiation without attempting full escape. Focus on reducing reaction time from recognition to first defensive action. 3 minutes per partner.
+Partner establishes guillotine grip at varying speeds, without squeezing. Defender practices immediate chin tuck and posture recovery initiation without attempting full escape. Focus on reducing reaction time from recognition to first defensive action. 3 minutes per partner.
 
 **Phase 2: Escape Technique Drilling** - Building mechanical proficiency in each escape path
-Practice each escape technique (posture recovery, grip strip, pass to Von Flue, underhook escape) individually against 30-50% resistance. Partner allows successful escapes while providing enough pressure to develop proper technique. 5 minutes per escape path.
+Practice each escape technique (posture recovery, grip strip, pass to Von Flue, underhook escape) individually against 30-50% resistance. Partner keeps the grip closed without squeezing and allows successful escapes. 5 minutes per escape path.
 
 **Phase 3: Decision-Making Under Pressure** - Choosing the correct escape based on attacker's grip and position
 Partner varies between top guillotine, bottom guillotine, standard grip, and high-elbow variations. Defender must identify the threat type and select the appropriate escape in real time. Resistance increased to 70%. 3-minute rounds with discussion between rounds.
 
 **Phase 4: Live Positional Sparring** - Applying defensive skills under full competition intensity
-Start from established guillotine control. Defender succeeds by escaping to neutral or dominant position. Attacker succeeds by submission. Full intensity with emphasis on recognizing when to commit to escape versus when to tap. 2-minute rounds, 6-8 rounds.
+Start from established guillotine control. Defender succeeds by escaping to neutral or dominant position. Attacker succeeds by submission. Full intensity, the choke always closed slowly, with emphasis on recognizing when to commit to escape versus when to tap. 2-minute rounds, 6-8 rounds.
 
 
 

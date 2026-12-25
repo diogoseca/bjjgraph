@@ -94,7 +94,7 @@ description: "The Rear Naked Choke from Standing Back Control is done while you 
 
 The rear naked choke from standing back control exploits a unique window of vulnerability that exists when the attacker has back exposure while both practitioners remain on their feet. Unlike the grounded version where hooks and mat friction provide stability, the standing variant relies on chest-to-back pressure, dynamic weight management, and the psychological pressure of vertical grappling to create finishing opportunities. The choking mechanics remain identical — compressing the carotid arteries through a figure-four arm configuration — but the setup pathway and positional management differ substantially from seated or supine back control.
 
-From a strategic standpoint, this submission thrives on the inherent instability of standing back control. The defender must simultaneously manage balance, protect the neck, fight grips, and prevent being taken down, which overloads their defensive capacity. Skilled attackers exploit this cognitive burden by threatening the takedown to open the neck, or threatening the choke to force a defensive posture that enables the mat return. The choke can be finished standing, during the transition to the ground, or immediately after establishing grounded back control, making it a versatile weapon across the full spectrum of the standing-to-ground continuum.
+From a strategic standpoint, this submission thrives on the inherent instability of standing back control. The defender must simultaneously manage balance, protect the neck, fight grips, and prevent being taken down, which overloads their defensive capacity. Skilled attackers exploit this cognitive burden by threatening the takedown to open the neck, or threatening the choke to force a defensive posture that enables the mat return. The choke can be finished standing or after establishing grounded back control, never on the way down, making it a versatile weapon across the full spectrum of the standing-to-ground continuum.
 
 At the competition level, standing back control finishes appear frequently in both gi and no-gi contexts, particularly following successful takedown entries, scramble back takes, and clinch-to-back transitions. The position rewards practitioners who understand timing windows — recognizing when the defender's hands are occupied with balance rather than neck protection — and who can thread the choking arm with precision under dynamic conditions.
 
@@ -166,7 +166,7 @@ At the competition level, standing back control finishes appear frequently in bo
 
 - Lock the figure-four behind the head, not behind the neck — head position creates the structural compression that finishes the choke
 
-- Be prepared to finish during the transition to ground — the descent often creates the best finishing window
+- Be prepared to go to the ground — keep the grip without squeezing on the way down, and finish there
 
 
 > Release immediately upon tap. [Injury risks ↓](#safety-considerations)
@@ -184,7 +184,7 @@ At the competition level, standing back control finishes appear frequently in bo
 
 - **Apply progressive structural squeeze**: Expand your chest and squeeze your elbows together using your back muscles rather than pulling with ...
 
-- **Manage the descent and finish**: If the opponent drops their weight or the finish is not immediate, follow them to the ground while m...
+- **Manage the descent and finish**: If the opponent drops their weight or the finish is not immediate, ease the squeeze and follow them ...
 
 
 ### Common Mistakes
@@ -224,7 +224,7 @@ At the competition level, standing back control finishes appear frequently in bo
 
 - Address the harness grip systematically — reduce control points before attempting major positional escapes
 
-- If escape is not immediately available, control the descent to turtle or guard rather than being taken down on the attacker's terms
+- If escape is not immediately available and the choke is not yet locked, control the descent to turtle or guard rather than being taken down on the attacker's terms
 
 
 ### Recognition Cues
@@ -265,7 +265,7 @@ At the competition level, standing back control finishes appear frequently in bo
 **Level Change to Choke**: Drop your level as if initiating a takedown, forcing the opponent to base out with their hands. As their hands leave the neck to post or stabilize, thread the choking arm under the exposed chin before they can recover their defensive hand position. (When to use: When opponent maintains strong upright posture with disciplined hand defense)
 
 
-**Transition Finish During Mat Return**: Initiate a controlled takedown while simultaneously threading the choking arm. The opponent's defensive focus splits between the falling sensation and the choke threat, creating an opening to lock the figure-four during the descent to the ground. (When to use: When standing finish proves difficult and opponent is defending the neck well while upright)
+**Transition Finish During Mat Return**: Bring them down in a controlled way by the body, with the choking arm close to the neck. The opponent's hands go to the mat, which opens the neck: thread the arm and lock the figure-four once you both have landed. (When to use: When standing finish proves difficult and opponent is defending the neck well while upright)
 
 
 

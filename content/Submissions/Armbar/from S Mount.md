@@ -292,7 +292,7 @@ Defensively, the armbar from S Mount presents an extremely challenging scenario.
 **Standard S Mount Armbar**: Classic armbar finish from established S Mount with full leg-over-head control. The attacker maintains wrist control, squeezes knees together, and leans back to extend the arm across the hips for the tap. (When to use: When you have clean arm isolation with opponent's arm fully between your legs and your leg is planted over their head)
 
 
-**Spinning Armbar from S Mount**: When opponent partially defends the standard finish by turning toward you, rotate your body 180 degrees to attack the arm from the opposite angle. This variation uses momentum and angle change to overcome grip defense. (When to use: When opponent turns into you and begins to stack, making the standard lean-back finish difficult)
+**Spinning Armbar from S Mount**: When opponent partially defends the standard finish by turning toward you, rotate your body 180 degrees to attack the arm from the opposite angle. This variation uses the change of angle, not momentum. If they hold a grip, open it before you turn: if it breaks during the turn, the arm shoots straight. (When to use: When opponent turns into you and begins to stack, making the standard lean-back finish difficult)
 
 
 **Belly Down Armbar Transition**: If the opponent attempts to sit up or roll during the armbar, transition to a belly-down armbar by following their movement and pinning them face-down with the arm controlled behind their body. (When to use: When opponent rolls or turns face-down to escape the standard armbar position)

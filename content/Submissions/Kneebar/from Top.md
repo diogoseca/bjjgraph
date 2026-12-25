@@ -4,7 +4,7 @@
 
 ---
 title: "Kneebar from Top | BJJ Submission | BJJ Graph"
-description: "The Kneebar from Top starts in Side Control, Mount or a similar pin. Hug one leg, step over their body, drop to the mat and pry open the bent knee."
+description: "The Kneebar from Top starts in Side Control, Mount or a similar pin. Hug one leg, step over their body, drop to the mat and open the bent knee slowly."
 ---
 
 
@@ -16,7 +16,7 @@ description: "The Kneebar from Top starts in Side Control, Mount or a similar pi
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": "Kneebar from Top",
-  "description": "The Kneebar from Top starts in Side Control, Mount or a similar pin. Hug one leg, step over their body, drop to the mat and pry open the bent knee.",
+  "description": "The Kneebar from Top starts in Side Control, Mount or a similar pin. Hug one leg, step over their body, drop to the mat and open the bent knee slowly.",
   "isPartOf": { "@type": "WebSite", "name": "BJJ Graph", "url": "https://bjjgraph.org" }
 }
 </script>
@@ -181,7 +181,7 @@ The top kneebar serves dual purposes: as a finishing submission and as a positio
 
 - **Leg Isolation Before Commitment**: Securing definitive leg control (typically through leg weave, step-over, or entanglement) BEFORE transitioning bodyweight prevents opponent leg extraction—premature commitment creates scramble opportunities that favor the bottom opponent
 
-- **Graduated Pressure**: Training methodology emphasizes building pressure progressively from 0% to tap threshold over minimum 5-7 seconds; in competition too the last stretch stays slow and stops when the leg is straight
+- **Graduated Pressure**: Training methodology emphasizes building pressure progressively over minimum 5-7 seconds; in competition too the last stretch stays slow and stops when the leg is straight
 
 - **Upper Body Connection Maintenance**: While leg control dominates submission mechanics, maintaining connection through opponent's upper body (chest contact, shoulder pressure, or head control) during entry phases prevents opponent from sitting up or creating defensive angles
 
@@ -213,7 +213,7 @@ The top kneebar serves dual purposes: as a finishing submission and as a positio
 
 - **Spiking or explosive application during training**
   - Consequence: IMMEDIATE INJURY RISK—explosive kneebar application in training causes ACL tears, meniscus damage, and ligament ruptures before partners can tap safely
-  - Correction: Implement mandatory 5-7 second progressive application during all training scenarios—build pressure gradually from 0% to tap threshold, allowing partner continuous opportunity to tap. In competition too, lift slowly and hold when the leg is straight.
+  - Correction: Implement mandatory 5-7 second progressive application during all training scenarios—build pressure gradually until the leg is straight or gives no more, and give your partner time to tap all the way. In competition too, lift slowly and hold when the leg is straight.
 
 - **Abandoning top position prematurely without secure leg control**
   - Consequence: Opponent extracts leg during transition, resulting in scramble situations where opponent may achieve superior position or escape entirely—position loss without submission gain represents failed technique execution
@@ -243,7 +243,7 @@ The top kneebar serves dual purposes: as a finishing submission and as a positio
 
 - **Sit-Up Counter During Entry**: If the attacker has not fully committed to the kneebar position, sitting up and driving weight forward onto them collapses their alignment and can prevent the submission from being established entirely
 
-- **Never Accept the Straightened Leg**: Once the attacker breaks the knee bend defense and achieves a straightened leg with proper fulcrum placement, the submission becomes mechanically inevitable—all defensive effort must focus on maintaining knee flexion before this point of no return
+- **Never Accept the Straightened Leg**: Once the attacker breaks the knee bend defense and achieves a straightened leg with proper fulcrum placement, the only answer left is the tap—all defensive effort must go into keeping the knee bent before that
 
 - **Counter-Attack Awareness**: The attacker's commitment to leg control creates opportunities for guard recovery, scrambles to top position, or counter-leg attacks—defense should transition to offense once the immediate submission threat is neutralized
 
@@ -267,7 +267,7 @@ The top kneebar serves dual purposes: as a finishing submission and as a positio
 
 - Sit up and stack weight onto opponent during entry phase to collapse their alignment, then recover to half guard or closed guard by inserting knee shield while they attempt to re-establish position
 
-- Maintain maximum knee bend while rotating your entire body toward the kneebar (rolling with the submission) to relieve pressure and create space—use the rotation to extract your leg or transition to a counter-leg entanglement position
+- Only while the knee is still bent, rotate your entire body toward the kneebar (rolling with the submission) to create space—use the rotation to extract your leg or transition to a counter-leg entanglement position
 
 - Push on opponent's top hip with your free leg while pulling your trapped leg toward your body—the opposing forces create separation that allows leg extraction, then immediately recover guard before opponent can re-establish top control
 

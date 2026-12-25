@@ -57,7 +57,7 @@ description: "For the Kesa Gatame Arm Crush, stay low with your base leg wide. S
     {
       "@type": "HowToStep",
       "name": "Complete the Finish",
-      "text": "Keep your hips where they are and wait for the tap. If they resist, keep the hip fulcrum and add no force or torque. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while the arm crush stays on.",
+      "text": "Keep your hips where they are and wait for the tap. If they resist, keep the hip fulcrum and add no force or torque. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while you hold the arm without any pressure on the elbow.",
       "position": 7
     }
   ],
@@ -201,7 +201,7 @@ Executing the Kesa Gatame Arm Crush requires precise arm isolation and hip posit
 
 - Maintain heavy kesa gatame pressure throughout the entire submission sequence—never sacrifice positional control for the finish
 - Eliminate all slack from the trapped arm before applying hip pressure to the elbow, ensuring maximum force transfer through the fulcrum
-- Use skeletal alignment and body weight rather than muscular effort to generate crushing pressure, allowing sustained application without fatigue
+- Use skeletal alignment rather than muscular effort to build the pressure slowly, which lets you hold it without fatigue
 - Control the wrist with both hands when possible to prevent the opponent from rotating their forearm and relieving elbow pressure
 - Drive the hips forward into the elbow rather than pulling the arm backward, maintaining base and preventing sweeps during the finish
 - Apply pressure gradually and progressively, building the crush over several seconds rather than jerking or spiking for safety and control
@@ -238,7 +238,7 @@ Executing the Kesa Gatame Arm Crush requires precise arm isolation and hip posit
 4. **Seat the Elbow Against Your Hip**: Walk the opponent's elbow into position so that the back of their elbow joint sits directly against your hip bone or the crest of your iliac bone. This creates the fulcrum point that the entire submission depends upon. Adjust your hip position if needed to ensure bone-on-bone contact at the elbow. (Timing: 1-3 seconds of precise placement)
 5. **Lock the Arm Tight Against Your Body**: Clamp the opponent's arm tightly against your torso by squeezing your elbows together and pulling the wrist firmly into your chest. There should be zero slack—the arm must be completely immobilized against your body with the elbow locked onto your hip fulcrum. This is the point of no return for the opponent. (Timing: 1-2 seconds to secure)
 6. **Apply Hip Drive and Arch**: Drive your hips forward into the back of the opponent's elbow while simultaneously pulling their wrist toward your chest and slightly arching your upper back. Your hip is the fulcrum behind the elbow joint. Move slowly, over 2-3 seconds or more. When the arm is straight (if it already is, do not push at all) or gives no more before that, hold there and wait for the tap. (Timing: 2-4 seconds, slowly, then hold)
-7. **Complete the Finish**: Keep your hips where they are and wait for the tap. If they resist, keep the hip fulcrum and add no force or torque. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while the arm crush stays on. (Timing: Hold; let go at once at the tap)
+7. **Complete the Finish**: Keep your hips where they are and wait for the tap. If they resist, keep the hip fulcrum and add no force or torque. Keep your base stable throughout—if they attempt to bridge or roll, your wide-posted base leg prevents the escape while you hold the arm without any pressure on the elbow. (Timing: Hold; let go at once at the tap)
 
 
 </section>
@@ -294,7 +294,7 @@ Executing the Kesa Gatame Arm Crush requires precise arm isolation and hip posit
 ### 4. Applying the crush explosively with a sudden jerk rather than progressive pressure
 
 - **Consequence**: Risk of serious elbow injury to training partner, potential ligament damage before they can tap, and loss of training partners due to unsafe application
-- **Correction**: Build pressure gradually over 2-3 seconds through steady hip drive, giving the opponent adequate time to recognize the submission and tap safely
+- **Correction**: Move your hips slowly, over 2-3 seconds or more, and stop when the arm is straight or gives no more, giving the opponent adequate time to recognize the submission and tap safely
 
 ### 5. Sitting up tall to get leverage for the arm crush rather than staying low and heavy
 

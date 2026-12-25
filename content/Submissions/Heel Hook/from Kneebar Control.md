@@ -118,7 +118,7 @@ The heel hook from kneebar control exploits a fundamental defensive dilemma in t
 
 This transition represents a core concept in systematic leg lock play: submissions exist in chains rather than isolation. The attacker reads defensive reactions and redirects to whichever attack the defense creates. From kneebar control, the grip change is mechanically straightforward — shifting from arms hugging the leg across the torso to hands cupping the heel with rotational control — but the attacking vector changes dramatically from linear extension to rotational torsion against the knee's ligamentous structures.
 
-The danger level escalates significantly with this transition. A kneebar can already injure the knee before pain comes. A heel hook adds rotation, which loads the ACL, MCL, and LCL at once, and the damage often occurs before the defender perceives pain. This makes the heel hook from kneebar control one of the most dangerous transitions in grappling, demanding strict adherence to safety protocols during training.
+The danger level escalates significantly with this transition. A kneebar can already injure the knee before pain comes. A heel hook adds rotation, which loads the ACL, MCL, and LCL at once, and the damage often occurs before the defender perceives pain. This makes the heel hook from kneebar control one of the most dangerous transitions in grappling, demanding strict adherence to safety protocols.
 
 **Starting Position**: [[Positions/Kneebar Control]] · **From**: [[Positions/Kneebar Control]] (Bottom)
 
@@ -202,7 +202,7 @@ The danger level escalates significantly with this transition. A kneebar can alr
 
 - Control the opponent's hip rotation to prevent them from spinning with the heel hook torque and relieving pressure
 
-- Apply rotational force progressively and slowly — the heel hook finishes with minimal visible movement but devastating structural force
+- Apply rotational force progressively and slowly — a heel hook needs almost no movement, and stops when the slack is gone
 
 - Use the constant kneebar threat to dictate the opponent's defensive posture and keep them reactive
 
@@ -236,7 +236,7 @@ The danger level escalates significantly with this transition. A kneebar can alr
 
 - **Applying explosive rotational force instead of slow progressive pressure**
   - Consequence: Causes ligament damage before the opponent can tap, potentially causing career-ending ACL or MCL tears that could have been prevented
-  - Correction: Apply rotation over 3-5 seconds minimum. The finish requires less force than most practitioners expect — slow, steady torque is both safer and more mechanically efficient
+  - Correction: Apply rotation over 3-5 seconds minimum and stop when the slack is gone. The finish requires less force than most practitioners expect — slow, steady torque is both safer and more mechanically efficient
 
 - **Cupping the toes or ball of the foot instead of securing the heel bone**
   - Consequence: Insufficient rotational leverage on the knee because force dissipates through the ankle joint rather than transmitting directly to the knee ligaments

@@ -77,7 +77,7 @@ description: "In Ushiro Ashi, the Heel Hook needs a compact grip because their h
       "name": "What anatomical structures does the heel hook from ushiro ashi-garami primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The heel hook attacks the knee ligaments through rotational force transmitted via the heel and ankle complex. The primary targets are the medial collateral ligament (MCL) and lateral collateral ligament (LCL), with secondary risk to the meniscus and anterior cruciate ligament (ACL). The rotational mechanism twists the tibia relative to the femur, stressing these structures beyond their normal range of motion. This is particularly dangerous because these ligaments provide minimal pain warning before catastrophic failure."
+        "text": "The heel hook attacks the knee ligaments through rotational force transmitted via the heel and ankle complex. The primary targets are the medial collateral ligament (MCL) and lateral collateral ligament (LCL), with secondary risk to the meniscus and anterior cruciate ligament (ACL). The rotational mechanism twists the tibia relative to the femur, and past the little turn that a knee allows, these structures tear. This is particularly dangerous because these ligaments provide minimal pain warning before catastrophic failure."
       }
     },
     {
@@ -278,7 +278,7 @@ Executing the heel hook from ushiro ashi-garami demands precise mechanical adjus
 4. **Seat the heel hook grip**: Place the blade of your wrist directly behind the opponent's Achilles tendon with your fingers curling around the heel toward the toes. In the ushiro configuration, this grip often requires a more compact arm position with your elbow closer to your own hip than in standard variations. Ensure the grip is deep and secure before proceeding to rotation. (Timing: 1-2 seconds)
 5. **Lock the secondary control grip**: Secure your free hand over your gripping hand in a gable grip or S-grip configuration, or clasp around the opponent's foot to prevent them from pulling the heel free. This secondary grip transforms the single-hand heel hook into a two-handed finishing mechanism with dramatically increased rotational control and power transmission. (Timing: 1 second)
 6. **Align hips for rotational force**: Angle your hips so they face perpendicular to the opponent's shin line, creating the mechanical pathway for rotational force to travel through the heel, ankle, and into the knee ligaments. In the reversed configuration, this often means your hips are more parallel to the opponent's body than in standard heel hooks. Pull your elbows tight to your torso to create a unified rotating structure. (Timing: 1-2 seconds)
-7. **Apply controlled rotational force**: Rotate your entire upper body as a single unit, turning your shoulders and hips together while maintaining the heel hook grip locked against your chest. Turn slowly, and only until the slack is gone: then hold there and wait for the tap. The rotation should come from your core and hip turn rather than arm twisting. Stop immediately upon any tap signal or sign of distress from the opponent. (Timing: 2-4 seconds, extremely slow and progressive)
+7. **Apply controlled rotational force**: Rotate your entire upper body as a single unit, turning your shoulders and hips together while maintaining the heel hook grip locked against your chest. Turn slowly, and only until the slack is gone: then hold there and wait for the tap. The rotation should come from your core and hip turn rather than arm twisting. Stop immediately upon any tap signal or sign of distress from the opponent. (Timing: At least 5-7 seconds, then hold)
 
 
 </section>
@@ -325,7 +325,7 @@ Executing the heel hook from ushiro ashi-garami demands precise mechanical adjus
 ### 2. Applying explosive or jerking rotational force rather than slow progressive pressure
 
 - **Consequence**: Extreme risk of catastrophic knee injury to training partner as ligaments fail without adequate pain warning, and loss of control over the finishing sequence
-- **Correction**: Apply rotation progressively over 2-4 seconds through controlled body rotation, pausing frequently to allow the opponent time to recognize danger and tap
+- **Correction**: Turn slowly, over at least 5-7 seconds, with your whole body. Stop as soon as the slack is gone, hold there and wait for the tap
 
 ### 3. Lifting hips away from the opponent's trapped leg to reach for heel grips at distance
 
@@ -367,10 +367,10 @@ Partner provides progressive grip defense while you work to expose the heel and 
 With trusted training partner who understands leg lock safety, practice the complete finishing sequence including slow, progressive rotational force application. Partner taps early to establish communication protocols. Focus on generating rotation through body turn rather than arm twisting, and on immediate release upon any tap signal.
 
 **Phase 4: Positional Sparring Integration** - Live application from ushiro ashi-garami with full defensive resistance
-Begin from established ushiro ashi-garami with partner providing full defensive resistance including grip fighting, inversion escapes, and counter-entanglement attempts. Practice the complete attack chain from position consolidation through finishing, with emphasis on recognizing when to pursue the heel hook versus transition to alternative attacks or positions.
+Begin from established ushiro ashi-garami with partner providing full defensive resistance including grip fighting, inversion escapes, and counter-entanglement attempts. Practice the complete attack chain from position consolidation through finishing, with emphasis on recognizing when to pursue the heel hook versus transition to alternative attacks or positions. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 **Phase 5: Transition Chain Development** - Integrating ushiro heel hook into complete leg lock system
-Incorporate the ushiro heel hook into broader positional sparring starting from various guard positions. Practice flowing between standard ashi positions and ushiro as opponents invert, maintaining offensive pressure throughout transitions. Develop the ability to recognize and capitalize on ushiro finishing opportunities within live scrambles.
+Incorporate the ushiro heel hook into broader positional sparring starting from various guard positions. Practice flowing between standard ashi positions and ushiro as opponents invert, maintaining offensive pressure throughout transitions. Develop the ability to recognize and capitalize on ushiro finishing opportunities within live scrambles. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

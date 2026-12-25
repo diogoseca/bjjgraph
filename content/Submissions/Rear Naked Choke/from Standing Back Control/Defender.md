@@ -67,7 +67,7 @@ description: "Defending the Rear Naked Choke from Standing Back Control means ho
       "name": "When should you tap to a rear naked choke rather than continuing to fight the escape?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap immediately when you feel the figure-four locked behind your head and pressure on both sides of your neck. Tunnel vision or darkening mean you are already late. In training, there is no benefit to fighting a fully locked blood choke — loss of consciousness occurs within 4-10 seconds and continuing to fight risks going unconscious without tapping. Tap early, learn from the positional failure, and drill the earlier defensive windows."
+        "text": "Tap immediately when you feel the figure-four locked behind your head and pressure on both sides of your neck. Tunnel vision or darkening mean you are already late. There is no benefit to fighting a fully locked blood choke — loss of consciousness occurs within 4-10 seconds and continuing to fight risks going unconscious without tapping. Tap early, learn from the positional failure, and drill the earlier defensive windows."
       }
     },
     {
@@ -99,7 +99,7 @@ description: "Defending the Rear Naked Choke from Standing Back Control means ho
       "name": "Standing RNC: their arm is deep and reaching for the bicep, what is your last defensive window?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "This is the final critical window before the choke becomes structurally locked. Use both hands to attack the wrist of the choking arm, pulling it away from the bicep connection point. Simultaneously shrug your near shoulder up into the crook of the choking arm elbow to create space and reduce arterial compression. If you cannot prevent the hand-to-bicep connection within 1-2 seconds, immediately initiate a controlled drop while continuing to fight the grip — the angle change during descent may create enough slack to prevent the full lock."
+        "text": "This is the final critical window before the choke becomes structurally locked. Use both hands to attack the wrist of the choking arm, pulling it away from the bicep connection point. Simultaneously shrug your near shoulder up into the crook of the choking arm elbow to create space and reduce arterial compression. If you cannot prevent the hand-to-bicep connection within 1-2 seconds, tap where you stand. Do not drop now: your own weight would hang on the choke."
       }
     }
   ]
@@ -240,7 +240,7 @@ Defending the rear naked choke from standing back control is one of the most urg
 - Fight the choking arm with two-on-one grip control, never let it slide under your chin unchallenged
 - Create space through hip movement and direction changes that exploit the inherent instability of standing
 - Address the harness grip systematically — reduce control points before attempting major positional escapes
-- If escape is not immediately available, control the descent to turtle or guard rather than being taken down on the attacker's terms
+- If escape is not immediately available and the choke is not yet locked, control the descent to turtle or guard rather than being taken down on the attacker's terms
 
 
 </section>
@@ -272,7 +272,7 @@ Defending the rear naked choke from standing back control is one of the most urg
 - **When to use**: When the attacker's lower body control is weak — no hooks or only one hook engaged
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Eliminates back exposure entirely, transitions to clinch or guard position
-- **Risk**: If harness grip is still strong, the turn can tighten the choke rather than create escape
+- **Risk**: If harness grip is still strong, the turn can tighten the choke rather than create escape; once the figure-four locks, tap
 
 ### 4. Controlled drop to turtle position
 
@@ -349,16 +349,16 @@ Successfully strip the harness grip, turn to face the opponent, and pull them in
 <p class="section-subtitle">How do you train defense against Rear Naked Choke from Standing Back Control?</p>
 
 **Phase 1: Shell Defense and Tap Recognition** - Building the defensive hand position and recognizing when to tap
-Partner slowly applies the RNC from standing back control. Practice maintaining the defensive shell, identifying when the choke is locked versus when it can still be defended. Tap at appropriate moments. Focus on calm breathing and pressure awareness rather than escape. 20 slow repetitions.
+Partner slowly sets the RNC from standing back control, without squeezing. Practice maintaining the defensive shell, and tap at the moment the figure-four locks. Focus on calm breathing and on that moment rather than on escape. 20 slow repetitions.
 
 **Phase 2: Grips and Arm Stripping** - Two-on-one grip strips and hand fighting sequences
 Partner attempts to thread the choking arm at moderate resistance. Practice the timing and mechanics of two-on-one grip strips, redirecting the choking arm, and resetting the defensive shell after each strip. 15 repetitions per side focusing on grip strip direction and timing.
 
 **Phase 3: Escape Sequences Under Resistance** - Full escape paths from grip strip to positional recovery
-Partner applies standing back control with RNC intent at 50-75% resistance. Practice full escape chains: shell defense to grip strip to hip turn and face, and shell defense to controlled descent to turtle to guard recovery. 10 repetitions of each pathway with increasing resistance.
+Partner holds standing back control at 50-75% resistance and sets the RNC without squeezing. Practice full escape chains: shell defense to grip strip to hip turn and face, and shell defense to controlled descent to turtle to guard recovery. 10 repetitions of each pathway with increasing resistance.
 
 **Phase 4: Live Positional Sparring** - Real-time defensive decision making under full pressure
-Full resistance positional rounds starting from standing back control. Defender works to escape or neutralize the choke, attacker works for the finish. 2-minute rounds resetting on submission or complete escape. Focus on applying the defensive sequence under genuine pressure while maintaining composure and recognizing tap moments.
+Full resistance positional rounds starting from standing back control. Defender works to escape or neutralize the choke, attacker works for the finish and closes the choke slowly. 2-minute rounds resetting on submission or complete escape. Focus on applying the defensive sequence under genuine pressure while staying calm, and tap when the figure-four locks.
 
 
 

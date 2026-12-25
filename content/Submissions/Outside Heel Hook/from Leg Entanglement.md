@@ -183,7 +183,7 @@ This technique carries extreme injury risk because knee ligaments provide minima
 
 - Maintain outside leg positioning by threading your far leg across the opponent's hip line to prevent them from turning into you and neutralizing the rotational angle
 
-- Apply rotational force progressively in a controlled arc over 5-7 seconds minimum in training - never jerk, snap, or suddenly accelerate the rotation on the heel
+- Apply rotational force progressively in a controlled arc over 5-7 seconds minimum - never jerk, snap, or suddenly accelerate the rotation on the heel
 
 - Clamp your knees together around the trapped leg to isolate the knee joint and prevent the opponent from spinning or rotating their leg to relieve torsional pressure
 
@@ -288,7 +288,7 @@ This technique carries extreme injury risk because knee ligaments provide minima
 **Backstep to Outside Heel Hook**: Transitioning from an inside ashi garami position by backstepping over the opponent's leg to establish the outside angle. The backstep movement naturally repositions your body for outward rotation on the heel. Requires releasing the inside hook momentarily and re-establishing control on the outside. (When to use: When the inside heel hook is being defended and the opponent is hiding the inside angle, making the backstep to outside a higher percentage option)
 
 
-**Rolling Outside Hook from Neutral Exchange**: From a neutral 50-50 or scramble position, barrel rolling to expose the outside heel by rotating your entire body around the opponent's trapped leg. The rolling motion creates the outside angle while maintaining heel cup control throughout the transition. Requires strong grip retention during the roll. (When to use: During dynamic exchanges where neither player has established dominant positioning, using the roll to create the outside angle from a neutral entanglement)
+**Rolling Outside Hook from Neutral Exchange**: From a neutral 50-50 or scramble position, barrel rolling to expose the outside heel by rotating your entire body around the opponent's trapped leg. The rolling motion creates the outside angle. Hold the heel without turning it while you roll, let go if you cannot keep up, and turn it slowly only once you both lie still. (When to use: During dynamic exchanges where neither player has established dominant positioning, using the roll to create the outside angle from a neutral entanglement)
 
 
 

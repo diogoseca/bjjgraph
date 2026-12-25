@@ -250,7 +250,7 @@ From a strategic perspective, this submission addresses the primary weakness of 
 
 - Clasp hands in prayer grip to prevent extension, then rotate your trapped arm in small circles toward your own hip to create extraction angle while walking your base backward
 
-- Roll through the belly down rotation in the same direction as the attacker to create a scramble, using the momentary chaos to pull your arm free and recover to combat base
+- While your elbow is still bent, roll through the belly down rotation in the same direction as the attacker to create a scramble, using the momentary chaos to pull your arm free and recover to combat base
 
 
 </section>

@@ -51,7 +51,7 @@ description: "The Heel Hook from Ashi Garami is taken when a chance opens, not f
     {
       "@type": "HowToStep",
       "name": "Initiate progressive hip rotation",
-      "text": "Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped knee while maintaining the foot clamped to your chest. The rotation must be gradual and progressive over five to seven seconds minimum in training, generating twisting force through the tibia into the knee ligaments.",
+      "text": "Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped knee while maintaining the foot clamped to your chest. The rotation must be gradual and progressive over five to seven seconds minimum, in competition too, generating twisting force through the tibia into the knee ligaments.",
       "position": 6
     },
     {
@@ -323,7 +323,7 @@ Attacking the heel hook from outside Ashi Garami requires understanding that thi
 3. **Capture the heel**: Thread your primary hand from the outside of the opponent's foot underneath the Achilles tendon, cupping the heel bone so it sits firmly in the crook of your wrist. The palm wraps the calcaneus, not the forefoot or toes, establishing the primary connection point for transmitting rotational force into the knee joint. (Timing: 1-2 seconds)
 4. **Establish figure-four grip**: Lock a figure-four grip by clasping your free hand around the wrist of your heel-gripping hand, creating a closed loop around the opponent's heel and lower leg that resists stripping from multiple angles and provides mechanical advantage for controlled rotation without muscular fatigue. (Timing: 1 second)
 5. **Clamp foot to chest and control knee line**: Pull the captured foot tight against your sternum, eliminating all space between the foot and your torso. Simultaneously pinch your knees together firmly around the opponent's thigh to control the knee line, creating a fulcrum point that prevents their knee from rotating freely with the heel hook pressure. (Timing: 1 second)
-6. **Initiate progressive hip rotation**: Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped knee while maintaining the foot clamped to your chest. The rotation must be gradual and progressive over five to seven seconds minimum in training, generating twisting force through the tibia into the knee ligaments. (Timing: 5-7 seconds minimum in training)
+6. **Initiate progressive hip rotation**: Begin slow, controlled rotation by turning your hips and shoulders away from the opponent's trapped knee while maintaining the foot clamped to your chest. The rotation must be gradual and progressive over five to seven seconds minimum, in competition too, generating twisting force through the tibia into the knee ligaments. (Timing: At least 5-7 seconds, until the slack is gone)
 7. **Follow through to finish or advance**: When the slack is gone, stop the rotation, hold, and wait for the tap. If they successfully defend by straightening or stripping, immediately transition the defensive reaction into a positional advancement by threading deeper for Inside Ashi or following their roll to establish Saddle control where finishing percentages increase dramatically. (Timing: 2-4 seconds)
 
 

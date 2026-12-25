@@ -67,7 +67,7 @@ description: "Defending the Loop Choke from Closed Guard means keeping upright i
       "name": "Loop Choke, defending: at what point must you tap?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You should tap immediately when the collar closes on both carotid arteries and you cannot relieve it. Do not wait until the opponent's turning motion is complete. Once the loop is locked with proper depth and the rotation has wrapped the collar circumferentially around your neck, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the loop choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. In training, always err on the side of tapping early."
+        "text": "You should tap immediately when the collar closes on both carotid arteries and you cannot relieve it. Do not wait until the opponent's turning motion is complete. Once the loop is locked with proper depth and the rotation has wrapped the collar circumferentially around your neck, unconsciousness can occur within 8-12 seconds. There is no safe escape window once the loop choke is fully applied with correct mechanics. Continuing to resist a properly locked blood choke risks loss of consciousness, which is far more dangerous than tapping and resetting. Always err on the side of tapping early."
       }
     },
     {
@@ -359,7 +359,7 @@ Strip the deep collar grip early using two-on-one grip breaking before the turn 
 ### 5. Attempting to fight the choke after the loop is fully locked with the turn completed and both grips established
 
 - **Consequence**: A fully locked loop choke produces unconsciousness within 8-12 seconds. Fighting a locked choke risks passing out on the mat, which is far more dangerous than tapping and resetting.
-- **Correction**: Recognize when the choke is fully applied - bilateral neck compression with the collar loop tight and the opponent's rotation complete. Tap immediately and reset. In training, always err on the side of early tapping.
+- **Correction**: Recognize when the choke is fully applied - bilateral neck compression with the collar loop tight and the opponent's rotation complete. Tap immediately and reset. Always err on the side of early tapping.
 
 
 
@@ -378,7 +378,7 @@ From closed guard top, partner repeatedly attempts to break posture and insert t
 Partner establishes the deep collar grip from closed guard but does not apply the choke. Practice stripping the grip using two-on-one control on their wrist, then immediately recovering posture. Progress to defending against the full sequence where partner has both collar grip and head control. Partner provides 50% resistance. Focus on efficiency of the grip break and immediately re-establishing defensive posture.
 
 **Phase 3: Anti-Turning Defense** - Preventing the rotation that forms the choking loop through forward pressure and body positioning
-Partner has the collar grip established and attempts the full turning motion at controlled speed. Practice driving weight forward to prevent the hip escape, walking knees forward to pin their hips, and circling toward the grip side to neutralize the loop angle. Partner applies light finishing pressure when the turn succeeds to create urgency without risk. Build the ability to distinguish between preventable turns and locked chokes requiring a tap.
+Partner has the collar grip established and attempts the full turning motion at controlled speed. Practice driving weight forward to prevent the hip escape, walking knees forward to pin their hips, and circling toward the grip side to neutralize the loop angle. Partner applies light finishing pressure when the turn succeeds and lets go at once at the tap. Build the ability to distinguish between preventable turns and locked chokes requiring a tap.
 
 **Phase 4: Live Defensive Sparring from Closed Guard Top** - Defending the loop choke under full resistance while working toward guard opening and passing
 Start in closed guard top against a partner hunting the loop choke along with other closed guard attacks. Balance guard opening attempts with collar defense, maintaining awareness of the loop choke threat throughout your passing sequence. Partner uses full resistance and chains the loop choke with hip bump sweeps, cross collar chokes, and guillotine threats. Track how often you prevent the grip versus how often the choke reaches the turning phase.

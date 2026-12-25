@@ -67,7 +67,7 @@ description: "Defend against the Kimura from Twister Side Control. Recognition c
       "name": "What is the safest way to tap when caught in the Kimura from Twister Side Control?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Tap as soon as you feel rotational pressure you cannot defend, before pain becomes severe. Use your free hand to tap rapidly on the attacker's body, the mat, or your own body. If your free hand is trapped, use verbal tapping by clearly saying 'tap' multiple times, or tap with your feet on the mat. Do not try to tough it out or wait for pain, as the lateral angle generates significant torque quickly and shoulder injuries can occur with minimal warning. The leg entanglement means you cannot roll to relieve pressure, so tap early."
+        "text": "Tap as soon as you feel rotational pressure you cannot defend, before any pain. Use your free hand to tap rapidly on the attacker's body, the mat, or your own body. If your free hand is trapped, use verbal tapping by clearly saying 'tap' multiple times, or tap with your feet on the mat. Do not try to tough it out or wait for pain, as the lateral angle generates significant torque quickly and shoulder injuries can occur with minimal warning. The leg entanglement means you cannot roll to relieve pressure, so tap early."
       }
     },
     {
@@ -352,7 +352,7 @@ Partner establishes Twister Side Control and slowly reaches for the Kimura grip 
 Partner attempts the Kimura setup at 50% resistance. Practice timing bridge and hip escape movements to the moment the attacker releases shoulder pressure. Develop feel for the brief control gap and train the coordination of bridging, hip escaping, and re-guarding as one fluid sequence.
 
 **Phase 3: Emergency Defense Drilling** - Defending from a locked figure-four position
-Partner establishes a full figure-four grip from Twister Side Control. Practice gripping your own shorts or thigh as an anchor, then systematically working to straighten the arm and break the figure-four. Build the muscle memory for late-stage defense including knowing when to tap rather than risk injury.
+Partner establishes a full figure-four grip from Twister Side Control. Practice gripping your own shorts or thigh as an anchor, then systematically working to straighten the arm and break the figure-four. Build the muscle memory for late-stage defense including knowing when to tap rather than risk injury. Partner holds the lock still and turns nothing; tap as soon as your grip opens or your shoulder begins to turn.
 
 **Phase 4: Full Resistance Positional Sparring** - Integrating all defensive layers under live conditions
 Positional rounds from Twister Side Control bottom at full resistance. Attacker pursues full submission chains including Kimura. Defender practices the complete defensive hierarchy: recognition, grip prevention, escape timing, emergency defense, and appropriate tapping. Track escape rate versus submission rate across training sessions.

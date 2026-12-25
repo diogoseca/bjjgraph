@@ -382,13 +382,13 @@ Practice inverted guard inversions without a partner, focusing on shoulder base 
 Work the complete entry sequence from inverted guard to heel grip at 30% resistance. Partner stands passively while you practice threading legs, capturing the heel, and transitioning to ashi garami. Focus on grip placement accuracy and smooth continuous motion through each phase without pausing.
 
 **Controlled Finishing Mechanics** - Rotational application and proprioceptive sensitivity development
-From pre-established ashi garami position, practice applying and releasing rotational pressure with extreme control. Partner provides feedback on speed and pressure levels. Build the proprioceptive sensitivity to feel the submission approaching the tap threshold without overshooting into dangerous force levels.
+From pre-established ashi garami position, practice applying and releasing rotational pressure with extreme control. Partner provides feedback on speed and pressure levels. Learn to feel the first firm resistance, and stop there every time.
 
 **Chain Attacks from Inverted** - Integration into broader attack system with moderate resistance
 Practice the full inverted attack sequence including sweep threats that set up the heel hook entry. Work transitions between sweep attempts, heel hooks, kneebars, and ankle locks at 60-80% resistance. Partner provides specific defensive reactions to build real-time decision making under pressure.
 
 **Live Positional Sparring** - Full resistance application and competition readiness
-Begin from inverted guard with partner defending at full competition intensity. Work to complete the heel hook or transition to secondary attacks based on defensive reactions. Review each round for timing decisions, grip quality, and attack chain effectiveness.
+Begin from inverted guard with partner defending at full competition intensity. Work to complete the heel hook or transition to secondary attacks based on defensive reactions. Review each round for timing decisions, grip quality, and attack chain effectiveness. In live rounds too: turn slowly, stop at the first resistance, and let go at the tap.
 
 
 

@@ -77,7 +77,7 @@ description: "The Omoplata from Russian Leg Lasso reuses the leg wound around th
       "name": "What anatomical structures does the omoplata from Russian Leg Lasso primarily attack?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The omoplata primarily attacks the shoulder joint complex, specifically targeting the rotator cuff muscles and tendons, the glenohumeral capsule, and the AC (acromioclavicular) joint. The submission works by internally rotating the humerus past its natural range of motion while the shoulder is pinned in place by the attacker's legs and bodyweight. Secondary stress is placed on the labrum, the cartilage ring that stabilizes the shoulder socket."
+        "text": "The omoplata primarily attacks the shoulder joint complex, specifically targeting the rotator cuff muscles and tendons, the glenohumeral capsule, and the AC (acromioclavicular) joint. The submission works by internally rotating the humerus to the end of its range of motion while the shoulder is pinned in place by the attacker's legs and bodyweight. Secondary stress is placed on the labrum, the cartilage ring that stabilizes the shoulder socket."
       }
     },
     {
@@ -359,10 +359,10 @@ Attacking the omoplata from Russian Leg Lasso leverages the existing lasso confi
 
 <p class="section-subtitle">How might your opponent defend against Omoplata from Russian Leg Lasso?</p>
 
-- **Forward roll escape as attacker sits up** (Effectiveness: High) - Your Response: Secure far hip control immediately upon sitting up, clamping down on belt or pants before applying any finishing pressure. If they initiate the roll, follow them by maintaining leg position and transitioning to the rolling omoplata to reestablish control on the other side. → Leads to [[Positions/Lasso Guard/Russian Leg Lasso]]
+- **Forward roll escape as attacker sits up** (Effectiveness: High) - Your Response: Secure far hip control immediately upon sitting up, clamping down on belt or pants before applying any finishing pressure. If they initiate the roll, follow them without leaning on the shoulder, keeping leg position and transitioning to the rolling omoplata to reestablish control on the other side. → Leads to [[Positions/Lasso Guard/Russian Leg Lasso]]
 - **Posture up and stack weight onto attacker during hip pivot** (Effectiveness: Medium) - Your Response: Angle hips further away to prevent stacking, use non-lasso leg as a frame against their hip, and consider switching to triangle entry if their posture creates the necessary space for your leg to cross their neck instead of their back. → Leads to [[Positions/Lasso Guard/Russian Leg Lasso]]
 - **Pull trapped arm free during lasso-to-omoplata transition** (Effectiveness: Medium) - Your Response: Maintain death grip on sleeve throughout the transition. If the arm begins escaping, immediately switch to triangle setup since the arm extraction creates space for your leg to reposition across their neck. Never release sleeve grip voluntarily during the transition phase. → Leads to [[Positions/Closed Guard]]
-- **Clasp hands together to prevent shoulder rotation during finish** (Effectiveness: Low) - Your Response: Walk hips toward their head to increase the angle, making the clasped hands position unsustainable. Use your near hand to attack the grip by prying fingers or wrist-controlling to break the clasp. Apply steady incremental pressure rather than trying to force through the defense. → Leads to [[Positions/Lasso Guard/Russian Leg Lasso]]
+- **Clasp hands together to prevent shoulder rotation during finish** (Effectiveness: Low) - Your Response: Walk your hips slowly toward their head to a better angle and hold there. Use your near hand to open the clasp by prying the fingers or controlling the wrist. Never force it with the lock: stop the moment it opens, and go on slowly after that. → Leads to [[Positions/Lasso Guard/Russian Leg Lasso]]
 
 
 </section>

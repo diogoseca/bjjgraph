@@ -366,7 +366,7 @@ Turn into the attacker while defending the grip, use your posture and weight to 
 ### 3. Remaining flat on your stomach after the attacker completes the roll instead of immediately working an escape
 
 - **Consequence**: Allows the attacker to achieve the perpendicular angle, lock their legs, and begin applying finishing pressure with maximum leverage on your shoulder
-- **Correction**: The moment you feel the roll complete and legs positioning around your shoulder, immediately begin your escape sequence - either turning in, rolling forward, or posturing up. Static defense from a flat position is the worst-case scenario against this submission.
+- **Correction**: The moment you feel the roll complete and legs positioning around your shoulder, immediately begin your escape sequence - either turning in, rolling forward, or posturing up. Once your shoulder is under pressure and it does not go at once, tap. Static defense from a flat position is the worst-case scenario against this submission.
 
 ### 4. Attempting to roll forward without controlling the direction or timing of the roll
 
@@ -390,7 +390,7 @@ Partner slowly performs rolling omoplata entries from various positions while yo
 Partner initiates rolling omoplata entries at moderate speed while you practice immediate arm retraction and posture recovery. Focus on pulling elbows tight, posturing up, and denying the rolling momentum. Drill from multiple scramble scenarios. Success is measured by preventing the roll from completing rather than escaping after completion.
 
 **Phase 3: Late-Stage Escape Drilling** - Escaping from completed rolling omoplata positions
-Start from the position where the attacker has completed the roll and positioned their legs around your shoulder. Practice forward roll escapes, turn-in escapes, and grip defense (grabbing your own belt or pants). Partner applies progressive resistance from 30% to 70%. Emphasize safe escape mechanics that protect the shoulder joint during the escape attempt.
+Start from the position where the attacker has completed the roll and positioned their legs around your shoulder. Practice forward roll escapes, turn-in escapes, and grip defense (grabbing your own belt or pants). Partner applies progressive resistance from 30% to 70%. Emphasize safe escape mechanics that protect the shoulder joint during the escape attempt. Roll only before your shoulder is under pressure; once it is, tap.
 
 **Phase 4: Live Defensive Integration** - Applying defensive skills during live rolling
 Positional sparring starting from guard situations and scrambles where the attacker is actively seeking rolling omoplata entries. Defend at full intensity, chaining recognition, early prevention, and late-stage escapes as needed. Track your success rate at each defensive stage. Develop the instinct to protect extended arms during scrambles without conscious thought.

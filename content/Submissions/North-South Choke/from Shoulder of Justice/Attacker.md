@@ -51,13 +51,13 @@ description: "The North-South Choke from Shoulder of Justice keeps your chest on
     {
       "@type": "HowToStep",
       "name": "Apply Finishing Squeeze",
-      "text": "Drive your elbows together toward each other while simultaneously dropping your shoulder weight downward and extending your hip sprawl further. The choke compresses both carotid arteries through the combined mechanics of arm squeeze, chest-to-shoulder pressure, and hip extension. Increase pressure progressively and smoothly over three to five seconds, giving your training partner time to recognize the choke and tap.",
+      "text": "Drive your elbows together toward each other while simultaneously dropping your shoulder weight downward and extending your hip sprawl further. The choke compresses both carotid arteries through the combined mechanics of arm squeeze, chest-to-shoulder pressure, and hip extension. Increase pressure progressively and smoothly over three to five seconds, giving your training partner time to recognize the choke and tap. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp or quiet.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Micro-Adjust if Needed",
-      "text": "If the initial squeeze does not produce a tap within several seconds, make micro-adjustments without releasing any pressure. Walk your hips slightly to change the compression angle, tighten the grip closer to the jaw line where arteries are more accessible, or increase your sprawl to drive more body weight through the choking arms. Small positional adjustments often produce significant changes in choke effectiveness without requiring a full reset.",
+      "text": "If they are still fighting after several seconds, the choke is not closed: ease off a little and make small adjustments. Walk your hips slightly to change the compression angle, tighten the grip closer to the jaw line where arteries are more accessible, or sprawl a little further back. Small positional adjustments often produce significant changes in choke effectiveness without requiring a full reset. If they no longer move, adjust nothing: let go and check that they respond.",
       "position": 7
     }
   ],
@@ -109,7 +109,7 @@ description: "The North-South Choke from Shoulder of Justice keeps your chest on
       "name": "What are the immediate signs that you should release the choke during training?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Release the choke immediately upon any tap signal including verbal submission, hand taps on your body, or foot taps on the mat. Release immediately if the opponent goes limp, stops resisting entirely, or shows involuntary movements such as body convulsions. In training, always err on the side of early release. If there is any doubt whether your partner tapped, release and ask rather than holding and waiting for a clearer signal."
+        "text": "Release the choke immediately upon any tap signal including verbal submission, hand taps on your body, or foot taps on the mat. Release immediately if the opponent goes limp, stops resisting entirely, or shows involuntary movements such as body convulsions. Always err on the side of early release. If there is any doubt whether your partner tapped, release and ask rather than holding and waiting for a clearer signal."
       }
     },
     {
@@ -315,8 +315,8 @@ Executing the North-South Choke from Shoulder of Justice requires precise timing
 3. **Walk Hips Toward Head**: Take small incremental steps with your hips toward the opponent's head, shifting your weight progressively from a side-control angle toward the north-south angle. Each step should deepen your arm position around the neck while keeping your chest heavy on their torso. Do not lift your hips or create any gap between your body and theirs during this walk—every step maintains or increases pressure. (Timing: 3-5 seconds of incremental hip movement)
 4. **Secure the Gable Grip**: Once your threading arm has passed sufficiently around the neck and past the trachea, bring your free hand to meet it and secure a palm-to-palm gable grip pulled tight against your own chest. The grip should sit at the base of the opponent's jaw near their ear where the carotid arteries are most superficial. Avoid gripping too low on the neck where compression targets the trachea rather than the arteries. (Timing: 1-2 seconds to lock grip securely)
 5. **Complete the North-South Sprawl**: Sprawl your hips past the opponent's head while dropping your chest weight onto their shoulder line. Your body should arrive in line with theirs, facing the other way, with your head positioned near their far hip. Maintain the gable grip tight to your chest throughout the entire sprawl movement to prevent any gap between your arm and their neck that would relieve arterial compression. (Timing: 1-2 seconds for the sprawl completion)
-6. **Apply Finishing Squeeze**: Drive your elbows together toward each other while simultaneously dropping your shoulder weight downward and extending your hip sprawl further. The choke compresses both carotid arteries through the combined mechanics of arm squeeze, chest-to-shoulder pressure, and hip extension. Increase pressure progressively and smoothly over three to five seconds, giving your training partner time to recognize the choke and tap. (Timing: 3-5 seconds of progressive squeeze)
-7. **Micro-Adjust if Needed**: If the initial squeeze does not produce a tap within several seconds, make micro-adjustments without releasing any pressure. Walk your hips slightly to change the compression angle, tighten the grip closer to the jaw line where arteries are more accessible, or increase your sprawl to drive more body weight through the choking arms. Small positional adjustments often produce significant changes in choke effectiveness without requiring a full reset. (Timing: Ongoing adjustments as needed)
+6. **Apply Finishing Squeeze**: Drive your elbows together toward each other while simultaneously dropping your shoulder weight downward and extending your hip sprawl further. The choke compresses both carotid arteries through the combined mechanics of arm squeeze, chest-to-shoulder pressure, and hip extension. Increase pressure progressively and smoothly over three to five seconds, giving your training partner time to recognize the choke and tap. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp or quiet. (Timing: 3-5 seconds of progressive squeeze)
+7. **Micro-Adjust if Needed**: If they are still fighting after several seconds, the choke is not closed: ease off a little and make small adjustments. Walk your hips slightly to change the compression angle, tighten the grip closer to the jaw line where arteries are more accessible, or sprawl a little further back. Small positional adjustments often produce significant changes in choke effectiveness without requiring a full reset. If they no longer move, adjust nothing: let go and check that they respond. (Timing: Ongoing adjustments as needed)
 
 
 </section>

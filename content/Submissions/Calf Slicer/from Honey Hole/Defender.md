@@ -27,7 +27,7 @@ description: "Defending the Calf Slicer from Honey Hole starts when their hands 
     {
       "@type": "HowToStep",
       "name": "Hip rotation toward attacker to reduce compression angle",
-      "text": "When the fold has partially progressed but attacker has not yet engaged full hip drive If successful: Changes the angle of the shin fulcrum reducing compression effectiveness, buying time for further defense",
+      "text": "As their hands change to your foot, before it is folded. Once the foot is folded, do not turn on the bent knee: tap If successful: Changes the angle of the shin fulcrum reducing compression effectiveness, so that you can straighten the leg",
       "position": 2
     },
     {
@@ -69,7 +69,7 @@ description: "Defending the Calf Slicer from Honey Hole starts when their hands 
       "name": "What defensive options are available against the calf slicer from Honey Hole?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary defense is explosive leg straightening the instant you recognize the grip transition from heel to foot. This prevents the fold that creates the compression. Secondary defense is hip rotation toward the attacker to reduce the compression angle of the shin fulcrum. If these fail, attempt full leg extraction during the grip transition window to recover guard. If the fold progresses past midpoint with hip drive engaged, all mechanical defenses are effectively exhausted and tapping immediately is the appropriate response."
+        "text": "The primary defense is explosive leg straightening the instant you recognize the grip transition from heel to foot. This prevents the fold that creates the compression. Before the foot is folded you can also rotate your hips toward the attacker, or pull the whole leg out while their hands change grip. Once the foot is folded, make one try at most to straighten the leg, and tap if the fold does not open at once."
       }
     },
     {
@@ -172,7 +172,7 @@ description: "Defending the Calf Slicer from Honey Hole starts when their hands 
 
 <section id="overview" class="content-section">
 
-Defending the calf slicer from Honey Hole requires immediate recognition of the grip transition from heel hook to foot control. When the attacker shifts from hunting your heel to folding your foot, you have a brief window to straighten your leg and resist the compression before full mechanical advantage is established. The primary danger lies in the rapid onset of tissue damage once the fold reaches critical depth, making early recognition and explosive response essential. If the fold progresses past the midpoint with the attacker's hips engaged, tapping immediately is the safest response to prevent serious calf muscle tears or Achilles tendon damage. Your defensive strategy must prioritize prevention over late-stage escape, because once the compression is locked, escape attempts risk accelerating the injury.
+Defending the calf slicer from Honey Hole requires immediate recognition of the grip transition from heel hook to foot control. When the attacker shifts from hunting your heel to folding your foot, you have a brief window to straighten your leg and resist the compression before full mechanical advantage is established. The primary danger lies in the rapid onset of tissue damage once the fold reaches critical depth, making early recognition and a quick response essential. If you cannot straighten the leg at once, tapping immediately is the safest response to prevent serious calf muscle tears or Achilles tendon damage. Your defensive strategy must prioritize prevention over late-stage escape, because once the compression is locked, escape attempts risk accelerating the injury.
 
 **Opponent's Starting Position**: [[Positions/Ashi Garami/Honey Hole]] (Top)
 
@@ -249,9 +249,9 @@ Defending the calf slicer from Honey Hole requires immediate recognition of the 
 
 ### 2. Hip rotation toward attacker to reduce compression angle
 
-- **When to use**: When the fold has partially progressed but attacker has not yet engaged full hip drive
+- **When to use**: As their hands change to your foot, before it is folded. Once the foot is folded, do not turn on the bent knee: tap
 - **Targets**: [[Positions/Ashi Garami/Honey Hole]]
-- **If successful**: Changes the angle of the shin fulcrum reducing compression effectiveness, buying time for further defense
+- **If successful**: Changes the angle of the shin fulcrum reducing compression effectiveness, so that you can straighten the leg
 - **Risk**: Rotation may tighten the triangle on your thigh and can worsen position if attacker follows your movement
 
 ### 3. Full leg extraction and guard pull during grip transition

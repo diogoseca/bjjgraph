@@ -51,13 +51,13 @@ description: "Baseball Bat Choke from Knee on Belly: while they fight your knee 
     {
       "@type": "HowToStep",
       "name": "Complete spin and drop chest to mat",
-      "text": "Finish the rotation by landing on the far side of the opponent with your chest pressed to the mat. Your body should be perpendicular or nearly opposite to the opponent's body. Drop your weight low and sprawl your legs back to create maximum downward and rotational pressure. The completed spin should produce immediate bilateral carotid compression through the tightened collar.",
+      "text": "Finish the rotation by landing on the far side of the opponent with your chest pressed to the mat. Your body should be perpendicular or nearly opposite to the opponent's body. Settle your weight low and move your legs back slowly: the spin has already tightened the collar. Once both sides of the neck are closed, hold and add nothing.",
       "position": 6
     },
     {
       "@type": "HowToStep",
       "name": "Fine-tune finish pressure",
-      "text": "If the choke is not immediately producing a tap, make micro-adjustments: walk your hips slightly away from the opponent to increase torsion, press your forehead to the mat to lower your center of gravity, or pull your elbows slightly toward your hips to cinch the collar tighter. Avoid pulling upward with your arms — all finishing pressure comes from body position and gravity, not arm strength.",
+      "text": "If they are still fighting, the choke is not closed yet. Make small adjustments: walk your hips slightly away from the opponent to take the last slack out of the collar, press your forehead to the mat to lower your center of gravity, or pull your elbows slightly toward your hips to cinch the collar tighter. Avoid pulling upward with your arms — all finishing pressure comes from body position and gravity, not arm strength. Let go of the collar at once at the tap, or if they go limp or quiet.",
       "position": 7
     }
   ],
@@ -101,7 +101,7 @@ description: "Baseball Bat Choke from Knee on Belly: while they fight your knee 
       "name": "Baseball Bat Choke in training: how do you apply it safely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The spin must be controlled and progressive, never explosive or jerking. Apply the choke over 3-5 seconds minimum in training. Because this is a blood choke, unconsciousness can occur within seconds of full engagement — monitor your partner's responsiveness continuously. Release immediately upon any tap signal including verbal tap, hand tap, foot tap, or any loss of muscle tension. After release, allow your partner to recover in a side-lying position and confirm verbal responsiveness before continuing training."
+        "text": "The spin must be controlled and progressive, never explosive or jerking. Apply the choke over 3-5 seconds minimum. Because this is a blood choke, unconsciousness can occur within seconds of full engagement — monitor your partner's responsiveness continuously. Release immediately upon any tap signal including verbal tap, hand tap, foot tap, or any loss of muscle tension. After release, allow your partner to recover in a side-lying position and confirm verbal responsiveness before continuing training."
       }
     },
     {
@@ -278,8 +278,8 @@ Attacking with the Baseball Bat Choke from Knee on Belly exploits the unique pre
 3. **Secure second grip on near-side collar**: With your far hand, grip the near-side collar with a palm-down grip, creating the baseball bat configuration where both hands face the same direction on the collar. This grip should be at approximately collarbone level on the near side. The two grips now form a closed loop around the neck through the collar fabric. (Timing: Secure within 1-2 seconds of first grip before opponent can strip)
 4. **Lock elbows tight to your body**: Before initiating the spin, clamp both elbows tight against your ribcage. This prevents grip slippage during rotation and ensures the collar tightening translates directly into carotid compression. If your elbows flare during the spin, the collar loosens and the choke fails. Think of welding your forearms to your torso. (Timing: Brief pause to confirm grip depth and elbow position)
 5. **Initiate controlled spin toward the far side**: Lift your knee off the opponent's belly and begin rotating your body toward the far side, spinning through north-south position. Your body travels over the opponent's head while your grips remain fixed on the collar. The rotation generates torsion through the gi fabric that cinches the choke. Keep your hips low and maintain forward pressure throughout the spin. (Timing: Smooth 1-2 second rotation, not explosive)
-6. **Complete spin and drop chest to mat**: Finish the rotation by landing on the far side of the opponent with your chest pressed to the mat. Your body should be perpendicular or nearly opposite to the opponent's body. Drop your weight low and sprawl your legs back to create maximum downward and rotational pressure. The completed spin should produce immediate bilateral carotid compression through the tightened collar. (Timing: Choke should engage within 2-3 seconds of completing the spin)
-7. **Fine-tune finish pressure**: If the choke is not immediately producing a tap, make micro-adjustments: walk your hips slightly away from the opponent to increase torsion, press your forehead to the mat to lower your center of gravity, or pull your elbows slightly toward your hips to cinch the collar tighter. Avoid pulling upward with your arms — all finishing pressure comes from body position and gravity, not arm strength. (Timing: Tap should come within 3-5 seconds of final adjustments)
+6. **Complete spin and drop chest to mat**: Finish the rotation by landing on the far side of the opponent with your chest pressed to the mat. Your body should be perpendicular or nearly opposite to the opponent's body. Settle your weight low and move your legs back slowly: the spin has already tightened the collar. Once both sides of the neck are closed, hold and add nothing. (Timing: Land first, then close it slowly)
+7. **Fine-tune finish pressure**: If they are still fighting, the choke is not closed yet. Make small adjustments: walk your hips slightly away from the opponent to take the last slack out of the collar, press your forehead to the mat to lower your center of gravity, or pull your elbows slightly toward your hips to cinch the collar tighter. Avoid pulling upward with your arms — all finishing pressure comes from body position and gravity, not arm strength. Let go of the collar at once at the tap, or if they go limp or quiet. (Timing: Close slowly over 3-5 seconds, then hold for the tap; if limp, let go)
 
 
 </section>
@@ -340,7 +340,7 @@ Attacking with the Baseball Bat Choke from Knee on Belly exploits the unique pre
 ### 5. Staying upright after the spin instead of dropping chest to the mat
 
 - **Consequence**: Without the chest-to-mat pressure, the rotational tightening of the collar is insufficient to close both carotid arteries simultaneously
-- **Correction**: After completing the spin, immediately sprawl and drop your chest flat to the mat. Your body weight pressing downward creates the final torsional force that completes the choke
+- **Correction**: After completing the spin, lower your chest slowly to the mat with your hands still. The spin has already tightened the collar; the low chest only takes out the last slack
 
 ### 6. Attempting to finish by squeezing with arm strength rather than body rotation
 

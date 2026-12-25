@@ -83,7 +83,7 @@ description: "Defend the toe hold from Toe Hold Control. Complete guide to recog
       "name": "Why is maintaining internal knee rotation critical during defense against the toe hold?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Internal knee rotation points the trapped knee toward the opponent, which significantly reduces the rotational leverage available to the ankle joint by changing the angle at which force is applied. External rotation does the opposite—it opens the ankle to maximum rotational vulnerability and can exponentially accelerate submission completion. Using conscious hip internal rotation to maintain this protective alignment throughout the defensive sequence is one of the most important damage mitigation measures while you work on grip breaks and escape."
+        "text": "Internal knee rotation points the trapped knee toward the opponent, which significantly reduces the rotational leverage available to the ankle joint by changing the angle at which force is applied. External rotation does the opposite—it opens the ankle to maximum rotational vulnerability and can exponentially accelerate submission completion. Using conscious hip internal rotation to maintain this protective alignment throughout the defensive sequence is one of the most important damage mitigation measures while you work on grip breaks and escape, all of it before the foot turns."
       }
     },
     {
@@ -178,7 +178,7 @@ description: "Defend the toe hold from Toe Hold Control. Complete guide to recog
 
 <section id="overview" class="content-section">
 
-Defending the toe hold from an established Toe Hold Control position is one of the most time-critical defensive scenarios in the leg lock game, because the attacker has already secured the structural prerequisites for a submission finish. Unlike defending toe hold attempts during transitions where positional instability creates natural escape windows, defending from the established control position requires proactive grip disruption and systematic escape sequencing before rotational pressure reaches dangerous levels. The defender must balance immediate ankle protection through knee orientation and grip fighting with longer-term escape objectives like guard recovery, understanding that the window for successful defense narrows rapidly once the attacker begins the finishing sequence.
+Defending the toe hold from an established Toe Hold Control position is one of the most time-critical defensive scenarios in the leg lock game, because the attacker has already secured the structural prerequisites for a submission finish. Unlike defending toe hold attempts during transitions where positional instability creates natural escape windows, defending from the established control position requires proactive grip disruption and systematic escape sequencing before the foot begins to turn. The defender must balance immediate ankle protection through knee orientation and grip fighting with longer-term escape objectives like guard recovery, understanding that the window for successful defense narrows rapidly once the attacker begins the finishing sequence.
 
 **Opponent's Starting Position**: [[Positions/Toe Hold Control]] (Top)
 
@@ -350,7 +350,7 @@ Partner establishes toe hold grip at 30% resistance while you practice systemati
 Practice full escape sequences from grip break through angular leg extraction to guard recovery. Partner provides progressive resistance through the entire sequence. Include variations: escape to closed guard, escape to 50-50, and escape to open guard. Build the habit of immediate guard recovery after clearing grips rather than resting in a neutral position. 5 complete escape sequences per side at each resistance level.
 
 **Phase 4: Live Positional Defense** - Full resistance defensive sparring from toe hold control bottom with realistic pressure
-Begin from established toe hold control bottom with the training partner working genuine finishing sequences at controlled intensity. Bottom player uses full defensive arsenal including grip breaks, knee management, free leg framing, and escape transitions. Strict tap-early culture enforced. Track escape success rate and identify which defensive sequences work best against your common training partners.
+Begin from established toe hold control bottom with the training partner working genuine finishing sequences at controlled intensity. Bottom player uses full defensive arsenal including grip breaks, knee management, free leg framing, and escape transitions. Strict tap-early culture enforced. Track escape success rate and identify which defensive sequences work best against your common training partners. In live rounds too the attacker stops at the first resistance, and you tap as soon as the foot turns.
 
 
 

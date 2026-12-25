@@ -352,7 +352,7 @@ Partner slowly demonstrates the toe hold setup sequence from Ashi Garami top. Pr
 Partner establishes the cup grip and figure-four at slow speed. Practice stripping the grip at different stages - single hand cup grip, figure-four before knee clamp, and figure-four with knee clamp. Develop the coordination to commit both hands effectively while maintaining awareness of your own leg positioning.
 
 **Phase 3 - Escape Under Pressure** - Executing escape sequences against moderate resistance with correct tap timing
-Partner applies the toe hold at moderate speed with graduated rotational pressure. Practice the full defensive sequence: recognition, prevention attempt, grip strip attempt, leg straightening escape, and rolling escape. Critically, practice tapping at the correct moment when pressure reaches the ankle rather than fighting past the safe threshold.
+Partner closes the grip slowly and does not turn the foot while you escape. Practice the full defensive sequence: recognition, prevention attempt, grip strip attempt, leg straightening escape, and rolling escape. Then partner starts to turn the foot very slowly, and you tap at once: every escape belongs before the foot turns.
 
 **Phase 4 - Integrated Defense in Live Training** - Maintaining offensive Ashi Garami play while defending toe hold counter-attacks
 Full-speed positional sparring from bottom Ashi Garami where the top player actively hunts for toe hold opportunities. Practice maintaining offensive advancement momentum while keeping your hooking foot protected. Develop the split attention required to advance your own position while monitoring and defending the top player's counter-offensive opportunities.

@@ -158,7 +158,7 @@ Strategically, the straight ankle lock from established control serves dual purp
 
 - Secure perpendicular hip alignment before initiating any finishing pressure to maximize mechanical advantage against the ankle joint
 
-- Generate breaking force through posterior chain activation—hip extension and back arch working together—rather than arm strength alone
+- Generate the pressure through posterior chain activation—hip extension and back arch working together—rather than arm strength alone
 
 - Seat the blade of your wrist bone directly against the Achilles tendon to create the sharpest and most effective fulcrum point
 
@@ -262,10 +262,10 @@ Strategically, the straight ankle lock from established control serves dual purp
 **Standard Achilles Crush**: Position the blade of the wrist bone directly against the Achilles tendon with a figure-four or Gable grip, then bridge with hip extension and back arch. The bony wrist edge creates a sharp pressure point that compresses the tendon against the underlying bone. (When to use: Default finishing method when the forearm seats cleanly behind the ankle and the foot is clamped tight to the chest)
 
 
-**Belly-Down Ankle Lock Finish**: After establishing the standard grip, roll to your stomach while maintaining the ankle grip and leg control. The prone position allows gravity-assisted pressure and prevents the defender from sitting up to fight grips. Finish by extending the hips into the mat while pulling the heel toward your chest. (When to use: When the defender is actively grip fighting and sitting up, making the standard supine finish difficult to complete)
+**Belly-Down Ankle Lock Finish**: After establishing the standard grip, roll to your stomach while maintaining the ankle grip and leg control. Take the pressure off while you roll, because the foot turns with you. The prone position keeps the defender from sitting up to fight grips and adds your weight, so press even more slowly. Finish by extending the hips into the mat while keeping the heel at your chest, and stop at the first firm resistance. (When to use: When the defender is actively grip fighting and sitting up, making the standard supine finish difficult to complete)
 
 
-**Shoulder Clamp Variation**: Instead of the figure-four grip, clamp the foot between your shoulder and ear while wrapping both arms around the lower leg. This traps the foot higher on your body and creates a different angle of pressure that attacks the ankle ligaments through lateral rotation rather than pure hyperextension. (When to use: When the defender has partially freed their heel from the standard armpit pocket and you need to re-establish control at a higher contact point)
+**Shoulder Clamp Variation**: Instead of the figure-four grip, clamp the foot between your shoulder and ear while wrapping both arms around the lower leg. This traps the foot higher on your body and gives you a second place to clamp it. Pull straight and do not let the foot turn: a turn added to this lock can break the lower leg. (When to use: When the defender has partially freed their heel from the standard armpit pocket and you need to re-establish control at a higher contact point)
 
 
 

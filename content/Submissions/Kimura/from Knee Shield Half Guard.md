@@ -305,7 +305,7 @@ This submission integrates naturally into the Kimura Trap system used extensivel
 
 - Clasp hands in gable grip and drive forward with heavy pressure while walking toward the opponent's head to relieve rotation angle
 
-- Roll toward the kimura direction to relieve rotational shoulder pressure while working to separate the attacker's figure-four connection
+- Before the arm is being turned, roll toward the kimura direction while working to separate the attacker's figure-four connection; once it turns, tap
 
 
 </section>
