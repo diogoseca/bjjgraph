@@ -29710,3 +29710,13 @@ Now the lines lit are the cards in the hand, on every half and in both rulesets,
 **What is lost, on purpose.** The map one could guess at behind a box stands still.
 
 **Price.** About 60 B gzip on the first download.
+
+## v1.427.3 — A page's own description goes out as written (25 Dec 2026)
+
+Quartz's Description plugin puts every description through the rule it needs for text taken from the body: " ..." after a first sentence of 150 characters or more, whether or not anything follows, no sentence after the one that crosses 150, a full stop at the end, no scheme on a link. The descriptions are 140 to 160 characters now, so a complete sentence often reaches 150: 470 of the 4,539 pages closed with "reviewing your rounds. ..." in the search snippet, the share card and the X card. None had lost a word. One more, the old tree page, had got a full stop nobody wrote.
+
+**The change.** `source/quartz.config.ts` puts one step after the plugin's own: a page with a description in its frontmatter gets those words back, unchanged. A page without one keeps the body's rule. `description.ts` is frozen and is not touched. The step stands in the config under the plugin's own name, so the build still has 14 recorded stages.
+
+**What moves in a build**, counted on the kept build of v1.426.0 and on every page's own file, not yet on a new build: 651 HTML files, in the three description tags only: 470 pages, 180 of them written twice (`X.html` and `X/index.html`), and `Tree.html`. 7,803 bytes fewer. The descriptions stay as different from each other as they were, so no census count should move, and none of the 20 pages of the search sample is among them.
+
+**Tests.** `tests/quartz_description_contract.test.mjs` has a case for each of the four things the plugin does to a text, and one that holds the body's rule in place. Two older cases said that an authored text gets a full stop and loses its link's scheme; they say the opposite now, because that was the fault.
