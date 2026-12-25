@@ -116,7 +116,7 @@
       {
         "step_number": 1,
         "action": "Consolidate control",
-        "description": "Ensure your mounted crucifix is secure with maximum pressure on the trapped arm. Shift your weight slightly toward the arm you will maintain control over, preparing your opposite leg for extraction."
+        "description": "Ensure your mounted crucifix is secure and the trapped arm is held firmly, without pressing on the elbow. Shift your weight slightly toward the arm you will maintain control over, preparing your opposite leg for extraction."
       },
       {
         "step_number": 2,
@@ -189,7 +189,7 @@
       {
         "error": "Rushing the transition without consolidating crucifix control first",
         "consequence": "Starting from unstable crucifix means transition fails and opponent escapes to guard or achieves reversal",
-        "correction": "Always verify crucifix is secure with trapped arm under maximum pressure before initiating any transition"
+        "correction": "Always verify crucifix is secure with trapped arm held firmly before initiating any transition"
       },
       {
         "error": "Attempting transition when opponent has active hip movement",

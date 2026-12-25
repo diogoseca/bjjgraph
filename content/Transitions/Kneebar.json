@@ -43,7 +43,7 @@
     "gi": 55,
     "nogi": 55
   },
-  "overview": "The Kneebar is a powerful leg lock attack that hyperextends the knee joint by trapping the opponent's leg between your hips and applying breaking pressure against the natural bend of the knee. From Backside 50-50 Top, the kneebar becomes particularly effective because your knee-line control and positional dominance limit your opponent's defensive options while their extended leg presents an obvious target.\n\nThis submission capitalizes on the inherent vulnerability of the knee joint when isolated and controlled. The attacking practitioner secures the opponent's leg across their hip line, creates a fulcrum point at or just above the knee cap, and applies controlled extension force by arching their hips forward while pulling the ankle toward their chest. The mechanical advantage is substantial when executed correctly, requiring minimal strength; go slowly and stop when the leg is straight or gives no more.\n\nThe kneebar from Backside 50-50 integrates seamlessly into modern leg lock systems as a complementary attack to heel hooks and toe holds. When opponents defend heel hooks effectively by hiding their heel or rotating their knee outward, they often inadvertently straighten their leg, creating the exact configuration needed for kneebar entry. This makes the kneebar an essential tool for creating dilemmas within leg entanglement exchanges, forcing opponents to choose between exposing their heel or extending their leg.",
+  "overview": "The Kneebar is a powerful leg lock attack that hyperextends the knee joint by trapping the opponent's leg between your hips and straightening it slowly against the natural bend of the knee. From Backside 50-50 Top, the kneebar becomes particularly effective because your knee-line control and positional dominance limit your opponent's defensive options while their extended leg presents an obvious target.\n\nThis submission capitalizes on the inherent vulnerability of the knee joint when isolated and controlled. The attacking practitioner secures the opponent's leg across their hip line, creates a fulcrum point at or just above the knee cap, and applies controlled extension force by arching their hips forward while pulling the ankle toward their chest. The mechanical advantage is substantial when executed correctly, requiring minimal strength; go slowly and stop when the leg is straight or gives no more.\n\nThe kneebar from Backside 50-50 integrates seamlessly into modern leg lock systems as a complementary attack to heel hooks and toe holds. When opponents defend heel hooks effectively by hiding their heel or rotating their knee outward, they often inadvertently straighten their leg, creating the exact configuration needed for kneebar entry. This makes the kneebar an essential tool for creating dilemmas within leg entanglement exchanges, forcing opponents to choose between exposing their heel or extending their leg.",
   "conditions": [
     "Established Backside 50-50 Top position with knee-line and hip control",
     "Opponent's target leg is extended or straightening, not deeply bent",
@@ -117,7 +117,7 @@
   "attacker": {
     "name": "Kneebar Attacker",
     "description": "The Kneebar from Backside 50-50 pins their hip first. Lock your legs round the upper thigh, set your hip as the fulcrum and pull the ankle to your chest.",
-    "overview": "The Kneebar is a powerful leg lock attack that hyperextends the knee joint by trapping the opponent's leg between your hips and applying breaking pressure against the natural bend of the knee. From Backside 50-50 Top, the kneebar becomes particularly effective because your knee-line control and positional dominance limit your opponent's defensive options while their extended leg presents an obvious target.\n\nThis submission capitalizes on the inherent vulnerability of the knee joint when isolated and controlled. The attacking practitioner secures the opponent's leg across their hip line, creates a fulcrum point at or just above the knee cap, and applies controlled extension force by arching their hips forward while pulling the ankle toward their chest. The mechanical advantage is substantial when executed correctly, requiring minimal strength; go slowly and stop when the leg is straight or gives no more.\n\nThe kneebar from Backside 50-50 integrates seamlessly into modern leg lock systems as a complementary attack to heel hooks and toe holds. When opponents defend heel hooks effectively by hiding their heel or rotating their knee outward, they often inadvertently straighten their leg, creating the exact configuration needed for kneebar entry. This makes the kneebar an essential tool for creating dilemmas within leg entanglement exchanges, forcing opponents to choose between exposing their heel or extending their leg.",
+    "overview": "The Kneebar is a powerful leg lock attack that hyperextends the knee joint by trapping the opponent's leg between your hips and straightening it slowly against the natural bend of the knee. From Backside 50-50 Top, the kneebar becomes particularly effective because your knee-line control and positional dominance limit your opponent's defensive options while their extended leg presents an obvious target.\n\nThis submission capitalizes on the inherent vulnerability of the knee joint when isolated and controlled. The attacking practitioner secures the opponent's leg across their hip line, creates a fulcrum point at or just above the knee cap, and applies controlled extension force by arching their hips forward while pulling the ankle toward their chest. The mechanical advantage is substantial when executed correctly, requiring minimal strength; go slowly and stop when the leg is straight or gives no more.\n\nThe kneebar from Backside 50-50 integrates seamlessly into modern leg lock systems as a complementary attack to heel hooks and toe holds. When opponents defend heel hooks effectively by hiding their heel or rotating their knee outward, they often inadvertently straighten their leg, creating the exact configuration needed for kneebar entry. This makes the kneebar an essential tool for creating dilemmas within leg entanglement exchanges, forcing opponents to choose between exposing their heel or extending their leg.",
     "key_principles": [
       "Control the hip before attacking the knee - pinning opponent's hip prevents rotation and escape while isolating the leg for attack",
       "Create the fulcrum at or slightly above the kneecap using your hip bone or lower abdomen for maximum mechanical leverage",
@@ -220,7 +220,7 @@
         "correction": "Actively squeeze your knees together throughout the attack. This creates a secondary control mechanism that keeps their leg trapped even if they strip your ankle grip"
       },
       {
-        "error": "Applying breaking pressure too rapidly without control",
+        "error": "Straightening the leg too rapidly without control",
         "consequence": "Serious knee injury risk to training partner. Fast, jerky applications do not allow time for tap and can damage ligaments before opponent can submit",
         "correction": "Apply steady, controlled pressure. Your training partner's safety depends on your control. In competition, controlled pressure is still effective - the leg only has to be straight, and explosive force adds nothing but injury"
       }
@@ -348,7 +348,7 @@
       },
       {
         "question": "They bend the knee sharply and rotate their hip; what should you attack next?",
-        "answer": "A bent knee with hip rotation means the kneebar is no longer viable, but the bend exposes their heel for a heel hook and their foot for a toe hold. Immediately assess which target is more accessible: if the heel is exposed, transition to inside heel hook by securing the heel and applying rotational pressure. If the foot is more available, switch to toe hold. This forced transition is why the kneebar works best as part of a leg lock system rather than an isolated attack.",
+        "answer": "A bent knee with hip rotation means the kneebar is no longer viable, but the bend exposes their heel for a heel hook and their foot for a toe hold. Immediately assess which target is more accessible: if the heel is exposed, transition to inside heel hook by securing the heel and turning it slowly, only until the slack is gone. If the foot is more available, switch to toe hold. This forced transition is why the kneebar works best as part of a leg lock system rather than an isolated attack.",
         "answer_line": "Switch to heel hook or toe hold",
         "distractors": {
           "plausible": [
@@ -362,7 +362,7 @@
       },
       {
         "question": "What direction of force should you apply during the kneebar finish, and why?",
-        "answer": "The primary force vector is forward hip drive combined with upward arching of the back, creating extension pressure against the natural bend of the knee. Your hips push forward toward the opponent while your chest and arms pull the ankle in the opposite direction toward your body. This creates a lever with the fulcrum at the kneecap. The force must be perpendicular to the opponent's thigh axis - angled force dissipates into rotation rather than hyperextension.",
+        "answer": "The primary force vector is forward hip drive against the natural bend of the knee, slowly, until the leg is straight or gives no more. Your hips come forward toward the opponent while your chest and arms pull the ankle in the opposite direction toward your body. This creates a lever with the fulcrum at the kneecap. The force must be perpendicular to the opponent's thigh axis - angled force dissipates into rotation rather than hyperextension.",
         "answer_line": "Hips forward, perpendicular to thigh",
         "distractors": {
           "plausible": [
@@ -398,8 +398,8 @@
     "overview": "Defending the kneebar from Backside 50-50 requires immediate recognition and disciplined defensive responses before the attacker establishes full control. The defender's primary weapon is maintaining a bent knee - a fully extended leg under the attacker's hip control is extremely difficult to save. Early recognition of the attacker's transition from knee-line control to perpendicular body alignment gives you the critical window to implement defensive measures before the fulcrum is established.\n\nThe defender must understand that kneebar defense operates on a timeline: the earlier you react, the higher your success rate. During the attacker's rotation phase, before they establish their leg triangle and fulcrum position, simple knee bending and hip rotation can nullify the attack entirely. Once the attacker has secured your leg across their hips with a proper triangle and fulcrum, your defensive options narrow dramatically and the risk of injury increases. Training yourself to recognize the earliest possible cues and respond with automatic defensive patterns is the foundation of surviving leg lock exchanges in modern grappling.",
     "key_principles": [
       "Bend the knee immediately - a bent knee cannot be hyperextended, making knee flexion your most powerful and universal defensive response against kneebar attacks",
-      "Rotate your hip toward the attacker to align your leg with their extension force, neutralizing the lever mechanics that create hyperextension pressure on the joint",
-      "Fight for hip mobility above all else - if you can move your hips freely, you can always find an angle that defeats the kneebar mechanics regardless of their grip",
+      "While the knee is bent, rotate your hip toward the attacker to align your leg with their extension force, neutralizing the lever mechanics that create hyperextension pressure on the joint",
+      "Fight for hip mobility above all else - while your knee is bent, free hips let you find an angle that takes the kneebar away; once the leg is held straight, tap",
       "Strip ankle grips early before the attacker establishes full control, as their finishing leverage depends on controlling your lower leg against their chest",
       "Never allow your leg to be isolated with a triangle lock around your thigh without immediate defensive action, as this secondary control makes escape exponentially harder",
       "Use your free leg actively as a weapon - boot against their hip, hook their leg, or post on the mat to create the leverage needed for escape"
@@ -434,10 +434,10 @@
       },
       {
         "action": "Grip fight and ankle strip - attack the attacker's hand grips on your ankle to remove their ability to anchor the finish, then extract while their control is compromised",
-        "when_to_use": "When the attacker has position but has not yet applied significant breaking pressure - use the window between control establishment and finish commitment",
+        "when_to_use": "When the attacker has position but your knee is still bent - use the window before they pull the leg straight",
         "targets_outcome": "Backside 50-50/Top",
         "if_successful": "Without ankle control, the attacker cannot maintain the lever needed to finish. You extract your leg and return to entanglement with the kneebar threat removed",
-        "risk": "Grip fighting uses your hands, leaving you unable to frame or post. If the attacker finishes with hip pressure alone despite stripped grips, you have no backup defense"
+        "risk": "Grip fighting uses your hands, leaving you unable to frame or post. If the attacker finishes with hip pressure alone despite stripped grips, you have no backup defense: when the leg is pulled straight and will not bend again at once, tap"
       }
     ],
     "favorable_outcomes": [
@@ -509,7 +509,7 @@
       {
         "question": "They have a deep leg triangle and fulcrum on your kneebar; what is your last resort?",
         "answer": "Roll your body toward the attacker to align your leg with their extension force, eliminating the hyperextension angle. This is a last resort because it concedes position and may lead to a belly-down kneebar if the attacker follows. However, it immediately neutralizes finishing pressure and creates a scramble opportunity. Roll only while the knee is still bent, and commit fully - half-hearted rolls leave you stuck in the worst possible finishing angle. If the leg is straight and will not bend again, tap. After rolling, immediately work to face the attacker and recover guard.",
-        "answer_line": "Roll toward the attacker fully",
+        "answer_line": "Roll in while bent, or else tap",
         "distractors": {
           "plausible": [
             "Grip strip their hands off the ankle",
@@ -558,12 +558,12 @@
       {
         "phase": "Week 3-4",
         "focus": "Defensive option chaining",
-        "description": "Partner increases speed to 50% and begins following your initial defense. Practice chaining knee bend into grip strip into boot and push. When those fail, drill the roll-toward escape. Partner provides progressive resistance, forcing you to use multiple defensive options in sequence rather than relying on any single response."
+        "description": "Partner increases speed to 50% and begins following your initial defense. Practice chaining knee bend into grip strip into boot and push. When those fail, drill the roll-toward escape. Partner resists more from round to round, without straightening the leg, forcing you to use multiple defensive options in sequence rather than relying on any single response."
       },
       {
         "phase": "Week 5-6",
         "focus": "Late-stage defense and escape",
-        "description": "Start with the attacker already in established kneebar position (leg triangle set, fulcrum positioned). Practice escaping from deep control using roll escapes, grip fighting, and hip rotation. Build the ability to survive situations where early defense was missed. Partner applies controlled pressure that increases over time."
+        "description": "Start with the attacker already in established kneebar position (leg triangle set, fulcrum positioned). With the knee still bent, practice escaping from deep control using roll escapes, grip fighting, and hip rotation. Partner holds the position without pressing, then pulls the leg straight slowly, and you tap as soon as it will not bend again."
       },
       {
         "phase": "Week 7+",

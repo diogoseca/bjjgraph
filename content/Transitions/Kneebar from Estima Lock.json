@@ -64,7 +64,7 @@
     },
     {
       "variant_name": "Calf Slicer Combination",
-      "description": "During the transition from Estima Lock to kneebar, if the opponent bends their knee sharply to prevent hyperextension, the attacker threads their shin behind the opponent's calf and triangles their legs to create a calf slicer threat. This forces the opponent to either straighten the leg (allowing the kneebar) or accept the calf compression.",
+      "description": "During the transition from Estima Lock to kneebar, if the opponent bends their knee sharply to prevent hyperextension, the attacker threads their shin behind the opponent's calf and triangles their legs to create a calf slicer threat. This forces the opponent to either straighten the leg (allowing the kneebar) or accept the calf compression. Press slowly, only until the slack is gone, and hold there for the tap.",
       "when_to_use": "When the opponent successfully defends the kneebar by bending their knee deeply, creating a secondary submission threat that forces them back into kneebar vulnerability."
     }
   ],
@@ -419,7 +419,7 @@
         "when_to_use": "When the attacker has established kneebar position but their leg clamp is not yet fully consolidated",
         "targets_outcome": "Open Guard/Top",
         "if_successful": "Breaking the leg clamp removes the primary control mechanism and allows you to extract your leg from the kneebar position entirely",
-        "risk": "Focusing on the leg clamp while the attacker bridges may result in taking hyperextension pressure before completing the escape"
+        "risk": "Focusing on the leg clamp while the attacker bridges may let them pull your leg straight before you complete the escape; if it will not bend again at once, tap"
       },
       {
         "action": "Sit up and establish grips on the attacker's body during the transition window",

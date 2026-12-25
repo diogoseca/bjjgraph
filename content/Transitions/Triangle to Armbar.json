@@ -176,7 +176,7 @@
       {
         "counter": "Opponent pulls their arm back and attempts to posture up explosively",
         "effectiveness": "High",
-        "your_response": "Tighten triangle squeeze immediately and break posture down with head control grips, then wait for their next defensive attempt before re-initiating the transition with better arm isolation",
+        "your_response": "Close your triangle again immediately and break posture down with head control grips, then wait for their next defensive attempt before re-initiating the transition with better arm isolation",
         "targets_outcome": "Triangle Control/Bottom"
       },
       {
@@ -496,7 +496,7 @@
         "when_to_use": "When the opponent has completed the pivot and is attempting to fall back for the finish, as a last-resort delay tactic",
         "targets_outcome": "Triangle Control/Bottom",
         "if_successful": "Buys time to work a systematic escape by preventing immediate hyperextension while you address posture and position",
-        "risk": "This is a temporary defense only; the opponent can break the grip with hip elevation and wrist control, and you remain in danger"
+        "risk": "This is a temporary defense only; the opponent can break the grip with hip elevation and wrist control, and you remain in danger. If the arm is pulled straight and will not bend again at once, tap"
       }
     ],
     "favorable_outcomes": [
@@ -569,7 +569,7 @@
       },
       {
         "question": "Armbar, their pivot is done, both hands on your wrist: what first?",
-        "answer": "At this late stage, your immediate priority is preventing full arm extension by bending the elbow aggressively and clasping your hands together if possible. Simultaneously, use your hips and legs to drive forward into a stacking position to compress their finishing space. This buys time to work a hitchhiker escape by rotating the elbow across your body while turning to turtle, or to strip one of their hands from your wrist to begin systematic arm extraction.",
+        "answer": "At this late stage, your immediate priority is preventing full arm extension by bending the elbow aggressively and clasping your hands together if possible. Simultaneously, use your hips and legs to drive forward into a stacking position to compress their finishing space. This buys time to work a hitchhiker escape by rotating the elbow across your body while turning to turtle, or to strip one of their hands from your wrist to begin systematic arm extraction, all while the elbow is bent. If the arm is pulled straight and will not bend again at once, tap.",
         "answer_line": "Bend elbow, clasp hands, stack",
         "distractors": {
           "plausible": [
@@ -627,7 +627,7 @@
       {
         "phase": "Phase 3: Late-Stage Defense and Escape",
         "focus": "Defending when the transition is already advanced",
-        "description": "Partner completes the pivot and establishes armbar control at various levels of tightness. Practice the late-stage defenses: hand clasp, thumb rotation, stacking, and hitchhiker escape. Build the ability to remain calm and methodical even when the armbar is partially locked. Partner provides progressive resistance from 50% to 80%."
+        "description": "Partner completes the pivot and establishes armbar control at various levels of tightness, without straightening your arm. Practice the late-stage defenses: hand clasp, thumb rotation, stacking, and hitchhiker escape. Partner holds more firmly from round to round. Then they pull the arm straight slowly, and you tap as soon as it will not bend again."
       },
       {
         "phase": "Phase 4: Full Resistance Integration",

@@ -42,7 +42,7 @@
     "gi": 50,
     "nogi": 50
   },
-  "overview": "The Reverse Heel Hook Counter is a sophisticated defensive technique executed when trapped in ushiro ashi-garami. Rather than purely escaping, this counter-attack capitalizes on the opponent's commitment to their heel hook attempt by entering your own leg entanglement on their exposed leg. The technique requires precise timing—executing too early reveals your intention, while waiting too long allows the opponent to finish their submission.\n\nThis counter exemplifies the modern leg lock game's principle that defense and offense exist on a continuum. When your opponent adjusts their grips or repositions for a finishing heel hook, their own legs momentarily become vulnerable. The reverse heel hook counter exploits this window by using your free leg and hands to enter an inside ashi-garami configuration on the opponent's attacking leg, creating a threat of your own or forcing them to abandon their attack.\n\nThe technique is particularly effective against opponents who over-commit to heel hook finishes without maintaining proper leg defense. Advanced practitioners use this counter as a proactive defensive strategy, actually inviting certain heel hook attempts knowing they can intercept with the counter. This creates a psychological advantage where opponents become hesitant to commit fully to their attacks.",
+  "overview": "The Reverse Heel Hook Counter is a sophisticated defensive technique executed when trapped in ushiro ashi-garami. Rather than purely escaping, this counter-attack uses the moment before the opponent's hand closes on your heel by entering your own leg entanglement on their exposed leg. The technique requires precise timing—executing too early reveals your intention, while waiting too long allows the opponent to finish their submission.\n\nThis counter exemplifies the modern leg lock game's principle that defense and offense exist on a continuum. When your opponent adjusts their grips and no hand holds your heel, their own legs momentarily become vulnerable. The reverse heel hook counter exploits this window by using your free leg and hands to enter an inside ashi-garami configuration on the opponent's attacking leg, creating a threat of your own or forcing them to abandon their attack.\n\nThe technique is particularly effective against opponents who over-commit to heel hook finishes without maintaining proper leg defense. Never invite a heel hook to set it up: the counter begins only while no hand holds your heel. Knowing it creates a psychological advantage where opponents become hesitant to commit fully to their attacks.",
   "related_content": [
     {
       "name": "Ushiro Ashi-Garami",
@@ -88,14 +88,14 @@
   "attacker": {
     "name": "Reverse Heel Hook Counter Attacker",
     "description": "The Reverse Heel Hook Counter answers an attack on your heel from Ushiro Ashi-Garami. Keep it safe, turn into their leg and take Inside Ashi-Garami.",
-    "overview": "The Reverse Heel Hook Counter transforms a compromised defensive position into offensive opportunity. Executed from ushiro ashi-garami bottom, you exploit your opponent's commitment to their heel hook finish by entering your own inside ashi-garami on their attacking leg. The key is recognizing the narrow timing window during their grip adjustment phase—when their hands release to reposition for a finishing grip, their legs momentarily lose defensive integrity.\n\nThis counter requires simultaneous management of two opposing priorities: protecting your own heel from the opponent's attack while establishing offensive entanglement on their leg. The technique rewards practitioners who have deep understanding of both inside ashi-garami mechanics and heel hook defense, as failure in either domain results in submission loss. Advanced practitioners develop the ability to maintain dorsiflexion on the trapped foot reflexively, freeing their cognitive attention for the offensive counter-entry.\n\nThe psychological dimension of this counter is significant. Opponents who have been caught by it become hesitant to fully commit to heel hook finishes from ushiro, creating longer defensive windows for standard escapes. This makes the counter valuable even when not directly executed—its mere presence in your game forces opponents to attack more cautiously from positions where commitment is essential for finishing.",
+    "overview": "The Reverse Heel Hook Counter transforms a compromised defensive position into offensive opportunity. Executed from ushiro ashi-garami bottom, you use the moment before your opponent's hand closes on your heel by entering your own inside ashi-garami on their attacking leg. The key is recognizing the narrow timing window during their grip adjustment phase—when their hands release to reposition for a finishing grip, their legs momentarily lose defensive integrity.\n\nThis counter requires simultaneous management of two opposing priorities: protecting your own heel from the opponent's attack while establishing offensive entanglement on their leg. The technique rewards practitioners who have deep understanding of both inside ashi-garami mechanics and heel hook defense, as failure in either domain results in submission loss. Advanced practitioners develop the ability to maintain dorsiflexion on the trapped foot reflexively, freeing their cognitive attention for the offensive counter-entry.\n\nThe psychological dimension of this counter is significant. Opponents who have been caught by it become hesitant to fully commit to heel hook finishes from ushiro, creating longer defensive windows for standard escapes. This makes the counter valuable even when not directly executed—its mere presence in your game forces opponents to attack more cautiously from positions where commitment is essential for finishing.",
     "key_principles": [
       "Time the counter during opponent's grip adjustment phase when their legs are momentarily exposed",
       "Maintain heel protection on your trapped leg throughout the entire counter sequence",
-      "Use opponent's commitment to their attack as the opening for your counter-entanglement",
+      "Use the moment when opponent moves their hands as the opening for your counter-entanglement, never the moment when a hand holds your heel",
       "Control distance with your free leg to prevent opponent from deepening their position",
       "Prioritize establishing inside position on their leg before attempting any finishing grip",
-      "Accept that successful counters may result in leg lock exchanges requiring superior finishing speed",
+      "Accept that a counter may end with both of you holding a leg; then your own heel comes first, and nobody races to finish",
       "Monitor opponent's upper body posture to anticipate their next grip adjustment opportunity"
     ],
     "setup_requirements": [
@@ -115,12 +115,12 @@
       {
         "step_number": 2,
         "action": "Identify window",
-        "description": "Watch for opponent releasing their inside leg control or shifting hands to establish finishing heel grip. This adjustment phase creates the opening where their own leg becomes accessible for counter-entanglement."
+        "description": "Watch for opponent releasing their inside leg control or shifting hands, before a hand holds your heel. This adjustment phase creates the opening where their own leg becomes accessible for counter-entanglement."
       },
       {
         "step_number": 3,
         "action": "Hip rotation",
-        "description": "Rotate your hips toward opponent's attacking leg while using your free leg to hook behind their knee. This creates the angle needed to enter inside ashi-garami configuration on their leg."
+        "description": "Rotate your hips toward opponent's attacking leg while using your free leg to hook behind their knee. This creates the angle needed to enter inside ashi-garami configuration on their leg. If a hand closes on your heel on the way, stop turning: strip it with one try before it turns, or tap."
       },
       {
         "step_number": 4,
@@ -159,7 +159,7 @@
       {
         "counter": "Opponent transitions to saddle or honey hole before you establish inside position, deepening control",
         "effectiveness": "High",
-        "your_response": "Recognize saddle transition early and switch to turtle escape or granby roll rather than forcing failed counter.",
+        "your_response": "Recognize saddle transition early and switch to turtle escape or granby roll, only while your heel is free, rather than forcing failed counter.",
         "targets_outcome": "Ushiro Ashi-Garami/Bottom"
       },
       {
@@ -205,12 +205,12 @@
       {
         "phase": "Week 3-4",
         "focus": "Timing",
-        "description": "Partner slowly works toward heel hook while you identify the optimal counter timing window. Practice recognizing when their grip adjustments create openings. Partner provides feedback on timing accuracy."
+        "description": "Partner slowly works toward the heel hook grip, without closing it, while you identify the optimal counter timing window. Practice recognizing when their grip adjustments create openings. Partner provides feedback on timing accuracy."
       },
       {
         "phase": "Week 5-6",
         "focus": "Combinations",
-        "description": "Integrate counter with escape sequences. If counter fails, flow to turtle or deep half. If successful, practice inside heel hook finishing mechanics. Partner provides moderate resistance to test decision-making."
+        "description": "Integrate counter with escape sequences. If counter fails, flow to turtle or deep half. If successful, practice taking the inside heel hook grip without turning the heel. Partner provides moderate resistance to test decision-making, and both let go when a heel is held."
       },
       {
         "phase": "Week 7+",
@@ -221,7 +221,7 @@
     "flashcards": [
       {
         "question": "What is the primary goal of the Reverse Heel Hook Counter?",
-        "answer": "The primary goal is to capitalize on opponent's heel hook commitment by entering your own leg entanglement on their attacking leg. This either creates a submission opportunity on them or forces them to abandon their attack to defend, allowing your escape.",
+        "answer": "The primary goal is to use the moment before a hand holds your heel by entering your own leg entanglement on their attacking leg. This either creates a submission opportunity on them or forces them to abandon their attack to defend, allowing your escape.",
         "answer_line": "Entangle their attacking leg",
         "distractors": {
           "plausible": [
@@ -263,7 +263,7 @@
       },
       {
         "question": "Your opponent has a deep heel hook grip already established. Should you attempt the counter?",
-        "answer": "No — against a deep, secure heel hook grip the counter will likely fail and can create the space they need to finish. When facing an established grip, focus on systematic escape mechanics rather than counter-attack.",
+        "answer": "No — against a deep, secure heel hook grip the counter will fail, and turning your body turns your own knee against the grip. Strip the hand with one try before the heel turns, or tap.",
         "distractors": {
           "plausible": [
             "Yes, catch them off guard",
@@ -273,11 +273,11 @@
             "Yes, race to out-finish them"
           ]
         },
-        "answer_line": "No, escape systematically"
+        "answer_line": "No, one try at the hand, then tap"
       },
       {
         "question": "What grips do you need to establish for the inside heel hook finish after successful counter entry?",
-        "answer": "Cup their heel with your far hand (the hand away from their hip), wrapping around the outside of their foot. Your near hand controls above their knee to prevent extraction and provides the rotational base. Apply inside rotational pressure by turning their heel toward their buttocks.",
+        "answer": "Cup their heel with your far hand (the hand away from their hip), wrapping around the outside of their foot. Your near hand controls above their knee to prevent extraction and provides the rotational base. Turn their heel toward their buttocks slowly, only until the slack is gone, and hold there for the tap.",
         "answer_line": "Far hand cups heel, near knee",
         "distractors": {
           "plausible": [
@@ -291,7 +291,7 @@
       },
       {
         "question": "In a reverse heel hook counter exchange, what decides which player finishes first?",
-        "answer": "Leg lock exchanges favor whoever established position first, has superior finishing mechanics, and maintains better defensive posture on their own leg. If you entered after they already had deep control, they likely finish first. The counter is most effective when initiated during their adjustment phase before deep grip establishment.",
+        "answer": "Leg lock exchanges favor whoever established position first, has superior finishing mechanics, and maintains better defensive posture on their own leg. If you entered after they already had deep control, they likely finish first. Do not race them: protect your heel, and tap if it begins to turn. The counter is most effective when initiated during their adjustment phase before deep grip establishment.",
         "answer_line": "Earlier grip, better mechanics",
         "distractors": {
           "plausible": [
@@ -319,7 +319,7 @@
       },
       {
         "question": "Which cue shows your opponent is transitioning to the saddle instead of finishing the heel hook?",
-        "answer": "Watch for their inside leg driving deeper against your thigh and their outside leg preparing to step through rather than tightening. This indicates saddle transition rather than immediate heel hook finish. When you see this, abandon counter attempts and prioritize turtle rotation or granby escape.",
+        "answer": "Watch for their inside leg driving deeper against your thigh and their outside leg preparing to step through rather than tightening. This indicates saddle transition rather than immediate heel hook finish. When you see this, abandon counter attempts and prioritize turtle rotation or granby escape while no hand holds your heel.",
         "answer_line": "Abandon counter, turtle out",
         "distractors": {
           "plausible": [
@@ -393,8 +393,8 @@
   },
   "defender": {
     "name": "Reverse Heel Hook Counter Defender",
-    "description": "Your heel hook attack can be turned around by the Reverse Heel Hook Counter. Keep inside position, hide your heel, or finish before they entangle you.",
-    "overview": "Defending against the Reverse Heel Hook Counter means you are the original attacker in ushiro ashi-garami who is now facing a counter-entanglement on your own leg. Your opponent, rather than simply escaping, has entered inside ashi-garami on your attacking leg during your grip adjustment phase. This creates a leg lock exchange scenario where your original attacking advantage is being contested.\n\nThe defender's primary challenge is managing two simultaneous demands: maintaining offensive pressure on the original heel hook while addressing the counter-entanglement threatening your own knee. Panicking and abandoning your attack entirely gives the opponent a free positional advantage, while ignoring their counter leads to a submission race you may lose. The optimal response depends on the depth of your original grip versus the quality of their counter-entry—whoever has deeper positional control typically wins the exchange.\n\nSuccessful defense requires early recognition of the counter attempt, ideally before inside position is fully established on your leg. The earlier you detect the counter, the more options remain available—from deepening to saddle to withdrawing your leg and re-establishing position. Understanding the biomechanical tells that precede the counter (opponent's hip rotation toward your leg, free leg hooking your knee) allows proactive defensive responses rather than reactive scrambling.",
+    "description": "Your heel hook attack can be turned around by the Reverse Heel Hook Counter. Keep inside position, hide your heel, or take your leg back early.",
+    "overview": "Defending against the Reverse Heel Hook Counter means you are the original attacker in ushiro ashi-garami who is now facing a counter-entanglement on your own leg. Your opponent, rather than simply escaping, has entered inside ashi-garami on your attacking leg during your grip adjustment phase. This creates a leg lock exchange scenario where your original attacking advantage is being contested.\n\nThe defender's primary challenge is managing two simultaneous demands: keeping the position of the original attack, without turning the heel, while addressing the counter-entanglement threatening your own knee. Panicking and abandoning your attack entirely gives the opponent a free positional advantage, while ignoring their counter leads to a race in which both knees can be hurt. The optimal response depends on the depth of your original grip versus the quality of their counter-entry—whoever has deeper positional control typically wins the exchange.\n\nSuccessful defense requires early recognition of the counter attempt, ideally before inside position is fully established on your leg. The earlier you detect the counter, the more options remain available—from deepening to saddle to withdrawing your leg and re-establishing position. Understanding the biomechanical tells that precede the counter (opponent's hip rotation toward your leg, free leg hooking your knee) allows proactive defensive responses rather than reactive scrambling.",
     "key_principles": [
       "Recognize counter-entry attempts during your grip adjustment phase before inside position is established on your leg",
       "Maintain inside leg control throughout your heel hook finishing attempts to deny the counter-entry angle",
@@ -412,7 +412,7 @@
     ],
     "defensive_options": [
       {
-        "action": "Deepen to saddle with your closed grip before counter-entanglement is established",
+        "action": "Deepen to saddle, holding the heel without turning it, before counter-entanglement is established",
         "when_to_use": "When you already have a deep heel grip and opponent is only beginning their counter rotation—your positional advantage is clear",
         "targets_outcome": "Saddle/Bottom",
         "if_successful": "You deepen into saddle control before opponent can establish inside ashi on your leg, and go on to the slow finish from there",
@@ -437,7 +437,7 @@
         "when_to_use": "When opponent has partially established inside ashi on your leg but your entanglement is also partially maintained—neither side has clear advantage",
         "targets_outcome": "Ushiro Ashi-Garami/Bottom",
         "if_successful": "Creates a neutral 50-50 position where both practitioners have equal attacking opportunity, negating opponent's counter advantage",
-        "risk": "50-50 exchanges favor whoever has better heel hook finishing mechanics, and you have lost your original positional advantage"
+        "risk": "In 50-50 both heels can be attacked, and you have lost your original positional advantage. Tap if your heel begins to turn"
       }
     ],
     "favorable_outcomes": [
@@ -517,7 +517,7 @@
       },
       {
         "question": "What tells you whether you'll win the leg lock exchange once their counter is established?",
-        "answer": "Evaluate grip depth, positional timing, and finishing proximity — if you had deep grip before their counter began, you typically win. Grip depth asks whether your heel hook grip is past the point of no return or still establishing; positional timing asks whether you had your grip before they entered counter position; finishing proximity asks how many adjustments remain before your submission is complete. If both grips are establishing simultaneously, the exchange is a coin flip: let go and reset instead of racing.",
+        "answer": "Evaluate grip depth, positional timing, and finishing proximity — if you had deep grip before their counter began, you typically win, and even then the heel turns slowly. Grip depth asks whether your heel hook grip is past the point of no return or still establishing; positional timing asks whether you had your grip before they entered counter position; finishing proximity asks how many adjustments remain before your submission is complete. If both grips are establishing simultaneously, the exchange is a coin flip: let go and reset instead of racing.",
         "distractors": {
           "plausible": [
             "Only who is bigger or stronger",
@@ -531,7 +531,7 @@
       },
       {
         "question": "They establish inside ashi-garami on your leg in the counter. What is the most dangerous mistake?",
-        "answer": "The most dangerous mistake is freezing or becoming indecisive. Once the counter is established, you must immediately commit to a plan: either deepen to saddle if your grip is deeper, or release your attack and address your own defense if grips are equal or their position is superior. Hesitation allows them to solidify their position while your grip remains static, progressively worsening your odds in the exchange.",
+        "answer": "The most dangerous mistake is freezing or becoming indecisive. Once the counter is established, you must immediately commit to a plan: either deepen to saddle if your grip is deeper, or release your attack and address your own defense if grips are equal or their position is superior, and tap if your heel begins to turn. Hesitation allows them to solidify their position while your grip remains static, progressively worsening your odds in the exchange.",
         "answer_line": "Freezing, failing to commit",
         "distractors": {
           "plausible": [
@@ -563,7 +563,7 @@
       {
         "phase": "Week 7+",
         "focus": "Live exchange management",
-        "description": "Positional sparring from ushiro ashi-garami where partner is specifically attempting reverse heel hook counters. Practice real-time assessment of grip advantage and selecting defensive responses under pressure. Develop comfort with leg lock exchange scenarios and the decision-making they require."
+        "description": "Positional sparring from ushiro ashi-garami where partner is specifically attempting reverse heel hook counters. Practice real-time assessment of grip advantage and selecting defensive responses under pressure; nobody turns a held heel. Develop comfort with leg lock exchange scenarios and the decision-making they require."
       }
     ],
     "clips": []
@@ -571,7 +571,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "50-50 Entry Counter",
-      "description": "Rather than entering inside ashi-garami, use the counter window to enter 50-50 guard where both practitioners have equal leg entanglement. This neutral position prevents opponent's finish while creating your own heel hook opportunities.",
+      "description": "Rather than entering inside ashi-garami, use the counter window to enter 50-50 guard where both practitioners have equal leg entanglement. This neutral position makes the opponent's finish harder and creates your own heel hook opportunities, but both heels can be attacked there: tap if yours begins to turn.",
       "when_to_use": "When opponent's leg positioning makes inside ashi entry difficult, or when you prefer the symmetry of 50-50 exchanges"
     },
     {
@@ -587,7 +587,7 @@
   ],
   "conditions": [
     "Trapped in ushiro ashi-garami with opponent actively working toward heel hook finish",
-    "Opponent's grip is in adjustment phase rather than deeply established",
+    "Opponent's grip is in adjustment phase and no hand holds your heel yet",
     "Free leg is available and not fully controlled by opponent",
     "Sufficient hip mobility remains to rotate into counter position"
   ],

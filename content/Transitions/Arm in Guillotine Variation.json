@@ -53,7 +53,7 @@
   "variants_and_adaptations": [
     {
       "variant_name": "High Elbow Arm-In Finish",
-      "description": "Modified finishing mechanic where the choking elbow is driven aggressively toward the ceiling while curling the wrist inward. This creates a scissoring action that emphasizes carotid artery compression over trachea pressure, producing a cleaner blood choke. The trapped arm's shoulder acts as a fulcrum point, amplifying the bilateral pressure on both sides of the neck simultaneously.",
+      "description": "Modified finishing mechanic where the choking elbow is brought slowly toward the ceiling while curling the wrist inward. This creates a scissoring action that emphasizes carotid artery compression over trachea pressure, producing a cleaner blood choke. The trapped arm's shoulder acts as a fulcrum point, amplifying the bilateral pressure on both sides of the neck simultaneously.",
       "when_to_use": "When the opponent has a strong chin tuck defense or thick neck muscles that resist standard forearm pressure. It is also the safer finish, because the pressure goes to the sides of the neck and not to the windpipe."
     },
     {
@@ -374,7 +374,7 @@
   "defender": {
     "name": "Arm in Guillotine Variation Defender",
     "description": "Defending the Arm in Guillotine Variation, tuck your chin and turn it to the choking arm. Free your trapped arm, or post your free hand and posture up.",
-    "overview": "Defending the arm-in guillotine from bottom position requires immediate recognition that your arm is trapped and conventional guillotine defenses may not apply. The trapped arm eliminates your ability to hand fight effectively on that side or turn into the attacker for standard escape angles, so defensive strategy shifts toward creating space through hip movement, posture recovery, and specifically working to extract the trapped arm before the attacker can fully set the finishing mechanics. Time pressure is critical because the arm-in configuration tightens rapidly—the bilateral compression from the attacker's forearm on one side and your own trapped shoulder on the other can produce unconsciousness within seconds of full application. Early recognition and committed defensive action are essential; waiting to assess whether the choke is tight enough to finish usually means it already is.",
+    "overview": "Defending the arm-in guillotine from bottom position requires immediate recognition that your arm is trapped and conventional guillotine defenses may not apply. The trapped arm eliminates your ability to hand fight effectively on that side or turn into the attacker for standard escape angles, so defensive strategy shifts toward creating space through hip movement, posture recovery, and specifically working to extract the trapped arm before the attacker can fully set the finishing mechanics. Time pressure is critical because the arm-in configuration tightens rapidly—the bilateral compression from the attacker's forearm on one side and your own trapped shoulder on the other can produce unconsciousness within seconds of full application. Early recognition and committed defensive action are essential; waiting to assess whether the choke is tight enough to finish usually means it already is. If your first try does not ease the neck at once, tap.",
     "key_principles": [
       "Recognize the arm-in configuration immediately by feeling your arm trapped between the attacker's forearm and your own neck—this changes your entire defensive approach",
       "Tuck your chin tightly and turn your head toward the choking arm side as the first defensive action to reduce carotid compression and buy time for escape",
@@ -409,7 +409,7 @@
         "when_to_use": "When the attacker has pulled guard with the arm-in guillotine, the choke is not yet tight and their legs are open or can be opened. Requires getting past the legs first.",
         "targets_outcome": "Guillotine Control/Top",
         "if_successful": "The Von Flue pressure forces the attacker to release the guillotine to defend their own neck, leaving you in top position where you can disengage and recover.",
-        "risk": "If the attacker has the choke locked deep before you can generate sufficient Von Flue pressure, you may lose consciousness before the counter takes effect. Requires accurate assessment of choke depth."
+        "risk": "If the attacker has the choke locked deep before you can generate sufficient Von Flue pressure, you may lose consciousness before the counter takes effect. If it is closed on both sides of your neck, tap instead."
       },
       {
         "action": "Stack and drive forward aggressively while walking to the choking-arm side to break the attacker's body alignment and create guard passing angles",
@@ -422,7 +422,7 @@
     "favorable_outcomes": [
       {
         "outcome": "Closed Guard/Top",
-        "how": "Survive the initial finishing attempt through chin tuck and posture recovery, then either break the grip through explosive posture or apply stacking pressure that forces the attacker to release and revert to closed guard where the immediate choke threat is neutralized."
+        "how": "Answer the attempt before the choke is closed, with chin tuck and posture recovery, then either break the grip through explosive posture or apply stacking pressure that forces the attacker to release and revert to closed guard where the immediate choke threat is neutralized."
       },
       {
         "outcome": "Guillotine Control/Top",
@@ -448,7 +448,7 @@
       {
         "error": "Neglecting chin protection while focusing exclusively on extracting the trapped arm",
         "consequence": "The blood choke takes effect while you work on freeing your arm, potentially causing unconsciousness before the arm extraction is complete. The arm-in choke can render you unconscious in three to five seconds under full compression.",
-        "correction": "Tuck your chin tightly as the absolute first action, then work arm extraction. Chin protection buys the additional seconds needed to execute the escape sequence. Without chin protection, you may have an extremely narrow window before losing consciousness."
+        "correction": "Tuck your chin tightly as the absolute first action, then work arm extraction. Chin protection buys the additional seconds needed to execute the escape sequence. Without chin protection, the choke can close within seconds; then tap."
       }
     ],
     "flashcards": [
@@ -537,12 +537,12 @@
       {
         "phase": "Phase 3: Counter-Attacks and Stacking Defense",
         "focus": "Von Flue counter-choke and pressure-based defensive sequences",
-        "description": "Train the pass from the opponent's guard to side control with the arm-in guillotine applied, and the Von Flue shoulder choke counter from there. Develop sensitivity for when Von Flue is available versus when stacking or arm extraction is the better option. Practice walking hips to the side away from the choking arm while driving shoulder pressure into the attacker's neck. Partner provides feedback on counter-pressure quality and timing."
+        "description": "Train the pass from the opponent's guard to side control with the arm-in guillotine held but not squeezed, and the Von Flue shoulder choke counter from there. Develop sensitivity for when Von Flue is available versus when stacking or arm extraction is the better option. Practice walking hips to the side away from the choking arm while driving shoulder pressure into the attacker's neck. Partner provides feedback on counter-pressure quality and timing."
       },
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Full resistance defense and decision-making under choke pressure",
-        "description": "Positional sparring where partner starts with arm-in guillotine locked from various positions at full resistance. Defend by choosing between arm extraction, Von Flue counter, stacking, or tapping based on the depth and timing of the choke. Develop the decision tree for which defense applies in which scenario. Build the habit of tapping early when defenses fail rather than fighting through dangerous choke positions."
+        "description": "Positional sparring where partner starts with the arm-in guillotine grip closed but not squeezed, from various positions. Defend by choosing between arm extraction, Von Flue counter, stacking, or tapping based on the depth and timing of the choke. Develop the decision tree for which defense applies in which scenario. Build the habit of tapping early when defenses fail rather than fighting through dangerous choke positions."
       }
     ],
     "clips": [

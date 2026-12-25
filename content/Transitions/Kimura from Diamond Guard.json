@@ -296,7 +296,7 @@
       },
       {
         "question": "Your opponent straightens their trapped arm to resist the figure-four lock — how do you adjust?",
-        "answer": "A straightened arm inside your overhook creates a long lever that can be exploited rather than fought. You have two high-percentage options: first, use the extended arm as a fulcrum for a straight armbar by shooting your hips up and throwing your leg over their head while controlling the wrist; second, keep the overhook and the wrist until the arm bends again, and close the figure-four configuration then. Never try to muscle a straight arm into a bent position against resistance.",
+        "answer": "A straightened arm inside your overhook creates a long lever that can be exploited rather than fought. You have two high-percentage options: first, go to a straight armbar: take your leg over their head while only holding the wrist, and bring your hips up slowly after that, until the arm is straight or gives no more; second, keep the overhook and the wrist until the arm bends again, and close the figure-four configuration then. Never try to muscle a straight arm into a bent position against resistance.",
         "answer_line": "Switch to a straight armbar",
         "distractors": {
           "plausible": [
@@ -420,11 +420,11 @@
   "defender": {
     "name": "Kimura from Diamond Guard Defender",
     "description": "Against the Kimura from Diamond Guard, pull your arm out as they let go of your head. If the grip locks, hold your belt or lapel and guard against the sweep.",
-    "overview": "Defending the Kimura from Diamond Guard requires recognizing the transition window when the bottom player releases head control to reach for your wrist, and acting decisively before the figure-four grip is fully locked. This brief moment between head control release and Kimura grip establishment represents both your greatest vulnerability and your best escape opportunity. Once the figure-four is locked, the combined sweeping and submission threat becomes extremely difficult to counter from inside the diamond frame. Effective defense prioritizes immediate arm extraction during the transition window, followed by posture recovery and base establishment if the grip does lock. The defender must understand that the Kimura from diamond guard is primarily a sweep setup, so defending the arm rotation is less important than maintaining base and preventing the hip bump from completing.",
+    "overview": "Defending the Kimura from Diamond Guard requires recognizing the transition window when the bottom player releases head control to reach for your wrist, and acting decisively before the figure-four grip is fully locked. This brief moment between head control release and Kimura grip establishment represents both your greatest vulnerability and your best escape opportunity. Once the figure-four is locked, the combined sweeping and submission threat becomes extremely difficult to counter from inside the diamond frame. Effective defense prioritizes immediate arm extraction during the transition window, followed by posture recovery and base establishment if the grip does lock. The defender must understand that the Kimura from diamond guard is primarily a sweep setup, so defending the arm rotation comes after maintaining base and preventing the hip bump from completing, but only as long as the arm is not being turned. When it turns toward your back and you cannot stop it at once, tap.",
     "key_principles": [
       "React immediately to head control release — this is your primary escape window before the Kimura grip locks",
       "Prioritize arm extraction over posture recovery during the initial transition moment",
-      "If the grip locks, defend the sweep rather than the submission — they will try to sweep first and finish from top",
+      "If the grip locks, defend the sweep rather than the submission — they will try to sweep first and finish from top; tap if they begin to turn the arm and you cannot stop it at once",
       "Widen your base and lower your center of gravity the moment you feel the figure-four configuration forming",
       "Use your free hand to post and maintain base rather than fighting the grip directly",
       "Keep your trapped elbow pinched tight to your ribs to deny figure-four depth and reduce both sweep and submission leverage"
@@ -456,7 +456,7 @@
         "when_to_use": "When the Kimura figure-four is locked but the sweep has not yet been initiated — you have seconds to establish the defensive grip",
         "targets_outcome": "Diamond Guard/Bottom",
         "if_successful": "Your defensive grip prevents the arm from being rotated behind your back, stalling the Kimura threat and forcing the attacker to either break your grip or abandon the Kimura for another attack",
-        "risk": "Your grip-fighting hand is committed to defense and cannot post against the sweep, making you vulnerable to the hip bump if you do not also widen your base"
+        "risk": "Your grip-fighting hand is committed to defense and cannot post against the sweep, making you vulnerable to the hip bump if you do not also widen your base. If your grip opens and the arm begins to turn, tap"
       },
       {
         "action": "Widen base and post free hand to resist sweep",
@@ -529,12 +529,12 @@
       },
       {
         "question": "Your opponent has secured the Kimura grip from diamond guard — what is your immediate priority?",
-        "answer": "Your immediate priority is defending the sweep rather than fighting the grip or defending the submission. The Kimura from Diamond Guard functions primarily as a sweep mechanism — the attacker will hip bump to top position and finish from Kimura Trap Top where they have gravity and weight assisting the submission. Widen your base immediately, post your free hand, and lower your center of gravity by driving your hips toward the mat. A wide, low base prevents the hip bump from displacing you, which is more important than the arm position in the short term.",
+        "answer": "Your immediate priority is defending the sweep rather than fighting the grip or defending the submission. The Kimura from Diamond Guard functions primarily as a sweep mechanism — the attacker will hip bump to top position and finish from Kimura Trap Top where they have gravity and weight assisting the submission. Widen your base immediately, post your free hand, and lower your center of gravity by driving your hips toward the mat. A wide, low base prevents the hip bump from displacing you, which comes first as long as the arm is not being turned. When they turn it toward your back and you cannot stop it at once, tap.",
         "answer_line": "Defend the sweep first",
         "distractors": {
           "plausible": [
             "Fight the grip immediately",
-            "Defend the submission first"
+            "Jerk the arm back out of the grip"
           ],
           "trap": [
             "Post narrow and stay high"

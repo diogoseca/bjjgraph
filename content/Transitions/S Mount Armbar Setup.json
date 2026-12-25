@@ -463,7 +463,7 @@
         "when_to_use": "The moment the attacker begins leaning backward and their weight shifts off your torso",
         "targets_outcome": "Half Guard/Bottom",
         "if_successful": "You create enough space to extract your arm and recover to half guard or open guard position",
-        "risk": "If poorly timed, the bridge may extend your arm and accelerate the armbar finish"
+        "risk": "If poorly timed, the bridge may extend your arm and accelerate the armbar finish; bridge only while the elbow is bent"
       },
       {
         "action": "Frame against attacker's hips with free arm to prevent them from falling back fully",

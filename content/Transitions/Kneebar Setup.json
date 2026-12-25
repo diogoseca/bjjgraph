@@ -95,7 +95,7 @@
     "key_principles": [
       "Use opponent's forward pressure as the entry trigger rather than fighting against their stack",
       "Control both hip and ankle simultaneously to prevent rotation and escape before applying any extension",
-      "Hip elevation creates the hyperextension force—squeeze legs and drive hips forward into the knee joint",
+      "Your hips straighten the leg, not your arms: squeeze legs and bring hips forward slowly just above the kneecap, until the leg is straight or gives no more",
       "Perpendicular body angle maximizes leverage by placing your centerline across their leg",
       "Maintain figure-4 leg configuration around their leg throughout the transition to prevent extraction",
       "Opponent's leg straightening (defending heel hook) creates the optimal kneebar opportunity",
@@ -138,7 +138,7 @@
       {
         "step_number": 6,
         "action": "Apply hip pressure",
-        "description": "Drive your hips forward and upward into the front of their leg, just above the kneecap, while pulling down on the ankle, creating hyperextension pressure on the knee joint through opposing forces"
+        "description": "Bring your hips forward and upward slowly into the front of their leg, just above the kneecap, while holding the ankle to your chest, until the leg is straight or gives no more. Hold there, wait for the tap and let go at once"
       },
       {
         "step_number": 7,
@@ -285,7 +285,7 @@
       },
       {
         "question": "How does hip elevation generate finishing force rather than arm strength?",
-        "answer": "Your hips drive forward and upward into the front of the opponent's leg, just above the kneecap, creating the hyperextension force through your body's largest muscle groups. Arms only maintain ankle position—they don't pull to create pressure. This is mechanically superior because hip drive is sustainable and powerful, while arm strength fatigues quickly.",
+        "answer": "Your hips move forward and upward slowly, until the leg is straight or gives no more, into the front of the opponent's leg, just above the kneecap, creating the hyperextension force through your body's largest muscle groups. Arms only maintain ankle position—they don't pull to create pressure. This is mechanically superior because hip drive is sustainable and powerful, while arm strength fatigues quickly.",
         "answer_line": "Hips drive up, arms just hold",
         "distractors": {
           "plausible": [
@@ -374,7 +374,7 @@
   "defender": {
     "name": "Kneebar Setup Defender",
     "description": "On top in Outside Ashi-Garami, stop the Kneebar Setup by bending your knee and hiding the heel. Step over toward them or stack them before it locks.",
-    "overview": "Defending the Kneebar Setup from Outside Ashi-Garami requires understanding the attacker's mechanical sequence and intervening at the earliest possible stage. The defender occupies the top position in the outside ashi entanglement and must prevent the attacker from achieving a perpendicular body angle, isolating the knee joint, and establishing the ankle control necessary for the finish. The most critical defensive window occurs during the attacker's body rotation—once they achieve full perpendicular positioning with ankle secured against their chest, escape difficulty increases dramatically.\n\nThe primary defensive strategy centers on preventing leg extension and maintaining a bent knee. A fully flexed knee cannot be hyperextended, which nullifies the kneebar threat entirely. However, this bent-knee defense creates a secondary vulnerability: it exposes the heel for heel hook attacks. This dilemma defines the defensive challenge—you must protect the knee from extension without exposing the heel to rotation. Skilled defenders manage this by combining knee flexion with hip rotation control, preventing the attacker from capitalizing on either opening.\n\nDefensive success also depends on recognizing the transition early through tactile and visual cues. When the attacker releases their heel hook grip, begins rotating their body, or shifts their hand positioning from heel to ankle, these signals indicate an imminent kneebar attempt. Early recognition allows proactive defense—stepping over the entanglement, driving forward to break their body angle, or extracting the leg before the attacker consolidates control. Reactive defense after the kneebar is locked in requires more energy and carries greater injury risk.",
+    "overview": "Defending the Kneebar Setup from Outside Ashi-Garami requires understanding the attacker's mechanical sequence and intervening at the earliest possible stage. The defender occupies the top position in the outside ashi entanglement and must prevent the attacker from achieving a perpendicular body angle, isolating the knee joint, and establishing the ankle control necessary for the finish. The most critical defensive window occurs during the attacker's body rotation—once they achieve full perpendicular positioning with ankle secured against their chest, escape difficulty increases dramatically.\n\nThe primary defensive strategy centers on preventing leg extension and maintaining a bent knee. A fully flexed knee cannot be hyperextended, which nullifies the kneebar threat entirely. However, this bent-knee defense creates a secondary vulnerability: it exposes the heel for heel hook attacks. This dilemma defines the defensive challenge—you must protect the knee from extension without exposing the heel to rotation. Skilled defenders manage this by combining knee flexion with hip rotation control, preventing the attacker from capitalizing on either opening.\n\nDefensive success also depends on recognizing the transition early through tactile and visual cues. When the attacker releases their heel hook grip, begins rotating their body, or shifts their hand positioning from heel to ankle, these signals indicate an imminent kneebar attempt. Early recognition allows proactive defense—stepping over the entanglement, driving forward to break their body angle, or extracting the leg before the attacker consolidates control. Reactive defense after the kneebar is locked in requires more energy and carries greater injury risk: work only while the knee is bent, and tap when the leg is pulled straight and will not bend again at once.",
     "key_principles": [
       "Maintain a bent knee at all times when trapped in outside ashi—a flexed knee cannot be hyperextended for kneebar finish",
       "Recognize the kneebar setup early through grip changes and body rotation—intervene during transition, not after control is established",

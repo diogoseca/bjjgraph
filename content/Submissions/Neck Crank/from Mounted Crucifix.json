@@ -550,13 +550,13 @@
       },
       {
         "question": "Your attacker has locked a gable grip behind your head—what is your best remaining defensive option?",
-        "answer": "With the grip established, your priority shifts to disrupting the finish rather than preventing the setup. Bridge explosively at once, while the attacker is still settling the grip and before any cranking pressure is on your neck. Simultaneously drive your hips toward the side opposite the crank direction to create a twisting angle that reduces cervical compression. Once you feel any pressure on your spine, do not bridge: tap immediately. The margin between defense and injury is too narrow.",
+        "answer": "Tap. A locked grip holds your head, and a bridge or a turn of your hips would now twist your own neck against it. Hold still and tap at once; your arms are trapped, so tap with a foot or say it. The bridge and the arm escape belong earlier, while their hands are still reaching for your head. The margin between defense and injury is too narrow.",
         "safety_critical": true,
-        "answer_line": "Bridge before the crank, else tap",
+        "answer_line": "Hold still and tap at once",
         "distractors": {
           "plausible": [
             "Stay still and wait it out",
-            "Push attacker's chest away"
+            "Bridge hard before they crank"
           ],
           "trap": [
             "Yank your head free by force"
