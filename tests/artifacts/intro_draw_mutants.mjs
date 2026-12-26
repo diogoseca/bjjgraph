@@ -56,7 +56,7 @@ const M = [
   ["a look is stored and counted", 9, "tell(change) {\n    if (this.look) return;", "tell(change) {"],
   ["a look draws", 9, 'if (this.look) return { g: this.look, how: "look", s: 0 };', ""],
   ["a look goes on with the device's own story", 9, "owed() {\n    if (this.look) return null;", "owed() {"],
-  ["the end: still drawn", 10, "const g = this.winner || ", "const g = "],
+  ["the end: still drawn", 10, "this.next ||= this.winner || ", "this.next ||= "],
   ["the end: still counted", 10, "c: this.winner ? 0 : this.counting()", "c: this.counting()"],
   ["the end: a loser goes on", 10, "(this.winner && v.g !== this.winner) || ", ""],
   ["the end: the winner's rest is counted", 10, "return !this.winner && (v.c === 2", "return (v.c === 2"],
