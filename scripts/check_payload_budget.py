@@ -180,9 +180,6 @@ DEFERRED = (
     "app/reference.css",
     # Model code is real deferred JS, still charged to the aggregate raw cap.
     # Mechanics data lives in bounded mdp/ shards; the entire path is boot-banned.
-    "app/game-values.js",
-    "app/game-model.worker.js",
-    "app/choice-values.js",
     "app/gameplan.js",
     "app/game-study.js",
     "app/game-study.worker.js",

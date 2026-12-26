@@ -108,6 +108,7 @@ const BANNED_ON_BOOT = [
   /\/game-model\.worker\.js(\?|$)/,
   /\/game-worker-core-[0-9a-f]{64}\.js(\?|$)/,
   /\/choice-values\.js(\?|$)/,
+  /\/corridor\.js(\?|$)/,   // v1.429.0: the belt lessons drawn, when Master the game first opens
   /\/gameplan\.js(\?|$)/,
   /\/game-study\.js(\?|$)/,
   /\/game-study\.worker\.js(\?|$)/,

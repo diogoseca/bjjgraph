@@ -70,7 +70,7 @@ normalised.
 
 App rows come from neural/dist, verbatim: every static/neural/app/** file is a copy,
 and the bundle build reads no environment and no checkout timestamps. It DOES read content:
-since PR #231, game-model.worker.js, game-study.js, game-study.worker.js and game-values.js
+since PR #231, game-study.js and game-study.worker.js
 embed the MDP manifest, which is derived from graph-data.json (graphHash, manifestHash,
 graphBytes, shard names and sizes). So any content change moves those rows (OCQ2, D-280).
 They get their own, lighter re-seed all the same: --update-app-assets. It requires the
@@ -176,7 +176,6 @@ VERSIONED_APP_ASSETS = {
     # expectedVersion in neural.js), and MDP metadata `version:"<v>"` (game-*.js). Listed ahead of the
     # merge; a listed file that is absent is simply not checked.
     "static/neural/app/settings-ui.js": None,
-    "static/neural/app/game-values.js": None,
     "static/neural/app/game-study.js": None,
     "static/neural/app/game-study.worker.js": None,
 }
