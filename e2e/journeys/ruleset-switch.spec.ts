@@ -195,6 +195,26 @@ test("a page kept at such a guard, then played: Practice opened next stays open,
   expect(await rolls(page), "no new roll").toBe(0); expect((await state(page)).at, "the same place").toBe(was.at)
 })
 
+/** the escapes on the table: each name with its win chance and its own chance, as printed */
+const escapes = (page: Page) => page.evaluate(() => [...document.querySelectorAll('[data-choice-group="you"] .ng-choice-card')].map((c) => [".ngchoice-title", "[data-choice-win]", ".ngodds"].map((s) => (c.querySelector(s)?.textContent || "").trim()).join(" ")))
+test("caught in a finish at the switch: the escapes stay where they lie and show the new ruleset's numbers, and those of the next answer too", async ({ page }) => {
+  const j = journey(page), FINISH = "Heel Hook from Kneebar Control"; await j.boot("/"); await seated(page, j, "gi", "Mount Top")
+  const deal = async () => { await page.evaluate((t) => { const a = (window as any).__neural, n = a.nodes.find((n: any) => n.ty === "submissions" && n.rep && n.t === t); a.playerRole = n.fromRole === "top" ? "bottom" : "top"; a.enterDefense(n.idx) }, FINISH)
+    await expect.poll(async () => (await escapes(page)).filter((c) => /\d+ \d+$/.test(c)).length, { message: "premise: the escapes, with their numbers" }).toBeGreaterThan(1); return escapes(page) }
+  const names = (list: string[]) => list.map((c) => c.replace(/( [\d<>—]+){2}$/, "")), sorted = (list: string[]) => [...list].sort()
+  const gi = await deal()
+  await openGeneral(page, j); await press(page, "No-gi"); await close(page)
+  await expect.poll(async () => (await escapes(page)).join(), { message: "the switch: the numbers follow the ruleset" }).not.toBe(gi.join())
+  const switched = await escapes(page); expect(names(switched), "and no card has moved").toEqual(names(gi))
+  // the truth to hold them against: the same finish dealt in no-gi, in the same roll
+  expect(sorted(switched), "what the same finish shows when it is dealt in no-gi").toEqual(sorted(await deal()))
+  await openGeneral(page, j); await press(page, "Gi"); await close(page); await openGeneral(page, j); await press(page, "No-gi"); await close(page)
+  const before = await escapes(page)
+  await page.evaluate(() => { const a = (window as any).__neural; a.prep = { ...(a.prep || {}), [a._panicKey]: 12 }; a._bumpStageVer(); a._publishKnowledge("answer") })
+  await expect.poll(async () => (await escapes(page)).join(), { message: "an answer after the switch: the numbers follow it" }).not.toBe(before.join())
+  const answered = await escapes(page); expect(sorted(answered), "what the same finish shows when it is dealt after that answer").toEqual(sorted(await deal()))
+})
+
 test("a film over the hand: the cards dealt again under it cannot be pressed, and can when it ends", async ({ page }) => {
   const j = journey(page); await j.boot("/"); await seated(page, j, "gi", "Mount Top"); const first = await state(page)
   await j.rig("resolve", [0.99]); await j.pick((await cards(page))[0])

@@ -481,7 +481,9 @@ export const controls = [
   ['hand-sorts-itself-after-an-answer', 'hand-sorted.spec.ts', 'an answer changes the numbers',
     [['this._readHand(),this.paintChoiceValues(),this._afterFirstHand()', 'this._readHand(),this.paintChoiceValues(),this.sortChoiceValues(),this._afterFirstHand()']], 'ANSWER: no card moves'],
   ['hand-waits-for-ever', 'hand-sorted.spec.ts', 'the file comes after the hand.*\\(computer\\)',
-    [['this.fx("hand_odds_late",{}),o()', 'this.fx("hand_odds_late",{})']], 'the first hand comes'],
+    [['this.fx("hand_odds_late",{})}l()}', 'this.fx("hand_odds_late",{})}}']], 'the first hand comes'],
+  ['escapes-keep-the-old-ruleset', 'ruleset-switch.spec.ts', 'caught in a finish at the switch',
+    [['this._defendSub==null&&this._handFrame!==(', 'this._handFrame!==(']], 'the numbers follow the ruleset'],
   ['hand-never-waits', 'hand-sorted.spec.ts', 'the file comes after the hand.*\\(computer\\)',
     [['this._oddsGo||!this._oddsLoad||s())return!1', 'this._oddsGo||!this._oddsLoad||s()||1)return!1']], 'LATE: the landing waited for the file'],
   // THE BELT LESSONS COME IN A LATER FILE (v1.429.0, late-panels.spec.ts): landed and not drawn; drawn only once the mouse has left the
