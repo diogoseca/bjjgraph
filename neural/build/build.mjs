@@ -474,6 +474,12 @@ await build({
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/edge-line.js"), logLevel: "info",
 });
 
+// The belt lessons and the collection, drawn (v1.429.0): asked for when Master the game first opens (`_ensureCorridor`), never on boot.
+await build({
+  entryPoints: [R("src/challenge-corridor.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/corridor.js"), logLevel: "info",
+});
+
 // Independent article renderer: requested on reading intent or after the real first hand.
 // READER_ONLY_PROPS: minifying shortens locals but keeps a property name whole, and the deferred cap is exact. These names
 // live only inside reader.src.js, so they can shrink; the source stays readable. A name the app or a spec reads must

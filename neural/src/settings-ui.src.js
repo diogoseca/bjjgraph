@@ -32,9 +32,9 @@ export const NG_SETTINGS_PRESENTATION_BUILD = NG_SETTINGS_UI_BUILD;
 // passing visibly above it, and it needs an opaque surface over the card's gradient. The group list already lights the group in
 // view (a rail on a wide screen, the chips on a phone), so it stays out. Pinned by settings-tabs.spec.ts (the heading against every
 // option title at four sizes; a wheel to each heading in turn lights its group), with the mutant "heads-as-options".
-// The modifiers' own controls are drawn by `buildModifiers` (eager, app.src.jsx) with inline sizes under the target; the
+// The modifiers' own controls are drawn by `buildModifiers` (at the foot of this file since v1.429.0) with inline sizes under the target; the
 // rules at the foot that name `.ng-set-mods` lift its search box, its kind chips and "Add modifier" to the
-// target from here, so the eager bundle does not grow. A MODIFIER'S OWN ROW (its dot, − / +, delete) is lifted too since
+// target. A MODIFIER'S OWN ROW (its dot, − / +, delete) is lifted too since
 // v1.301.0 (MODS1): the modifiers are saved, so a player opens Settings with rows in it. Each control keeps its drawn size and
 // gains a hit area of the target (40, 44 on a phone) from a centred `::before`; the bin stands 6 px (10 on a phone) further from
 // "+", because their centres were 35 px apart and two targets of 40 would have overlapped. Pinned by e2e/journeys/
@@ -183,7 +183,7 @@ export async function ngInstallSettingsPresentation(target, dependencies) {
   // The group list is `this._settingsTabs`, chosen by `openSettings` for each opening (NG_DIGEST_LIVE,
   // app.src.jsx). renderSettings reads it once and hands the same list to the list's arrow keys, so
   // the keys walk exactly the groups that were drawn and never land on one this opening hides.
-  const { NG_START_FROM, NG_DIGEST_LIVE } = dependencies;
+  const { NG_START_FROM, NG_DIGEST_LIVE, NG_MOD_NAME_MAX, NG_MOD_CAP } = dependencies;
   if (document.getElementById && document.head && !document.getElementById("ng-settings-css")) {
     const st = document.createElement("style"); st.id = "ng-settings-css"; st.textContent = NG_SETTINGS_CSS; document.head.appendChild(st);
   }
@@ -785,9 +785,144 @@ settingRow(title, sub, options, key, def, notes, side) {
       wrap.appendChild(nt);
     }
     return wrap;
+  },
+  // THE MODIFIERS' PANEL (here since v1.429.0; it was in the eager file). It opens on a press in Settings and nowhere else, so it comes
+  // with the rest of Settings: the same wait, the same Retry. What a modifier IS stays in the app: `_addMod`, `_editMod`, `_writeMod`.
+  // EVERY SLICE OF `text` IS ESCAPED and the query only supplies an offset and a length (as the app's `_hlRank`). Its one caller
+  // is the modifiers' row, whose names are STORED since v1.301.0 (MODS1) and can join another account from a shared
+  // browser's guest copy: an unescaped name there would be markup run on every device of that account.
+  hl(text, q) {
+    const e = (v) => this.escHTML(v);
+    if (!q) return e(text);
+    const i = text.toLowerCase().indexOf(q); if (i < 0) return e(text);
+    return e(text.slice(0, i)) + '<span style="background:rgba(120,160,255,.32);border-radius:3px;padding:0 1px;">' + e(text.slice(i, i + q.length)) + '</span>' + e(text.slice(i + q.length));
+  },
+  buildModifiers(host) {
+    this.ensureMods();
+    host.innerHTML = "";
+    const head = document.createElement("div");
+    head.style.cssText = "display:flex;align-items:center;justify-content:space-between;margin-bottom:13px;";
+    const active = this.userMods.filter((m) => m.on).length;
+    // THE QUIET LINE (v1.301.0, MODS1 ruling 3 b, his words): where they are kept, in the grey of the line above it
+    const saved = this._progressOwner && this._progressOwner.kind === "account" ? "Saved with your progress, on every device you sign in on." : "Saved on this device. Sign in to have them on your other devices.";
+    head.innerHTML = '<div><div style="font-size:14px;font-weight:600;color:#eef1f6;">Your modifiers</div><div style="font-size:12px;color:#93a0bd;margin-top:3px;">Per-technique success rate that overrides the base win %</div><div data-mods-saved="1" style="font-size:12px;color:#93a0bd;margin-top:3px;">' + saved + '</div></div><div style="font-size:12px;font-weight:600;color:#7ee0a8;white-space:nowrap;">' + active + ' active</div>';
+    host.appendChild(head);
+
+    const catCol = { Submission: "#e8956b", Transition: "#9fb0d8", Position: "#7ee0a8" };
+    const q = (this._modQuery || "").trim().toLowerCase();
+    const catF = this._modCat || "All";
+
+    // search + category filter
+    const tools = document.createElement("div");
+    tools.style.cssText = "display:flex;flex-direction:column;gap:9px;margin-bottom:12px;";
+    const sb = document.createElement("div");
+    sb.style.cssText = "display:flex;align-items:center;gap:8px;padding:8px 11px;border-radius:9px;border:1px solid rgba(150,170,210,.2);background:rgba(255,255,255,.035);";
+    sb.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8b97b0" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.2-3.2"></path></svg>';
+    const search = document.createElement("input");
+    search.placeholder = "Search modifiers\u2026"; search.value = this._modQuery || "";
+    search.style.cssText = "flex:1;min-width:0;font-family:inherit;font-size:13px;color:#eef1f6;background:transparent;border:none;outline:none;";
+    search.addEventListener("input", () => { this._modQuery = search.value; this.buildModifiers(host); });
+    sb.appendChild(search);
+    if (q) {
+      const clr = document.createElement("button");
+      clr.innerHTML = "&times;"; clr.title = "Clear";
+      clr.style.cssText = "flex:none;width:18px;height:18px;cursor:pointer;border:none;background:transparent;color:#8b97b0;font-size:16px;line-height:1;";
+      clr.addEventListener("click", () => { this._modQuery = ""; this.buildModifiers(host); });
+      sb.appendChild(clr);
+    }
+    tools.appendChild(sb);
+    const chips = document.createElement("div");
+    chips.style.cssText = "display:flex;gap:6px;flex-wrap:wrap;";
+    ["All", "Submission", "Transition", "Position"].forEach((c) => {
+      const on = catF === c;
+      const b = document.createElement("button");
+      b.textContent = c;
+      const cc = catCol[c] || "#9fb0d8";
+      b.style.cssText = "cursor:pointer;font-family:inherit;font-size:11px;font-weight:600;padding:5px 11px;border-radius:999px;border:1px solid " + (on ? cc + "99" : "rgba(150,170,210,.18)") + ";background:" + (on ? cc + "22" : "transparent") + ";color:" + (on ? "#eef1f6" : "#9aa6bd") + ";";
+      b.addEventListener("click", () => { this._modCat = c; this.buildModifiers(host); });
+      chips.appendChild(b);
+    });
+    tools.appendChild(chips);
+    host.appendChild(tools);
+
+    const matches = (m) => (catF === "All" || m.cat === catF) && (!q || m.name.toLowerCase().includes(q));
+    const shownCount = this.userMods.filter(matches).length;
+
+    const list = document.createElement("div");
+    list.style.cssText = "display:flex;flex-direction:column;gap:8px;";
+    this.userMods.forEach((m) => {
+      if (!matches(m)) return;
+      const r = document.createElement("div");
+      // `ng-mod-row` and its controls' classes: their touch targets (settings-ui.src.js, at the foot of NG_SETTINGS_CSS)
+      r.className = "ng-mod-row"; r.setAttribute("data-mod", m.name);
+      r.style.cssText = "display:flex;align-items:center;gap:11px;padding:11px 12px;border-radius:11px;border:1px solid rgba(150,170,210,.14);background:" + (m.on ? "rgba(255,255,255,.035)" : "rgba(255,255,255,.012)") + ";opacity:" + (m.on ? "1" : ".55") + ";";
+      // toggle dot
+      const dot = document.createElement("button");
+      dot.className = "ng-mod-dot"; dot.title = m.on ? "Active" : "Paused";
+      dot.style.cssText = "flex:none;width:11px;height:11px;border-radius:50%;cursor:pointer;border:none;background:" + (m.on ? (catCol[m.cat] || "#7ee0a8") : "#48506a") + ";box-shadow:" + (m.on ? "0 0 8px " + (catCol[m.cat] || "#7ee0a8") : "none") + ";";
+      dot.addEventListener("click", () => { this._editMod(m, (row) => { row[1] = row[1] === 1 ? 0 : 1; }); this.buildModifiers(host); });
+      // label
+      const lab = document.createElement("div");
+      lab.style.cssText = "flex:1;min-width:0;";
+      lab.innerHTML = '<div style="font-size:13px;font-weight:600;color:#eef1f6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + this.hl(m.name, q) + '</div><div style="font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:' + (catCol[m.cat] || "#9aa6bd") + ';font-weight:700;margin-top:2px;">' + m.cat + '</div>';
+      // stepper
+      const step = document.createElement("div");
+      step.style.cssText = "display:flex;align-items:center;gap:3px;flex:none;";
+      const mkStep = (txt, d) => { const b = document.createElement("button"); b.className = "ng-mod-step"; b.setAttribute("data-mod-step", String(d)); b.textContent = txt; b.style.cssText = "width:22px;height:22px;cursor:pointer;border-radius:6px;border:1px solid rgba(150,170,210,.22);background:rgba(255,255,255,.04);color:#c3cde0;font-size:14px;line-height:1;font-family:inherit;"; b.addEventListener("click", () => { this._editMod(m, (row) => { row[0] = Math.max(0, Math.min(100, Math.round(row[0]) + d)); }); this.buildModifiers(host); }); return b; };
+      const val = document.createElement("span"); val.textContent = m.pct + "%"; val.style.cssText = "width:42px;text-align:center;font-size:13px;font-weight:700;color:#7ee0a8;";
+      step.appendChild(mkStep("\u2212", -1)); step.appendChild(val); step.appendChild(mkStep("+", 1));
+      // delete
+      const del = document.createElement("button");
+      del.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M8 6V4h8v2m-9 0 1 14h8l1-14"></path></svg>';
+      del.className = "ng-mod-del"; del.title = "Remove"; del.style.cssText = "flex:none;width:26px;height:26px;cursor:pointer;border-radius:7px;border:none;background:transparent;color:#7e8aa3;display:flex;align-items:center;justify-content:center;";
+      del.addEventListener("mouseenter", () => del.style.color = "#e8767a");
+      del.addEventListener("mouseleave", () => del.style.color = "#7e8aa3");
+      del.addEventListener("click", () => { this._writeMod(m.name, 0); this.buildModifiers(host); });   // a stamped 0, never a delete (§6.6)
+      r.appendChild(dot); r.appendChild(lab); r.appendChild(step); r.appendChild(del);
+      list.appendChild(r);
+    });
+    host.appendChild(list);
+
+    if (!shownCount) {
+      const empty = document.createElement("div");
+      empty.style.cssText = "font-size:12.5px;color:#7e8aa3;padding:14px 4px;text-align:center;";
+      empty.textContent = this.userMods.length ? "No modifiers match your search." : "No modifiers yet. Add one to override a move\u2019s base win %.";
+      host.appendChild(empty);
+    }
+
+    // create
+    if (this._addModOpen) {
+      const form = document.createElement("div");
+      form.style.cssText = "margin-top:10px;padding:12px;border:1px solid rgba(110,160,255,.3);border-radius:11px;background:rgba(74,108,255,.07);display:flex;flex-direction:column;gap:9px;";
+      const inp = document.createElement("input");
+      inp.setAttribute("data-mod-name", "1"); inp.placeholder = "Technique name"; inp.maxLength = NG_MOD_NAME_MAX; if (this._modFullName) inp.value = this._modFullName; inp.style.cssText = "font-family:inherit;font-size:13px;color:#eef1f6;background:rgba(255,255,255,.05);border:1px solid rgba(150,170,210,.25);border-radius:8px;padding:9px 11px;outline:none;";
+      const cats = document.createElement("div"); cats.style.cssText = "display:flex;gap:6px;";
+      let pickCat = "Submission";
+      ["Submission", "Transition", "Position"].forEach((c) => { const b = this.segBtn(c, c === pickCat, false, () => { pickCat = c; [...cats.children].forEach((x, j) => { const on = ["Submission", "Transition", "Position"][j] === pickCat; x.style.background = on ? "rgba(74,108,255,.26)" : "rgba(255,255,255,.03)"; x.style.color = on ? "#eef1f6" : "#aeb6c8"; x.style.borderColor = on ? "rgba(150,180,255,.6)" : "rgba(150,170,210,.18)"; }); }); b.style.flex = "1"; b.style.fontSize = "11.5px"; b.style.padding = "7px 4px"; cats.appendChild(b); });
+      const acts = document.createElement("div"); acts.style.cssText = "display:flex;gap:8px;";
+      const save = this.segBtn("Add modifier", true, false, () => { const r = this._addMod(inp.value, pickCat); this._modFull = r === "full"; this._modFullName = this._modFull ? inp.value : ""; if (!this._modFull) this._addModOpen = false; this.buildModifiers(host); });
+      save.style.flex = "1"; save.setAttribute("data-mod-save", "1");
+      const cancel = this.segBtn("Cancel", false, false, () => { this._addModOpen = false; this._modFull = false; this._modFullName = ""; this.buildModifiers(host); });
+      acts.appendChild(cancel); acts.appendChild(save);
+      form.appendChild(inp);
+      // THE BOUND (MODS1 ruling 4): a NEW name past NG_MOD_CAP keys, removed ones counted, is refused with this line. It is
+      // for good on that account (a key is never deleted, so no slot ever frees), and the words say so (MODS1-R1 5)
+      if (this._modFull) { const full = document.createElement("div"); full.setAttribute("data-mod-full", "1"); full.style.cssText = "font-size:12px;color:#e8956b;line-height:1.4;"; full.textContent = "You have used all " + NG_MOD_CAP + " slots for odds, counting ones you removed. Edit an existing one, or add back one you removed."; form.appendChild(full); }
+      form.appendChild(cats); form.appendChild(acts);
+      host.appendChild(form);
+      setTimeout(() => { try { inp.focus(); } catch (e) {} }, 50);
+    } else {
+      const add = document.createElement("button");
+      add.setAttribute("data-mod-add", "1"); add.innerHTML = '<span style="font-size:15px;">+</span> Add modifier';
+      add.style.cssText = "margin-top:11px;width:100%;cursor:pointer;font-family:inherit;font-size:12.5px;font-weight:600;padding:10px;border-radius:10px;border:1px dashed rgba(150,170,210,.3);background:transparent;color:#aeb6c8;display:flex;align-items:center;justify-content:center;gap:6px;";
+      add.addEventListener("click", () => { this._addModOpen = true; this._modFull = false; this._modFullName = ""; this.buildModifiers(host); });
+      host.appendChild(add);
+    }
   }
   };
   target._renderSettingsPresentation = methods.renderSettings;
+  target.buildModifiers = methods.buildModifiers;
+  target.hl = methods.hl;
   target._settingsTabRow = methods._settingsTabRow;
   target.settingRow = methods.settingRow;
 }

@@ -313,6 +313,8 @@ export class Journey {
        *  EVERY boot, true or false, and Playwright runs init scripts in registration order, so the
        *  latest boot's value wins and a `noPairs` boot can never leak into the next one. */
       noPairs?: boolean;
+      /** the belt lessons' own file is left to the app, which asks for it when Master the game first opens (late-panels.spec.ts) */
+      lateLessons?: boolean;
     } = {},
   ) {
     // A SLOWER CPU, ON REQUEST (OPENFIX2): NG_CPU_THROTTLE=4 slows this page's CPU 4x through CDP, the stress the v1.306.1
@@ -635,6 +637,10 @@ export class Journey {
         );
       }
     }
+    // THE BELT LESSONS' DRAWING IS A LATER FILE (v1.429.0, corridor.js), and some sixty journeys read the lessons in the turn that opens
+    // them. It is in before a journey starts, as on a player's second visit; what a player sees while it is on its way is
+    // late-panels.spec.ts's, which asks for that (`lateLessons`).
+    if (!opts.lateLessons) await this.page.evaluate(() => (window as W).__neural._ensureCorridor?.());
     // ── LET THE DEFERRED CURRICULUM LAND BEFORE WE PLANT ANY EVIDENCE ──────────────────────
     // `ready()` above waits for graph + flashcards, but NOT for curriculum.json, which the app
     // fetches in the background and finishes with `_onCurriculum() -> _refreshChallengeEvidence()`
