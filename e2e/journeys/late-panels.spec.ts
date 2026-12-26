@@ -4,7 +4,8 @@ import { journey } from "../dsl"
 /**
  * THE TWO PANELS THAT COME LATER (v1.429.0). The modifiers' panel (in Settings) and the belt lessons (in Master the game) are not on the
  * way to the first hand, so they are not in the first download: the modifiers ride in settings-ui.js, the lessons in corridor.js, each
- * asked for by the press that needs it. On a slow line a press comes before its file. Then the place says that it is coming, further
+ * asked for by the press that needs it. (The routes are set in `beforeNavigate`: the harness's own, set by its boot, would answer first.)
+ * On a slow line a press comes before its file. Then the place says that it is coming, further
  * presses throw nothing, and it is drawn there the moment it lands, with the pointer still where it pressed. If the file does not come,
  * the place says so and offers Retry. Settings' own waiting card, its Close and its Retry are settings-lazy.spec.ts's.
  *
@@ -28,8 +29,7 @@ for (const { name, width, height, touch } of SIZES) test.describe(name, () => {
 
   test("the belt lessons on a slow line: the place says that they are coming, and they are drawn the moment they land", async ({ page }) => {
     const said = throws(page), asked: string[] = []; let land!: () => void; const held = new Promise<void>((r) => (land = r))
-    await page.route(CORRIDOR, async (route) => { asked.push(route.request().url()); await held; await route.continue() })
-    const j = journey(page); await j.boot("/", { lateLessons: true }); await j.land("Mount Top")
+    const j = journey(page); await j.boot("/", { lateLessons: true, beforeNavigate: () => page.route(CORRIDOR, async (route) => { asked.push(route.request().url()); await held; await route.continue() }) }); await j.land("Mount Top")
     expect(asked, "nothing asks for the lessons before Master the game opens").toEqual([])
     await openLessons(page)
     const row = "[data-master-belts]"
@@ -48,8 +48,7 @@ for (const { name, width, height, touch } of SIZES) test.describe(name, () => {
 
   test("the belt lessons' file does not come: the place says so, and Retry asks again", async ({ page }) => {
     const said = throws(page), asked: string[] = []
-    await page.route(CORRIDOR, (route) => { asked.push(route.request().url()); return asked.length === 1 ? route.fulfill({ status: 503, contentType: "text/javascript", body: "" }) : route.continue() })
-    const j = journey(page); await j.boot("/", { lateLessons: true }); await j.land("Mount Top"); await openLessons(page)
+    const j = journey(page); await j.boot("/", { lateLessons: true, beforeNavigate: () => page.route(CORRIDOR, (route) => { asked.push(route.request().url()); return asked.length === 1 ? route.fulfill({ status: 503, contentType: "text/javascript", body: "" }) : route.continue() }) }); await j.land("Mount Top"); await openLessons(page)
     await expect(sign(page, "error"), "the place says so").toBeVisible()
     await press(page, '[data-corridor-load="error"] button')
     await expect(lessons(page).first(), "Retry asks again, and they are drawn").toBeVisible()
@@ -58,8 +57,7 @@ for (const { name, width, height, touch } of SIZES) test.describe(name, () => {
 
   test("Master the game left before the lessons land: nothing is drawn elsewhere, and they are there when it opens again", async ({ page }) => {
     const said = throws(page); let land!: () => void; const held = new Promise<void>((r) => (land = r))
-    await page.route(CORRIDOR, async (route) => { await held; await route.continue() })
-    const j = journey(page); await j.boot("/", { lateLessons: true }); await j.land("Mount Top"); await openLessons(page)
+    const j = journey(page); await j.boot("/", { lateLessons: true, beforeNavigate: () => page.route(CORRIDOR, async (route) => { await held; await route.continue() }) }); await j.land("Mount Top"); await openLessons(page)
     await expect(sign(page, "loading")).toBeVisible()
     await page.evaluate(() => (window as W).__neural._exitStudyTo("explore")); land()
     await page.evaluate(() => (window as W).__neural._ensureCorridor())
@@ -69,8 +67,7 @@ for (const { name, width, height, touch } of SIZES) test.describe(name, () => {
 
   test("the modifiers on a slow line: Settings says that it is loading, and opens on them when it lands", async ({ page }) => {
     const said = throws(page); let land!: () => void; const held = new Promise<void>((r) => (land = r))
-    await page.route(SETTINGS, async (route) => { await held; await route.continue() })
-    const j = journey(page); await j.boot("/")
+    const j = journey(page); await j.boot("/", { beforeNavigate: () => page.route(SETTINGS, async (route) => { await held; await route.continue() }) })
     await page.evaluate(() => { void (window as W).__neural.openSettings("modifiers") }); await expect(page.locator('[data-settings-load="loading"]')).toBeVisible()
     await page.evaluate(() => { void (window as W).__neural.openSettings("modifiers") }); await expect(page.locator('[data-settings-load="loading"]')).toBeVisible()
     land(); await expect(page.locator("[data-mod-add]"), "the modifiers' panel is drawn").toBeVisible()
