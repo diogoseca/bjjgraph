@@ -226,6 +226,10 @@ export class Intro {
     });
     // whoever is caught has the move that did it still under way in the app's books, and the map then writes the small name of a move, or none
     this.over("draw", (was) => (...x) => { const p = a.pulse, at = this.caught && p?.done; if (at) a.pulse = null; const r = was.apply(a, x); if (at) a.pulse = p; return r; });
+    // THE MARKS ALONG THE MAP'S EDGES REST (edge-line.src.js). Their file lays itself over the app as the story does, and comes after the first
+    // hand, so in the middle of one: taken off in the wrong order, it would keep the dots it has on the edge there for good. With an `_edge` in
+    // its place it stays away, and `stop` asks for it.
+    this.over("_edge", () => { a._pins?.clear(); a._marks = []; return () => null; });
     this.over("showCenter", () => () => {});   // the round's end is told by the story's own words, and the app's would lie over the move's name
     this.over("tensionSweep", (was) => (opt) => { const r = was.call(a, opt); if (this.hold && a._sweep) { this.stand(true); this.heard("intro_needle"); } return r; });
     // THE MAP'S NAMES AND LIGHTS KEEP CLEAR OF WHAT LIES ON IT, and count every child of the app's frame as such (`_nameBlocks`): a layer the
@@ -285,6 +289,7 @@ export class Intro {
     for (const f of this.undo.reverse()) try { f(); } catch (e) { console.warn("[intro]", e); }
     if (a.__ngDestroyed) return;
     if (a._camOpen === this.pair) a._camOpen = null;
+    if (!a._edge && a._beltArtLoad) import(a._appAsset("edge-line.js")).then((m) => m.installEdgeLine(a), () => {});
     if (this.url != null) a._syncUrl(this.url, this.first);   // the first landing takes the front page's own entry; one from an article is a step of its own
     if (this.opened && a.deckShown) a.toggleExplorer();
     a.releaseCamera(); a.setPaused(false); a.requestFrame("intro");

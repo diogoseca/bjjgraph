@@ -132,7 +132,7 @@ export class IntroDevice {
     if (v.c) {
       this.page.queued = v.c === 1;
       // not through `track`, which has no options to hand on: `counting` is its own test, `variant` its own mark
-      try { this.win.posthog.capture("neural_onboarding_drawn", { variant: "neural", group: g, how, loaded: v.c === 2 }, { send_instantly: true }); } catch (e) { /* the statistics never break the app */ }
+      try { this.win.posthog.capture("neural_onboarding_drawn", { variant: "neural", app_version: this.win.NG_APP_VERSION, group: g, how, loaded: v.c === 2 }, { send_instantly: true }); } catch (e) { /* the statistics never break the app */ }
       this.carry(v);
     }
     return { g, how, s: 0 };

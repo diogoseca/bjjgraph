@@ -52,20 +52,26 @@ export function tell(T) {
   const ink = document.createElement("canvas").getContext("2d"); ink.font = (phone ? "600 15px " : "600 16px ") + getComputedStyle(root).fontFamily;
   const broad = (o) => Math.ceil(ink.measureText(label(o) + "99%").width) + 44;   // a tag's width: its name, its number and the room round them
   const label = (o) => a.choiceLabel(o).replace(/^Attack /, ""), join = ["Keep playing", "Create account"];
-  /** The nearest ends whose names can all be read: none on another, none on the words, none off the screen; the view widens until there is a choice. */
+  /** The moves people try most from here, each name at the free spot nearest to its dot: none on another, none on the words, none off the
+   *  screen. The view opens until the best of them are in it; one tried less than 3 times in 100 gets no name, however near it lies. (`_way` is
+   *  how often a move is tried and works, so it is divided by how often it works.) */
   const choose = (c, at) => {
-    const all = a._optList.filter((o) => !o.threat).slice(0, 40).map((o) => ({ o, n: a.nodes[o.idx] })).sort((p, q) => Math.hypot(p.n.x - c.x, ly(p.n) - ly(c)) - Math.hypot(q.n.x - c.x, ly(q.n) - ly(c))), want = phone ? 5 : 7;
-    const on = (b, B) => B.some((k) => b.l < k.r + 8 && k.l < b.r + 8 && b.t < k.b + 7 && k.t < b.b + 7); let best = [], vw = near;
-    for (let f = 1; f < 12 && best.length < want; f *= 1.2) {
-      const s = a.W / (near * f), P = [], B = [{ l: 0, r: phone ? W : 470, t: 0, b: phone ? 212 : 420 }, ...(phone ? [] : [{ l: 0, r: 630, t: 0, b: 215 }, { l: W - 90, r: W, t: 0, b: 60 }]), { l: at[0] - 30, r: at[0] + (phone ? 150 : 190), t: at[1] - 30, b: at[1] + 34 }];
+    const every = a._optList.filter((o) => !o.threat).map((o) => ({ o, n: a.nodes[o.idx], w: Math.round(a._way(c.idx, o.idx) * 1e4 / (a.nodes[o.idx].cal?.successRate || 100)) })).sort((p, q) => q.w - p.w), often = every.filter((q) => q.w >= 3);
+    const want = phone ? 5 : 7, all = often[2] ? often : every, most = all.slice(0, want).reduce((s, q) => s + q.w, 0);   // (a table without shares: there is still a choice)
+    const on = (b, B) => B.some((k) => b.l < k.r + 8 && k.l < b.r + 8 && b.t < k.b + 7 && k.t < b.b + 7); let best = [], vw = near, sum = 0;
+    const spots = [0, 0.55, -0.55, 1.1, -1.1].flatMap((kx) => [...Array(11)].map((_, i) => [kx, 52 * (i - 5)]));
+    for (let f = 1; f < 12 && sum < most; f *= 1.12) {
+      let w = 0; const s = a.W / (near * f), P = [], B = [{ l: 0, r: phone ? W : 470, t: 0, b: phone ? 212 : 420 }, ...(phone ? [] : [{ l: 0, r: 630, t: 0, b: 215 }, { l: W - 90, r: W, t: 0, b: 60 }]), { l: at[0] - 30, r: at[0] + (phone ? 150 : 190), t: at[1] - 30, b: at[1] + 34 }];
       for (const q of all) {
         const x = at[0] + (q.n.x - c.x) * s, y = at[1] + (ly(q.n) - ly(c)) * s, w0 = broad(q.o); if (P.length >= want || y > H - 20 || y < (phone ? 190 : 20) || x < 8 || x > W - 8) continue;
-        for (const [kx, ky] of [[0, 0], [0, 52], [0, -52], [0.6, 30], [-0.6, 30], [0.6, -30], [-0.6, -30], [0, 104], [0, -104]]) {
-          const l = Math.max(10, Math.min(W - w0 - 10, x - w0 / 2 + kx * w0)), t = y - 22 + ky, b = { l, r: l + w0, t, b: t + 44 }; if (b.b > H - 14 || b.t < 14 || on(b, B)) continue;
-          B.push(b); P.push([q.o, q.n, l - x, t - y, w0]); break;
+        let to = null;
+        for (const [kx, ky] of spots) {
+          const l = Math.max(10, Math.min(W - w0 - 10, x - w0 / 2 + kx * w0)), t = y - 22 + ky, b = { l, r: l + w0, t, b: t + 44, d: Math.hypot(l + w0 / 2 - x, ky) }; if (b.b > H - 14 || b.t < 14 || to?.d <= b.d || on(b, B)) continue;
+          to = b;
         }
+        if (to) { B.push(to); P.push([q.o, q.n, to.l - x, to.t - y, w0]); w += q.w; }
       }
-      if (P.length > best.length) { best = P; vw = near * f; }
+      if (w > sum) { best = P; vw = near * f; sum = w; }
     }
     return { best, vw };
   };

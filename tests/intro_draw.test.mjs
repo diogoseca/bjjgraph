@@ -66,7 +66,7 @@ function device(init) {
   return { store, kept, get key() { return JSON.parse(store.getItem(NG_INTRO_KEY)); },
     /** `stats`: "here" (loaded), "coming" (the snippet's queue), "none". `same`: another app in that page, the one before it gone */
     page({ stats = "here", u = [], search = "", app = {}, win = {}, same, ...opts } = {}) {
-      const w = same ? same.w : { localStorage: store, location: { search }, posthog: stats === "none" ? undefined : stats === "coming" ? snippet() : new Library(kept), ...win };
+      const w = same ? same.w : { NG_APP_VERSION: "1.2.3", localStorage: store, location: { search }, posthog: stats === "none" ? undefined : stats === "coming" ? snippet() : new Library(kept), ...win };
       const a = Object.assign(Object.create(C.Component.prototype), { _auth: () => null, _progressLocalKey: (f) => "bjj-neural-owner:guest:" + f }, app);
       if (u.length) a.rig("onboarding", u);
       // the app reads the page's own globals: they are this page's while it acts
@@ -83,7 +83,7 @@ function device(init) {
 const U = { today: 0.1, light: 0.3, film: 0.6, map: 0.9 };
 const names = (out) => out.map((e) => e.event.replace("neural_onboarding_", ""));
 const four = (out) => out.filter((e) => /^neural_onboarding_/.test(e.event));
-const bare = (e) => { const { variant, onboarding, onboarding_how, in_story, ...rest } = e.properties; return { event: e.event, ...rest }; };
+const bare = (e) => { assert.equal(e.properties.app_version, "1.2.3", e.event + " names its release"); const { variant, app_version, onboarding, onboarding_how, in_story, ...rest } = e.properties; return { event: e.event, ...rest }; };
 function seeded(a) { return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 
 test("1. four equal groups: 4,000 seeded draws for each way in, and the exact edges", async () => {

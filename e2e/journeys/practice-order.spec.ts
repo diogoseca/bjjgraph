@@ -631,7 +631,7 @@ for (const touch of [true, false]) {
         expect([after.keys, after.rows, after.dom], "the plan it took: the same rows and cards, in the same order").toEqual([before.keys, before.rows, before.dom])
         expect([after.guarded, after.asked], "still without the guard").toEqual([false, 0])
         expect(after.why, "and the explanation still does not claim it").not.toContain("The three cards due longest")
-        expect(after.events, "counts and a reason word only").toEqual([{ variant: "neural", reason: "touched", short: 3, owed: before.owed }])
+        expect(after.events, "counts and a reason word only").toEqual([{ variant: "neural", app_version: expect.any(String), reason: "touched", short: 3, owed: before.owed }])
       }
       await clean(page, "the live set landing")
     })

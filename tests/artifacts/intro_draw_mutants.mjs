@@ -103,7 +103,7 @@ const M = [
   ["Settings offers what was never met", 23, 'return v.b && v.g !== "today"', 'return v.g !== "today"'],
   ["Settings offers a telling there is none of", 23, '&& NG_INTRO_GROUPS.includes(v.g) ? NG_INTRO_WINNER || v.g : "";', '? NG_INTRO_WINNER || v.g : "";'],
   ["`drawn` waits for the library's next batch", 24, "}, { send_instantly: true });", "});"],
-  ["`drawn` is none of the app's events", 24, '{ variant: "neural", group: g, how, loaded', "{ group: g, how, loaded"],
+  ["`drawn` is none of the app's events", 24, '{ variant: "neural", app_version', "{ app_version"],
   ["six steps passed is begun again", 25, "if (v.s === NG_INTRO_STEPS) { this.done(); return null; }", ""],
   ["six steps passed is over without a word", 25, "if (v.s === NG_INTRO_STEPS) { this.done(); return null; }", "if (v.s === NG_INTRO_STEPS) { v.d = 1; this.write(v); return null; }"],
   ["the key grows when the story is left", 26, "this.counting(), l: 0, d:", "this.counting(), d:"],

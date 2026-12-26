@@ -22,7 +22,7 @@ const noop = () => {};
 
 function fixture() {
   const events = [], opened = [], historyWrites = [];
-  globalThis.window = { posthog: { capture: (name, props) => events.push([name, props]) }, innerWidth: 1440 };
+  globalThis.window = { NG_APP_VERSION: "1.2.3", posthog: { capture: (name, props) => events.push([name, props]) }, innerWidth: 1440 };
   globalThis.location = { href: "https://example.test/Positions/Mount/Top", origin: "https://example.test", pathname: "/Positions/Mount/Top", search: "" };
   globalThis.history = { state: {}, pushState: (...args) => historyWrites.push(args), replaceState: (...args) => historyWrites.push(args) };
   const a = Object.create(Component.prototype);
@@ -86,7 +86,7 @@ test("Browse and search choose one event per action, with fixed properties and n
   for (const surface of ["browse", "search"]) {
     await a._readArticle("/Positions/Guard?search=private-text#private-fragment", true, true, surface);
     assert.equal(exploration(events).length, opened.length);
-    assert.deepEqual(events.at(-1), ["neural_node_opened", { variant: "neural", surface, node_type: "positions", role: "top", from_type: "positions", from_role: "top", ruleset: "gi" }]);
+    assert.deepEqual(events.at(-1), ["neural_node_opened", { variant: "neural", app_version: "1.2.3", surface, node_type: "positions", role: "top", from_type: "positions", from_role: "top", ruleset: "gi" }]);
   }
   assert.equal(opened.length, 2, "two real repeated choices count twice, without a time debounce");
   assert.doesNotMatch(JSON.stringify(events), /private|Guard|Mount|example|https/);

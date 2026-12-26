@@ -668,9 +668,9 @@ asked again as they show. A pan, pinch or drag takes the camera until the next m
 or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and
 `tests/camera_opening.test.mjs`.
 
-**The introduction** (v1.430.0, `intro*.src.js`) is the first landing on three in four devices nobody has played
-on: six steps, a question, a move. The opening waits 1.5 s for it, then has none. Parts wait clipped, the roll stands
-while words do; Skip or Esc gives all back; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
+**The introduction** (v1.430.0, `intro*.src.js`) is the first landing on three in four new devices:
+six steps, a question, a move. The opening waits 1.5 s for it, then has none. Parts wait clipped, the roll stands
+while words do; Skip or Esc ends it; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The

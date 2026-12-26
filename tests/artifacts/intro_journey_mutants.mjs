@@ -11,7 +11,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url)), only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-journey-"));
-const FILM = "film: a newcomer", MAP = "map: a newcomer", KEYS = "the keyboard alone", SET = "Settings shows it once more", ART = "an article is not stopped", LINE = "the quiet line takes no room", WRONG = "a wrong answer and a missed needle", BACK = "left in the middle", LATE = "a file that is late";
+const FILM = "film: a newcomer", MAP = "map: a newcomer", KEYS = "the keyboard alone", SET = "Settings shows it once more", ART = "an article is not stopped", LINE = "the quiet line takes no room", WRONG = "a wrong answer and a missed needle", BACK = "left in the middle", MOST = "map: the move people try most", LATE = "a file that is late";
 // [name, the file, the test, the claim that must be red, the text as it is, the text as broken]
 const M = [
   ["clock", "intro", FILM, "nobody is hurried", 'this.over("_tickDecision", () => () => {});', ""],
@@ -25,6 +25,10 @@ const M = [
   ["away", "intro", WRONG, "the picture goes with the move", 'if (!this.hit || n.ty !== "submissions") a.releaseCamera();', ""],
   ["nameless", "intro", "light: a missed needle", "the place one is in now has its name", "    this.caught = caught;\n", ""],
   ["veiled", "intro", "light: a missed needle", "the place one is in now has its name", " && !(b.r - b.l >= cv.width && b.b - b.t >= cv.height)", ""],
+  ["black", "intro-light", "light: a newcomer", "something is lit in every frame", "S.rad = rad; return dark(1);", "S.rad = rad; S.w = S.h = 0; return dark(1);"],
+  ["marks", "intro", SET, "the map's edge has no marks", "a._pins?.clear(); a._marks = []; return () => null;", "return a._edge;"],
+  ["torn", "intro", FILM, "toEqual", 'this.over("_edge", () => { a._pins?.clear(); a._marks = []; return () => null; });', ""],
+  ["nomarks", "intro", FILM, "the marks along the map's edges come once the story is over", 'if (!a._edge && a._beltArtLoad) import(', 'if (0) import('],
   ["cutname", "intro-light", "light: a missed needle", "the whole name of where you are is in the light", "T.nameEnd() + 22", "0"],
   ["swing", "intro", FILM, "a win is shown where it happens", 'if (!this.hit || n.ty !== "submissions") a.releaseCamera();', "a.releaseCamera();"],
   ["way", "intro", WRONG, "the opponent's way is seen", "if (!this.run) return r;", "return r;"],
@@ -59,6 +63,9 @@ const M = [
   ["foot", "intro-map", MAP, "the words of step 1 are on the screen", "Math.min(H - 10 - e.offsetHeight, y)", "y"],
   ["carried", "intro-map", MAP, "words stand still", "if (f) { untag(); ", "if (f) { "],
   ["flyin", "intro-map", MAP, "every title and line is on the screen", '"ngm-tag", `<span class="ngi-in">', '"ngm-tag ngi-in", `<span>'],
+  ["near", "intro-map", MAP, "the names are those of the moves people try most", ".sort((p, q) => q.w - p.w), often", ".sort((p, q) => Math.hypot(p.n.x - c.x, ly(p.n) - ly(c)) - Math.hypot(q.n.x - c.x, ly(q.n) - ly(c))), often"],
+  ["rare", "intro-map", MOST, "no name on a move hardly anybody tries", "(q) => q.w >= 3)", "(q) => q.w >= 0)"],
+  ["share", "intro-map", MOST, "there is a choice", " * 1e4 / (a.nodes[o.idx].cal?.successRate || 100)", " * 1e2"],
   ["tagwide", "intro-map", MAP, "every name tag has room", "w0 = broad(q.o);", "w0 = label(q.o).length * 8 + 64;"],
   ["dash", "intro-map", MAP, "a number that is not worked out yet", "if (/\\d/.test(p)) {", "{"],
   ["forget", "intro-map", MAP, "a number once written stays", "if (/\\d/.test(p)) {", 'if (!/\\d/.test(p)) b.querySelector("b").textContent = ""; else {'],

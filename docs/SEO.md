@@ -143,7 +143,7 @@ If the sweep fails, you may end up in [[Positions/Half Guard/Bottom]].
 ### Event taxonomy
 
 Neural-app events are `neural_<noun>_<verb>` in snake_case, captured through the single guarded
-seam `app.track()` in `neural/src/app.src.jsx` (it injects `variant: "neural"` and is a no-op when
+seam `app.track()` in `neural/src/app.src.jsx` (it injects `variant: "neural"` and the release as `app_version`, and is a no-op when
 the PostHog token is absent, e.g. on localhost). Never call `posthog.capture` from the app directly.
 
 **That no-op is a gate, not a hope.** `scripts/check_analytics_surface.py` (`npm run

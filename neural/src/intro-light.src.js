@@ -27,7 +27,7 @@ export function tell(T) {
     if (S.w > 1) {   // a window with a soft edge: the shadow of a shape far off the screen, cut out
       g.save(); g.globalCompositeOperation = "destination-out"; g.shadowColor = g.fillStyle = "#000"; g.shadowBlur = 26 * D; g.shadowOffsetX = 5000 * D;
       for (let i = 0; i < 2; i++) { g.beginPath(); g.roundRect(S.x - S.w / 2 - 5000, S.y - S.h / 2, S.w, S.h, Math.min(S.rad, S.w / 2, S.h / 2)); g.fill(); } g.restore();
-      glow(S.w / 2 + 60, S.h / 2 + 60, [[0, 0.1], [0.7, 0.05], [1, 0]], "255,222,145");   // in the shape of what it lights: a strip gets a strip
+      glow(S.w / 2 + 60, S.h / 2 + 60, [[0, 0.1 * S.dark], [0.7, 0.05 * S.dark], [1, 0]], "255,222,145");   // in the shape of what it lights: a strip gets a strip
     }
     if (S.p > 0.01) {
       g.save(); g.globalCompositeOperation = "lighter"; g.lineCap = "round";
@@ -48,7 +48,9 @@ export function tell(T) {
     if (d > 4) await run(Math.min(1000, 380 + d * 0.9), (u) => { const e = io(u), k = Math.sin(Math.PI * e) * Math.min(70, d * 0.18); S.x = x0 + (cx - x0) * e - (cy - y0) / d * k; S.y = y0 + (cy - y0) * e + (cx - x0) / d * k; S.tail.push([S.x, S.y]); if (S.tail.length > 16) S.tail.shift(); });
     S.x = cx; S.y = cy; S.rad = rad; await run(420, (u) => { const e = out(u); S.w = w * e; S.h = h * e; S.p = 1 - u; }); S.tail = []; S.p = 0; draw();
   };
-  const dark = (k) => { const d0 = S.dark, w0 = S.w, h0 = S.h; return run(420, (u) => { S.dark = d0 + (k - d0) * out(u); S.w = w0 * (1 - out(u)); S.h = h0 * (1 - out(u)); }); };
+  const dark = (k) => { const d0 = S.dark; return run(420, (u) => { S.dark = d0 + (k - d0) * out(u); if (u === 1 && !k) S.w = S.h = 0; }); };
+  /** The dark comes round `b`, which stays lit until the light leaves it: there is no moment with nothing to see. */
+  const dusk = (b, pad = 0, rad = 999) => { S.x = (b.l + b.r) / 2; S.y = (b.t + b.b) / 2; S.w = b.r - b.l + 2 * pad; S.h = b.b - b.t + 2 * pad; S.rad = rad; return dark(1); };
   /** The words, on the side of the lit thing with the most room, never on it; `more`: what is written beside the thing itself. */
   const beside = (w, more = 0, last) => {
     const W = innerWidth, H = innerHeight, m = phone ? 24 : 40, l = S.x - S.w / 2, r = S.x + S.w / 2, t = S.y - S.h / 2, b = S.y + S.h / 2;
@@ -65,6 +67,7 @@ export function tell(T) {
     await T.press(h); h.remove(); await gone();
   };
   const round = (n, min, more = 0) => { const [x, y, r] = T.xy(n), k = Math.max(min, r + 14); return { l: x - k - more, r: x + k + more, t: y - k, b: y + k }; };
+  const home = (more) => round(T.here(), phone ? 72 : 110, more);   // the place one stands in
   const rect = (e) => { const q = e.getBoundingClientRect(); return { l: q.left, r: q.right, t: q.top, b: q.bottom }; };
   // the cards one sees: the row is cut off at its own ends
   const hand = () => { const row = rect(document.querySelector(".ng-optionrow")), q = T.parts("hand").flatMap((p) => [...p.querySelectorAll("[data-tech]")]).map(rect).filter((c) => c.l < row.r - 30 && c.r > row.l + 20); return { l: Math.max(6, row.l, Math.min(...q.map((c) => c.l))), r: Math.min(innerWidth - 6, row.r, Math.max(...q.map((c) => c.r))), t: Math.min(...q.map((c) => c.t)), b: Math.min(innerHeight - 6, Math.max(...q.map((c) => c.b))) }; };
@@ -75,12 +78,13 @@ export function tell(T) {
       await busy; const w = T.line(WORDS[n]); S.deep = n === 1 ? 0.7 : 0.945;
       if (n === 1) { await to(round(T.here(), 26), 0, 99); beside(w, 165); await lit(w); await dark(0); }
       if (n === 2) { await to(round(T.here(), phone ? Math.min(136, innerHeight * 0.2) : 215, phone ? 28 : 40), 0, 999); beside(w); await lit(w); T.home(); }   // wide enough for the place's name
-      if (n === 3) { T.show("land"); await dark(1); await to(rect(document.querySelector("[data-land-q]") || a._landEl), 8, 14); beside(w); await lit(w); T.show("hand"); await dark(0); }
+      if (n === 3) { T.show("land"); await dusk(home()); await to(rect(document.querySelector("[data-land-q]") || a._landEl), 8, 14); beside(w); await lit(w); T.show("hand"); await dark(0); }
       if (n === 4) { await T.nap(350); await to(hand(), 8, 18); beside(w); }
-      if (n === 5) { const q = a.nodes[a._sweep.idx]; await dark(1); await to(round(q, 22 * T.xy(q)[3] + 26), 0, 999); beside(w); await lit(w); }
+      if (n === 5) { const q = a.nodes[a._sweep.idx]; await dusk(round(q, 22 * T.xy(q)[3] + 26)); beside(w); await lit(w); }
       if (n === 6) {   // the belt and the day's questions are at the foot of the side panel
         T.show("chrome"); if (!a.deckShown) { a.toggleExplorer(); T.opened = true; } await T.nap(900, true);
-        const foot = document.querySelector(".ng-acctwrap"), join = foot.querySelector(".ng-join"); await dark(1); await to(rect(foot), 4, 16);
+        const foot = document.querySelector(".ng-acctwrap"), join = foot.querySelector(".ng-join");
+        if (phone) await dusk(rect(foot), 4, 16); else { await dusk(home()); await to(rect(foot), 4, 16); }   // (a phone's panel lies over the map)
         const go = beside(w, 0, true).querySelector("button"), q = rect(join);
         if (join.offsetWidth) { const h = T.el("button", "ngl-hit"); h.type = "button"; h.setAttribute("aria-label", join.textContent.trim()); h.style.cssText = `left:${q.l}px;top:${q.t}px;width:${q.r - q.l}px;height:${q.b - q.t}px`; h.onclick = () => T.join(go); root.append(h); }
         go.focus({ preventScroll: true }); await T.press(go);
@@ -88,9 +92,9 @@ export function tell(T) {
     },
     picked() { busy = gone().then(() => dark(0)); },
     landed() { busy = dark(0); },   // where the move leads is seen on the map
-    async again() { await busy; await T.nap(300); await dark(1); await to(hand(), 8, 18); beside(T.line(["Now finish it", "Tap " + T.firstMove() + ", and the needle comes."])); },
-    async after(w) { await busy; T.into(); await T.rest(); await dark(1); const b = round(T.here(), phone ? 72 : 110, phone ? 80 : 100);
-      b.r = Math.max(b.r, Math.min(innerWidth - 4, T.nameEnd() + 22)); await to(b, 0, 999);   // (to the end of the place's name, whatever it is called; its edge is soft)
+    async again() { await busy; await T.nap(300); await dusk(home()); await to(hand(), 8, 18); beside(T.line(["Now finish it", "Tap " + T.firstMove() + ", and the needle comes."])); },
+    async after(w) { await busy; T.into(); await T.rest(); const b = home(phone ? 80 : 100);
+      b.r = Math.max(b.r, Math.min(innerWidth - 4, T.nameEnd() + 22)); await dusk(b);   // (to the end of the place's name, whatever it is called; its edge is soft)
       w.go = T.line(["", "", "Tap to go on"]).go; beside(w); await lit(w); await dark(0); },
   };
 }

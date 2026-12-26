@@ -5832,7 +5832,7 @@ class Component extends DCLogic {
     try {
       const ph = window.posthog;
       if (!ph || typeof ph.capture !== "function" || ph.has_opted_out_capturing?.() === true) return;
-      ph.capture(event, Object.assign({ variant: "neural" }, props || {}));
+      ph.capture(event, Object.assign({ variant: "neural", app_version: window.NG_APP_VERSION }, props || {}));
     } catch (e) { /* analytics must never break the app */ }
   }
   /** Deliberate browsing only: call at an input boundary, BEFORE navigation changes focus.
