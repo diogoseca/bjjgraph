@@ -3,12 +3,13 @@
 // runs for real when it is fetched. What is seen and pressed is e2e/journeys/introduction.spec.ts.
 //   1. a try is counted before the file runs   2. a file that does not load   3. when the group is drawn, and over whom not   4. the story is
 //   the first thing that lands, or there is none   5. an article is not stopped: the line, for whom, what its press does, and a reload
-//   6. what a move does is said in one short line
+//   6. what a move does is said in one short line   7. a story that breaks gives the page back   8. a slow file, and what was begun meanwhile
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { Intro, ngIntro, ngIntroFirst, ngIntroLine } from "../neural/src/intro.src.js";
 
+const PLAY = Intro.prototype.play;   // (`device` lays a stand-in over it)
 const KEY = "bjj_onboarding", tick = (ms) => new Promise((ok) => setTimeout(ok, ms));
 const node = (tag) => ({ tag, dataset: {}, style: {}, kids: [], append(...k) { this.kids.push(...k); }, setAttribute(k, v) { this[k] = v; }, prepend(k) { this.kids.unshift(k); }, remove() { this.gone = true; } });
 globalThis.innerWidth = 390; globalThis.innerHeight = 631; let files = 0;
@@ -84,7 +85,7 @@ test("4. the story's place is the first thing that lands, or the visit has no st
   // the introduction's own file is late: nobody is drawn, whatever their group would have been
   const n = device(), slow = n.page({ app: { introDone: true } }); await slow.done; assert.deepEqual([n.sent, n.store.getItem(KEY), n.ahead], [[], null, []]);
   // somebody opens the drawer while the file is on its way: their game is not stopped
-  const o = device(), own = o.page({ file: SOON }); await tick(5); own.frame(1); await tick(20); own.a.deckShown = true; await own.done; assert.deepEqual([o.sent, o.played, own.frame(1.2)], [["drawn", "left 1 skip"], [], 1.2]);
+  const o = device(), own = o.page({ file: SOON }); await tick(5); own.frame(1); await tick(20); own.a.deckShown = true; await own.done; assert.deepEqual([o.sent, o.played, own.frame(1.2)], [["drawn", "left 1 busy"], [], 1.2], "...and it is not told as a skip: they saw no story");
   // on request: anywhere from Settings, at once, and nothing is kept
   const m = device(), s = m.page({ look: "map", now: true, slug: "Systems/x", file: MAKES }); await s.done; assert.deepEqual([m.played.map((q) => q.slice(0, 3)), m.sent, m.store.getItem(KEY)], [[[7, 0, undefined]], [], null]);
   const t = device(); await t.page({ look: "today", now: true, slug: "Systems/x" }).done; assert.deepEqual(t.fetched, []);
@@ -130,4 +131,26 @@ test("6. what a move does is said in one short line, ten words at most, for ever
   for (const [k, t, whole] of [["Opponent goes for Kimura", "It lands: you are in Mount, bottom", true], ["Answer", "3\u2026"], ["Caught", "Armbar locked in"], ["Transition lands", "Knee Slice Pass"], ["", ""]]) assert.equal(ngIntroLine(k, t, whole), "", "not the exchange, or told by the story itself: " + t);
   const graph = JSON.parse(readFileSync(new URL("../graph.json", import.meta.url), "utf8")), names = [...new Set([graph.transitions, graph.submissions].flatMap((d) => Object.values(d)).map((n) => n.name))].filter(Boolean); assert.ok(names.length > 1000, names.length + " names");
   const bad = names.flatMap((n) => [ngIntroLine("You go for", n), say("Your " + n + " failed"), say("Your " + n + " was countered: you go to Mount"), say("Opponent goes for " + n)]).filter((t) => t.split(/\s+/).length > 10 || / from |:/i.test(t) || !/^(You go for|Opponent goes for) \S|^Your \S.* (failed|was countered)$/.test(t)); assert.deepEqual(bad, []);
+});
+
+test("7. a story that breaks, as it starts or later, is told and taken down; where nothing had landed yet the page has its own opening after all", async () => {
+  const boom = (at) => () => { throw new Error(at); }, warn = console.warn; console.warn = () => {};
+  try {
+    for (const [what, { mount = () => {}, make = () => ({}), steps = async () => {}, land }, first, done] of [
+      ["the layer", { mount: boom("mount") }, true, false], ["the telling", { make: boom("make") }, true, false], ["the first step, before the roll", { steps: async () => boom("open")() }, true, false],
+      ["later, at the place", { steps: async function () { this.app.currentPos = 4; throw new Error("say"); } }, true, true], ["asked for, on a bare map", { make: boom("make") }, false, true],
+    ]) {
+      const told = [], app = { _reducedMotion: () => false, introDone: true, _edge: {}, releaseCamera() {}, setPaused(p) { app.paused = p; }, requestFrame() { app.frames = (app.frames || 0) + 1; } };
+      const s = Object.assign(new Intro(app, { leave: (why) => told.push(why) }), { mount, steps }); s.undo.push(() => told.push("undone"));
+      await PLAY.call(s, make, 0, first); assert.deepEqual([told, s.on, app.paused, app.frames], [["failed", "undone"], false, false, 1], what); assert.equal(app.introDone, done, what + (done ? ": the game stays where it is" : ": the opening is the app's again"));
+    }
+  } finally { console.warn = warn; }
+});
+
+test("8. asked for, and its file slow: a page opened, a place or a move begun meanwhile is not taken away", async () => {
+  const SOON = "await new Promise((ok) => setTimeout(ok, 60)); export const tell = 7";
+  for (const [what, act, plays] of [["nothing", () => {}, 1], ["the drawer closed", (a) => { a.deckShown = false; }, 1], ["a place", (a) => { a.currentPos = 5; }, 0], ["a place staged", (a) => { a._staged = 5; }, 0], ["a move", (a) => { a._execution = { idx: 9 }; }, 0], ["another page", () => { globalThis.location.pathname = "/Positions/Mount"; }, 0]]) {
+    const d = device(), p = d.page({ look: "map", now: true, slug: "Systems/x", file: SOON, app: { deckShown: true, currentPos: 3 } }); await tick(20); act(p.a); await p.done; assert.equal(d.played.length, plays, what);
+  }
+  const d = device(), { r, app } = article(), p = d.page({ slug: "Positions/Mount", file: SOON, app }); await p.done; r.game.kids[0].kids[0].onclick(); await tick(20); p.a._staged = 5; await tick(80); assert.deepEqual([d.played, d.sent, d.key.d], [[], ["drawn", "left 1 busy"], 1]);
 });

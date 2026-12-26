@@ -13,7 +13,7 @@
 //   its page, and an end that cannot be written   18. the app taken down in the middle   19. two tabs, the library late in the first
 //   20. an account in the middle   21. a filter somebody else sets meanwhile   22. on which pages the file is fetched at all
 //   23. what Settings can show once more   24. `drawn` does not wait in the library   25. six steps passed is done
-//   26. a storage that has filled up since. That a try is counted before the telling's file is fetched is tests/intro_core.test.mjs
+//   26. a storage that has filled up since   28. somebody who has played since the story was left is told no more of it. That a try is counted before the telling's file is fetched is tests/intro_core.test.mjs
 // Mutants: tests/artifacts/intro_draw_mutants.mjs, each red at the claim it names.
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -442,4 +442,19 @@ test("27. the page knows the group a moment before it is drawn, and until then n
   const played = device({ "bjj-neural-owner:guest:progress": "{}" }); assert.equal(played.page({ u: [U.film] }).coming(null), "", "a player's device");
   const over = device().page({ u: [U.film] }); over.leave("skip"); assert.equal(over.coming(null), "", "ended on this page"); assert.equal(device().page({ look: "map" }).coming(null), "map", "asked for by name");
   const shut = device(); shut.store.getItem = () => { throw new Error("SecurityError"); }; assert.equal(shut.page({ u: [U.film], app: { _returning: false } }).coming(null), "", "a device that can keep nothing");
+});
+
+test("28. who has played since the story was left is told no more of it; what was played in it, or read since, is no such play", async () => {
+  const left = async (own = {}) => { const d = device(), p = d.page({ u: [U.film] }); await p.draw("auto"); p.begin(); p.stand(true); p.pass(1); Object.assign(p.a, own); p.pass(3); p.leave("closed"); p.stand(false); d.store.setItem("bjj-neural-owner:guest:progress", "{}"); return d; };
+  const mine = { srs: { "Side Control|Top": { c: [1, 2] } }, flow: { dev: { "Side Control|Top": { 7: [1, 1, 20000] } } } }, back = () => clone({ srs: {}, moves: {}, flow: {}, lists: {} });
+  // loaded again after its question and its move, and nothing else: it goes on, however the saved progress comes back
+  for (const app of [mine, { ...back(), ...clone(mine) }]) assert.equal((await left(mine)).page({ app }).owed()?.s, 3, "the story's own play");
+  assert.equal((await left()).page({ app: back() }).owed()?.s, 3, "nothing played: an empty progress is no other one than none");
+  assert.equal((await left(mine)).page({ app: { ...mine, settings: { gameMode: "off" }, _exploredKeys: new Set(["Mount|Top"]), dayLog: { 1: {} } } }).owed()?.s, 3, "a place seen, a setting: not play");
+  for (const [what, since] of Object.entries({ "a card": { srs: { ...mine.srs, "Mount|Top": { c: [1] } } }, "a move": { moves: { "mount-to-armbar": [1] } }, "an exchange": { flow: { dev: { "Side Control|Top": { 7: [2, 1, 20000] } } } }, "a list": { lists: { a: { name: "Mine", items: [] } } } })) {
+    const d = await left(mine), q = d.page({ app: { ...mine, ...since } }); assert.equal(q.owed(), null, what); assert.equal(q.begin(), false, what); assert.equal(d.key.d, 1, what + ": and it is over"); assert.deepEqual(four(q.out), [], what + ": without a word");
+    assert.equal(d.page({ app: mine }).owed(), null, what + ": for good");
+  }
+  // played on a page where no story stood, the library coming late: what is written there does not make that play the story's
+  const d = await left(mine), q = d.page({ app: mine }); q.owed(); Object.assign(q.a, { lists: { a: {} } }); q.intro.tell(() => []); assert.equal(d.page({ app: { ...mine, lists: { a: {} } } }).owed(), null);
 });

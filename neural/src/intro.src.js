@@ -46,6 +46,8 @@ const AFTER = {
  *  else the app says there. (Where a move of the opponent's led is the story's own line: `move`.) */
 export const ngIntroLine = (kicker, text, whole) => (whole ? (/^It /.test(text) ? "" : text) : /^(You go|Opponent goes) for$/.test(kicker) ? kicker + " " + text : "")
   .replace(/: .*/, "").replace(/ from ((?! failed$| was countered$).)+/i, "");
+// how a move ends: at a place, with the roll, or, with the opponent Off, in a study, whose finish is no win (OFF1)
+const ENDS = ["land", "roll_end", "study_finish"];
 // line 2 with less motion: the app then shows still arrowheads on the lines, not running lights
 const CALM2 = "Arrows out are your moves. Arrows in lead here.";
 
@@ -78,7 +80,7 @@ export async function ngIntroFirst(app) {
   if (app._introHold) word = setTimeout(() => (app.__ngRoot || document.body).append(line), 350);
   const story = new Intro(app, dev), make = await Promise.race([over, story.load(got.g)]);
   if (app.__ngDestroyed) return free();
-  if (!make || busy(app)) { dev.leave(make ? "skip" : make === 0 ? "late" : "failed"); return free(); }
+  if (!make || busy(app)) { dev.leave(make ? "busy" : make === 0 ? "late" : "failed"); return free(); }
   free(); app.introDone = true;
   await story.play(make, got.s, true);
 }
@@ -94,8 +96,9 @@ export async function ngIntro(app, look, now) {
 /** The story, called for by a press. */
 async function tell(app, dev, { g, s }) {
   if (g === "today" || !dev.begin()) return;
-  const story = new Intro(app, dev), make = await story.load(g);
-  if (!app.__ngDestroyed) if (make) await story.play(make, s); else dev.leave("failed");
+  // (its file can be slow, and nobody waits: what they have begun meanwhile, a page, a place or a move, is not taken away)
+  const at = () => [location.pathname, app.currentPos, app._staged, app._execution?.idx].join(), was = at(), story = new Intro(app, dev), make = await story.load(g);
+  if (!app.__ngDestroyed) if (make && at() === was) await story.play(make, s); else dev.leave(make ? "busy" : "failed");
 }
 
 /** The opening is over and its board stands. */
@@ -140,8 +143,8 @@ export class Intro {
   /** The story from the step after `passed`. A roll is not kept over a reload, so 4 and 5 both begin with a fresh hand. `first`: nothing has
    *  landed on this page yet, and the story's place is the first. */
   async play(make, passed, first) {
-    this.first = !!first; this.mount(); this.teller = make(this);
-    try { await this.steps(Math.min(passed + 1, NG_INTRO_STEPS)); }
+    this.first = !!first;
+    try { this.mount(); this.teller = make(this); await this.steps(Math.min(passed + 1, NG_INTRO_STEPS)); }
     catch (e) { console.warn("[intro]", e); if (this.on) { this.dev.leave("failed"); this.stop(); } }
   }
 
@@ -172,10 +175,10 @@ export class Intro {
     this.dumb = none(); this.free = PARTS.hand; await t.say(4); this.dumb = false; await picked;
     this.taken = (cards.find((c) => c[0] === a._execution?.idx)?.[1] || "").replace(/^Attack /, "");
     this.free = ""; this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand"); this.run = true; this.now(this.last);
-    let b = await this.beat("intro_needle", "land", "roll_end");
+    let b = await this.beat("intro_needle", ...ENDS);
     // an attack is entered before it is finished: its own hand is dealt there, and the needle comes with that press
     if (b.beat === "land" && a.nodes[a.currentPos]?.ty === "submissions") {
-      const again = this.beat("intro_needle", "land", "roll_end"); this.unsay(); this.show("hand"); await this.nap(700); this.stand(true); this.free = PARTS.hand; await t.again();
+      const again = this.beat("intro_needle", ...ENDS); this.unsay(); this.show("hand"); await this.nap(700); this.stand(true); this.free = PARTS.hand; await t.again();
       b = await again; this.free = ""; t.picked(); this.hush("hand");
     }
     this.hold = false;
@@ -186,7 +189,7 @@ export class Intro {
       const name = a.splitName(n.t).main, swung = this.beat("sweep_land"); this.now("You go for " + name); this.stand(false); this.hit = !!(await swung).inBand;
       if (!this.hit || n.ty !== "submissions") a.releaseCamera();   // the camera stood on the needle: from here it goes with the move again, wherever that leads. A finish that works ends right here
       t.landed?.();
-      if (this.hit) this.now(`Your ${name} works`); b = await this.beat("land", "roll_end", "caught");
+      if (this.hit) this.now(`Your ${name} works`); b = await this.beat(...ENDS, "caught");
     }
     const to = a.nodes[a.currentPos] ? a.posFamily(a.nodes[a.currentPos].t) : "";
     Object.assign(this.facts, { to, now: this.currentIsSeat() ? "still in " + to : "in " + to + " now" });
@@ -254,10 +257,16 @@ export class Intro {
     listen("keydown", (e) => {
       const mine = root.contains(e.target) && e.target.closest("button"), next = e.key === "Enter" || e.key === " ";
       if (e.key === "Tab" || e.ctrlKey || e.metaKey || e.altKey || mine && next) return;
-      if (this.free && e.key !== "Escape" && /^([1-9a-d]|Enter| |Arrow.*|Home|End)$/i.test(e.key)) return;   // answers and cards keep the app's keys
+      // answers and cards keep the app's keys, each only while it is asked for: a digit at the question would play a card, and the question be gone
+      if (this.free && ((this.free === PARTS.land ? /^[a-c]$/i : /^[1-9]$/).test(e.key) || /^(Enter| |Arrow.*|Home|End)$/.test(e.key))) return;
       if (!/^F\d/.test(e.key)) { e.stopImmediatePropagation(); if (next || e.key === "Escape") e.preventDefault(); }
       if (e.key === "Escape") this.leave("skip"); else if (next) this.go?.();
     });
+    // A PHONE TURNED, A WINDOW MADE SMALL: words, light and ring were placed for the screen the story began on, and it ends quietly. Not for a
+    // browser's own bars, which come and go by up to an eighth of the height.
+    const W = innerWidth, H = innerHeight; listen("resize", () => { if (Math.abs(innerWidth - W) > W / 8 || innerHeight < H * 0.8) this.leave("resized"); });
+    // a phone may drop a page in the background without a word more: what was played in the story is noted as the story's before that
+    listen("visibilitychange", () => this.dev.tell(() => []));
     // the page is left in the middle: sent before the library empties its queue for good (its own listener comes after a capturing one)
     listen("pagehide", () => this.dev.leave("closed"));
   }
@@ -289,6 +298,7 @@ export class Intro {
     for (const f of this.undo.reverse()) try { f(); } catch (e) { console.warn("[intro]", e); }
     if (a.__ngDestroyed) return;
     if (a._camOpen === this.pair) a._camOpen = null;
+    if (this.first && a.currentPos == null) a.introDone = false;   // broken before its place landed: the page has the app's own opening after all
     if (!a._edge && a._beltArtLoad) import(a._appAsset("edge-line.js")).then((m) => m.installEdgeLine(a), () => {});
     if (this.url != null) a._syncUrl(this.url, this.first);   // the first landing takes the front page's own entry; one from an article is a step of its own
     if (this.opened && a.deckShown) a.toggleExplorer();

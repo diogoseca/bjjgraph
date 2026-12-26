@@ -88,6 +88,11 @@ export function ngIntroMet(win = window) {
   try { const v = JSON.parse(win.localStorage.getItem(NG_INTRO_KEY)); return v.b && v.g !== "today" && NG_INTRO_GROUPS.includes(v.g) ? NG_INTRO_WINNER || v.g : ""; } catch (e) { return ""; }
 }
 
+/** WHAT HAS BEEN PLAYED ON THIS DEVICE, as one word: its cards, its moves, the exchanges of its rolls, its lists. A landing, a page read
+ *  or a setting is not play and moves none of them. Any other word than the story left behind: somebody has played since. Seven letters
+ *  always, there from the draw on: the key never grows after it, so a storage that has filled up since still takes it. */
+const played = (app) => { let h = 0; for (const c of JSON.stringify([app.srs, app.moves, app.flow, app.lists].map((x) => x || {}))) h = Math.imul(h, 31) + c.codePointAt() | 0; return (h >>> 0).toString(36).padStart(7, "0"); };
+
 export class IntroDevice {
   /** `look`: a group shown on request (`?onboarding=`, Settings): draws nothing, stores nothing, sends none of the four. */
   constructor(app, { look = "", winner = NG_INTRO_WINNER, store, win = window } = {}) {
@@ -126,7 +131,7 @@ export class IntroDevice {
   take(how) {
     if (this.page.over || this.read() || !ngIntroNewcomer(this.app, this.store, this.win.location?.search)) return null;
     const g = this.guess();
-    const v = { g, how, s: 0, b: how === "auto" ? 1 : 0, r: 0, c: this.winner ? 0 : this.counting(), l: 0, d: g === "today" ? 1 : 0 };
+    const v = { g, how, s: 0, b: how === "auto" ? 1 : 0, r: 0, c: this.winner ? 0 : this.counting(), l: 0, d: g === "today" ? 1 : 0, p: played(this.app) };
     this.write(v);
     if (this.read()?.g !== g) return null;   // a store that takes a value and does not keep it
     if (v.c) {
@@ -149,7 +154,7 @@ export class IntroDevice {
       if (v.d || this.page.over) return null;
       if (v.s === NG_INTRO_STEPS) { this.done(); return null; }
       const search = this.win.location?.search;
-      if ((this.winner && v.g !== this.winner) || (v.b ? ngIntroAccount(this.app, this.store, search) : !ngIntroNewcomer(this.app, this.store, search))) { v.d = 1; this.write(v); return null; }
+      if ((this.winner && v.g !== this.winner) || (v.b ? ngIntroAccount(this.app, this.store, search) || v.p !== played(this.app) : !ngIntroNewcomer(this.app, this.store, search))) { v.d = 1; this.write(v); return null; }
       if (v.r >= NG_INTRO_TRIES) { this.leave("failed"); return null; }
       return { g: v.g, how: v.how, s: v.s, begun: !!v.b };
     } catch (e) { return null; }
@@ -159,7 +164,7 @@ export class IntroDevice {
     if (this.look) return true;
     try {
       const v = this.read(); if (!v || v.d || this.page.over) return false;
-      v.b = 1; v.r = (v.r || 0) + 1; this.write(v);
+      v.b = 1; v.r = (v.r || 0) + 1; v.p = played(this.app); this.write(v);
       return this.read()?.r === v.r;
     } catch (e) { return false; }
   }
@@ -181,6 +186,7 @@ export class IntroDevice {
     if (this.look) return;
     try {
       const v = this.read(), e = v && change(v); if (!e) return;
+      if (this.standing) v.p = played(this.app);   // the story's own question and move are no play since
       this.write(v);
       if (e[0] && this.counts(v)) this.app.track("neural_onboarding_" + e[0], { group: v.g, ...e[1], how: v.how });
     } catch (e) { /* no storage any more */ }
