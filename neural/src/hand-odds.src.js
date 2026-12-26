@@ -21,7 +21,7 @@
 const NG_ODDS_SETTLED = 1e-13;   // the last move can go round in a circle: its chances are repeated until they stand still
 const NG_ODDS_SAME = 1e-12;      // two plays that win equally often
 const NG_ODDS_ROUNDS = 3000;     // a sum that has not settled by then is broken, never merely slow (about 80 rounds on the corpus)
-const NG_ODDS_PIECE = 8;         // one piece of work: places worked out for the first time; a hundred times as many are only read
+const NG_ODDS_PIECE = 4;         // one piece of work: places worked out for the first time; a hundred times as many are only read
 const NG_ODDS_AGES = 64;         // a recent answer is gone after four arrivals; the keys below leave room for an imported one
 
 // What happens to the move counter on the way to the next place: the clock is looked at and the roll may end there · it goes up
@@ -337,8 +337,12 @@ export function ngOdds(app, ways, K) {
   };
 }
 
-// How long the sum works before the page gets its turn, in ms (one piece of work may run over): beside a roll, and while a landing waits.
-const NG_ODDS_BREATH = 6, NG_ODDS_HURRY = 14;
+// HOW LONG THE SUM WORKS BEFORE THE PAGE GETS ITS TURN, in ms (one piece of work may run over). Between two turns the page draws, and on a
+// slow machine that takes longer than the work: with pieces of 14 ms against 50 ms of drawing the sum of a new roll (0.1 s of work, 0.4 s
+// on a phone four times slower) was not there at the landing's bound. So a piece lasts as long as the page itself has just taken, within
+// limits: with no numbers on the table yet from NG_ODDS_HURRY up to NG_ODDS_LONGEST, beside a roll a third of it, from NG_ODDS_BREATH up to
+// NG_ODDS_HURRY. In a tab nobody is looking at, where a timer runs once a second, it works in one go.
+const NG_ODDS_BREATH = 6, NG_ODDS_HURRY = 14, NG_ODDS_LONGEST = 30;
 
 /**
  * THE HAND'S NUMBERS FOR THE APP: one sum, kept in step with the roll and the player's record, and the words a card shows.
@@ -353,7 +357,7 @@ const NG_ODDS_BREATH = 6, NG_ODDS_HURRY = 14;
  *   hand(own, threats, table)  `table`: your cards as they lie, once the hand is on the table. { cards: Map of the options to what their cards show, best, order, danger }, or null
  */
 export function ngHandOdds(app, K, ways, graph, done) {
-  let nodes, frame, board, stamp, sharp, age, steps, read, timer, dirty, broken;
+  let nodes, frame, board, stamp, sharp, age, steps, read, timer, dirty, broken, rested = 0;
   // What a sum is made of. Which decks are loaded counts only while you are caught, and only for somebody who knows something.
   const record = () => {
     const decks = app.flashcards?.decks || {}, prep = app._knowledgePrep() || {}, knows = k => prep[k] || sharp[k];
@@ -369,9 +373,11 @@ export function ngHandOdds(app, K, ways, graph, done) {
   };
   const file = () => { const g = app._gameValueGraph; return g?.status === "verified" ? g.hash === graph : g?.status === "unavailable" ? false : null; };   // null: not known yet
   const lost = () => broken ? "broken" : file() === false ? "graph" : "";
+  // Nothing to sum: a study, a bare map, a place looked at before any roll has begun. Then nothing is coming, and no landing waits.
+  const none = () => !!lost() || !!app._studyRoll || !app.nodes || !app.maxMoves;
   const begin = later => {
     steps = read = null;
-    if (lost() || app._studyRoll || !app.nodes || !app.maxMoves) return;
+    if (none()) return;
     if (nodes !== app.nodes || frame !== app._giMode) { nodes = app.nodes; frame = app._giMode; board = ngOdds(app, ngOddsWays(ways, nodes), K); }
     sharp = { ...app._sharp }; stamp = record(); age = 0; steps = board(later);
   };
@@ -387,11 +393,16 @@ export function ngHandOdds(app, K, ways, graph, done) {
       return null;
     }
   };
+  const breath = () => {
+    const page = performance.now() - rested, within = (ms, low, high) => Math.min(Math.max(ms, low), high);
+    return globalThis.document?.hidden ? Infinity : app._waitingSubmission || !app._handNumbers?.() ? within(page, NG_ODDS_HURRY, NG_ODDS_LONGEST) : within(page / 3, NG_ODDS_BREATH, NG_ODDS_HURRY);
+  };
   const breathe = () => {
     timer ||= setTimeout(() => {
       timer = 0;
       if (app.__ngDestroyed) return;
-      safely(() => { if (dirty && !fits()) begin(0); dirty = false; if (steps) work(app._waitingSubmission ? NG_ODDS_HURRY : NG_ODDS_BREATH); });
+      safely(() => { if (dirty && !fits()) begin(0); dirty = false; if (steps) work(breath()); });
+      rested = performance.now();
       if (steps) breathe(); else done();
     });
   };
@@ -429,7 +440,7 @@ export function ngHandOdds(app, K, ways, graph, done) {
     const hands = Object.values(app.flowCounts()), played = o => o.node.o != null && hands.some(h => h[o.node.o]);
     return played(first) ? first : equal.find(played) || first;
   };
-  const ready = later => !!lost() || !!file() && !!safely(() => holds(later));
+  const ready = later => none() || !!file() && !!safely(() => holds(later));
   return {
     changed() { dirty = true; breathe(); },
     ready,

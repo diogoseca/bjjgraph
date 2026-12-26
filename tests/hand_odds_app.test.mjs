@@ -120,6 +120,32 @@ test("a deck lands just before the deal: the hand that is read is current, and i
   a.prep = {};
 });
 
+// THE SHARE OF THE TIME (v1.429.0). Between two pieces the page draws, and on a slow machine that takes longer than a piece: 14 ms of work and
+// 50 ms of drawing left the sum of a new roll unfinished at the landing's bound, on every roll. A clock of the test's own: each look at it
+// costs half a millisecond (0.4 s for the whole sum, as on a phone four times slower), each turn of the page `page` ms. MUTANTS: a piece that never grows; one that grows without an end; the hidden tab's rule dropped.
+test("a slow page: a waiting landing has its sum in time, no piece is long; beside a roll the pieces stay short; a hidden tab works in one go", (t) => {
+  const run = (page, more, doc) => {
+    let now = 0, longest = 0, turns = 0, next = null; const real = globalThis.setTimeout, had = Object.getOwnPropertyDescriptor(globalThis, "document");
+    const clock = t.mock.method(performance, "now", () => now += .5); globalThis.setTimeout = (fn) => { next = fn; return 1; };
+    if (doc) Object.defineProperty(globalThis, "document", { value: doc, configurable: true });
+    try {
+      fresh(place("mount", "top"), { maxMoves: 12, _waitingSubmission: null, _handNumbers: () => null, ...more }); const odds = make(); odds.want(0);
+      while (next) { const fn = next; next = null; now += page; const from = now; fn(); longest = Math.max(longest, now - from); turns++; }
+      assert.equal(odds.ready(0), true);
+    } finally { globalThis.setTimeout = real; clock.mock.restore(); if (had) Object.defineProperty(globalThis, "document", had); else if (doc) delete globalThis.document; delete a._handNumbers; a._waitingSubmission = null; }
+    return { took: now, longest, turns };
+  };
+  const slow = run(50, { _waitingSubmission: {} }), quick = run(4, { _waitingSubmission: {} }), beside = run(50, { _handNumbers: () => ({}) }), hidden = run(1000, {}, { hidden: true });
+  assert.ok(slow.took < 1500, `a landing on a page that draws for 50 ms: ${slow.took} ms, its bound is 1500`); assert.ok(slow.longest > 20 && slow.longest <= 34, `its longest piece ${slow.longest} ms`);
+  assert.ok(quick.longest <= 18, `on a quick page ${quick.longest} ms`); assert.ok(beside.longest <= 18 && beside.turns > slow.turns, `beside a roll ${beside.longest} ms`);
+  assert.equal(hidden.turns, 1, "in a tab nobody looks at");
+});
+
+test("a place looked at before any roll has begun: nothing is coming, so nothing is waited for", () => {
+  fresh(place("mount", "top"), { maxMoves: undefined }); const odds = make(); odds.want(0);
+  assert.deepEqual([odds.ready(0), odds.ready(1), odds.busy(), odds.hand(dealt(a).own, [])], [true, true, false, null]); a.maxMoves = 12;
+});
+
 test("a study and a bare map have no sum; a broken one says so and lets the game go on", () => {
   fresh(place("mount", "top"), { _studyRoll: true }); let odds = make(); odds.finish(0); assert.equal(odds.busy(), false);
   Object.assign(a, { _studyRoll: false, currentPos: null, playerRole: null }); odds.finish(0); assert.equal(odds.lost(), "");

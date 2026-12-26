@@ -476,6 +476,8 @@ const NG_READER_FIRST_LAYOUT_MS = 3000;
 // How long a landing waits for its hand's win chances (`_waitForOdds`), wall clock. A sum takes about 0.3 s on a computer and up to
 // 1.5 s on a phone four times slower, most of it spent while the exchange plays out; a hand that is not ready by then comes without.
 const NG_ODDS_WAIT_MS = 1500;
+// Cards dealt again under the player's hand take no press for this long (`_dealAgain`), as anything that has just come up under one (`_held`).
+const NG_FRESH_HAND_MS = 400;
 // THE PANE'S VIEWS — `setViewMode` validates against this set. Since v1.242.0 (owner A5/E1) they are no
 // longer tabs: "explore" is the drawer's home list, and Last rolls (`history`) opens from its row, the brand leading
 // back ("‹ Last rolls"). THE PATH (`challenges`) LEFT THE DRAWER in v1.287.0 (owner 15 Nov: "it's time to remove the Path
@@ -11381,13 +11383,14 @@ class Component extends DCLogic {
    *  and back is the same hand. A move under way is left alone: its landing deals. A seat the ruleset does not have keeps its cards
    *  until Settings is closed (`_seatGone`): pressed back before that, nothing has happened. tests/ruleset_switch.test.mjs.
    *  THIS HAND TOO COMES SORTED (v1.429.0): the new ruleset's numbers are worked out first, for NG_ODDS_WAIT_MS at the most, as at a
-   *  landing (`_waitForOdds`; there the table is empty, here the old cards lie on it under Settings, and take no press meanwhile, `_layHand`). */
+   *  landing (`_waitForOdds`; there the table is empty, here the old cards lie on it under Settings, and take no press meanwhile, `_layHand`).
+   *  Settings may be closed by then and a finger on its way to a card, so new cards that came late take no press at first (`_handFresh`). */
   _dealAgain() {
     this._againGo = null;   // pressed back meanwhile
     if (!this._ownHand() || !this.rsAllowsIdx(this.currentPos)) return;
     const odds = this._studyRoll || this._oddsLate ? null : this._odds, hand = this._choiceHandId;
     if (!odds || odds.ready(0) || this.isTest() && odds.finish(0)) { this._dealNow(); return; }
-    const land = () => { clearTimeout(bound); if (this._againGo !== ask) return; this._againGo = null; if (!this.__ngDestroyed && this._choiceHandId === hand && this._ownHand() && this.rsAllowsIdx(this.currentPos)) this._dealNow(); };
+    const land = () => { clearTimeout(bound); if (this._againGo !== ask) return; this._againGo = null; if (!this.__ngDestroyed && this._choiceHandId === hand && this._ownHand() && this.rsAllowsIdx(this.currentPos)) { this._dealNow(); this._handFresh = performance.now() + NG_FRESH_HAND_MS; }; };
     const ask = this._againGo = () => { if (odds.ready(0)) land(); else odds.want(0); };
     const bound = setTimeout(land, NG_ODDS_WAIT_MS);
     odds.want(0);
@@ -17994,7 +17997,7 @@ class Component extends DCLogic {
    */
   _loadHandOdds() {
     const url = this._appAsset("hand-odds.js"), again = this._oddsAsked = (this._oddsAsked || 0) + 1;
-    this._odds = null; this._oddsLate = false;
+    this._odds = null; this._oddsLate = this._oddsMissed = false;
     const load = this._oddsLoad = import(again > 1 ? url + (url.includes("?") ? "&" : "?") + "retry=" + again : url).then((m) => {
       if (this.__ngDestroyed || this._oddsLoad !== load) return;
       this._odds = m.ngHandOdds(this, NG_HAND_ODDS_KNOWLEDGE, m.NG_ODDS_WAYS, m.NG_ODDS_GRAPH, () => this._oddsRest());
@@ -18015,22 +18018,33 @@ class Component extends DCLogic {
    * order, with a dash for each win chance, and KEEPS that order (numbers that come after all are written on the cards where they lie).
    * The wait is `waitForSubmissionChoices`' kind, with its token and its lifters: a new journey, a new hand and the end of the app
    * end it. `later`: 1 when this landing's own arrival is still to be counted (`decaySharp`).
+   * ONE LANDING WAITS FOR A FILE THAT HANGS, no other after it (`_oddsMissed`): the line on the hand offers Retry, and the file is still
+   * welcome when it comes. IN A TAB NOBODY LOOKS AT nobody waits, so there the bound begins again: the hand is laid down with its numbers,
+   * or 1.5 s after the tab shows.
    */
   _waitForOdds(later, go) {
     // a pumped clock (tests) has no time to wait in: the same sum, in one go
-    const ready = () => this._oddsLate || !!this._odds && (this._odds.ready(later) || this.isTest() && this._odds.finish(later));
+    const ready = () => this._oddsLate || !this._odds && this._oddsMissed || !!this._odds && (this._odds.ready(later) || this.isTest() && this._odds.finish(later));
     if (this._studyRoll || this._oddsGo || !this._oddsLoad || ready()) return false;
     const staged = this._stagedTech; this.clearOptions(); this._stagedTech = staged;   // a wait is not a teardown (`waitForSubmissionChoices`)
     this._optPick = null; this._optList = null; this._decision = null;
     const token = this._waitingSubmission = {}, journey = this._journeyId, own = this._ownSeat() && this._camOpen;
+    const over = () => this._waitingSubmission !== token || this._journeyId !== journey || !!this.__ngDestroyed;
     const land = () => {
       clearTimeout(bound); if (this._oddsLanding === ask) this._oddsLanding = null;
-      if (this._waitingSubmission !== token || this._journeyId !== journey || this.__ngDestroyed) return;
+      if (over()) return;
       this._waitingSubmission = null; this._oddsGo = true; if (own) own.mine = true;   // a page's own seat is not over while it waits
       try { go(); } finally { this._oddsGo = false; if (own) own.mine = false; }
     };
     const ask = this._oddsLanding = () => { if (this._waitingSubmission !== token || ready()) land(); else this._odds?.want(later); };
-    const bound = setTimeout(() => { this.fx("hand_odds_late", {}); land(); }, NG_ODDS_WAIT_MS);
+    const late = () => {
+      if (!over()) {
+        if (document.hidden) { bound = setTimeout(late, NG_ODDS_WAIT_MS); return; }
+        this._oddsMissed = !this._odds; this.fx("hand_odds_late", {});
+      }
+      land();
+    };
+    let bound = setTimeout(late, NG_ODDS_WAIT_MS);
     this._odds?.want(later); this._gameStudyPriorityChanged();   // the plan's own sums stand back
     return true;
   }
@@ -18079,8 +18093,9 @@ class Component extends DCLogic {
       this._readHand(); this.paintChoiceValues(); this._afterFirstHand();
     });
   }
-  /** The ruleset has changed and these are still the old one's cards (`_dealAgain`, `_seatGone`): the new one's sum does not know them. */
-  _handOld() { return this._handFrame !== (this._giMode || "gi"); }
+  /** The ruleset has changed and these are still the old one's cards, to be dealt again or to leave with their seat (`_dealAgain`,
+   *  `_seatGone`): the new one's sum does not know them. The escapes of a finish are neither, and take the new numbers where they lie. */
+  _handOld() { return this._defendSub == null && this._handFrame !== (this._giMode || "gi"); }
   /** Reads the dealt hand's numbers, in its dealt order. With none to be had the last ones stay only while new ones are on their way. */
   _readHand() {
     const odds = this._studyRoll ? null : this._odds, now = odds?.hand([...this._choiceDealt.keys()], this._threatsDealt, this._optList);
@@ -18126,6 +18141,7 @@ class Component extends DCLogic {
   //   "Sort by win chance" (a press)                             it does not: an answer has changed the numbers, or they came after the hand.
   //                                                              A hand on the table never sorts itself, so this is the way
   //   "Calculating…" / "Updating win chances…"                   while a sum runs under a hand that is on the table
+  //   "Calculating win chances… · Retry"                         the file has not come yet, and a landing has waited for it
   //   "Win chance unavailable · Retry" (Retry a press)           the file did not load, or the sum broke
   // The status span is the live region; the press is its own button ("Sort by win chance", "Retry win chances").
   _paintValueSlot(title) {
@@ -18135,7 +18151,10 @@ class Component extends DCLogic {
     let text = "", act = null, word = "";
     if (this._studyRoll) { /* OFF1: no Win % */ }
     else if (!n && lost) { text = "Win chance unavailable"; if (lost !== "graph") { act = "retry"; word = "Retry"; } }
-    else if (!n || this._odds.busy()) text = n ? "Updating win chances…" : "Calculating win chances…";
+    else if (!n || this._odds.busy()) {
+      text = n ? "Updating win chances…" : "Calculating win chances…";
+      if (!this._odds) { act = "retry"; word = "Retry"; }   // a landing has waited in vain for the file (`_oddsMissed`)
+    }
     else if (n.order.every((o, i) => own[i]?.opt === o)) text = "Sorted by win chance";
     else { act = "sort"; word = "Sort by win chance"; }
     if (status.textContent !== text) status.textContent = text;
@@ -23265,7 +23284,7 @@ class Component extends DCLogic {
   activateOption(opt, pick, card, inspect, key) {
     const how = this._playState(opt, card, key);
     if (how === "show") this._showCard(card);
-    if (how !== "play") return;
+    if (how !== "play" || this._againGo || performance.now() < this._handFresh) return;   // cards on their way out, or just dealt under the hand (`_dealAgain`)
     if (pick) { this.setPaused(false); pick(opt); }
   }
   executionCard(opt) {

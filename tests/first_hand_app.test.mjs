@@ -80,6 +80,20 @@ test('never longer than its bound: then it lands without, and says so', () => {
   f.runTasks(BOUND - 1); assert.equal(landed, 0); f.runTasks(BOUND); assert.equal(landed, 1);
   assert.deepEqual(f.app.beats, ['hand_odds_late']); assert.ok(BOUND <= 1500, 'a second and a half is the most a player waits');
 });
+// S3 and S2 of the independent read. MUTANTS: `_oddsMissed` never set → "one landing waits"; the hidden tab's bound let through → "nobody looks at"
+test('one landing waits for a file that hangs, no other; the hand offers Retry, and the file is still taken when it comes', async () => {
+  const f = fixture(); let landed = 0; f.app._loadHandOdds(); f.app._waitForOdds(1, () => landed++); f.runTasks(BOUND);
+  assert.equal(f.app._waitForOdds(1, () => landed++), false, 'the next landing goes on at once'); assert.deepEqual([landed, f.app.beats], [1, ['hand_odds_late']]);
+  f.file.ask.ok(f.module_); await f.flush(); assert.equal(f.app._waitForOdds(1, () => landed++), true, 'it came: the sum is waited for again'); f.runTasks(BOUND);
+  assert.equal(f.app._waitForOdds(1, () => {}), true, 'a sum that was late once may be in time at the next landing');
+  const g = fixture(); g.app._loadHandOdds(); g.app._waitForOdds(1, () => {}); g.runTasks(BOUND); g.app._loadHandOdds(); assert.equal(g.app._waitForOdds(1, () => {}), true, 'Retry asks again, and is waited for');
+});
+test('in a tab nobody looks at the hand is not laid down without its numbers; a wait that was left says nothing', () => {
+  const f = fixture(); let landed = 0; f.document.hidden = true; f.app._loadHandOdds(); f.app._waitForOdds(1, () => landed++);
+  for (let i = 0; i < 5; i++) f.runTasks(BOUND); assert.deepEqual([landed, f.app.beats], [0, []]);
+  f.document.hidden = false; f.runTasks(BOUND); assert.deepEqual([landed, f.app.beats], [1, ['hand_odds_late']], 'the tab shows: the bound holds again');
+  const g = fixture(); g.app._loadHandOdds(); g.app._waitForOdds(1, () => landed++); g.app.clearOptions(); g.runTasks(BOUND); assert.deepEqual([landed, g.app.beats], [1, []]);
+});
 test('a new journey, a new hand and the end of the app end the wait', () => {
   for (const end of [f => f.app._journeyId++, f => f.app.clearOptions(), f => f.app.__ngDestroyed = true]) {
     const f = fixture(); let landed = 0; f.app._loadHandOdds(); f.app._waitForOdds(1, () => landed++); end(f); f.runTasks(); assert.equal(landed, 0);

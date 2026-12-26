@@ -120,6 +120,33 @@ test("no hand is dealt in the middle of a move, nor over the escapes of a finish
   a.setGiMode("nogi"); assert.equal(a.drawn, n, "the escapes stay"); assert.deepEqual(hand(a), escapes);
 });
 
+// THE ESCAPES ARE NOT DEALT AGAIN, SO THEIR NUMBERS MUST CHANGE WHERE THEY LIE. `_handOld` keeps the new ruleset's sum away from cards that
+// will be dealt again or are about to leave with their seat; the escapes are neither. MUTANT: `_handOld` without `_defendSub`.
+test("caught in a finish at the switch: the escapes stay and take the new ruleset's numbers, and so they do after an answer", async () => {
+  const a = await app(), sub = a.nodes.find((n) => n.ty === "submissions" && n.rep && a.rsAllowsIdx(n.idx) && n.fromRole === "top" && a.submissionDefenses(n).length > 1);
+  sit(a, seatOf(a, "Mount Top", "bottom"), "bottom"); a.playerRole = "bottom"; a.enterDefense(sub.idx);
+  const laid = (frame) => { a._handFrame = frame; a._choiceDealt = new Map(a._optList.map((o, i) => [o, i])); a._optionCards = a._optList.map((opt) => ({ opt })); };   // as `renderChoiceGroups` does
+  laid("gi");
+  const read = []; a._readHand = () => read.push(a._giMode); a.paintChoiceValues = a._afterFirstHand = () => {};
+  a.setGiMode("nogi"); a.refreshChoiceValues(); await null; assert.deepEqual(read, ["nogi"], "the switch");
+  a.refreshChoiceValues(); await null; assert.deepEqual(read, ["nogi", "nogi"], "an answer after it");
+  sit(a, seatOf(a, "Mount Top", "top"), "top"); laid("nogi"); a._giMode = "gi";
+  a.refreshChoiceValues(); await null; assert.equal(read.length, 2, "a hand of your own waits for the hand that is dealt again");
+});
+
+// CARDS DEALT UNDER THE PLAYER'S HAND (v1.429.0): the hand dealt again can come after Settings has closed, onto cards the player is about
+// to press. It takes no press for NG_FRESH_HAND_MS, by finger, mouse or key; and an old card pressed meanwhile starts nothing, the clock neither.
+test("the hand dealt again late takes no press at first, by any hand; its old cards start nothing, the roll's clock neither", async (t) => {
+  let now = 1000; t.mock.method(performance, "now", () => now);
+  const a = await app(); sit(a, seatOf(a, "Mount Top", "top"), "top"); let there = false; const played = [], clock = [];
+  a._odds = { ready: () => there, want: () => {} }; a.isTest = () => false; a._playState = () => "play"; a.setPaused = (p) => clock.push(p);
+  a.executionCard = () => null; a.clearOptions = () => {}; a.enterAttempt = (o) => played.push(o);
+  a.setGiMode("nogi"); a.activateOption(a._optList[0], a._optPick); assert.deepEqual([played, clock], [[], []], "an old card, while the new hand is on its way");
+  there = true; a._againGo(); now += 390; a.activateOption(a._optList[0], a._optPick); assert.deepEqual([played, clock], [[], []], "0.39 s after the new cards came");
+  now += 20; a.activateOption(a._optList[0], a._optPick); assert.deepEqual([played.length, clock[0]], [1, false], "0.41 s after");
+  sit(a, seatOf(a, "Mount Top", "top"), "top"); a.activateOption(a._optList[0], a._optPick); assert.equal(played.length, 2, "a landing's hand takes a press at once, as ever");
+});
+
 // THE SEAT THE NEW RULESET DOES NOT HAVE (12 guards that need the gi, and the gi finishes): its cards stay until Settings is closed, then a
 // new roll begins and the app says why, in the sentence a refused seat always had. The new roll is `startRoll`, the one the player's own
 // New roll starts (`resetRoll`): it cancels a belt test and writes nothing, so a switch leaves a test exactly as a new roll by hand does.
