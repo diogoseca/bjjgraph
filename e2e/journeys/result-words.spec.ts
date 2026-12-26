@@ -35,13 +35,14 @@ const watch = (page: Page) => page.evaluate(() => {
   const rolls = a._rollsBegun || 0
   a.draw()   // (a map at rest draws nothing until something moves)
   const words = () => {
-    const out: { s: string; l: number; r: number; t: number; b: number }[] = []
+    const out: { s: string; o: number; l: number; r: number; t: number; b: number }[] = []
     for (const [host, parts] of [[a.evRef.current, [a.evKickerRef.current, a.evTextRef.current]], [a.evCenterRef.current, [a.evcKickerRef.current, a.evcTextRef.current, a.evcSubRef.current]]]) {
-      if (host.style.opacity === "0" && !(a.endZoom && host === a.evCenterRef.current)) continue   // (the verdict fades until the next roll begins)
+      // the verdict fades until the next roll begins; else words under a twentieth of their strength are gone (`_nameBlocks` says the same)
+      const o = +(host.style.opacity || 1); if (o < 0.05 && !(a.endZoom && host === a.evCenterRef.current)) continue
       for (const el of parts) {
         const s = (el?.textContent || "").trim(); if (!s || el.style.opacity === "0" || getComputedStyle(el).visibility === "hidden") continue
         const rg = document.createRange(); rg.selectNodeContents(el)
-        for (const r of rg.getClientRects()) if (r.width > 2 && r.height > 2) out.push({ s, l: r.left, r: r.right, t: r.top, b: r.bottom })
+        for (const r of rg.getClientRects()) if (r.width > 2 && r.height > 2) out.push({ s, o, l: r.left, r: r.right, t: r.top, b: r.bottom })
       }
     }
     return out
@@ -58,7 +59,7 @@ const watch = (page: Page) => page.evaluate(() => {
     for (const el of document.querySelectorAll<HTMLElement>("[data-seat-star]")) { const r = el.getBoundingClientRect(); if (r.width && getComputedStyle(el).visibility !== "hidden") map.push({ s: "a star", l: r.left, r: r.right, t: r.top, b: r.bottom }) }
     for (const m of map) for (const q of W) if (m.l < q.r && m.r > q.l && m.t < q.b && m.b > q.t) {
       seen.hit++
-      if (seen.hits.length < 6) seen.hits.push(`${a.endZoom ? "result" : "next roll"}, frame ${seen.result + seen.next}: "${m.s}" on "${q.s}" at ${[m.l, m.t, m.r, m.b].map(Math.round)}`)
+      if (seen.hits.length < 6) seen.hits.push(`${a.endZoom ? "result" : "next roll"}, frame ${seen.result + seen.next}: "${m.s}" on "${q.s}" (strength ${q.o}) at ${[m.l, m.t, m.r, m.b].map(Math.round)}`)
     }
     if (a.endZoom) {
       const n = a.nodes[a.currentPos], k = a.W / a.cam.vw, x = (n.x - a.cam.cx) * k + a.W / 2 + cv.left + 30, y = ((a._LY ? a._LY(n) : n.y) - a.cam.cy) * k + a.H / 2 + cv.top
@@ -74,7 +75,7 @@ const frames = (page: Page, n: number, on = false) => page.evaluate(([n, on]) =>
 const hand = async (page: Page, j: J, escape: boolean) => {
   for (let i = 0; i < 80; i++) {
     await j.advance(250)
-    if (await page.evaluate((e) => { const a = (window as W).__neural; return !!a._optPick && !a.pulse && !a._execution && !!a._handEscape === e && !!document.querySelector("[data-tech]") }, escape)) return
+    if (await page.evaluate((e) => { const a = (window as W).__neural; return !a._execution && (a._optionCards || []).some((c: W) => !c.opt.threat) && (e ? !!a._handEscape : a.nodes[a.currentPos].ty === "submissions" && !a._handEscape) }, escape)) return
   }
   throw Error(`no ${escape ? "escape" : "attack"} hand within 20 s of the clock`)
 }

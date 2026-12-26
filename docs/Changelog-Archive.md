@@ -29834,10 +29834,10 @@ The command moves them now and prints what it moved. The census names how many f
 
 ## v1.428.2 — The words of a roll's result stand alone (26 Dec 2026)
 
-When a roll ended, the map wrote the name of the place it ended at ("BOTTOM / Kimura / from Guard") through the middle of "You finished it", and the same through "You got caught", on a phone and on a computer.
+When a roll ended, the map wrote the name of the place it ended at ("BOTTOM / Kimura / from Guard") through the middle of "You finished it", on a phone and on a computer; after a tap it could lie on "You got caught" as well.
 
 **Why.** The end's camera flies far out and holds that place in the middle of the screen, where the title stands, and the map writes a place's name beside its dot at every zoom (since v1.114.0). In v1.280.0 the name learned to give way, but only to something whose paint hides it, and a line of text has no paint. Every other name already kept clear: the notice's box is the whole screen. Neither the edge line (v1.428.0) nor the overview had a part in it.
 
-**Now** the map writes no name while the result stands, until the next roll begins; so none under the words' fade either, which goes on for half a second after they are told to leave. The map stays as it was. The names come back with the next hand.
+**Now** the map writes no name while the result stands, until the next roll begins; so none under the words' fade either, which goes on for half a second after they are told to leave. The map stays as it was; the small arrowheads that run along its lines, which keep clear of the notice as well, wait with the names. All come back with the next roll.
 
-**The test** (`result-words.spec.ts`) plays a finish and a tap from the hand, on a phone and a computer, and looks at every frame from the last move to the next hand, with a pause under the verdict: what the canvas writes, the marks on its edge and the names' stars, against the lines of the notice.
+**The test** (`result-words.spec.ts`) plays a finish and a tap from the hand, on a phone and a computer, and looks at every frame from the last move to the next hand, with a pause under the verdict: what the canvas writes, the marks on its edge and the names' stars, against the lines of the notice. On v1.428.0 all four are red (a name on the words 2,028 times in one finish on the phone).
