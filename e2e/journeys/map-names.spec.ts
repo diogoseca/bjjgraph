@@ -531,7 +531,9 @@ test.describe("what the pointer is on is named (1440x900)", () => {
     const pick = (needCard: boolean) => page.evaluate((needCard) => {
       const a = (window as W).__neural, written = new Set(a._lastOptLabels || []), out: W[] = []
       const rowTop = a.optionsRef.current.getBoundingClientRect().top
-      for (const c of (a._optionCards || []).filter((c: W) => !c.opt.threat)) {
+      // in the order dealt, so that this looks at the same orbs whatever the win chances are (the table lies by them since v1.429.0)
+      const dealt = [...a._choiceDealt.keys()]
+      for (const c of (a._optionCards || []).filter((c: W) => !c.opt.threat).sort((x: W, y: W) => dealt.indexOf(x.opt) - dealt.indexOf(y.opt))) {
         const n = a.nodes[c.opt.idx], o = (window as W).__at(n.idx); if (!o) continue
         const { x, y } = o, cr = c.card.getBoundingClientRect()
         if (written.has(n.idx) || x < 40 || x > a.W - 40 || y < 80 || y > rowTop - 20) continue

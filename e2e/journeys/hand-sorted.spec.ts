@@ -148,7 +148,7 @@ for (const s of SIZES) {
       const before = await hands(page), first = before[0]
       expect(await beats(page, "hand_odds_late"), "LATE: the landing waited for the file, up to its bound, once").toBe(1)
       expect(first.wins.every((t) => t === "—") && first.risks.every((t) => t === "—"), `LATE: a dash on every card: ${first.wins} ${first.risks}`).toBe(true)
-      expect(first.line).toBe("Calculating win chances…")
+      expect([first.line, first.press], "LATE: it is on its way, and Retry asks again").toEqual(["Calculating win chances…", "Retry"])
       expect(await page.evaluate(() => { const a = (window as W).__neural; return [...a._choiceDealt.keys()].every((o: W, i: number) => a._optList[i] === o) }), "LATE: the hand lies in its dealt order").toBe(true)
       free()
       await page.waitForFunction(() => !/—/.test([...document.querySelectorAll('[data-choice-group="you"] [data-choice-win]')].map((e) => e.textContent).join()), undefined, { timeout: 60_000 })
@@ -157,8 +157,8 @@ for (const s of SIZES) {
       expect(falls(last.wins), `premise: as dealt this hand is not in order: ${last.wins}`).toBe(false)
       expect([last.line, last.press], "LATE: the line offers what the hand does not do by itself").toEqual(["", "Sort by win chance"])
       await page.locator("[data-choice-value-press]").click()
+      await expect.poll(async () => falls((await hands(page)).at(-1)!.wins), { message: "the player's own press sorts it (read at the page's next frame)" }).toBe(true)
       const after = (await hands(page)).at(-1)!
-      expect(falls(after.wins), `the player's own press sorts it: ${after.wins}`).toBe(true)
       expect([...after.own].sort()).toEqual([...last.own].sort())
     })
 
