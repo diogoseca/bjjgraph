@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "197a2fa897c02bcf7b54e99be140336aa09cc4df",
+   "git_head": "2ffe1230f9fcd12d4bd49b4972b1def627e662e2",
    "inputs": {
-    "tree": "03e62101d2c78d27a450de8fdec65f38e48b8bc0"
+    "tree": "00354ad4200540f38321b10e97e17109a87e3177"
    },
-   "package_version": "1.428.0",
+   "package_version": "1.430.0",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
@@ -59,7 +59,7 @@
  },
  "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved, and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
  "app_assets": {
-  "count": 16,
+  "count": 20,
   "files": {
    "static/neural/app/belt-art.js": {
     "bytes": 8401,
@@ -75,21 +75,21 @@
    },
    "static/neural/app/game-model.worker.js": {
     "bytes": 2869,
-    "sha256": "8bf401b5c881ff13e514759d2d7df48bd745f9899316efa9e95f04b7704e47a4"
+    "sha256": "e649fb0ecbacf80b719a431452cdaaf20e8b06267508eb0f13f1967784024acd"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78851,
-    "sha256": "2b68169ac135382ea2c738b1e8edba5e0ff472392aee2f50086e1da2feead221",
+    "sha256": "f9c78d1d856be7fae6d66503a65a3242e3956e9ab03f0f7ceda95d50112194df",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "24cefa8e08840403c6896382db2cdfd1d6593f63e6248662886e7901b3216e51",
+    "sha256": "48a5387621369504c8e922ef3be30640e836024da32911ba8b779cda733103ba",
     "version_token": "normalised"
    },
    "static/neural/app/game-values.js": {
     "bytes": 27361,
-    "sha256": "c712211b880e75eeec454aaa2ccbc9d43c8b23390308bdb0a416d7e63b440e66",
+    "sha256": "8508648797eb414ec74c193ed58cfec82a9750a93e4b457e28e3ac3ec4ea26e5",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-fa661ec35444bd4255ef2cd861b7d617a6bca256f9ef7701e30d870ac7341b4e.js": {
@@ -100,6 +100,22 @@
     "bytes": 80134,
     "sha256": "cfbb5dedd6ec6e133ac009654220e3a6488b516d8c31c05415495fc9a3a4e38b"
    },
+   "static/neural/app/intro-film.js": {
+    "bytes": 5387,
+    "sha256": "26a09d668731a8c4cb1cf1074251db3171864f0be99dfcdcffef0eb8f4040161"
+   },
+   "static/neural/app/intro-light.js": {
+    "bytes": 6762,
+    "sha256": "60e1d7f1c43529ec5842f6955fb994018b63bb1ffeaa36c6aa2ba1bb4b63fbc7"
+   },
+   "static/neural/app/intro-map.js": {
+    "bytes": 7303,
+    "sha256": "ad4763c61e37004c928c495289df2753de7681d4061dd9aa82c5dd3b14d660b3"
+   },
+   "static/neural/app/intro.js": {
+    "bytes": 23323,
+    "sha256": "420ce11c8b93df3590ab2d1c4db591059a379b78706d05f419940849f7a7db7e"
+   },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
     "sha256": "ec8f567a6f736239dab612a393d9026a4a3770821fb42b572bf9523cadb58951"
@@ -109,13 +125,13 @@
     "sha256": "05b1a047d3861e3a67507cdb2ef09ab9c88b69d8f03365432b238d9a874f3c67"
    },
    "static/neural/app/neural.js": {
-    "bytes": 836698,
-    "sha256": "d99982cf449a7e4972394328112858c596c0847a62c275f0b3b2ff117f670658",
+    "bytes": 837143,
+    "sha256": "e162c523abc24e2c53cadd1c052e07dcb7e06e44150815381d4c65ff4a5eb0a8",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
-    "bytes": 55290,
-    "sha256": "a960d39a19b9ba78ba016062885509561172879930689f7b0021e80046c67b4c"
+    "bytes": 55959,
+    "sha256": "d610a18a0e58815340c6109b20c2934eef5b600082fdfdf073471cab951bc75e"
    },
    "static/neural/app/reading.css": {
     "bytes": 13428,
@@ -126,8 +142,8 @@
     "sha256": "fdf760b6a9a136ef78ab78a8133e1b77e0a1d0376046c88c1b75502b45fad374"
    },
    "static/neural/app/settings-ui.js": {
-    "bytes": 33057,
-    "sha256": "e5236b7551fad29d7389a0daeadbc247d763ba435dbd3312adf623d33618a4a3",
+    "bytes": 33532,
+    "sha256": "25060a6d6276eba46e55a9c54549e8355ccdcab0174fee65a835be6c6f487ebb",
     "version_token": "normalised"
    }
   }
